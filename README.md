@@ -36,7 +36,7 @@ The toolbar shows the applied filters. The tool returns the total count and up t
 
 ## Catalog
 
-Catalog CSVs are kept locally and excluded from Git. On a fresh checkout, supply `../motion-graphics-product-launch-films.csv` before running development or production builds. The build copies it to `data/films.csv`. You can also supply that snapshot directly. The site reads the CSV at build time. Put a matching YouTube thumbnail in `public/posters/<video-id>.jpg` to bundle it locally. New films without a local poster use YouTube's thumbnail URL. Publisher channel IDs are in `lib/channels.json`.
+Fresh checkouts and hosted builds read the film catalog from the tracked `data/films.csv` snapshot. When the local research file `../motion-graphics-product-launch-films.csv` is present, development and production builds refresh the snapshot from it. Commit the updated snapshot when publishing catalog changes. Put a matching YouTube thumbnail in `public/posters/<video-id>.jpg` to bundle it locally. New films without a local poster use YouTube's thumbnail URL. Publisher channel IDs are in `lib/channels.json`.
 
 Film cards play a muted, continuous opening excerpt from the media domain. Run `npm run previews:render-films` to render missing clips with FFmpeg and yt-dlp. Pass film IDs after `--` to refresh selected cuts, or pass `--source-dir` for local originals named by catalog ID. Run `npm run previews:publish` before building. The player respects reduced motion and keeps the film poster visible when no clip is available. Film detail pages still open the full film through its original player or watch link.
 

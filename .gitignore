@@ -3,6 +3,7 @@ node_modules/
 out/
 .DS_Store
 *.csv
+!/data/films.csv
 *.tsbuildinfo
 
 /public/r/
