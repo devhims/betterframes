@@ -1,0 +1,421 @@
+{
+  "FcSzZsEXDFk": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0,
+        "end": 2.72,
+        "name": "Orbiting integration icons",
+        "decision": "Reuse",
+        "note": "App logos settle into a ring around the title. This shot already ships as Orbiting Integration Icons."
+      },
+      {
+        "start": 2.64,
+        "end": 7.48,
+        "name": "Multi-app integration diagram",
+        "decision": "Built",
+        "pick": true,
+        "note": "Follow the tiles to their own windows. The three groups hold, then drop out right, left and center.",
+        "preview": "/components/multi-app-integration-diagram/"
+      },
+      {
+        "start": 6.84,
+        "end": 8,
+        "name": "Diagram exit",
+        "decision": "Skip",
+        "note": "The three groups drop at different times as a light background pushes down over the frame."
+      },
+      {
+        "start": 7.56,
+        "end": 36.08,
+        "name": "Looping ribbon backdrop",
+        "decision": "Built",
+        "note": "The rounded end rises from the lower left and crosses in front of the first strand. The editable Looping Ribbon Backdrop is in Backgrounds.",
+        "preview": "/components/looping-ribbon-backdrop/"
+      },
+      {
+        "start": 8,
+        "end": 14.68,
+        "name": "Dashboard prompt",
+        "decision": "Built",
+        "pick": true,
+        "note": "Watch the multiline brief become the same right-aligned sent message.",
+        "preview": "/components/composer-to-sent-message/"
+      },
+      {
+        "start": 13.76,
+        "end": 14.68,
+        "name": "Composer to sent message",
+        "decision": "Handoff detail",
+        "note": "The wider white panel opens and reveals the submitted brief. This is the final beat of the shortlisted dashboard prompt."
+      },
+      {
+        "start": 14.68,
+        "end": 22,
+        "name": "Connection approval sequence",
+        "decision": "Built",
+        "pick": true,
+        "note": "Watch the HubSpot request become a checked history row. The receipt stays visible when Discord asks for permission.",
+        "preview": "/components/connection-approval-sequence/"
+      },
+      {
+        "start": 22,
+        "end": 22.64,
+        "name": "Panel replacement",
+        "decision": "Skip",
+        "note": "The log drops away as a narrow strip opens into the result panel. The ribbon stays in place through the handoff."
+      },
+      {
+        "start": 22.16,
+        "end": 25.4,
+        "name": "Feedback dashboard reveal",
+        "decision": "Built",
+        "pick": true,
+        "note": "Ranked requests, a line chart and smaller metric tiles fill the report in stages.",
+        "preview": "/components/feedback-dashboard-reveal/"
+      },
+      {
+        "start": 25.36,
+        "end": 30.6,
+        "name": "Travel automation prompt",
+        "decision": "Built preset",
+        "pick": true,
+        "note": "The travel preset repeats the handoff at a faster pace with a different brief.",
+        "preview": "/components/composer-to-sent-message/?preset=travel"
+      },
+      {
+        "start": 30.6,
+        "end": 35.6,
+        "name": "Travel app approvals",
+        "decision": "Second example",
+        "note": "Gmail, Google Calendar and Dropbox repeat the approval sequence with shorter intervals."
+      },
+      {
+        "start": 35.6,
+        "end": 36,
+        "name": "Log to workflow card",
+        "decision": "Skip",
+        "note": "The outgoing log drops while a thin strip opens into the first workflow card."
+      },
+      {
+        "start": 35.76,
+        "end": 39.12,
+        "name": "Three-step travel workflow",
+        "decision": "Built",
+        "pick": true,
+        "note": "Arrows connect the cards for reading email, updating a calendar and saving boarding passes.",
+        "preview": "/components/three-step-travel-workflow/"
+      },
+      {
+        "start": 39.12,
+        "end": 43.8,
+        "name": "Sequential use-case highlights",
+        "decision": "Built",
+        "pick": true,
+        "note": "Each use case darkens and gains an expanding orange outline. Watch one outline fade as the next row takes focus.",
+        "preview": "/components/sequential-use-case-highlights/"
+      },
+      {
+        "start": 43.8,
+        "end": 46.12,
+        "name": "Replit end card",
+        "decision": "Built",
+        "pick": true,
+        "note": "The question and wordmark settle while the ribbon continues around the edges.",
+        "preview": "/components/question-wordmark-end-card/"
+      }
+    ]
+  },
+  "HSVVMgExV9U": {
+    "fps": 29.97002997002997,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.672333,
+        "name": "Greeting and Briefing Composer",
+        "decision": "Built · shortlist",
+        "note": "Watch the greeting travel up the left margin to make room for the input, suggested prompts and meeting list. The camera pushes in as the question types. After the cut, those same words appear as a sent bubble opposite Thinking. Try a support dashboard with a shift briefing and open tickets.",
+        "pick": true,
+        "preview": "/components/greeting-briefing-composer/"
+      },
+      {
+        "start": 3.7037,
+        "end": 5.672333,
+        "name": "Submitted question and waiting state",
+        "decision": "Part of composer",
+        "note": "The field cuts away. The question reappears on the right and the waiting label appears lower on the left. Keep the submitted string shared with the composer so edits carry through."
+      },
+      {
+        "start": 5.672333,
+        "end": 7.540867,
+        "name": "Status Dot Iris",
+        "decision": "Built · supporting",
+        "note": "The highlight crosses Thinking before the word collapses into a dot and the dot expands into the dark scene. Useful for a wait-to-result handoff.",
+        "pick": true,
+        "preview": "/components/status-dot-iris/"
+      },
+      {
+        "start": 7.5075,
+        "end": 10.577233,
+        "name": "Signal statement assembly",
+        "decision": "Existing · supporting",
+        "note": "Everything rises into place. As signal comes up beside creates, creates moves left to make room and the pair finishes centered. Signal Dot Field Headline supplies the existing starting point."
+      },
+      {
+        "start": 10.2102,
+        "end": 10.8108,
+        "name": "Email headline entrance",
+        "decision": "Keep with sequence",
+        "note": "The rising white boundary exposes Every email as it crosses the previous headline. This establishes the email-to-call-to-note sequence."
+      },
+      {
+        "start": 10.8108,
+        "end": 12.545867,
+        "name": "Receding Window Stack",
+        "decision": "Built · background",
+        "note": "Stacked window headers rise behind the email line. This layer can carry another headline independently.",
+        "pick": true,
+        "preview": "/components/receding-window-stack/"
+      },
+      {
+        "start": 12.379033,
+        "end": 14.848167,
+        "name": "Call Label to Voice Waveform",
+        "decision": "Built · shortlist",
+        "note": "Call drops into the email slot and its letters spread into a waveform. The standalone component gives the opening label time to rise into place and the final pulse time to settle.",
+        "pick": true,
+        "preview": "/components/call-waveform-morph/?preset=full-sequence"
+      },
+      {
+        "start": 14.948267,
+        "end": 18.551867,
+        "name": "Inline Badge Reel",
+        "decision": "Built · shortlist",
+        "note": "Every note settles, then the two words open around a stack of tool badges. Each front badge drops to expose the next while the words stay legible. Reuse with team names or services.",
+        "pick": true,
+        "preview": "/components/inline-badge-reel/"
+      },
+      {
+        "start": 15.582233,
+        "end": 22.489133,
+        "name": "Drafting Grid Sweep",
+        "decision": "Built · background",
+        "note": "The grid draws diagonally behind the badge reel, widens behind the typing and travels down with the outgoing phrase. Keep it independently selectable.",
+        "pick": true,
+        "preview": "/components/drafting-grid-sweep/"
+      },
+      {
+        "start": 18.2182,
+        "end": 20.453767,
+        "name": "Badge to Search Caret",
+        "decision": "Built · shortlist",
+        "note": "The words squeeze inward over the last badge until the whole lockup becomes a caret. The new query types from that point. Try it between an integration picker and a workspace search.",
+        "pick": true,
+        "preview": "/components/badge-to-search-caret/"
+      },
+      {
+        "start": 18.5185,
+        "end": 20.453767,
+        "name": "Search phrase typing",
+        "decision": "Part of caret handoff",
+        "note": "The caret holds briefly, then Every web search types onto one baseline. The editable input is the destination query."
+      },
+      {
+        "start": 20.4204,
+        "end": 22.2222,
+        "name": "Vertical Headline Handoff",
+        "decision": "Built · shortlist",
+        "note": "Follow the baseline of Every web search as it drops through the bottom edge. After a brief empty interval, and every enters from above, slows and lands in the same reading position. Try moving from a research finding to its evidence with different line lengths.",
+        "pick": true,
+        "preview": "/components/vertical-headline-handoff/"
+      },
+      {
+        "start": 22.2222,
+        "end": 28.6286,
+        "name": "Scrolling Data Ruler",
+        "decision": "Built · shortlist",
+        "note": "The bridge holds while fine ticks arrive underneath. The first record rises over its tick, then labels and ticks travel left together, picking up speed until the dark panel cuts across them. Reuse for a timeline of events or a fast inventory of integrations.",
+        "pick": true,
+        "preview": "/components/extended-record-ruler/?preset=full-sequence"
+      },
+      {
+        "start": 28.361667,
+        "end": 28.762067,
+        "name": "Ruler to dark panel",
+        "decision": "Keep with ruler",
+        "note": "The incoming dark field covers the moving records from right to left. Include the directional exit when assembling the ruler into the next shot."
+      },
+      {
+        "start": 28.6286,
+        "end": 33.066367,
+        "name": "Signal Arch Backdrop",
+        "decision": "Built · background",
+        "note": "A dotted line swells into an arch and vertical bars rise beneath it. The headline replacement has its own timing.",
+        "pick": true,
+        "preview": "/components/signal-arch-backdrop/"
+      },
+      {
+        "start": 28.661967,
+        "end": 33.066367,
+        "name": "Universal Context title change",
+        "decision": "Supporting typography",
+        "note": "The first line lifts as Universal Context rises into its place from below. Both are briefly visible at different heights. Use this as a compact variation on a vertical title replacement."
+      },
+      {
+        "start": 33.066367,
+        "end": 40.573867,
+        "name": "Accelerating Phrase Headline",
+        "decision": "Built · shortlist",
+        "note": "The dark lead appears first. The first gray completion rises beside it. Later completions swap at shorter intervals, the last suffix disappears behind the lead, and the lead settles in the center. Use it to compress a list of jobs into one product promise.",
+        "pick": true,
+        "preview": "/components/anchored-phrase-rotator/?preset=full-sequence"
+      },
+      {
+        "start": 42.909533,
+        "end": 44.577867,
+        "name": "Symbol Turn End Card",
+        "decision": "Built · low priority",
+        "note": "The symbol appears edge-on and opens as it shifts left. The wordmark slides in beside it, then the completed logo holds.",
+        "pick": true,
+        "preview": "/components/symbol-turn-end-card/"
+      }
+    ]
+  },
+  "ZZSROGCVg9M": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 4.2,
+        "end": 5.733333333333333,
+        "name": "Reflective Version Number Reveal",
+        "decision": "Built",
+        "pick": true,
+        "note": "Oversized reflective numerals fill the frame. A reflection moves over the curved walls of the zero as the number zooms toward the viewer and fades to black.",
+        "preview": "/components/reflective-version-reveal/"
+      },
+      {
+        "start": 12.6,
+        "end": 22.2,
+        "name": "Audio Editor Tool Panel Transition",
+        "decision": "Built",
+        "pick": true,
+        "note": "A video editor contracts into a tool panel that cycles through speech, music and sound effects. Its history rows fly out and expand into waveform clips on the timeline.",
+        "preview": "/components/audio-generator-panel/"
+      },
+      {
+        "start": 49.96666666666667,
+        "end": 51.7,
+        "name": "Split Action Button Reveal",
+        "decision": "Built",
+        "pick": true,
+        "note": "A second action slides out from behind a centered button. The pair separates and the original action pulses.",
+        "preview": "/components/split-action-buttons/"
+      },
+      {
+        "start": 53.5,
+        "end": 56.1,
+        "name": "Timecoded Review Comment Pins",
+        "decision": "Built",
+        "pick": true,
+        "note": "Color markers grow out of the video timeline into comments pinned to their own timecodes.",
+        "preview": "/components/timeline-comment-pins/"
+      }
+    ]
+  },
+  "FXLmWojBELE": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 15.8,
+        "end": 17.68,
+        "name": "Calendar Booking Blocks Reveal",
+        "decision": "Built",
+        "pick": true,
+        "note": "Floating bars of color pull back into a weekly calendar, resolving into labeled reservations.",
+        "preview": "/components/calendar-booking-reveal/"
+      },
+      {
+        "start": 23.32,
+        "end": 25,
+        "name": "Terminal Argument Highlighter",
+        "decision": "Built",
+        "pick": true,
+        "note": "A terminal types a command in steps, pulls back to fit its arguments and moves the selection from the remote to the branch.",
+        "preview": "/components/command-token-reveal/"
+      },
+      {
+        "start": 39.64,
+        "end": 41.68,
+        "name": "Security Scan Shield Reveal",
+        "decision": "Built",
+        "pick": true,
+        "note": "An array of lock and shield symbols turns green, contracts in steps, and resolves into one outlined shield.",
+        "preview": "/components/security-shield-collapse/"
+      }
+    ]
+  },
+  "xDwR1_vrIg8": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 2.7666666666666666,
+        "end": 4.766666666666667,
+        "name": "Gradient Brace Headline",
+        "decision": "Built",
+        "pick": true,
+        "note": "A blinking caret pulls back as a line types on. Two oversized gradient braces enclose the completed statement.",
+        "preview": "/components/code-brace-headline/"
+      },
+      {
+        "start": 57.9,
+        "end": 60.1,
+        "name": "Custom Domain Publish Card",
+        "decision": "Built",
+        "pick": true,
+        "note": "A floating publish panel turns toward the viewer while the site address resolves and a hand lands on Publish.",
+        "preview": "/components/publish-domain-card/"
+      },
+      {
+        "start": 64.93333333333334,
+        "end": 66.2,
+        "name": "Code Mode Glow Switch",
+        "decision": "Built",
+        "pick": true,
+        "note": "A hand presses a dark code toggle. Its thumb slides across a luminous two-color track as the camera moves closer.",
+        "preview": "/components/glow-mode-switch/"
+      }
+    ]
+  },
+  "yrEic418kjg": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 27.966666666666665,
+        "end": 32,
+        "name": "Automated Kanban Triage",
+        "decision": "Built",
+        "pick": true,
+        "note": "A checkmark agent moves down a task board, exposing assignments and priority labels as it processes the queue.",
+        "preview": "/components/kanban-task-triage/"
+      },
+      {
+        "start": 35,
+        "end": 36.4,
+        "name": "Unread Question Inbox Stack",
+        "decision": "Built",
+        "pick": true,
+        "note": "Three incoming questions stack under an unread badge while a reply marker sweeps across the first message.",
+        "preview": "/components/inbox-notification-stack/"
+      },
+      {
+        "start": 50.1,
+        "end": 51.93333333333333,
+        "name": "Collaborator Avatar Overflow",
+        "decision": "Built",
+        "pick": true,
+        "note": "One collaborator becomes an overlapping portrait stack. A count appears beside it as more people join the document.",
+        "preview": "/components/collaborator-overflow/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+export const component = {
+  "id": "task-conveyor",
+  "name": "Task Card Conveyor",
+  "category": "Agents & Prompts",
+  "type": "Task Queue",
+  "description": "Paper task cards travel along a roller belt, picking up speed before they leave the frame.",
+  appearance: ["Diagrammatic", "Minimal"],
+  roles: ["Explainer"],
+  motion: ["Slide"],
+  "tags": [
+    "tasks",
+    "queue",
+    "conveyor",
+    "automation",
+    "checklist"
+  ],
+  "source": {
+    "id": "yrEic418kjg",
+    "film": "Notion Custom Agents",
+    "creator": "Notion",
+    "page": "/film/yrEic418kjg/",
+    "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+    "startFrame": 0,
+    "endFrame": 230,
+    "startSeconds": 0.0,
+    "endSeconds": 7.7
+  },
+  "fps": 30,
+  "frames": 231,
+  "posterFrame": 135
+};
+
+import { box } from './graphics.mjs';
+import { ease, keys, text } from './shot-graphics.mjs';
+
+export const defaults={tasks:['Compile latest metrics snapshot for leadership','Draft and send weekly team update','Update task tracker with scope and decisions','Log new product requests and add context','Collect links and assets for current brief'], ink:'#0e0e0d'};
+
+function taskSlip(ctx,label,x,y,tilt){
+  ctx.save();ctx.translate(x,y);ctx.rotate(tilt);
+  ctx.shadowColor='#20202012';ctx.shadowBlur=4;
+  box(ctx,0,-47,190,44,8,'#fff');ctx.shadowBlur=0;
+  ctx.strokeStyle='#111';ctx.lineWidth=1.3;ctx.strokeRect(11,-35,8,8);
+  const words=label.split(/\s+/);
+  ctx.font='14px Arial';
+  const lines=[''];
+  for(const word of words){
+    const last=lines.length-1;
+    if(lines[last] && ctx.measureText(lines[last]+' '+word).width>148)lines.push(word);
+    else lines[last]+=(lines[last]?' ':'')+word;
+  }
+  lines.slice(0,2).forEach((row,i)=>text(ctx,row,28,-31+i*15,14,'#121211','left',500));
+  ctx.restore();
+}
+export function draw(ctx, seconds, options={}){
+  const p={...defaults,...options}, f=seconds*30;
+  ctx.fillStyle='#f7f7f3';ctx.fillRect(0,0,640,360);
+  const start=keys(f,[[0,724],[18,548],[21,421],[30,82],[40,-75],[54,-150]]);
+  const end=keys(f,[[0,1700],[188,1530],[200,831],[210,438],[220,320],[230,273]]);
+  ctx.save();ctx.beginPath();ctx.roundRect(start,228,Math.max(1,end-start),31,15);ctx.clip();
+  ctx.strokeStyle=p.ink;ctx.lineWidth=8;ctx.stroke();
+  const roll=(f*3.8+Math.max(0,f-174)*8)%53.4;
+  for(let x=start+17+roll;x<Math.min(end,700);x+=53.4){
+    if(x < -12)continue;
+    ctx.fillStyle=p.ink;ctx.beginPath();ctx.arc(x,244.7,8.5,0,7);ctx.fill();
+  }ctx.restore();
+  const front=keys(f,[[0,760],[10,636],[20,594],[30,455],[40,285],[50,234],[60,221],[80,221],[90,253],[104,401],[120,402],[140,426],[150,516],[162,600],[180,576],[190,463],[202,50],[210,-135],[220,-251],[230,-310]]);
+  const slips=[
+    {task:0,offset:0},{task:1,offset:192},{task:2,offset:375},
+    {task:3,offset:-206,land:80},{task:4,offset:-398,land:135},{task:2,offset:-589,land:178}
+  ];
+  if(!p.tasks.length)return;
+  const blur=3.8*ease(f,185,193)*(1-ease(f,202,212));
+  for(const {task,offset,land} of slips){
+    const arrival=land===undefined?1:ease(f,land-13,land);
+    if(!arrival)continue;
+    const x=front+offset-147*(1-arrival);
+    const y=220-149*(1-arrival);
+    if(x<-210||x>670)continue;
+    ctx.save();
+    if(blur>.1)ctx.filter='blur('+blur+'px)';
+    taskSlip(ctx,p.tasks[task%p.tasks.length],x,y,(1-arrival)*.75);
+    ctx.restore();
+  }
+}

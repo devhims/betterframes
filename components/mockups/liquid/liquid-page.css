@@ -1,0 +1,97 @@
+/* A page on liquid glass. Surfaces marked data-glass drop their own fill so the WebGPU
+   glass drawn behind them shows through. */
+/* The glass is lit against a dark floor, so this page is always dark. It sets its own
+   dark tokens instead of relying on the site's theme switch, which a saved light theme
+   or the toggle would override. */
+:root:has(.lq-page) {
+  color-scheme: dark;
+  --paper: #0a0a0a; --ink: #fafafa; --muted: #a3a3a3; --stroke: #262626; --well: #171717;
+  --accent: #fafafa; --on-accent: #0a0a0a; --accent-hover: #d4d4d4; --accent-soft: #262626;
+}
+:root:has(.lq-page) .mk { --subtle: #111111; --line-strong: #3a3a3a; color: var(--ink); }
+:root:has(.lq-page) .mk-header .theme-toggle { display: none; }
+:root:has(.lq-page), :root:has(.lq-page) body { background: #0b0c0f; }
+:root:has(.lq-page) .mk { background: transparent; }
+/* The liquid mockup can also be opened from the mockup switcher. */
+:root:has(.lq-page) .mk-switch { display: none; }
+:root:has(.lq-page) .mk:not(.mk-live) .mk-header { background: #0b0c0f; backdrop-filter: none; border-bottom-color: #ffffff14; }
+:root:has(.lq-page) .mk-foot { border-top-color: #ffffff12; }
+
+.lq-page { position: relative; }
+/* About two windows tall; the renderer sets its height and moves it down the page as you scroll. */
+.lq-page-canvas { position: absolute; top: 0; left: 0; z-index: 0; display: block; width: 100%; height: 200vh; pointer-events: none; will-change: transform; }
+.lq-page { overflow: clip; }
+.lq-page-content { position: relative; z-index: 1; }
+:root:has(.lq-page) .mk-header { z-index: 20; }
+
+/* Share the top of the catalog with the floating nav so the backdrop reaches the viewport edge. */
+.mk-live:has(> main > .lq-home) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.mk-live:has(> main > .lq-home) > :is(.mk-header, main) { grid-area: 1 / 1; }
+.mk-live:has(> main > .lq-home) > .mk-header { align-self: start; }
+.mk-live .lq-home .e-hero { padding-top: 112px; }
+.mk-live .lq-home .film-catalog-hero {
+  --hero-gap: clamp(44px, 5vw, 64px);
+  --nav-bottom: 68px;
+  padding-block: calc(var(--nav-bottom) + var(--hero-gap)) calc(var(--hero-gap) - 8px);
+}
+@media (max-width: 760px) {
+  .mk-live .lq-home .e-hero:not(.film-catalog-hero) { padding-top: 136px; }
+  .mk-live .lq-home .film-catalog-hero { --nav-bottom: 103px; }
+}
+
+:root:has(.lq-page) [data-glass] {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-color: transparent !important;
+  backdrop-filter: none !important;
+  color: #fafafa;
+}
+/* Hover would normally invert a chip to white; keep text light on the glass instead. */
+:root:has(.lq-page) [data-glass]:hover { color: #fafafa; }
+:root:has(.lq-page) .mk-chip.on, :root:has(.lq-page) .mk-chip.on:hover { color: #0a0a0a !important; }
+:root:has(.lq-page) .mk-btn.e-on { box-shadow: inset 0 0 0 1px #ffffff59 !important; }
+/* Cards get room for the glass to frame the poster. */
+:root:has(.lq-page) .e-card[data-glass], :root:has(.lq-page) .e-feat[data-glass] { padding: 10px 10px 14px; border-radius: 18px; }
+:root:has(.lq-page) .e-card .mk-poster, :root:has(.lq-page) .e-feat .mk-poster { border-radius: 10px; box-shadow: none; }
+:root:has(.lq-page) .e-grid { gap: 20px 16px; }
+:root:has(.lq-page) .mk-chip, :root:has(.lq-page) .e-styles .mk-chip { box-shadow: none; }
+:root:has(.lq-page) .e-styles .mk-chip.on, :root:has(.lq-page) .mk-chip.on { background: #fafafa !important; color: #0a0a0a; }
+:root:has(.lq-page) .d-search { height: 56px; border-radius: 16px; }
+
+/* Without WebGPU, the same surfaces get CSS glass over soft light. */
+.lq-page.is-css .lq-page-canvas { visibility: hidden; }
+:root:has(.lq-page):has(.lq-page.is-css) body {
+  background:
+    radial-gradient(60% 50% at 20% 15%, #1b1e24 0%, transparent 70%),
+    radial-gradient(55% 45% at 85% 80%, #211d18 0%, transparent 70%),
+    #0b0c0f;
+}
+:root:has(.lq-page):has(.lq-page.is-css) [data-glass]:not(.mk-chip.on) {
+  background: linear-gradient(180deg, #ffffff14, #ffffff06) !important;
+  box-shadow: inset 0 0 0 1px #ffffff1f, inset 0 1px 0 #ffffff26, 0 18px 40px -20px #000c !important;
+  backdrop-filter: blur(14px) saturate(1.2) !important;
+}
+
+.lq-home.is-css::before, .lq-home-film {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.lq-home.is-css::before {
+  content: '';
+  background: #121316 var(--home-poster) center / cover no-repeat;
+}
+.lq-home-film { object-fit: cover; }
+
+/* Glass controls paint their own surface, including the CSS-only fallback. */
+:root:has(.lq-page) .lq-page [data-glass]:focus-visible,
+:root:has(.lq-page) .lq-page [data-glass]:has(> :is(input, select):focus-visible, > .e-find-field > input:focus-visible) {
+  border-bottom: 2px solid var(--focus-mark) !important;
+}
+:root:has(.lq-page) [data-glass] > :is(input, select):focus-visible,
+:root:has(.lq-page) .e-find-field > input:focus-visible { box-shadow: none; }

@@ -1,0 +1,207 @@
+{
+  "checkedOn": "2026-11-12",
+  "assets": [
+    {
+      "file": "logo.png",
+      "sha256": "d44f423ec5b91a584ed87ef41ffcb0a73a6ec69b13bc5d852f9d589723e03829"
+    },
+    {
+      "file": "horizon.webp",
+      "sha256": "7f328a133b616ee4fc6f7807076f110f54c4ae4ada7254a9ba4f8072db7c5899"
+    },
+    {
+      "file": "Geist.woff2",
+      "sha256": "a369fcf5628ea2aa4e1b9e2ec6a5b3624e365bda588e1f0f2f12b564f728fbb8"
+    },
+    {
+      "file": "GeistMono.woff2",
+      "sha256": "fba8f577f38a2bbcbe818efa6348dd58f36303a10b8737c42fefad275be563ab"
+    },
+    {
+      "file": "GeistPixel.woff2",
+      "sha256": "09dc3ba58829d5fa7d501114eb36c43f880c0e960788cce1cc643ade5f5ad76d"
+    },
+    {
+      "file": "agent-research.jpg",
+      "sourceSeconds": 17,
+      "sha256": "9304c60b31c8d8c695f71669bd60c955e6d7cb7dd019ec743b9395a80bdb7212"
+    },
+    {
+      "file": "agent-citations.jpg",
+      "sourceSeconds": 21.5,
+      "sha256": "422ec2e45c598c53c8c79ef7bebf7e23a37c9d0280d57f2b3dfaef7b5cb37215"
+    },
+    {
+      "file": "skill-install.jpg",
+      "sourceSeconds": 7.8,
+      "sha256": "b6ba89021640d32c8018048a40670a08183d9e5ece43096ff6789b06234e33b1"
+    },
+    {
+      "file": "OFL.txt",
+      "source": "https://raw.githubusercontent.com/vercel/geist-font/main/OFL.txt",
+      "sha256": "021caa749f89fecd7c2e40a50499de29e84d2bc19251659b47d499c2fbfffc17"
+    },
+    {
+      "file": "embedding-15m14s.jpg",
+      "sha256": "89125bcea472f139809d337f30ea42c024ee08d2d4743ceac43bdd5f57759ca3"
+    },
+    {
+      "file": "embedding-15m18s.jpg",
+      "sha256": "da3b3682814b69873fd27af61e8af9a2628bf4a7be29efaf468b13dd7ad707ef"
+    },
+    {
+      "file": "embedding-15m22s.jpg",
+      "sha256": "ec20d73cc57d93ef2ff0078d8d3bb07fc7447b63073612918e10f630b191d416"
+    },
+    {
+      "file": "campaign-eyewear.jpg",
+      "source": "Crop from original ImageGen six-cell fictional running campaign contact sheet",
+      "sha256": "4cb9c2d33463cd0d72d90b288fe320171eceed269ee3a9236d735713c3964052"
+    },
+    {
+      "file": "campaign-portrait.jpg",
+      "source": "Crop from original ImageGen six-cell fictional running campaign contact sheet",
+      "sha256": "b8e17f3138cae971fc61934da71c2c46df21d5e29504670ccd6bf7ff9b68277c"
+    },
+    {
+      "file": "campaign-runner.jpg",
+      "source": "Crop from original ImageGen six-cell fictional running campaign contact sheet",
+      "sha256": "849d1bb67c12f8f1077231dc4feeb075a610aa6a2b377dadc60e44745da0c5f4"
+    },
+    {
+      "file": "campaign-shoe.jpg",
+      "source": "Crop from original ImageGen six-cell fictional running campaign contact sheet",
+      "sha256": "e2a343b7fbe1fd174e7e796bdf2d4fbac6542839c168886aadda53094bc9ac2a"
+    },
+    {
+      "file": "campaign-stairs.jpg",
+      "source": "Crop from original ImageGen six-cell fictional running campaign contact sheet",
+      "sha256": "52a4d6ccc7b87c03dd6386c87fcc2b97b406bed0cf6066027c367bd3c0789497"
+    },
+    {
+      "file": "campaign-vest.jpg",
+      "source": "Crop from original ImageGen six-cell fictional running campaign contact sheet",
+      "sha256": "35e33c7fcd4f7b5ae55d063a62cb7f6ec282b1c33af9e8f1a12fcda27ae88495"
+    },
+    {
+      "file": "nectar-desk.jpg",
+      "source": "Original ImageGen desk backdrop",
+      "sha256": "57960c4bb32c474fcff5a6a1ceeb0184661b2ce5e388632005f97aef5dcdeee9"
+    },
+    {
+      "file": "nectar-v2-creator-1.jpg",
+      "source": "ImageGen creator contact sheet crop",
+      "sha256": "90dc26079af44e98a217e7fe3e4cbdcf498cfce0579f3af0839aadb3a3956e62"
+    },
+    {
+      "file": "nectar-v2-creator-2.jpg",
+      "source": "ImageGen creator contact sheet crop",
+      "sha256": "103ddb43e864cc61824a621dd41557b53d8ff4cc39ad6d17b6f1ed166893828f"
+    },
+    {
+      "file": "nectar-v2-creator-3.jpg",
+      "source": "ImageGen creator contact sheet crop",
+      "sha256": "b9e5af9e7dd52fcf68e75381f845bcbed673bafdfc34599de2489b32345e1828"
+    },
+    {
+      "file": "nectar-v2-creator-4.jpg",
+      "source": "ImageGen creator contact sheet crop",
+      "sha256": "dcdf4e904e68d5db3dc32aa60ce498bfd36b8f8e28d4858fe20c74c4e371170a"
+    },
+    {
+      "file": "nectar-v2-creator-5.jpg",
+      "source": "ImageGen creator contact sheet crop",
+      "sha256": "49964aacf19ec8cffc6e2a84494bb911d70d0ebf6f441deb64d8b64aff37ee5e"
+    },
+    {
+      "file": "nectar-v2-creator-6.jpg",
+      "source": "ImageGen creator contact sheet crop",
+      "sha256": "32b60f59e7018feb001fdaf21687a6e389aea066570f1ddd3949831832a97977"
+    },
+    {
+      "file": "nectar-v2-desk.jpg",
+      "source": "ImageGen desk plate",
+      "sha256": "4fcebffefffeda59cd29ed5365d09f747e1e8f8c0246c7781b14183c23ebeb7c"
+    },
+    {
+      "file": "super-v2-campaign-1.jpg",
+      "source": "ImageGen campaign contact sheet crop",
+      "sha256": "1e003fb1b94669ae470c4adc11cb7150607bd821e375b3a5be7f80ceb578832d"
+    },
+    {
+      "file": "super-v2-campaign-2.jpg",
+      "source": "ImageGen campaign contact sheet crop",
+      "sha256": "686f07314a56ecef66e8d2e8e5b1cfab75953b97969edf443f68a49df7bfbf4e"
+    },
+    {
+      "file": "super-v2-campaign-3.jpg",
+      "source": "ImageGen campaign contact sheet crop",
+      "sha256": "545de7b9e62aa4412e6e6c48eafdde96b856db04f7305cdb2b6d7839973a20b3"
+    },
+    {
+      "file": "super-v2-campaign-4.jpg",
+      "source": "ImageGen campaign contact sheet crop",
+      "sha256": "bdb922cf269fc8cf606f6d48abaf5809f8b1f80876aa33f74e8e9164ed13b254"
+    },
+    {
+      "file": "super-v2-campaign-5.jpg",
+      "source": "ImageGen campaign contact sheet crop",
+      "sha256": "d8145f6fff7083f412d6571e00d1397227b559947022f39640e8da624cad235e"
+    },
+    {
+      "file": "super-v2-campaign-6.jpg",
+      "source": "ImageGen campaign contact sheet crop",
+      "sha256": "b9c6f8f57eadbda3466d4153ba9f7dde1a004265ad7066b10ecb6cf48eec1527"
+    },
+    {
+      "file": "super-v2-campaign-cutout.png",
+      "source": "Chroma-keyed model from the original generated campaign sheet",
+      "sha256": "0a328d1a3760c0fb5e067dd8e9ef2b4589046c737f1cad1d2490680e761e037d"
+    },
+    {
+      "file": "blender-evidence-before.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "f14f6238081bc245fdf881bd5e5fa54c5c458c183258c0d523e2c1bb79738b04"
+    },
+    {
+      "file": "blender-evidence-drag.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "5db1733a33148b22a8ee722e9bd3354057e759f94218fc45325bf421b03d8fbc"
+    },
+    {
+      "file": "blender-evidence-edit.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "1572f78657abaa2c66dd7178e28a9afc91b5926d0a88d20f091ff7c1948ae751"
+    },
+    {
+      "file": "blender-evidence-frames.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "b7d381a3db9be2f452b22f89f2d5e6d21a3784c4cc977b07e164faddeb837ae9"
+    },
+    {
+      "file": "blender-evidence-hold.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "159ac5cc49abad83775b791fd3a5accff141c341882f4c4f984adf8ad16e65b5"
+    },
+    {
+      "file": "blender-evidence-reset.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "73f7b4042610ec3cb4e084e3071a8ceb5decb56a0af83314476d7dccb3748417"
+    },
+    {
+      "file": "blender-evidence-storyboard.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "672393337913e3fb4ef4e61e4da388b0e34e1459e30300f4fff53ba27cef1186"
+    },
+    {
+      "file": "blender-evidence-transcript.svg",
+      "source": "Illustrated evidence card derived from the published Blender use case at https://www.video2ctx.dev/#use-cases",
+      "sha256": "808d789c069df2ee7bfac15e836fedabd8f616440217ebb39306a0d2621095f0"
+    },
+    {
+      "file": "evidence-v7/nectar-laptop.jpg",
+      "source": "ImageGen laptop and desk plate, rendered interface composited into the inner display",
+      "sha256": "f39a638611492872475a495baaabcd7de291bd783e371b68859cb8f4c3de2973"
+    }
+  ]
+}

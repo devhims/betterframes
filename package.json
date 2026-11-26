@@ -1,0 +1,39 @@
+{
+  "name": "frame-index",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node scripts/serve-catalog.mjs",
+    "previews:publish": "npx --yes --package=wrangler@4.168.0 -c 'python3 scripts/publish-previews.py'",
+    "tracker:setup": "node scripts/setup-tracker.mjs",
+    "predev": "node scripts/sync-catalog.mjs && npm run registry",
+    "prebuild": "node scripts/sync-catalog.mjs && npm run registry",
+    "registry": "node scripts/prepare-fluid.mjs && node scripts/build-registry.mjs",
+    "previews:render-films": "python3 scripts/render-film-previews.py",
+    "previews:render-free": "node scripts/render-free-previews.cjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.0",
+    "@fontsource-variable/geist": "^5.3.0",
+    "@fontsource-variable/geist-mono": "^5.3.0",
+    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "csv-parse": "^7.0.3",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "lucide-react": "^1.77.0",
+    "motion": "^14.14.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "serve": "^14.2.8",
+    "serve-handler": "6.1.7",
+    "use-webmcp-tool": "0.3.1",
+    "vgpu": "0.6.0"
+  },
+  "devDependencies": {
+    "@vgpu/wgsl": "0.6.0",
+    "esbuild": "^0.28.2"
+  }
+}

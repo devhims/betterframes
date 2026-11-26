@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#B8B8B8" stop-opacity=".43"/>
+      <stop offset="1" stop-color="#555" stop-opacity=".23"/>
+    </linearGradient>
+    <linearGradient id="middle" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#E8E8E8" stop-opacity=".59"/>
+      <stop offset="1" stop-color="#999" stop-opacity=".32"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#FFF" stop-opacity=".91"/>
+      <stop offset="1" stop-color="#C4C4C4" stop-opacity=".47"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#FFF" stop-opacity=".85"/>
+      <stop offset=".55" stop-color="#FFF" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#FFF" stop-opacity=".14"/>
+    </linearGradient>
+  </defs>
+  <rect x="19" y="43" width="66" height="66" rx="16" fill="url(#back)" stroke="url(#edge)" stroke-opacity=".55"/>
+  <rect x="31" y="31" width="66" height="66" rx="16" fill="url(#middle)" stroke="url(#edge)" stroke-opacity=".75"/>
+  <rect x="43" y="19" width="66" height="66" rx="16" fill="url(#front)" stroke="url(#edge)"/>
+</svg>

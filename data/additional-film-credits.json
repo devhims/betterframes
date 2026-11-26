@@ -1,0 +1,29 @@
+{
+  "mHUVjd8-BF8": {
+    "evidence": "The published Base44 Superagents storyboard shows these shots in the same opening sequence as the Lordy Visuals study. sampleSeconds identifies an observed frame in the published cut.",
+    "shots": {
+      "ripple-headline": {"sampleSeconds": 3},
+      "orb-greeting": {"sampleSeconds": 5},
+      "liquid-orb": {"sampleSeconds": 4},
+      "naming-exchange": {"sampleSeconds": 6},
+      "connect-prompt": {"sampleSeconds": 7},
+      "study-integration-list": {"sampleSeconds": 9},
+      "photo-loading-collage": {"sampleSeconds": 10},
+      "assistant-status": {"sampleSeconds": 13},
+      "gradient-type-panel": {"sampleSeconds": 14},
+      "prompt-submit": {"sampleSeconds": 16},
+      "study-prompt-composer": {"sampleSeconds": 16}
+    }
+  },
+  "v2-remix": {
+    "evidence": "The archived study-remix shots in the component consolidation records have these measured intervals in the video2ctx launch remix.",
+    "shots": {
+      "study-launch-hook": {"startSeconds": 0, "endSeconds": 3.323},
+      "study-launch-agent": {"startSeconds": 3.023, "endSeconds": 9.13},
+      "study-launch-dashboard": {"startSeconds": 8.83, "endSeconds": 13.001},
+      "study-launch-skills": {"startSeconds": 12.701, "endSeconds": 16.872},
+      "study-launch-more": {"startSeconds": 24.314, "endSeconds": 27.517},
+      "study-launch-end": {"startSeconds": 27.217, "endSeconds": 30.4}
+    }
+  }
+}
