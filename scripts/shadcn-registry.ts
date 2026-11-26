@@ -93,6 +93,6 @@ export async function buildShadcnRegistry(components, archived) {
   }
   await writeFile(new URL('registry.json', output), JSON.stringify({
     $schema: 'https://ui.shadcn.com/schema/registry.json', name: '@betterframes', items,
-    homepage: process.env.SITE_URL || 'http://localhost:3100',
+    homepage: process.env.SITE_URL || 'https://betterframes.dev',
   }, null, 2) + '\n');
 }
