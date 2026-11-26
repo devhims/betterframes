@@ -1,0 +1,31 @@
+Better Frames Pro License
+
+Who and what this license covers
+
+Himanshu Gupta (“Better Frames”) grants this license to the person or organization to whom Better Frames grants Pro access (“you”). “Pro Source” means the Better Frames-authored editable materials supplied with a Pro component, including its code, shaders, presets, and component artwork. The terms governing Pro Source also apply to the portions you copy, port, or adapt.
+
+What you can build and deliver
+
+You have a non-exclusive license to copy, run, and modify Pro Source to make any number of personal, internal, commercial, or client projects. You may charge for those projects and for your work on them. You may continue using versions you lawfully obtained, including after your download access ends, while you comply with this license.
+
+You and your clients may publish, sell, display, and distribute finished work made with the components. This includes rendered videos and images, as well as websites and applications that incorporate a component into the finished experience. For a website or application, you may deploy or deliver the runtime code needed to operate it, including JavaScript or shaders sent to a browser. This permission covers operating and distributing that finished project. It does not grant recipients permission to extract and reuse the component in other projects.
+
+Where the source may go
+
+Keep Pro Source in private project files and repositories. You may give employees and contractors working on your behalf access to the source they need for your projects, provided they are bound to protect it and use it only for that work. You are responsible for their compliance. You may use private build and hosting services to develop and operate those projects.
+
+You may not sell, sublicense, give away, publish, or otherwise distribute Pro Source, in its original or modified form, except for the limited project access and runtime delivery allowed above. This includes distributing it through a public repository, package registry, component library, editable template, starter kit, or source download. Renaming, translating, minifying, or bundling a component does not permit selling or sharing it as a reusable component.
+
+Handing a project to a client
+
+You may deliver the finished work and your own editable project files. For example, you may hand over a video edit containing a rendered animation, or an app repository containing your integration code and an instruction to install the Pro dependency. Omit the Pro Source itself, including from repository history, source archives, and downloadable source maps. A client who needs to edit the component can obtain its source through their own Better Frames Pro access. You may identify the component and version used so the client can rebuild the project.
+
+Ownership and third-party materials
+
+Better Frames retains its rights in the Pro Source. As between you and Better Frames, you retain your rights in your original work and contributions, subject to Better Frames’ rights in any Pro Source they contain. You may agree with your client who owns your work.
+
+Third-party code, fonts, images, and other materials remain subject to their own licenses and rights. Preserve any notices those licenses require. This license does not limit rights granted separately under the MIT License or another open-source license. It grants no rights in third-party trademarks or reference-film footage.
+
+Warranty and liability
+
+To the extent permitted by applicable law, Better Frames provides the components as is, without warranties of merchantability, fitness for a particular purpose, or noninfringement. To that same extent, Better Frames is not liable for indirect or consequential damages arising from their use. Rights or remedies that applicable law makes mandatory remain available.

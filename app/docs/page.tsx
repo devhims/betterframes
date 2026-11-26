@@ -27,6 +27,7 @@ export default function Docs() {
     </section>
     <section className="notes-block">
       <h2 id="pro-access">Pro access</h2>
+      <a className="button outline" href="/PRO-LICENSE.txt">Read the Better Frames Pro License</a>
       <p>Pro previews are public. To install one, use the private registry address and token supplied with your access. Set <code>BETTERFRAMES_PRO_TOKEN</code> in your shell and replace <code>YOUR-REGISTRY-HOST</code> below with the supplied host.</p>
       <pre>{JSON.stringify({ registries: { '@betterframes-pro': {
         url: 'https://YOUR-REGISTRY-HOST/r/{name}.json',
