@@ -1,16 +1,19 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { randomUUID } from 'node:crypto';
+import { readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import { motionLibrary } from '../components/motion/scenes/index.mjs';
 import { fontCatalog } from '../lib/font-catalog.mjs';
 import { buildShadcnRegistry } from './shadcn-registry.mjs';
+import { catalogComponents, reviewedFilms } from './pro-catalog.mjs';
 import { prepareFreeStudies } from './prepare-free-studies.mjs';
 import previewMedia from '../data/preview-media.json' with {type:'json'};
 import tiers from '../data/component-tiers.json' with {type:'json'};
 import archivedIds from '../data/component-archive.json' with {type:'json'};
 
 const directory = new URL('../public/registry/', import.meta.url);
-const { components } = JSON.parse(await readFile(new URL('index.json', directory)));
+const index = JSON.parse(await readFile(new URL('index.json', directory)));
+const components = catalogComponents(index.components);
 const archived = new Set(archivedIds);
 const ids = new Set();
 for (const item of components) {
@@ -24,6 +27,9 @@ for (const item of components) {
   } else if (item.tier !== 'pro' || ['module','assets','defaults','files'].some(key => key in item)) {
     throw Error('Invalid Pro preview: ' + item.id);
   }
+}
+for (const [id, tier] of Object.entries(tiers)) {
+  if (tier === 'pro' && !archived.has(id) && !ids.has(id)) throw Error('Missing Pro preview: ' + id);
 }
 const free = components.filter(item => item.tier === 'free');
 await prepareFreeStudies(free);
@@ -49,6 +55,24 @@ await Promise.all(motionLibrary.map(async ({ component }) => {
   });
 }));
 await buildShadcnRegistry(free, archived);
+async function writeIndex(filename, data) {
+  const target = new URL(filename, directory);
+  const text = JSON.stringify(data, null, 2) + '\n';
+  try {
+    if (await readFile(target, 'utf8') === text) return;
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  const temp = new URL(filename + '.' + randomUUID() + '.tmp', directory);
+  try {
+    await writeFile(temp, text);
+    await rename(temp, target);
+  } finally {
+    await rm(temp, {force:true});
+  }
+}
+await writeIndex('index.json', {...index, components});
+await writeIndex('reviewed-films.json', reviewedFilms(components));
 
 // CDN-backed redirects preserve previously shared preview links on static hosts
 // that honor the _redirects format. The local servers use the same manifest.
