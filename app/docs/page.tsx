@@ -11,6 +11,8 @@ export default function Docs() {
     </section>
     <section className="notes-block">
       <h2 id="free-registry">Set up the Free registry</h2>
+      <p>Free component code authored by Better Frames is available under the MIT License. Third-party code, fonts, imagery, and brand assets retain their own licenses and rights.</p>
+      <a className="button outline" href="/LICENSE.txt">Read the MIT License</a>
       <p>In <code>components.json</code>, add <code>@betterframes</code> alongside your existing registries.</p>
       <pre>{JSON.stringify({ registries: { '@betterframes': 'https://betterframes.dev/r/{name}.json' } }, null, 2)}</pre>
     </section>
