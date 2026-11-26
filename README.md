@@ -35,13 +35,28 @@ Click a card to play the component. The film links below open the moment that in
 
 ## Try the hue picker
 
-Install the middle shot in a project initialized with shadcn. The command copies its editable Canvas module into your components directory.
+In a project initialized with shadcn, register Better Frames once, then install the middle shot from the gallery.
 
-```sh
-npx shadcn@latest add https://betterframes.dev/r/theme-hue-slider.json
+<details>
+<summary>One-time setup in <code>components.json</code></summary>
+
+Add `@betterframes` alongside any existing registries in your project's `components.json`.
+
+```json
+{
+  "registries": {
+    "@betterframes": "https://betterframes.dev/r/{name}.json"
+  }
+}
 ```
 
-Pass the shot's elapsed time in seconds to draw a frame on a 640 × 360 canvas. Change the headline and the color the cursor picks.
+</details>
+
+```sh
+npx shadcn add @betterframes/theme-hue-slider
+```
+
+This copies the editable Canvas module into your components directory. Pass the shot's elapsed time in seconds to draw a frame on a 640 × 360 canvas. Change the headline and the color the cursor picks.
 
 ```js
 import { draw } from "@/components/betterframes/theme-hue-slider.mjs";
@@ -53,26 +68,9 @@ export function renderFrame(ctx, seconds) {
 
 Free React components take a zero-based frame. Each component page shows its timing, dependencies, and usage example.
 
-<details>
-<summary>Install by name with the <code>@betterframes</code> registry</summary>
-
-Merge this entry into the registries in your project's `components.json`.
-
-```json
-{
-  "registries": {
-    "@betterframes": "https://betterframes.dev/r/{name}.json"
-  }
-}
-```
-
-Then run `npx shadcn@latest add @betterframes/theme-hue-slider`.
-
-</details>
-
 ## Find your next shot
 
-Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Free components include editable source and a public installer. Pro installs use an access token for the private registry. [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
+Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Free components include editable source and a public installer. Pro installs use the `@betterframes-pro` namespace and an access token. [Pro setup](https://betterframes.dev/docs/#pro-access) · [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
 
 Tools and coding agents can read component metadata, preview URLs, and film credits from the catalog. [Catalog JSON](https://betterframes.dev/registry/index.json) · [Free installer index](https://betterframes.dev/r/registry.json)
 

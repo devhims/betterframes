@@ -7,16 +7,30 @@ export default function Docs() {
   return <div className="wrap">
     <section className="intro">
       <h1>Install a motion component</h1>
-      <p>Open a Free component and copy its install command into a project initialized with shadcn.</p>
+      <p>Register Better Frames once in your shadcn project. Then copy the install command from any component page.</p>
+    </section>
+    <section className="notes-block">
+      <h2 id="free-registry">Set up the Free registry</h2>
+      <p>In <code>components.json</code>, add <code>@betterframes</code> alongside your existing registries.</p>
+      <pre>{JSON.stringify({ registries: { '@betterframes': 'https://betterframes.dev/r/{name}.json' } }, null, 2)}</pre>
     </section>
     <section className="notes-block">
       <h2>Try a deployment status card</h2>
-      <InstallCommand id="study-deployment-card" showSetup/>
+      <InstallCommand id="study-deployment-card"/>
+      <details>
+        <summary>Install by URL without configuring a namespace</summary>
+        <code>npx shadcn add https://betterframes.dev/r/study-deployment-card.json</code>
+      </details>
       <p>Open the <Link className="button outline" href="/components/study-deployment-card/">component preview</Link> for timing, usage and asset instructions.</p>
     </section>
     <section className="notes-block">
-      <h2>Pro access</h2>
-      <p>Pro previews are public. Installation uses the private registry and a token granted to your email by the library owner.</p>
+      <h2 id="pro-access">Pro access</h2>
+      <p>Pro previews are public. To install one, use the private registry address and token supplied with your access. Set <code>BETTERFRAMES_PRO_TOKEN</code> in your shell and replace <code>YOUR-REGISTRY-HOST</code> below with the supplied host.</p>
+      <pre>{JSON.stringify({ registries: { '@betterframes-pro': {
+        url: 'https://YOUR-REGISTRY-HOST/r/{name}.json',
+        headers: { Authorization: 'Bearer ${BETTERFRAMES_PRO_TOKEN}' },
+      } } }, null, 2)}</pre>
+      <InstallCommand id="looping-ribbon-backdrop" tier="pro"/>
       <Link className="button outline" href="/components/?tier=pro">Browse Pro previews</Link>
     </section>
   </div>;

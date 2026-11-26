@@ -2,6 +2,7 @@
 import type {ComponentEntry} from '../../../lib/catalog-types';
 import {useEffect, useState} from 'react';
 import {sourceLink} from '../../../lib/source-link';
+import InstallCommand from '../../../components/install-command';
 import RecordedPreview from './recorded-preview';
 import styles from '../base44/player.module.css';
 
@@ -44,6 +45,7 @@ export default function ProPreview({item}: {item:ComponentEntry}) {
         </div>)}
         {!item.sources.length && item.origin && <><dt>Origin</dt><dd>{item.origin}</dd></>}
       </dl>
+      <InstallCommand id={item.id} tier="pro" className={styles.install} showSetup/>
     </section>
   </div>;
 }

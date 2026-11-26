@@ -1,21 +1,28 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type MouseEvent } from 'react';
 import { Check, Copy } from 'lucide-react';
+import Link from 'next/link';
 
-export default function InstallCommand({ id, className = "", compact = false, showSetup = false }) {
-  const [origin, setOrigin] = useState('');
+type InstallCommandProps = {
+  id: string;
+  tier?: 'free' | 'pro';
+  className?: string;
+  compact?: boolean;
+  showSetup?: boolean;
+};
+
+export default function InstallCommand({ id, tier = 'free', className = '', compact = false, showSetup = false }: InstallCommandProps) {
   const [status, setStatus] = useState('');
-  useEffect(() => { setOrigin(window.location.origin); }, []);
+  const namespace = tier === 'pro' ? '@betterframes-pro' : '@betterframes';
+  const command = `npx shadcn add ${namespace}/${id}`;
   useEffect(() => {
     if (!status) return;
     const timer = setTimeout(() => setStatus(''), 2500);
     return () => clearTimeout(timer);
   }, [status]);
 
-  const shortCommand = 'npx shadcn add @betterframes/' + id;
-  const command = 'npx shadcn add ' + origin + '/r/' + id + '.json';
-  async function copy(event) {
+  async function copy(event: MouseEvent<HTMLButtonElement>) {
     event.stopPropagation();
     try {
       await navigator.clipboard.writeText(command);
@@ -25,7 +32,7 @@ export default function InstallCommand({ id, className = "", compact = false, sh
     }
   }
 
-  const button = <button type="button" disabled={!origin} onClick={copy}
+  const button = <button type="button" onClick={copy}
     aria-label={status || 'Copy install command'} title={status || command}>
     {status === 'Copied' ? <Check size={15}/> : <Copy size={15}/>}
   </button>;
@@ -33,14 +40,11 @@ export default function InstallCommand({ id, className = "", compact = false, sh
 
   return <>
     <div className={className}>
-      <code>{origin ? command : shortCommand}</code>{button}
+      <code>{command}</code>{button}
       {status && <small role="status">{status}</small>}
     </div>
-    {showSetup && origin && <details>
-      <summary>Use the @betterframes shortcut</summary>
-      <p>Merge this registry into your project’s components.json once.</p>
-      <pre>{JSON.stringify({ registries: { '@betterframes': origin + '/r/{name}.json' } }, null, 2)}</pre>
-      <code>{shortCommand}</code>
-    </details>}
+    {showSetup && <Link href={tier === 'pro' ? '/docs/#pro-access' : '/docs/#free-registry'}>
+      {tier === 'pro' ? 'Configure Pro registry access' : 'First install? Set up the Free registry'}
+    </Link>}
   </>;
 }
