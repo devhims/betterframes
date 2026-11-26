@@ -1,6 +1,6 @@
 // Writing Tone Selector · Draw onto a 640 × 360 logical canvas. Pass local time in seconds.
 
-// components/motion/scenes/graphics.mjs
+// components/motion/scenes/graphics.ts
 function box(ctx, x, y, width, height, radius, color) {
   ctx.beginPath();
   ctx.roundRect(x, y, width, height, radius);
@@ -8,7 +8,7 @@ function box(ctx, x, y, width, height, radius, color) {
   ctx.fill();
 }
 
-// components/motion/scenes/shot-graphics.mjs
+// components/motion/scenes/shot-graphics.ts
 function ease(t, a, b) {
   const p = Math.max(0, Math.min(1, (t - a) / (b - a)));
   return p * p * (3 - 2 * p);
@@ -21,7 +21,7 @@ function keys(t, stops) {
       return x + (y - x) * ease(t, a, b);
     }
   }
-  return stops.at(-1)[1];
+  return stops[stops.length - 1][1];
 }
 function wash(c, a, b) {
   const g = c.createLinearGradient(0, 0, 0, 360);
@@ -63,7 +63,7 @@ function fit(c, str, x, y, size, width, color, align = "left", weight = 400, fam
   text(c, str, x, y, size * factor, color, align, weight, family);
 }
 
-// components/motion/scenes/tone-picker.mjs
+// components/motion/scenes/tone-picker.ts
 var component = {
   "id": "tone-picker",
   "name": "Writing Tone Selector",

@@ -23,11 +23,11 @@ out/
 .wrangler/
 .vercel/
 /components/motion/studies/*
-!/components/motion/studies/connector-logos.mjs
-!/components/motion/studies/people-portraits.mjs
-!/components/motion/studies/theme-leaf.mjs
-!/components/motion/studies/tile-art.mjs
-!/components/motion/studies/voice-portraits.mjs
+!/components/motion/studies/connector-logos.ts
+!/components/motion/studies/people-portraits.ts
+!/components/motion/studies/theme-leaf.ts
+!/components/motion/studies/tile-art.ts
+!/components/motion/studies/voice-portraits.ts
 /scripts/source-content/
 
 # Materialized Free study releases with shared renderers
@@ -185,3 +185,5 @@ out/
 /public/registry/studies/study-zoom-focus.mjs
 
 /public/registry/**/*.mjs.*.tmp
+
+/next-env.d.ts

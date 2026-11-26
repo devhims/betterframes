@@ -1,0 +1,10 @@
+# Compiled release modules and shader data have their own authoring sources.
+public/registry/*.mjs linguist-generated=true
+public/registry/studies/recorded-player.mjs linguist-generated=true
+public/registry/studies/study-*.mjs linguist-generated=true
+public/registry/studies/vendor/** linguist-vendored=true
+components/mockups/liquid/shaders/*.mjs linguist-generated=true
+components/motion/fluid/orb.mjs linguist-generated=true
+components/motion/fluid/ripple.mjs linguist-generated=true
+components/motion/fluid/status.mjs linguist-generated=true
+public/r/*.json linguist-generated=true

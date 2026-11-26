@@ -7164,7 +7164,7 @@ function init(options) {
   return createCoreGpu("browser", options);
 }
 
-// components/motion/fluid/field.mjs
+// components/motion/fluid/field.ts
 var device;
 function getDevice() {
   if (!device) {
@@ -7178,10 +7178,12 @@ function getDevice() {
   return device;
 }
 var colors = /* @__PURE__ */ new Map();
-var swatch;
+var swatch = null;
 function rgb(color) {
-  if (colors.has(color)) return colors.get(color);
+  const cached = colors.get(color);
+  if (cached) return cached;
   swatch ??= new OffscreenCanvas(1, 1).getContext("2d", { willReadFrequently: true });
+  if (!swatch) throw new Error("Canvas 2D is unavailable");
   swatch.clearRect(0, 0, 1, 1);
   swatch.fillStyle = color;
   swatch.fillRect(0, 0, 1, 1);
@@ -7191,7 +7193,8 @@ function rgb(color) {
   return channels;
 }
 function fluidField(source, width, height) {
-  let ready, pending;
+  let ready;
+  let pending;
   function prepare2() {
     if (!globalThis.navigator?.gpu) return Promise.resolve(false);
     if (!pending) pending = (async () => {
@@ -7233,7 +7236,7 @@ function fluidField(source, width, height) {
 // components/motion/fluid/ripple.mjs
 var { prepare, paint } = /* @__PURE__ */ fluidField({ "version": 2, "wgsl": "struct Params { first:vec4f, second:vec4f }\n@group(0) @binding(0) var<uniform> params: Params;\nfn square(x:f32) -> f32 { return x*x; }\nfn ring(p:vec2f,radius:f32,t:f32,strength:f32,base:vec3f) -> vec3f {\n  let a = atan2(p.y,p.x);\n  let bend = 0.039*cos(3.0*a-0.5+t*0.009)+0.021*sin(4.0*a+0.4);\n  let d = length(p)-radius*(1.0+bend);\n  let face = 0.5+0.5*cos(a-0.72);\n  let spread = 1.0 + 0.006*radius;\n  let outer = mix(params.first.rgb,params.second.rgb,face);\n  let inner = mix(params.second.rgb,params.first.rgb,face);\n  var c = mix(base,outer,exp(-square((d-3.3*spread)/(4.6*spread)))*strength);\n  c = mix(c,vec3f(1.0,0.98,0.94),exp(-square(d/(2.5*spread)))*strength*0.72);\n  return mix(c,inner,exp(-square((d+3.6*spread)/(4.1*spread)))*strength);\n}\n@fragment fn fs_main(@location(0) uv:vec2f) -> @location(0) vec4f {\n  let p = (uv-0.5)*vec2f(640.0,360.0);\n  let t = params.first.w;\n  var bg = mix(vec3f(0.96,0.89,0.84),vec3f(0.91,0.86,0.90),smoothstep(0.08,0.80,uv.x));\n  bg = mix(bg,vec3f(0.98,0.89,0.60),exp(-dot((uv-vec2f(0.18,0.83))*vec2f(3.8,2.9),(uv-vec2f(0.18,0.83))*vec2f(3.8,2.9)))*0.90);\n  let r = 42.0+1.04*t+0.0086*t*t;\n  var c = ring(p,r,t,0.77-0.67*smoothstep(20.0,90.0,t),bg);\n  let age = max(0.0,t-48.0);\n  c = ring(p,3.0+age*(0.96+0.019*age),t,0.81*smoothstep(0.0,9.0,age),c);\n  return vec4f(c,1.0);\n}\n", "reflection": { "bindings": [{ "group": 0, "binding": 0, "name": "params", "mangledName": "params", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "kind": "buffer", "addressSpace": "uniform", "struct": { "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params", "members": [{ "name": "first", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }, { "name": "second", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }] }, "layout": { "name": "params", "mangledName": "params", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "align": 16, "size": 32, "members": [{ "name": "first", "offset": 0, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "first", "mangledName": "first", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }, { "name": "second", "offset": 16, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "second", "mangledName": "second", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }] }, "bindingLayout": { "kind": "buffer", "buffer": { "type": "uniform", "hasDynamicOffset": false, "minBindingSize": 32 } } }], "entryPoints": [{ "name": "fs_main", "mangledName": "fs_main", "stage": "fragment", "bindings": [{ "group": 0, "binding": 0 }], "samplingPairs": [] }], "overrides": [], "featuresRequired": [], "aliases": [], "structs": [{ "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params", "members": [{ "name": "first", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }, { "name": "second", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }] }], "hostShareableLayouts": [{ "name": "params", "mangledName": "params", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "align": 16, "size": 32, "members": [{ "name": "first", "offset": 0, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "first", "mangledName": "first", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }, { "name": "second", "offset": 16, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "second", "mangledName": "second", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }] }] }, "sourceChecksum": "fnv1a64-utf16le-v1:afdecac05edc27a7", "producer": "@vgpu/wgsl/prepare-v2" }, 800, 450);
 
-// components/motion/base44/source.mjs
+// components/motion/base44/source.ts
 var sourceFilm = {
   id: "base44-superagent-study",
   film: "Base44 Superagent",
@@ -7242,7 +7245,7 @@ var sourceFilm = {
   video: "/reference-films/base44-superagent.mp4"
 };
 
-// components/motion/scenes/timing.mjs
+// components/motion/scenes/timing.ts
 function frameAt(seconds, frames, fps) {
   return Math.max(0, Math.min(frames - 1, Math.floor(seconds * fps + 1e-8)));
 }
@@ -7254,10 +7257,10 @@ function valueAt(frame2, keys2) {
       return a + (b - a) * Math.max(0, (frame2 - start) / (end - start));
     }
   }
-  return keys2.at(-1)[1];
+  return keys2[keys2.length - 1][1];
 }
 
-// components/motion/scenes/graphics.mjs
+// components/motion/scenes/graphics.ts
 function label(ctx, text, x, y, size, color, align2 = "center", weight = 400, maxWidth, family = '"Helvetica Neue", Arial, sans-serif') {
   ctx.font = weight + " " + size + "px " + family;
   ctx.textAlign = align2;
@@ -7278,7 +7281,7 @@ function glow(ctx, x, y, rx, ry, color) {
   ctx.restore();
 }
 
-// components/motion/scenes/ripple-headline.mjs
+// components/motion/scenes/ripple-headline.ts
 var component = {
   effectsRenderer: "vgpu / WebGPU",
   id: "ripple-headline",

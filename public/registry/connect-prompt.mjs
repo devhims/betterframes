@@ -1,6 +1,6 @@
 // Integration Command Input · Draw onto a 640 × 360 logical canvas. Pass local time in seconds.
 
-// components/motion/base44/source.mjs
+// components/motion/base44/source.ts
 var sourceFilm = {
   id: "base44-superagent-study",
   film: "Base44 Superagent",
@@ -9,7 +9,7 @@ var sourceFilm = {
   video: "/reference-films/base44-superagent.mp4"
 };
 
-// components/motion/base44/parts.mjs
+// components/motion/base44/parts.ts
 var clamp = (value) => Math.max(0, Math.min(1, value));
 var face = '"Helvetica Neue", Arial, sans-serif';
 function countAt(text, progress) {
@@ -103,7 +103,7 @@ function drawPrompt(ctx, {
   ctx.restore();
 }
 
-// components/motion/scenes/timing.mjs
+// components/motion/scenes/timing.ts
 function frameAt(seconds, frames, fps) {
   return Math.max(0, Math.min(frames - 1, Math.floor(seconds * fps + 1e-8)));
 }
@@ -115,7 +115,7 @@ function valueAt(frame, keys) {
       return a + (b - a) * Math.max(0, (frame - start) / (end - start));
     }
   }
-  return keys.at(-1)[1];
+  return keys[keys.length - 1][1];
 }
 function typedAt(frame, cues2, sourceLength) {
   let count = 0;
@@ -126,7 +126,7 @@ function typedAt(frame, cues2, sourceLength) {
   return count / sourceLength;
 }
 
-// components/motion/scenes/connect-prompt.mjs
+// components/motion/scenes/connect-prompt.ts
 var component = {
   id: "connect-prompt",
   name: "Integration Command Input",

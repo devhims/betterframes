@@ -7164,7 +7164,7 @@ function init(options) {
   return createCoreGpu("browser", options);
 }
 
-// components/motion/fluid/field.mjs
+// components/motion/fluid/field.ts
 var device;
 function getDevice() {
   if (!device) {
@@ -7178,10 +7178,12 @@ function getDevice() {
   return device;
 }
 var colors = /* @__PURE__ */ new Map();
-var swatch;
+var swatch = null;
 function rgb(color) {
-  if (colors.has(color)) return colors.get(color);
+  const cached = colors.get(color);
+  if (cached) return cached;
   swatch ??= new OffscreenCanvas(1, 1).getContext("2d", { willReadFrequently: true });
+  if (!swatch) throw new Error("Canvas 2D is unavailable");
   swatch.clearRect(0, 0, 1, 1);
   swatch.fillStyle = color;
   swatch.fillRect(0, 0, 1, 1);
@@ -7191,7 +7193,8 @@ function rgb(color) {
   return channels;
 }
 function fluidField(source, width, height) {
-  let ready, pending;
+  let ready;
+  let pending;
   function prepare4() {
     if (!globalThis.navigator?.gpu) return Promise.resolve(false);
     if (!pending) pending = (async () => {
@@ -7236,7 +7239,7 @@ var { prepare, paint } = /* @__PURE__ */ fluidField({ "version": 2, "wgsl": "str
 // components/motion/fluid/orb.mjs
 var { prepare: prepare2, paint: paint2 } = /* @__PURE__ */ fluidField({ "version": 2, "wgsl": "struct Params { first:vec4f, second:vec4f }\n@group(0) @binding(0) var<uniform> params: Params;\nfn square(x:f32) -> f32 { return x*x; }\n@fragment fn fs_main(@location(0) uv: vec2f) -> @location(0) vec4f {\n  let p = (uv - 0.5) * 2.09;\n  let t = params.first.w;\n  let a = atan2(p.y, p.x);\n  let pinch = smoothstep(1.35,2.10,t)*0.12*exp(-square((p.x-0.23)/0.55))*smoothstep(0.18,0.85,p.y);\n  let r = length(p) + pinch + 0.028*sin(3.0*a - t*2.2) + 0.013*cos(2.0*a+t);\n  let alpha = 1.0 - smoothstep(0.98,1.0,r);\n  let turn = smoothstep(0.90,2.48,t);\n  let q = p + vec2f(0.05*sin(4.0*p.y+t),0.09*sin(3.2*p.x-1.7*t));\n  let amber = mix(vec2f(0.10,0.46), vec2f(0.42,-0.30), turn);\n  let lemon = mix(vec2f(0.12,-0.60), vec2f(-0.52,0.16),turn);\n  var col = vec3f(0.95,0.92,0.88);\n  col = mix(col,vec3f(0.67,0.77,0.92), exp(-4.8*dot(p-vec2f(-0.3,-0.80),p-vec2f(-0.3,-0.80))) * (1.0-smoothstep(0.32,0.82,t)));\n  col = mix(col,params.second.rgb, exp(-1.75*dot(q-lemon,q-lemon))*smoothstep(0.38,1.14,t));\n  let d = length((q-amber)*vec2f(0.93,1.10));\n  col = mix(col,params.first.rgb, (1.0-smoothstep(0.15,1.15,d))*(1.0-0.50*exp(-square((t-1.64)/0.57))));\n  col = mix(col,params.second.rgb,0.60*exp(-square((p.y-0.90)/0.14)-square(p.x/0.67))*(1.0-smoothstep(0.2,0.8,t)));\n  col = mix(col,vec3f(1.0,0.98,0.94),smoothstep(0.82,1.0,r)*0.95);\n  return vec4f(col*alpha,alpha);\n}\n", "reflection": { "bindings": [{ "group": 0, "binding": 0, "name": "params", "mangledName": "params", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "kind": "buffer", "addressSpace": "uniform", "struct": { "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params", "members": [{ "name": "first", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }, { "name": "second", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }] }, "layout": { "name": "params", "mangledName": "params", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "align": 16, "size": 32, "members": [{ "name": "first", "offset": 0, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "first", "mangledName": "first", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }, { "name": "second", "offset": 16, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "second", "mangledName": "second", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }] }, "bindingLayout": { "kind": "buffer", "buffer": { "type": "uniform", "hasDynamicOffset": false, "minBindingSize": 32 } } }], "entryPoints": [{ "name": "fs_main", "mangledName": "fs_main", "stage": "fragment", "bindings": [{ "group": 0, "binding": 0 }], "samplingPairs": [] }], "overrides": [], "featuresRequired": [], "aliases": [], "structs": [{ "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params", "members": [{ "name": "first", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }, { "name": "second", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }] }], "hostShareableLayouts": [{ "name": "params", "mangledName": "params", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "align": 16, "size": 32, "members": [{ "name": "first", "offset": 0, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "first", "mangledName": "first", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }, { "name": "second", "offset": 16, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "second", "mangledName": "second", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }] }] }, "sourceChecksum": "fnv1a64-utf16le-v1:e154bb838020caa1", "producer": "@vgpu/wgsl/prepare-v2" }, 160, 160);
 
-// components/motion/base44/source.mjs
+// components/motion/base44/source.ts
 var sourceFilm = {
   id: "base44-superagent-study",
   film: "Base44 Superagent",
@@ -7245,7 +7248,7 @@ var sourceFilm = {
   video: "/reference-films/base44-superagent.mp4"
 };
 
-// components/motion/scenes/timing.mjs
+// components/motion/scenes/timing.ts
 function frameAt(seconds, frames, fps) {
   return Math.max(0, Math.min(frames - 1, Math.floor(seconds * fps + 1e-8)));
 }
@@ -7257,10 +7260,10 @@ function valueAt(frame2, keys2) {
       return a + (b - a) * Math.max(0, (frame2 - start) / (end - start));
     }
   }
-  return keys2.at(-1)[1];
+  return keys2[keys2.length - 1][1];
 }
 
-// components/motion/base44/orb.mjs
+// components/motion/base44/orb.ts
 function bloom(ctx, x, y, radius, stops) {
   const fill = ctx.createRadialGradient(x, y, 0, x, y, radius);
   stops.forEach(([offset, color]) => fill.addColorStop(offset, color));
@@ -7304,7 +7307,7 @@ function drawOrb(ctx, { x, y, radius, seconds = 0, warm = "#ff8900", light = "#f
   ctx.restore();
 }
 
-// components/motion/scenes/graphics.mjs
+// components/motion/scenes/graphics.ts
 function box(ctx, x, y, width, height, radius, color) {
   ctx.beginPath();
   ctx.roundRect(x, y, width, height, radius);
@@ -7331,7 +7334,7 @@ function glow(ctx, x, y, rx, ry, color) {
   ctx.restore();
 }
 
-// components/motion/scenes/assistant-status.mjs
+// components/motion/scenes/assistant-status.ts
 var prepare3 = async () => (await Promise.all([prepare(), prepare2()])).every(Boolean);
 var component = {
   effectsRenderer: "vgpu / WebGPU",

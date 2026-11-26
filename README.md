@@ -8,7 +8,9 @@ The public pages share the Better Frames navigation and typography. Active motio
 
 ## Run locally
 
-From this folder, run `npm ci` and `npm run dev`. Open the local address printed by Next.js.
+Use Node.js 22.13 or newer. Run `npm ci` and `npm run dev`, then open the local address printed by Next.js.
+
+The website, Canvas scenes and Node tooling use TypeScript. Run `npm run typecheck` for the app, registry and scripts, `npm test` for the catalog and release checks, and `npm run build` for the production export. The registry compiles editable scene sources to standalone `.mjs` downloads that work in browsers and JavaScript or TypeScript projects.
 
 ## Shared film tracker
 
