@@ -1,42 +1,62 @@
-# Better Frames
+<h1 align="center">
+  <a href="https://betterframes.dev/components/">
+    <picture>
+      <source media="(max-width: 540px) and (prefers-reduced-motion: reduce)" srcset="https://media.betterframes.dev/readme/cover-mobile-still.c9972d30550648c0d2b8.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://media.betterframes.dev/readme/cover-still.1a61142da99faae56b41.webp">
+      <source media="(max-width: 540px)" srcset="https://media.betterframes.dev/readme/cover-mobile.ef372a38b7e77904d32d.webp">
+      <img src="https://media.betterframes.dev/readme/cover.29c8bb2e2eeb67819dd4.webp" width="100%" alt="Better Frames — editable motion graphics. A showreel of a poster fan, a ribbon backdrop, perspective type, orbiting app icons, and a laptop reveal.">
+    </picture>
+  </a>
+</h1>
 
-Editable motion graphics for product launches and software demos. Find a shot in a launch film, watch the reusable component alongside its source timestamp, and bring it into your own edit.
+<p align="center">Find a shot in a launch film. See how it moves. Make it yours in code.</p>
 
-[Browse components](https://betterframes.dev/components/) · [Explore launch films](https://betterframes.dev/) · [Installation guide](https://betterframes.dev/docs/)
+<p align="center">
+  <a href="https://betterframes.dev/components/"><strong>Browse components ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://betterframes.dev/">Explore films</a> &nbsp; · &nbsp;
+  <a href="https://betterframes.dev/docs/">Installation guide</a>
+</p>
 
-## One film, three components
+## Inside the library
 
-Replit’s *Introducing Connectors* opens with a ring of app icons, carries an orange ribbon behind the interface, then reveals a feedback dashboard. Each is a separate component. Click a preview to see it move, or jump to the moment it appears in the film.
+Click a card to play the component. The film links below open the moment that inspired it.
 
-| Orbiting Integration Icons · Free | Looping Ribbon Backdrop · Pro | Feedback Dashboard Reveal · Pro |
-| --- | --- | --- |
-| [![App icons arranged around the Connectors title](https://media.betterframes.dev/component-previews/connector-orbit.fd161b5022c3fa7f368c.png)](https://betterframes.dev/components/connector-orbit/) | [![Looping orange ribbon](https://media.betterframes.dev/component-previews/looping-ribbon-backdrop.3b068117bcca6d4803e6.png)](https://betterframes.dev/components/looping-ribbon-backdrop/) | [![Feedback dashboard with charts and a table](https://media.betterframes.dev/component-previews/feedback-dashboard-reveal.b9c0d8aee29f72a16fe2.png)](https://betterframes.dev/components/feedback-dashboard-reveal/) |
-| [Film at 0:00](https://betterframes.dev/film/FcSzZsEXDFk/#t=0) | [Film at 0:07.56](https://betterframes.dev/film/FcSzZsEXDFk/#t=7.56) | [Film at 0:22.16](https://betterframes.dev/film/FcSzZsEXDFk/#t=22.16) |
+<p align="center">
+  <a href="https://betterframes.dev/components/type-reflow-handles/"><img src="https://media.betterframes.dev/readme/type-reflow-handles.8a7be5b4ff537655ccc8.webp" width="245" alt="Play Responsive Headline Resize, a Wix typography shot where dragging a handle reflows the headline"></a>
+  <a href="https://betterframes.dev/components/theme-hue-slider/"><img src="https://media.betterframes.dev/readme/theme-hue-slider.e2dde1e0405e6f648e38.webp" width="245" alt="Play Live Hue Picker, a Base44 interface shot where a cursor changes the headline color"></a>
+  <a href="https://betterframes.dev/components/glow-mode-switch/"><img src="https://media.betterframes.dev/readme/glow-mode-switch.a7c661c905c2deb588da.webp" width="245" alt="Play Code Mode Glow Switch, a Lovable interface transition with a luminous toggle"></a>
+</p>
 
-## Install your first component
+<p align="center">
+  <a href="https://betterframes.dev/film/IZpDoqPaItM/#t=29.56">Wix · 0:29.56</a> &nbsp; · &nbsp;
+  <a href="https://betterframes.dev/film/oIcP3BOvyeY/#t=37.36">Base44 · 0:37.36</a> &nbsp; · &nbsp;
+  <a href="https://betterframes.dev/film/xDwR1_vrIg8/#t=64.93333333333334">Lovable · 1:04.93</a>
+</p>
 
-In a project initialized with shadcn, install **Orbiting Integration Icons** with one command. It copies a standalone Canvas module into your configured components directory.
+## Try the hue picker
+
+Install the middle shot in a project initialized with shadcn. The command copies its editable Canvas module into your components directory.
 
 ```sh
-npx shadcn@latest add https://betterframes.dev/r/connector-orbit.json
+npx shadcn@latest add https://betterframes.dev/r/theme-hue-slider.json
 ```
 
-On a 640 × 360 canvas, pass the shot’s elapsed time in seconds and choose your own title and accent color. This example uses the default shadcn components alias.
+Pass the shot's elapsed time in seconds to draw a frame on a 640 × 360 canvas. Change the headline and the color the cursor picks.
 
 ```js
-import { draw } from "@/components/betterframes/connector-orbit.mjs";
+import { draw } from "@/components/betterframes/theme-hue-slider.mjs";
 
 export function renderFrame(ctx, seconds) {
-  draw(ctx, seconds, { text: "Integrations", accent: "#64c8ff" });
+  draw(ctx, seconds, { heading: "Play.", endColor: "#2734be" });
 }
 ```
 
-For Free React components, pass a zero-based frame to the exported component. Each component page includes its usage example, dependencies, and any required artwork or fonts.
+Free React components take a zero-based frame. Each component page shows its timing, dependencies, and usage example.
 
 <details>
-<summary>Use the <code>@betterframes</code> registry shorthand</summary>
+<summary>Install by name with the <code>@betterframes</code> registry</summary>
 
-Merge this entry into the `registries` section of your project's `components.json`:
+Merge this entry into the registries in your project's `components.json`.
 
 ```json
 {
@@ -46,29 +66,27 @@ Merge this entry into the `registries` section of your project's `components.jso
 }
 ```
 
-Then run `npx shadcn@latest add @betterframes/connector-orbit`.
+Then run `npx shadcn@latest add @betterframes/theme-hue-slider`.
 
 </details>
 
-## Find a shot for your edit
+## Find your next shot
 
-Search by what you want to show, such as “a quiet editorial opener with staggered type.” Filter by motion, appearance, source film, or tier, and use **Copy search link** to share the same results. If you already have a film in mind, open its page to see the components credited to it.
+Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Free components include editable source and a public installer. Pro installs use an access token for the private registry. [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
 
-Both Free and Pro components have public motion previews. Free entries include editable source and a public installer. Pro installs use the private `@betterframes-pro` registry with a token granted to your email. [Free components](https://betterframes.dev/components/?tier=free) · [Pro previews](https://betterframes.dev/components/?tier=pro)
+Tools and coding agents can read component metadata, preview URLs, and film credits from the catalog. [Catalog JSON](https://betterframes.dev/registry/index.json) · [Free installer index](https://betterframes.dev/r/registry.json)
 
-For scripts and coding agents, the catalog exposes each component’s preview page, recorded clip, and source-film credits. Free entries also include a downloadable module. [Component catalog JSON](https://betterframes.dev/registry/index.json) · [Free installer index](https://betterframes.dev/r/registry.json)
+## Run locally
 
-## Run the catalog locally
-
-Use Node.js 22.13 or newer. From the repository root, run:
+Use Node.js 22.13 or newer. From the repository root, run the following and open the URL printed by Next.js.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open the local URL printed by Next.js. Run `npm run typecheck`, `npm test`, and `npm run build` to check types, test the catalog, and generate the production site. For film data, preview rendering, private reviews, and deployment, see the [catalog maintenance guide](docs/maintaining-the-catalog.md).
+For checks, film data, preview rendering, and deployment, see the [catalog maintenance guide](docs/maintaining-the-catalog.md).
 
 ## License
 
-The [MIT license](LICENSE) covers the Better Frames website code and Free component code authored by Better Frames. Pro components are licensed separately. Third-party code, fonts, film imagery, and brand assets remain subject to their respective rights and licenses.
+The [MIT license](LICENSE) covers the website and Free component code authored by Better Frames. Pro components are licensed separately. Third-party code, fonts, film imagery, and brand assets retain their respective licenses and rights.
