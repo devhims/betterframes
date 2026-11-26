@@ -192,7 +192,6 @@ export default function ComponentSearch({ components, originals=false }: {compon
           film:item.source?.title ?? null, company:item.source?.company ?? item.company ?? null,
           sources:item.sources.map(s=>({film:s.title, company:s.company})), motion:item.motion,
           ...(item.origin && {origin:item.origin}), frames:item.frames, fps:item.fps,
-          ...(item.motionReview && {review:{status:item.motionReview.status, scope:item.motionReview.scope, url:url(item.motionReview.href)}}),
           format:item.format || 'canvas', ...(item.module && {module:url(item.module)}),
           ...(item.clip && {clip:url(item.clip)}), preview:url(item.preview),
           ...(item.presets && {presets:item.presets.map(p=>({id:p.id, name:p.name, tier:p.tier}))}),
@@ -297,7 +296,7 @@ export default function ComponentSearch({ components, originals=false }: {compon
         <button className="mk-link" onClick={()=>applySearch(readComponentSearch())}>Clear all filters</button></div>}
     </section>
     <nav className={catalog.resources} aria-label="Catalog resources">
-    <Link className={styles.link} href="/components/reviewed/">Film tracker</Link> · {!originals&&<><a className={styles.link} href="/reviews/">Imported component comparisons</a> · <a className={styles.link} href="/reviews/retained-components/">New-video tests</a> · <a className={styles.link} href="/reviews/preset-families/">Preset tests</a> · </>}<a className={styles.link} href="/registry/index.json">JSON index for agents ↗</a>
+    <Link className={styles.link} href="/components/reviewed/">Film tracker</Link> · <a className={styles.link} href="/registry/index.json">JSON index for agents ↗</a>
     </nav>
   </div>;
 }

@@ -39,3 +39,14 @@ test('the Git snapshot excludes paid source, generated installers and externally
       }
     }
   });
+
+test('film review routes, comparison assets and report links stay out of the public catalog', () => {
+  for (const path of ['app/reviews', 'public/reviews', 'public/component-review']) {
+    assert.ok(!existsSync(new URL(path, root)), path);
+  }
+  for (const item of [...catalog, ...json('data/pro-previews.json')]) {
+    for (const key of ['motionReview', 'presetReview', 'reuseReview']) {
+      assert.ok(!Object.hasOwn(item,key), item.id + ' exposes ' + key);
+    }
+  }
+});

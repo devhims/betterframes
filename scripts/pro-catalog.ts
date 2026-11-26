@@ -20,13 +20,15 @@ function credit(source) {
     company:film?.company ?? source.company ?? brands[source.id] ?? source.creator ?? null};
 }
 
-function reviewLink(path) {
-  return path.replace('/component-review/', '/reviews/').replace(/\.html(?=#|$)/, '/');
+// Discard report links from older snapshots and exports before publishing the catalog.
+function publicEntry<T extends {id:string}>(entry: T & {motionReview?:unknown; presetReview?:unknown; reuseReview?:unknown}) {
+  const {motionReview, presetReview, reuseReview, ...item} = entry;
+  return item;
 }
 
 export function catalogComponents(existing, exported: ComponentEntry[] = previews) {
-  const components = existing.filter(item => item.tier === 'free');
-  for (const {catalogPosition, ...item} of exported) {
+  const components = existing.filter(item => item.tier === 'free').map(publicEntry);
+  for (const {catalogPosition, ...item} of exported.map(publicEntry)) {
     if (item.tier !== 'pro') throw Error('Invalid tier in Pro export: ' + item.id);
     item.type = canonicalComponentType(item.type);
     item.poster = publishedPreview(item.poster);
@@ -48,9 +50,6 @@ export function catalogComponents(existing, exported: ComponentEntry[] = preview
     if (item.presets) item.presets = item.presets.map(({id,name,tier,clip,frames,source}) => ({
       id,name,tier,clip:publishedPreview(clip),...(frames && {frames}),...(source && {source}),
     }));
-    if (item.motionReview) item.motionReview = {...item.motionReview, href:reviewLink(item.motionReview.href)};
-    if (item.presetReview) item.presetReview = reviewLink(item.presetReview);
-    if (item.reuseReview) item.reuseReview = reviewLink(item.reuseReview);
     components.splice(catalogPosition ?? components.length, 0, item);
   }
   return components;

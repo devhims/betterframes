@@ -43,7 +43,6 @@ export default function ProPreview({item}: {item:ComponentEntry}) {
           <dd><a className={styles.inlineLink} href={sourceLink(preset?.source && s.id === item.source?.id ? {...s,...preset.source} : s,item.fps)}>{s.title}</a>{s.company && ' · '+s.company}</dd>
         </div>)}
         {!item.sources.length && item.origin && <><dt>Origin</dt><dd>{item.origin}</dd></>}
-        {item.motionReview && <><dt>Motion review</dt><dd><a className={styles.inlineLink} href={item.motionReview.href}>{item.motionReview.status}</a></dd></>}
       </dl>
     </section>
   </div>;

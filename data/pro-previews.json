@@ -574,7 +574,6 @@
     "posterFrame": 60,
     "poster": "/component-previews/orb-greeting.png",
     "preview": "/components/orb-greeting/",
-    "reuseReview": "/component-review/retained-components.html#orb-greeting",
     "catalogPosition": 19,
     "tier": "pro",
     "clip": "/component-previews/orb-greeting.mp4"
@@ -698,7 +697,6 @@
     "posterFrame": 41,
     "poster": "/component-previews/photo-loading-collage.png",
     "preview": "/components/photo-loading-collage/",
-    "reuseReview": "/component-review/retained-components.html#photo-loading-collage",
     "catalogPosition": 23,
     "tier": "pro",
     "clip": "/component-previews/photo-loading-collage.mp4"
@@ -763,7 +761,6 @@
     "posterFrame": 66,
     "poster": "/component-previews/gradient-type-panel.png",
     "preview": "/components/gradient-type-panel/",
-    "reuseReview": "/component-review/retained-components.html#gradient-type-panel",
     "catalogPosition": 25,
     "tier": "pro",
     "clip": "/component-previews/gradient-type-panel.mp4"
@@ -827,7 +824,6 @@
     "posterFrame": 127,
     "poster": "/component-previews/prompt-submit.png",
     "preview": "/components/prompt-submit/",
-    "reuseReview": "/component-review/retained-components.html#prompt-submit",
     "catalogPosition": 26,
     "tier": "pro",
     "clip": "/component-previews/prompt-submit.mp4"
@@ -876,7 +872,6 @@
     "posterFrame": 90,
     "poster": "/component-previews/bg-studio.png",
     "preview": "/components/bg-studio/",
-    "presetReview": "/component-review/preset-families.html#bg-studio--studio",
     "catalogPosition": 27,
     "tier": "pro",
     "clip": "/component-previews/bg-studio.mp4",
@@ -993,21 +988,6 @@
     "posterFrame": 98,
     "poster": "/component-previews/study-cursor-camera-demo.jpg",
     "preview": "/components/study-cursor-camera-demo/",
-    "motionReview": {
-      "status": "Compared with source",
-      "href": "/component-review/ref-eizoki.html#study-cursor-camera-demo",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-eizoki",
-          "result": "Compared with source",
-          "rgb": 3.871,
-          "ratio": 0.997,
-          "delta": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 47,
     "tier": "pro",
     "clip": "/component-previews/study-cursor-camera-demo.mp4"
@@ -1091,22 +1071,6 @@
     "posterFrame": 30,
     "poster": "/component-previews/study-media-stream.jpg",
     "preview": "/components/study-media-stream/",
-    "motionReview": {
-      "status": "Adaptation",
-      "href": "/component-review/ref-eizoki.html#study-media-stream",
-      "scope": "adaptation",
-      "checks": [
-        {
-          "film": "ref-eizoki",
-          "result": "Adaptation",
-          "rgb": 32.93,
-          "ratio": 0.64,
-          "delta": 0.7,
-          "weak": 0.053,
-          "relative": true
-        }
-      ]
-    },
     "catalogPosition": 48,
     "tier": "pro",
     "clip": "/component-previews/study-media-stream.mp4"
@@ -1184,22 +1148,6 @@
     "posterFrame": 0,
     "poster": "/component-previews/study-poster-fan-flip.jpg",
     "preview": "/components/study-poster-fan-flip/",
-    "motionReview": {
-      "status": "Adaptation",
-      "href": "/component-review/ref-eizoki.html#study-poster-fan-flip",
-      "scope": "adaptation",
-      "checks": [
-        {
-          "film": "ref-eizoki",
-          "result": "Adaptation",
-          "rgb": 212.51,
-          "ratio": 1.3,
-          "delta": 4.567,
-          "weak": 0.667,
-          "relative": true
-        }
-      ]
-    },
     "catalogPosition": 51,
     "tier": "pro",
     "clip": "/component-previews/study-poster-fan-flip.mp4"
@@ -1268,23 +1216,6 @@
     "posterFrame": 131,
     "poster": "/component-previews/study-launch-agent.jpg",
     "preview": "/components/study-launch-agent/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/v2-launch.html#study-launch-agent",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "v2-launch",
-          "result": "No screening flag",
-          "rgb": 3.1,
-          "ratio": 1.4,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
-    "reuseReview": "/component-review/retained-components.html#study-launch-agent",
     "catalogPosition": 53,
     "tier": "pro",
     "clip": "/component-previews/study-launch-agent.mp4"
@@ -1353,23 +1284,6 @@
     "posterFrame": 88,
     "poster": "/component-previews/study-launch-dashboard.jpg",
     "preview": "/components/study-launch-dashboard/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/v2-launch.html#study-launch-dashboard",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "v2-launch",
-          "result": "No screening flag",
-          "rgb": 3.16,
-          "ratio": 1.31,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
-    "reuseReview": "/component-review/retained-components.html#study-launch-dashboard",
     "catalogPosition": 54,
     "tier": "pro",
     "clip": "/component-previews/study-launch-dashboard.mp4"
@@ -1441,11 +1355,6 @@
     "posterFrame": 186,
     "poster": "/component-previews/study-agent-inspect.jpg",
     "preview": "/components/study-agent-inspect/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/v2-agent.html#study-agent-inspect"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-agent-inspect",
     "catalogPosition": 60,
     "tier": "pro",
     "clip": "/component-previews/study-agent-inspect.mp4"
@@ -1518,11 +1427,6 @@
     "posterFrame": 186,
     "poster": "/component-previews/study-agent-research.jpg",
     "preview": "/components/study-agent-research/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/v2-agent.html#study-agent-research"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-agent-research",
     "catalogPosition": 61,
     "tier": "pro",
     "clip": "/component-previews/study-agent-research.mp4"
@@ -1597,11 +1501,6 @@
     "posterFrame": 205,
     "poster": "/component-previews/study-skill-frames.jpg",
     "preview": "/components/study-skill-frames/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/v2-skill.html#study-skill-frames"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-skill-frames",
     "catalogPosition": 68,
     "tier": "pro",
     "clip": "/component-previews/study-skill-frames.mp4"
@@ -1676,22 +1575,6 @@
     "posterFrame": 117,
     "poster": "/component-previews/study-media-workspace.jpg",
     "preview": "/components/study-media-workspace/",
-    "motionReview": {
-      "status": "Adaptation",
-      "href": "/component-review/008.html#study-media-workspace",
-      "scope": "adaptation",
-      "checks": [
-        {
-          "film": "008",
-          "result": "Adaptation",
-          "rgb": 49.32,
-          "ratio": 0.08,
-          "delta": 0.133,
-          "weak": 0.939,
-          "relative": true
-        }
-      ]
-    },
     "catalogPosition": 82,
     "tier": "pro",
     "clip": "/component-previews/study-media-workspace.mp4"
@@ -1769,22 +1652,6 @@
     "posterFrame": 117,
     "poster": "/component-previews/study-key-field3d.jpg",
     "preview": "/components/study-key-field3d/",
-    "motionReview": {
-      "status": "Adaptation",
-      "href": "/component-review/012.html#study-key-field3d",
-      "scope": "adaptation",
-      "checks": [
-        {
-          "film": "012",
-          "result": "Adaptation",
-          "rgb": 25.57,
-          "ratio": 0.03,
-          "delta": 1.1,
-          "weak": 1,
-          "relative": true
-        }
-      ]
-    },
     "catalogPosition": 91,
     "tier": "pro",
     "clip": "/component-previews/study-key-field3d.mp4"
@@ -1860,11 +1727,6 @@
     "posterFrame": 30,
     "poster": "/component-previews/study-mosaic-pixelation.jpg",
     "preview": "/components/study-mosaic-pixelation/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/003.html#study-mosaic-pixelation"
-    },
-    "presetReview": "/component-review/preset-families.html#study-mosaic-pixelation--blocks",
     "catalogPosition": 95,
     "tier": "pro",
     "clip": "/component-previews/study-mosaic-pixelation.mp4",
@@ -1959,11 +1821,6 @@
     "posterFrame": 40,
     "poster": "/component-previews/study-context-mascot.jpg",
     "preview": "/components/study-context-mascot/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-nectar.html#study-context-mascot"
-    },
-    "presetReview": "/component-review/preset-families.html#study-context-mascot--orbit",
     "catalogPosition": 100,
     "tier": "pro",
     "clip": "/component-previews/study-context-mascot.mp4",
@@ -2057,22 +1914,6 @@
     "posterFrame": 62,
     "poster": "/component-previews/study-evidence-workspace.jpg",
     "preview": "/components/study-evidence-workspace/",
-    "motionReview": {
-      "status": "Adaptation",
-      "href": "/component-review/ref-nectar.html#study-evidence-workspace",
-      "scope": "adaptation",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "Adaptation",
-          "rgb": 28.79,
-          "ratio": 0.09,
-          "delta": 0.633,
-          "weak": 0.902,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 101,
     "tier": "pro",
     "clip": "/component-previews/study-evidence-workspace.mp4"
@@ -2149,22 +1990,6 @@
     "posterFrame": 77,
     "poster": "/component-previews/study-day-night-workspace.jpg",
     "preview": "/components/study-day-night-workspace/",
-    "motionReview": {
-      "status": "Adaptation",
-      "href": "/component-review/ref-nectar.html#study-day-night-workspace",
-      "scope": "adaptation",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "Adaptation",
-          "rgb": 46.75,
-          "ratio": 0.67,
-          "delta": 3.867,
-          "weak": 0.773,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 102,
     "tier": "pro",
     "clip": "/component-previews/study-day-night-workspace.mp4"
@@ -2248,11 +2073,6 @@
     "posterFrame": 43,
     "poster": "/component-previews/study-campaign-collage.jpg",
     "preview": "/components/study-campaign-collage/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-supercomputer.html#study-campaign-collage"
-    },
-    "presetReview": "/component-review/preset-families.html#study-campaign-collage--spread",
     "catalogPosition": 103,
     "tier": "pro",
     "clip": "/component-previews/study-campaign-collage.mp4",
@@ -2347,11 +2167,6 @@
     "posterFrame": 36,
     "poster": "/component-previews/study-approval-workflow.jpg",
     "preview": "/components/study-approval-workflow/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-supercomputer.html#study-approval-workflow"
-    },
-    "presetReview": "/component-review/preset-families.html#study-approval-workflow--compact",
     "catalogPosition": 104,
     "tier": "pro",
     "clip": "/component-previews/study-approval-workflow.mp4",
@@ -2443,22 +2258,6 @@
     "posterFrame": 78,
     "poster": "/component-previews/study-raycast-03.jpg",
     "preview": "/components/study-raycast-03/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/004.html#study-raycast-03",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "004",
-          "result": "Detail differences",
-          "rgb": 17.05,
-          "ratio": 1.02,
-          "delta": 0.017,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 107,
     "tier": "pro",
     "clip": "/component-previews/study-raycast-03.mp4"
@@ -2527,22 +2326,6 @@
     "posterFrame": 113,
     "poster": "/component-previews/study-raycast-06.jpg",
     "preview": "/components/study-raycast-06/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/004.html#study-raycast-06",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "004",
-          "result": "Detail differences",
-          "rgb": 21.46,
-          "ratio": 1.28,
-          "delta": 1.5,
-          "weak": 0.349,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 110,
     "tier": "pro",
     "clip": "/component-previews/study-raycast-06.mp4"
@@ -2610,11 +2393,6 @@
     "posterFrame": 93,
     "poster": "/component-previews/study-raycast-08.jpg",
     "preview": "/components/study-raycast-08/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/004.html#study-raycast-08"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-raycast-08",
     "catalogPosition": 111,
     "tier": "pro",
     "clip": "/component-previews/study-raycast-08.mp4"
@@ -2682,11 +2460,6 @@
     "posterFrame": 36,
     "poster": "/component-previews/study-shipper-06.jpg",
     "preview": "/components/study-shipper-06/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/007.html#study-shipper-06"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-shipper-06",
     "catalogPosition": 115,
     "tier": "pro",
     "clip": "/component-previews/study-shipper-06.mp4"
@@ -2763,11 +2536,6 @@
     "posterFrame": 185,
     "poster": "/component-previews/study-cinetic-01.jpg",
     "preview": "/components/study-cinetic-01/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/012.html#study-cinetic-01"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-cinetic-01",
     "catalogPosition": 135,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-01.mp4"
@@ -2843,22 +2611,6 @@
     "posterFrame": 185,
     "poster": "/component-previews/study-cinetic-02.jpg",
     "preview": "/components/study-cinetic-02/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/012.html#study-cinetic-02",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "012",
-          "result": "Detail differences",
-          "rgb": 20.41,
-          "ratio": 0.58,
-          "delta": 0.133,
-          "weak": 0.362,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 136,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-02.mp4"
@@ -2933,11 +2685,6 @@
     "posterFrame": 129,
     "poster": "/component-previews/study-cinetic-03.jpg",
     "preview": "/components/study-cinetic-03/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/012.html#study-cinetic-03"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-cinetic-03",
     "catalogPosition": 137,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-03.mp4"
@@ -3012,22 +2759,6 @@
     "posterFrame": 136,
     "poster": "/component-previews/study-cinetic-04.jpg",
     "preview": "/components/study-cinetic-04/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/012.html#study-cinetic-04",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "012",
-          "result": "Motion shortfall",
-          "rgb": 30.43,
-          "ratio": 0.41,
-          "delta": 2.717,
-          "weak": 0.481,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 138,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-04.mp4"
@@ -3102,22 +2833,6 @@
     "posterFrame": 147,
     "poster": "/component-previews/study-cinetic-05.jpg",
     "preview": "/components/study-cinetic-05/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/012.html#study-cinetic-05",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "012",
-          "result": "Detail differences",
-          "rgb": 25.31,
-          "ratio": 1.07,
-          "delta": 0.85,
-          "weak": 0.028,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 139,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-05.mp4"
@@ -3193,22 +2908,6 @@
     "posterFrame": 84,
     "poster": "/component-previews/study-cinetic-06.jpg",
     "preview": "/components/study-cinetic-06/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/012.html#study-cinetic-06",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "012",
-          "result": "Detail differences",
-          "rgb": 22,
-          "ratio": 0.49,
-          "delta": 0.033,
-          "weak": 0.29,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 140,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-06.mp4"
@@ -3284,22 +2983,6 @@
     "posterFrame": 104,
     "poster": "/component-previews/study-cinetic-07.jpg",
     "preview": "/components/study-cinetic-07/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/012.html#study-cinetic-07",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "012",
-          "result": "Detail differences",
-          "rgb": 28.9,
-          "ratio": 1.54,
-          "delta": 0.183,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 141,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-07.mp4"
@@ -3374,22 +3057,6 @@
     "posterFrame": 137,
     "poster": "/component-previews/study-cinetic-08.jpg",
     "preview": "/components/study-cinetic-08/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/012.html#study-cinetic-08",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "012",
-          "result": "Motion shortfall",
-          "rgb": 21.27,
-          "ratio": 0.36,
-          "delta": 3.267,
-          "weak": 0.538,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 142,
     "tier": "pro",
     "clip": "/component-previews/study-cinetic-08.mp4"
@@ -3465,11 +3132,6 @@
     "posterFrame": 46,
     "poster": "/component-previews/study-ramp-02.jpg",
     "preview": "/components/study-ramp-02/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-ramp.html#study-ramp-02"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-ramp-02",
     "catalogPosition": 144,
     "tier": "pro",
     "clip": "/component-previews/study-ramp-02.mp4"
@@ -3541,22 +3203,6 @@
     "posterFrame": 20,
     "poster": "/component-previews/study-ramp-04.jpg",
     "preview": "/components/study-ramp-04/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/ref-ramp.html#study-ramp-04",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-ramp",
-          "result": "Motion shortfall",
-          "rgb": 2.83,
-          "ratio": 0.77,
-          "delta": 0.867,
-          "weak": 0.647,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 146,
     "tier": "pro",
     "clip": "/component-previews/study-ramp-04.mp4"
@@ -3630,22 +3276,6 @@
     "posterFrame": 42,
     "poster": "/component-previews/study-ramp-09.jpg",
     "preview": "/components/study-ramp-09/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/ref-ramp.html#study-ramp-09",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-ramp",
-          "result": "No screening flag",
-          "rgb": 4.97,
-          "ratio": 1.3,
-          "delta": 0,
-          "weak": 0.029,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 148,
     "tier": "pro",
     "clip": "/component-previews/study-ramp-09.mp4"
@@ -3717,22 +3347,6 @@
     "posterFrame": 45,
     "poster": "/component-previews/study-ramp-12.jpg",
     "preview": "/components/study-ramp-12/",
-    "motionReview": {
-      "status": "Peak timing differs",
-      "href": "/component-review/ref-ramp.html#study-ramp-12",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-ramp",
-          "result": "Peak timing differs",
-          "rgb": 3.66,
-          "ratio": 3.27,
-          "delta": 1.467,
-          "weak": 0.05,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 151,
     "tier": "pro",
     "clip": "/component-previews/study-ramp-12.mp4"
@@ -3805,22 +3419,6 @@
     "posterFrame": 41,
     "poster": "/component-previews/study-pulse-14.jpg",
     "preview": "/components/study-pulse-14/",
-    "motionReview": {
-      "status": "Peak timing differs",
-      "href": "/component-review/009.html#study-pulse-14",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "009",
-          "result": "Peak timing differs",
-          "rgb": 5.79,
-          "ratio": 1,
-          "delta": 1.867,
-          "weak": 0.2,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 166,
     "tier": "pro",
     "clip": "/component-previews/study-pulse-14.mp4"
@@ -3894,11 +3492,6 @@
     "posterFrame": 63,
     "poster": "/component-previews/study-pulse-18.jpg",
     "preview": "/components/study-pulse-18/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/009.html#study-pulse-18"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-pulse-18",
     "catalogPosition": 169,
     "tier": "pro",
     "clip": "/component-previews/study-pulse-18.mp4"
@@ -3968,11 +3561,6 @@
     "posterFrame": 45,
     "poster": "/component-previews/study-pulse-19.jpg",
     "preview": "/components/study-pulse-19/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/009.html#study-pulse-19"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-pulse-19",
     "catalogPosition": 170,
     "tier": "pro",
     "clip": "/component-previews/study-pulse-19.mp4"
@@ -4050,22 +3638,6 @@
     "posterFrame": 62,
     "poster": "/component-previews/study-pulse-27.jpg",
     "preview": "/components/study-pulse-27/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/009.html#study-pulse-27",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "009",
-          "result": "No screening flag",
-          "rgb": 7.09,
-          "ratio": 0.39,
-          "delta": 0.067,
-          "weak": 0.267,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 176,
     "tier": "pro",
     "clip": "/component-previews/study-pulse-27.mp4"
@@ -4142,11 +3714,6 @@
     "posterFrame": 91,
     "poster": "/component-previews/study-forge-05.jpg",
     "preview": "/components/study-forge-05/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/010.html#study-forge-05"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-forge-05",
     "catalogPosition": 181,
     "tier": "pro",
     "clip": "/component-previews/study-forge-05.mp4"
@@ -4223,22 +3790,6 @@
     "posterFrame": 71,
     "poster": "/component-previews/study-forge-06.jpg",
     "preview": "/components/study-forge-06/",
-    "motionReview": {
-      "status": "Composition differs",
-      "href": "/component-review/010.html#study-forge-06",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "010",
-          "result": "Composition differs",
-          "rgb": 40.77,
-          "ratio": 1.09,
-          "delta": 1.517,
-          "weak": 0.188,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 182,
     "tier": "pro",
     "clip": "/component-previews/study-forge-06.mp4"
@@ -4314,22 +3865,6 @@
     "posterFrame": 58,
     "poster": "/component-previews/study-forge-13.jpg",
     "preview": "/components/study-forge-13/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/010.html#study-forge-13",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "010",
-          "result": "Motion shortfall",
-          "rgb": 56.54,
-          "ratio": 0.24,
-          "delta": 0.667,
-          "weak": 0.696,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 186,
     "tier": "pro",
     "clip": "/component-previews/study-forge-13.mp4"
@@ -4405,22 +3940,6 @@
     "posterFrame": 25,
     "poster": "/component-previews/study-forge-14.jpg",
     "preview": "/components/study-forge-14/",
-    "motionReview": {
-      "status": "Standalone adaptation",
-      "href": "/component-review/010.html#study-forge-14",
-      "scope": "adaptation",
-      "checks": [
-        {
-          "film": "010",
-          "result": "Standalone adaptation",
-          "rgb": 15.267,
-          "ratio": 0.574,
-          "delta": 0.35,
-          "relative": true,
-          "holdFrames": 58
-        }
-      ]
-    },
     "catalogPosition": 187,
     "tier": "pro",
     "clip": "/component-previews/study-forge-14.mp4"
@@ -4499,22 +4018,6 @@
     "posterFrame": 75,
     "poster": "/component-previews/study-forge-16.jpg",
     "preview": "/components/study-forge-16/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/010.html#study-forge-16",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "010",
-          "result": "No screening flag",
-          "rgb": 13,
-          "ratio": 0.91,
-          "delta": 1.067,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 188,
     "tier": "pro",
     "clip": "/component-previews/study-forge-16.mp4"
@@ -4589,22 +4092,6 @@
     "posterFrame": 9,
     "poster": "/component-previews/study-jusk-16.jpg",
     "preview": "/components/study-jusk-16/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/011.html#study-jusk-16",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "011",
-          "result": "No screening flag",
-          "rgb": 11.38,
-          "ratio": 1.79,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 203,
     "tier": "pro",
     "clip": "/component-previews/study-jusk-16.mp4"
@@ -4677,22 +4164,6 @@
     "posterFrame": 57,
     "poster": "/component-previews/study-vercel-01.jpg",
     "preview": "/components/study-vercel-01/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/001.html#study-vercel-01",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "001",
-          "result": "No screening flag",
-          "rgb": 0.49,
-          "ratio": 1.1,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 204,
     "tier": "pro",
     "clip": "/component-previews/study-vercel-01.mp4"
@@ -4765,22 +4236,6 @@
     "posterFrame": 149,
     "poster": "/component-previews/study-oneplace-01.jpg",
     "preview": "/components/study-oneplace-01/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/002.html#study-oneplace-01",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "002",
-          "result": "No screening flag",
-          "rgb": 2.3,
-          "ratio": 0.94,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 208,
     "tier": "pro",
     "clip": "/component-previews/study-oneplace-01.mp4"
@@ -4850,10 +4305,6 @@
     "posterFrame": 105,
     "poster": "/component-previews/study-oneplace-05.jpg",
     "preview": "/components/study-oneplace-05/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/002.html#study-oneplace-05"
-    },
     "catalogPosition": 211,
     "tier": "pro",
     "clip": "/component-previews/study-oneplace-05.mp4"
@@ -4926,22 +4377,6 @@
     "posterFrame": 107,
     "poster": "/component-previews/study-oneplace-07.jpg",
     "preview": "/components/study-oneplace-07/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/002.html#study-oneplace-07",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "002",
-          "result": "Motion shortfall",
-          "rgb": 13.92,
-          "ratio": 0.26,
-          "delta": 1.533,
-          "weak": 0.905,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 212,
     "tier": "pro",
     "clip": "/component-previews/study-oneplace-07.mp4"
@@ -5015,22 +4450,6 @@
     "posterFrame": 22,
     "poster": "/component-previews/study-tastegraph-02.jpg",
     "preview": "/components/study-tastegraph-02/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/003.html#study-tastegraph-02",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "003",
-          "result": "No screening flag",
-          "rgb": 8.7,
-          "ratio": 0.94,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 215,
     "tier": "pro",
     "clip": "/component-previews/study-tastegraph-02.mp4"
@@ -5105,22 +4524,6 @@
     "posterFrame": 54,
     "poster": "/component-previews/study-tastegraph-04.jpg",
     "preview": "/components/study-tastegraph-04/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/003.html#study-tastegraph-04",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "003",
-          "result": "No screening flag",
-          "rgb": 11.56,
-          "ratio": 0.97,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 217,
     "tier": "pro",
     "clip": "/component-previews/study-tastegraph-04.mp4"
@@ -5188,11 +4591,6 @@
     "posterFrame": 32,
     "poster": "/component-previews/study-tastegraph-07.jpg",
     "preview": "/components/study-tastegraph-07/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/003.html#study-tastegraph-07"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-tastegraph-07",
     "catalogPosition": 220,
     "tier": "pro",
     "clip": "/component-previews/study-tastegraph-07.mp4"
@@ -5266,11 +4664,6 @@
     "posterFrame": 32,
     "poster": "/component-previews/study-tastegraph-08.jpg",
     "preview": "/components/study-tastegraph-08/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/003.html#study-tastegraph-08"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-tastegraph-08",
     "catalogPosition": 221,
     "tier": "pro",
     "clip": "/component-previews/study-tastegraph-08.mp4"
@@ -5339,22 +4732,6 @@
     "posterFrame": 27,
     "poster": "/component-previews/study-tastegraph-10.jpg",
     "preview": "/components/study-tastegraph-10/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/003.html#study-tastegraph-10",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "003",
-          "result": "No screening flag",
-          "rgb": 6.71,
-          "ratio": 1.01,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 222,
     "tier": "pro",
     "clip": "/component-previews/study-tastegraph-10.mp4"
@@ -5427,11 +4804,6 @@
     "posterFrame": 237,
     "poster": "/component-previews/study-runinfra-01.jpg",
     "preview": "/components/study-runinfra-01/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-runinfra.html#study-runinfra-01"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-runinfra-01",
     "catalogPosition": 230,
     "tier": "pro",
     "clip": "/component-previews/study-runinfra-01.mp4"
@@ -5502,22 +4874,6 @@
     "posterFrame": 69,
     "poster": "/component-previews/study-runinfra-03.jpg",
     "preview": "/components/study-runinfra-03/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/ref-runinfra.html#study-runinfra-03",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-runinfra",
-          "result": "No screening flag",
-          "rgb": 2.71,
-          "ratio": 0.92,
-          "delta": 0.067,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 231,
     "tier": "pro",
     "clip": "/component-previews/study-runinfra-03.mp4"
@@ -5589,22 +4945,6 @@
     "posterFrame": 49,
     "poster": "/component-previews/study-runinfra-04.jpg",
     "preview": "/components/study-runinfra-04/",
-    "motionReview": {
-      "status": "Rebuilt and checked",
-      "href": "/component-review/ref-runinfra.html#study-runinfra-04",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-runinfra",
-          "result": "No screening flag",
-          "rgb": 2.89,
-          "ratio": 1.03,
-          "delta": 0.033,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 232,
     "tier": "pro",
     "clip": "/component-previews/study-runinfra-04.mp4"
@@ -5675,11 +5015,6 @@
     "posterFrame": 91,
     "poster": "/component-previews/study-runinfra-05.jpg",
     "preview": "/components/study-runinfra-05/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-runinfra.html#study-runinfra-05"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-runinfra-05",
     "catalogPosition": 233,
     "tier": "pro",
     "clip": "/component-previews/study-runinfra-05.mp4"
@@ -5749,22 +5084,6 @@
     "posterFrame": 63,
     "poster": "/component-previews/study-runinfra-07.jpg",
     "preview": "/components/study-runinfra-07/",
-    "motionReview": {
-      "status": "Rebuilt and checked",
-      "href": "/component-review/ref-runinfra.html#study-runinfra-07",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-runinfra",
-          "result": "No screening flag",
-          "rgb": 3.49,
-          "ratio": 1.11,
-          "delta": 0,
-          "weak": 0,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 235,
     "tier": "pro",
     "clip": "/component-previews/study-runinfra-07.mp4"
@@ -5835,11 +5154,6 @@
     "posterFrame": 157,
     "poster": "/component-previews/study-runinfra-10.jpg",
     "preview": "/components/study-runinfra-10/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-runinfra.html#study-runinfra-10"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-runinfra-10",
     "catalogPosition": 238,
     "tier": "pro",
     "clip": "/component-previews/study-runinfra-10.mp4"
@@ -5915,22 +5229,6 @@
     "posterFrame": 90,
     "poster": "/component-previews/study-nectar-01.jpg",
     "preview": "/components/study-nectar-01/",
-    "motionReview": {
-      "status": "Sequence compared",
-      "href": "/component-review/ref-nectar.html#study-nectar-01",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "No screening flag",
-          "rgb": 5.85,
-          "ratio": 0.97,
-          "delta": 0,
-          "weak": 0.125,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 245,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-01.mp4"
@@ -5997,11 +5295,6 @@
     "posterFrame": 169,
     "poster": "/component-previews/study-nectar-02.jpg",
     "preview": "/components/study-nectar-02/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-nectar.html#study-nectar-02"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-nectar-02",
     "catalogPosition": 246,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-02.mp4"
@@ -6078,11 +5371,6 @@
     "posterFrame": 63,
     "poster": "/component-previews/study-nectar-04.jpg",
     "preview": "/components/study-nectar-04/",
-    "motionReview": {
-      "status": "Updated since motion review",
-      "href": "/component-review/ref-nectar.html#study-nectar-04"
-    },
-    "reuseReview": "/component-review/retained-components.html#study-nectar-04",
     "catalogPosition": 247,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-04.mp4"
@@ -6158,22 +5446,6 @@
     "posterFrame": 33,
     "poster": "/component-previews/study-nectar-05.jpg",
     "preview": "/components/study-nectar-05/",
-    "motionReview": {
-      "status": "Composition differs",
-      "href": "/component-review/ref-nectar.html#study-nectar-05",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "Composition differs",
-          "rgb": 44.29,
-          "ratio": 1.22,
-          "delta": 2.133,
-          "weak": 0.057,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 248,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-05.mp4"
@@ -6241,22 +5513,6 @@
     "posterFrame": 62,
     "poster": "/component-previews/study-nectar-08.jpg",
     "preview": "/components/study-nectar-08/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/ref-nectar.html#study-nectar-08",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "Detail differences",
-          "rgb": 27.38,
-          "ratio": 3.67,
-          "delta": 0.467,
-          "weak": 0,
-          "relative": true
-        }
-      ]
-    },
     "catalogPosition": 249,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-08.mp4"
@@ -6324,22 +5580,6 @@
     "posterFrame": 85,
     "poster": "/component-previews/study-nectar-09.jpg",
     "preview": "/components/study-nectar-09/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/ref-nectar.html#study-nectar-09",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "Detail differences",
-          "rgb": 14.32,
-          "ratio": 1.29,
-          "delta": 2.867,
-          "weak": 0.025,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 250,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-09.mp4"
@@ -6415,22 +5655,6 @@
     "posterFrame": 77,
     "poster": "/component-previews/study-nectar-12.jpg",
     "preview": "/components/study-nectar-12/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/ref-nectar.html#study-nectar-12",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "Motion shortfall",
-          "rgb": 43.34,
-          "ratio": 0.35,
-          "delta": 4.867,
-          "weak": 0.955,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 253,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-12.mp4"
@@ -6506,22 +5730,6 @@
     "posterFrame": 80,
     "poster": "/component-previews/study-nectar-13.jpg",
     "preview": "/components/study-nectar-13/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/ref-nectar.html#study-nectar-13",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-nectar",
-          "result": "Motion shortfall",
-          "rgb": 45.63,
-          "ratio": 2.1,
-          "delta": 0.1,
-          "weak": 0.533,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 254,
     "tier": "pro",
     "clip": "/component-previews/study-nectar-13.mp4"
@@ -6589,22 +5797,6 @@
     "posterFrame": 104,
     "poster": "/component-previews/study-supercomputer-08.jpg",
     "preview": "/components/study-supercomputer-08/",
-    "motionReview": {
-      "status": "Detail differences",
-      "href": "/component-review/ref-supercomputer.html#study-supercomputer-08",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-supercomputer",
-          "result": "Detail differences",
-          "rgb": 18.24,
-          "ratio": 0.49,
-          "delta": 0.017,
-          "weak": 0.297,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 260,
     "tier": "pro",
     "clip": "/component-previews/study-supercomputer-08.mp4"
@@ -6672,22 +5864,6 @@
     "posterFrame": 57,
     "poster": "/component-previews/study-supercomputer-09.jpg",
     "preview": "/components/study-supercomputer-09/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/ref-supercomputer.html#study-supercomputer-09",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-supercomputer",
-          "result": "Motion shortfall",
-          "rgb": 32.27,
-          "ratio": 0.14,
-          "delta": 0.117,
-          "weak": 0.717,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 261,
     "tier": "pro",
     "clip": "/component-previews/study-supercomputer-09.mp4"
@@ -6755,22 +5931,6 @@
     "posterFrame": 56,
     "poster": "/component-previews/study-supercomputer-10.jpg",
     "preview": "/components/study-supercomputer-10/",
-    "motionReview": {
-      "status": "Motion shortfall",
-      "href": "/component-review/ref-supercomputer.html#study-supercomputer-10",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-supercomputer",
-          "result": "Motion shortfall",
-          "rgb": 36.91,
-          "ratio": 0.8,
-          "delta": 1.233,
-          "weak": 0.73,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 262,
     "tier": "pro",
     "clip": "/component-previews/study-supercomputer-10.mp4"
@@ -6837,22 +5997,6 @@
     "posterFrame": 25,
     "poster": "/component-previews/study-supercomputer-14.jpg",
     "preview": "/components/study-supercomputer-14/",
-    "motionReview": {
-      "status": "Composition differs",
-      "href": "/component-review/ref-supercomputer.html#study-supercomputer-14",
-      "scope": "shot",
-      "checks": [
-        {
-          "film": "ref-supercomputer",
-          "result": "Composition differs",
-          "rgb": 52.75,
-          "ratio": 0.74,
-          "delta": 0.217,
-          "weak": 0.371,
-          "relative": false
-        }
-      ]
-    },
     "catalogPosition": 264,
     "tier": "pro",
     "clip": "/component-previews/study-supercomputer-14.mp4"
@@ -7078,7 +6222,6 @@
     "posterFrame": 146,
     "poster": "/component-previews/anchored-phrase-rotator.png",
     "preview": "/components/anchored-phrase-rotator/",
-    "presetReview": null,
     "tier": "pro",
     "clip": "/component-previews/anchored-phrase-rotator.mp4",
     "useCases": [
@@ -7363,7 +6506,6 @@
     "posterFrame": 71,
     "poster": "/component-previews/call-waveform-morph.png",
     "preview": "/components/call-waveform-morph/",
-    "presetReview": null,
     "tier": "pro",
     "clip": "/component-previews/call-waveform-morph.mp4",
     "useCases": [
@@ -7650,7 +6792,6 @@
     "posterFrame": 123,
     "poster": "/component-previews/composer-to-sent-message.png",
     "preview": "/components/composer-to-sent-message/",
-    "presetReview": null,
     "tier": "pro",
     "clip": "/component-previews/composer-to-sent-message.mp4",
     "useCases": [
@@ -7869,7 +7010,6 @@
     "posterFrame": 88,
     "poster": "/component-previews/extended-record-ruler.png",
     "preview": "/components/extended-record-ruler/",
-    "presetReview": null,
     "tier": "pro",
     "clip": "/component-previews/extended-record-ruler.mp4",
     "useCases": [

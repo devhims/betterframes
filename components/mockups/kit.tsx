@@ -17,7 +17,7 @@ export function Mark() {
 
 export function Shell({ children, homepage = false }) {
   const path = usePathname();
-  const componentCatalog = path?.startsWith('/components') || path?.startsWith('/reviews');
+  const componentCatalog = path?.startsWith('/components');
   const catalogPage = path === '/' || /^\/components(?:\/originals)?\/?$/.test(path ?? "");
   const searchHref = componentCatalog ? '/components/#hero-catalog-search' : '/#hero-catalog-search';
   const filmPage = path === '/' || path?.startsWith('/film/') || path?.startsWith('/studies/');

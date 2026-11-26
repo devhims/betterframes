@@ -63,7 +63,6 @@ export default function StudyPreview({ item }) {
     </section><section className={styles.settings}>
       <dl className={styles.facts}><dt>Type</dt><dd>{item.type}</dd><dt>Category</dt><dd>{item.category}</dd><dt>Appearance</dt><dd>{item.appearance?.join(', ')}</dd><dt>Editorial role</dt><dd>{item.roles?.join(', ')}</dd><dt>Motion</dt><dd>{item.motion?.join(', ')}</dd><dt>Renderer</dt><dd>{item.runtime}{item.effectsRenderer && " + vgpu"}</dd><dt>Edition</dt><dd>{item.edition}</dd><dt>Duration</dt><dd>{(item.frames/item.fps).toFixed(2)} s · {item.fps} fps</dd>
         {item.origin && <><dt>Origin</dt><dd>{item.origin}</dd></>}
-         {item.motionReview && <><dt>Motion review</dt><dd><a href={item.motionReview.href} className={styles.inlineLink}>{item.motionReview.status}</a></dd></>}
         {item.sources.map((s,i)=><div key={i} style={{display:'contents'}}><dt>{s.reference ? 'Reference' : item.edition==='Source-themed primitive' ? 'Visual reference' : 'Source'}</dt><dd><a className={styles.inlineLink} href={sourceLink(s,item.fps)}>{s.title}</a>{s.company && ' · '+s.company}{s.endSeconds!=null ? ' · '+s.startSeconds.toFixed(2)+' s' : s.sampleSeconds != null ? ' · frame at '+s.sampleSeconds+' s' : s.reference ? ' · source code' : ' · time unverified'}</dd></div>)}</dl>
       {item.presets&&<label>Preset<select aria-label="Preset" value={props.preset??item.defaults.preset} onChange={e=>{
         const next={...props,preset:e.target.value};setProps(next);setDraft(JSON.stringify(next,null,2));if(live)playback.replay();

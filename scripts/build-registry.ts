@@ -7,7 +7,7 @@ import { fontCatalog } from '../lib/font-catalog.ts';
 import { buildShadcnRegistry } from './shadcn-registry.ts';
 import { catalogComponents, reviewedFilms } from './pro-catalog.ts';
 import { prepareFreeStudies } from './prepare-free-studies.ts';
-import previewMedia from '../data/preview-media.json' with {type:'json'};
+import {catalogMedia} from '../lib/preview-media.ts';
 import tiers from '../data/component-tiers.json' with {type:'json'};
 import archivedIds from '../data/component-archive.json' with {type:'json'};
 
@@ -81,5 +81,5 @@ await writeIndex('reviewed-films.json', reviewedFilms(components));
 
 // CDN-backed redirects preserve previously shared preview links on static hosts
 // that honor the _redirects format. The local servers use the same manifest.
-const redirects = Object.entries(previewMedia).map(([path,record]) => path+' '+record.url+' 302');
+const redirects = Object.entries(catalogMedia).map(([path,record]) => path+' '+record.url+' 302');
 await writeFile(new URL('../public/_redirects',import.meta.url),redirects.join('\n')+'\n');

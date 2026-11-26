@@ -50,9 +50,6 @@ export interface ComponentEntry {
   edition?: string;
   runtime?: string;
   catalogPosition?: number;
-  motionReview?: { href: string; status: string; scope?: string };
-  presetReview?: string | null;
-  reuseReview?: string | null;
   module?: string;
   assets?: string;
 }

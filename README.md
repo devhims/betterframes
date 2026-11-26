@@ -4,7 +4,9 @@ A Next.js review library for official product launch films. The home page suppor
 
 The homepage uses the full Better Frames Mockup F layout, including the search hero, featured film, filters and infinite scrolling. Film cards show film metadata. Open a film to play its credited components in compact cards. Catalog search matches component names against registry credits in both the YouTube catalog and reviewed source films. Study results open their existing film pages. Verified appearances in alternate cuts are recorded in `data/additional-film-credits.json`. A `sampleSeconds` value identifies a confirmed frame in that cut. The film page links timestamped credits to the matching cut. The Components page has the full registry and its source credits. WebGPU lights the studio backdrop and glass surfaces as the pointer moves. Browsers without WebGPU play the studio recording, and reduced motion uses its still poster.
 
-The public pages share the Better Frames navigation and typography. Active motion comparisons live at `/reviews/`. Archived components are excluded from public routes, install packages, preview files and review timelines. Older links to active reviews forward to the corresponding report and shot.
+## Local film reviews
+
+Run `npm run reviews:local` and open `http://127.0.0.1:3117/reviews/` to compare source shots and components. The viewer reads report HTML, findings, and timeline JSON from `.private/film-reviews/data/` and frames and review videos from `.private/film-reviews/component-review/`. These assets live outside the public site and are ignored by Git. An authoring checkout needs a local copy of that folder to run the viewer. To follow links into the catalog, start `npm run dev` on port 3000 or set `CATALOG_ORIGIN` when starting the viewer.
 
 ## Run locally
 

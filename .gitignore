@@ -13,7 +13,9 @@ out/
 /.agents/skills/video2components
 
 /public/component-previews/
-/public/component-review/clips/
+# Review reports and frames belong under .private/film-reviews/.
+/data/reviews/
+/public/component-review/
 /public/_redirects
 
 # Publisher recordings, private authoring inputs and local credentials

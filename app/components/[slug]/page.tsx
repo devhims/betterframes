@@ -25,8 +25,6 @@ export default async function Page({params}: PageProps<'/components/[slug]'>) {
     <Link className={styles.link} href="/components/">← Component library</Link>
     <div className={styles.componentHeading}><h1>{item.name}</h1><ComponentTier tier={item.tier} presets={item.presets}/></div>
     <p>{item.description}</p>
-    {item.presetReview&&<p><a className={styles.link} href={item.presetReview}>Watch the presets in Field Notes Press</a></p>}
-    {item.reuseReview && <p><a className={styles.link} href={item.reuseReview}>Watch this component in a new edit</a></p>}
     {item.tier === 'pro' ? <ProPreview key={slug} item={item}/> : item.format === 'react' ? <StudyPreview key={slug} item={item}/> : <ComponentPreview key={slug} id={slug} sources={item.sources} clip={item.clip} poster={item.poster} presets={item.presets}/>}
   </div>;
 }

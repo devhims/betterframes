@@ -1419,7 +1419,6 @@
         }
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#ripple-headline",
       "useCases": [
         "Introduce a message over rippling water-like motion"
       ]
@@ -1492,7 +1491,6 @@
       "posterFrame": 60,
       "poster": "https://media.betterframes.dev/component-previews/orb-greeting.f903dc1707a61f5ca1d8.png",
       "preview": "/components/orb-greeting/",
-      "reuseReview": "/reviews/retained-components/#orb-greeting",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/orb-greeting.3c952dddc91adf83cc87.mp4",
       "useCases": [
@@ -1656,7 +1654,6 @@
         }
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#naming-exchange",
       "useCases": [
         "Let a user name their assistant during setup"
       ]
@@ -1737,7 +1734,6 @@
         }
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#connect-prompt",
       "useCases": [
         "Connect a service by typing a command"
       ]
@@ -1807,7 +1803,6 @@
       "posterFrame": 41,
       "poster": "https://media.betterframes.dev/component-previews/photo-loading-collage.d9842290d564dc90b98c.png",
       "preview": "/components/photo-loading-collage/",
-      "reuseReview": "/reviews/retained-components/#photo-loading-collage",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/photo-loading-collage.4075ba182a2456e55d53.mp4",
       "useCases": [
@@ -1893,7 +1888,6 @@
         }
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#assistant-status",
       "useCases": [
         "Turn a connection update into a follow-up question"
       ]
@@ -1967,7 +1961,6 @@
       "posterFrame": 66,
       "poster": "https://media.betterframes.dev/component-previews/gradient-type-panel.b2c673cc0d38c28829c4.png",
       "preview": "/components/gradient-type-panel/",
-      "reuseReview": "/reviews/retained-components/#gradient-type-panel",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/gradient-type-panel.0e2c6e03bd8e90aa190c.mp4",
       "useCases": [
@@ -2042,7 +2035,6 @@
       "posterFrame": 127,
       "poster": "https://media.betterframes.dev/component-previews/prompt-submit.f51c53b8dbb0497f9a70.png",
       "preview": "/components/prompt-submit/",
-      "reuseReview": "/reviews/retained-components/#prompt-submit",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/prompt-submit.dc92dce2413438b2e7ec.mp4",
       "useCases": [
@@ -2093,7 +2085,6 @@
       "posterFrame": 90,
       "poster": "https://media.betterframes.dev/component-previews/bg-studio.82e010db11ae41293d4a.png",
       "preview": "/components/bg-studio/",
-      "presetReview": "/reviews/preset-families/#bg-studio--studio",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/bg-studio.091c8dc5b695ba241cb8.mp4",
       "presets": [
@@ -2242,40 +2233,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (PromptComposer).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/001/#study-prompt-composer",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "001",
-            "result": "Adaptation",
-            "rgb": 6.75,
-            "ratio": 0.19,
-            "delta": 2.6,
-            "weak": 1,
-            "relative": true
-          },
-          {
-            "film": "base44-superagent-study",
-            "result": "Adaptation",
-            "rgb": 49.63,
-            "ratio": 1.93,
-            "delta": 3.267,
-            "weak": 0,
-            "relative": true
-          },
-          {
-            "film": "010",
-            "result": "Adaptation",
-            "rgb": 71.16,
-            "ratio": 0.01,
-            "delta": 1.733,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Typewriter",
         "Panel reveal"
@@ -2405,10 +2362,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (DeploymentCard).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/001/#study-deployment-card"
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -2420,7 +2373,6 @@
         "Status feedback"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-deployment-card--plain",
       "clip": "https://media.betterframes.dev/component-previews/study-deployment-card.e3696eaa6cf0dd04f01a.mp4",
       "useCases": [
         "Show an operation completing",
@@ -2545,22 +2497,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-poster-fan.889965e2f63c8f104b4e.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (PosterFan).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/002/#study-poster-fan",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "002",
-            "result": "Standalone adaptation",
-            "rgb": 81.872,
-            "ratio": 0.618,
-            "delta": 0.2,
-            "relative": true,
-            "holdFrames": 36
-          }
-        ]
-      },
       "motion": [
         "Rotation",
         "Stagger"
@@ -2574,7 +2510,6 @@
         "Gallery showcase"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-poster-fan",
       "useCases": [
         "Introduce a collection of posters"
       ]
@@ -2687,22 +2622,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (EditorialCollage).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/003/#study-editorial-collage",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "003",
-            "result": "Adaptation",
-            "rgb": 79.91,
-            "ratio": 0.23,
-            "delta": 3.767,
-            "weak": 0.5,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Stack",
         "Slide"
@@ -2805,10 +2724,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (CommandPalette).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/004/#study-command-palette"
-      },
       "motion": [
         "Highlight",
         "Cursor movement"
@@ -2821,7 +2736,6 @@
         "UI walkthrough"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-command-palette",
       "clip": "https://media.betterframes.dev/component-previews/study-command-palette.b951a56bc03bb9f7d695.mp4",
       "useCases": [
         "Find and run an action from a command menu"
@@ -2905,22 +2819,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (KeyboardShortcut).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/004/#study-keyboard-shortcut",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "004",
-            "result": "Adaptation",
-            "rgb": 23.1,
-            "ratio": 0.12,
-            "delta": 2.467,
-            "weak": 0.932,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Highlight"
       ],
@@ -3030,22 +2928,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-integration-list.d287cdb2a3cb6abd692c.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (IntegrationList).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/base44-superagent-study/#study-integration-list",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "base44-superagent-study",
-            "result": "Standalone adaptation",
-            "rgb": 6.971,
-            "ratio": 1.846,
-            "delta": 1.733,
-            "relative": true,
-            "holdFrames": 47
-          }
-        ]
-      },
       "motion": [
         "Scroll",
         "Stagger"
@@ -3057,7 +2939,6 @@
         "UI walkthrough"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-integration-list",
       "useCases": [
         "Show which apps have finished connecting"
       ]
@@ -3136,10 +3017,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-device-frame.d830dc96eacff36c010f.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (DeviceFrame).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/006/#study-device-frame"
-      },
       "motion": [
         "Camera zoom",
         "Scale"
@@ -3152,7 +3029,6 @@
         "Product reveal"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-device-frame",
       "useCases": [
         "Go from an app listing to the iPhone home screen"
       ]
@@ -3243,22 +3119,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-word-cycle.1cc5fd472e9cbe971433.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (WordCycle).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/006/#study-word-cycle",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "006",
-            "result": "Standalone adaptation",
-            "rgb": 13.757,
-            "ratio": 0.264,
-            "delta": 1.567,
-            "relative": true,
-            "holdFrames": 34
-          }
-        ]
-      },
       "motion": [
         "Word swap",
         "Stack"
@@ -3272,7 +3132,6 @@
         "Section title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-word-cycle",
       "useCases": [
         "Cycle through product benefits on keyboard keys"
       ]
@@ -3358,10 +3217,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (TaskQueue).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/007/#study-task-queue"
-      },
       "motion": [
         "Stagger"
       ],
@@ -3373,7 +3228,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-task-queue",
       "clip": "https://media.betterframes.dev/component-previews/study-task-queue.950a5b21622475553930.mp4",
       "useCases": [
         "Show progress through a workflow",
@@ -3476,10 +3330,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (ToolActivity).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/008/#study-tool-activity"
-      },
       "motion": [
         "Stagger",
         "Panel reveal"
@@ -3492,8 +3342,6 @@
         "Developer workflow"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-tool-activity--list",
-      "reuseReview": "/reviews/retained-components/#study-tool-activity",
       "clip": "https://media.betterframes.dev/component-previews/study-tool-activity.62ec1da7598b3185eb43.mp4",
       "useCases": [
         "Show what an agent is doing",
@@ -3604,31 +3452,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (MediaGallery).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/008/#study-media-gallery",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Adaptation",
-            "rgb": 58.36,
-            "ratio": 0.11,
-            "delta": 0.867,
-            "weak": 0.873,
-            "relative": true
-          },
-          {
-            "film": "010",
-            "result": "Adaptation",
-            "rgb": 134.72,
-            "ratio": 0.05,
-            "delta": 3.167,
-            "weak": 0.919,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Focus"
       ],
@@ -3735,31 +3558,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (MetricBadge).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/009/#study-metric-badge",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Adaptation",
-            "rgb": 22.63,
-            "ratio": 0.2,
-            "delta": 3.9,
-            "weak": 1,
-            "relative": true
-          },
-          {
-            "film": "010",
-            "result": "Adaptation",
-            "rgb": 135.29,
-            "ratio": 0.18,
-            "delta": 0.067,
-            "weak": 0.65,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Count up"
       ],
@@ -3881,10 +3679,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (ConversionFlow).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-conversion-flow"
-      },
       "motion": [
         "Stagger",
         "Count up"
@@ -3898,8 +3692,6 @@
         "Metric highlight"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-conversion-flow--row",
-      "reuseReview": "/reviews/retained-components/#study-conversion-flow",
       "clip": "https://media.betterframes.dev/component-previews/study-conversion-flow.89d2880616940c7809ce.mp4",
       "useCases": [
         "Show how clicks become leads and customers"
@@ -3978,22 +3770,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (NotificationToast).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/009/#study-notification-toast",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Adaptation",
-            "rgb": 19.23,
-            "ratio": 0.02,
-            "delta": 0.367,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Slide"
       ],
@@ -4096,10 +3872,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (QuestionWall).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/011/#study-question-wall"
-      },
       "motion": [
         "Stagger"
       ],
@@ -4111,7 +3883,6 @@
         "Problem statement"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-question-wall",
       "clip": "https://media.betterframes.dev/component-previews/study-question-wall.7a9168813daf0f6ac9de.mp4",
       "useCases": [
         "Introduce a set of frequently asked questions"
@@ -4248,10 +4019,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (RoleChips).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/011/#study-role-chips"
-      },
       "motion": [
         "Stagger",
         "Camera pan"
@@ -4265,7 +4032,6 @@
         "Explainer"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-role-chips--grid",
       "clip": "https://media.betterframes.dev/component-previews/study-role-chips.e891df6fc0b084b34311.mp4",
       "useCases": [
         "Show which people a product is for"
@@ -4360,22 +4126,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (SequencerRail).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/012/#study-sequencer-rail",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Adaptation",
-            "rgb": 28.8,
-            "ratio": 0.05,
-            "delta": 2.5,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Highlight"
       ],
@@ -4495,10 +4245,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (WordReveal).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/003/#study-word-reveal"
-      },
       "motion": [
         "Text reveal",
         "Stagger"
@@ -4513,7 +4259,6 @@
         "Section title"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-word-reveal--standard",
       "clip": "https://media.betterframes.dev/component-previews/study-word-reveal.e75b9763a2751ff16299.mp4",
       "useCases": [
         "Emphasize a key phrase as a headline appears"
@@ -4594,21 +4339,6 @@
       "posterFrame": 98,
       "poster": "https://media.betterframes.dev/component-previews/study-cursor-camera-demo.aed77bfce693075599c9.jpg",
       "preview": "/components/study-cursor-camera-demo/",
-      "motionReview": {
-        "status": "Compared with source",
-        "href": "/reviews/ref-eizoki/#study-cursor-camera-demo",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-eizoki",
-            "result": "Compared with source",
-            "rgb": 3.871,
-            "ratio": 0.997,
-            "delta": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cursor-camera-demo.9a224f5c6d0ceb13570a.mp4",
       "useCases": [
@@ -4694,22 +4424,6 @@
       "posterFrame": 30,
       "poster": "https://media.betterframes.dev/component-previews/study-media-stream.3a1121e8809c574cdfc9.jpg",
       "preview": "/components/study-media-stream/",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-eizoki/#study-media-stream",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-eizoki",
-            "result": "Adaptation",
-            "rgb": 32.93,
-            "ratio": 0.64,
-            "delta": 0.7,
-            "weak": 0.053,
-            "relative": true
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-media-stream.f49229850a09ce87efd3.mp4",
       "useCases": [
@@ -4830,22 +4544,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (CardToSceneTransition).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-eizoki/#study-card-to-scene-transition",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-eizoki",
-            "result": "Adaptation",
-            "rgb": 26.14,
-            "ratio": 2.4,
-            "delta": 0.2,
-            "weak": 0.556,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Scale"
       ],
@@ -4972,17 +4670,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (FlyToTarget).",
-      "motionReview": {
-        "status": "Source code only",
-        "href": "/reviews/ref-eizoki/#study-fly-to-target",
-        "scope": "source code",
-        "checks": [
-          {
-            "film": "ref-eizoki",
-            "result": "No timed comparison"
-          }
-        ]
-      },
       "motion": [
         "Scale",
         "Slide"
@@ -5073,22 +4760,6 @@
       "posterFrame": 0,
       "poster": "https://media.betterframes.dev/component-previews/study-poster-fan-flip.f760e9a357b865a8c74f.jpg",
       "preview": "/components/study-poster-fan-flip/",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-eizoki/#study-poster-fan-flip",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-eizoki",
-            "result": "Adaptation",
-            "rgb": 212.51,
-            "ratio": 1.3,
-            "delta": 4.567,
-            "weak": 0.667,
-            "relative": true
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-poster-fan-flip.9b1a6bda5f6c07a66102.mp4",
       "useCases": [
@@ -5179,22 +4850,6 @@
       "edition": "Original production preset",
       "collection": "imported",
       "origin": "Imported from video-components (launch-hook).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/v2-launch/#study-launch-hook",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "v2-launch",
-            "result": "No screening flag",
-            "rgb": 3.02,
-            "ratio": 1.39,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal",
         "Text reveal"
@@ -5209,7 +4864,6 @@
         "Product reveal"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-launch-hook",
       "clip": "https://media.betterframes.dev/component-previews/study-launch-hook.3de02b6c1a155f1cf1dc.mp4",
       "useCases": [
         "Introduce how video becomes context for an agent"
@@ -5289,23 +4943,6 @@
       "posterFrame": 131,
       "poster": "https://media.betterframes.dev/component-previews/study-launch-agent.294d1d19f0ade2e8c332.jpg",
       "preview": "/components/study-launch-agent/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/v2-launch/#study-launch-agent",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "v2-launch",
-            "result": "No screening flag",
-            "rgb": 3.1,
-            "ratio": 1.4,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
-      "reuseReview": "/reviews/retained-components/#study-launch-agent",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-launch-agent.1bb21be905820a9bfc9d.mp4",
       "useCases": [
@@ -5386,23 +5023,6 @@
       "posterFrame": 88,
       "poster": "https://media.betterframes.dev/component-previews/study-launch-dashboard.1dfe1c809ebde3fddea0.jpg",
       "preview": "/components/study-launch-dashboard/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/v2-launch/#study-launch-dashboard",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "v2-launch",
-            "result": "No screening flag",
-            "rgb": 3.16,
-            "ratio": 1.31,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
-      "reuseReview": "/reviews/retained-components/#study-launch-dashboard",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-launch-dashboard.44123a68b21d29a83cd7.mp4",
       "useCases": [
@@ -5504,22 +5124,6 @@
       "edition": "Original production preset",
       "collection": "imported",
       "origin": "Imported from video-components (launch-skills).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/v2-launch/#study-launch-skills",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "v2-launch",
-            "result": "No screening flag",
-            "rgb": 2.97,
-            "ratio": 1.12,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Typewriter",
         "Text reveal"
@@ -5532,7 +5136,6 @@
         "Setup tutorial"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-launch-skills",
       "clip": "https://media.betterframes.dev/component-previews/study-launch-skills.470a0c7e872e942e9b04.mp4",
       "useCases": [
         "Set up an agent to ask questions about a video"
@@ -5621,22 +5224,6 @@
       "edition": "Original production preset",
       "collection": "imported",
       "origin": "Imported from video-components (launch-more).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/v2-launch/#study-launch-more",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "v2-launch",
-            "result": "No screening flag",
-            "rgb": 2.57,
-            "ratio": 1.09,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Stagger",
         "Panel reveal"
@@ -5649,7 +5236,6 @@
         "Explainer"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-launch-more",
       "clip": "https://media.betterframes.dev/component-previews/study-launch-more.520efde5b2935a38e775.mp4",
       "useCases": [
         "Introduce additional research capabilities"
@@ -5743,22 +5329,6 @@
       "edition": "Original production preset",
       "collection": "imported",
       "origin": "Imported from video-components (launch-end).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/v2-launch/#study-launch-end",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "v2-launch",
-            "result": "No screening flag",
-            "rgb": 2.54,
-            "ratio": 0.89,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal",
         "Text reveal"
@@ -5773,7 +5343,6 @@
         "Call to action"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-launch-end",
       "clip": "https://media.betterframes.dev/component-previews/study-launch-end.e53610923b069e7840dc.mp4",
       "useCases": [
         "Invite viewers to sign up for credits"
@@ -5853,10 +5422,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (agent-hook).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-agent/#study-agent-hook"
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -5870,7 +5435,6 @@
         "Product reveal"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-agent-hook",
       "clip": "https://media.betterframes.dev/component-previews/study-agent-hook.8593fc912406a074b18c.mp4",
       "useCases": [
         "Introduce a video research assistant"
@@ -5948,10 +5512,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (agent-modes).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-agent/#study-agent-modes"
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -5963,7 +5523,6 @@
         "Comparison"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-agent-modes",
       "clip": "https://media.betterframes.dev/component-previews/study-agent-modes.722a046c6a972b74aaba.mp4",
       "useCases": [
         "Compare single-video inspection with multi-video research"
@@ -6036,11 +5595,6 @@
       "posterFrame": 186,
       "poster": "https://media.betterframes.dev/component-previews/study-agent-inspect.89d586786e1145ff9f98.jpg",
       "preview": "/components/study-agent-inspect/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-agent/#study-agent-inspect"
-      },
-      "reuseReview": "/reviews/retained-components/#study-agent-inspect",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-agent-inspect.43522dfabef7c49a817f.mp4",
       "useCases": [
@@ -6115,11 +5669,6 @@
       "posterFrame": 186,
       "poster": "https://media.betterframes.dev/component-previews/study-agent-research.c4732a250fb1b895867f.jpg",
       "preview": "/components/study-agent-research/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-agent/#study-agent-research"
-      },
-      "reuseReview": "/reviews/retained-components/#study-agent-research",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-agent-research.fedba29a1daa43abfc2e.mp4",
       "useCases": [
@@ -6201,10 +5750,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (agent-cited).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-agent/#study-agent-cited"
-      },
       "motion": [
         "Cursor movement",
         "Panel reveal"
@@ -6217,7 +5762,6 @@
         "Proof point"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-agent-cited",
       "clip": "https://media.betterframes.dev/component-previews/study-agent-cited.513cebc98f798cd6a52a.mp4",
       "useCases": [
         "Jump from a cited answer to the exact frame",
@@ -6296,10 +5840,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (agent-compare).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-agent/#study-agent-compare"
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -6311,7 +5851,6 @@
         "Comparison"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-agent-compare",
       "clip": "https://media.betterframes.dev/component-previews/study-agent-compare.bf1fb5e110e6fd0dc586.mp4",
       "useCases": [
         "Compare how much two agent workflows cost and how long they take"
@@ -6392,10 +5931,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (agent-end).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-agent/#study-agent-end"
-      },
       "motion": [
         "Logo reveal",
         "Text reveal"
@@ -6409,7 +5944,6 @@
         "Call to action"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-agent-end",
       "clip": "https://media.betterframes.dev/component-previews/study-agent-end.c1a9f2a6a5e4ce95e62a.mp4",
       "useCases": [
         "Invite viewers to try a video agent"
@@ -6485,10 +6019,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (skill-hook).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-skill/#study-skill-hook"
-      },
       "motion": [
         "Typewriter"
       ],
@@ -6501,7 +6031,6 @@
         "Opening title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-skill-hook",
       "clip": "https://media.betterframes.dev/component-previews/study-skill-hook.0057fa315d936fccda7f.mp4",
       "useCases": [
         "Introduce a developer tool in a terminal"
@@ -6591,10 +6120,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (skill-install).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-skill/#study-skill-install"
-      },
       "motion": [
         "Typewriter",
         "Panel reveal"
@@ -6607,7 +6132,6 @@
         "Setup tutorial"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-skill-install",
       "clip": "https://media.betterframes.dev/component-previews/study-skill-install.444425bf707d203f1c84.mp4",
       "useCases": [
         "Install a skill with one command"
@@ -6694,10 +6218,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (skill-search).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-skill/#study-skill-search"
-      },
       "motion": [
         "Scroll",
         "Panel reveal"
@@ -6710,7 +6230,6 @@
         "Developer workflow"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-skill-search",
       "clip": "https://media.betterframes.dev/component-previews/study-skill-search.7618a0486ba2bba66640.mp4",
       "useCases": [
         "Find and compare YouTube videos from the command line"
@@ -6786,11 +6305,6 @@
       "posterFrame": 205,
       "poster": "https://media.betterframes.dev/component-previews/study-skill-frames.63563c4ff4debe500968.jpg",
       "preview": "/components/study-skill-frames/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-skill/#study-skill-frames"
-      },
-      "reuseReview": "/reviews/retained-components/#study-skill-frames",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-skill-frames.f82111f07b15deefae34.mp4",
       "useCases": [
@@ -6870,10 +6384,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (skill-answer).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-skill/#study-skill-answer"
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -6885,7 +6395,6 @@
         "Explainer"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-skill-answer",
       "clip": "https://media.betterframes.dev/component-previews/study-skill-answer.9d5b6d435b55e682bff6.mp4",
       "useCases": [
         "Explain a diagram beside the video frame it came from"
@@ -6969,10 +6478,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (skill-end).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/v2-skill/#study-skill-end"
-      },
       "motion": [
         "Logo reveal",
         "Text reveal"
@@ -6986,7 +6491,6 @@
         "Call to action"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-skill-end",
       "clip": "https://media.betterframes.dev/component-previews/study-skill-end.560c27704e37b893b3f9.mp4",
       "useCases": [
         "Close with a command viewers can use to install the tool"
@@ -7105,10 +6609,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (ParallelTasks).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-firecrawl/#study-parallel-tasks"
-      },
       "motion": [
         "Stagger",
         "Panel reveal"
@@ -7121,7 +6621,6 @@
         "Explainer"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-parallel-tasks--compact",
       "clip": "https://media.betterframes.dev/component-previews/study-parallel-tasks.89939678d06f6295e781.mp4",
       "useCases": [
         "Show an agent doing several tasks at the same time"
@@ -7256,22 +6755,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (CacheRouting).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-runinfra/#study-cache-routing",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-runinfra",
-            "result": "Adaptation",
-            "rgb": 180.42,
-            "ratio": 0.01,
-            "delta": 3.333,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Line draw"
       ],
@@ -7370,22 +6853,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (NodeGraph).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-ramp/#study-node-graph",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Adaptation",
-            "rgb": 16.85,
-            "ratio": 0,
-            "delta": 5.133,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Line draw"
       ],
@@ -7484,22 +6951,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (PixelField).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-ramp/#study-pixel-field",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Adaptation",
-            "rgb": 85.63,
-            "ratio": 0.3,
-            "delta": 3.3,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Pixelation"
       ],
@@ -7607,22 +7058,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (FileBrowser).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/004/#study-file-browser",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "004",
-            "result": "Adaptation",
-            "rgb": 38.49,
-            "ratio": 0.06,
-            "delta": 1.733,
-            "weak": 0.977,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Highlight",
         "Panel reveal"
@@ -7724,22 +7159,6 @@
       "edition": "Source-motion reconstruction",
       "origin": "Rebuilt from the ChatGPT mobile concept. Originally imported from video-components (AppListing).",
       "collection": "imported",
-      "motionReview": {
-        "status": "Rebuilt and checked",
-        "href": "/reviews/006/#study-app-listing",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "006",
-            "result": "No screening flag",
-            "rgb": 2.28,
-            "ratio": 1.02,
-            "delta": 0.133,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -7752,7 +7171,6 @@
         "Product showcase"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-app-listing",
       "clip": "https://media.betterframes.dev/component-previews/study-app-listing.ca332c518579c9600e29.mp4",
       "useCases": [
         "Show where to download a mobile app"
@@ -7857,22 +7275,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-icon-grid.1a12bd8f6490702c8312.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (IconGrid).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/006/#study-icon-grid",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "006",
-            "result": "Standalone adaptation",
-            "rgb": 64.733,
-            "ratio": 0.346,
-            "delta": 0.9,
-            "relative": true,
-            "holdFrames": 29
-          }
-        ]
-      },
       "motion": [
         "Camera zoom",
         "Highlight"
@@ -7885,7 +7287,6 @@
         "Product showcase"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-icon-grid",
       "useCases": [
         "Highlight one app on a phone home screen"
       ]
@@ -7967,10 +7368,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (TiltedComposer).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/006/#study-tilted-composer"
-      },
       "motion": [
         "Typewriter",
         "Perspective shift"
@@ -8103,10 +7500,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (PhaseQueue).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/007/#study-phase-queue"
-      },
       "motion": [
         "Stagger"
       ],
@@ -8118,8 +7511,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-phase-queue--phases",
-      "reuseReview": "/reviews/retained-components/#study-phase-queue",
       "clip": "https://media.betterframes.dev/component-previews/study-phase-queue.2f6512b0735eb83b9c6f.mp4",
       "useCases": [
         "Show how a build progresses from one phase to the next"
@@ -8241,10 +7632,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (SettingsPanel).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/007/#study-settings-panel"
-      },
       "motion": [
         "Highlight",
         "Cursor movement"
@@ -8256,8 +7643,6 @@
         "UI walkthrough"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-settings-panel--toggles",
-      "reuseReview": "/reviews/retained-components/#study-settings-panel",
       "clip": "https://media.betterframes.dev/component-previews/study-settings-panel.e9cc131dcd9cda95a976.mp4",
       "useCases": [
         "Change the languages an app supports"
@@ -8348,22 +7733,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (CheckoutSummary).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/010/#study-checkout-summary",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Adaptation",
-            "rgb": 68.83,
-            "ratio": 0.02,
-            "delta": 2.033,
-            "weak": 0.977,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -8450,22 +7819,6 @@
       "posterFrame": 117,
       "poster": "https://media.betterframes.dev/component-previews/study-media-workspace.3dcc7310f4cc19be2154.jpg",
       "preview": "/components/study-media-workspace/",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/008/#study-media-workspace",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Adaptation",
-            "rgb": 49.32,
-            "ratio": 0.08,
-            "delta": 0.133,
-            "weak": 0.939,
-            "relative": true
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-media-workspace.25edc195bb6348fd8919.mp4",
       "useCases": [
@@ -8577,22 +7930,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (AttributionDashboard).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/009/#study-attribution-dashboard",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Adaptation",
-            "rgb": 7.01,
-            "ratio": 0.05,
-            "delta": 1.367,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Line draw"
       ],
@@ -8701,10 +8038,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (EventJourney).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-event-journey"
-      },
       "motion": [
         "Stagger"
       ],
@@ -8716,7 +8049,6 @@
         "Explainer"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-event-journey",
       "clip": "https://media.betterframes.dev/component-previews/study-event-journey.329d7b82120556136d94.mp4",
       "useCases": [
         "Trace a lead from first view to booked call"
@@ -8816,10 +8148,6 @@
       ],
       "collection": "imported",
       "origin": "Imported from video-components (WorkspaceDialog).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-workspace-dialog"
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -8831,7 +8159,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "presetReview": "/reviews/preset-families/#study-workspace-dialog--dialog",
       "clip": "https://media.betterframes.dev/component-previews/study-workspace-dialog.630fd528807d141d39de.mp4",
       "useCases": [
         "Create a workspace for a new client"
@@ -8952,22 +8279,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (PhotoStrip).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/011/#study-photo-strip",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Adaptation",
-            "rgb": 40.68,
-            "ratio": 0.25,
-            "delta": 3.167,
-            "weak": 0.889,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Slide"
       ],
@@ -9062,22 +8373,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (FluidBackdrop).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/010/#study-fluid-backdrop",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Adaptation",
-            "rgb": 83.51,
-            "ratio": 0.09,
-            "delta": 0.267,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Color shift"
       ],
@@ -9177,22 +8472,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (MarkAssembly).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/012/#study-mark-assembly",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Adaptation",
-            "rgb": 15.73,
-            "ratio": 0.04,
-            "delta": 0.533,
-            "weak": 0.964,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Logo reveal",
         "Stagger"
@@ -9296,22 +8575,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (ZoomFocus).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/010/#study-zoom-focus",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Adaptation",
-            "rgb": 89.59,
-            "ratio": 1.51,
-            "delta": 0.667,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Camera zoom"
       ],
@@ -9423,22 +8686,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (ReceiptScan).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-ramp/#study-receipt-scan",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Adaptation",
-            "rgb": 70.73,
-            "ratio": 0.16,
-            "delta": 1.3,
-            "weak": 0,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Wipe"
       ],
@@ -9528,22 +8775,6 @@
       "posterFrame": 117,
       "poster": "https://media.betterframes.dev/component-previews/study-key-field3d.11d3c3d33d4e3091dc07.jpg",
       "preview": "/components/study-key-field3d/",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/012/#study-key-field3d",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Adaptation",
-            "rgb": 25.57,
-            "ratio": 0.03,
-            "delta": 1.1,
-            "weak": 1,
-            "relative": true
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-key-field3d.785f34ee65d82c71d7cc.mp4",
       "useCases": [
@@ -9630,21 +8861,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-device-stage3d.5a826506b5a09d60e037.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (DeviceStage3D).",
-      "motionReview": {
-        "status": "Compared with source",
-        "href": "/reviews/010/#study-device-stage3d",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Compared with source",
-            "rgb": 21.317,
-            "ratio": 0.628,
-            "delta": 0.017,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "3D motion",
         "Camera zoom"
@@ -9659,7 +8875,6 @@
         "Product showcase"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-device-stage3d",
       "useCases": [
         "Reveal a storefront running on a laptop"
       ]
@@ -9755,22 +8970,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (VoxelAssembly).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-voxel/#study-voxel-assembly",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-voxel",
-            "result": "Adaptation",
-            "rgb": 84.15,
-            "ratio": 0.12,
-            "delta": 2.4,
-            "weak": 0.901,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "3D motion",
         "Rotation"
@@ -9871,22 +9070,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (fluid-backdrop-rings).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/002/#study-fluid-backdrop-rings",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "002",
-            "result": "Adaptation",
-            "rgb": 156.31,
-            "ratio": 0.36,
-            "delta": 1.367,
-            "weak": 0.935,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Ripple"
       ],
@@ -9974,11 +9157,6 @@
       "posterFrame": 30,
       "poster": "https://media.betterframes.dev/component-previews/study-mosaic-pixelation.b5265a2fe67552f66bad.jpg",
       "preview": "/components/study-mosaic-pixelation/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/003/#study-mosaic-pixelation"
-      },
-      "presetReview": "/reviews/preset-families/#study-mosaic-pixelation--blocks",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-mosaic-pixelation.46361a34456f4d5c21f9.mp4",
       "presets": [
@@ -10074,17 +9252,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (MaskedHeadline).",
-      "motionReview": {
-        "status": "No verified shot interval",
-        "href": "/reviews/004/#study-masked-headline",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "004",
-            "result": "No timed comparison"
-          }
-        ]
-      },
       "motion": [
         "Mask reveal"
       ],
@@ -10177,22 +9344,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (LetterStagger).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/007/#study-letter-stagger",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "007",
-            "result": "Adaptation",
-            "rgb": 3.06,
-            "ratio": 0.07,
-            "delta": 2.4,
-            "weak": 0,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Stagger"
       ],
@@ -10288,22 +9439,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-rolling-words.2d4a309d509629d03d6a.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (RollingWords).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/ref-ramp/#study-rolling-words",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Standalone adaptation",
-            "rgb": 2.088,
-            "ratio": 0.933,
-            "delta": 0.067,
-            "relative": true,
-            "holdFrames": 28
-          }
-        ]
-      },
       "motion": [
         "Scroll",
         "Word swap"
@@ -10317,7 +9452,6 @@
         "Section title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-rolling-words",
       "useCases": [
         "Cycle through expense categories beside a brand mark"
       ]
@@ -10402,22 +9536,6 @@
       "edition": "Source-themed primitive",
       "collection": "imported",
       "origin": "Imported from video-components (Typewriter).",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/008/#study-typewriter",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Adaptation",
-            "rgb": 11.93,
-            "ratio": 0.3,
-            "delta": 4.5,
-            "weak": 0,
-            "relative": true
-          }
-        ]
-      },
       "motion": [
         "Typewriter"
       ],
@@ -10507,11 +9625,6 @@
       "posterFrame": 40,
       "poster": "https://media.betterframes.dev/component-previews/study-context-mascot.bc6a46591ba4af4c4233.jpg",
       "preview": "/components/study-context-mascot/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-nectar/#study-context-mascot"
-      },
-      "presetReview": "/reviews/preset-families/#study-context-mascot--orbit",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-context-mascot.c5b4dec2ba4d92bd6f69.mp4",
       "presets": [
@@ -10604,22 +9717,6 @@
       "posterFrame": 62,
       "poster": "https://media.betterframes.dev/component-previews/study-evidence-workspace.32f8311aa17b65eb6341.jpg",
       "preview": "/components/study-evidence-workspace/",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-nectar/#study-evidence-workspace",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Adaptation",
-            "rgb": 28.79,
-            "ratio": 0.09,
-            "delta": 0.633,
-            "weak": 0.902,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-evidence-workspace.b2a4133ae334f1e60c59.mp4",
       "useCases": [
@@ -10698,22 +9795,6 @@
       "posterFrame": 77,
       "poster": "https://media.betterframes.dev/component-previews/study-day-night-workspace.4487e903847dc88c7a4f.jpg",
       "preview": "/components/study-day-night-workspace/",
-      "motionReview": {
-        "status": "Adaptation",
-        "href": "/reviews/ref-nectar/#study-day-night-workspace",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Adaptation",
-            "rgb": 46.75,
-            "ratio": 0.67,
-            "delta": 3.867,
-            "weak": 0.773,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-day-night-workspace.005f802d65ef0b1c93be.mp4",
       "useCases": [
@@ -10799,11 +9880,6 @@
       "posterFrame": 43,
       "poster": "https://media.betterframes.dev/component-previews/study-campaign-collage.171562529de9703bc26d.jpg",
       "preview": "/components/study-campaign-collage/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-supercomputer/#study-campaign-collage"
-      },
-      "presetReview": "/reviews/preset-families/#study-campaign-collage--spread",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-campaign-collage.1ddeb6cf8643801640a4.mp4",
       "presets": [
@@ -10897,11 +9973,6 @@
       "posterFrame": 36,
       "poster": "https://media.betterframes.dev/component-previews/study-approval-workflow.346772daf06b3abb1634.jpg",
       "preview": "/components/study-approval-workflow/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-supercomputer/#study-approval-workflow"
-      },
-      "presetReview": "/reviews/preset-families/#study-approval-workflow--compact",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-approval-workflow.28997d69c48a5d1e16de.mp4",
       "presets": [
@@ -11000,10 +10071,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (raycast-01).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/004/#study-raycast-01"
-      },
       "motion": [
         "Mask reveal"
       ],
@@ -11016,7 +10083,6 @@
         "Problem statement"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-raycast-01",
       "clip": "https://media.betterframes.dev/component-previews/study-raycast-01.e006bb45a4bd5f8bfa7f.mp4",
       "useCases": [
         "Introduce a task that takes too many steps"
@@ -11097,22 +10163,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (raycast-02).",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/004/#study-raycast-02",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "004",
-            "result": "Detail differences",
-            "rgb": 14.08,
-            "ratio": 0.73,
-            "delta": 0.017,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -11199,22 +10249,6 @@
       "posterFrame": 78,
       "poster": "https://media.betterframes.dev/component-previews/study-raycast-03.c514b0cf48cda01310b1.jpg",
       "preview": "/components/study-raycast-03/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/004/#study-raycast-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "004",
-            "result": "Detail differences",
-            "rgb": 17.05,
-            "ratio": 1.02,
-            "delta": 0.017,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-raycast-03.c73de146cc171d512905.mp4",
       "useCases": [
@@ -11296,22 +10330,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (raycast-04).",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/004/#study-raycast-04",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "004",
-            "result": "Detail differences",
-            "rgb": 19.46,
-            "ratio": 2.37,
-            "delta": 0.45,
-            "weak": 0.016,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal",
         "Text reveal"
@@ -11404,22 +10422,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (raycast-05).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/004/#study-raycast-05",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "004",
-            "result": "No screening flag",
-            "rgb": 13.83,
-            "ratio": 0.51,
-            "delta": 0.55,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Slide",
         "Light sweep"
@@ -11502,22 +10504,6 @@
       "posterFrame": 113,
       "poster": "https://media.betterframes.dev/component-previews/study-raycast-06.b93e04118614fb2eb815.jpg",
       "preview": "/components/study-raycast-06/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/004/#study-raycast-06",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "004",
-            "result": "Detail differences",
-            "rgb": 21.46,
-            "ratio": 1.28,
-            "delta": 1.5,
-            "weak": 0.349,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-raycast-06.03856175d58d38902353.mp4",
       "useCases": [
@@ -11587,11 +10573,6 @@
       "posterFrame": 93,
       "poster": "https://media.betterframes.dev/component-previews/study-raycast-08.9e9d863f837707a3ba49.jpg",
       "preview": "/components/study-raycast-08/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/004/#study-raycast-08"
-      },
-      "reuseReview": "/reviews/retained-components/#study-raycast-08",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-raycast-08.4876814d8a32098b8fd1.mp4",
       "useCases": [
@@ -11673,22 +10654,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-01).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/007/#study-shipper-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "007",
-            "result": "Motion shortfall",
-            "rgb": 1.27,
-            "ratio": 0.41,
-            "delta": 0,
-            "weak": 0.5,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal",
         "Highlight"
@@ -11781,22 +10746,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-02).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/007/#study-shipper-02",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "007",
-            "result": "No screening flag",
-            "rgb": 2.02,
-            "ratio": 0.97,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -11891,10 +10840,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-03).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/007/#study-shipper-03"
-      },
       "motion": [
         "Typewriter"
       ],
@@ -11906,7 +10851,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-shipper-03",
       "clip": "https://media.betterframes.dev/component-previews/study-shipper-03.1ca5080ec76fae8378cb.mp4",
       "useCases": [
         "Describe a car rental app in a prompt"
@@ -11975,11 +10919,6 @@
       "posterFrame": 36,
       "poster": "https://media.betterframes.dev/component-previews/study-shipper-06.a823698946230ba6b34b.jpg",
       "preview": "/components/study-shipper-06/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/007/#study-shipper-06"
-      },
-      "reuseReview": "/reviews/retained-components/#study-shipper-06",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-shipper-06.0d2415cc3fbee3374ef9.mp4",
       "useCases": [
@@ -12061,22 +11000,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-08).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/007/#study-shipper-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "007",
-            "result": "No screening flag",
-            "rgb": 6.03,
-            "ratio": 1.23,
-            "delta": 0,
-            "weak": 0.256,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -12167,22 +11090,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-10).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/007/#study-shipper-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "007",
-            "result": "No screening flag",
-            "rgb": 2.11,
-            "ratio": 2.83,
-            "delta": 0.75,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Cursor movement",
         "Highlight"
@@ -12289,10 +11196,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-11).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/007/#study-shipper-11"
-      },
       "motion": [
         "Line draw"
       ],
@@ -12305,7 +11208,6 @@
         "Proof point"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-shipper-11",
       "clip": "https://media.betterframes.dev/component-previews/study-shipper-11.bca4604f13eeea3a5295.mp4",
       "useCases": [
         "Review an app's analytics on a desktop monitor"
@@ -12386,22 +11288,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-12).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/007/#study-shipper-12",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "007",
-            "result": "No screening flag",
-            "rgb": 1.17,
-            "ratio": 0.76,
-            "delta": 0.083,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Word swap"
       ],
@@ -12493,22 +11379,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (shipper-13).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/007/#study-shipper-13",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "007",
-            "result": "No screening flag",
-            "rgb": 0.33,
-            "ratio": 1.73,
-            "delta": 0.042,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -12603,10 +11473,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (fal-01).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/008/#study-fal-01"
-      },
       "motion": [
         "Text reveal"
       ],
@@ -12618,7 +11484,6 @@
         "Opening title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-fal-01",
       "clip": "https://media.betterframes.dev/component-previews/study-fal-01.f9fffa74ef893d667a91.mp4",
       "useCases": [
         "Announce a new plugin"
@@ -12700,10 +11565,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (fal-03).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/008/#study-fal-03"
-      },
       "motion": [
         "Typewriter"
       ],
@@ -12715,7 +11576,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-fal-03",
       "clip": "https://media.betterframes.dev/component-previews/study-fal-03.783e4fe129a5d99ea2ef.mp4",
       "useCases": [
         "Describe the image you want an AI to generate"
@@ -12799,22 +11659,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (fal-04).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/008/#study-fal-04",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Peak timing differs",
-            "rgb": 5.04,
-            "ratio": 0.94,
-            "delta": 0.267,
-            "weak": 0.077,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Slide",
         "Typewriter"
@@ -12909,22 +11753,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-fal-06.f79ae6cf50aad77f42e8.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (fal-06).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/008/#study-fal-06",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Standalone adaptation",
-            "rgb": 3.026,
-            "ratio": 1.238,
-            "delta": 1.3,
-            "relative": true,
-            "holdFrames": 26
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -13011,22 +11839,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-fal-07.2808191433977ac24c2b.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (fal-07).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/008/#study-fal-07",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Standalone adaptation",
-            "rgb": 12.798,
-            "ratio": 0.318,
-            "delta": 0.733,
-            "relative": true,
-            "holdFrames": 42
-          }
-        ]
-      },
       "motion": [
         "Focus",
         "Panel reveal"
@@ -13118,10 +11930,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (fal-08).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/008/#study-fal-08"
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -13133,7 +11941,6 @@
         "Feature demo"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-fal-08",
       "clip": "https://media.betterframes.dev/component-previews/study-fal-08.bec27eeb2f09fd31a5f1.mp4",
       "useCases": [
         "Request a variation of a generated image"
@@ -13215,22 +12022,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (fal-10).",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/008/#study-fal-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Composition differs",
-            "rgb": 54.77,
-            "ratio": 1.2,
-            "delta": 2.033,
-            "weak": 0.321,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -13323,10 +12114,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (fal-11).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/008/#study-fal-11"
-      },
       "motion": [
         "Cursor movement",
         "Panel reveal"
@@ -13339,7 +12126,6 @@
         "UI walkthrough"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-fal-11",
       "clip": "https://media.betterframes.dev/component-previews/study-fal-11.f08dbc3969a72ecc6622.mp4",
       "useCases": [
         "Navigate between sections of a media library"
@@ -13423,22 +12209,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (fal-12).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/008/#study-fal-12",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "008",
-            "result": "Motion shortfall",
-            "rgb": 29.8,
-            "ratio": 0.27,
-            "delta": 1.833,
-            "weak": 0.708,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -13531,10 +12301,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (fal-13).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/008/#study-fal-13"
-      },
       "motion": [
         "Text reveal"
       ],
@@ -13546,7 +12312,6 @@
         "Call to action"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-fal-13",
       "clip": "https://media.betterframes.dev/component-previews/study-fal-13.23ab5746571830837369.mp4",
       "useCases": [
         "Tell viewers where a plugin is available"
@@ -13627,22 +12392,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (fal-14).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/008/#study-fal-14",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "008",
-            "result": "No screening flag",
-            "rgb": 3.72,
-            "ratio": 0.41,
-            "delta": 0.067,
-            "weak": 0.25,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -13743,22 +12492,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (mobile-01).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/006/#study-mobile-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "006",
-            "result": "No screening flag",
-            "rgb": 6.37,
-            "ratio": 0.81,
-            "delta": 0.067,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -13856,10 +12589,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (mobile-03).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/006/#study-mobile-03"
-      },
       "motion": [
         "Scale",
         "Perspective shift"
@@ -13872,7 +12601,6 @@
         "Feature demo"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-mobile-03",
       "clip": "https://media.betterframes.dev/component-previews/study-mobile-03.f800d0f9f44c9bd7c694.mp4",
       "useCases": [
         "Ask a question from a phone"
@@ -13961,10 +12689,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (mobile-06).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/006/#study-mobile-06"
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -13977,7 +12701,6 @@
         "End card"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-mobile-06",
       "clip": "https://media.betterframes.dev/component-previews/study-mobile-06.7f56ea68053c4447d614.mp4",
       "useCases": [
         "Introduce ChatGPT by name"
@@ -14055,11 +12778,6 @@
       "posterFrame": 185,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-01.825ca59dcfbe4015f52a.jpg",
       "preview": "/components/study-cinetic-01/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/012/#study-cinetic-01"
-      },
-      "reuseReview": "/reviews/retained-components/#study-cinetic-01",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-01.c178bcc2253afccf6360.mp4",
       "useCases": [
@@ -14137,22 +12855,6 @@
       "posterFrame": 185,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-02.6e80f15f4d7e081f7287.jpg",
       "preview": "/components/study-cinetic-02/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/012/#study-cinetic-02",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Detail differences",
-            "rgb": 20.41,
-            "ratio": 0.58,
-            "delta": 0.133,
-            "weak": 0.362,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-02.155af91eb8e962825990.mp4",
       "useCases": [
@@ -14229,11 +12931,6 @@
       "posterFrame": 129,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-03.4ebb9f07ede1455b6782.jpg",
       "preview": "/components/study-cinetic-03/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/012/#study-cinetic-03"
-      },
-      "reuseReview": "/reviews/retained-components/#study-cinetic-03",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-03.2c048bf1c24334345d4d.mp4",
       "useCases": [
@@ -14310,22 +13007,6 @@
       "posterFrame": 136,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-04.b540cf7e29b901627c59.jpg",
       "preview": "/components/study-cinetic-04/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/012/#study-cinetic-04",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Motion shortfall",
-            "rgb": 30.43,
-            "ratio": 0.41,
-            "delta": 2.717,
-            "weak": 0.481,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-04.0bf389679efe7c29b07d.mp4",
       "useCases": [
@@ -14402,22 +13083,6 @@
       "posterFrame": 147,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-05.d353c5ef2677fd6d09b8.jpg",
       "preview": "/components/study-cinetic-05/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/012/#study-cinetic-05",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Detail differences",
-            "rgb": 25.31,
-            "ratio": 1.07,
-            "delta": 0.85,
-            "weak": 0.028,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-05.92a2683f6cc61fa1a575.mp4",
       "useCases": [
@@ -14495,22 +13160,6 @@
       "posterFrame": 84,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-06.34c16b8f626ce461b9f8.jpg",
       "preview": "/components/study-cinetic-06/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/012/#study-cinetic-06",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Detail differences",
-            "rgb": 22,
-            "ratio": 0.49,
-            "delta": 0.033,
-            "weak": 0.29,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-06.45aa0ff297dc7994ba39.mp4",
       "useCases": [
@@ -14588,22 +13237,6 @@
       "posterFrame": 104,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-07.938f4a1badf91843cb93.jpg",
       "preview": "/components/study-cinetic-07/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/012/#study-cinetic-07",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Detail differences",
-            "rgb": 28.9,
-            "ratio": 1.54,
-            "delta": 0.183,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-07.b04a4a135977c87c7c84.mp4",
       "useCases": [
@@ -14680,22 +13313,6 @@
       "posterFrame": 137,
       "poster": "https://media.betterframes.dev/component-previews/study-cinetic-08.aa1193734c779423e73d.jpg",
       "preview": "/components/study-cinetic-08/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/012/#study-cinetic-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "012",
-            "result": "Motion shortfall",
-            "rgb": 21.27,
-            "ratio": 0.36,
-            "delta": 3.267,
-            "weak": 0.538,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-cinetic-08.33d0f6750905f313f3a6.mp4",
       "useCases": [
@@ -14809,10 +13426,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-01).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-ramp/#study-ramp-01"
-      },
       "motion": [
         "Typewriter",
         "Camera zoom"
@@ -14826,7 +13439,6 @@
         "Opening title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-ramp-01",
       "clip": "https://media.betterframes.dev/component-previews/study-ramp-01.dfae76f8d93183ff6aeb.mp4",
       "useCases": [
         "Introduce a month's expenses at a glance"
@@ -14903,11 +13515,6 @@
       "posterFrame": 46,
       "poster": "https://media.betterframes.dev/component-previews/study-ramp-02.1d3e02e5e1f93861c481.jpg",
       "preview": "/components/study-ramp-02/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-ramp/#study-ramp-02"
-      },
-      "reuseReview": "/reviews/retained-components/#study-ramp-02",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-ramp-02.b5993b9aba57eaa13470.mp4",
       "useCases": [
@@ -15022,22 +13629,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-03).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-ramp/#study-ramp-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "No screening flag",
-            "rgb": 7.02,
-            "ratio": 0.74,
-            "delta": 0,
-            "weak": 0.125,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Stack"
       ],
@@ -15121,22 +13712,6 @@
       "posterFrame": 20,
       "poster": "https://media.betterframes.dev/component-previews/study-ramp-04.1a9a136967cfd3ada1a4.jpg",
       "preview": "/components/study-ramp-04/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-ramp/#study-ramp-04",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Motion shortfall",
-            "rgb": 2.83,
-            "ratio": 0.77,
-            "delta": 0.867,
-            "weak": 0.647,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-ramp-04.d7b0866609ba5ff59df3.mp4",
       "useCases": [
@@ -15216,21 +13791,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-ramp-07.8e16d8eb007a321d98fe.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-07).",
-      "motionReview": {
-        "status": "Compared with source",
-        "href": "/reviews/ref-ramp/#study-ramp-07",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Compared with source",
-            "rgb": 2.301,
-            "ratio": 1.234,
-            "delta": 0.033,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal",
         "Stagger"
@@ -15317,22 +13877,6 @@
       "posterFrame": 42,
       "poster": "https://media.betterframes.dev/component-previews/study-ramp-09.03f1c59eb6f6f6f9fcec.jpg",
       "preview": "/components/study-ramp-09/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-ramp/#study-ramp-09",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "No screening flag",
-            "rgb": 4.97,
-            "ratio": 1.3,
-            "delta": 0,
-            "weak": 0.029,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-ramp-09.1f6aba497b11f0ae222e.mp4",
       "useCases": [
@@ -15448,22 +13992,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-10).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-ramp/#study-ramp-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Peak timing differs",
-            "rgb": 7.71,
-            "ratio": 2.28,
-            "delta": 0.167,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Camera pan",
         "Line draw"
@@ -15592,22 +14120,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-11).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-ramp/#study-ramp-11",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Peak timing differs",
-            "rgb": 10.01,
-            "ratio": 1.68,
-            "delta": 0.1,
-            "weak": 0.267,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -15691,22 +14203,6 @@
       "posterFrame": 45,
       "poster": "https://media.betterframes.dev/component-previews/study-ramp-12.73d57cf1196d580314c2.jpg",
       "preview": "/components/study-ramp-12/",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-ramp/#study-ramp-12",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Peak timing differs",
-            "rgb": 3.66,
-            "ratio": 3.27,
-            "delta": 1.467,
-            "weak": 0.05,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-ramp-12.477474541d6825f924f7.mp4",
       "useCases": [
@@ -15820,22 +14316,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-13).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-ramp/#study-ramp-13",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "No screening flag",
-            "rgb": 2.86,
-            "ratio": 0.99,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Slide"
       ],
@@ -15960,22 +14440,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-14).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-ramp/#study-ramp-14",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Motion shortfall",
-            "rgb": 2.68,
-            "ratio": 0.94,
-            "delta": 1,
-            "weak": 0.583,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Scale",
         "Slide"
@@ -16100,22 +14564,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-16).",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/ref-ramp/#study-ramp-16",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Detail differences",
-            "rgb": 23.04,
-            "ratio": 5.99,
-            "delta": 1.033,
-            "weak": 0.308,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -16236,10 +14684,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-17).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-ramp/#study-ramp-17"
-      },
       "motion": [
         "Mask reveal",
         "Slide"
@@ -16252,7 +14696,6 @@
         "Section title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-ramp-17",
       "clip": "https://media.betterframes.dev/component-previews/study-ramp-17.7c80ca3cf5080691b4a7.mp4",
       "useCases": [
         "Emphasize a spending claim with oversized text"
@@ -16367,22 +14810,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (ramp-19).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-ramp/#study-ramp-19",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-ramp",
-            "result": "Motion shortfall",
-            "rgb": 1.37,
-            "ratio": 0.78,
-            "delta": 0.6,
-            "weak": 0.5,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Line draw",
         "Logo reveal"
@@ -16481,10 +14908,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-01).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-pulse-01"
-      },
       "motion": [
         "Count up",
         "Text reveal"
@@ -16497,7 +14920,6 @@
         "Metric highlight"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-pulse-01",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-01.8eec3fb92be0fadc1877.mp4",
       "useCases": [
         "Show new leads accumulating in a headline"
@@ -16580,10 +15002,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-05).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-pulse-05"
-      },
       "motion": [
         "Stagger",
         "Slide"
@@ -16597,7 +15015,6 @@
         "Explainer"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-pulse-05",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-05.f58ad3f4653080eeca79.mp4",
       "useCases": [
         "Show conversions arriving in real time"
@@ -16683,22 +15100,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-06).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/009/#study-pulse-06",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Peak timing differs",
-            "rgb": 2.19,
-            "ratio": 0.66,
-            "delta": 1.4,
-            "weak": 0.333,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal"
       ],
@@ -16795,10 +15196,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-07).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-pulse-07"
-      },
       "motion": [
         "Slide"
       ],
@@ -16809,7 +15206,6 @@
         "Comparison"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-pulse-07",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-07.95ac187cac68e78156a4.mp4",
       "useCases": [
         "Compare two videos side by side"
@@ -16903,22 +15299,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-09).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/009/#study-pulse-09",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Motion shortfall",
-            "rgb": 13.85,
-            "ratio": 0.33,
-            "delta": 0.067,
-            "weak": 0.425,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -17016,22 +15396,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-10).",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/009/#study-pulse-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Detail differences",
-            "rgb": 16.49,
-            "ratio": 0.94,
-            "delta": 0.067,
-            "weak": 0.1,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -17129,22 +15493,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-11).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/009/#study-pulse-11",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Peak timing differs",
-            "rgb": 8.21,
-            "ratio": 1.13,
-            "delta": 1.333,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -17244,22 +15592,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-12).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/009/#study-pulse-12",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "No screening flag",
-            "rgb": 3.53,
-            "ratio": 1.26,
-            "delta": 0.067,
-            "weak": 0.222,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Scroll"
       ],
@@ -17359,22 +15691,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-13).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/009/#study-pulse-13",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "No screening flag",
-            "rgb": 1.89,
-            "ratio": 3.05,
-            "delta": 0.167,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal",
         "Logo reveal"
@@ -17460,22 +15776,6 @@
       "posterFrame": 41,
       "poster": "https://media.betterframes.dev/component-previews/study-pulse-14.6f5ed38b28506a6768db.jpg",
       "preview": "/components/study-pulse-14/",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/009/#study-pulse-14",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Peak timing differs",
-            "rgb": 5.79,
-            "ratio": 1,
-            "delta": 1.867,
-            "weak": 0.2,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-14.ff1298750bbb67e1dd72.mp4",
       "useCases": [
@@ -17563,22 +15863,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-15).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/009/#study-pulse-15",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "No screening flag",
-            "rgb": 7.28,
-            "ratio": 1.26,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal",
         "Slide"
@@ -17672,22 +15956,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-17).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/009/#study-pulse-17",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Motion shortfall",
-            "rgb": 21.88,
-            "ratio": 0.13,
-            "delta": 0.067,
-            "weak": 0.788,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Highlight",
         "Camera pan"
@@ -17775,11 +16043,6 @@
       "posterFrame": 63,
       "poster": "https://media.betterframes.dev/component-previews/study-pulse-18.a1ecc1eb9630f1cf2bc8.jpg",
       "preview": "/components/study-pulse-18/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-pulse-18"
-      },
-      "reuseReview": "/reviews/retained-components/#study-pulse-18",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-18.d231be955c1db43b840d.mp4",
       "useCases": [
@@ -17851,11 +16114,6 @@
       "posterFrame": 45,
       "poster": "https://media.betterframes.dev/component-previews/study-pulse-19.2cac344b0136542969d5.jpg",
       "preview": "/components/study-pulse-19/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-pulse-19"
-      },
-      "reuseReview": "/reviews/retained-components/#study-pulse-19",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-19.5a407ff1978681fcdddf.mp4",
       "useCases": [
@@ -17942,10 +16200,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-20).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-pulse-20"
-      },
       "motion": [
         "Slide",
         "Color shift"
@@ -17958,7 +16212,6 @@
         "Status feedback"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-pulse-20",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-20.c30ed7b2dc9adbe95344.mp4",
       "useCases": [
         "Show a new sales call being booked"
@@ -18040,10 +16293,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-21).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/009/#study-pulse-21"
-      },
       "motion": [
         "Cursor movement",
         "Panel reveal"
@@ -18056,7 +16305,6 @@
         "UI walkthrough"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-pulse-21",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-21.c23655841b009d2f08ce.mp4",
       "useCases": [
         "Look up a prospect's details"
@@ -18142,22 +16390,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-22).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/009/#study-pulse-22",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Motion shortfall",
-            "rgb": 13.39,
-            "ratio": 0.81,
-            "delta": 0.533,
-            "weak": 0.545,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Scroll"
       ],
@@ -18255,22 +16487,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-24).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/009/#study-pulse-24",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Motion shortfall",
-            "rgb": 6.16,
-            "ratio": 0.35,
-            "delta": 0.133,
-            "weak": 0.833,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Highlight"
       ],
@@ -18367,22 +16583,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-26).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/009/#study-pulse-26",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "Motion shortfall",
-            "rgb": 10.16,
-            "ratio": 0.4,
-            "delta": 0,
-            "weak": 0.593,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -18471,22 +16671,6 @@
       "posterFrame": 62,
       "poster": "https://media.betterframes.dev/component-previews/study-pulse-27.2f39e340c383390de7ec.jpg",
       "preview": "/components/study-pulse-27/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/009/#study-pulse-27",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "No screening flag",
-            "rgb": 7.09,
-            "ratio": 0.39,
-            "delta": 0.067,
-            "weak": 0.267,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-pulse-27.7f90086611c2cbf41418.mp4",
       "useCases": [
@@ -18573,22 +16757,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (pulse-28).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/009/#study-pulse-28",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "009",
-            "result": "No screening flag",
-            "rgb": 1.55,
-            "ratio": 1.74,
-            "delta": 0.133,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Highlight"
       ],
@@ -18704,22 +16872,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (forge-01).",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/010/#study-forge-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Detail differences",
-            "rgb": 20.37,
-            "ratio": 0.9,
-            "delta": 0.183,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal",
         "Color shift"
@@ -18837,22 +16989,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (forge-03).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/010/#study-forge-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "010",
-            "result": "No screening flag",
-            "rgb": 9.54,
-            "ratio": 0.52,
-            "delta": 0.05,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Count up"
       ],
@@ -18949,22 +17085,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-forge-04.4e8dbf0165b4190fc97c.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (forge-04).",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/010/#study-forge-04",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Standalone adaptation",
-            "rgb": 10.646,
-            "ratio": 0.847,
-            "delta": 0.017,
-            "relative": true,
-            "holdFrames": 48
-          }
-        ]
-      },
       "motion": [
         "Typewriter",
         "Wipe"
@@ -19053,11 +17173,6 @@
       "posterFrame": 91,
       "poster": "https://media.betterframes.dev/component-previews/study-forge-05.a660b87d921656371a54.jpg",
       "preview": "/components/study-forge-05/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/010/#study-forge-05"
-      },
-      "reuseReview": "/reviews/retained-components/#study-forge-05",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-forge-05.8f12a07ca4997b4f0b1f.mp4",
       "useCases": [
@@ -19136,22 +17251,6 @@
       "posterFrame": 71,
       "poster": "https://media.betterframes.dev/component-previews/study-forge-06.fdfbb41188d922ddfb9e.jpg",
       "preview": "/components/study-forge-06/",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/010/#study-forge-06",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Composition differs",
-            "rgb": 40.77,
-            "ratio": 1.09,
-            "delta": 1.517,
-            "weak": 0.188,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-forge-06.eb506f562ff0ec3a2820.mp4",
       "useCases": [
@@ -19246,22 +17345,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (forge-08).",
-      "motionReview": {
-        "status": "Rebuilt and checked",
-        "href": "/reviews/010/#study-forge-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Detail differences",
-            "rgb": 22.56,
-            "ratio": 0.96,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Slide",
         "Text reveal"
@@ -19383,10 +17466,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (forge-09).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/010/#study-forge-09"
-      },
       "motion": [
         "Typewriter",
         "Camera zoom"
@@ -19399,7 +17478,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-forge-09",
       "clip": "https://media.betterframes.dev/component-previews/study-forge-09.bba1bd56181900d4f7bb.mp4",
       "useCases": [
         "Ask for a custom checkout page"
@@ -19483,10 +17561,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-forge-11.73518bbff33ea84abaa2.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (forge-11).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/010/#study-forge-11"
-      },
       "motion": [
         "Cursor movement",
         "Mask reveal"
@@ -19498,7 +17572,6 @@
         "Scene transition"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-forge-11",
       "useCases": [
         "Move from clicking send into the resulting screen"
       ]
@@ -19574,22 +17647,6 @@
       "posterFrame": 58,
       "poster": "https://media.betterframes.dev/component-previews/study-forge-13.f41ae66a102d51bed07b.jpg",
       "preview": "/components/study-forge-13/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/010/#study-forge-13",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Motion shortfall",
-            "rgb": 56.54,
-            "ratio": 0.24,
-            "delta": 0.667,
-            "weak": 0.696,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-forge-13.be7855f4f9b75b5812b3.mp4",
       "useCases": [
@@ -19667,22 +17724,6 @@
       "posterFrame": 25,
       "poster": "https://media.betterframes.dev/component-previews/study-forge-14.5f5b191aea30fc999704.jpg",
       "preview": "/components/study-forge-14/",
-      "motionReview": {
-        "status": "Standalone adaptation",
-        "href": "/reviews/010/#study-forge-14",
-        "scope": "adaptation",
-        "checks": [
-          {
-            "film": "010",
-            "result": "Standalone adaptation",
-            "rgb": 15.267,
-            "ratio": 0.574,
-            "delta": 0.35,
-            "relative": true,
-            "holdFrames": 58
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-forge-14.616d6c3b43e5c71e40c6.mp4",
       "useCases": [
@@ -19763,22 +17804,6 @@
       "posterFrame": 75,
       "poster": "https://media.betterframes.dev/component-previews/study-forge-16.0f11c53003625c4a95cc.jpg",
       "preview": "/components/study-forge-16/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/010/#study-forge-16",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "010",
-            "result": "No screening flag",
-            "rgb": 13,
-            "ratio": 0.91,
-            "delta": 1.067,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-forge-16.f8f478a36ddb74f694a2.mp4",
       "useCases": [
@@ -19880,22 +17905,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-01).",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/011/#study-jusk-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Composition differs",
-            "rgb": 38.92,
-            "ratio": 0.83,
-            "delta": 0.067,
-            "weak": 0.292,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Stack"
       ],
@@ -20012,10 +18021,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-02).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/011/#study-jusk-02"
-      },
       "motion": [
         "Text reveal"
       ],
@@ -20027,7 +18032,6 @@
         "Problem statement"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-jusk-02",
       "clip": "https://media.betterframes.dev/component-previews/study-jusk-02.1d501b2563ced4b15b33.mp4",
       "useCases": [
         "Ask why employees keep asking the same questions"
@@ -20134,22 +18138,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-03).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/011/#study-jusk-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "No screening flag",
-            "rgb": 11.02,
-            "ratio": 1.08,
-            "delta": 0.601,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -20267,10 +18255,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-04).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/011/#study-jusk-04"
-      },
       "motion": [
         "Stagger"
       ],
@@ -20282,7 +18266,6 @@
         "Problem statement"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-jusk-04",
       "clip": "https://media.betterframes.dev/component-previews/study-jusk-04.4a6819042e1c1593db33.mp4",
       "useCases": [
         "Show repeated questions piling up"
@@ -20384,10 +18367,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-05).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/011/#study-jusk-05"
-      },
       "motion": [
         "Stagger",
         "Count up"
@@ -20400,7 +18379,6 @@
         "Metric highlight"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-jusk-05",
       "clip": "https://media.betterframes.dev/component-previews/study-jusk-05.cc80db3b4ee0c2131b16.mp4",
       "useCases": [
         "Show the cost of training employees"
@@ -20502,22 +18480,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-06).",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/011/#study-jusk-06",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Composition differs",
-            "rgb": 49.74,
-            "ratio": 0.64,
-            "delta": 1.602,
-            "weak": 0.247,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Stagger",
         "Panel reveal"
@@ -20633,22 +18595,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-07).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/011/#study-jusk-07",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "No screening flag",
-            "rgb": 2.51,
-            "ratio": 1.63,
-            "delta": 0.4,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -20761,22 +18707,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-08).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/011/#study-jusk-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Motion shortfall",
-            "rgb": 46.06,
-            "ratio": 0.39,
-            "delta": 0.534,
-            "weak": 0.548,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -20889,22 +18819,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-09).",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/011/#study-jusk-09",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Composition differs",
-            "rgb": 60.91,
-            "ratio": 1.43,
-            "delta": 0.1,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -21017,22 +18931,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-10).",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/011/#study-jusk-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Composition differs",
-            "rgb": 62.54,
-            "ratio": 0.78,
-            "delta": 1.502,
-            "weak": 0.317,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -21144,22 +19042,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-11).",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/011/#study-jusk-11",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Composition differs",
-            "rgb": 70.95,
-            "ratio": 2.3,
-            "delta": 0.033,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal"
       ],
@@ -21270,22 +19152,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-12).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/011/#study-jusk-12",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Motion shortfall",
-            "rgb": 56.61,
-            "ratio": 0.38,
-            "delta": 0.167,
-            "weak": 0.578,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal"
       ],
@@ -21397,22 +19263,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-13).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/011/#study-jusk-13",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "Peak timing differs",
-            "rgb": 4.06,
-            "ratio": 1.06,
-            "delta": 0.2,
-            "weak": 0.194,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Slide",
         "Word swap"
@@ -21530,10 +19380,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (jusk-15).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/011/#study-jusk-15"
-      },
       "motion": [
         "Text reveal"
       ],
@@ -21545,7 +19391,6 @@
         "Section title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-jusk-15",
       "clip": "https://media.betterframes.dev/component-previews/study-jusk-15.d168a80b68c87f20bd0d.mp4",
       "useCases": [
         "Emphasize how quickly something happens"
@@ -21621,22 +19466,6 @@
       "posterFrame": 9,
       "poster": "https://media.betterframes.dev/component-previews/study-jusk-16.28deaa08f9dd79970ebf.jpg",
       "preview": "/components/study-jusk-16/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/011/#study-jusk-16",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "011",
-            "result": "No screening flag",
-            "rgb": 11.38,
-            "ratio": 1.79,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-jusk-16.d38fb9f9ab7518a03309.mp4",
       "useCases": [
@@ -21711,22 +19540,6 @@
       "posterFrame": 57,
       "poster": "https://media.betterframes.dev/component-previews/study-vercel-01.64aa3c2eb6b5cee63da1.jpg",
       "preview": "/components/study-vercel-01/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/001/#study-vercel-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "001",
-            "result": "No screening flag",
-            "rgb": 0.49,
-            "ratio": 1.1,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-vercel-01.2f0a25d811df09917797.mp4",
       "useCases": [
@@ -21812,22 +19625,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (vercel-02).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/001/#study-vercel-02",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "001",
-            "result": "No screening flag",
-            "rgb": 0.68,
-            "ratio": 1.06,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -21924,22 +19721,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (vercel-03).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/001/#study-vercel-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "001",
-            "result": "No screening flag",
-            "rgb": 1.64,
-            "ratio": 1.17,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -22037,22 +19818,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (vercel-08).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/001/#study-vercel-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "001",
-            "result": "No screening flag",
-            "rgb": 0.31,
-            "ratio": 1.05,
-            "delta": 0.033,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -22138,22 +19903,6 @@
       "posterFrame": 149,
       "poster": "https://media.betterframes.dev/component-previews/study-oneplace-01.6e106593928d0d95b797.jpg",
       "preview": "/components/study-oneplace-01/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/002/#study-oneplace-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "002",
-            "result": "No screening flag",
-            "rgb": 2.3,
-            "ratio": 0.94,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-oneplace-01.66fe00a8cf654517ac4d.mp4",
       "useCases": [
@@ -22236,22 +19985,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (oneplace-02).",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/002/#study-oneplace-02",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "002",
-            "result": "Detail differences",
-            "rgb": 15.62,
-            "ratio": 0.93,
-            "delta": 0.067,
-            "weak": 0.222,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Typewriter",
         "Expand",
@@ -22353,10 +20086,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (oneplace-03).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/002/#study-oneplace-03"
-      },
       "motion": [
         "Typewriter",
         "Camera zoom"
@@ -22368,7 +20097,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-oneplace-03",
       "clip": "https://media.betterframes.dev/component-previews/study-oneplace-03.325f9111bb331e8b510d.mp4",
       "useCases": [
         "Commission a poster series through a prompt"
@@ -22439,10 +20167,6 @@
       "posterFrame": 105,
       "poster": "https://media.betterframes.dev/component-previews/study-oneplace-05.464c92143dd31a79e917.jpg",
       "preview": "/components/study-oneplace-05/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/002/#study-oneplace-05"
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-oneplace-05.3c8bfcf1311331a5c189.mp4",
       "useCases": [
@@ -22517,22 +20241,6 @@
       "posterFrame": 107,
       "poster": "https://media.betterframes.dev/component-previews/study-oneplace-07.91c6b872eda863fe6bcb.jpg",
       "preview": "/components/study-oneplace-07/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/002/#study-oneplace-07",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "002",
-            "result": "Motion shortfall",
-            "rgb": 13.92,
-            "ratio": 0.26,
-            "delta": 1.533,
-            "weak": 0.905,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-oneplace-07.4844b5faee3f2c695828.mp4",
       "useCases": [
@@ -22620,10 +20328,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (oneplace-08).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/002/#study-oneplace-08"
-      },
       "motion": [
         "Word swap"
       ],
@@ -22635,7 +20339,6 @@
         "Section title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-oneplace-08",
       "clip": "https://media.betterframes.dev/component-previews/study-oneplace-08.ef3ed46b68eccaa457e2.mp4",
       "useCases": [
         "Build a closing statement over outdoor footage"
@@ -22724,10 +20427,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (oneplace-09).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/002/#study-oneplace-09"
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -22740,7 +20439,6 @@
         "End card"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-oneplace-09",
       "clip": "https://media.betterframes.dev/component-previews/study-oneplace-09.d800dd0163119521ca70.mp4",
       "useCases": [
         "Reveal a brand against a natural background"
@@ -22815,22 +20513,6 @@
       "posterFrame": 22,
       "poster": "https://media.betterframes.dev/component-previews/study-tastegraph-02.b92f6c10ee250925152b.jpg",
       "preview": "/components/study-tastegraph-02/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/003/#study-tastegraph-02",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "003",
-            "result": "No screening flag",
-            "rgb": 8.7,
-            "ratio": 0.94,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-tastegraph-02.f84d5730e498a4e99d58.mp4",
       "useCases": [
@@ -22917,22 +20599,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (tastegraph-03).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/003/#study-tastegraph-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "003",
-            "result": "No screening flag",
-            "rgb": 7.77,
-            "ratio": 0.79,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -23020,22 +20686,6 @@
       "posterFrame": 54,
       "poster": "https://media.betterframes.dev/component-previews/study-tastegraph-04.a978dd5905f588702b37.jpg",
       "preview": "/components/study-tastegraph-04/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/003/#study-tastegraph-04",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "003",
-            "result": "No screening flag",
-            "rgb": 11.56,
-            "ratio": 0.97,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-tastegraph-04.1c9424e40d09179f371b.mp4",
       "useCases": [
@@ -23123,22 +20773,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (tastegraph-05).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/003/#study-tastegraph-05",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "003",
-            "result": "Peak timing differs",
-            "rgb": 9.48,
-            "ratio": 1.59,
-            "delta": 0.733,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Typewriter"
       ],
@@ -23231,22 +20865,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (tastegraph-06).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/003/#study-tastegraph-06",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "003",
-            "result": "No screening flag",
-            "rgb": 9.09,
-            "ratio": 1.59,
-            "delta": 0.067,
-            "weak": 0.1,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Highlight"
       ],
@@ -23326,11 +20944,6 @@
       "posterFrame": 32,
       "poster": "https://media.betterframes.dev/component-previews/study-tastegraph-07.95273358cc2c50614751.jpg",
       "preview": "/components/study-tastegraph-07/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/003/#study-tastegraph-07"
-      },
-      "reuseReview": "/reviews/retained-components/#study-tastegraph-07",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-tastegraph-07.a58bf1c12c7b5d2a9046.mp4",
       "useCases": [
@@ -23406,11 +21019,6 @@
       "posterFrame": 32,
       "poster": "https://media.betterframes.dev/component-previews/study-tastegraph-08.cb355af4e3d834c5ca74.jpg",
       "preview": "/components/study-tastegraph-08/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/003/#study-tastegraph-08"
-      },
-      "reuseReview": "/reviews/retained-components/#study-tastegraph-08",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-tastegraph-08.93143db9af48fc7703fe.mp4",
       "useCases": [
@@ -23481,22 +21089,6 @@
       "posterFrame": 27,
       "poster": "https://media.betterframes.dev/component-previews/study-tastegraph-10.b2f61a7f4f6b5ee610df.jpg",
       "preview": "/components/study-tastegraph-10/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/003/#study-tastegraph-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "003",
-            "result": "No screening flag",
-            "rgb": 6.71,
-            "ratio": 1.01,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-tastegraph-10.88acf2e5efc14d27771e.mp4",
       "useCases": [
@@ -23586,22 +21178,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (tastegraph-11).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/003/#study-tastegraph-11",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "003",
-            "result": "No screening flag",
-            "rgb": 6.16,
-            "ratio": 1.05,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -23714,22 +21290,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (firecrawl-01).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-firecrawl/#study-firecrawl-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-firecrawl",
-            "result": "Peak timing differs",
-            "rgb": 9.2,
-            "ratio": 1.74,
-            "delta": 4.683,
-            "weak": 0.2,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Line draw"
       ],
@@ -23829,22 +21389,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (firecrawl-02).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-firecrawl/#study-firecrawl-02",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-firecrawl",
-            "result": "Peak timing differs",
-            "rgb": 10.91,
-            "ratio": 1.8,
-            "delta": 0.3,
-            "weak": 0.19,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Stagger"
       ],
@@ -23940,10 +21484,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (firecrawl-03).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-firecrawl/#study-firecrawl-03"
-      },
       "motion": [
         "Text reveal"
       ],
@@ -23956,7 +21496,6 @@
         "Proof point"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-firecrawl-03",
       "clip": "https://media.betterframes.dev/component-previews/study-firecrawl-03.bf153164d674377fbb70.mp4",
       "useCases": [
         "Announce a higher rate limit"
@@ -24041,22 +21580,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (firecrawl-04).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-firecrawl/#study-firecrawl-04",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-firecrawl",
-            "result": "Peak timing differs",
-            "rgb": 8.59,
-            "ratio": 1.6,
-            "delta": 0.367,
-            "weak": 0.31,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal",
         "Stagger"
@@ -24156,22 +21679,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (firecrawl-05).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-firecrawl/#study-firecrawl-05",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-firecrawl",
-            "result": "Peak timing differs",
-            "rgb": 7.05,
-            "ratio": 1.53,
-            "delta": 0.367,
-            "weak": 0.235,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Text reveal"
       ],
@@ -24267,10 +21774,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (firecrawl-07).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-firecrawl/#study-firecrawl-07"
-      },
       "motion": [
         "Wipe",
         "Logo reveal"
@@ -24284,7 +21787,6 @@
         "End card"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-firecrawl-07",
       "clip": "https://media.betterframes.dev/component-previews/study-firecrawl-07.660211925c79acfa027a.mp4",
       "useCases": [
         "Close with a daily free usage offer"
@@ -24358,11 +21860,6 @@
       "posterFrame": 237,
       "poster": "https://media.betterframes.dev/component-previews/study-runinfra-01.5fe6eaa99cd144259108.jpg",
       "preview": "/components/study-runinfra-01/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-01"
-      },
-      "reuseReview": "/reviews/retained-components/#study-runinfra-01",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-01.f3ae6555f40295525b52.mp4",
       "useCases": [
@@ -24435,22 +21932,6 @@
       "posterFrame": 69,
       "poster": "https://media.betterframes.dev/component-previews/study-runinfra-03.544d0581466553726b5f.jpg",
       "preview": "/components/study-runinfra-03/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-runinfra/#study-runinfra-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-runinfra",
-            "result": "No screening flag",
-            "rgb": 2.71,
-            "ratio": 0.92,
-            "delta": 0.067,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-03.763d509293d5a267b021.mp4",
       "useCases": [
@@ -24524,22 +22005,6 @@
       "posterFrame": 49,
       "poster": "https://media.betterframes.dev/component-previews/study-runinfra-04.5b167c70268469e7e99b.jpg",
       "preview": "/components/study-runinfra-04/",
-      "motionReview": {
-        "status": "Rebuilt and checked",
-        "href": "/reviews/ref-runinfra/#study-runinfra-04",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-runinfra",
-            "result": "No screening flag",
-            "rgb": 2.89,
-            "ratio": 1.03,
-            "delta": 0.033,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-04.ca1aac7b8b5ec1f7b6ec.mp4",
       "useCases": [
@@ -24612,11 +22077,6 @@
       "posterFrame": 91,
       "poster": "https://media.betterframes.dev/component-previews/study-runinfra-05.6958604ca6b373e00171.jpg",
       "preview": "/components/study-runinfra-05/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-05"
-      },
-      "reuseReview": "/reviews/retained-components/#study-runinfra-05",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-05.5ef8e677cc487e48326c.mp4",
       "useCases": [
@@ -24706,10 +22166,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-06).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-06"
-      },
       "motion": [
         "Count up",
         "Highlight"
@@ -24723,7 +22179,6 @@
         "Proof point"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-runinfra-06",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-06.4f160c2728de2d21e757.mp4",
       "useCases": [
         "Visualize the fraction of requests served from cache"
@@ -24794,22 +22249,6 @@
       "posterFrame": 63,
       "poster": "https://media.betterframes.dev/component-previews/study-runinfra-07.9daea4eed84a9fd7b481.jpg",
       "preview": "/components/study-runinfra-07/",
-      "motionReview": {
-        "status": "Rebuilt and checked",
-        "href": "/reviews/ref-runinfra/#study-runinfra-07",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-runinfra",
-            "result": "No screening flag",
-            "rgb": 3.49,
-            "ratio": 1.11,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-07.03d4ff93632a98f6433c.mp4",
       "useCases": [
@@ -24896,22 +22335,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-08).",
-      "motionReview": {
-        "status": "Rebuilt and checked",
-        "href": "/reviews/ref-runinfra/#study-runinfra-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-runinfra",
-            "result": "No screening flag",
-            "rgb": 2.49,
-            "ratio": 1.67,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Camera pan",
         "Camera zoom"
@@ -25012,10 +22435,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-09).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-09"
-      },
       "motion": [
         "Wipe"
       ],
@@ -25027,7 +22446,6 @@
         "Scene transition"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-runinfra-09",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-09.13c94dc4fc3c797df2fa.mp4",
       "useCases": [
         "Move from a pricing chart to the next offer"
@@ -25099,11 +22517,6 @@
       "posterFrame": 157,
       "poster": "https://media.betterframes.dev/component-previews/study-runinfra-10.3cae19413d74cda29514.jpg",
       "preview": "/components/study-runinfra-10/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-10"
-      },
-      "reuseReview": "/reviews/retained-components/#study-runinfra-10",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-10.a314de61e01630eb570e.mp4",
       "useCases": [
@@ -25193,10 +22606,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-11).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-11"
-      },
       "motion": [
         "Word swap"
       ],
@@ -25208,7 +22617,6 @@
         "Metric highlight"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-runinfra-11",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-11.6bccaebc65104e999780.mp4",
       "useCases": [
         "Show which coding agents a plan supports"
@@ -25297,10 +22705,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-12).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-12"
-      },
       "motion": [
         "Scale"
       ],
@@ -25312,7 +22716,6 @@
         "Call to action"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-runinfra-12",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-12.47aa9271fc3399139ccb.mp4",
       "useCases": [
         "Reveal the monthly subscription price"
@@ -25399,22 +22802,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-13).",
-      "motionReview": {
-        "status": "Rebuilt and checked",
-        "href": "/reviews/ref-runinfra/#study-runinfra-13",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-runinfra",
-            "result": "No screening flag",
-            "rgb": 3.02,
-            "ratio": 1.18,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Cursor movement",
         "Panel reveal"
@@ -25511,10 +22898,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-14).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-14"
-      },
       "motion": [
         "Highlight",
         "Panel reveal"
@@ -25527,7 +22910,6 @@
         "Comparison"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-runinfra-14",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-14.4b46d37eca06af98bdc9.mp4",
       "useCases": [
         "Compare subscription plans and included features"
@@ -25617,10 +22999,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-15).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-runinfra/#study-runinfra-15"
-      },
       "motion": [
         "Cursor movement",
         "Highlight"
@@ -25633,7 +23011,6 @@
         "Developer workflow"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-runinfra-15",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-15.7a910d3aeb4516102415.mp4",
       "useCases": [
         "Copy an example API request"
@@ -25725,22 +23102,6 @@
       "edition": "Source-motion reconstruction",
       "collection": "imported",
       "origin": "Imported from video-components (runinfra-16).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-runinfra/#study-runinfra-16",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-runinfra",
-            "result": "No screening flag",
-            "rgb": 4.52,
-            "ratio": 1.03,
-            "delta": 0,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Pixelation",
         "Wipe"
@@ -25753,7 +23114,6 @@
         "Scene transition"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-runinfra-16",
       "clip": "https://media.betterframes.dev/component-previews/study-runinfra-16.2343615cb67b2ffbae4c.mp4",
       "useCases": [
         "Transition from the product screen into its logo"
@@ -25830,22 +23190,6 @@
       "posterFrame": 90,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-01.a9610f9864c7ae2db8a3.jpg",
       "preview": "/components/study-nectar-01/",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-nectar/#study-nectar-01",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "No screening flag",
-            "rgb": 5.85,
-            "ratio": 0.97,
-            "delta": 0,
-            "weak": 0.125,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-01.020ee6f4dc8728cca6a2.mp4",
       "useCases": [
@@ -25914,11 +23258,6 @@
       "posterFrame": 169,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-02.d206a73032160076394f.jpg",
       "preview": "/components/study-nectar-02/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-nectar/#study-nectar-02"
-      },
-      "reuseReview": "/reviews/retained-components/#study-nectar-02",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-02.29affaf9ae7a41cf29a4.mp4",
       "useCases": [
@@ -25997,11 +23336,6 @@
       "posterFrame": 63,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-04.4db7b26f631b74e838a5.jpg",
       "preview": "/components/study-nectar-04/",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-nectar/#study-nectar-04"
-      },
-      "reuseReview": "/reviews/retained-components/#study-nectar-04",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-04.404ea6666fd7397fcf23.mp4",
       "useCases": [
@@ -26079,22 +23413,6 @@
       "posterFrame": 33,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-05.0e97ef6e6a3f5dcfb5b5.jpg",
       "preview": "/components/study-nectar-05/",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/ref-nectar/#study-nectar-05",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Composition differs",
-            "rgb": 44.29,
-            "ratio": 1.22,
-            "delta": 2.133,
-            "weak": 0.057,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-05.a5767cd24af19f746b54.mp4",
       "useCases": [
@@ -26164,22 +23482,6 @@
       "posterFrame": 62,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-08.6085a8f9e6efa4b71b3a.jpg",
       "preview": "/components/study-nectar-08/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/ref-nectar/#study-nectar-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Detail differences",
-            "rgb": 27.38,
-            "ratio": 3.67,
-            "delta": 0.467,
-            "weak": 0,
-            "relative": true
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-08.136d1f6e2cff1af13c8d.mp4",
       "useCases": [
@@ -26249,22 +23551,6 @@
       "posterFrame": 85,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-09.b72e36c50368ee665d1b.jpg",
       "preview": "/components/study-nectar-09/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/ref-nectar/#study-nectar-09",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Detail differences",
-            "rgb": 14.32,
-            "ratio": 1.29,
-            "delta": 2.867,
-            "weak": 0.025,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-09.c0120f4cb101879a0631.mp4",
       "useCases": [
@@ -26375,22 +23661,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (nectar-10).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-nectar/#study-nectar-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "No screening flag",
-            "rgb": 4.32,
-            "ratio": 0.93,
-            "delta": 0.033,
-            "weak": 0.138,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -26519,22 +23789,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (nectar-11).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-nectar/#study-nectar-11",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Motion shortfall",
-            "rgb": 40.31,
-            "ratio": 1,
-            "delta": 0.167,
-            "weak": 0.487,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -26623,22 +23877,6 @@
       "posterFrame": 77,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-12.e37f76ffc448043cb1fd.jpg",
       "preview": "/components/study-nectar-12/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-nectar/#study-nectar-12",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Motion shortfall",
-            "rgb": 43.34,
-            "ratio": 0.35,
-            "delta": 4.867,
-            "weak": 0.955,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-12.9a431f5105a3709e47cb.mp4",
       "useCases": [
@@ -26716,22 +23954,6 @@
       "posterFrame": 80,
       "poster": "https://media.betterframes.dev/component-previews/study-nectar-13.9dacab9e21fbe29fc37d.jpg",
       "preview": "/components/study-nectar-13/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-nectar/#study-nectar-13",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Motion shortfall",
-            "rgb": 45.63,
-            "ratio": 2.1,
-            "delta": 0.1,
-            "weak": 0.533,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-nectar-13.43c957535767339d910c.mp4",
       "useCases": [
@@ -26843,22 +24065,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (nectar-15).",
-      "motionReview": {
-        "status": "Peak timing differs",
-        "href": "/reviews/ref-nectar/#study-nectar-15",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-nectar",
-            "result": "Peak timing differs",
-            "rgb": 3.47,
-            "ratio": 1.03,
-            "delta": 2.8,
-            "weak": 0.08,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Word swap"
       ],
@@ -26984,10 +24190,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (supercomputer-01).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-01"
-      },
       "motion": [
         "Text reveal"
       ],
@@ -26999,7 +24201,6 @@
         "Opening title"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-supercomputer-01",
       "clip": "https://media.betterframes.dev/component-previews/study-supercomputer-01.7cc881b2acd5d64531e7.mp4",
       "useCases": [
         "Ask if one AI can launch an entire campaign"
@@ -27112,22 +24313,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (supercomputer-03).",
-      "motionReview": {
-        "status": "Sequence compared",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-03",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-supercomputer",
-            "result": "No screening flag",
-            "rgb": 2.66,
-            "ratio": 1.68,
-            "delta": 0.033,
-            "weak": 0,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -27215,10 +24400,6 @@
       "clip": "https://media.betterframes.dev/component-previews/study-supercomputer-04.98df0ee367de49483448.mp4",
       "collection": "imported",
       "origin": "Imported from video-components (supercomputer-04).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-04"
-      },
       "motion": [
         "Typewriter"
       ],
@@ -27230,7 +24411,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-supercomputer-04",
       "useCases": [
         "Give an agent a campaign brief"
       ]
@@ -27357,10 +24537,6 @@
       "edition": "Standalone adaptation",
       "collection": "imported",
       "origin": "Imported from video-components (supercomputer-05).",
-      "motionReview": {
-        "status": "Updated since motion review",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-05"
-      },
       "motion": [
         "Stagger",
         "Panel reveal"
@@ -27373,7 +24549,6 @@
         "Workflow step"
       ],
       "tier": "free",
-      "reuseReview": "/reviews/retained-components/#study-supercomputer-05",
       "clip": "https://media.betterframes.dev/component-previews/study-supercomputer-05.2818c2228d8120761826.mp4",
       "useCases": [
         "Show an agent planning the work for a campaign"
@@ -27442,22 +24617,6 @@
       "posterFrame": 104,
       "poster": "https://media.betterframes.dev/component-previews/study-supercomputer-08.b374c2e1476d01a768cd.jpg",
       "preview": "/components/study-supercomputer-08/",
-      "motionReview": {
-        "status": "Detail differences",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-08",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-supercomputer",
-            "result": "Detail differences",
-            "rgb": 18.24,
-            "ratio": 0.49,
-            "delta": 0.017,
-            "weak": 0.297,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-supercomputer-08.4424a3c02c4fa06440d1.mp4",
       "useCases": [
@@ -27527,22 +24686,6 @@
       "posterFrame": 57,
       "poster": "https://media.betterframes.dev/component-previews/study-supercomputer-09.7e6b73d2aaf84118fdc6.jpg",
       "preview": "/components/study-supercomputer-09/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-09",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-supercomputer",
-            "result": "Motion shortfall",
-            "rgb": 32.27,
-            "ratio": 0.14,
-            "delta": 0.117,
-            "weak": 0.717,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-supercomputer-09.29d0f6192e15633a2ab5.mp4",
       "useCases": [
@@ -27612,22 +24755,6 @@
       "posterFrame": 56,
       "poster": "https://media.betterframes.dev/component-previews/study-supercomputer-10.8c63c4f1ae85b12b8fdd.jpg",
       "preview": "/components/study-supercomputer-10/",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-10",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-supercomputer",
-            "result": "Motion shortfall",
-            "rgb": 36.91,
-            "ratio": 0.8,
-            "delta": 1.233,
-            "weak": 0.73,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-supercomputer-10.7081fe6d78c391703f75.mp4",
       "useCases": [
@@ -27741,22 +24868,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (supercomputer-12).",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-12",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-supercomputer",
-            "result": "Composition differs",
-            "rgb": 58.92,
-            "ratio": 0.91,
-            "delta": 0.2,
-            "weak": 0.032,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Panel reveal"
       ],
@@ -27835,22 +24946,6 @@
       "posterFrame": 25,
       "poster": "https://media.betterframes.dev/component-previews/study-supercomputer-14.908f37cb4670824331b5.jpg",
       "preview": "/components/study-supercomputer-14/",
-      "motionReview": {
-        "status": "Composition differs",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-14",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-supercomputer",
-            "result": "Composition differs",
-            "rgb": 52.75,
-            "ratio": 0.74,
-            "delta": 0.217,
-            "weak": 0.371,
-            "relative": false
-          }
-        ]
-      },
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/study-supercomputer-14.53679bd34d01436aaf25.mp4",
       "useCases": [
@@ -27965,22 +25060,6 @@
       "edition": "Source styling",
       "collection": "imported",
       "origin": "Imported from video-components (supercomputer-16).",
-      "motionReview": {
-        "status": "Motion shortfall",
-        "href": "/reviews/ref-supercomputer/#study-supercomputer-16",
-        "scope": "shot",
-        "checks": [
-          {
-            "film": "ref-supercomputer",
-            "result": "Motion shortfall",
-            "rgb": 8.64,
-            "ratio": 0.37,
-            "delta": 0.083,
-            "weak": 0.907,
-            "relative": false
-          }
-        ]
-      },
       "motion": [
         "Logo reveal"
       ],
@@ -28234,7 +25313,6 @@
       "posterFrame": 146,
       "poster": "https://media.betterframes.dev/component-previews/anchored-phrase-rotator.d7ef2e1f829a6acf4088.png",
       "preview": "/components/anchored-phrase-rotator/",
-      "presetReview": null,
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/anchored-phrase-rotator.58817d418505544de80d.mp4",
       "useCases": [
@@ -28519,7 +25597,6 @@
       "posterFrame": 71,
       "poster": "https://media.betterframes.dev/component-previews/call-waveform-morph.21156fdc0735a2150850.png",
       "preview": "/components/call-waveform-morph/",
-      "presetReview": null,
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/call-waveform-morph.cfbe7336759e56b90f6e.mp4",
       "useCases": [
@@ -28806,7 +25883,6 @@
       "posterFrame": 123,
       "poster": "https://media.betterframes.dev/component-previews/composer-to-sent-message.2cc4ace0e7dd71a54de1.png",
       "preview": "/components/composer-to-sent-message/",
-      "presetReview": null,
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/composer-to-sent-message.4234ae942d0974d3cb8a.mp4",
       "useCases": [
@@ -29025,7 +26101,6 @@
       "posterFrame": 88,
       "poster": "https://media.betterframes.dev/component-previews/extended-record-ruler.808fbc40c351f7e1fcd9.png",
       "preview": "/components/extended-record-ruler/",
-      "presetReview": null,
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/extended-record-ruler.b32576f27ea68d3d336e.mp4",
       "useCases": [
