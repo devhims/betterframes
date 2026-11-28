@@ -1,4 +1,5 @@
 """Publish rendered media with Wrangler and record the verified URLs for offline builds."""
+import argparse
 import concurrent.futures
 import hashlib
 import json
@@ -58,9 +59,23 @@ def publish(file, previous):
 
 
 def main():
-    files = sorted(file for folder in ("component-previews", "component-review/clips", "film-previews")
-        for file in (RENDERS / folder).glob("*") if file.is_file() and not file.is_symlink()
-        and re.fullmatch(r"[a-zA-Z0-9_-]+\.(?:mp4|png|jpg)", file.name))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--files", nargs="+", metavar="FILENAME",
+                        help="Publish only these files from component-previews")
+    args = parser.parse_args()
+    if args.files:
+        files = []
+        for name in args.files:
+            if not re.fullmatch(r"[a-z0-9-]+\.(?:mp4|png|jpg)", name):
+                parser.error(f"Invalid component preview filename: {name}")
+            file = RENDERS / "component-previews" / name
+            if not file.is_file() or file.is_symlink():
+                parser.error(f"Missing component preview: {name}")
+            files.append(file)
+    else:
+        files = sorted(file for folder in ("component-previews", "component-review/clips", "film-previews")
+            for file in (RENDERS / folder).glob("*") if file.is_file() and not file.is_symlink()
+            and re.fullmatch(r"[a-zA-Z0-9_-]+\.(?:mp4|png|jpg)", file.name))
     if not files:
         raise SystemExit(f"No rendered previews in {RENDERS}")
     with (RENDERS / ".publish.lock").open("a") as lock:

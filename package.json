@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "node --experimental-strip-types scripts/serve-catalog.ts",
-    "previews:publish": "npx --yes --package=wrangler@4.168.0 -c 'python3 scripts/publish-previews.py'",
+    "previews:publish": "npx --yes --package=wrangler@4.168.0 -- python3 scripts/publish-previews.py",
     "reviews:local": "node --experimental-strip-types scripts/serve-reviews.ts",
     "tracker:setup": "node --experimental-strip-types scripts/setup-tracker.ts",
     "predev": "node --experimental-strip-types scripts/sync-catalog.ts && npm run registry",
