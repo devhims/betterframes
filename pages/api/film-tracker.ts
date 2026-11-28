@@ -1,4 +1,4 @@
-import {handleTracker} from '../../lib/film-tracker-store.ts';
+import {proxyFilmTracker} from '../../lib/film-tracker-proxy.ts';
 
 export const config = {api:{bodyParser:false}};
-export default handleTracker;
+export default proxyFilmTracker;

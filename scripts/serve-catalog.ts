@@ -1,7 +1,7 @@
 import {createServer} from 'node:http';
 import {catalogMedia} from '../lib/preview-media.ts';
 import serve from 'serve-handler';
-import {handleTracker} from '../lib/film-tracker-store.ts';
+import {proxyFilmTracker} from '../lib/film-tracker-proxy.ts';
 
 import {handleReviewFootage} from '../lib/review-footage.ts';
 
@@ -13,6 +13,6 @@ createServer((req,res) => {
     return res.end();
   }
   if (pathname.startsWith('/api/review-footage/')) return handleReviewFootage(req,res);
-  if (pathname === '/api/film-tracker' || pathname === '/api/film-tracker/') return handleTracker(req,res);
+  if (pathname === '/api/film-tracker' || pathname === '/api/film-tracker/') return proxyFilmTracker(req,res);
   return serve(req,res,{public:'out',directoryListing:false});
 }).listen(port, () => console.log('Serving the catalog and shared film tracker on port '+port));

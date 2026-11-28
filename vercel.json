@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "^/api/film-tracker/?$",
+      "dest": "https://api.betterframes.dev/api/film-tracker/",
+      "override": true
+    },
+    {
       "src": "^/r/([a-z0-9-]+)\\.json$",
       "methods": ["GET", "HEAD"],
       "dest": "https://media.betterframes.dev/r/$1.json",
