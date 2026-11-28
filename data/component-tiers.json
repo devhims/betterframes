@@ -397,7 +397,7 @@
   "checks-to-timeline": "pro",
   "outlier-grid-zoom": "pro",
   "repeatable-run-replay": "pro",
-  "verification-sweep-backdrop": "free",
+  "verification-sweep-backdrop": "pro",
   "virtual-clock-jump": "pro",
   "blur-in": "free",
   "card-fan": "free",
