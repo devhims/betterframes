@@ -28,7 +28,7 @@ export default function Docs() {
     <section className="notes-block">
       <h2 id="pro-access">Pro access</h2>
       <a className="button outline" href="/PRO-LICENSE.txt">Read the Better Frames Pro License</a>
-      <p>Set <code>BETTERFRAMES_PRO_TOKEN</code> to your Pro install key and add this registry to your project's <code>components.json</code>. Approved members can replace their key from their <a href="https://media.betterframes.dev/pro/account">Better Frames account</a>.</p>
+      <p>Set <code>BETTERFRAMES_PRO_TOKEN</code> to your Pro install key and add this registry to your project's <code>components.json</code>. Approved members can replace their key from their <a href="https://api.betterframes.dev/pro/account">Better Frames account</a>.</p>
       <pre>{JSON.stringify({ registries: { '@betterframes-pro': {
         url: 'https://media.betterframes.dev/pro/r/{name}.json',
         headers: { Authorization: 'Bearer ${BETTERFRAMES_PRO_TOKEN}' },

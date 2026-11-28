@@ -51,7 +51,7 @@ export function Shell({ children, homepage = false }) {
         <a href="/components/" aria-current={componentCatalog ? "page" : undefined}>{homepage && <Layers2 size={15} aria-hidden="true"/>}Components</a>
         {homepage && <Link href="/fonts/" aria-current={path?.startsWith('/fonts') ? 'page' : undefined}><Type size={15} aria-hidden="true"/>Fonts</Link>}
         <a href="/docs/" aria-current={path?.startsWith("/docs") ? "page" : undefined}>{homepage && <BookOpen size={15} aria-hidden="true"/>}Docs</a>
-        <a href="https://media.betterframes.dev/pro/account">Account</a>
+        <a href="https://api.betterframes.dev/pro/account">Account</a>
       </nav>
       <div className="mk-actions">
         <Link className="mk-icon-btn" href="/saved/" aria-label="Saved films" title="Saved films" aria-current={path?.startsWith('/saved') ? 'page' : undefined}><Bookmark size={17} aria-hidden="true"/></Link>
