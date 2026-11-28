@@ -8766,6 +8766,92 @@
     ]
   },
   {
+    "id": "verification-sweep-backdrop",
+    "name": "Verification Sweep Backdrop",
+    "type": "Perspective scan",
+    "category": "Backgrounds",
+    "description": "Rows of colored event traces settle into a receding plane. A luminous verification band runs from the foreground to the horizon and leaves the tiles checked.",
+    "tags": [
+      "background",
+      "verification",
+      "migration",
+      "progress",
+      "scan",
+      "grid",
+      "horizon",
+      "traces",
+      "pro"
+    ],
+    "source": {
+      "id": "TM3ToSRY8GE",
+      "film": "Workers IO - Software Verification",
+      "creator": "Chai",
+      "company": "Workers IO",
+      "page": "/film/TM3ToSRY8GE/",
+      "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+      "startFrame": 1490,
+      "endFrame": 1797,
+      "startSeconds": 24.833333333333332,
+      "endSeconds": 29.966666666666665,
+      "title": "Workers IO - Software Verification"
+    },
+    "sources": [
+      {
+        "id": "TM3ToSRY8GE",
+        "film": "Workers IO - Software Verification",
+        "creator": "Chai",
+        "company": "Workers IO",
+        "page": "/film/TM3ToSRY8GE/",
+        "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+        "startFrame": 1490,
+        "endFrame": 1797,
+        "startSeconds": 24.833333333333332,
+        "endSeconds": 29.966666666666665,
+        "title": "Workers IO - Software Verification"
+      }
+    ],
+    "appearance": [
+      "Dark",
+      "Geometric"
+    ],
+    "motion": [
+      "Tilt",
+      "Sweep",
+      "Depth"
+    ],
+    "roles": [
+      "Background",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "collection": "project",
+    "fps": 60,
+    "frames": 332,
+    "posterFrame": 161,
+    "poster": "/component-previews/verification-sweep-backdrop.png",
+    "preview": "/components/verification-sweep-backdrop/",
+    "tier": "pro",
+    "clip": "/component-previews/verification-sweep-backdrop.mp4",
+    "useCases": [
+      "Carry a migration progress title over a field of verified records",
+      "Sweep a system-wide check across a perspective grid"
+    ],
+    "presets": [
+      {
+        "id": "source",
+        "name": "Verified runs",
+        "tier": "pro",
+        "clip": "/component-previews/verification-sweep-backdrop.mp4"
+      },
+      {
+        "id": "migration",
+        "name": "Migration progress",
+        "tier": "pro",
+        "clip": "/component-previews/verification-sweep-backdrop--migration.mp4"
+      }
+    ]
+  },
+  {
     "id": "vertical-headline-handoff",
     "name": "Vertical Headline Handoff",
     "type": "Text transition",
