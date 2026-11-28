@@ -1,3 +1,5 @@
+import tiers from '../../data/component-tiers.json' with {type:'json'};
+const releases: Record<string,string> = tiers;
 export const components = [
   { slug: 'split-text', name: 'Split Letter Rise', category: 'Text', blurb: 'Letters lift from below the baseline in sequence, hold as a word, then fade upward.' },
   { slug: 'blur-in', name: 'Word Blur Reveal', category: 'Text', blurb: 'A short headline comes into focus one word at a time before blurring out again.' },
@@ -15,4 +17,4 @@ export const components = [
   { slug: 'light-sweep', name: 'Surface Light Sweep', category: 'Backgrounds', blurb: 'A band of light travels across a flat surface to create a passing reflection.' },
   { slug: 'device-tilt', name: 'Perspective Device Tilt', category: '3D', pro: true, blurb: 'A device mockup tilts in perspective, exposing its depth as it turns.' },
   { slug: 'collage-drop', name: 'Falling Card Collage', category: 'Collage', blurb: 'Three cutout cards drop in at staggered intervals and settle at different angles.' },
-];
+].map(item => ({...item, pro:releases[item.slug] ? releases[item.slug] === 'pro' : !!item.pro}));

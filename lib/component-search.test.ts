@@ -8,14 +8,14 @@ import {componentSearchUrl, readComponentSearch} from './component-search-url.ts
 const {components}: {components:ComponentEntry[]} = JSON.parse(readFileSync(new URL('../public/registry/index.json', import.meta.url), 'utf8'));
 const search = (query, filters = {}) => rankComponents(components, {query, ...filters});
 
-test('a partial title finds the Pro component while typing and respects the tier filter', () => {
+test('a partial title finds the component while typing and respects its released tier', () => {
   const id = 'sequential-use-case-highlights';
   const prefixMatches = search('seq');
   assert.equal(prefixMatches.find(({item}) => item.id === id)?.score, prefixMatches[0].score);
   for (const query of ['Sequential use ca', 'use-case highl', 'sequential use case highlights']) {
     assert.equal(search(query)[0]?.item.id, id, query);
   }
-  assert.ok(!search('seq', {tier:'free'}).some(({item}) => item.id === id));
+  assert.equal(search('seq', {tier:'free'}).some(({item}) => item.id === id), prefixMatches.find(r => r.item.id === id)?.item.tier === 'free');
 });
 
 test('each searchable shot has visual and editorial metadata and resolves by its title', () => {
@@ -37,7 +37,8 @@ test('editorial outcomes resolve under paraphrasing and respect required filters
     assert.equal(first.item.id, id);
     assert.ok(first.matchedUseCase && first.item.useCases?.includes(first.matchedUseCase));
   }
-  assert.ok(!search('human approval for creative work', {tier:'free'}).some(r=>r.item.id==='study-approval-workflow'));
+  const approval = components.find(item => item.id === 'study-approval-workflow')!;
+  assert.equal(search('human approval for creative work', {tier:'free'}).some(r => r.item.id === approval.id), approval.tier === 'free' || !!approval.presets?.some(p => p.tier === 'free'));
 });
 
 test('shared catalog links round-trip every search field and leave the current route intact', () => {

@@ -125,6 +125,38 @@
     "sha256": "21156fdc0735a21508500f9211e1bf7099baa8f5a6e0d36876b7bab17f0b3294",
     "url": "https://media.betterframes.dev/component-previews/call-waveform-morph.21156fdc0735a2150850.png"
   },
+  "/component-previews/checkpoint-branches--shipping.mp4": {
+    "fps": 60.0,
+    "frames": 350,
+    "sha256": "a23c01f66361a0370933fcc3bc67744e2a74219538f752097a113556cb28ad75",
+    "url": "https://media.betterframes.dev/component-previews/checkpoint-branches--shipping.a23c01f66361a0370933.mp4"
+  },
+  "/component-previews/checkpoint-branches.mp4": {
+    "fps": 60.0,
+    "frames": 350,
+    "sha256": "c6b6980347fd590cdec52ddc89a7b98c3f901bb19f97622fcc49c007d12315a9",
+    "url": "https://media.betterframes.dev/component-previews/checkpoint-branches.c6b6980347fd590cdec5.mp4"
+  },
+  "/component-previews/checkpoint-branches.png": {
+    "sha256": "a5243886c33f2e557f07271dad45f450b8a541cb101e0078bf55efa7fbe88790",
+    "url": "https://media.betterframes.dev/component-previews/checkpoint-branches.a5243886c33f2e557f07.png"
+  },
+  "/component-previews/checks-to-timeline--release.mp4": {
+    "fps": 60.0,
+    "frames": 395,
+    "sha256": "be653efffd0b4eb13a0cd8db9f41da8ecf8737829cf55b85bbf9500f3cc47655",
+    "url": "https://media.betterframes.dev/component-previews/checks-to-timeline--release.be653efffd0b4eb13a0c.mp4"
+  },
+  "/component-previews/checks-to-timeline.mp4": {
+    "fps": 60.0,
+    "frames": 395,
+    "sha256": "4b415d51e5d0bc6e39564ad58fdc6ba5eed7b0779f44af2ef886ab4b6b241055",
+    "url": "https://media.betterframes.dev/component-previews/checks-to-timeline.4b415d51e5d0bc6e3956.mp4"
+  },
+  "/component-previews/checks-to-timeline.png": {
+    "sha256": "465c94425db177167e283127dff3fccab7ddd382c0a44cb7febfd6a48c6e32b6",
+    "url": "https://media.betterframes.dev/component-previews/checks-to-timeline.465c94425db177167e28.png"
+  },
   "/component-previews/code-brace-headline.mp4": {
     "fps": 30.0,
     "frames": 80,
@@ -397,6 +429,22 @@
     "sha256": "f903dc1707a61f5ca1d880700c5bfd5da1705fe93fd7766a220db41700c0ecec",
     "url": "https://media.betterframes.dev/component-previews/orb-greeting.f903dc1707a61f5ca1d8.png"
   },
+  "/component-previews/outlier-grid-zoom--payments.mp4": {
+    "fps": 60.0,
+    "frames": 345,
+    "sha256": "311cb312fcf16e0c53e97eefdcd3b09a84e8fee39c35e8436b8b17085ac121e7",
+    "url": "https://media.betterframes.dev/component-previews/outlier-grid-zoom--payments.311cb312fcf16e0c53e9.mp4"
+  },
+  "/component-previews/outlier-grid-zoom.mp4": {
+    "fps": 60.0,
+    "frames": 345,
+    "sha256": "c6487e4e520888f473aaff09d44bafa902fc00ca5e2c6f27cb402ea952103b83",
+    "url": "https://media.betterframes.dev/component-previews/outlier-grid-zoom.c6487e4e520888f473aa.mp4"
+  },
+  "/component-previews/outlier-grid-zoom.png": {
+    "sha256": "7943507de7aa587a5879cd3367083b53c6b80664a309846558450ec9cd9c8bd7",
+    "url": "https://media.betterframes.dev/component-previews/outlier-grid-zoom.7943507de7aa587a5879.png"
+  },
   "/component-previews/people-rail.mp4": {
     "fps": 24.0,
     "frames": 60,
@@ -486,6 +534,22 @@
   "/component-previews/reflective-version-reveal.png": {
     "sha256": "0400fc81552eb378b8c10103850b016578aa9672b3e1ec4af1ee83b2f49d769d",
     "url": "https://media.betterframes.dev/component-previews/reflective-version-reveal.0400fc81552eb378b8c1.png"
+  },
+  "/component-previews/repeatable-run-replay--builds.mp4": {
+    "fps": 60.0,
+    "frames": 230,
+    "sha256": "d682939e9ff344a15209cafafa4bcf9da8705ab0633a18e924ed391baf92602a",
+    "url": "https://media.betterframes.dev/component-previews/repeatable-run-replay--builds.d682939e9ff344a15209.mp4"
+  },
+  "/component-previews/repeatable-run-replay.mp4": {
+    "fps": 60.0,
+    "frames": 230,
+    "sha256": "8cae78e6943d9bf3c7f6f9beab6d1adb04a6f6a1244a059625973d6c76c68a69",
+    "url": "https://media.betterframes.dev/component-previews/repeatable-run-replay.8cae78e6943d9bf3c7f6.mp4"
+  },
+  "/component-previews/repeatable-run-replay.png": {
+    "sha256": "cad4bcc70e5cb4b82b0d50b208547fb14001953da6ee3c6ff3791655e343940d",
+    "url": "https://media.betterframes.dev/component-previews/repeatable-run-replay.cad4bcc70e5cb4b82b0d.png"
   },
   "/component-previews/ribbon-reveal.jpg": {
     "sha256": "8bfed22e728d765b84874e4b3248eb51407d33f6ba6c6a9d82ce54328e6eb15b",
@@ -3151,6 +3215,22 @@
     "sha256": "463bb8a8fe345625c7013dd6b05cab7b5f2a54d38472a9500f72b4146afc3a87",
     "url": "https://media.betterframes.dev/component-previews/type-reflow-handles.463bb8a8fe345625c701.png"
   },
+  "/component-previews/verification-sweep-backdrop--migration.mp4": {
+    "fps": 60.0,
+    "frames": 332,
+    "sha256": "95a2aa6f9dc38137bcd00905da6e45d3bd79aea9fbcc247811748c05c8ab1dc0",
+    "url": "https://media.betterframes.dev/component-previews/verification-sweep-backdrop--migration.95a2aa6f9dc38137bcd0.mp4"
+  },
+  "/component-previews/verification-sweep-backdrop.mp4": {
+    "fps": 60.0,
+    "frames": 332,
+    "sha256": "be3f52b12c1f11227ac324c18d5ad5c3daa6274f01d57fc1dbe2794913e034f4",
+    "url": "https://media.betterframes.dev/component-previews/verification-sweep-backdrop.be3f52b12c1f11227ac3.mp4"
+  },
+  "/component-previews/verification-sweep-backdrop.png": {
+    "sha256": "021bcad50a6f35b2025435a2bc47555c754ca775d9e73b20256dc09d5cf03f6f",
+    "url": "https://media.betterframes.dev/component-previews/verification-sweep-backdrop.021bcad50a6f35b20254.png"
+  },
   "/component-previews/vertical-headline-handoff.mp4": {
     "fps": 29.97002997002997,
     "frames": 54,
@@ -3160,6 +3240,22 @@
   "/component-previews/vertical-headline-handoff.png": {
     "sha256": "d8b5ddef5565a3561f6160963ffa65acf0cad494cd1fab97bf77e8fd10198b30",
     "url": "https://media.betterframes.dev/component-previews/vertical-headline-handoff.d8b5ddef5565a3561f61.png"
+  },
+  "/component-previews/virtual-clock-jump--renewal.mp4": {
+    "fps": 60.0,
+    "frames": 278,
+    "sha256": "6219f085b08c4731b40b815007cad468d01d44b1563041f461d6e599294c5f68",
+    "url": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
+  },
+  "/component-previews/virtual-clock-jump.mp4": {
+    "fps": 60.0,
+    "frames": 278,
+    "sha256": "ec97f6463bba52f02855f120d26bef5a012bc0f376a81db2cc5627477530e2c2",
+    "url": "https://media.betterframes.dev/component-previews/virtual-clock-jump.ec97f6463bba52f02855.mp4"
+  },
+  "/component-previews/virtual-clock-jump.png": {
+    "sha256": "b83ac2a2a402c419a4bae9bda6084830cb62bf0c85867ccacacafc6e2789625c",
+    "url": "https://media.betterframes.dev/component-previews/virtual-clock-jump.b83ac2a2a402c419a4ba.png"
   },
   "/component-previews/voice-personas.mp4": {
     "fps": 30.0,

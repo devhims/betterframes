@@ -64,7 +64,7 @@ export default function HomeB({ films, components }) {
             <Preview slug={p.slug} small/>
             <strong>{byslug[p.slug].name} {byslug[p.slug].pro && <span className="mk-pro">Pro</span>}</strong>
             <time>{clock(p.at)}</time>
-            {byslug[p.slug].pro ? <a href={'/components/'+p.slug+'/'}>View preview</a> : <InstallCommand id={p.slug} compact/>}
+            <InstallCommand id={p.slug} tier={byslug[p.slug].pro ? 'pro' : 'free'} compact/>
           </li>)}</ul>
           <div className="actions">
             <a className="mk-btn primary" href={`/film/${selected.id}/`}>Open film <ArrowUpRight size={14}/></a>

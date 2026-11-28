@@ -2338,26 +2338,26 @@
         {
           "id": "plain",
           "name": "Plain card",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card.e3696eaa6cf0dd04f01a.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card.e3696eaa6cf0dd04f01a.mp4",
+          "tier": "free"
         },
         {
           "id": "inspector",
           "name": "Deployment inspector",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card--inspector.e7a65fc3408609525f9f.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card--inspector.e7a65fc3408609525f9f.mp4",
+          "tier": "free"
         },
         {
           "id": "editor",
           "name": "Dark editor",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card--editor.0b74ab58f44c159bc99e.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card--editor.0b74ab58f44c159bc99e.mp4",
+          "tier": "free"
         },
         {
           "id": "chat",
           "name": "Light chat",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card--chat.833d20db4577da149e4a.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-deployment-card--chat.833d20db4577da149e4a.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -3318,14 +3318,14 @@
         {
           "id": "list",
           "name": "Activity list",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-tool-activity.62ec1da7598b3185eb43.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-tool-activity.62ec1da7598b3185eb43.mp4",
+          "tier": "free"
         },
         {
           "id": "chat",
           "name": "Chat and receipt",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-tool-activity--chat.684cae2b94940b0cb39f.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-tool-activity--chat.684cae2b94940b0cb39f.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -3667,14 +3667,14 @@
         {
           "id": "row",
           "name": "Staged row",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-conversion-flow.89d2880616940c7809ce.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-conversion-flow.89d2880616940c7809ce.mp4",
+          "tier": "free"
         },
         {
           "id": "chips",
           "name": "Staggered count chips",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-conversion-flow--chips.6015b2c2bb257a352686.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-conversion-flow--chips.6015b2c2bb257a352686.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -4007,14 +4007,14 @@
         {
           "id": "grid",
           "name": "Photo grid",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-role-chips.e891df6fc0b084b34311.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-role-chips.e891df6fc0b084b34311.mp4",
+          "tier": "free"
         },
         {
           "id": "crop",
           "name": "Cropped camera",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-role-chips--crop.b7a828768d8b461dab4d.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-role-chips--crop.b7a828768d8b461dab4d.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -4233,14 +4233,14 @@
         {
           "id": "standard",
           "name": "Standard",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-word-reveal.e75b9763a2751ff16299.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-word-reveal.e75b9763a2751ff16299.mp4",
+          "tier": "free"
         },
         {
           "id": "editorial",
           "name": "Compact editorial",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-word-reveal--editorial.559d53a9562b73a221e3.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-word-reveal--editorial.559d53a9562b73a221e3.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -6597,14 +6597,14 @@
         {
           "id": "compact",
           "name": "Compact cards",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-parallel-tasks.89939678d06f6295e781.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-parallel-tasks.89939678d06f6295e781.mp4",
+          "tier": "free"
         },
         {
           "id": "branches",
           "name": "Branching board",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-parallel-tasks--branches.a0e80052e9dda3b83d97.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-parallel-tasks--branches.a0e80052e9dda3b83d97.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -7488,14 +7488,14 @@
         {
           "id": "phases",
           "name": "Compact phases",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-phase-queue.2f6512b0735eb83b9c6f.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-phase-queue.2f6512b0735eb83b9c6f.mp4",
+          "tier": "free"
         },
         {
           "id": "expanded",
           "name": "Expanded build and checklist",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-phase-queue--expanded.51e8b94980e3dd43acbe.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-phase-queue--expanded.51e8b94980e3dd43acbe.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -7620,14 +7620,14 @@
         {
           "id": "toggles",
           "name": "Toggle rows",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-settings-panel.e9cc131dcd9cda95a976.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-settings-panel.e9cc131dcd9cda95a976.mp4",
+          "tier": "free"
         },
         {
           "id": "languages",
           "name": "Language checklist",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-settings-panel--languages.ccd2aee39e6482fae976.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-settings-panel--languages.ccd2aee39e6482fae976.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -8136,14 +8136,14 @@
         {
           "id": "dialog",
           "name": "Dialog confirmation",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-workspace-dialog.630fd528807d141d39de.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-workspace-dialog.630fd528807d141d39de.mp4",
+          "tier": "free"
         },
         {
           "id": "dashboard",
           "name": "Return to workspace list",
-          "tier": "free",
-          "clip": "https://media.betterframes.dev/component-previews/study-workspace-dialog--dashboard.38496a2871a194a4a82f.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/study-workspace-dialog--dashboard.38496a2871a194a4a82f.mp4",
+          "tier": "free"
         }
       ],
       "collection": "imported",
@@ -25625,6 +25625,175 @@
       ]
     },
     {
+      "id": "checkpoint-branches",
+      "name": "Checkpoint Branches",
+      "type": "Scenario comparison",
+      "category": "Data & Proof",
+      "description": "A checkpoint moves aside as parallel runs open along its spine. Each run grows independently until its orange event label appears.",
+      "tags": [
+        "simulation",
+        "checkpoint",
+        "branches",
+        "parallel runs",
+        "log",
+        "fault injection",
+        "outcomes",
+        "pro"
+      ],
+      "source": {
+        "id": "TM3ToSRY8GE",
+        "film": "Workers IO - Software Verification",
+        "creator": "Chai",
+        "company": "Workers IO",
+        "page": "/film/TM3ToSRY8GE/",
+        "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+        "startFrame": 819,
+        "endFrame": 1125,
+        "startSeconds": 13.65,
+        "endSeconds": 18.766666666666666,
+        "title": "Workers IO - Software Verification"
+      },
+      "sources": [
+        {
+          "id": "TM3ToSRY8GE",
+          "film": "Workers IO - Software Verification",
+          "creator": "Chai",
+          "company": "Workers IO",
+          "page": "/film/TM3ToSRY8GE/",
+          "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+          "startFrame": 819,
+          "endFrame": 1125,
+          "startSeconds": 13.65,
+          "endSeconds": 18.766666666666666,
+          "title": "Workers IO - Software Verification"
+        }
+      ],
+      "appearance": [
+        "Diagrammatic",
+        "Monospace"
+      ],
+      "motion": [
+        "Expand",
+        "Stagger",
+        "Pan"
+      ],
+      "roles": [
+        "Explainer",
+        "Feature demo"
+      ],
+      "format": "canvas",
+      "collection": "project",
+      "fps": 60,
+      "frames": 350,
+      "posterFrame": 285,
+      "poster": "https://media.betterframes.dev/component-previews/checkpoint-branches.a5243886c33f2e557f07.png",
+      "preview": "/components/checkpoint-branches/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/checkpoint-branches.c6b6980347fd590cdec5.mp4",
+      "useCases": [
+        "Compare alternate outcomes from a saved state",
+        "Show different faults injected into parallel simulations"
+      ],
+      "presets": [
+        {
+          "id": "source",
+          "name": "Fault injection",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/checkpoint-branches.c6b6980347fd590cdec5.mp4"
+        },
+        {
+          "id": "shipping",
+          "name": "Delivery simulation",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/checkpoint-branches--shipping.a23c01f66361a0370933.mp4"
+        }
+      ]
+    },
+    {
+      "id": "checks-to-timeline",
+      "name": "Checks to Timeline",
+      "type": "Execution timeline",
+      "category": "Data & Proof",
+      "description": "An orange marker checks each task. The completed checks turn into numbered blocks, spread into a staircase and snap together into one execution trace.",
+      "tags": [
+        "tests",
+        "release pipeline",
+        "trace",
+        "checks",
+        "execution order",
+        "timeline",
+        "pro"
+      ],
+      "source": {
+        "id": "TM3ToSRY8GE",
+        "film": "Workers IO - Software Verification",
+        "creator": "Chai",
+        "company": "Workers IO",
+        "page": "/film/TM3ToSRY8GE/",
+        "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+        "startFrame": 370,
+        "endFrame": 729,
+        "startSeconds": 6.166666666666667,
+        "endSeconds": 12.166666666666666,
+        "title": "Workers IO - Software Verification"
+      },
+      "sources": [
+        {
+          "id": "TM3ToSRY8GE",
+          "film": "Workers IO - Software Verification",
+          "creator": "Chai",
+          "company": "Workers IO",
+          "page": "/film/TM3ToSRY8GE/",
+          "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+          "startFrame": 370,
+          "endFrame": 729,
+          "startSeconds": 6.166666666666667,
+          "endSeconds": 12.166666666666666,
+          "title": "Workers IO - Software Verification"
+        }
+      ],
+      "appearance": [
+        "Diagrammatic",
+        "Monospace"
+      ],
+      "motion": [
+        "Stagger",
+        "Reorder",
+        "Collapse"
+      ],
+      "roles": [
+        "Explainer",
+        "Workflow step"
+      ],
+      "format": "canvas",
+      "collection": "project",
+      "fps": 60,
+      "frames": 395,
+      "posterFrame": 297,
+      "poster": "https://media.betterframes.dev/component-previews/checks-to-timeline.465c94425db177167e28.png",
+      "preview": "/components/checks-to-timeline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/checks-to-timeline.4b415d51e5d0bc6e3956.mp4",
+      "useCases": [
+        "Turn independent checks into a single release pipeline",
+        "Show the order in which verified tasks execute"
+      ],
+      "presets": [
+        {
+          "id": "source",
+          "name": "Storage operations",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/checks-to-timeline.4b415d51e5d0bc6e3956.mp4"
+        },
+        {
+          "id": "release",
+          "name": "Release pipeline",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/checks-to-timeline--release.be653efffd0b4eb13a0c.mp4"
+        }
+      ]
+    },
+    {
       "id": "code-brace-headline",
       "name": "Gradient Brace Headline",
       "type": "Headline reveal",
@@ -26666,6 +26835,91 @@
       ]
     },
     {
+      "id": "outlier-grid-zoom",
+      "name": "Outlier Grid Zoom",
+      "type": "Exception zoom",
+      "category": "Data & Proof",
+      "description": "An operation doubles into a grid of millions. One cell stays lit as the field recedes and its event history comes into focus.",
+      "tags": [
+        "outlier",
+        "scale",
+        "trace",
+        "fraud",
+        "exception",
+        "grid",
+        "zoom",
+        "pro"
+      ],
+      "source": {
+        "id": "TM3ToSRY8GE",
+        "film": "Workers IO - Software Verification",
+        "creator": "Chai",
+        "company": "Workers IO",
+        "page": "/film/TM3ToSRY8GE/",
+        "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+        "startFrame": 14,
+        "endFrame": 334,
+        "startSeconds": 0.23333333333333334,
+        "endSeconds": 5.583333333333333,
+        "title": "Workers IO - Software Verification"
+      },
+      "sources": [
+        {
+          "id": "TM3ToSRY8GE",
+          "film": "Workers IO - Software Verification",
+          "creator": "Chai",
+          "company": "Workers IO",
+          "page": "/film/TM3ToSRY8GE/",
+          "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+          "startFrame": 14,
+          "endFrame": 334,
+          "startSeconds": 0.23333333333333334,
+          "endSeconds": 5.583333333333333,
+          "title": "Workers IO - Software Verification"
+        }
+      ],
+      "appearance": [
+        "Diagrammatic",
+        "Monospace"
+      ],
+      "motion": [
+        "Multiply",
+        "Zoom",
+        "Highlight"
+      ],
+      "roles": [
+        "Feature demo",
+        "Explainer"
+      ],
+      "format": "canvas",
+      "collection": "project",
+      "fps": 60,
+      "frames": 345,
+      "posterFrame": 157,
+      "poster": "https://media.betterframes.dev/component-previews/outlier-grid-zoom.7943507de7aa587a5879.png",
+      "preview": "/components/outlier-grid-zoom/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/outlier-grid-zoom.c6487e4e520888f473aa.mp4",
+      "useCases": [
+        "Find one flagged payment in a large transaction population",
+        "Zoom from millions of runs into one failing trace"
+      ],
+      "presets": [
+        {
+          "id": "source",
+          "name": "Simulation futures",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/outlier-grid-zoom.c6487e4e520888f473aa.mp4"
+        },
+        {
+          "id": "payments",
+          "name": "Flagged payment",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/outlier-grid-zoom--payments.311cb312fcf16e0c53e9.mp4"
+        }
+      ]
+    },
+    {
       "id": "publish-domain-card",
       "name": "Custom Domain Publish Card",
       "type": "Publishing panel",
@@ -26933,6 +27187,91 @@
       "useCases": [
         "Announce a product version with reflective metallic numerals",
         "Zoom into a metallic version number and fade it out"
+      ]
+    },
+    {
+      "id": "repeatable-run-replay",
+      "name": "Repeatable Run Replay",
+      "type": "Reproducibility diagram",
+      "category": "Data & Proof",
+      "description": "An event trace rewinds to its seed. Identical runs fan out, replay the event in sync, and fold into one verified result.",
+      "tags": [
+        "reproducibility",
+        "replay",
+        "determinism",
+        "tests",
+        "build",
+        "repeatable",
+        "trace",
+        "pro"
+      ],
+      "source": {
+        "id": "TM3ToSRY8GE",
+        "film": "Workers IO - Software Verification",
+        "creator": "Chai",
+        "company": "Workers IO",
+        "page": "/film/TM3ToSRY8GE/",
+        "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+        "startFrame": 1924,
+        "endFrame": 2126,
+        "startSeconds": 32.06666666666667,
+        "endSeconds": 35.45,
+        "title": "Workers IO - Software Verification"
+      },
+      "sources": [
+        {
+          "id": "TM3ToSRY8GE",
+          "film": "Workers IO - Software Verification",
+          "creator": "Chai",
+          "company": "Workers IO",
+          "page": "/film/TM3ToSRY8GE/",
+          "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+          "startFrame": 1924,
+          "endFrame": 2126,
+          "startSeconds": 32.06666666666667,
+          "endSeconds": 35.45,
+          "title": "Workers IO - Software Verification"
+        }
+      ],
+      "appearance": [
+        "Diagrammatic",
+        "Monospace"
+      ],
+      "motion": [
+        "Rewind",
+        "Repeat",
+        "Collapse"
+      ],
+      "roles": [
+        "Explainer",
+        "Feature demo"
+      ],
+      "format": "canvas",
+      "collection": "project",
+      "fps": 60,
+      "frames": 230,
+      "posterFrame": 153,
+      "poster": "https://media.betterframes.dev/component-previews/repeatable-run-replay.cad4bcc70e5cb4b82b0d.png",
+      "preview": "/components/repeatable-run-replay/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/repeatable-run-replay.8cae78e6943d9bf3c7f6.mp4",
+      "useCases": [
+        "Show the same seed reproducing the same bug across independent trials",
+        "Demonstrate that multiple builds produce the same artifact"
+      ],
+      "presets": [
+        {
+          "id": "source",
+          "name": "Reproduce a failure",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/repeatable-run-replay.8cae78e6943d9bf3c7f6.mp4"
+        },
+        {
+          "id": "builds",
+          "name": "Reproducible builds",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/repeatable-run-replay--builds.d682939e9ff344a15209.mp4"
+        }
       ]
     },
     {
@@ -27518,6 +27857,92 @@
       ]
     },
     {
+      "id": "verification-sweep-backdrop",
+      "name": "Verification Sweep Backdrop",
+      "type": "Perspective scan",
+      "category": "Backgrounds",
+      "description": "Rows of colored event traces settle into a receding plane. A luminous verification band runs from the foreground to the horizon and leaves the tiles checked.",
+      "tags": [
+        "background",
+        "verification",
+        "migration",
+        "progress",
+        "scan",
+        "grid",
+        "horizon",
+        "traces",
+        "pro"
+      ],
+      "source": {
+        "id": "TM3ToSRY8GE",
+        "film": "Workers IO - Software Verification",
+        "creator": "Chai",
+        "company": "Workers IO",
+        "page": "/film/TM3ToSRY8GE/",
+        "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+        "startFrame": 1490,
+        "endFrame": 1797,
+        "startSeconds": 24.833333333333332,
+        "endSeconds": 29.966666666666665,
+        "title": "Workers IO - Software Verification"
+      },
+      "sources": [
+        {
+          "id": "TM3ToSRY8GE",
+          "film": "Workers IO - Software Verification",
+          "creator": "Chai",
+          "company": "Workers IO",
+          "page": "/film/TM3ToSRY8GE/",
+          "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+          "startFrame": 1490,
+          "endFrame": 1797,
+          "startSeconds": 24.833333333333332,
+          "endSeconds": 29.966666666666665,
+          "title": "Workers IO - Software Verification"
+        }
+      ],
+      "appearance": [
+        "Dark",
+        "Geometric"
+      ],
+      "motion": [
+        "Tilt",
+        "Sweep",
+        "Depth"
+      ],
+      "roles": [
+        "Background",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "collection": "project",
+      "fps": 60,
+      "frames": 332,
+      "posterFrame": 161,
+      "poster": "https://media.betterframes.dev/component-previews/verification-sweep-backdrop.021bcad50a6f35b20254.png",
+      "preview": "/components/verification-sweep-backdrop/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/verification-sweep-backdrop.be3f52b12c1f11227ac3.mp4",
+      "useCases": [
+        "Carry a migration progress title over a field of verified records",
+        "Sweep a system-wide check across a perspective grid"
+      ],
+      "presets": [
+        {
+          "id": "source",
+          "name": "Verified runs",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/verification-sweep-backdrop.be3f52b12c1f11227ac3.mp4"
+        },
+        {
+          "id": "migration",
+          "name": "Migration progress",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/verification-sweep-backdrop--migration.95a2aa6f9dc38137bcd0.mp4"
+        }
+      ]
+    },
+    {
       "id": "vertical-headline-handoff",
       "name": "Vertical Headline Handoff",
       "type": "Text transition",
@@ -27580,6 +28005,90 @@
       "clip": "https://media.betterframes.dev/component-previews/vertical-headline-handoff.2af412221433e3ee88be.mp4",
       "useCases": [
         "Drop one headline away and bring the next one in from above"
+      ]
+    },
+    {
+      "id": "virtual-clock-jump",
+      "name": "Virtual Clock Jump",
+      "type": "Time skip diagram",
+      "category": "Data & Proof",
+      "description": "A selected event grows across two lanes. Timers appear at its tip, advance the virtual clock and release the next events along the trace.",
+      "tags": [
+        "time skip",
+        "simulation",
+        "timeout",
+        "renewal",
+        "expiration",
+        "clock",
+        "pro"
+      ],
+      "source": {
+        "id": "TM3ToSRY8GE",
+        "film": "Workers IO - Software Verification",
+        "creator": "Chai",
+        "company": "Workers IO",
+        "page": "/film/TM3ToSRY8GE/",
+        "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+        "startFrame": 1126,
+        "endFrame": 1377,
+        "startSeconds": 18.766666666666666,
+        "endSeconds": 22.966666666666665,
+        "title": "Workers IO - Software Verification"
+      },
+      "sources": [
+        {
+          "id": "TM3ToSRY8GE",
+          "film": "Workers IO - Software Verification",
+          "creator": "Chai",
+          "company": "Workers IO",
+          "page": "/film/TM3ToSRY8GE/",
+          "video": "https://www.youtube.com/watch?v=TM3ToSRY8GE",
+          "startFrame": 1126,
+          "endFrame": 1377,
+          "startSeconds": 18.766666666666666,
+          "endSeconds": 22.966666666666665,
+          "title": "Workers IO - Software Verification"
+        }
+      ],
+      "appearance": [
+        "Diagrammatic",
+        "Monospace"
+      ],
+      "motion": [
+        "Zoom",
+        "Expand",
+        "Time jump"
+      ],
+      "roles": [
+        "Explainer",
+        "Feature demo"
+      ],
+      "format": "canvas",
+      "collection": "project",
+      "fps": 60,
+      "frames": 278,
+      "posterFrame": 161,
+      "poster": "https://media.betterframes.dev/component-previews/virtual-clock-jump.b83ac2a2a402c419a4ba.png",
+      "preview": "/components/virtual-clock-jump/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump.ec97f6463bba52f02855.mp4",
+      "useCases": [
+        "Advance virtual time to the next event in a simulation",
+        "Show subscription renewal retries and expiry without waiting"
+      ],
+      "presets": [
+        {
+          "id": "source",
+          "name": "Simulation timers",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump.ec97f6463bba52f02855.mp4"
+        },
+        {
+          "id": "renewal",
+          "name": "Subscription expiry",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
+        }
       ]
     }
   ]

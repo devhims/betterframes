@@ -3,10 +3,11 @@ import type {SourceCredit, PreviewPreset} from '../../../lib/catalog-types';
 import Link from 'next/link';
 import {sourceLink} from '../../../lib/source-link.ts';
 import { useEffect, useRef, useState } from 'react';
-import { motionLibrary, moduleUrl } from '../../../components/motion/scenes/index.ts';
+import { loadScene, moduleUrl, type MotionScene } from '../../../components/motion/scenes/index.ts';
 import { usePlayback, Transport } from '../playback';
 import PreviewDownload from '../../../components/preview-download';
 import RecordedPreview from './recorded-preview';
+import {installerSource} from '../../../lib/installer-source';
 import InstallCommand from '../../../components/install-command';
 import {useVisiblePreviews} from '../preview-visibility';
 import styles from '../base44/player.module.css';
@@ -39,9 +40,23 @@ const labels: Record<string,string> = {
   name: 'Assistant name', status: 'Initial message', question: 'Follow-up question' };
 const colors = new Set(['seriesColor','highlight','ink', 'orbColor', 'orbLight', 'accent', 'rim', 'edge', 'light', 'base', 'safeColor', 'warningColor', 'halo', 'background','exitColor']);
 
-export default function ComponentPreview({ id, sources, clip, poster, presets = [] }: {id:string; sources:SourceCredit[]; clip:string; poster:string; presets?: PreviewPreset[]}) {
-  const scene = motionLibrary.find(item => item.component.id === id);
-  if (!scene) throw new Error("Missing editable scene: " + id);
+type PreviewProps = {id:string; sources:SourceCredit[]; clip:string; poster:string; presets?: PreviewPreset[]};
+
+export default function ComponentPreview(props: PreviewProps) {
+  const [scene, setScene] = useState<MotionScene | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let active = true;
+    loadScene(props.id).then(result => { if (active) setScene(result); },
+      () => { if (active) setFailed(true); });
+    return () => { active = false; };
+  }, [props.id]);
+  if (!scene) return <><video controls poster={props.poster} src={props.clip} className={styles.stage}/>
+    {failed && <p role="status">The editable module could not be loaded.</p>}</>;
+  return <EditablePreview {...props} scene={scene}/>;
+}
+
+function EditablePreview({id, sources, clip, poster, presets = [], scene}: PreviewProps & {scene:MotionScene}) {
   const { component, defaults, draw, prepare } = scene;
   const [props, setProps] = useState(defaults);
   useEffect(()=>{
@@ -59,10 +74,7 @@ export default function ComponentPreview({ id, sources, clip, poster, presets = 
   const [code, setCode] = useState('');
   const request = useRef<Promise<string> | null>(null);
   async function loadSource() {
-    request.current ??= fetch(moduleUrl(id)).then(response => {
-      if (!response.ok) throw new Error('Module unavailable');
-      return response.text();
-    }).then(source => { setCode(source); return source; }).catch(error => {
+    request.current ??= installerSource(id).then(source => { setCode(source); return source; }).catch(error => {
       request.current = null;
       setStatus('Could not load the module. Try again.');
       throw error;
@@ -124,10 +136,7 @@ export default function ComponentPreview({ id, sources, clip, poster, presets = 
   }
   const overrides = Object.fromEntries(Object.entries(props).filter(([key, value]) =>
     JSON.stringify(value) !== JSON.stringify(selectedPreset?.defaults?.[key] ?? defaults[key])));
-  const backdrop = component.overlay
-    ? '// Draw the video frame first, then composite this layer on top.'
-    : 'ctx.clearRect(0, 0, 640, 360);';
-  const usage = `import { draw${prepare ? ', prepare' : ''} } from './${id}.mjs';\n${prepare ? '\nawait prepare(); // Load component resources before drawing.\n' : ''}\n// On each frame, pass this clip’s elapsed time in seconds.\n// Coordinates use a 640 × 360 drawing area.\nexport function render(ctx, seconds) {\n  ctx.save();\n  ctx.scale(ctx.canvas.width / 640, ctx.canvas.height / 360);\n  ${backdrop}\n  draw(ctx, seconds, ${JSON.stringify(overrides, null, 2)});\n  ctx.restore();\n}`;
+  const usage = `import Clip from "@/components/betterframes/${id}";\n\nexport function Shot({ frame }: { frame: number }) {\n  return <Clip frame={frame}${Object.keys(overrides).length ? ' {...'+JSON.stringify(overrides,null,2)+'}' : ''} />;\n}`;
   return <>
     <div className={styles.grid}>
       <section aria-label="Component preview">
@@ -168,16 +177,16 @@ export default function ComponentPreview({ id, sources, clip, poster, presets = 
       <h2>Use this component</h2>
 
       <InstallCommand id={id} className={styles.install} showSetup/>
-      <p>This Canvas module needs no npm packages. The usage example includes your edits.</p>
+      <p>The installer adds a React component that draws on a canvas. Pass the current frame to render your edits.</p>
       <div className={styles.actions}>
-        <button onClick={() => copy(loadSource, 'Component code copied.')}>Copy component code</button>
-        <a download={id + '.mjs'} href={moduleUrl(id)}>Download .mjs</a>
+        <button onClick={() => copy(loadSource, 'Component code copied.')}>Copy TSX</button>
+        <a download={id + '.mjs'} href={moduleUrl(id)}>Download browser module (.mjs)</a>
         {previewClip && <PreviewDownload url={previewClip} filename={id+'.mp4'}/>}
         <button onClick={() => copy(usage, 'Usage example copied.')}>Copy usage</button>
       </div>
       <output role="status">{status}</output>
       <pre>{usage}</pre>
-      <details onToggle={e => { if (e.currentTarget.open) void loadSource().catch(() => {}); }}><summary>Component source</summary><pre>{code}</pre></details>
+      <details onToggle={e => { if (e.currentTarget.open) void loadSource().catch(() => {}); }}><summary>Installed React source (.tsx)</summary><pre>{code}</pre></details>
     </section>
 
   </>;

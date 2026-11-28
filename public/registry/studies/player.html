@@ -8,7 +8,7 @@ import {createElement} from 'react';
 import {createRoot} from 'react-dom/client';
 const params = new URLSearchParams(location.hash.slice(1)||location.search), id = params.get('id');
 try {
-  if(!/^study-[a-z0-9-]+$/.test(id)) throw Error('Unknown component');
+  if(!/^[a-z0-9-]+$/.test(id)) throw Error('Unknown component');
   const recordings = await fetch('./pro-previews.json').then(response => response.json());
   if (Object.hasOwn(recordings,id)) {
     await playRecording(id,params,recordings[id]);

@@ -22,6 +22,8 @@ out/
 # Publisher recordings, private authoring inputs and local credentials
 /public/reference-films/
 /pro/
+/source/
+/betterframes-pro/
 .env*
 .wrangler/
 .vercel/
