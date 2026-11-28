@@ -1,7 +1,7 @@
 import type {IncomingMessage, ServerResponse} from 'node:http';
 import {request} from 'node:https';
 
-// Next development and the standalone catalog server share the production tracker.
+// Forward tracker requests from the standalone catalog server.
 export function proxyFilmTracker(req: IncomingMessage, res: ServerResponse) {
   const headers: Record<string,string> = {};
   if (req.headers.authorization) headers.authorization = req.headers.authorization;
