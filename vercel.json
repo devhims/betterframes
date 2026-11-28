@@ -3,9 +3,14 @@
   "routes": [
     {
       "src": "^/r/([a-z0-9-]+)\\.json$",
-      "has": [{ "type": "host", "value": "(www\\.)?betterframes\\.dev" }],
       "methods": ["GET", "HEAD"],
       "dest": "https://media.betterframes.dev/r/$1.json",
+      "override": true
+    },
+    {
+      "src": "^/registry/studies/([a-z0-9-]+)\\.zip$",
+      "methods": ["GET", "HEAD"],
+      "dest": "https://media.betterframes.dev/pro/registry/studies/$1.zip",
       "override": true
     },
     { "handle": "filesystem" }
