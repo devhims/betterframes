@@ -18,9 +18,9 @@ Run `npm run reviews:local` and open `http://127.0.0.1:3117/reviews/` to compare
 
 Open `/components/reviewed/` to see every distinct catalog film. Expand a component count to see its credited components. **Pending** shows films with zero components that nobody is working on. **Working on** can include films that already have components. Select one or more films to change their work status. Other open trackers refresh on focus and every ten seconds.
 
-Use Node 22.13 or newer. From this folder, run `npm run tracker:setup` once to create `.private/film-tracker-editor.key`, or set `FILM_TRACKER_EDITOR_KEY` on the server. Give collaborators this tracker-specific key to edit the queue. Viewing requires no key. Status is stored in `.private/film-tracker.sqlite`; set `FILM_TRACKER_DB` to an absolute path on a persistent disk for hosting and backups.
+The tracker reads shared status from the `betterframes-api` Cloudflare Worker. The Worker stores working film IDs in the `working_films` table in `betterframes-components` (D1). Enter the tracker editor key to change a selection. Viewing is public. Vercel, `npm run dev` and `npm start` forward `/api/film-tracker/` to this same service, so edits from any of them affect the shared queue.
 
-Development serves the API with `npm run dev`. In production, run `npm run build` and `npm start` on one shared host with persistent storage, and expose it over HTTPS. This serves the static export and `/api/film-tracker/` on the same origin. When serving the frontend from a separate static host, proxy that API path to the Node service. Keep the catalog CSV and reviewed-film registry used for the build on the API host so updates can be validated against that catalog.
+Each website build exports `/registry/film-tracker-ids.json` from the catalog used by the tracker page. The Worker validates selections against that list. The separate review-footage handler continues to serve local recordings on loopback.
 
 ## Publish preview media
 
