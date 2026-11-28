@@ -782,11 +782,11 @@
     "page": "/film/TM3ToSRY8GE/",
     "scope": "Source shot study",
     "components": [
+      "verification-sweep-backdrop",
       "checkpoint-branches",
       "checks-to-timeline",
       "outlier-grid-zoom",
       "repeatable-run-replay",
-      "verification-sweep-backdrop",
       "virtual-clock-jump"
     ]
   },
