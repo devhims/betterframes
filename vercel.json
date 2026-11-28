@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "routes": [
+    {
+      "src": "^/r/([a-z0-9-]+)\\.json$",
+      "has": [{ "type": "host", "value": "(www\\.)?betterframes\\.dev" }],
+      "methods": ["GET", "HEAD"],
+      "dest": "https://media.betterframes.dev/r/$1.json",
+      "override": true
+    },
+    { "handle": "filesystem" }
+  ]
+}
