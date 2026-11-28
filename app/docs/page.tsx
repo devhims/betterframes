@@ -7,7 +7,7 @@ export default function Docs() {
   return <div className="wrap">
     <section className="intro">
       <h1>Install a motion component</h1>
-      <p>Register Better Frames once in your shadcn project. Then copy the install command from any component page.</p>
+      <p>Register Better Frames once in your shadcn project. Then run the command from a component page. The shadcn CLI downloads the registry JSON and writes the editable component source into your project.</p>
     </section>
     <section className="notes-block">
       <h2 id="free-registry">Set up the Free registry</h2>
@@ -19,7 +19,7 @@ export default function Docs() {
     <section className="notes-block">
       <h2>Try a deployment status card</h2>
       <InstallCommand id="study-deployment-card"/>
-      <p>In a TypeScript project, this installs <code>study-deployment-card.tsx</code> in the <code>betterframes/</code> subfolder of your configured components directory. Pass the current frame to the component. Older scenes include a local JavaScript renderer.</p>
+      <p>In a TypeScript project, open <code>betterframes/study-deployment-card.tsx</code> under your configured components directory to edit the card. Pass the current frame to the component. Older scenes include a local JavaScript renderer.</p>
       <details>
         <summary>Install by URL without configuring a namespace</summary>
         <code>npx shadcn add https://betterframes.dev/r/study-deployment-card.json</code>
