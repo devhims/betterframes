@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation';
 import { ArrowRight, ArrowUpRight, Bookmark, BookOpen, Clapperboard, Layers2, Type } from 'lucide-react';
 import InstallCommand from '../install-command';
 import * as Primitives from './primitives';
-import {publishedPreview} from '../../lib/preview-media.ts';
+import {catalogMedia} from '../../lib/preview-media.ts';
 import {FilmPreviewMedia} from '../film-preview';
 import ThemeToggle from '../theme-toggle';
 import { componentBySlug, mockups } from '../../lib/mock-components';
@@ -69,7 +69,7 @@ export function Shell({ children, homepage = false }) {
 }
 
 export function Install({ slug }) {
-  if (componentBySlug[slug]?.pro) return <Link href={'/components/'+slug+'/'}>View preview</Link>;
+  if (componentBySlug[slug]?.pro) return <InstallCommand id={slug} tier="pro" className="mk-install"/>;
   return <InstallCommand id={slug} className="mk-install"/>;
 }
 
@@ -111,24 +111,14 @@ export function MoreLink({ children, href = '/components/' }) {
   return <a className="mk-link" href={href}>{children}<ArrowRight size={14}/></a>;
 }
 
-const primitives = {
-  'split-text': Primitives.SplitText,
-  'blur-in': Primitives.BlurIn,
-  'typewriter': Primitives.Typewriter,
-  'number-ticker': Primitives.NumberTicker,
-  'prompt-box': Primitives.PromptBox,
-  'cursor-click': Primitives.CursorClick,
-  'card-fan': Primitives.CardFan,
-  'logo-marquee': Primitives.LogoMarquee,
-  'mask-wipe': Primitives.MaskWipe,
-  'light-sweep': Primitives.LightSweep,
-  'collage-drop': Primitives.CollageDrop,
-};
+const primitives: Record<string, React.ComponentType> = Primitives;
 
 export function Preview({ slug, small = false }) {
-  const Primitive = primitives[slug];
-  const inner = componentBySlug[slug]?.pro
-    ? <video className="pv-rendered" aria-label={componentBySlug[slug].name} autoPlay loop muted playsInline poster={publishedPreview('/component-previews/'+slug+'.jpg')} src={publishedPreview('/component-previews/'+slug+'.mp4')}/>
-    : Primitive && <Primitive/>;
+  const name = slug.split('-').map(word => word[0].toUpperCase() + word.slice(1)).join('');
+  const Primitive = primitives[name];
+  const clip = catalogMedia['/component-previews/'+slug+'.mp4'];
+  const inner = Primitive && !componentBySlug[slug]?.pro ? <Primitive/> : clip
+    ? <video className="pv-rendered" aria-label={componentBySlug[slug].name} autoPlay loop muted playsInline poster={catalogMedia['/component-previews/'+slug+'.jpg']?.url} src={clip.url}/>
+    : <span>{componentBySlug[slug]?.name}</span>;
   return small ? <div className="pv sm"><div className="pv-stage">{inner}</div></div> : <div className="pv">{inner}</div>;
 }

@@ -23,7 +23,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 */
 
-// node_modules/@vgpu/core/dist/errors.js
+// ../node_modules/@vgpu/core/dist/errors.js
 var VGPUError = class extends Error {
   code;
   severity;
@@ -64,7 +64,7 @@ function validateRequiredFeatures(supported, required2) {
     throw unsupportedFeaturesError(missing);
 }
 
-// node_modules/@vgpu/core/dist/gpu-constants.js
+// ../node_modules/@vgpu/core/dist/gpu-constants.js
 var fallbackUsage = {
   map_read: 1,
   map_write: 2,
@@ -104,7 +104,7 @@ function textureUsageFlag(usage, constants) {
   return constants?.[key] ?? fallbackTextureUsage[usage];
 }
 
-// node_modules/@vgpu/core/dist/mock-gpu-storage.js
+// ../node_modules/@vgpu/core/dist/mock-gpu-storage.js
 function isMockGPUBuffer(buffer) {
   return "__vgpuMockBytes" in buffer;
 }
@@ -112,7 +112,7 @@ function isMockGPUTexture(texture) {
   return "__vgpuMockBytes" in texture;
 }
 
-// node_modules/@vgpu/core/dist/resource-lifecycle.js
+// ../node_modules/@vgpu/core/dist/resource-lifecycle.js
 var nextResourceId = 1;
 function createResourceIdentity(kind) {
   return Object.freeze({ kind, id: nextResourceId++ });
@@ -150,7 +150,7 @@ var DestroySignal = class {
   }
 };
 
-// node_modules/@vgpu/core/dist/buffer.js
+// ../node_modules/@vgpu/core/dist/buffer.js
 var Buffer = class {
   device;
   gpu;
@@ -243,7 +243,7 @@ function externalBufferValidation(where, message, cause) {
   });
 }
 
-// node_modules/@vgpu/wgsl/dist/compile.js
+// ../node_modules/@vgpu/wgsl/dist/compile.js
 function compile(wgsl) {
   if (hasTopLevelImport(wgsl))
     throw runtimeImportError();
@@ -375,7 +375,7 @@ function runtimeImportError() {
   return error;
 }
 
-// node_modules/@vgpu/core/dist/texture-read-selection.js
+// ../node_modules/@vgpu/core/dist/texture-read-selection.js
 function textureMipExtent(texture, mipLevel) {
   const scale = 2 ** mipLevel;
   return [
@@ -424,7 +424,7 @@ function validateReadAllocation(byteLength, maxBufferSize, where) {
   }
 }
 
-// node_modules/@vgpu/core/dist/readback.js
+// ../node_modules/@vgpu/core/dist/readback.js
 var stagingUsage = bufferUsageFlags(["copy_dst", "map_read"]);
 var Readback = class {
   device;
@@ -576,12 +576,12 @@ function swizzleBgraToRgba(pixels) {
   }
 }
 
-// node_modules/@vgpu/core/dist/mock-gpu.js
+// ../node_modules/@vgpu/core/dist/mock-gpu.js
 function mockBufferDescriptor(size) {
   return { size, usage: bufferUsageFlags(["copy_src", "copy_dst"]) };
 }
 
-// node_modules/@vgpu/core/dist/queue.js
+// ../node_modules/@vgpu/core/dist/queue.js
 var Queue = class {
   gpu;
   guard;
@@ -600,7 +600,7 @@ var Queue = class {
   }
 };
 
-// node_modules/@vgpu/core/dist/shader.js
+// ../node_modules/@vgpu/core/dist/shader.js
 var Shader = class {
   gpu;
   resolved;
@@ -627,7 +627,7 @@ var Shader = class {
   }
 };
 
-// node_modules/@vgpu/core/dist/texture-options.js
+// ../node_modules/@vgpu/core/dist/texture-options.js
 var USAGES = /* @__PURE__ */ new Set(["copy_src", "copy_dst", "texture_binding", "storage_binding", "render_attachment"]);
 var STORAGE_FORMATS = /* @__PURE__ */ new Set([
   "rgba8unorm",
@@ -736,7 +736,7 @@ function positiveInteger(value) {
   return typeof value === "number" && Number.isSafeInteger(value) && value > 0;
 }
 
-// node_modules/@vgpu/core/dist/texture.js
+// ../node_modules/@vgpu/core/dist/texture.js
 var textureBrand = /* @__PURE__ */ Symbol.for("vgpu/Texture");
 var Texture = class {
   device;
@@ -870,7 +870,7 @@ function toGPUTextureDescriptor(opts) {
   return desc;
 }
 
-// node_modules/@vgpu/core/dist/device.js
+// ../node_modules/@vgpu/core/dist/device.js
 var Device = class {
   gpu;
   adapterInfo;
@@ -1055,7 +1055,7 @@ function bufferUsageNames(flags) {
   return bufferUsages.filter((usage) => (flags & bufferUsageFlags([usage])) !== 0);
 }
 
-// node_modules/@vgpu/core/dist/bind-group-metadata.js
+// ../node_modules/@vgpu/core/dist/bind-group-metadata.js
 var layoutMetadata = /* @__PURE__ */ new WeakMap();
 var bindGroupMetadata = /* @__PURE__ */ new WeakMap();
 function attachBindGroupLayoutMetadata(layout, metadata) {
@@ -1072,7 +1072,7 @@ function cloneLayoutMetadata(metadata) {
   return { entries: metadata.entries.map((entry) => ({ ...entry })) };
 }
 
-// node_modules/vgpu/dist/errors.js
+// ../node_modules/vgpu/dist/errors.js
 var VGPUError2 = class extends VGPUError {
 };
 function surfaceNotBindableError(label, binding) {
@@ -1588,7 +1588,7 @@ function missingBindingFix(drawLabel, binding) {
   }
 }
 
-// node_modules/vgpu/dist/lifecycle.js
+// ../node_modules/vgpu/dist/lifecycle.js
 function assertDeviceUsable(device2, where) {
   device2.assertUsable(where);
 }
@@ -1604,7 +1604,7 @@ function assertBufferUsable(buffer, where, device2) {
   buffer.assertUsable(where, device2);
 }
 
-// node_modules/vgpu/dist/submitted-work-done.js
+// ../node_modules/vgpu/dist/submitted-work-done.js
 function submittedWorkDone(device2) {
   try {
     return device2.gpu.queue.onSubmittedWorkDone?.() ?? Promise.resolve();
@@ -1613,7 +1613,7 @@ function submittedWorkDone(device2) {
   }
 }
 
-// node_modules/vgpu/dist/kernel.js
+// ../node_modules/vgpu/dist/kernel.js
 var PHASES = ["scheduler", "resource", "service"];
 function serviceToken(name) {
   return { name };
@@ -1812,7 +1812,7 @@ async function requestBrowserDevice(opts) {
   return new Device(gpuDevice, adapter.info ?? null);
 }
 
-// node_modules/vgpu/dist/draw-protocols.js
+// ../node_modules/vgpu/dist/draw-protocols.js
 var BINDING_RESOURCE = /* @__PURE__ */ Symbol("vgpu.bindingResource");
 function bindingResourceOf(value) {
   const method = typeof value === "object" && value !== null ? value[BINDING_RESOURCE] : void 0;
@@ -1834,7 +1834,7 @@ function geometryLivenessOf(value) {
   return typeof method === "function" ? value : void 0;
 }
 
-// node_modules/vgpu/dist/live-kernel.js
+// ../node_modules/vgpu/dist/live-kernel.js
 function liveKernel(gpu, where) {
   const kernel = kernelOf(gpu);
   if (kernel.disposed)
@@ -1851,7 +1851,7 @@ function gpuDisposedError(where) {
   });
 }
 
-// node_modules/vgpu/dist/binding-lifetime.js
+// ../node_modules/vgpu/dist/binding-lifetime.js
 var MAINTENANCE_BUDGET = 16;
 var internals = /* @__PURE__ */ new WeakMap();
 function createBindingLifetimeService() {
@@ -2030,7 +2030,7 @@ function removeRecord(state, id) {
   state.records.delete(id);
 }
 
-// node_modules/vgpu/dist/bind-cache.js
+// ../node_modules/vgpu/dist/bind-cache.js
 var CAPTURE_PAGE_KIND = "uniform-page";
 var MAX_OWNER_ENTRIES = 64;
 var MAX_CAPTURE_VARIANTS = 16;
@@ -2193,7 +2193,7 @@ function removeEntry(state, entry) {
     shard.groups.delete(entry.group);
 }
 
-// node_modules/vgpu/dist/entry-metadata.js
+// ../node_modules/vgpu/dist/entry-metadata.js
 function entryMetadata(entry, field, where) {
   const value = entry[field];
   if (!value) {
@@ -2207,7 +2207,7 @@ function entryMetadata(entry, field, where) {
   return value;
 }
 
-// node_modules/vgpu/dist/claim-validation.js
+// ../node_modules/vgpu/dist/claim-validation.js
 var pendingScopes = /* @__PURE__ */ new WeakMap();
 function pushClaimedGroupValidationScope(device2, context) {
   if (!device2.gpu.pushErrorScope || !device2.gpu.popErrorScope)
@@ -2289,7 +2289,7 @@ function defaultErrorSink(error) {
   console.error(error);
 }
 
-// node_modules/vgpu/dist/claim-validation-encode.js
+// ../node_modules/vgpu/dist/claim-validation-encode.js
 function endRenderPassWithClaimValidation(device2, pass, validations2, fallbackContext) {
   try {
     pass.end();
@@ -2305,7 +2305,7 @@ function endRenderPassWithClaimValidation(device2, pass, validations2, fallbackC
   }
 }
 
-// node_modules/vgpu/dist/binding-views.js
+// ../node_modules/vgpu/dist/binding-views.js
 var TextureViewVariants = class {
   // Descriptor keys are a finite generated set. Weak values let inert keys outlive an abandoned
   // cache/service on a retained Texture without keeping native view wrappers alive.
@@ -2374,7 +2374,7 @@ function defaultLayerCount(texture, dimension, baseArrayLayer) {
   return dimension === "2d-array" || dimension === "cube" || dimension === "cube-array" ? texture.layers - baseArrayLayer : 1;
 }
 
-// node_modules/vgpu/dist/set-resources.js
+// ../node_modules/vgpu/dist/set-resources.js
 var nextSyntheticResourceId = 1;
 var syntheticIds = /* @__PURE__ */ new WeakMap();
 function isPlainValue(value) {
@@ -2668,7 +2668,7 @@ function isRawGPUBuffer(value) {
   return Number.isSafeInteger(candidate.size) && candidate.size >= 0 && typeof candidate.usage === "number" && typeof candidate.destroy === "function" && typeof candidate.mapAsync === "function" && typeof candidate.getMappedRange === "function" && typeof candidate.unmap === "function";
 }
 
-// node_modules/vgpu/dist/bytes-equal.js
+// ../node_modules/vgpu/dist/bytes-equal.js
 function bytesEqual(a, b) {
   const x = a instanceof Uint8Array ? a : new Uint8Array(a);
   const y = b instanceof Uint8Array ? b : new Uint8Array(b);
@@ -2680,7 +2680,7 @@ function bytesEqual(a, b) {
   return true;
 }
 
-// node_modules/vgpu/dist/set-packing.js
+// ../node_modules/vgpu/dist/set-packing.js
 function writeLayoutValue(layout, value) {
   ensureStaticLayoutSize(layout);
   validateValue(layout, value, "$", 0, layout.size);
@@ -2940,7 +2940,7 @@ function roundRightToNearestEven(value, shift) {
   return remainder > halfway || remainder === halfway && (truncated & 1) === 1 ? truncated + 1 : truncated;
 }
 
-// node_modules/vgpu/dist/native-validation.js
+// ../node_modules/vgpu/dist/native-validation.js
 function nativeScope(device2, operation) {
   const gpu = device2.gpu;
   const scoped = typeof gpu.pushErrorScope === "function" && typeof gpu.popErrorScope === "function";
@@ -3023,7 +3023,7 @@ async function deliverOperations(results, sink) {
   }
 }
 
-// node_modules/vgpu/dist/set-layouts.js
+// ../node_modules/vgpu/dist/set-layouts.js
 var bindGroupLayoutCaches = /* @__PURE__ */ new WeakMap();
 function visibilityForEntries(bindings, entries) {
   const masks = /* @__PURE__ */ new Map();
@@ -3117,7 +3117,7 @@ function defaultVisibility(binding) {
   return binding.kind === "buffer" ? vertex | fragment | compute : fragment | compute;
 }
 
-// node_modules/vgpu/dist/set-core.js
+// ../node_modules/vgpu/dist/set-core.js
 var EMPTY = Object.freeze([]);
 var setCoreTestStates = /* @__PURE__ */ new WeakMap();
 var noCleanupFailure = /* @__PURE__ */ Symbol("no cleanup failure");
@@ -3582,7 +3582,7 @@ function zeroLayoutValue(layout) {
   }
 }
 
-// node_modules/vgpu/dist/target-utils.js
+// ../node_modules/vgpu/dist/target-utils.js
 var BUILT_IN_CLEAR_COLOR = Object.freeze([0, 0, 0, 1]);
 function validateClearColor(value, where) {
   const object = value;
@@ -3637,7 +3637,7 @@ function isTarget(value) {
   return typeof value === "object" && value !== null && typeof value.renderPassDescriptor === "function";
 }
 
-// node_modules/vgpu/dist/pipeline-store.js
+// ../node_modules/vgpu/dist/pipeline-store.js
 var nextShaderModuleId = 1;
 var nextPipelineLayoutId = 1;
 var shaderModuleIds = /* @__PURE__ */ new WeakMap();
@@ -3994,7 +3994,7 @@ function layoutEntries(layout) {
   }));
 }
 
-// node_modules/vgpu/dist/frame-state.js
+// ../node_modules/vgpu/dist/frame-state.js
 var frameStateToken = serviceToken("frame-state");
 function frameState(kernel) {
   return kernel.service(frameStateToken, createFrameState);
@@ -4046,7 +4046,7 @@ function nowMs() {
   return globalThis.performance?.now?.() ?? Date.now();
 }
 
-// node_modules/vgpu/dist/surface.js
+// ../node_modules/vgpu/dist/surface.js
 function surface(gpu, canvas, opts = {}) {
   const kernel = liveKernel(gpu, "surface");
   const open = openSurfaces(kernel);
@@ -4486,7 +4486,7 @@ function canvasTextureUsage() {
   return usage ? usage.RENDER_ATTACHMENT | usage.TEXTURE_BINDING | usage.COPY_SRC : void 0;
 }
 
-// node_modules/vgpu/dist/indirect.js
+// ../node_modules/vgpu/dist/indirect.js
 var INDIRECT_METHODS = {
   drawIndirect: { bytes: 16, args: "4 u32 values: vertexCount, instanceCount, firstVertex, firstInstance" },
   drawIndexedIndirect: { bytes: 20, args: "5 32-bit values: indexCount, instanceCount, firstIndex, baseVertex (signed), firstInstance" },
@@ -4525,7 +4525,7 @@ function previewIndirect(value) {
   }
 }
 
-// node_modules/vgpu/dist/frame-protocols.js
+// ../node_modules/vgpu/dist/frame-protocols.js
 var FRAME_DRAWABLE = /* @__PURE__ */ Symbol("vgpu.frame.drawable");
 function frameDrawableOf(value) {
   return value?.[FRAME_DRAWABLE];
@@ -4544,7 +4544,7 @@ function frameComputeOf(value) {
   return value?.[FRAME_COMPUTE];
 }
 
-// node_modules/vgpu/dist/sampler.js
+// ../node_modules/vgpu/dist/sampler.js
 var nextSamplerId = 1;
 function createSamplerCache(device2) {
   const byKey = /* @__PURE__ */ new Map();
@@ -4579,7 +4579,7 @@ function stableKey(value) {
   return `{${Object.keys(record).sort().map((key) => `${JSON.stringify(key)}:${stableKey(record[key])}`).join(",")}}`;
 }
 
-// node_modules/vgpu/dist/render-service.js
+// ../node_modules/vgpu/dist/render-service.js
 var renderServiceToken = serviceToken("render-service");
 function renderService(kernel) {
   return kernel.service(renderServiceToken, createRenderService);
@@ -4614,7 +4614,7 @@ function createRenderService(kernel) {
   return { binds, pipelines, computePipelines, shaderModules, pipelineLayouts, sampler: (desc) => samplers.sampler(desc) };
 }
 
-// node_modules/vgpu/dist/shader-source-snapshot.js
+// ../node_modules/vgpu/dist/shader-source-snapshot.js
 var active = /* @__PURE__ */ new WeakSet();
 var provenFrozen = true;
 function clonePreparedShaderData(input) {
@@ -5347,7 +5347,7 @@ function fail(path, reason) {
   throw invalidShaderSourceError(path, reason);
 }
 
-// node_modules/vgpu/dist/shader-source-checksum.js
+// ../node_modules/vgpu/dist/shader-source-checksum.js
 var OFFSET_BASIS = 0xcbf29ce484222325n;
 var PRIME = 0x100000001b3n;
 var MASK_64 = 0xffffffffffffffffn;
@@ -5364,7 +5364,7 @@ function update(hash, byte) {
   return (hash ^ BigInt(byte)) * PRIME & MASK_64;
 }
 
-// node_modules/vgpu/dist/shader-source.js
+// ../node_modules/vgpu/dist/shader-source.js
 var artifacts = /* @__PURE__ */ new WeakMap();
 function snapshotShaderSource(input) {
   if (typeof input === "string")
@@ -5432,7 +5432,7 @@ function deepFreeze(value) {
   return Object.freeze(value);
 }
 
-// node_modules/vgpu/dist/draw.js
+// ../node_modules/vgpu/dist/draw.js
 var nextDrawId = 1;
 var drawStates = /* @__PURE__ */ new WeakMap();
 var noCleanupFailure2 = /* @__PURE__ */ Symbol("no cleanup failure");
@@ -6335,7 +6335,7 @@ function assertSurfaceTargetInFrame(target, where) {
     throw surfaceNotInFrameError(where);
 }
 
-// node_modules/vgpu/dist/fullscreen-stage.js
+// ../node_modules/vgpu/dist/fullscreen-stage.js
 var FULLSCREEN_VERTEX_SOURCE = `
 struct VgpuFullscreenVertexOut {
   @builtin(position) position: vec4f,
@@ -6366,7 +6366,7 @@ function deepFreeze2(value) {
   return Object.freeze(value);
 }
 
-// node_modules/vgpu/dist/effect.js
+// ../node_modules/vgpu/dist/effect.js
 function effect(gpu, source, opts = {}) {
   if ("geometry" in opts)
     throw unsupportedError("effect", "effect() never accepts vertex buffers; use draw(gpu, { shader, geometry: geometry(gpu, descriptor) }).");
@@ -6426,7 +6426,7 @@ function effectImpl(effect2) {
   return impl;
 }
 
-// node_modules/vgpu/dist/frame-uniforms.js
+// ../node_modules/vgpu/dist/frame-uniforms.js
 var MAX_RETAINED_UNIFORM_PAGES = 256;
 var MAX_RETAINED_UNIFORM_BYTES = 16 * 1024 * 1024;
 var pools = /* @__PURE__ */ new WeakMap();
@@ -6523,7 +6523,7 @@ function disposeFrameUniforms(device2) {
   pools.delete(device2);
 }
 
-// node_modules/vgpu/dist/frame.js
+// ../node_modules/vgpu/dist/frame.js
 function frame(gpu, cb) {
   return frameRunner(liveKernel(gpu, "frame")).frame(cb);
 }
@@ -7159,12 +7159,12 @@ function shouldRunFrame(timestamp, lastFrameMs, minIntervalMs) {
   return timestamp - lastFrameMs >= minIntervalMs - FRAME_INTERVAL_SLACK_MS;
 }
 
-// node_modules/vgpu/dist/index.js
+// ../node_modules/vgpu/dist/index.js
 function init(options) {
   return createCoreGpu("browser", options);
 }
 
-// components/motion/fluid/field.ts
+// motion/fluid/field.ts
 var device;
 function getDevice() {
   if (!device) {
@@ -7233,10 +7233,10 @@ function fluidField(source, width, height) {
   return { prepare: prepare2, paint: paint2 };
 }
 
-// components/motion/fluid/orb.mjs
+// motion/fluid/orb.mjs
 var { prepare, paint } = /* @__PURE__ */ fluidField({ "version": 2, "wgsl": "struct Params { first:vec4f, second:vec4f }\n@group(0) @binding(0) var<uniform> params: Params;\nfn square(x:f32) -> f32 { return x*x; }\n@fragment fn fs_main(@location(0) uv: vec2f) -> @location(0) vec4f {\n  let p = (uv - 0.5) * 2.09;\n  let t = params.first.w;\n  let a = atan2(p.y, p.x);\n  let pinch = smoothstep(1.35,2.10,t)*0.12*exp(-square((p.x-0.23)/0.55))*smoothstep(0.18,0.85,p.y);\n  let r = length(p) + pinch + 0.028*sin(3.0*a - t*2.2) + 0.013*cos(2.0*a+t);\n  let alpha = 1.0 - smoothstep(0.98,1.0,r);\n  let turn = smoothstep(0.90,2.48,t);\n  let q = p + vec2f(0.05*sin(4.0*p.y+t),0.09*sin(3.2*p.x-1.7*t));\n  let amber = mix(vec2f(0.10,0.46), vec2f(0.42,-0.30), turn);\n  let lemon = mix(vec2f(0.12,-0.60), vec2f(-0.52,0.16),turn);\n  var col = vec3f(0.95,0.92,0.88);\n  col = mix(col,vec3f(0.67,0.77,0.92), exp(-4.8*dot(p-vec2f(-0.3,-0.80),p-vec2f(-0.3,-0.80))) * (1.0-smoothstep(0.32,0.82,t)));\n  col = mix(col,params.second.rgb, exp(-1.75*dot(q-lemon,q-lemon))*smoothstep(0.38,1.14,t));\n  let d = length((q-amber)*vec2f(0.93,1.10));\n  col = mix(col,params.first.rgb, (1.0-smoothstep(0.15,1.15,d))*(1.0-0.50*exp(-square((t-1.64)/0.57))));\n  col = mix(col,params.second.rgb,0.60*exp(-square((p.y-0.90)/0.14)-square(p.x/0.67))*(1.0-smoothstep(0.2,0.8,t)));\n  col = mix(col,vec3f(1.0,0.98,0.94),smoothstep(0.82,1.0,r)*0.95);\n  return vec4f(col*alpha,alpha);\n}\n", "reflection": { "bindings": [{ "group": 0, "binding": 0, "name": "params", "mangledName": "params", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "kind": "buffer", "addressSpace": "uniform", "struct": { "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params", "members": [{ "name": "first", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }, { "name": "second", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }] }, "layout": { "name": "params", "mangledName": "params", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "align": 16, "size": 32, "members": [{ "name": "first", "offset": 0, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "first", "mangledName": "first", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }, { "name": "second", "offset": 16, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "second", "mangledName": "second", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }] }, "bindingLayout": { "kind": "buffer", "buffer": { "type": "uniform", "hasDynamicOffset": false, "minBindingSize": 32 } } }], "entryPoints": [{ "name": "fs_main", "mangledName": "fs_main", "stage": "fragment", "bindings": [{ "group": 0, "binding": 0 }], "samplingPairs": [] }], "overrides": [], "featuresRequired": [], "aliases": [], "structs": [{ "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params", "members": [{ "name": "first", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }, { "name": "second", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } } }] }], "hostShareableLayouts": [{ "name": "params", "mangledName": "params", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "identifier", "name": "Params", "mangledName": "_vgsl_6f41d3c0__Params" }, "align": 16, "size": 32, "members": [{ "name": "first", "offset": 0, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "first", "mangledName": "first", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }, { "name": "second", "offset": 16, "align": 16, "size": 16, "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "layout": { "name": "second", "mangledName": "second", "layoutMode": "wgsl-host-shareable-v1", "type": { "kind": "vector", "width": 4, "element": { "kind": "scalar", "name": "f32" } }, "align": 16, "size": 16 } }] }] }, "sourceChecksum": "fnv1a64-utf16le-v1:e154bb838020caa1", "producer": "@vgpu/wgsl/prepare-v2" }, 160, 160);
 
-// components/motion/base44/source.ts
+// motion/base44/source.ts
 var sourceFilm = {
   id: "base44-superagent-study",
   film: "Base44 Superagent",
@@ -7245,7 +7245,7 @@ var sourceFilm = {
   video: "/reference-films/base44-superagent.mp4"
 };
 
-// components/motion/base44/orb.ts
+// motion/base44/orb.ts
 function bloom(ctx, x, y, radius, stops) {
   const fill = ctx.createRadialGradient(x, y, 0, x, y, radius);
   stops.forEach(([offset, color]) => fill.addColorStop(offset, color));
@@ -7289,7 +7289,7 @@ function drawOrb(ctx, { x, y, radius, seconds = 0, warm = "#ff8900", light = "#f
   ctx.restore();
 }
 
-// components/motion/base44/parts.ts
+// motion/base44/parts.ts
 var clamp = (value) => Math.max(0, Math.min(1, value));
 var face = '"Helvetica Neue", Arial, sans-serif';
 function countAt(text, progress) {
@@ -7356,7 +7356,7 @@ function drawDialogue(ctx, {
   ctx.restore();
 }
 
-// components/motion/scenes/timing.ts
+// motion/scenes/timing.ts
 function frameAt(seconds, frames, fps) {
   return Math.max(0, Math.min(frames - 1, Math.floor(seconds * fps + 1e-8)));
 }
@@ -7379,7 +7379,7 @@ function typedAt(frame2, cues, sourceLength) {
   return count / sourceLength;
 }
 
-// components/motion/scenes/naming-exchange.ts
+// motion/scenes/naming-exchange.ts
 var component = {
   effectsRenderer: "vgpu / WebGPU",
   id: "naming-exchange",

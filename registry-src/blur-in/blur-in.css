@@ -1,0 +1,82 @@
+.betterframes-preview {
+  --paper: light-dark(white, #0a0a0a);
+  --ink: light-dark(#0a0a0a, #fafafa);
+  --stroke: light-dark(#e5e5e5, #262626);
+  --subtle: light-dark(#fafafa, #111);
+  --well: light-dark(#f5f5f5, #171717);
+  --muted: light-dark(#737373, #a3a3a3);
+  --mono: ui-monospace, monospace;
+  font-family: system-ui, sans-serif;
+}
+/* Component previews */
+:where(.mk, .betterframes-preview) .pv {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--subtle);
+  color: var(--ink);
+  isolation: isolate;
+}
+/* Small previews render the full 240×150 stage and scale it down, so every preview keeps its proportions. */
+:where(.mk, .betterframes-preview) .pv.sm {
+  --s: .35;
+  display: block;
+  aspect-ratio: auto;
+  width: calc(240px * var(--s));
+  height: calc(150px * var(--s));
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px var(--stroke);
+  flex: none;
+}
+:where(.mk, .betterframes-preview) .pv.sm .pv-stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 240px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+  transform: scale(var(--s));
+  transform-origin: 0 0;
+}
+:where(.mk, .betterframes-preview) .pv * {
+  box-sizing: border-box;
+}
+:where(.mk, .betterframes-preview) .pv-blur {
+  display: flex;
+  gap: 9px;
+  font-size: 28px;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+:where(.mk, .betterframes-preview) .pv-blur span {
+  animation: pv-blur 3.2s ease-out infinite;
+  animation-delay: calc(var(--i) * 180ms);
+}
+@keyframes pv-blur {
+  0% {
+    filter: blur(10px);
+    opacity: 0;
+  }
+  25%,
+  80% {
+    filter: blur(0);
+    opacity: 1;
+  }
+  100% {
+    filter: blur(6px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .betterframes-preview .pv *,
+  .betterframes-preview .pv *::after {
+    animation: none !important;
+  }
+  .betterframes-preview .pv-type span,
+  .betterframes-preview .pv-prompt p {
+    width: auto;
+  }
+}

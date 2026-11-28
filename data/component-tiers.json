@@ -392,5 +392,22 @@
   "symbol-turn-end-card": "pro",
   "three-step-travel-workflow": "pro",
   "timeline-comment-pins": "pro",
-  "vertical-headline-handoff": "pro"
+  "vertical-headline-handoff": "pro",
+  "checkpoint-branches": "pro",
+  "checks-to-timeline": "pro",
+  "outlier-grid-zoom": "pro",
+  "repeatable-run-replay": "pro",
+  "verification-sweep-backdrop": "pro",
+  "virtual-clock-jump": "pro",
+  "blur-in": "free",
+  "card-fan": "free",
+  "collage-drop": "free",
+  "cursor-click": "free",
+  "light-sweep": "free",
+  "logo-marquee": "free",
+  "mask-wipe": "free",
+  "number-ticker": "free",
+  "prompt-box": "free",
+  "split-text": "free",
+  "typewriter": "free"
 }

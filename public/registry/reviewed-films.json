@@ -776,6 +776,21 @@
     ]
   },
   {
+    "id": "TM3ToSRY8GE",
+    "title": "Workers IO - Software Verification",
+    "company": "Workers IO",
+    "page": "/film/TM3ToSRY8GE/",
+    "scope": "Source shot study",
+    "components": [
+      "checkpoint-branches",
+      "checks-to-timeline",
+      "outlier-grid-zoom",
+      "repeatable-run-replay",
+      "verification-sweep-backdrop",
+      "virtual-clock-jump"
+    ]
+  },
+  {
     "id": "oIcP3BOvyeY",
     "title": "Your ideas, your apps—Base44",
     "company": "Base44",

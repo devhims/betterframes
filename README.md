@@ -56,17 +56,17 @@ Add `@betterframes` alongside any existing registries in your project's `compone
 npx shadcn add @betterframes/theme-hue-slider
 ```
 
-This copies the editable Canvas module into your components directory. Pass the shot's elapsed time in seconds to draw a frame on a 640 × 360 canvas. Change the headline and the color the cursor picks.
+The installer writes `theme-hue-slider.tsx` into your configured components directory under `betterframes/`. Pass the current animation frame and override the colors or headline as React props.
 
-```js
-import { draw } from "@/components/betterframes/theme-hue-slider.mjs";
+```tsx
+import ThemeHueSlider from "@/components/betterframes/theme-hue-slider";
 
-export function renderFrame(ctx, seconds) {
-  draw(ctx, seconds, { heading: "Play.", endColor: "#2734be" });
+export function Shot({ frame }: { frame: number }) {
+  return <ThemeHueSlider frame={frame} heading="Play." endColor="#2734be" />;
 }
 ```
 
-Free React components take a zero-based frame. Each component page shows its timing, dependencies, and usage example.
+Frame-driven components take a zero-based frame. Older scenes include a local JavaScript renderer alongside the React source. The standalone browser module is also available on each scene page.
 
 ## Find your next shot
 

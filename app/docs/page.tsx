@@ -19,6 +19,7 @@ export default function Docs() {
     <section className="notes-block">
       <h2>Try a deployment status card</h2>
       <InstallCommand id="study-deployment-card"/>
+      <p>In a TypeScript project, this installs <code>study-deployment-card.tsx</code> in the <code>betterframes/</code> subfolder of your configured components directory. Pass the current frame to the component. Older scenes include a local JavaScript renderer.</p>
       <details>
         <summary>Install by URL without configuring a namespace</summary>
         <code>npx shadcn add https://betterframes.dev/r/study-deployment-card.json</code>

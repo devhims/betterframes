@@ -4,6 +4,7 @@ import { usePlayback, Transport } from '../playback';
 import { sourceLink } from '../../../lib/source-link';
 import PreviewDownload from '../../../components/preview-download';
 import RecordedPreview from './recorded-preview';
+import {installerSource} from '../../../lib/installer-source';
 import InstallCommand from '../../../components/install-command';
 import {useVisiblePreviews} from '../preview-visibility';
 import styles from '../base44/player.module.css';
@@ -35,9 +36,7 @@ export default function StudyPreview({ item }) {
   useEffect(()=>{if(ready)iframe.current?.contentWindow?.postMessage({type:'seek',frame:playback.frame,props},location.origin);},[ready,playback.frame,props]);
   async function load(){
     if(code)return code;
-    const response=await fetch(item.module);
-    if(!response.ok)throw Error('Module unavailable');
-    const text=await response.text();setCode(text);return text;
+    const text=await installerSource(item.id);setCode(text);return text;
   }
   async function copy(){
     try{
@@ -53,10 +52,10 @@ export default function StudyPreview({ item }) {
     playback.seek(0);
   }
   const changed=Object.fromEntries(Object.entries(props).filter(([k,v])=>JSON.stringify(v)!==JSON.stringify(item.defaults[k])));
-  const usage='import Clip'+(item.initialize?', { prepare }':'')+' from "./'+item.id+'.mjs";\n'+(item.initialize?'await prepare();\n':'')+'\nexport function Shot({ frame }) {\n  return <Clip frame={frame}'+(Object.keys(changed).length?' {...'+JSON.stringify(changed,null,2)+'}':'')+' />;\n}';
+  const usage='import Clip'+(item.initialize?', { prepare }':'')+' from "@/components/betterframes/'+item.id+'";\n'+(item.initialize?'await prepare();\n':'')+'\nexport function Shot({ frame }: { frame: number }) {\n  return <Clip frame={frame}'+(Object.keys(changed).length?' {...'+JSON.stringify(changed,null,2)+'}':'')+' />;\n}';
   return <>
     <div className={styles.grid}><section aria-label="Component preview">
-      <div ref={stage}>{live ? <><iframe ref={iframe} title={item.name+' live preview'} src={'/registry/studies/player.html#id='+item.id+(item.presets?'&presets=1':'')+'&frame=0'} className={styles.stage} style={{aspectRatio:'16/9',border:0}}/>
+      <div ref={stage}>{live ? <><iframe ref={iframe} title={item.name+' live preview'} src={'/registry/studies/player.html#id='+item.id+(item.module.includes('/presets/')?'&presets=1':'')+'&frame=0'} className={styles.stage} style={{aspectRatio:'16/9',border:0}}/>
       <Transport {...playback}/>
       {clip && <button type="button" onClick={watchRecording}>Reset to recording</button>}</>
         : <RecordedPreview key={clip} name={item.name} src={clip} poster={selectedPreset && selectedPreset.id !== item.defaults.preset ? undefined : item.poster} onInspect={()=>setEditing(true)}/>}</div>
@@ -73,7 +72,7 @@ export default function StudyPreview({ item }) {
     <section className={styles.code}><h2>Use this component</h2>
       <InstallCommand id={item.id} className={styles.install} showSetup/>
 <p>{item.peers.length > 1 ? 'Adds ' + item.peers.filter(peer => peer !== 'react').join(' and ') + ' to your React app.' : 'Uses your app’s existing React installation.'} Pass a zero-based frame at {item.fps} fps.{item.assets?' For the supplied artwork and fonts, extract the assets into your public directory.':''}</p>
-      <div className={styles.actions}><button onClick={copy}>Copy component code</button><a href={item.module} download>Download .mjs</a>{clip&&<PreviewDownload url={clip} filename={item.id+(selectedPreset ? '--'+selectedPreset.id : '')+'.mp4'}/>}{item.assets&&<a href={item.assets} download>Download assets</a>}<button onClick={()=>navigator.clipboard.writeText(usage).then(()=>setStatus('Usage copied.'),()=>setStatus('Select the usage example below.'))}>Copy usage</button></div>
-      <output role="status">{status}</output><pre>{usage}</pre><details onToggle={e=>{if(e.currentTarget.open)load().catch(()=>setStatus('Could not load the module.'));}}><summary>Component source</summary><pre>{code}</pre></details>
+      <div className={styles.actions}><button onClick={copy}>Copy TSX</button><a href={item.module} download>Download browser module (.mjs)</a>{clip&&<PreviewDownload url={clip} filename={item.id+(selectedPreset ? '--'+selectedPreset.id : '')+'.mp4'}/>}{item.assets&&<a href={item.assets} download>Download assets</a>}<button onClick={()=>navigator.clipboard.writeText(usage).then(()=>setStatus('Usage copied.'),()=>setStatus('Select the usage example below.'))}>Copy usage</button></div>
+      <output role="status">{status}</output><pre>{usage}</pre><details onToggle={e=>{if(e.currentTarget.open)load().catch(()=>setStatus('Could not load the module.'));}}><summary>Installed React source (.tsx)</summary><pre>{code}</pre></details>
     </section></>;
 }

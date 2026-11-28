@@ -1,18 +1,13 @@
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
+import { authoredFiles, motionFiles } from './installer-files.mjs';
 import { components as primitives } from '../components/mockups/primitive-catalog.ts';
 
 const publicRoot = new URL('../public/', import.meta.url);
 const output = new URL('r/', publicRoot);
-const mockupRoot = new URL('../components/mockups/', import.meta.url);
-
-function componentFile(filename, content) {
-  return {
-    path: filename, type: 'registry:file',
-    target: '@components/betterframes/' + filename, content,
-  };
-}
+const root = new URL('../', import.meta.url);
+type InstallerFile = {path: string; type: string; target: string; content: string};
 
 // Inspect the distributed modules, including subpath imports such as react/jsx-runtime.
 async function readPackageImports(components: {module:string; id:string; peers?:string[]}[]) {
@@ -40,8 +35,8 @@ async function readPackageImports(components: {module:string; id:string; peers?:
 
 export async function buildShadcnRegistry(components, archived) {
   await mkdir(output, { recursive: true });
-  const items: {name:string; type:string; title:string; description:string; dependencies:string[]; files:Omit<ReturnType<typeof componentFile>,"content">[]}[] = [];
-  async function writeItem(id, title, description, dependencies:string[], files:ReturnType<typeof componentFile>[], docs?:string) {
+  const items: {name:string; type:string; title:string; description:string; dependencies:string[]; files:Omit<InstallerFile,"content">[]}[] = [];
+  async function writeItem(id, title, description, dependencies:string[], files:InstallerFile[], docs?:string) {
     if (items.some(item => item.name === id)) throw new Error('Duplicate registry item: ' + id);
     const metadata = { name: id, type: 'registry:component', title, description, dependencies };
     const item = { $schema: 'https://ui.shadcn.com/schema/registry-item.json', ...metadata, files, docs };
@@ -54,7 +49,7 @@ export async function buildShadcnRegistry(components, archived) {
     const source = await readFile(new URL(item.module.slice(1), publicRoot), 'utf8');
     // React and its JSX runtime are supplied by the host React app.
     const dependencies = packageImports.get(item.id)!.filter(peer => peer !== 'react');
-    const content = item.format === 'react' ? '"use client";\n' + source : source;
+    const files = await authoredFiles(root, item.id) ?? motionFiles(item, source);
     const assets = item.assets
       ? 'For the supplied artwork and fonts, extract ' + item.assets + ' from the Better Frames site into your public directory.'
       : undefined;
@@ -62,25 +57,14 @@ export async function buildShadcnRegistry(components, archived) {
     const fontDocs=item.typeface?'Call await prepare() before drawing the first frame to load the bundled '+item.typeface+' font.':'';
     const docs=[assets,fontDocs,presetDocs].filter(Boolean).join(' ')||undefined;
     await writeItem(item.id, item.name, item.description, dependencies,
-      [componentFile(item.id + '.mjs', content)], docs);
+      files, docs);
   }
 
-  // Reuse the same JSX and animation CSS as the homepage previews.
-  const styles = await readFile(new URL('primitives.css', mockupRoot), 'utf8');
   for (const { slug, name, blurb, pro } of primitives) {
-    if (pro || archived.has(slug)) continue;
-    const exportName = slug.split('-').map(word => word[0].toUpperCase() + word.slice(1)).join('');
-    const result = await build({
-      stdin: { contents: `import { ${exportName} } from './primitives.tsx';
-        export default function Preview() {
-          return <div className="betterframes-preview"><div className="pv"><${exportName}/></div></div>;
-        }`, loader: 'jsx', resolveDir: fileURLToPath(mockupRoot) },
-      bundle: true, write: false, format: 'esm', jsx: 'automatic', external: ['react'],
-    });
-    const content = 'import "./betterframes-previews.css";\n' + result.outputFiles[0].text;
-    await writeItem(slug, name, blurb, [], [
-      componentFile(slug + '.mjs', content), componentFile('betterframes-previews.css', styles),
-    ]);
+    if (pro || archived.has(slug) || components.some(item => item.id === slug)) continue;
+    const files = await authoredFiles(root, slug);
+    if (!files) throw Error('Missing primitive source for ' + slug);
+    await writeItem(slug, name, blurb, [], files);
   }
 
   const published = new Set(['registry.json', ...items.map(item => item.name + '.json')]);

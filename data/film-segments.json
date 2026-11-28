@@ -417,5 +417,157 @@
         "preview": "/components/collaborator-overflow/"
       }
     ]
+  },
+  "TM3ToSRY8GE": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.25,
+        "name": "Opening W and orange marker",
+        "decision": "Skip",
+        "note": "The W clears and leaves the marker that starts the first operation. Its shape identifies the film.",
+        "closestMatch": "Symbol Turn End Card",
+        "editorialUse": "Brand-specific opening"
+      },
+      {
+        "start": 0.233333,
+        "end": 5.583333,
+        "name": "Outlier Grid Zoom",
+        "decision": "Built",
+        "note": "The opening operation doubles into a field of runs. Track the red square through the zoom into its event history. The payment preset isolates one flagged transaction.",
+        "closestMatch": "Website Gallery Zoom Out",
+        "editorialUse": "Find a single exception in a large dataset",
+        "pick": true,
+        "preview": "/components/outlier-grid-zoom/"
+      },
+      {
+        "start": 5.583333,
+        "end": 6.166667,
+        "name": "Marker transfer",
+        "decision": "Skip",
+        "note": "The last orange tip crosses the empty canvas to become the first test cursor. Its destination depends on both diagrams.",
+        "closestMatch": "Checks to Timeline",
+        "editorialUse": "Handoff inside this execution diagram"
+      },
+      {
+        "start": 6.166667,
+        "end": 12.166667,
+        "name": "Checks to Timeline",
+        "decision": "Built",
+        "note": "Watch one marker reveal three checks down a staircase, then follow the numbered blocks as their vertical gaps close. Try the release-pipeline preset.",
+        "closestMatch": "Three-step Travel Workflow",
+        "editorialUse": "Assemble verified tasks into one ordered execution trace",
+        "pick": true,
+        "preview": "/components/checks-to-timeline/"
+      },
+      {
+        "start": 12.166667,
+        "end": 13.65,
+        "name": "Trace extension and follow events",
+        "decision": "Skip",
+        "note": "The trace pans to admit a run ID, a leader and two follow events. These cells extend the example already on screen.",
+        "closestMatch": "Checks to Timeline",
+        "editorialUse": "Continuation of the storage trace"
+      },
+      {
+        "start": 13.65,
+        "end": 18.766667,
+        "name": "Checkpoint Branches",
+        "decision": "Built",
+        "note": "Six run IDs emerge down the spine. The fourth stays short while neighboring runs acquire orange faults. The delivery preset shows four possible shipping delays.",
+        "closestMatch": "Branching Context Tree",
+        "editorialUse": "Compare different outcomes from a shared starting state",
+        "pick": true,
+        "preview": "/components/checkpoint-branches/"
+      },
+      {
+        "start": 16.366667,
+        "end": 19.95,
+        "name": "Word-by-word fault caption",
+        "decision": "Review note",
+        "note": "Words rise into a left-aligned sentence with one orange keyword, then a second sentence takes its place. This editorial layer can be removed from the branch diagram.",
+        "closestMatch": "Sequential Use-case Highlights",
+        "editorialUse": "Stagger explanatory copy above a diagram"
+      },
+      {
+        "start": 18.766667,
+        "end": 22.966667,
+        "name": "Virtual Clock Jump",
+        "decision": "Built",
+        "note": "The selected fault stays anchored as the clock skips to a lease, timeout and expiry. The subscription preset trades those waits for a renewal, retry and grace period.",
+        "closestMatch": "Multitrack Waveform Timeline",
+        "editorialUse": "Skip idle time while preserving the cause of a later event",
+        "pick": true,
+        "preview": "/components/virtual-clock-jump/"
+      },
+      {
+        "start": 22.966667,
+        "end": 25.016667,
+        "name": "Pullback to the run field",
+        "decision": "Related shot",
+        "note": "The same traces multiply as the camera pitches toward the horizon. Use this angle as a variation on the opening scale reveal.",
+        "closestMatch": "Outlier Grid Zoom",
+        "editorialUse": "Establish scale before a change of viewpoint"
+      },
+      {
+        "start": 24.833333,
+        "end": 29.966667,
+        "name": "Verification Sweep Backdrop",
+        "decision": "Built",
+        "note": "Follow the green front from the nearest traces to the horizon. The background works beneath a new headline. The migration preset changes its palette, horizon and density.",
+        "closestMatch": "Signal Dot Field Headline",
+        "editorialUse": "Carry a status title across a large system-wide check",
+        "pick": true,
+        "preview": "/components/verification-sweep-backdrop/"
+      },
+      {
+        "start": 25.233333,
+        "end": 29.85,
+        "name": "Invariant check strip",
+        "decision": "Review note",
+        "note": "The three named checks form above the field. Two turn green and the middle check flags a failure. The labels and markers work as a small overlay.",
+        "closestMatch": "Connection Approval Sequence",
+        "editorialUse": "Report independent pass and fail states"
+      },
+      {
+        "start": 29.8,
+        "end": 32.066667,
+        "name": "Return to the failed run",
+        "decision": "Related shot",
+        "note": "The field dims around a red cell and the two-row failing trace fills the screen. This repeats the opening exception zoom.",
+        "closestMatch": "Outlier Grid Zoom",
+        "editorialUse": "Reveal the selected failure"
+      },
+      {
+        "start": 32.066667,
+        "end": 35.45,
+        "name": "Repeatable Run Replay",
+        "decision": "Built",
+        "note": "The completed trace rewinds to its seed. Three copies repeat the same events and fold into one identical result. The build preset repeats four independent builds.",
+        "closestMatch": "Checkpoint Branches",
+        "editorialUse": "Show repeated trials producing an identical outcome",
+        "pick": true,
+        "preview": "/components/repeatable-run-replay/"
+      },
+      {
+        "start": 35.45,
+        "end": 40.133333,
+        "name": "Issue report, patch and replay",
+        "decision": "Review note",
+        "note": "A terminal report highlights the failed step. A red line becomes a green patch, the trace reruns and ends in a green success block. Keep the patch and rerun together.",
+        "closestMatch": "Terminal Argument Highlighter",
+        "editorialUse": "Demonstrate a before-and-after bug fix"
+      },
+      {
+        "start": 40.133333,
+        "end": 45.333333,
+        "name": "Marker to W lockup",
+        "decision": "Skip",
+        "note": "Two orange endpoints contract to one square before the custom W and Workers IO wordmark appear. The payoff depends on this mark.",
+        "closestMatch": "Symbol Turn End Card",
+        "editorialUse": "Product-specific closing signature"
+      }
+    ]
   }
 }
