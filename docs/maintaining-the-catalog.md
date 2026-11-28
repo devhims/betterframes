@@ -30,16 +30,7 @@ Run `npm run previews:publish` after motion review. The publisher uses the authe
 
 ## Build the component registry
 
-The production Vercel route proxies `/r/{name}.json` to the same path on
-`media.betterframes.dev`. This includes `/r/registry.json`. Local development
-and Vercel preview deployments read the generated files from their own build.
-
-Before deploying this route for the first time, run `npm run registry:publish`
-from the approved public release checkout. Run it again for each approved
-installer release. The command uses the existing Wrangler login, removes
-retired installers from R2, verifies Free installer bytes on the media hostname,
-then publishes the index. Publish one release at a time. Token-authenticated
-Pro packages are served separately.
+Vercel forwards package and artwork downloads to the Worker on `media.betterframes.dev`. The Worker checks the active component’s D1 tier on every install and reads its editable component source from private R2. The Free discovery index at `/r/registry.json` also reads current tiers. Local development uses the generated files in this checkout.
 
 New components start in the private source checkout. After the build and preview checks pass, the public catalog shows their rendered Pro previews. The owner explicitly chooses which components move to Free.
 
@@ -47,7 +38,7 @@ The registry build generates `public/r/{name}.json` for each Free item and a dis
 
 Author components in the private library. Its registry build bundles Canvas scenes into individual modules. The catalog export copies released Free modules and their authored source files, when available, into this checkout. Development startup and production builds regenerate Free installers from the exported snapshot.
 
-Manage tier assignments in the `components` table of the `betterframes-components` D1 database. Edit the `tier` column for each component in the batch. When ready, run `npm --prefix ../betterframes-pro run tiers:publish` from this website checkout to open or update one draft release PR. After merging, run `npm run registry:publish` from the approved website checkout to update the Free downloads, run `npm --prefix ../betterframes-pro run registry:publish:pro` for the private downloads, and deploy the website catalog. For a local preview, run `npm --prefix ../betterframes-pro run catalog`. The generated `data/component-tiers.json` captures the assignments for this static build. The public release snapshot in `public/registry/index.json` contains Free entries and preview metadata for Pro entries. Pro source and token-authenticated install packages are maintained separately.
+Edit `components.tier` in the `betterframes-components` D1 database to change download access immediately. The private library’s `component:prepare` command stores source when a component is added or edited. When ready to update the website labels and checked-in Free source, run `npm --prefix ../betterframes-pro run tiers:publish` here and merge the resulting website PR. Download access is independent of the PR. The generated `data/component-tiers.json` records the website snapshot.
 
 Some older Free React studies use the same authoring renderers as paid studies. The public repository pins these published Free modules in `data/free-study-digests.json`. The first registry build retrieves each module from the public Better Frames release and verifies its SHA-256 digest before writing an ignored local copy. Subsequent builds reuse the verified copies. To build offline or host the catalog independently, set `BETTERFRAMES_FREE_REGISTRY_DIR` to a local release mirror whose `registry/` directory contains the pinned files. Preserve that release mirror when replacing the production host.
 
