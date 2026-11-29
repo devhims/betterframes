@@ -11,6 +11,7 @@ import filmPlayback from '../data/film-playback.json';
 import previewMedia from '../data/preview-media.json';
 import channels from './channels.json';
 import {featuredFilmId} from './featured-film.ts';
+import {filmPoster} from './preview-media.ts';
 
 // YouTube reports that this publisher permits playback only on its watch page.
 const externalPlaybackOnly = new Set(filmPlayback.watchPageOnly);
@@ -37,7 +38,8 @@ export function getFilms() {
       url: r.youtube_url, rank: Number(r.rank_by_views),
       embeddable: !externalPlaybackOnly.has(id),
       previewClip: filmClip(id),
-      poster: localImage('/posters/'+id+'.jpg') || 'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg',
+      ...(localImage('/posters/'+id+'.jpg') ? filmPoster('/posters/'+id+'.jpg')
+        : {poster: 'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg', cardPoster: null}),
       storyboard: localImage('/storyboards/'+id+'.webp'),
     };
   });
@@ -48,16 +50,14 @@ export function getFilmSummaries() {
   const published = getFilms().map(film => ({
     id: film.id, product: film.product, title: film.title, company: film.company,
     channel: film.channel, category: film.category, style: film.style, note: film.note, date: film.date,
-    duration: film.duration, seconds: film.seconds, views: film.views, poster: film.poster, previewClip: filmCardClip(film.id),
+    duration: film.duration, seconds: film.seconds, views: film.views, poster: film.poster, cardPoster: film.cardPoster,
+    previewClip: filmCardClip(film.id),
     ...(film.id === featuredFilmId && {featureClip: film.previewClip}),
   }));
   const studies = studyFilmSummaries(reviewedFilms, registry.components).map(film => ({
-    ...film, previewClip: filmCardClip(film.id),
+    ...film, ...(film.poster ? filmPoster(film.poster) : {cardPoster: null}), previewClip: filmCardClip(film.id),
   }));
-  const posters = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public/catalog-posters/index.json'), 'utf8'));
-  return mergeFilmEditions([...published, ...studies]).map(film => ({
-    ...film, cardPoster: film.poster ? posters[film.poster.split('?')[0]] ?? null : null,
-  }));
+  return mergeFilmEditions([...published, ...studies]);
 }
 
 export function getAlternateCuts(id) {

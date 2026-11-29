@@ -13,6 +13,12 @@ const tiers = json('../data/component-tiers.json');
 
 test('published previews use immutable media URLs and stay outside the public web root', () => {
   for (const [logical, record] of Object.entries(media)) {
+    if (logical.startsWith('/film-posters/')) {
+      // Film poster names already carry a hash of every width in the set, so any change renames the set.
+      assert.match(logical, /^\/film-posters\/[\w-]+\.[0-9a-f]{20}\.[0-9]+\.webp$/);
+      assert.equal(record.url, 'https://media.betterframes.dev'+logical);
+      continue;
+    }
     const ext = logical.lastIndexOf('.');
     assert.equal(record.url, 'https://media.betterframes.dev'+logical.slice(0,ext)+'.'+record.sha256.slice(0,20)+logical.slice(ext));
     assert.ok(!exists(logical),logical);
