@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { ArrowRight, ArrowUpRight, Bookmark, BookOpen, Clapperboard, Layers2, Type } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Bookmark, BookOpen, Clapperboard, Layers2 } from 'lucide-react';
 import InstallCommand from '../install-command';
 import * as Primitives from './primitives';
 import {catalogMedia} from '../../lib/preview-media.ts';
@@ -13,6 +13,44 @@ import { componentBySlug, mockups } from '../../lib/mock-components';
 
 export function Mark() {
   return <img className="mk-mark" src="/icon.svg" width={32} height={32} alt=""/>;
+}
+
+const accountURL = 'https://api.betterframes.dev/pro/account';
+
+function AccountAction({showArrow}: {showArrow:boolean}) {
+  const [signedIn, setSignedIn] = useState(false);
+  useEffect(() => {
+    // The session cookie belongs to the account host on the production site.
+    if (!['https://betterframes.dev', 'https://www.betterframes.dev'].includes(location.origin)) return;
+    let pending: AbortController | undefined;
+    async function refresh() {
+      if (document.visibilityState === 'hidden') return;
+      pending?.abort();
+      const request = new AbortController();
+      pending = request;
+      try {
+        const response = await fetch(accountURL + '/status', {
+          credentials:'include', cache:'no-store', signal:request.signal,
+        });
+        if (response.ok) {
+          const status = await response.json();
+          if (!request.signal.aborted) setSignedIn(status.signedIn === true);
+        }
+      } catch { /* Keep the last known state while the service is unavailable. */ }
+    }
+    void refresh();
+    const restore = (event:PageTransitionEvent) => { if (event.persisted) void refresh(); };
+    window.addEventListener('pageshow', restore);
+    document.addEventListener('visibilitychange', refresh);
+    return () => {
+      pending?.abort();
+      window.removeEventListener('pageshow', restore);
+      document.removeEventListener('visibilitychange', refresh);
+    };
+  }, []);
+  return <a className="mk-btn sm primary" href={signedIn ? accountURL : '/components/?tier=pro'}>
+    {signedIn ? 'My Account' : 'Get Pro'}{showArrow && <ArrowUpRight size={14} aria-hidden="true"/>}
+  </a>;
 }
 
 export function Shell({ children, homepage = false }) {
@@ -49,14 +87,12 @@ export function Shell({ children, homepage = false }) {
       <nav className="mk-nav" aria-label="Main">
         <a href="/#catalog" aria-current={filmPage ? "page" : undefined}>{homepage && <Clapperboard size={15} aria-hidden="true"/>}Catalog</a>
         <a href="/components/" aria-current={componentCatalog ? "page" : undefined}>{homepage && <Layers2 size={15} aria-hidden="true"/>}Components</a>
-        {homepage && <Link href="/fonts/" aria-current={path?.startsWith('/fonts') ? 'page' : undefined}><Type size={15} aria-hidden="true"/>Fonts</Link>}
         <a href="/docs/" aria-current={path?.startsWith("/docs") ? "page" : undefined}>{homepage && <BookOpen size={15} aria-hidden="true"/>}Docs</a>
-        <a href="https://api.betterframes.dev/pro/account">Account</a>
       </nav>
       <div className="mk-actions">
         <Link className="mk-icon-btn" href="/saved/" aria-label="Saved films" title="Saved films" aria-current={path?.startsWith('/saved') ? 'page' : undefined}><Bookmark size={17} aria-hidden="true"/></Link>
         {!homepage && <ThemeToggle/>}
-        <a className="mk-btn sm primary" href="/components/?tier=pro">Get Pro{homepage && <ArrowUpRight size={14} aria-hidden="true"/>}</a>
+        <AccountAction showArrow={homepage}/>
       </div>
     </div></header>
     <main id="main">{children}</main>
