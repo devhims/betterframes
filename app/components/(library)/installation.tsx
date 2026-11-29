@@ -38,12 +38,12 @@ export default function Installation({item, api, openSource}: {item:DocumentedCo
     </div></div>
     <PanelHeight><div className={styles.viewContent} key={manual ? 'manual' : 'cli'}>
     {manual ? <>
-      <p>Use an existing React project with TypeScript. {api.dependencies.length ? 'Install the dependencies below, then copy the source files.' : 'React supplies the runtime for this component.'}</p>
+      <p>Use an existing React project with TypeScript. {api.dependencies.length ? 'Install the dependencies below, then add the source files.' : 'React supplies the runtime for this component.'}</p>
       {api.dependencies.length > 0 && <>{selector}<CodeBlock title="Terminal" code={manager + (manager === 'npm' ? ' install ' : ' add ') + api.dependencies.join(' ')}/></>}
-      <button className={styles.smallButton} onClick={openSource}>{pro ? 'Open licensed source' : 'Browse and copy source'}<ArrowUpRight size={14}/></button>
-      <p>Save {api.fileCount === 1 ? 'the TSX file' : 'all ' + api.fileCount + ' files'} under <code>components/betterframes/</code>. Adjust the example import if your components directory uses another path.</p>
+      <button className={styles.smallButton} onClick={openSource}>{pro ? 'Open licensed source' : api.fileCount > 1 ? 'Browse source files' : 'Browse and copy source'}<ArrowUpRight size={14}/></button>
+      <p>{api.fileCount === 1 ? 'Save the TSX file' : 'Download the source ZIP or copy all ' + api.fileCount + ' files. Place the files'} under <code>components/betterframes/</code>. Adjust the example import if your components directory uses another path.</p>
     </> : <>
-      <p>Add the source to your React project with shadcn.{api.dependencies.length > 0 && ' The CLI also installs ' + api.dependencies.join(', ') + '.'}</p>
+      <p>Add {api.fileCount > 1 ? 'all ' + api.fileCount + ' source files' : 'the source file'} to your React project with shadcn.{api.dependencies.length > 0 && ' The CLI also installs ' + api.dependencies.join(', ') + '.'}</p>
       <div className={styles.codeBox}>
         <div className={styles.codeHead}>{selector}<CopyButton value={command} label="Copy command"/></div>
         <pre tabIndex={0}><code><span className={styles.prompt} aria-hidden="true">$ </span>{command}</code></pre>
