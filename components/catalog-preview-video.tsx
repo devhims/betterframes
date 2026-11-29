@@ -8,9 +8,16 @@ type Props = {
   inPlaybackRange: boolean;
   paused: boolean;
   markReady: (id: string, ready: boolean) => void;
+  markBuffered?: (id: string) => void;
 };
 
-export default function CatalogPreviewVideo({id, src, className, inPlaybackRange, paused, markReady}: Props) {
+// A clip counts as downloaded once its buffer reaches the end.
+function downloaded(video: HTMLVideoElement) {
+  const {buffered, duration} = video;
+  return buffered.length > 0 && Number.isFinite(duration) && buffered.end(buffered.length - 1) >= duration - 0.1;
+}
+
+export default function CatalogPreviewVideo({id, src, className, inPlaybackRange, paused, markReady, markBuffered}: Props) {
   const ref = useRef<HTMLVideoElement>(null);
   const [showFrame, setShowFrame] = useState(false);
   useEffect(() => {
@@ -34,5 +41,6 @@ export default function CatalogPreviewVideo({id, src, className, inPlaybackRange
   return <video ref={ref} className={className} aria-hidden="true" style={{opacity: showFrame ? 1 : 0}}
     preload={inPlaybackRange ? 'auto' : 'metadata'} muted loop playsInline
     onPlaying={() => { setShowFrame(true); markReady(id, true); }}
+    onProgress={event => { if (markBuffered && downloaded(event.currentTarget)) markBuffered(id); }}
     onError={() => { setShowFrame(false); markReady(id, true); }}/>;
 }

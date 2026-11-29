@@ -7,8 +7,9 @@ export const catalogBatchMargin = `0px 0px ${lookAhead + 400}px`;
 
 // Each card reads one small number, so a scroll only re-renders the cards whose state changed.
 export const Nearby = 1, InPlaybackRange = 2, LoadVideo = 4;
-// A fling crosses a card in a fraction of this. Clips seen this long are worth starting mid-scroll.
-const flingDwell = 250;
+// With Data Saver, a fling waits until a clip has stayed in view this long before starting it.
+// Starting the central clip at once measured faster on a throttled phone, so other visitors don't wait.
+const saveDataDwell = 250;
 
 /*
  * Schedules catalog previews outside React. Scroll speed, direction and visibility change many
@@ -22,6 +23,8 @@ export class PreviewScheduler {
   private near = new Set<HTMLElement>();
   private ready = new Set<string>();
   // Played clips stay mounted while off screen so a return scroll resumes without reloading.
+  // Only fully downloaded clips stay: a partial download would keep using the connection.
+  private buffered = new Set<string>();
   private lastSeen = new Map<string, number>();
   private visibleSince = new Map<HTMLElement, number>();
   private dwellTimer: ReturnType<typeof setTimeout> | undefined;
@@ -44,7 +47,13 @@ export class PreviewScheduler {
   markReady = (id: string, value: boolean) => {
     if (this.ready.has(id) === value) return;
     if (value) this.ready.add(id);
-    else { this.ready.delete(id); this.lastSeen.delete(id); }
+    else { this.ready.delete(id); this.buffered.delete(id); this.lastSeen.delete(id); }
+    this.update();
+  };
+
+  markBuffered = (id: string) => {
+    if (this.buffered.has(id)) return;
+    this.buffered.add(id);
     this.update();
   };
 
@@ -72,7 +81,8 @@ export class PreviewScheduler {
       const fast = Math.abs(distance) / Math.max(1, now - lastTime) > 1.2;
       lastY = y; lastTime = now;
       clearTimeout(timer);
-      timer = setTimeout(() => { if (this.fast) { this.fast = false; this.update(); } }, 100);
+      // Scroll events arrive every frame while moving, so three quiet frames mean the scroll has stopped.
+      timer = setTimeout(() => { if (this.fast) { this.fast = false; this.update(); } }, 50);
       if (direction !== this.direction) {
         this.direction = direction;
         this.observeNearby();
@@ -161,13 +171,13 @@ export class PreviewScheduler {
       for (const id of clips) if (this.ready.has(id)) videos.add(id);
       if (!this.paused && !document.hidden) {
         const waiting = clips.filter(id => !this.ready.has(id));
-        // During a fling, only start the most central clip, and only once it has stayed in view.
-        // Starting every card the fling passes would abort a request per card and delay the one it lands on.
+        // During a fling, only start the most central clip. Each card it passes starts and then cancels
+        // a request, so with Data Saver the clip must stay in view briefly first.
         clearTimeout(this.dwellTimer);
         if (this.fast) {
           const central = ranked.find(({id}) => hasClip(id));
           if (central && !this.ready.has(central.id)) {
-            const wait = central.since + flingDwell - now;
+            const wait = this.saveData ? central.since + saveDataDwell - now : 0;
             if (wait <= 0) videos.add(central.id);
             else this.dwellTimer = setTimeout(() => this.update(), wait);
           }
@@ -180,7 +190,7 @@ export class PreviewScheduler {
           if (ahead) videos.add(ahead);
         }
       }
-      const retained = [...this.ready].filter(id => !videos.has(id) && this.lastSeen.has(id))
+      const retained = [...this.ready].filter(id => !videos.has(id) && this.buffered.has(id) && this.lastSeen.has(id))
         .sort((a, b) => this.lastSeen.get(b)! - this.lastSeen.get(a)!).slice(0, this.retain);
       for (const id of retained) videos.add(id);
     }

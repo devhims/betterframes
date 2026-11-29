@@ -49,6 +49,6 @@ export function FilmPreviewMedia({film, eager = false, sizes, featured = false}:
   return <span className="film-preview-media" data-preview-id={clip ? film.id : undefined}>
     {poster}
     {clip && loadVideo &&
-      <CatalogPreviewVideo key={clip} src={clip} id={film.id} markReady={playback.scheduler.markReady} inPlaybackRange={inPlaybackRange} paused={playback.paused}/>}
+      <CatalogPreviewVideo key={clip} src={clip} id={film.id} markReady={playback.scheduler.markReady} markBuffered={playback.scheduler.markBuffered} inPlaybackRange={inPlaybackRange} paused={playback.paused}/>}
   </span>;
 }

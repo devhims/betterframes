@@ -42,7 +42,7 @@ function ComponentCard({item, matched, missing, matchedUseCase = "", previews, p
       <div className={catalog.cardPreview} data-preview-id={item.id}>
         <img className={styles.poster} loading={nearby ? 'eager' : 'lazy'} fetchPriority={inPlaybackRange ? 'high' : 'auto'} src={item.poster} alt=""/>
         {item.clip && loadVideo &&
-          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={previews.markReady}
+          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={previews.markReady} markBuffered={previews.markBuffered}
             inPlaybackRange={inPlaybackRange} paused={paused}/>}
         {!item.clip && inPlaybackRange && !paused && <StudyFrame item={item}/>}
       </div>
