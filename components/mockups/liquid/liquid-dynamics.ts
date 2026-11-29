@@ -34,6 +34,9 @@ const PANEL_WOBBLE = 0;
 const CALM_FLOW = 0.2;
 function createDynamics(options) {
   const settings = { ...options };
+  const motionAmount = settings.filmCatalog ? 0.3 : 1;
+  const reflectionA = new Float32Array(4);
+  const reflectionB = new Float32Array(4);
   const blobs = /* @__PURE__ */ new Map();
   const exits: {hue:number; cx:number; cy:number; hw:number; hh:number; corner:number; rotation:number; energy:number; calm:boolean; age:number; grow:number; growVelocity:number}[] = [];
   const data = new Float32Array(MAX_PRIMS * PRIM_FLOATS);
@@ -96,6 +99,7 @@ function createDynamics(options) {
       vh: 0,
       energy: 0,
       hover: 0,
+      highlight: 0,
       melt: 0,
       meltVelocity: 0,
       lift: sample.lifted ? 1 : 0,
@@ -164,6 +168,7 @@ function createDynamics(options) {
     const tau = target > blob.energy ? 0.05 : 0.45;
     blob.energy += (target - blob.energy) * (1 - Math.exp(-dt / tau));
     blob.hover += ((sample.hovered ? 1 : 0) - blob.hover) * (1 - Math.exp(-dt / 0.12));
+    blob.highlight += ((sample.cardHighlight ? 1 : 0) - blob.highlight) * (1 - Math.exp(-dt / 0.085));
     const held = isHeld(blob);
     if (settings.reducedMotion) {
       blob.strain = [0, 0, 0];
@@ -172,7 +177,7 @@ function createDynamics(options) {
       blob.meltVelocity = 0;
       return;
     }
-    const meltTarget = teleport ? 0 : smoothstep(120, 1e3, Math.hypot(blob.vx, blob.vy)) * (held ? DRAG_MELT : 1);
+    const meltTarget = teleport ? 0 : motionAmount * smoothstep(120, 1e3, Math.hypot(blob.vx, blob.vy)) * (held ? DRAG_MELT : 1);
     const meltAccel = MELT_OMEGA * MELT_OMEGA * (meltTarget - blob.melt) - 2 * MELT_DAMPING * MELT_OMEGA * blob.meltVelocity;
     blob.meltVelocity += meltAccel * dt;
     blob.melt = clamp(blob.melt + blob.meltVelocity * dt, -0.12, 1.2);
@@ -181,7 +186,7 @@ function createDynamics(options) {
     let target01 = 0;
     let target11 = 0;
     if (moveSpeed > 1) {
-      const amount = STRETCH_MAX * (1 - Math.exp(-moveSpeed / 1600));
+      const amount = motionAmount * STRETCH_MAX * (1 - Math.exp(-moveSpeed / 1600));
       const dx = blob.vx / moveSpeed;
       const dy = blob.vy / moveSpeed;
       const squeeze = 0.35 * amount;
@@ -192,7 +197,7 @@ function createDynamics(options) {
     const kickX = teleport ? 0 : -(blob.vw - previousVw) / dt / Math.max(40, blob.hw) * SIZE_KICK;
     const kickY = teleport ? 0 : -(blob.vh - previousVh) / dt / Math.max(40, blob.hh) * SIZE_KICK;
     const targets = [target00, target01, target11];
-    const kicks = [kickX, 0, kickY];
+    const kicks = [kickX * motionAmount, 0, kickY * motionAmount];
     const omega2 = JELLY_OMEGA * JELLY_OMEGA;
     const damping = 2 * JELLY_DAMPING * JELLY_OMEGA;
     for (let c = 0; c < 3; c++) {
@@ -219,8 +224,8 @@ function createDynamics(options) {
       emitEntering(blob, corner, k, energy, dt);
       return;
     }
-    const lagX = clamp(-blob.vx * LAG_SECONDS, -LAG_LIMIT, LAG_LIMIT);
-    const lagY = clamp(-blob.vy * LAG_SECONDS, -LAG_LIMIT, LAG_LIMIT);
+    const lagX = clamp(-blob.vx * LAG_SECONDS, -LAG_LIMIT, LAG_LIMIT) * motionAmount;
+    const lagY = clamp(-blob.vy * LAG_SECONDS, -LAG_LIMIT, LAG_LIMIT) * motionAmount;
     const melt = blob.melt;
     const size = 1 - MELT_SHRINK * melt;
     const hw = blob.hw * size;
@@ -274,7 +279,7 @@ function createDynamics(options) {
     rect({
       cx: blob.cx,
       cy: blob.cy,
-      ...opening(blob.hw, blob.hh, corner, blob.grow),
+      ...opening(blob.hw, blob.hh, corner, settings.filmCatalog ? 0.94 + 0.06 * blob.grow : blob.grow),
       k,
       layer: blob.layer,
       hue: blob.hue,
@@ -355,7 +360,7 @@ function createDynamics(options) {
       }
       entering.sort((a, b) => a.cy - b.cy || a.cx - b.cx);
       entering.forEach((blob, rank) => {
-        blob.enter = -rank * ENTER_STAGGER;
+        blob.enter = settings.filmCatalog ? 0 : -rank * ENTER_STAGGER;
       });
       for (const [id, blob] of blobs) {
         if (blob.seen) continue;
@@ -363,6 +368,8 @@ function createDynamics(options) {
         startExit(blob);
       }
       count = 0;
+      reflectionA.fill(0);
+      reflectionB.fill(0);
       let panelHue = 0;
       let panelEnergy = 0;
       let panelLift = 0;
@@ -370,6 +377,18 @@ function createDynamics(options) {
       for (const blob of blobs.values()) {
         minCorner = Math.min(minCorner, cornerRadius(2 * blob.hw, 2 * blob.hh));
         emitBlob(blob, step);
+        // Retain both sides of a hover handoff so one rim can fade as the next lights.
+        if (blob.highlight > 0.005 && blob.highlight > reflectionB[3]) {
+          let slot = reflectionB;
+          if (blob.highlight > reflectionA[3]) {
+            reflectionB.set(reflectionA);
+            slot = reflectionA;
+          }
+          slot[0] = blob.cx - blob.hw;
+          slot[1] = blob.cy - blob.hh;
+          slot[2] = Math.min(150, blob.hw, blob.hh);
+          slot[3] = blob.highlight;
+        }
         if (blob.lift > panelLift) {
           panelLift = blob.lift;
           panelHue = blob.hue;
@@ -379,7 +398,7 @@ function createDynamics(options) {
       for (let i = exits.length - 1; i >= 0; i--) {
         if (!emitExit(exits[i], step)) exits.splice(i, 1);
       }
-      return { data, count, flow, panelHue, panelEnergy, panelLift, minCorner };
+      return { data, count, flow, panelHue, panelEnergy, panelLift, minCorner, reflectionA, reflectionB };
     }
   };
 }

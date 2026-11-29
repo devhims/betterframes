@@ -1,6 +1,6 @@
 'use client';
 import {useCallback, useEffect, useRef, useState, type ReactNode} from 'react';
-import {Code2, Eye, LockKeyhole} from 'lucide-react';
+import {Code2, Download, Eye, LockKeyhole} from 'lucide-react';
 import {installerSource, readSourcePackage, type SourcePackage} from '../../../lib/installer-source';
 import {CodeBlock, CopyButton} from './code-block';
 import PanelHeight from './panel-height';
@@ -12,6 +12,7 @@ export default function SourceViewer({id, pro, fileCount, children, source, setS
   const [pkg, setPackage] = useState<SourcePackage | null>(null);
   const [path, setPath] = useState(id + '.tsx');
   const [error, setError] = useState('');
+  const [downloading, setDownloading] = useState(false);
   const [unlocking, setUnlocking] = useState(false);
   const pending = useRef<Promise<SourcePackage> | null>(null);
   const load = useCallback(() => {
@@ -26,7 +27,32 @@ export default function SourceViewer({id, pro, fileCount, children, source, setS
     }
     return pending.current;
   }, [pkg, id]);
-  const copyMain = useCallback(async () => (await load()).files.find(f => f.path === id + '.tsx')!.content, [id, load]);
+  const count = pkg?.files.length ?? fileCount;
+  const copySingleFile = useCallback(async () => {
+    const {files} = await load();
+    if (files.length !== 1) throw new Error('Use the complete source download.');
+    return files[0].content;
+  }, [load]);
+  async function downloadFiles() {
+    setDownloading(true);
+    setError('');
+    try {
+      const [bundle, {sourceArchive}] = await Promise.all([load(), import('../../../lib/source-archive')]);
+      const url = URL.createObjectURL(new Blob([new Uint8Array(sourceArchive(bundle))], {type:'application/zip'}));
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = id + '-source.zip';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 30000);
+    } catch {
+      setSource(true);
+      setError('Could not download the source files. Try again or copy each file below.');
+    } finally {
+      setDownloading(false);
+    }
+  }
   useEffect(() => {
     if (source && !pro && !pkg) void load().catch(() => {});
   }, [source, pro, pkg, load]);
@@ -41,7 +67,9 @@ export default function SourceViewer({id, pro, fileCount, children, source, setS
       </div>
       {!source && presetControl}
       {pro && !pkg ? <button className={styles.copy} onClick={openSource}><LockKeyhole size={14}/> Pro source</button>
-        : <CopyButton value={copyMain} label="Copy component" onFailure={openSource}/>}
+        : count > 1 ? <button type="button" className={styles.copy} onClick={downloadFiles} disabled={downloading}
+          title="Download all source files as a ZIP"><Download size={14}/>{downloading ? 'Preparing ZIP…' : 'Download ' + count + ' files'}</button>
+        : <CopyButton value={copySingleFile} label="Copy component" onFailure={openSource}/>}
     </div>
     <PanelHeight>
     <div hidden={source} className={styles.previewBody}>{children}</div>
@@ -79,7 +107,8 @@ export default function SourceViewer({id, pro, fileCount, children, source, setS
         }}/></label></details>
       </>}
       {pkg && file && <>
-        <p>Save {fileCount === 1 ? 'this file' : 'all ' + pkg.files.length + ' files together'} in <code>components/betterframes/</code>.</p>
+        <p>{count > 1 ? 'Download the ZIP and place its contents in ' : 'Save this file in '}<code>components/betterframes/</code>.
+          {count > 1 && ' To copy manually, save each source file with the name shown below.'}</p>
         <label className={styles.fileSelect}>Source file<select value={path} onChange={e => setPath(e.target.value)}>
           {pkg.files.map(f => <option key={f.path}>{f.path}</option>)}
         </select></label>

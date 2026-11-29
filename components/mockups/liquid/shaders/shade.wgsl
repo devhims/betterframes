@@ -33,6 +33,9 @@ struct Shade {
   panelEnergy: f32,
   // Opacity of the top layer while a blob lifts into it or settles out of it.
   panelLift: f32,
+  // Upper-left corner in CSS pixels, reach along the rim, hover intensity.
+  reflectionA: vec4f,
+  reflectionB: vec4f,
 }
 
 @group(0) @binding(0) var fieldTex: texture_2d<f32>;
@@ -220,6 +223,13 @@ fn coverage(d: f32) -> f32 {
   return clamp(0.5 - d * shade.dpr, 0.0, 1.0);
 }
 
+fn cornerReflection(p: vec2f, reflection: vec4f) -> f32 {
+  let offset = p - reflection.xy;
+  if (reflection.w <= 0.0 || any(offset < vec2f(-1.0))) { return 0.0; }
+  let distance = length(offset * vec2f(1.0, 1.35));
+  return reflection.w * (1.0 - smoothstep(8.0, max(9.0, reflection.z), distance));
+}
+
 // The lit grid layer at uv, including its soft shadow on the floor.
 fn gridShade(uv: vec2f, centre: vec4f) -> vec3f {
   let d = centre.r;
@@ -242,7 +252,11 @@ fn gridShade(uv: vec2f, centre: vec4f) -> vec3f {
     let reach = bezelReach(rim, centre.a);
     // The shadow on the floor shows through the glass where it falls.
     let floorColour = refractedFloor(uv, reach) * (1.0 - shadowAt(uv + reach / shade.viewport));
-    color = mix(color, bezelLight(clearGlass(floorColour, centre.b, centre.a, uv), rim, gain), cov);
+    let seen = bezelLight(clearGlass(floorColour, centre.b, centre.a, uv), rim, gain);
+    let reflection = max(cornerReflection(p, shade.reflectionA), cornerReflection(p, shade.reflectionB));
+    let glint = reflection * max(dot(rim.normal, KEY), 0.0) * rim.strength;
+    let band = 0.22 * rimBand(rim.depth, 2.0) + 0.022 * rimBand(rim.depth, 5.0);
+    color = mix(color, seen + vec3f(0.89, 0.95, 1.0) * band * glint, cov);
   }
   return color * fade;
 }

@@ -20,14 +20,14 @@ const sorts = { views: 'Most viewed', date: 'Newest', length: 'Shortest', name: 
 const rowsPerBatch = 4;
 const listBatch = 16;
 
-function useColumns() {
+function useColumns(homepage: boolean) {
   const [cols, setCols] = useState(4);
   useEffect(() => {
-    const fit = () => setCols(innerWidth > 1100 ? 4 : innerWidth > 760 ? 3 : 2);
+    const fit = () => setCols(innerWidth > 1100 ? 4 : innerWidth > 760 ? 3 : homepage ? 1 : 2);
     fit();
     addEventListener('resize', fit);
     return () => removeEventListener('resize', fit);
-  }, []);
+  }, [homepage]);
   return cols;
 }
 
@@ -149,7 +149,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
   const [view, setView] = useState('grid');
   const [savedOnly, setSavedOnly] = useState(false);
   const [pages, setPages] = useState(1);
-  const cols = useColumns();
+  const cols = useColumns(homepage);
   const sentinel = useRef<HTMLDivElement | null>(null);
   const [menu, setMenu] = useState(false);
   const catalog = useRef<HTMLElement | null>(null), menuRef = useRef<HTMLDivElement | null>(null), searchRef = useRef<HTMLInputElement | null>(null);
@@ -191,8 +191,8 @@ export default function HomeE({ films, components, glass = false, homepage = fal
   // The featured card takes four grid cells, so the films around it still fill whole rows.
   const showFeatured = sort === 'views' && !anyFilter && view === 'grid' && listed.some(f => f.id === featured.id);
   const rest = showFeatured ? listed.filter(f => f.id !== featured.id) : listed;
-  // On two columns the featured card spans one row, otherwise two.
-  const featuredCells = showFeatured ? (cols === 2 ? 2 : 4) : 0;
+  // The featured card spans one row on mobile and a 2×2 area on desktop.
+  const featuredCells = showFeatured ? (cols <= 2 ? cols : 4) : 0;
   const limit = view === 'grid' ? pages * cols * rowsPerBatch - featuredCells : pages * listBatch;
   const shown = rest.slice(0, limit);
   const shownCount = shown.length + (showFeatured ? 1 : 0);

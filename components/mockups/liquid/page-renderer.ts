@@ -27,9 +27,9 @@ const idFor = (el) => {
 // change when an element really moves. Each element's swell-in entrance plays once.
 interface GlassSample {
   id:string; instant:boolean; layer:"panel" | "grid"; cx:number; cy:number; hw:number; hh:number;
-  rotation:number; offsetX:number; offsetY:number; scale:number; hue:number; present:boolean; hovered:boolean; lifted:boolean;
+  rotation:number; offsetX:number; offsetY:number; scale:number; hue:number; present:boolean; hovered:boolean; cardHighlight:boolean; lifted:boolean;
 }
-function sampleGlass(root: HTMLElement, origin: Pick<DOMRect,"left"|"top"|"width"|"height">, entered: Set<string>) {
+function sampleGlass(root: HTMLElement, origin: Pick<DOMRect,"left"|"top"|"width"|"height">, entered: Set<string>, filmCatalog: boolean, canHover: boolean) {
   const samples: GlassSample[] = [];
   for (const el of root.querySelectorAll<HTMLElement>('[data-glass]')) {
     const rect = el.getBoundingClientRect();
@@ -53,6 +53,8 @@ function sampleGlass(root: HTMLElement, origin: Pick<DOMRect,"left"|"top"|"width
       hue: el.dataset.glass === 'warm' ? 1 : 0,
       present: true,
       hovered: el.matches(':hover'),
+      cardHighlight: filmCatalog && el.matches('.e-card,.e-feat') &&
+        ((canHover && el.matches(':hover')) || el.matches(':has(:focus-visible)')),
       lifted: raised,
     });
     entered.add(id);
@@ -61,7 +63,7 @@ function sampleGlass(root: HTMLElement, origin: Pick<DOMRect,"left"|"top"|"width
   return samples;
 }
 
-export function createPageRenderer({ canvas, host, variant = 0, onError }) {
+export function createPageRenderer({ canvas, host, variant = 0, filmCatalog = false, onError }) {
   let disposed = false, ticking = false;
   let gpu, output, pipeline, dynamics;
   let time = 0;
@@ -70,6 +72,7 @@ export function createPageRenderer({ canvas, host, variant = 0, onError }) {
   let background = variant;
   const entered = new Set<string>();
   const light = { x: 0, y: 0, placed: false };
+  const hoverDevice = matchMedia('(any-hover: hover)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const onMove = (e) => { pointer = { x: e.clientX, y: e.clientY, idle: 0 }; };
   const onLeave = () => { pointer = null; };
@@ -99,7 +102,7 @@ export function createPageRenderer({ canvas, host, variant = 0, onError }) {
     const rect = canvas.getBoundingClientRect();
     const origin = { left: rect.left, top: rect.top, width: rect.width, height: rect.height };
     if (origin.width < 1 || origin.height < 1) return;
-    const samples = sampleGlass(host, origin, entered);
+    const samples = sampleGlass(host, origin, entered, filmCatalog, hoverDevice.matches);
     // A re-anchor shifts every shape at once; move them without flinging the liquid.
     const liquid = dynamics.update(samples, dt, [origin.width, origin.height], moved);
 
@@ -134,7 +137,7 @@ export function createPageRenderer({ canvas, host, variant = 0, onError }) {
     if (disposed) { next.dispose(); return; }
     gpu = next;
     output = surface(gpu, canvas, { dpr: [1, 1.5] });
-    dynamics = createDynamics({ smoothness: 1.4, reducedMotion: reduced });
+    dynamics = createDynamics({ smoothness: 1.4, reducedMotion: reduced, filmCatalog });
     // No vignette: it is tied to the canvas, which re-anchors as the page scrolls.
     pipeline = createPipeline(gpu, output.size, output.dpr, { ...DEFAULT_LOOK, vignette: 0 });
     await pipeline.prewarm(output);
