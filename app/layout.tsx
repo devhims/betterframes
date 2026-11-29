@@ -11,7 +11,7 @@ export const metadata = {
 };
 export default function Layout({children}: {children: React.ReactNode}) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{__html:initialThemeScript}}/></head>
       <body>
         <a href="#main" className="skip">Skip to content</a>
