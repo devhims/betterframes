@@ -4,7 +4,7 @@ import LiquidPage from '../../../components/mockups/liquid/liquid-page';
 import LibrarySidebar from './library-sidebar';
 import styles from './detail.module.css';
 
-const entries = registry.components.map(({id, name, category}) => ({id, name, category}));
+const entries = registry.components.map(({id, name, category, tier}) => ({id, name, category, tier}));
 
 export default function ComponentLayout({children}: {children:ReactNode}) {
   return <LiquidPage homepage staticGlass>

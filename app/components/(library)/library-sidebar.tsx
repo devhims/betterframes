@@ -6,7 +6,7 @@ import {useParams} from 'next/navigation';
 import {ChevronDown, Layers2, PanelLeftOpen, Search, X} from 'lucide-react';
 import styles from './detail.module.css';
 
-type Entry = {id:string; name:string; category:string};
+type Entry = {id:string; name:string; category:string; tier:string};
 
 function Directory({entries, slug, close}: {entries:Entry[]; slug:string; close?:() => void}) {
   const activeCategory = entries.find(item => item.id === slug)?.category ?? '';
@@ -46,7 +46,10 @@ function Directory({entries, slug, close}: {entries:Entry[]; slug:string; close?
               <ChevronDown size={13}/><span>{category}</span><small>{items.length}</small>
             </button>}
           <div className={styles.groupReveal} data-expanded={open} inert={!open}><div><div className={styles.groupLinks}>{items.map(entry => <Link key={entry.id} href={'/components/' + entry.id + '/'}
-            prefetch={false} onClick={close} aria-current={entry.id === slug ? 'page' : undefined}>{entry.name}</Link>)}</div></div></div>
+            prefetch={false} onClick={close} aria-current={entry.id === slug ? 'page' : undefined}>
+            <span className={styles.entryName}>{entry.name}</span>
+            {entry.tier === 'pro' && <span className={styles.proBadge}>Pro</span>}
+          </Link>)}</div></div></div>
         </div>;
       })}
     </nav>
