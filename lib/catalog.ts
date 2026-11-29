@@ -1,6 +1,5 @@
 import type {ComponentEntry} from './catalog-types.ts';
 import {sourceTime} from './source-link';
-import fs from 'node:fs';
 import path from 'node:path';
 import { readFilmCatalog, filmCompany } from './film-credits.ts';
 import { studyFilmSummaries } from './homepage-catalog.ts';
@@ -19,10 +18,6 @@ export const filmClip = id => externalPlaybackOnly.has(id) ? null : previewMedia
 // Cards use the lighter 480p cut once it is published. The featured card keeps the 720p clip.
 export const filmCardClip = id => externalPlaybackOnly.has(id) ? null : previewMedia['/film-card-previews/'+id+'.mp4']?.url ?? filmClip(id);
 
-function localImage(url) {
-  const file = fs.statSync(path.join(process.cwd(), 'public', url), {throwIfNoEntry: false});
-  return file ? url + '?v=' + file.size : null;
-}
 export function getFilms() {
   return readFilmCatalog(path.join(process.cwd(), 'data/films.csv')).map(r => {
     const id = new URL(r.youtube_url).searchParams.get('v');
@@ -38,9 +33,8 @@ export function getFilms() {
       url: r.youtube_url, rank: Number(r.rank_by_views),
       embeddable: !externalPlaybackOnly.has(id),
       previewClip: filmClip(id),
-      ...(localImage('/posters/'+id+'.jpg') ? filmPoster('/posters/'+id+'.jpg')
-        : {poster: 'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg', cardPoster: null}),
-      storyboard: localImage('/storyboards/'+id+'.webp'),
+      // Films ship only published WebP posters. The source thumbnails stay in .private/film-poster-sources.
+      ...filmPoster('/posters/'+id+'.jpg', 'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'),
     };
   });
 }

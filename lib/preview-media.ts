@@ -44,12 +44,12 @@ export function detailPoster(url: string) {
 }
 
 
-// Film posters are WebP sets on the media host. A set is used only once every width is published,
-// so a new poster keeps its original JPG until `npm run previews:publish` runs.
-export function filmPoster(source: string) {
+// Film posters are WebP sets on the media host. A set is used only once every width is published.
+// Until then the film shows the fallback, which defaults to the source image.
+export function filmPoster(source: string, fallback = source) {
   const entry = (filmPosters as Record<string, {name: string; widths: number[]}>)[source.split('?')[0]];
   const urls = entry?.widths.map(width => media['/film-posters/' + entry.name + '.' + width + '.webp']?.url);
-  if (!entry || !urls?.every(Boolean)) return {poster: source, cardPoster: null};
+  if (!entry || !urls?.every(Boolean)) return {poster: fallback, cardPoster: null};
   const largest = urls.at(-1)!;
   return {poster: largest, cardPoster: {base: largest.slice(0, -('.' + entry.widths.at(-1) + '.webp').length), widths: entry.widths}};
 }
