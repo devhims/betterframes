@@ -6,6 +6,7 @@ import {ChevronLeft, ChevronRight} from 'lucide-react';
 import registry from '../../../../public/registry/index.json';
 import type {ComponentAPI} from '../../../../lib/catalog-types';
 import ComponentDetail from '../component-detail';
+import {detailPoster} from '../../../../lib/preview-media.ts';
 import styles from '../detail.module.css';
 
 export const dynamicParams = false;
@@ -27,7 +28,7 @@ export default async function Page({params}: PageProps<'/components/[slug]'>) {
   const api = JSON.parse(await readFile(join(process.cwd(), manifest), 'utf8'))[slug] as ComponentAPI;
   const previous = registry.components[index - 1], next = registry.components[index + 1];
   return <article className={styles.page}>
-    <ComponentDetail key={slug} item={item} api={api}/>
+    <ComponentDetail key={slug} item={{...item, poster:detailPoster(item.poster)}} api={api}/>
     <nav className={styles.neighbors} aria-label="Adjacent components">
       {previous && <Link href={previous.preview}><ChevronLeft/><span><small>Previous component</small>{previous.name}</span></Link>}
       {next && <Link href={next.preview} rel="next"><span><small>Next component</small>{next.name}</span><ChevronRight/></Link>}
