@@ -9,6 +9,12 @@ function sourceStamp(seconds) {
   return Math.floor(hundredths / 6000) + ':' + ((hundredths % 6000) / 100).toFixed(2).padStart(5, '0');
 }
 
+// Gallery thumbnails measure 136-151 CSS pixels on phones and desktops.
+function Thumbnail({item}) {
+  const srcSet = item.posterWidth ? (item.posterSmall ? item.posterSmall + ' 384w, ' : '') + item.poster + ' ' + item.posterWidth + 'w' : undefined;
+  return <img src={item.poster} srcSet={srcSet} sizes={srcSet ? '160px' : undefined} alt="" loading="lazy"/>;
+}
+
 export default function FilmComponentGallery({items}) {
   const [active, setActive] = useState<string | null>(null);
   if (!items.length) return null;
@@ -20,9 +26,9 @@ export default function FilmComponentGallery({items}) {
           ? <video key={item.id} src={item.clip} poster={item.poster} aria-label={item.name + ' preview'}
               controls autoPlay muted playsInline onError={() => setActive(null)}/>
           : item.clip ? <button type="button" aria-label={'Play ' + item.name} onClick={() => setActive(item.id)}>
-              <img src={item.poster} alt="" loading="lazy"/><span><Play size={12} fill="currentColor"/></span>
+              <Thumbnail item={item}/><span><Play size={12} fill="currentColor"/></span>
             </button>
-          : <Link href={item.preview} aria-label={'Open ' + item.name}><img src={item.poster} alt="" loading="lazy"/></Link>}
+          : <Link href={item.preview} aria-label={'Open ' + item.name}><Thumbnail item={item}/></Link>}
       </div>
       <h3><Link href={item.preview}>{item.name}<ArrowUpRight size={13}/></Link></h3>
       <div className="film-card-meta"><ComponentTier tier={item.tier}/>
