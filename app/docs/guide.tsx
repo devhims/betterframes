@@ -116,7 +116,7 @@ export default function Guide({example}: {example:Example}) {
       </section>
       <aside className={styles.example} aria-label="Quickstart example">
         <h2>Quickstart example</h2>
-        <div className={styles.mediaCard}>
+        <div className={styles.mediaCard} data-glass-card="">
           <ExampleClip example={example}/>
           <div className={styles.caption}><Link href={componentPath}>{example.name}<ArrowUpRight size={15}/></Link>
           <small><Clock3 size={12}/>{example.frames / example.fps} seconds · {example.fps} fps</small></div>

@@ -51,7 +51,7 @@ function PartChips({ film, byslug, active, onPick, limit = 2 }) {
 }
 
 function Card({ film, byslug, saved, toggle, built, onPick, glass, showParts }) {
-  return <article className="mk-film e-card" data-glass={glass ? '' : undefined}>
+  return <article className="mk-film e-card" data-glass-card="" data-glass={glass ? '' : undefined}>
     <div className="e-thumb">
       <a href={filmPath(film)} aria-label={`Open ${film.product}`}><Poster film={film}/><span className="e-play"><Play size={14} fill="currentColor"/></span></a>
       <SaveButton film={film} saved={saved} toggle={toggle}/>
@@ -64,7 +64,7 @@ function Card({ film, byslug, saved, toggle, built, onPick, glass, showParts }) 
 
 // The film of the week leads the grid as a 2×2 card, so the catalog starts right under the hero.
 function Featured({ film, byslug, saved, toggle, onPick, glass, estimated, showParts }) {
-  return <article className="e-feat" data-glass={glass ? 'warm' : undefined}>
+  return <article className="e-feat" data-glass-card="" data-glass={glass ? 'warm' : undefined}>
     <div className="e-thumb">
       <a href={filmPath(film)} aria-label={`Open ${film.product}, the film of the week`}>
         <Poster film={film} playing eager/>

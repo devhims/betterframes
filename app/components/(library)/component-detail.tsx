@@ -99,7 +99,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
       </div>
       <p>{item.description}</p>
     </header>
-    <div className={styles.showcase} data-view={source ? 'source' : 'preview'} data-glass="warm">
+    <div className={styles.showcase} data-glass-card="" data-view={source ? 'source' : 'preview'} data-glass="warm">
       <SourceViewer id={item.id} pro={pro} fileCount={api.fileCount} source={source} setSource={setSource} presetControl={presetControl}>
         {pro ? <RecordedPreview key={clip} name={item.name} src={clip} poster={!selected || selected.id === first ? item.poster : undefined}/>
           : item.format === 'react' ? <StudyPreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>

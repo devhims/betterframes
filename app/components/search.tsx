@@ -30,7 +30,7 @@ function StudyFrame({item}) {
     src={'/registry/studies/player.html#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
 }
 function ComponentCard({item, matched, missing, matchedUseCase = "", nearby, inPlaybackRange, paused}) {
-  return <li data-glass="" className={styles.card}>
+  return <li data-glass="" data-glass-card="" className={styles.card}>
     <Link href={item.preview}>
       <div className={catalog.cardPreview} data-preview-id={item.id}>
         <img className={styles.poster} loading="lazy" src={item.poster} alt=""/>
