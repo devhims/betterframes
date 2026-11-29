@@ -11,10 +11,19 @@ const out = path.join(root, '.private/preview-renders/film-posters');
 await mkdir(out, {recursive: true});
 const index = {};
 let written = 0;
-for (const folder of ['posters', 'study-film-previews']) {
-  const files = (await readdir(path.join(root, 'public', folder))).filter(name => name.endsWith('.jpg')).sort();
+// Film poster sources are YouTube thumbnails kept outside git and the deployed site. Study posters are still served.
+const sources = {posters: '.private/film-poster-sources', 'study-film-previews': 'public/study-film-previews'};
+for (const dir of Object.values(sources)) {
+  // Without the sources this script would write an index with no film posters, and every card would fall back.
+  if (!await access(path.join(root, dir)).then(() => true, () => false)) {
+    console.error(`Missing ${dir}. Add the source images there before generating film posters.`);
+    process.exit(1);
+  }
+}
+for (const [folder, dir] of Object.entries(sources)) {
+  const files = (await readdir(path.join(root, dir))).filter(name => name.endsWith('.jpg')).sort();
   for (const name of files) {
-    const source = path.join(root, 'public', folder, name);
+    const source = path.join(root, dir, name);
     const {width} = await sharp(source).metadata();
     const widths = [...new Set([192, 384, 768].map(size => Math.min(width, size)))];
     const variants = await Promise.all(widths.map(size =>
