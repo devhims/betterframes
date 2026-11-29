@@ -17,7 +17,7 @@ RENDERS = ROOT / ".private/preview-renders"
 MANIFEST = ROOT / "data/preview-media.json"
 BUCKET = "betterframes-previews"
 ORIGIN = "https://media.betterframes.dev"
-TYPES = {".png": "image/png", ".jpg": "image/jpeg", ".mp4": "video/mp4"}
+TYPES = {".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".mp4": "video/mp4"}
 CACHE = "public, max-age=31536000, immutable"
 
 
@@ -73,9 +73,10 @@ def main():
                 parser.error(f"Missing component preview: {name}")
             files.append(file)
     else:
-        files = sorted(file for folder in ("component-previews", "component-review/clips", "film-previews", "film-card-previews")
+        files = sorted(file for folder in ("component-previews", "component-review/clips", "film-previews", "film-card-previews",
+                "component-posters")
             for file in (RENDERS / folder).glob("*") if file.is_file() and not file.is_symlink()
-            and re.fullmatch(r"[a-zA-Z0-9_-]+\.(?:mp4|png|jpg)", file.name))
+            and re.fullmatch(r"[a-zA-Z0-9_-]+(?:\.[0-9]+)?\.(?:mp4|png|jpg|webp)", file.name))
     if not files:
         raise SystemExit(f"No rendered previews in {RENDERS}")
     with (RENDERS / ".publish.lock").open("a") as lock:

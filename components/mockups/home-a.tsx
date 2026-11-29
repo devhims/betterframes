@@ -3,7 +3,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, ChevronDown, Play, Search } from 'lucide-react';
 import { motionStyles, searchFilms } from '../../lib/film-search';
 import { clock } from '../../lib/mock-components';
-import { ComponentCard, FilmCard, Install, MoreLink, Poster, Preview } from './kit';
+import { FilmCard, Install, MoreLink, Poster } from './kit';
+import { ComponentCard, Preview } from './kit-preview';
 
 export function Breakdown({ film, byslug }) {
   const [active, setActive] = useState(0);

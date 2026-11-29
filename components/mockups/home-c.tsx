@@ -2,7 +2,8 @@
 import { useMemo, useState } from 'react';
 import { Check, ChevronDown, Search, X } from 'lucide-react';
 import { motionStyles, searchFilms } from '../../lib/film-search';
-import { FilmCard, Install, MoreLink, Preview } from './kit';
+import { FilmCard, Install, MoreLink } from './kit';
+import { Preview } from './kit-preview';
 
 function Option({ on, label, count, onClick }) {
   return <button type="button" className="c-opt" aria-pressed={on} onClick={onClick}>
