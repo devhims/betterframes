@@ -71,3 +71,18 @@ export interface MediaRecord {
   frames?: number;
   fps?: number;
 }
+
+export interface ComponentAPI {
+  props: Record<string, string>;
+  dependencies: string[];
+  fileCount: number;
+  required?: string[];
+  requiresAssets?: boolean;
+  prepare: boolean;
+}
+
+export interface DocumentedComponent extends ComponentEntry {
+  defaults?: Record<string, unknown>;
+  effectsRenderer?: string;
+  typeface?: string;
+}

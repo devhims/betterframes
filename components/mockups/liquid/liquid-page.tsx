@@ -5,13 +5,14 @@ import {publishedPreview} from '../../../lib/preview-media.ts';
 
 const backdrop = publishedPreview('/component-previews/bg-studio.png');
 
-export default function LiquidPage({ children, homepage = false }) {
+export default function LiquidPage({ children, homepage = false, staticGlass = false }) {
   const canvas = useRef<HTMLCanvasElement | null>(null);
   const root = useRef<HTMLDivElement | null>(null);
   const [mode, setMode] = useState('css');
   const [reduceMotion, setReduceMotion] = useState(true);
 
   useEffect(() => {
+    if (staticGlass) return;
     const preference = matchMedia('(prefers-reduced-motion: reduce)');
     const sync = () => {
       setMode('css');
@@ -22,10 +23,10 @@ export default function LiquidPage({ children, homepage = false }) {
     return () => {
       preference.removeEventListener('change', sync);
     };
-  }, []);
+  }, [staticGlass]);
 
   useEffect(() => {
-    if (reduceMotion) return;
+    if (staticGlass || reduceMotion) return;
     if (!navigator.gpu) { setMode('fallback'); return; }
     let active = true;
     let renderer;
@@ -44,13 +45,13 @@ export default function LiquidPage({ children, homepage = false }) {
       active = false;
       renderer?.dispose();
     };
-  }, [reduceMotion]);
+  }, [reduceMotion, staticGlass]);
 
-  return <div ref={root} style={homepage ? {'--home-poster':'url('+backdrop+')'} : undefined} className={'lq-page is-' + (mode === 'gpu' && !reduceMotion ? 'gpu' : 'css') + (homepage ? ' lq-home' : '')}>
-    {homepage && mode === 'fallback' && !reduceMotion &&
+  return <div ref={root} style={homepage ? {'--home-poster':'url('+backdrop+')'} : undefined} className={'lq-page is-' + (!staticGlass && mode === 'gpu' && !reduceMotion ? 'gpu' : 'css') + (homepage ? ' lq-home' : '')}>
+    {homepage && !staticGlass && mode === 'fallback' && !reduceMotion &&
       <video className="lq-home-film" aria-hidden="true" muted autoPlay loop playsInline
         poster={backdrop} src={publishedPreview('/component-previews/bg-studio.mp4')}/>}
-    <canvas ref={canvas} className="lq-page-canvas" aria-hidden="true"/>
+    {!staticGlass && <canvas ref={canvas} className="lq-page-canvas" aria-hidden="true"/>}
     <div className="lq-page-content">{children}</div>
   </div>;
 }

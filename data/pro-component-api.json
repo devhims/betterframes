@@ -1,0 +1,1833 @@
+{
+  "type-reflow-handles": {
+    "props": {
+      "first": "string",
+      "second": "string",
+      "accent": "string",
+      "chairColor": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "four-point-flare": {
+    "props": {
+      "question": "string",
+      "accent": "string",
+      "edge": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "accessory-carousel": {
+    "props": {
+      "accessories": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "rising-metric-trail": {
+    "props": {
+      "startValue": "number",
+      "endValue": "number",
+      "accent": "string",
+      "edge": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "perspective-type": {
+    "props": {
+      "text": "string",
+      "accent": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "waveform-tracks": {
+    "props": {
+      "voice": "string",
+      "effect": "string",
+      "music": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "site-mosaic": {
+    "props": {
+      "titles": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "luminous-corner": {
+    "props": {
+      "title": "string",
+      "tabs": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "orb-greeting": {
+    "props": {
+      "text": "string",
+      "ink": "string",
+      "orbColor": "string",
+      "orbLight": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "liquid-orb": {
+    "props": {
+      "x": "number",
+      "y": "number",
+      "radius": "number",
+      "orbColor": "string",
+      "orbLight": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "photo-loading-collage": {
+    "props": {
+      "text": "string",
+      "completeLabel": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "gradient-type-panel": {
+    "props": {
+      "text": "string",
+      "ink": "string",
+      "accent": "string",
+      "edge": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "prompt-submit": {
+    "props": {
+      "text": "string",
+      "sentLabel": "string",
+      "hint": "string",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "bg-studio": {
+    "props": {
+      "light": "string",
+      "base": "string",
+      "preset": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-cursor-camera-demo": {
+    "props": {
+      "title": "string",
+      "src": "string",
+      "alt": "string",
+      "screenWidth": "number",
+      "screenHeight": "number",
+      "waypoints": "{ at: number; x: number; y: number; }[]",
+      "zooms": "{ at: number; zoom: number; }[]",
+      "clicks": "{ id: string; at: number; }[]",
+      "zoomCurve": "string",
+      "cursorSize": "number",
+      "followDelay": "number",
+      "pathBend": "number",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; foreground: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-media-stream": {
+    "props": {
+      "items": "{ label: string; src: string; }[]",
+      "title": "string",
+      "subtitle": "string",
+      "seed": "number",
+      "density": "number",
+      "angle": "number",
+      "speed": "number",
+      "cardWidth": "number",
+      "aspectRatio": "number",
+      "safeWidth": "number",
+      "safeHeight": "number",
+      "startAt": "number",
+      "duration": "number",
+      "fadeDuration": "number",
+      "motionBlur": "number",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-poster-fan-flip": {
+    "props": {
+      "mode": "string",
+      "items": "{ label: string; src: string; }[]",
+      "title": "string",
+      "subtitle": "string",
+      "flipAt": "number",
+      "flipDuration": "number",
+      "openDuration": "number",
+      "stagger": "number",
+      "spread": "number",
+      "spacing": "number",
+      "cardWidth": "number",
+      "aspectRatio": "number",
+      "cornerRadius": "number",
+      "centerX": "number",
+      "hingeY": "number",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-launch-agent": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; prompt: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-launch-dashboard": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-agent-inspect": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; prompt: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-agent-research": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; prompt: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-skill-frames": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-media-workspace": {
+    "props": {
+      "title": "string",
+      "items": "{ label: string; src: string; }[]",
+      "folders": "string[]",
+      "selectedIndex": "number",
+      "inspectAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-key-field3d": {
+    "props": {
+      "title": "string",
+      "rows": "number",
+      "columns": "number",
+      "activeCells": "number[]",
+      "scanAt": "number",
+      "scanDuration": "number",
+      "cameraTurn": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-mosaic-pixelation": {
+    "props": {
+      "mode": "string",
+      "fromSrc": "string",
+      "toSrc": "string",
+      "startAt": "number",
+      "duration": "number",
+      "blockSize": "number",
+      "cutAt": "number",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-context-mascot": {
+    "props": {
+      "variant": "string",
+      "title": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "backdrop": "string",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-evidence-workspace": {
+    "props": {
+      "variant": "string",
+      "title": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-day-night-workspace": {
+    "props": {
+      "variant": "string",
+      "title": "string",
+      "duration": "number",
+      "backdrop": "string",
+      "lighting": "string",
+      "items": "{ label: string; src: string; }[]",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-campaign-collage": {
+    "props": {
+      "variant": "string",
+      "title": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-approval-workflow": {
+    "props": {
+      "variant": "string",
+      "title": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "status": "string",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-raycast-03": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-raycast-06": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-raycast-08": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-shipper-06": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-01": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-02": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-03": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-04": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-05": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-06": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-07": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-cinetic-08": {
+    "props": {
+      "activeCells": "number[]",
+      "cameraTurn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "title": "string",
+      "highlight": "string",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-ramp-02": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: { \"startups process\": string; }; images: {}; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-ramp-04": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-ramp-09": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-ramp-12": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-pulse-14": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-pulse-18": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-pulse-19": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-pulse-27": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-forge-05": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-forge-06": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-forge-13": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-forge-14": {
+    "props": {
+      "headline": "string",
+      "brand": "{ foreground: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-forge-16": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-jusk-16": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "study-vercel-01": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-oneplace-01": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-oneplace-05": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-oneplace-07": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-tastegraph-02": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-tastegraph-04": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-tastegraph-07": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-tastegraph-08": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-tastegraph-10": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-runinfra-01": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-runinfra-03": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-runinfra-04": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-runinfra-05": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-runinfra-07": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-runinfra-10": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-01": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "backdrop": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-02": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "backdrop": "string",
+      "prompt": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "status": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-04": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "backdrop": "string",
+      "inset": "boolean",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "headline": "string",
+      "fromSrc": "string",
+      "toSrc": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-05": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "backdrop": "string",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-08": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "backdrop": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-09": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "backdrop": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-12": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "backdrop": "string",
+      "lighting": "string",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-nectar-13": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "backdrop": "string",
+      "lighting": "string",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-supercomputer-08": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "prompt": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-supercomputer-09": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-supercomputer-10": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "study-supercomputer-14": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "morph-tabs": {
+    "props": {},
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "stack-reveal": {
+    "props": {},
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "ribbon-reveal": {
+    "props": {},
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "zoom-through": {
+    "props": {},
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "device-tilt": {
+    "props": {},
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "anchored-phrase-rotator": {
+    "props": {
+      "preset": "string",
+      "lead": "string",
+      "ink": "string",
+      "accent": "string",
+      "phrases": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "audio-generator-panel": {
+    "props": {
+      "heading": "string",
+      "prompt": "string",
+      "tracks": "string[]",
+      "halo": "string",
+      "voice": "string",
+      "voices": "string[]",
+      "effects": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "badge-to-search-caret": {
+    "props": {
+      "lead": "string",
+      "suffix": "string",
+      "badge": "string",
+      "query": "string",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "calendar-booking-reveal": {
+    "props": {
+      "heading": "string",
+      "bookings": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "call-waveform-morph": {
+    "props": {
+      "preset": "string",
+      "ink": "string",
+      "text": "string",
+      "background": "string",
+      "amplitude": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "checkpoint-branches": {
+    "props": {
+      "checkpoint": "string",
+      "background": "string",
+      "accent": "string",
+      "runs": "{ id: string; outcome: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "checks-to-timeline": {
+    "props": {
+      "background": "string",
+      "accent": "string",
+      "steps": "{ check: string; label: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "code-brace-headline": {
+    "props": {
+      "headline": "string",
+      "accent": "string",
+      "base": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "collaborator-overflow": {
+    "props": {
+      "mention": "string",
+      "title": "string",
+      "members": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "command-token-reveal": {
+    "props": {
+      "command": "string",
+      "remote": "string",
+      "branch": "string",
+      "signature": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "composer-to-sent-message": {
+    "props": {
+      "preset": "string",
+      "brief": "string",
+      "initials": "string",
+      "hint": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "connection-approval-sequence": {
+    "props": {
+      "brief": "string",
+      "services": "string[]",
+      "permission": "string",
+      "initials": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "drafting-grid-sweep": {
+    "props": {
+      "spacing": "number",
+      "background": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "extended-record-ruler": {
+    "props": {
+      "preset": "string",
+      "prefix": "string",
+      "records": "string[]",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "feedback-dashboard-reveal": {
+    "props": {
+      "heading": "string",
+      "tableHeadings": "string[]",
+      "columnLabels": "string[]",
+      "feedbackRows": "string[]",
+      "impactRows": "string[]",
+      "trendTitle": "string",
+      "period": "string",
+      "delta": "string",
+      "trendValues": "number[]",
+      "trendNotes": "string[]",
+      "highlights": "string[]",
+      "ringTitle": "string",
+      "ringSegments": "string[]",
+      "barsTitle": "string",
+      "bars": "string[]",
+      "accent": "string",
+      "seriesColor": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "glow-mode-switch": {
+    "props": {
+      "symbol": "string",
+      "light": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "greeting-briefing-composer": {
+    "props": {
+      "greeting": "string",
+      "hint": "string",
+      "question": "string",
+      "suggestions": "string[]",
+      "meetings": "string[]",
+      "times": "string[]",
+      "section": "string",
+      "date": "string",
+      "status": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "inbox-notification-stack": {
+    "props": {
+      "senders": "string[]",
+      "questions": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "inline-badge-reel": {
+    "props": {
+      "lead": "string",
+      "suffix": "string",
+      "badges": "string[]",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "kanban-task-triage": {
+    "props": {
+      "tasks": "string[]",
+      "priorities": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "looping-ribbon-backdrop": {
+    "props": {
+      "base": "string",
+      "light": "string",
+      "highlight": "string",
+      "background": "string",
+      "width": "number",
+      "colorSpeed": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "multi-app-integration-diagram": {
+    "props": {
+      "leftApp": "string",
+      "leftServices": "string[]",
+      "centerApp": "string",
+      "centerServices": "string[]",
+      "rightApp": "string",
+      "rightServices": "string[]",
+      "halo": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "outlier-grid-zoom": {
+    "props": {
+      "total": "number",
+      "unit": "string",
+      "operation": "string",
+      "record": "string",
+      "event": "string",
+      "action": "string",
+      "result": "string",
+      "detail": "string",
+      "accent": "string",
+      "outlier": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "publish-domain-card": {
+    "props": {
+      "domains": "string[]",
+      "heading": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "question-wordmark-end-card": {
+    "props": {
+      "headline": "string",
+      "brand": "string",
+      "symbol": "string",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "receding-window-stack": {
+    "props": {
+      "layers": "number",
+      "base": "string",
+      "light": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "reflective-version-reveal": {
+    "props": {
+      "version": "string",
+      "accent": "string",
+      "rim": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "repeatable-run-replay": {
+    "props": {
+      "seed": "string",
+      "event": "string",
+      "copies": "number",
+      "upper": "string[]",
+      "lower": "string[]",
+      "verdict": "string",
+      "accent": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "security-shield-collapse": {
+    "props": {
+      "safeColor": "string",
+      "warningColor": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "sequential-use-case-highlights": {
+    "props": {
+      "headlineLines": "string[]",
+      "emphasis": "string",
+      "useCases": "string[]",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "signal-arch-backdrop": {
+    "props": {
+      "background": "string",
+      "accent": "string",
+      "amplitude": "number",
+      "spacing": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "signal-dot-field": {
+    "props": {
+      "verb": "string",
+      "opening": "string",
+      "result": "string",
+      "ink": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "split-action-buttons": {
+    "props": {
+      "primary": "string",
+      "secondary": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "status-dot-iris": {
+    "props": {
+      "status": "string",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "symbol-turn-end-card": {
+    "props": {
+      "brand": "string",
+      "symbol": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "three-step-travel-workflow": {
+    "props": {
+      "actions": "string[]",
+      "descriptions": "string[]",
+      "services": "string[]",
+      "accent": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "timeline-comment-pins": {
+    "props": {
+      "reviewers": "string[]",
+      "comments": "string[]",
+      "colors": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "vertical-headline-handoff": {
+    "props": {
+      "outgoing": "string",
+      "incoming": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "virtual-clock-jump": {
+    "props": {
+      "clock": "string",
+      "startTime": "number",
+      "seed": "string",
+      "before": "string",
+      "fault": "string",
+      "branch": "string",
+      "jumps": "{ delay: number; label: string; action: string; }[]",
+      "accent": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  }
+}

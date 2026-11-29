@@ -440,6 +440,10 @@
   .mk-live .mk-nav { order: 1; width: 100%; }
   .mk-live .mk-nav a { flex: 1; min-height: 34px; padding: 0 6px; }
 }
+@media (max-width: 440px) {
+  .mk-live .mk-nav { min-width: 0; overflow-x: auto; }
+  .mk-live .mk-nav a svg { display: none; }
+}
 @media (max-width: 350px) {
   .mk-live .mk-header .mk-logo { font-size: 15px; padding-left: 0; }
   .mk-live .mk-header .primary svg { display: none; }
