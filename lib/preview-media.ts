@@ -24,14 +24,23 @@ for (const [path, record] of Object.entries(media)) {
   posterVariants.set(match[1], variants.sort((a, b) => a.width - b.width));
 }
 
-// Use the published WebP variants when they exist. Otherwise keep the original poster.
-export function cardPoster(url: string) {
+function publishedVariants(url: string) {
   const name = logicalPaths.get(url)?.match(/^\/component-previews\/([a-z0-9-]+)\.(?:png|jpg)$/)?.[1];
-  const variants = name ? posterVariants.get(name) : undefined;
-  if (!variants) return {poster: url};
+  return name ? posterVariants.get(name) : undefined;
+}
+
+// Cards use the 384 and 768 px variants when they exist. Otherwise they keep the original poster.
+export function cardPoster(url: string) {
+  const variants = publishedVariants(url)?.filter(({width}) => width <= 768);
+  if (!variants?.length) return {poster: url};
   const large = variants.at(-1)!, small = variants.length > 1 ? variants[0] : null;
   // Cards build the srcset, so the page carries each URL once.
   return {poster: large.url, posterWidth: large.width, ...(small && {posterSmall: small.url})};
+}
+
+// Detail pages show one large poster as the video poster, which has no srcset, so use the widest variant.
+export function detailPoster(url: string) {
+  return publishedVariants(url)?.at(-1)?.url ?? url;
 }
 
 

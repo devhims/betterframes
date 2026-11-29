@@ -1,4 +1,8 @@
 {
+  "/component-posters/accessory-carousel.1280.webp": {
+    "sha256": "568e65558efb3db2035dfde08c81e06a528b08b49ee6a5673ea6d432112ef6d6",
+    "url": "https://media.betterframes.dev/component-posters/accessory-carousel.1280.568e65558efb3db2035d.webp"
+  },
   "/component-posters/accessory-carousel.384.webp": {
     "sha256": "b34be5eecf51ff79e75cf6b5aa56d5e5cd201cda7359a46e191c606909dea797",
     "url": "https://media.betterframes.dev/component-posters/accessory-carousel.384.b34be5eecf51ff79e75c.webp"
@@ -6,6 +10,10 @@
   "/component-posters/accessory-carousel.768.webp": {
     "sha256": "c58ff942b669d3cce56ffc552b993d4a957cbdd1ca685583c2ca44ff93f9e789",
     "url": "https://media.betterframes.dev/component-posters/accessory-carousel.768.c58ff942b669d3cce56f.webp"
+  },
+  "/component-posters/anchored-phrase-rotator.1280.webp": {
+    "sha256": "3423cfe7561b849ee10a57f09558b432aa5113fe58d5b1ad42c36145a9c1c14d",
+    "url": "https://media.betterframes.dev/component-posters/anchored-phrase-rotator.1280.3423cfe7561b849ee10a.webp"
   },
   "/component-posters/anchored-phrase-rotator.384.webp": {
     "sha256": "a71031f1a9a1b669ab9ee06a2f7bc953729dfe141a96c205d6c83428704c57f9",
@@ -23,6 +31,10 @@
     "sha256": "31a19bfa5e6d3e654ea95b0d8363af079c268d8f844c12e4256c851d9ab922b9",
     "url": "https://media.betterframes.dev/component-posters/assistant-status.704.31a19bfa5e6d3e654ea9.webp"
   },
+  "/component-posters/audio-generator-panel.1280.webp": {
+    "sha256": "7476371ba13bf7b98e650b8121dba12a897575b3aad71740673a93da138c3402",
+    "url": "https://media.betterframes.dev/component-posters/audio-generator-panel.1280.7476371ba13bf7b98e65.webp"
+  },
   "/component-posters/audio-generator-panel.384.webp": {
     "sha256": "1158bf4cf5ba785db89e1d5d9aed7f174ee1c81273a3cb591ac4e033871669d3",
     "url": "https://media.betterframes.dev/component-posters/audio-generator-panel.384.1158bf4cf5ba785db89e.webp"
@@ -38,6 +50,10 @@
   "/component-posters/authorship-citation.704.webp": {
     "sha256": "91232d21d7903fabb2447e456e97632056d29bc9a8294207473909a30edd62c2",
     "url": "https://media.betterframes.dev/component-posters/authorship-citation.704.91232d21d7903fabb244.webp"
+  },
+  "/component-posters/badge-to-search-caret.1280.webp": {
+    "sha256": "44d5e37b54cada684d3517665d3913874ecf825c9c48e52739a201ad1c104460",
+    "url": "https://media.betterframes.dev/component-posters/badge-to-search-caret.1280.44d5e37b54cada684d35.webp"
   },
   "/component-posters/badge-to-search-caret.384.webp": {
     "sha256": "6565c33141ee21f4210798cfa990f4201ad92e8167a87e2dd302b7d46082ca63",
@@ -59,6 +75,10 @@
     "sha256": "518d3b7aed4cfffff1103664da5b804fca639c34e78af79b8351b6c6e99f2765",
     "url": "https://media.betterframes.dev/component-posters/bg-studio.704.518d3b7aed4cfffff110.webp"
   },
+  "/component-posters/calendar-booking-reveal.1280.webp": {
+    "sha256": "37699f82c622f94905b72bd58f19b0892290a3fc35f69aaa654d8f464cf1c144",
+    "url": "https://media.betterframes.dev/component-posters/calendar-booking-reveal.1280.37699f82c622f94905b7.webp"
+  },
   "/component-posters/calendar-booking-reveal.384.webp": {
     "sha256": "12dde4ce6eb7af9d76c334fa955250d6734587ec703bb4f240156f21861dd938",
     "url": "https://media.betterframes.dev/component-posters/calendar-booking-reveal.384.12dde4ce6eb7af9d76c3.webp"
@@ -66,6 +86,10 @@
   "/component-posters/calendar-booking-reveal.768.webp": {
     "sha256": "3217fca04169c6e0223b7ce25dbcec45e57d765b5c774bfc51d3312883e555e4",
     "url": "https://media.betterframes.dev/component-posters/calendar-booking-reveal.768.3217fca04169c6e0223b.webp"
+  },
+  "/component-posters/call-waveform-morph.1280.webp": {
+    "sha256": "7651c48df52bea40448a80a15a15cf4d1b7eeea7d579b741706828c970686ece",
+    "url": "https://media.betterframes.dev/component-posters/call-waveform-morph.1280.7651c48df52bea40448a.webp"
   },
   "/component-posters/call-waveform-morph.384.webp": {
     "sha256": "bd03282f734dc33bbc818d2ef0fa473b725c24bae87439bcd63b4ef5144e02cb",
@@ -75,6 +99,10 @@
     "sha256": "56122fb9169b281749c2a3a3348165c6dba801e263b8f81353f79e22aeec0438",
     "url": "https://media.betterframes.dev/component-posters/call-waveform-morph.768.56122fb9169b281749c2.webp"
   },
+  "/component-posters/checkpoint-branches.1280.webp": {
+    "sha256": "6026afd3d4cf4993eb2d472f38f52cf4d92fa2240a591cb2fd12d0c48c75eb57",
+    "url": "https://media.betterframes.dev/component-posters/checkpoint-branches.1280.6026afd3d4cf4993eb2d.webp"
+  },
   "/component-posters/checkpoint-branches.384.webp": {
     "sha256": "257dd86b4eb78474d6e6e2d9ab2507fa303532a5d475934ee9ecce96f249ba05",
     "url": "https://media.betterframes.dev/component-posters/checkpoint-branches.384.257dd86b4eb78474d6e6.webp"
@@ -82,6 +110,10 @@
   "/component-posters/checkpoint-branches.768.webp": {
     "sha256": "fafd8ade6cd864bd41de0076ba968fdf807b3353d4003ae6ef52091aeb046674",
     "url": "https://media.betterframes.dev/component-posters/checkpoint-branches.768.fafd8ade6cd864bd41de.webp"
+  },
+  "/component-posters/checks-to-timeline.1280.webp": {
+    "sha256": "8f004e9c153635035beda45b69a4a1ec1ca795a55436418fb7bbb99a7864fff9",
+    "url": "https://media.betterframes.dev/component-posters/checks-to-timeline.1280.8f004e9c153635035bed.webp"
   },
   "/component-posters/checks-to-timeline.384.webp": {
     "sha256": "821288835549d613988e837266b4bde34a699add42b6b2468cc2ab59bbbe5c13",
@@ -91,6 +123,10 @@
     "sha256": "64611582e00d1723a5fd731f8b5d6f7824512e8f6f6758b293fe2fc6fe6e301f",
     "url": "https://media.betterframes.dev/component-posters/checks-to-timeline.768.64611582e00d1723a5fd.webp"
   },
+  "/component-posters/code-brace-headline.1280.webp": {
+    "sha256": "3121123db706152f13370ad8150e3250eb0af5b6647ea7387d8744651afc2daa",
+    "url": "https://media.betterframes.dev/component-posters/code-brace-headline.1280.3121123db706152f1337.webp"
+  },
   "/component-posters/code-brace-headline.384.webp": {
     "sha256": "0b6f47a5d93b6353ea0b29de2b27b76931858e182f4184382533f19becdfcbc3",
     "url": "https://media.betterframes.dev/component-posters/code-brace-headline.384.0b6f47a5d93b6353ea0b.webp"
@@ -98,6 +134,10 @@
   "/component-posters/code-brace-headline.768.webp": {
     "sha256": "ddd95bef3fc04c670e725e387f809c11f2bfc6ec2d7b125e2492ce47c1588902",
     "url": "https://media.betterframes.dev/component-posters/code-brace-headline.768.ddd95bef3fc04c670e72.webp"
+  },
+  "/component-posters/collaborator-overflow.1280.webp": {
+    "sha256": "4429cc331e02ec75f912918e49f11300252f57eb8307a935489c99daf6854e26",
+    "url": "https://media.betterframes.dev/component-posters/collaborator-overflow.1280.4429cc331e02ec75f912.webp"
   },
   "/component-posters/collaborator-overflow.384.webp": {
     "sha256": "ffd1a233adb29abd7a11de4da5c67160c3cec5c9e17dc934e41880cdddd40cc6",
@@ -107,6 +147,10 @@
     "sha256": "b5e9e1f9367b6bcc5b8d7c6345c632c3084a77f583740c468572b0d4f0462671",
     "url": "https://media.betterframes.dev/component-posters/collaborator-overflow.768.b5e9e1f9367b6bcc5b8d.webp"
   },
+  "/component-posters/command-token-reveal.1280.webp": {
+    "sha256": "7f62f3d5dcd904e25145961f1513925d1289e95c4a3ee7cdda94a289a4e6a915",
+    "url": "https://media.betterframes.dev/component-posters/command-token-reveal.1280.7f62f3d5dcd904e25145.webp"
+  },
   "/component-posters/command-token-reveal.384.webp": {
     "sha256": "4e07c7d3b61fd9bd26ac1462243bdd2cf20594c98c6cf1c2cc2bc3fc19b61cca",
     "url": "https://media.betterframes.dev/component-posters/command-token-reveal.384.4e07c7d3b61fd9bd26ac.webp"
@@ -114,6 +158,10 @@
   "/component-posters/command-token-reveal.768.webp": {
     "sha256": "87d2843b3b75f0f0c4490d37cb040c65ec7506ec4be6d64423ab89247d799377",
     "url": "https://media.betterframes.dev/component-posters/command-token-reveal.768.87d2843b3b75f0f0c449.webp"
+  },
+  "/component-posters/composer-to-sent-message.1280.webp": {
+    "sha256": "09b2fd54565f979b5c442b7e85d0b919b52973fc6a5164cc2e1de56a5ec9a656",
+    "url": "https://media.betterframes.dev/component-posters/composer-to-sent-message.1280.09b2fd54565f979b5c44.webp"
   },
   "/component-posters/composer-to-sent-message.384.webp": {
     "sha256": "d36a33a31af73341e2a1ddbfbff83e0f5541a79f8800afff9f17031d280db406",
@@ -130,6 +178,10 @@
   "/component-posters/connect-prompt.704.webp": {
     "sha256": "2bfbbeea5fe0951788fec80d90748bfa85f776e9bd16ea6aca565ee3fcfd9bfd",
     "url": "https://media.betterframes.dev/component-posters/connect-prompt.704.2bfbbeea5fe0951788fe.webp"
+  },
+  "/component-posters/connection-approval-sequence.1280.webp": {
+    "sha256": "da6dbd8c7f1afd15f8b4dfcfa2862af98841f7ccd2b73c984b61a76d25cbed8f",
+    "url": "https://media.betterframes.dev/component-posters/connection-approval-sequence.1280.da6dbd8c7f1afd15f8b4.webp"
   },
   "/component-posters/connection-approval-sequence.384.webp": {
     "sha256": "39a156d58f09b6784d6b5edf241e49ab73590cdc76bdcdaca5c5291f63695481",
@@ -155,6 +207,10 @@
     "sha256": "d68339bbbe0410d707ec5781eb33e7f27d002a552fbbc405b2a58c6cd5a47fbb",
     "url": "https://media.betterframes.dev/component-posters/device-tilt.640.d68339bbbe0410d707ec.webp"
   },
+  "/component-posters/drafting-grid-sweep.1280.webp": {
+    "sha256": "842bfadf25b63d8c7c346777900c31d2c32ed6472434fec53669de6e7a21f903",
+    "url": "https://media.betterframes.dev/component-posters/drafting-grid-sweep.1280.842bfadf25b63d8c7c34.webp"
+  },
   "/component-posters/drafting-grid-sweep.384.webp": {
     "sha256": "f8c34e1e51779afe8a1100b4ed750a62de4f4f2b68cfbc3b1904754182fe67a3",
     "url": "https://media.betterframes.dev/component-posters/drafting-grid-sweep.384.f8c34e1e51779afe8a11.webp"
@@ -163,6 +219,10 @@
     "sha256": "2059bf1be5dd889b719b861534d5f7aaf3d749c64d23fc82dd0247f63a0bae61",
     "url": "https://media.betterframes.dev/component-posters/drafting-grid-sweep.768.2059bf1be5dd889b719b.webp"
   },
+  "/component-posters/extended-record-ruler.1280.webp": {
+    "sha256": "f2088b9c3660947e553b92f3434399d31acf1546b60f3325e757edd3d85d5e64",
+    "url": "https://media.betterframes.dev/component-posters/extended-record-ruler.1280.f2088b9c3660947e553b.webp"
+  },
   "/component-posters/extended-record-ruler.384.webp": {
     "sha256": "ec3de7b149531c54fc130f64343714cb278a922733041f5a5f7fcf9892fd39e5",
     "url": "https://media.betterframes.dev/component-posters/extended-record-ruler.384.ec3de7b149531c54fc13.webp"
@@ -170,6 +230,10 @@
   "/component-posters/extended-record-ruler.768.webp": {
     "sha256": "ad8f4cbea6b08f4340ad19128d64058e4251e9fde2fcfbac04ad9bd22bf680ac",
     "url": "https://media.betterframes.dev/component-posters/extended-record-ruler.768.ad8f4cbea6b08f4340ad.webp"
+  },
+  "/component-posters/feedback-dashboard-reveal.1280.webp": {
+    "sha256": "a4276918f16f70508bd92f782cea639765a7739a8f5785e101daf8b375ac81f6",
+    "url": "https://media.betterframes.dev/component-posters/feedback-dashboard-reveal.1280.a4276918f16f70508bd9.webp"
   },
   "/component-posters/feedback-dashboard-reveal.384.webp": {
     "sha256": "d7104da4a7813f4d6289a3bd8d58a9ede3348c89c0832180009e9436ad0dfbd9",
@@ -195,6 +259,10 @@
     "sha256": "2b44db527c7426159d9555ceae5860cd3e3368e553c752fa8f0ed6265ff83a4c",
     "url": "https://media.betterframes.dev/component-posters/four-point-flare.704.2b44db527c7426159d95.webp"
   },
+  "/component-posters/glow-mode-switch.1280.webp": {
+    "sha256": "a1935a0869aff3c5e97a3e4725aa8bff5fdaacd260738643bd869e8c885af78a",
+    "url": "https://media.betterframes.dev/component-posters/glow-mode-switch.1280.a1935a0869aff3c5e97a.webp"
+  },
   "/component-posters/glow-mode-switch.384.webp": {
     "sha256": "d838c300ac693301ef4b2b856fc05b4ba9c21c0f488ad5804b7f30ed84339f96",
     "url": "https://media.betterframes.dev/component-posters/glow-mode-switch.384.d838c300ac693301ef4b.webp"
@@ -211,6 +279,10 @@
     "sha256": "d8de0a59f5137a11eb8346c54c6df894e66c441d0773cb0062baf84319a63b26",
     "url": "https://media.betterframes.dev/component-posters/gradient-type-panel.704.d8de0a59f5137a11eb83.webp"
   },
+  "/component-posters/greeting-briefing-composer.1280.webp": {
+    "sha256": "3b7d34774226b3eb9582678a5bfcf8ea059434397d8fe46a24959aca5e0109ca",
+    "url": "https://media.betterframes.dev/component-posters/greeting-briefing-composer.1280.3b7d34774226b3eb9582.webp"
+  },
   "/component-posters/greeting-briefing-composer.384.webp": {
     "sha256": "b910039016c54bfa0ea9b1ee97661bbc696314b4fe375c09b09d68280c8eed7e",
     "url": "https://media.betterframes.dev/component-posters/greeting-briefing-composer.384.b910039016c54bfa0ea9.webp"
@@ -218,6 +290,10 @@
   "/component-posters/greeting-briefing-composer.768.webp": {
     "sha256": "08d5870292ff15ae10d877cb1a33568e8973286f80c6881412129448e4aad298",
     "url": "https://media.betterframes.dev/component-posters/greeting-briefing-composer.768.08d5870292ff15ae10d8.webp"
+  },
+  "/component-posters/inbox-notification-stack.1280.webp": {
+    "sha256": "17ed7212e691500076d4544140bdd71ce08b73f6af54423a768cac2215746fbd",
+    "url": "https://media.betterframes.dev/component-posters/inbox-notification-stack.1280.17ed7212e691500076d4.webp"
   },
   "/component-posters/inbox-notification-stack.384.webp": {
     "sha256": "2f4737964651606ef5726b9061c36f94ac70faa685877b79ab31c4ffde18f2c5",
@@ -227,6 +303,10 @@
     "sha256": "8a23ff42a09f558e188e25bddb23b7f777df2eabd14143b38b94eaa3dcb16932",
     "url": "https://media.betterframes.dev/component-posters/inbox-notification-stack.768.8a23ff42a09f558e188e.webp"
   },
+  "/component-posters/inline-badge-reel.1280.webp": {
+    "sha256": "8e9a09d5879555325606ec6958dd7619896a32e3b36fd41cf522ef5d7e2b3059",
+    "url": "https://media.betterframes.dev/component-posters/inline-badge-reel.1280.8e9a09d5879555325606.webp"
+  },
   "/component-posters/inline-badge-reel.384.webp": {
     "sha256": "e52f7079c658e050cf5a3eafcb420f4588b6aaaa3524cdd7a6cc8c96e9ee82d4",
     "url": "https://media.betterframes.dev/component-posters/inline-badge-reel.384.e52f7079c658e050cf5a.webp"
@@ -234,6 +314,10 @@
   "/component-posters/inline-badge-reel.768.webp": {
     "sha256": "5684dda7a5f9832dfc73efda530f1bc29fb62034a4b415a0826f06082c2e5498",
     "url": "https://media.betterframes.dev/component-posters/inline-badge-reel.768.5684dda7a5f9832dfc73.webp"
+  },
+  "/component-posters/kanban-task-triage.1280.webp": {
+    "sha256": "d5a6a7cefd22d6de2ac5ce1d93713bb5ffab8c30dd4c70f413d26791f25d27f9",
+    "url": "https://media.betterframes.dev/component-posters/kanban-task-triage.1280.d5a6a7cefd22d6de2ac5.webp"
   },
   "/component-posters/kanban-task-triage.384.webp": {
     "sha256": "234cae2eb08472b0ff75e932e6aeec61786888ae1c0bb5c2eb5cc4ce0d4c7c90",
@@ -250,6 +334,10 @@
   "/component-posters/liquid-orb.704.webp": {
     "sha256": "0215faef5f9ca56fa531e35eef9c9eb10bf862c899188e081281a8b4e88312f0",
     "url": "https://media.betterframes.dev/component-posters/liquid-orb.704.0215faef5f9ca56fa531.webp"
+  },
+  "/component-posters/looping-ribbon-backdrop.1280.webp": {
+    "sha256": "057e593d44ec88d3ccbf4c9d06f8f593471ac3d5ef4c4a52c5d6e6515f6e1425",
+    "url": "https://media.betterframes.dev/component-posters/looping-ribbon-backdrop.1280.057e593d44ec88d3ccbf.webp"
   },
   "/component-posters/looping-ribbon-backdrop.384.webp": {
     "sha256": "5c657f0c11bb61b85ee3662f6a12eebd82d76402535b7bf0f5f8b38b841b552c",
@@ -275,6 +363,10 @@
     "sha256": "f017ab6fc783cd634d8fee11b652c3bbb040afb1030e7d238569146fa01f550e",
     "url": "https://media.betterframes.dev/component-posters/morph-tabs.640.f017ab6fc783cd634d8f.webp"
   },
+  "/component-posters/multi-app-integration-diagram.1280.webp": {
+    "sha256": "49167bd0c70984d4f2ab32309323c025637b891f2b3273da1d2d4b6a2dd09c01",
+    "url": "https://media.betterframes.dev/component-posters/multi-app-integration-diagram.1280.49167bd0c70984d4f2ab.webp"
+  },
   "/component-posters/multi-app-integration-diagram.384.webp": {
     "sha256": "41c4b23bfdb1524d4078b33efb6076f3072e8101ce60465e9fd9e3bc15e27287",
     "url": "https://media.betterframes.dev/component-posters/multi-app-integration-diagram.384.41c4b23bfdb1524d4078.webp"
@@ -298,6 +390,10 @@
   "/component-posters/orb-greeting.704.webp": {
     "sha256": "1f8b10de3c2f18986fbd4f224279fdc6fff9177a6373a16d3b0ba9c993d34430",
     "url": "https://media.betterframes.dev/component-posters/orb-greeting.704.1f8b10de3c2f18986fbd.webp"
+  },
+  "/component-posters/outlier-grid-zoom.1280.webp": {
+    "sha256": "b46e84d37886b3bc84df7b7772e8ed4921e933808415695b6acf2b697076699a",
+    "url": "https://media.betterframes.dev/component-posters/outlier-grid-zoom.1280.b46e84d37886b3bc84df.webp"
   },
   "/component-posters/outlier-grid-zoom.384.webp": {
     "sha256": "e85e463aec29e1956b0c047c6d238c351c41258adcdf8169ab11b81b50162323",
@@ -339,6 +435,10 @@
     "sha256": "568e994f7e78a1b9fd2ad1cc6d6f9aa50537966669eaacd8b6deeab438dcd23a",
     "url": "https://media.betterframes.dev/component-posters/prompt-submit.704.568e994f7e78a1b9fd2a.webp"
   },
+  "/component-posters/publish-domain-card.1280.webp": {
+    "sha256": "2c8eb19eec842d4c805fcd5cd5dcdcb4010d725fbba49f3387319c63c436d42e",
+    "url": "https://media.betterframes.dev/component-posters/publish-domain-card.1280.2c8eb19eec842d4c805f.webp"
+  },
   "/component-posters/publish-domain-card.384.webp": {
     "sha256": "e3da96cfd34c402a0b356c82fe05530fbfeab36f5632a48e06b1c04564e8d80e",
     "url": "https://media.betterframes.dev/component-posters/publish-domain-card.384.e3da96cfd34c402a0b35.webp"
@@ -347,6 +447,10 @@
     "sha256": "d10ea53069e7023b62373e3b71abd5b62c538ca380b945db8952b6e1475a7cb6",
     "url": "https://media.betterframes.dev/component-posters/publish-domain-card.768.d10ea53069e7023b6237.webp"
   },
+  "/component-posters/question-wordmark-end-card.1280.webp": {
+    "sha256": "53caee64695517a9ab080d5669574fc77bd4f0a4490572d9317f5db51990ef4f",
+    "url": "https://media.betterframes.dev/component-posters/question-wordmark-end-card.1280.53caee64695517a9ab08.webp"
+  },
   "/component-posters/question-wordmark-end-card.384.webp": {
     "sha256": "3898ad937bdc03c6253e0d8d69c84096fed00add04c5a40510a478710dc6f82a",
     "url": "https://media.betterframes.dev/component-posters/question-wordmark-end-card.384.3898ad937bdc03c6253e.webp"
@@ -354,6 +458,10 @@
   "/component-posters/question-wordmark-end-card.768.webp": {
     "sha256": "e27686fecf5376f1698c294b1ff10eb3ecf3c232106d1643aee58da6b21ad788",
     "url": "https://media.betterframes.dev/component-posters/question-wordmark-end-card.768.e27686fecf5376f1698c.webp"
+  },
+  "/component-posters/receding-window-stack.1280.webp": {
+    "sha256": "a51dbf64925a2e678a9528ad294f45e9f4e5319faf420abee5d3cb2d2f29aa1b",
+    "url": "https://media.betterframes.dev/component-posters/receding-window-stack.1280.a51dbf64925a2e678a95.webp"
   },
   "/component-posters/receding-window-stack.384.webp": {
     "sha256": "93d820bcbea1ca0c2c83f4fa51f4ea74838977a9980a218fdf3d6e069d404b48",
@@ -371,6 +479,10 @@
     "sha256": "6157960a452a7facc69cb74c7d217ccd4b42dfa3d43a9c4f601f4c7f05df1498",
     "url": "https://media.betterframes.dev/component-posters/record-ruler.704.6157960a452a7facc69c.webp"
   },
+  "/component-posters/reflective-version-reveal.1280.webp": {
+    "sha256": "e7f2dcf7e06ca419b1d8564ca0d686afffa8e70df8e4756ea1987dbb83d19612",
+    "url": "https://media.betterframes.dev/component-posters/reflective-version-reveal.1280.e7f2dcf7e06ca419b1d8.webp"
+  },
   "/component-posters/reflective-version-reveal.384.webp": {
     "sha256": "df79774d1760164935ab45360ea0c14f9289c4665f5028b9dc8a7ee3034a6609",
     "url": "https://media.betterframes.dev/component-posters/reflective-version-reveal.384.df79774d1760164935ab.webp"
@@ -378,6 +490,10 @@
   "/component-posters/reflective-version-reveal.768.webp": {
     "sha256": "589726e6f14583bfe5b71798558b9b72d2baaf8e35f8a0600ba5f25874a59305",
     "url": "https://media.betterframes.dev/component-posters/reflective-version-reveal.768.589726e6f14583bfe5b7.webp"
+  },
+  "/component-posters/repeatable-run-replay.1280.webp": {
+    "sha256": "da54803c2f0c620522e09e51bc74dd646516cf82a73c380072261ee820cd210b",
+    "url": "https://media.betterframes.dev/component-posters/repeatable-run-replay.1280.da54803c2f0c620522e0.webp"
   },
   "/component-posters/repeatable-run-replay.384.webp": {
     "sha256": "0009fda8492907a1501fb6982d61ca281998c8e5df2300630a77047c0acff70e",
@@ -419,6 +535,10 @@
     "sha256": "e1443c98485e62d929ba2603f86a04bb97720628e527fd61c8897206fd1cb912",
     "url": "https://media.betterframes.dev/component-posters/schedule-popover.704.e1443c98485e62d929ba.webp"
   },
+  "/component-posters/security-shield-collapse.1280.webp": {
+    "sha256": "ea2d97d44388a0f9a19546bada1ab724f4c2deed1b51250979f4d11e237163d8",
+    "url": "https://media.betterframes.dev/component-posters/security-shield-collapse.1280.ea2d97d44388a0f9a195.webp"
+  },
   "/component-posters/security-shield-collapse.384.webp": {
     "sha256": "87421acdccbdb6847d0ff6aab87b0145063b62f739f2a448c36c1827007854d3",
     "url": "https://media.betterframes.dev/component-posters/security-shield-collapse.384.87421acdccbdb6847d0f.webp"
@@ -426,6 +546,10 @@
   "/component-posters/security-shield-collapse.768.webp": {
     "sha256": "04f32843a6e53670235c3f7e56f51a0a62ed0729e79548e9ce81c265e065c765",
     "url": "https://media.betterframes.dev/component-posters/security-shield-collapse.768.04f32843a6e53670235c.webp"
+  },
+  "/component-posters/sequential-use-case-highlights.1280.webp": {
+    "sha256": "be21c48261c607802025a6a1b5df35a5548581cbd4f24f4c9d8fdef6a7baa70f",
+    "url": "https://media.betterframes.dev/component-posters/sequential-use-case-highlights.1280.be21c48261c607802025.webp"
   },
   "/component-posters/sequential-use-case-highlights.384.webp": {
     "sha256": "58b82cbcc3f2d8fd52d0ee21b5c9547dacfe14023390d42fdc22b18eeb5e7921",
@@ -435,6 +559,10 @@
     "sha256": "4ccbfca3878398c893c74d9e91480f8230fbda3efa93b6db152e2f1837c8ae7c",
     "url": "https://media.betterframes.dev/component-posters/sequential-use-case-highlights.768.4ccbfca3878398c893c7.webp"
   },
+  "/component-posters/signal-arch-backdrop.1280.webp": {
+    "sha256": "60d1621d2c50db5a3aea50522e9762ccfa73e346661ebb558b44a9acafa88fda",
+    "url": "https://media.betterframes.dev/component-posters/signal-arch-backdrop.1280.60d1621d2c50db5a3aea.webp"
+  },
   "/component-posters/signal-arch-backdrop.384.webp": {
     "sha256": "b6a3ab10a89e994b6397a88a977324f6931b08826d581689c103bcf2207c7935",
     "url": "https://media.betterframes.dev/component-posters/signal-arch-backdrop.384.b6a3ab10a89e994b6397.webp"
@@ -442,6 +570,10 @@
   "/component-posters/signal-arch-backdrop.768.webp": {
     "sha256": "f9f1eaa58c96a3f4c3790cacd96b16f356cfa1808b763d81aa5a12a2af4c2efd",
     "url": "https://media.betterframes.dev/component-posters/signal-arch-backdrop.768.f9f1eaa58c96a3f4c379.webp"
+  },
+  "/component-posters/signal-dot-field.1280.webp": {
+    "sha256": "0d719593e570d2441a7bc83e9540523a93f8265fdb0a8997ab72e088f98cba73",
+    "url": "https://media.betterframes.dev/component-posters/signal-dot-field.1280.0d719593e570d2441a7b.webp"
   },
   "/component-posters/signal-dot-field.384.webp": {
     "sha256": "0b3ba8ae08ae95f92234004ce32f6d43c007f1770a714cd91239c1dcb9297d1f",
@@ -459,6 +591,10 @@
     "sha256": "b4fb9b30d15d5b04381e436e7786cf1a8a031fc6d4f64d64088843ba5c13fa42",
     "url": "https://media.betterframes.dev/component-posters/site-mosaic.704.b4fb9b30d15d5b04381e.webp"
   },
+  "/component-posters/split-action-buttons.1280.webp": {
+    "sha256": "0673e3a9af1e29c0f5336960850ecb64e2e748d326df11f8640d23535c9b7701",
+    "url": "https://media.betterframes.dev/component-posters/split-action-buttons.1280.0673e3a9af1e29c0f533.webp"
+  },
   "/component-posters/split-action-buttons.384.webp": {
     "sha256": "96fdc7c4e288ed3594f562a3abd622f50741901ccacda40f0b0294065ef1f80c",
     "url": "https://media.betterframes.dev/component-posters/split-action-buttons.384.96fdc7c4e288ed3594f5.webp"
@@ -474,6 +610,10 @@
   "/component-posters/stack-reveal.640.webp": {
     "sha256": "766963e9d36e0d4b7e977fff7775ee02b69e43f0f81636d11787efc35e0a7cfc",
     "url": "https://media.betterframes.dev/component-posters/stack-reveal.640.766963e9d36e0d4b7e97.webp"
+  },
+  "/component-posters/status-dot-iris.1280.webp": {
+    "sha256": "401598b3184f3a9aa416ae74c55ec8796c92cd918da681266f0d08f00f665d27",
+    "url": "https://media.betterframes.dev/component-posters/status-dot-iris.1280.401598b3184f3a9aa416.webp"
   },
   "/component-posters/status-dot-iris.384.webp": {
     "sha256": "99c810d44f680061ecc9188f5b437e6f50074159325a8ba60483af1a7d41a7df",
@@ -546,6 +686,10 @@
   "/component-posters/study-agent-research.640.webp": {
     "sha256": "29b8e60a181c7dd7ffe702092ecf715ddcd58facb0f3a095673ab6c487e5eb59",
     "url": "https://media.betterframes.dev/component-posters/study-agent-research.640.29b8e60a181c7dd7ffe7.webp"
+  },
+  "/component-posters/study-app-listing.1024.webp": {
+    "sha256": "3bba6ac806ac29420fdd80a8ba31ee058e6503d4e5c0bbc696bb0e517e829ae4",
+    "url": "https://media.betterframes.dev/component-posters/study-app-listing.1024.3bba6ac806ac29420fdd.webp"
   },
   "/component-posters/study-app-listing.384.webp": {
     "sha256": "ffa64d680d628bf7e5e3f06c37bcfd3702ac026a37f78f6bf653bae2c7774741",
@@ -787,6 +931,10 @@
     "sha256": "4ebcc321cb7f22ecb1d703132b5bd1313e582814922e3fe17965efff5e0f3a75",
     "url": "https://media.betterframes.dev/component-posters/study-fal-06.768.4ebcc321cb7f22ecb1d7.webp"
   },
+  "/component-posters/study-fal-06.960.webp": {
+    "sha256": "d4ea402216993efd3dd78f0c023076e7f18822ddfa315629fb4af1dd58b0d649",
+    "url": "https://media.betterframes.dev/component-posters/study-fal-06.960.d4ea402216993efd3dd7.webp"
+  },
   "/component-posters/study-fal-07.384.webp": {
     "sha256": "aee261c8704f134e0dd620728f4804361f888f6d2dc6785bcafe2d8302c9661b",
     "url": "https://media.betterframes.dev/component-posters/study-fal-07.384.aee261c8704f134e0dd6.webp"
@@ -794,6 +942,10 @@
   "/component-posters/study-fal-07.768.webp": {
     "sha256": "bf4bb1265e08e7effe1ae1d15b0da160dea7e323ecd85388ef2a3e6657593d02",
     "url": "https://media.betterframes.dev/component-posters/study-fal-07.768.bf4bb1265e08e7effe1a.webp"
+  },
+  "/component-posters/study-fal-07.960.webp": {
+    "sha256": "f845ed958960669994f179169751fdac5266e4f6eae8573b46ca7e43cdf9ac7e",
+    "url": "https://media.betterframes.dev/component-posters/study-fal-07.960.f845ed958960669994f1.webp"
   },
   "/component-posters/study-fal-08.384.webp": {
     "sha256": "79155c6bbc06bef2140ac130a7c83da937931251f965070cf8782b7eb918799d",
@@ -947,6 +1099,10 @@
     "sha256": "9512695377df8d42e5afda191193cc30cbab4a760e20582e638c489c362d6964",
     "url": "https://media.betterframes.dev/component-posters/study-forge-04.768.9512695377df8d42e5af.webp"
   },
+  "/component-posters/study-forge-04.960.webp": {
+    "sha256": "2690d9d33eab7cfc15b45cc1dff0f5f2daa5fcf54d012f26f5237fcd77b6598f",
+    "url": "https://media.betterframes.dev/component-posters/study-forge-04.960.2690d9d33eab7cfc15b4.webp"
+  },
   "/component-posters/study-forge-05.384.webp": {
     "sha256": "c26b7caa778bc60d8a85ac82467fa63718a7aad87974bac16fa4775363f118da",
     "url": "https://media.betterframes.dev/component-posters/study-forge-05.384.c26b7caa778bc60d8a85.webp"
@@ -970,6 +1126,10 @@
   "/component-posters/study-forge-08.768.webp": {
     "sha256": "2d390a80181a3b1f4a875afaa42ab5c4944f19c7639e9e34da0a340981dd1429",
     "url": "https://media.betterframes.dev/component-posters/study-forge-08.768.2d390a80181a3b1f4a87.webp"
+  },
+  "/component-posters/study-forge-08.960.webp": {
+    "sha256": "46e290545f5597c4a612ee4ad73d0703e075f2abbc8c6c5e0c739454f0f3b9d1",
+    "url": "https://media.betterframes.dev/component-posters/study-forge-08.960.46e290545f5597c4a612.webp"
   },
   "/component-posters/study-forge-09.384.webp": {
     "sha256": "5c6c40f25acf2c7a2bbb5748a9529b5933738bb5b0f07c2c88006b658612a588",
@@ -1003,6 +1163,10 @@
     "sha256": "670e180496a84a63b3e0a2994d1eeff99c63e08e990353410f83b7e5a4c639f3",
     "url": "https://media.betterframes.dev/component-posters/study-forge-14.768.670e180496a84a63b3e0.webp"
   },
+  "/component-posters/study-forge-14.960.webp": {
+    "sha256": "414ff869e98f2d482d5a548294fd828bfc204afb10fe5902afbbd3fb92cb31ad",
+    "url": "https://media.betterframes.dev/component-posters/study-forge-14.960.414ff869e98f2d482d5a.webp"
+  },
   "/component-posters/study-forge-16.384.webp": {
     "sha256": "b3c0245a00337fb4e33cd858311bf13f8b4c6f6a6be6c117960beb845031ed4e",
     "url": "https://media.betterframes.dev/component-posters/study-forge-16.384.b3c0245a00337fb4e33c.webp"
@@ -1019,6 +1183,10 @@
     "sha256": "abc7158b2be4e906216fc3c176faa4c81d13b9b0f99cd8780bf577f023302d0c",
     "url": "https://media.betterframes.dev/component-posters/study-icon-grid.768.abc7158b2be4e906216f.webp"
   },
+  "/component-posters/study-icon-grid.960.webp": {
+    "sha256": "a14c1233d8b43b6e033f2ede76baf5676e3d1ddb67dcb9cfc3f564292c96cb0d",
+    "url": "https://media.betterframes.dev/component-posters/study-icon-grid.960.a14c1233d8b43b6e033f.webp"
+  },
   "/component-posters/study-integration-list.384.webp": {
     "sha256": "67fc52a7e9e07d5df51aca72a896e3e4a4bc6ce0e4e360de88e5b27c5fc47fcb",
     "url": "https://media.betterframes.dev/component-posters/study-integration-list.384.67fc52a7e9e07d5df51a.webp"
@@ -1026,6 +1194,10 @@
   "/component-posters/study-integration-list.768.webp": {
     "sha256": "bdc2be8753a5ecff019497da826aa17078f7548dbe00767f92dd86e855dff851",
     "url": "https://media.betterframes.dev/component-posters/study-integration-list.768.bdc2be8753a5ecff0194.webp"
+  },
+  "/component-posters/study-integration-list.960.webp": {
+    "sha256": "63de79ac37f808b303918cf4c4acc55b07fde805bef1b957b0e541ac52fb19d3",
+    "url": "https://media.betterframes.dev/component-posters/study-integration-list.960.63de79ac37f808b30391.webp"
   },
   "/component-posters/study-jusk-01.384.webp": {
     "sha256": "d41ded1d0e39e1e0a366bb2101b4fbf9d825f5e62472d269ad7c32e494971aaf",
@@ -1507,6 +1679,10 @@
     "sha256": "56a26926b28fd87d7894d680c079f5fbfb366f2b115d7c203e1e629df482857c",
     "url": "https://media.betterframes.dev/component-posters/study-poster-fan.768.56a26926b28fd87d7894.webp"
   },
+  "/component-posters/study-poster-fan.960.webp": {
+    "sha256": "d23d48facd75d4c8164ad812ef6db7b8e4a33bc466e21ef69a0d360b0d90f80b",
+    "url": "https://media.betterframes.dev/component-posters/study-poster-fan.960.d23d48facd75d4c8164a.webp"
+  },
   "/component-posters/study-prompt-composer.384.webp": {
     "sha256": "8603666b280828a9e5585f512d335d87664fa0469c8de91eb1cd3ca2ae4616c4",
     "url": "https://media.betterframes.dev/component-posters/study-prompt-composer.384.8603666b280828a9e558.webp"
@@ -1883,6 +2059,10 @@
     "sha256": "663adf6241d3f60c4945687f2fdcf2bfef9359ac7ab3bdd52b1247a259ef0fc1",
     "url": "https://media.betterframes.dev/component-posters/study-rolling-words.768.663adf6241d3f60c4945.webp"
   },
+  "/component-posters/study-rolling-words.960.webp": {
+    "sha256": "854f5bbce4143df22e173614766482929540e86a856d57f0872eaaec27d3ee56",
+    "url": "https://media.betterframes.dev/component-posters/study-rolling-words.960.854f5bbce4143df22e17.webp"
+  },
   "/component-posters/study-runinfra-01.384.webp": {
     "sha256": "d06a39f879317e2d9aa8df55d87cbfb816da6223ae56586865bb471c5b689d55",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-01.384.d06a39f879317e2d9aa8.webp"
@@ -1907,6 +2087,10 @@
     "sha256": "ba8c08628e0ead10d8a9faea2b8c391ee3d5ed6f8decdf9b5a1cf41733c4b46b",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-04.768.ba8c08628e0ead10d8a9.webp"
   },
+  "/component-posters/study-runinfra-04.960.webp": {
+    "sha256": "8957f0c325e3ce6783785444f8e6a7e669297e3c9818240d3226e58fc4cd4710",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-04.960.8957f0c325e3ce678378.webp"
+  },
   "/component-posters/study-runinfra-05.384.webp": {
     "sha256": "a74dccbff5ec50947ea4ebaf9e008d582179f0d26fefcd6d3ee34d294e07b1ca",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-05.384.a74dccbff5ec50947ea4.webp"
@@ -1914,6 +2098,10 @@
   "/component-posters/study-runinfra-05.768.webp": {
     "sha256": "14f6d91b09463b9bedf064d94096e8345b18d7072c9aa79e2452aad4c2d91673",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-05.768.14f6d91b09463b9bedf0.webp"
+  },
+  "/component-posters/study-runinfra-05.960.webp": {
+    "sha256": "8c3ca06ba0259c36ec0eb991d550915e1b7aaa349373b6f9fa5e422e8084c827",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-05.960.8c3ca06ba0259c36ec0e.webp"
   },
   "/component-posters/study-runinfra-06.384.webp": {
     "sha256": "bd3c7a4c678dc2fe6a9eaac2988c60a1d04fc232938e7a4db05280878f490bc9",
@@ -1923,6 +2111,10 @@
     "sha256": "5da96772e427f66d899641a2373b572f521a31e99821983a7b5a3cabacafaaa5",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-06.768.5da96772e427f66d8996.webp"
   },
+  "/component-posters/study-runinfra-06.960.webp": {
+    "sha256": "223a0dd882ef6f6bb2de572928a55ff1978ad48dbb97008900d7d8eaa613710e",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-06.960.223a0dd882ef6f6bb2de.webp"
+  },
   "/component-posters/study-runinfra-07.384.webp": {
     "sha256": "179d3abe711439e019842b4b49001e55f4f7bd8fc37f7135b758db512881f4cc",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-07.384.179d3abe711439e01984.webp"
@@ -1930,6 +2122,10 @@
   "/component-posters/study-runinfra-07.768.webp": {
     "sha256": "93544e92e7068bd55d55d193f97f2c21efb21932730c8412ac6ac68ded923970",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-07.768.93544e92e7068bd55d55.webp"
+  },
+  "/component-posters/study-runinfra-07.960.webp": {
+    "sha256": "290305182108750598b08d20923b148ca3762cd34e718dbd0e3675568d0de879",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-07.960.290305182108750598b0.webp"
   },
   "/component-posters/study-runinfra-08.384.webp": {
     "sha256": "61c73ae914e51495deb563bc84ea5160f8c4767dd51307144f3e4a14b0779434",
@@ -1939,6 +2135,10 @@
     "sha256": "b062cba1c8f59a83720923d505a2501b319a5d14e188216d6c95b1c4c9b6ce60",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-08.768.b062cba1c8f59a837209.webp"
   },
+  "/component-posters/study-runinfra-08.960.webp": {
+    "sha256": "be59ee63c461c7d35274415972be5a23e693cd40712aee4b9d5098779fc4bb3b",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-08.960.be59ee63c461c7d35274.webp"
+  },
   "/component-posters/study-runinfra-09.384.webp": {
     "sha256": "783c7674b6f87ea57572104a4161cfea4937955458e22430a19a2878bc0c834b",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-09.384.783c7674b6f87ea57572.webp"
@@ -1946,6 +2146,10 @@
   "/component-posters/study-runinfra-09.768.webp": {
     "sha256": "eecaf7743f8a6df3acd49207b0dd752fc4aa4662d9f02a0e2bab33076885fcbc",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-09.768.eecaf7743f8a6df3acd4.webp"
+  },
+  "/component-posters/study-runinfra-09.960.webp": {
+    "sha256": "4bc0cc79d7c43650ef0b1b833f312bde82b970c351aaa1d010bb5448aa2d8a95",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-09.960.4bc0cc79d7c43650ef0b.webp"
   },
   "/component-posters/study-runinfra-10.384.webp": {
     "sha256": "3e998a852e7cbfd68e4ea445cb866ed67b7810ffd8907024176b139e28af4c69",
@@ -1955,6 +2159,10 @@
     "sha256": "dca55349799a0456f96fb030d9d04f4f0249efbb7149177745a3b31fc2d94cd0",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-10.768.dca55349799a0456f96f.webp"
   },
+  "/component-posters/study-runinfra-10.960.webp": {
+    "sha256": "a47ca5e951536504b4ca70c1fcb559117ae9bd54cd2646bc7913ace618195d32",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-10.960.a47ca5e951536504b4ca.webp"
+  },
   "/component-posters/study-runinfra-11.384.webp": {
     "sha256": "b50a6a1844ef5c488dc3df6dbb25ffd2c9c46a07fb430008a220854a278b832e",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-11.384.b50a6a1844ef5c488dc3.webp"
@@ -1962,6 +2170,10 @@
   "/component-posters/study-runinfra-11.768.webp": {
     "sha256": "b1f1cb08124a44a32724f6b3387fb92c1536df6a61af00b91984cc1224a0aa85",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-11.768.b1f1cb08124a44a32724.webp"
+  },
+  "/component-posters/study-runinfra-11.960.webp": {
+    "sha256": "e3b46849e68473fc80c13a35feabbb9b815244e3c6e344cd5a0494af9cb370eb",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-11.960.e3b46849e68473fc80c1.webp"
   },
   "/component-posters/study-runinfra-12.384.webp": {
     "sha256": "793147e06bb8f5ffaebd11893e734ca20afa77f56a9830c42a8b4f19d96ae349",
@@ -1971,6 +2183,10 @@
     "sha256": "6a656e9490bd5033d59b976487f2dc26ac361b9df16c58c45d23720d9bc50700",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-12.768.6a656e9490bd5033d59b.webp"
   },
+  "/component-posters/study-runinfra-12.960.webp": {
+    "sha256": "93429f2354cf98c27b0753ea87d6e80a1693fec71392b7c5bcfa1d8e85f56239",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-12.960.93429f2354cf98c27b07.webp"
+  },
   "/component-posters/study-runinfra-13.384.webp": {
     "sha256": "55a29fe06ee5326211c166612e0cdaf042933e8b63857ebf243ea71d58eda3a5",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-13.384.55a29fe06ee5326211c1.webp"
@@ -1979,6 +2195,10 @@
     "sha256": "01155b5cea35c06a1998981d1052036e6a8d211ec61883fd0c470c7e8b04c8c6",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-13.768.01155b5cea35c06a1998.webp"
   },
+  "/component-posters/study-runinfra-13.960.webp": {
+    "sha256": "893d59fa84b9f21f6931e5927df973a191c40b080891ec215501c5cf040c3a22",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-13.960.893d59fa84b9f21f6931.webp"
+  },
   "/component-posters/study-runinfra-14.384.webp": {
     "sha256": "3ca85736ce7613593e1827118d3957dfe82a1755a87905173099357318ae0141",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-14.384.3ca85736ce7613593e18.webp"
@@ -1986,6 +2206,10 @@
   "/component-posters/study-runinfra-14.768.webp": {
     "sha256": "c496c50f2b706758adc0e70b76305d3cc1ea5a530678c03e1c9de1e1222ea95d",
     "url": "https://media.betterframes.dev/component-posters/study-runinfra-14.768.c496c50f2b706758adc0.webp"
+  },
+  "/component-posters/study-runinfra-14.960.webp": {
+    "sha256": "6e809560d5ef0892c5a62c7041644361407aaf1b3c8cf8487987df2d7023b27e",
+    "url": "https://media.betterframes.dev/component-posters/study-runinfra-14.960.6e809560d5ef0892c5a6.webp"
   },
   "/component-posters/study-runinfra-15.384.webp": {
     "sha256": "cd9683ced0446fcf2ce44eca3a02a04124b9fd20e6579f68f68057f7369e0cc1",
@@ -2371,6 +2595,10 @@
     "sha256": "c0a9e4a190158de48bca9f29c6176e823f20181f64b512a5c4e948d71a1be4bd",
     "url": "https://media.betterframes.dev/component-posters/study-word-cycle.768.c0a9e4a190158de48bca.webp"
   },
+  "/component-posters/study-word-cycle.960.webp": {
+    "sha256": "500dfe527bc551f241d981b518fb70259b43d33d1c2082be1d8b5e49a98a4c6c",
+    "url": "https://media.betterframes.dev/component-posters/study-word-cycle.960.500dfe527bc551f241d9.webp"
+  },
   "/component-posters/study-word-reveal.384.webp": {
     "sha256": "1fb36c7765a071aef20d645865131083ad7adb58cb54ee8399cad294a75970a5",
     "url": "https://media.betterframes.dev/component-posters/study-word-reveal.384.1fb36c7765a071aef20d.webp"
@@ -2394,6 +2622,10 @@
   "/component-posters/study-zoom-focus.480.webp": {
     "sha256": "e98b4df2d8e01ea2cdaa80f8ae7d88f6fd61259684cc1eb69a1a4bc477d8ebec",
     "url": "https://media.betterframes.dev/component-posters/study-zoom-focus.480.e98b4df2d8e01ea2cdaa.webp"
+  },
+  "/component-posters/symbol-turn-end-card.1280.webp": {
+    "sha256": "0bfd76fa5133392f7042772793108239073e993b3f7c8276bbafd19560257c0b",
+    "url": "https://media.betterframes.dev/component-posters/symbol-turn-end-card.1280.0bfd76fa5133392f7042.webp"
   },
   "/component-posters/symbol-turn-end-card.384.webp": {
     "sha256": "1c2cf267bfd0e72987a4d59cb481badb71fca5387c20c3df3fbc470e33f36941",
@@ -2419,6 +2651,10 @@
     "sha256": "422ac5bc60affb52e5fe97ff3b79b244dd31c5ccf4a5c931fd79b86ca4000c50",
     "url": "https://media.betterframes.dev/component-posters/theme-hue-slider.704.422ac5bc60affb52e5fe.webp"
   },
+  "/component-posters/three-step-travel-workflow.1280.webp": {
+    "sha256": "57071e1da6fb1a7bae8e4bc4198d10b6bbcb2b974b77a2de107c8fc0b1972960",
+    "url": "https://media.betterframes.dev/component-posters/three-step-travel-workflow.1280.57071e1da6fb1a7bae8e.webp"
+  },
   "/component-posters/three-step-travel-workflow.384.webp": {
     "sha256": "ef21a4eb8e35b45447ca2c73c9d3ef2068c88955e4e17ec0e4b7b94e103ef8d8",
     "url": "https://media.betterframes.dev/component-posters/three-step-travel-workflow.384.ef21a4eb8e35b45447ca.webp"
@@ -2426,6 +2662,10 @@
   "/component-posters/three-step-travel-workflow.768.webp": {
     "sha256": "c09fd39b5ec8bbd65fc15a766af2214eef624c6b211a7315d4ba7353ad5c7963",
     "url": "https://media.betterframes.dev/component-posters/three-step-travel-workflow.768.c09fd39b5ec8bbd65fc1.webp"
+  },
+  "/component-posters/timeline-comment-pins.1280.webp": {
+    "sha256": "5bd470134f546a39fb7715f3d33c5efc413be29faf312b6a94756bbb5e611653",
+    "url": "https://media.betterframes.dev/component-posters/timeline-comment-pins.1280.5bd470134f546a39fb77.webp"
   },
   "/component-posters/timeline-comment-pins.384.webp": {
     "sha256": "2e95bfccf00602a4f3caab90e190ae7833bb9f734cccc60f6909ea3e3abc5a96",
@@ -2451,6 +2691,10 @@
     "sha256": "a8a81a11f6a909dd21279edd7fc4e3397a1f8c25ad032aab66fa8856e02da2c8",
     "url": "https://media.betterframes.dev/component-posters/type-reflow-handles.704.a8a81a11f6a909dd2127.webp"
   },
+  "/component-posters/verification-sweep-backdrop.1280.webp": {
+    "sha256": "ea7acfb1fa032e91b1694449eb7a7b44ea7b00bdfb7b5b202a4e6cbc2fe848bb",
+    "url": "https://media.betterframes.dev/component-posters/verification-sweep-backdrop.1280.ea7acfb1fa032e91b169.webp"
+  },
   "/component-posters/verification-sweep-backdrop.384.webp": {
     "sha256": "7c82af34bc2520b9565fe7add2a786219be59d470915db0adbd3c9846464bd23",
     "url": "https://media.betterframes.dev/component-posters/verification-sweep-backdrop.384.7c82af34bc2520b9565f.webp"
@@ -2459,6 +2703,10 @@
     "sha256": "734ed0d097c2c2efb53656a946a07d6662adc031c16cf0ae6b390c50d8292bf9",
     "url": "https://media.betterframes.dev/component-posters/verification-sweep-backdrop.768.734ed0d097c2c2efb536.webp"
   },
+  "/component-posters/vertical-headline-handoff.1280.webp": {
+    "sha256": "d7cbe4c8a3741d1c2e1db5b8a5126fee4906533198673b6aa5fa85c96a66b264",
+    "url": "https://media.betterframes.dev/component-posters/vertical-headline-handoff.1280.d7cbe4c8a3741d1c2e1d.webp"
+  },
   "/component-posters/vertical-headline-handoff.384.webp": {
     "sha256": "3d3661dc4e64a69460845e74fa50ae5d35ee19fff3b673aaad921df13d6f6932",
     "url": "https://media.betterframes.dev/component-posters/vertical-headline-handoff.384.3d3661dc4e64a6946084.webp"
@@ -2466,6 +2714,10 @@
   "/component-posters/vertical-headline-handoff.768.webp": {
     "sha256": "9953580ae2c25ced086ebb8ca085e6e0694ceba07f0c4f9f4af558685e530516",
     "url": "https://media.betterframes.dev/component-posters/vertical-headline-handoff.768.9953580ae2c25ced086e.webp"
+  },
+  "/component-posters/virtual-clock-jump.1280.webp": {
+    "sha256": "ddc9abba1df2576313530ac34ce0f6370e4fc71d6956c787e52ce48e6d8e0937",
+    "url": "https://media.betterframes.dev/component-posters/virtual-clock-jump.1280.ddc9abba1df257631353.webp"
   },
   "/component-posters/virtual-clock-jump.384.webp": {
     "sha256": "4fb08fc0ebc7f0df5b11fdf678b1d14370afa0107053c7820ed5389e79053a18",

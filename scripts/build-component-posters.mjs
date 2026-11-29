@@ -8,6 +8,7 @@ const renders = fileURLToPath(new URL('../.private/preview-renders/', import.met
 const source = path.join(renders, 'component-previews');
 const out = path.join(renders, 'component-posters');
 // Grid cards are at most about 380 CSS pixels wide. Interface text stays legible at quality 80.
+// Detail pages show the poster large, so each poster also gets a WebP at its full source width.
 const sizes = [384, 768];
 
 await mkdir(out, {recursive: true});
@@ -17,7 +18,7 @@ for (const name of names) {
   const file = path.join(source, name);
   const {mtimeMs} = await stat(file);
   const {width} = await sharp(file).metadata();
-  for (const size of new Set(sizes.map(size => Math.min(width, size)))) {
+  for (const size of new Set([...sizes.map(size => Math.min(width, size)), width])) {
     const target = path.join(out, path.parse(name).name + '.' + size + '.webp');
     const existing = await stat(target).catch(() => null);
     if (existing && existing.mtimeMs >= mtimeMs) continue;
