@@ -90,6 +90,8 @@ function createPipeline(gpu, size, dpr, initialLook: typeof DEFAULT_LOOK & {vign
           gridDim: 0,
           panelHue: 0,
           panelEnergy: 0,
+          reflectionA: [0, 0, 0, 0],
+          reflectionB: [0, 0, 0, 0],
           panelLift: 0
         }
       }
@@ -147,6 +149,8 @@ function createPipeline(gpu, size, dpr, initialLook: typeof DEFAULT_LOOK & {vign
       effects.shade.set({
         shade: {
           light: input.light,
+          reflectionA: liquid.reflectionA,
+          reflectionB: liquid.reflectionB,
           gridDim: input.dim,
           panelHue: liquid.panelHue,
           panelEnergy: liquid.panelEnergy,

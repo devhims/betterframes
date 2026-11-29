@@ -95,3 +95,28 @@
 }
 :root:has(.lq-page) [data-glass] > :is(input, select):focus-visible,
 :root:has(.lq-page) .e-find-field > input:focus-visible { box-shadow: none; }
+
+.lq-film-catalog .mk-film:hover .mk-poster img { transform: scale(1.008); }
+.lq-film-catalog.is-css :is(.e-card,.e-feat) { position: relative; }
+.lq-film-catalog.is-css :is(.e-card,.e-feat)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: radial-gradient(ellipse 148px 102px at top left, #edf6ffc2, transparent);
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lq-film-catalog.is-css :is(.e-card,.e-feat)::after { transition: opacity 180ms ease-out; }
+}
+@media (any-hover: hover) {
+  .lq-film-catalog.is-css :is(.e-card,.e-feat):hover::after { opacity: 1; }
+}
+.lq-film-catalog.is-css :is(.e-card,.e-feat):has(:focus-visible)::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .lq-film-catalog .mk-film:hover .mk-poster img { transform: none; }
+}
