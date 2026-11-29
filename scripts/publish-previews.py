@@ -15,7 +15,7 @@ import fcntl
 ROOT = Path(__file__).resolve().parents[1]
 RENDERS = ROOT / ".private/preview-renders"
 MANIFEST = ROOT / "data/preview-media.json"
-BUCKET = "betterframes-component-previews"
+BUCKET = "betterframes-previews"
 ORIGIN = "https://media.betterframes.dev"
 TYPES = {".png": "image/png", ".jpg": "image/jpeg", ".mp4": "video/mp4"}
 CACHE = "public, max-age=31536000, immutable"
