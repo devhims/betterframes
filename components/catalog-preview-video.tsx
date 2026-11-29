@@ -1,24 +1,38 @@
 'use client';
-import {useEffect, useRef} from 'react';
+import {useEffect, useRef, useState} from 'react';
 
-export default function CatalogPreviewVideo({src, poster, className, inPlaybackRange, paused}: {src:string; poster?:string; className?:string; inPlaybackRange:boolean; paused:boolean}) {
-  const ref = useRef<HTMLVideoElement | null>(null);
+type Props = {
+  id: string;
+  src: string;
+  className?: string;
+  inPlaybackRange: boolean;
+  paused: boolean;
+  markReady: (id: string, ready: boolean) => void;
+};
+
+export default function CatalogPreviewVideo({id, src, className, inPlaybackRange, paused, markReady}: Props) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const [showFrame, setShowFrame] = useState(false);
   useEffect(() => {
-    const video = ref.current;
-    if (!video) return;
+    const video = ref.current!;
     video.src = src;
     return () => {
-      // Removing a video from the DOM alone can leave its download running.
       video.removeAttribute('src');
       video.load();
+      markReady(id, false);
     };
-  }, [src]);
+  }, [id, src, markReady]);
+
   useEffect(() => {
-    const video = ref.current;
-    if (!video) return;
+    const video = ref.current!;
+    let active = true;
     if (paused || !inPlaybackRange) video.pause();
-    else video.play().catch(() => {});
-  }, [paused, inPlaybackRange, src]);
-  return <video ref={ref} className={className} aria-hidden="true" poster={poster}
-    preload={paused ? 'none' : 'auto'} muted loop playsInline onError={event=>{event.currentTarget.hidden=true;}}/>;
+    else video.play().catch(() => { if (active) markReady(id, true); });
+    return () => { active = false; };
+  }, [id, paused, inPlaybackRange, src, markReady]);
+
+  return <video ref={ref} className={className} aria-hidden="true" style={{opacity: showFrame ? 1 : 0}}
+    preload={inPlaybackRange ? 'auto' : 'metadata'} muted loop playsInline
+    onPlaying={() => { setShowFrame(true); markReady(id, true); }}
+    onError={() => { setShowFrame(false); markReady(id, true); }}/>;
 }

@@ -192,3 +192,5 @@ out/
 /public/registry/**/*.mjs.*.tmp
 
 /next-env.d.ts
+
+/public/catalog-posters/

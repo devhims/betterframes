@@ -50,7 +50,10 @@ export function getFilmSummaries() {
   const studies = studyFilmSummaries(reviewedFilms, registry.components).map(film => ({
     ...film, previewClip: filmClip(film.id),
   }));
-  return mergeFilmEditions([...published, ...studies]);
+  const posters = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public/catalog-posters/index.json'), 'utf8'));
+  return mergeFilmEditions([...published, ...studies]).map(film => ({
+    ...film, cardPoster: film.poster ? posters[film.poster.split('?')[0]] ?? null : null,
+  }));
 }
 
 export function getAlternateCuts(id) {

@@ -67,7 +67,7 @@ function Featured({ film, byslug, saved, toggle, onPick, glass, estimated, showP
   return <article className="e-feat" data-glass-card="" data-glass={glass ? 'warm' : undefined}>
     <div className="e-thumb">
       <a href={filmPath(film)} aria-label={`Open ${film.product}, the film of the week`}>
-        <Poster film={film} playing eager/>
+        <Poster film={film} playing eager sizes="(max-width: 760px) 100vw, (max-width: 1100px) 66vw, 50vw"/>
         <span className="e-feat-tag"><span className="dot"/>Film of the week</span>
       </a>
       <SaveButton film={film} saved={saved} toggle={toggle}/>
@@ -89,7 +89,7 @@ function Rows({ films, byslug, saved, toggle, built, onPick, showParts }) {
     <colgroup><col/><col className="style-col" style={{ width: '20%' }}/>{showParts && <col className="chips-col" style={{ width: '26%' }}/>}<col style={{ width: '8%' }}/><col style={{ width: '10%' }}/></colgroup>
     <thead><tr><th>Film</th><th className="style-col">Category</th>{showParts && <th className="chips-col">Built with</th>}<th className="len">Length</th><th className="len">Save</th></tr></thead>
     <tbody>{films.map(f => <tr key={f.id}>
-      <td><a className="b-film" href={filmPath(f)}><Poster film={f}/><span style={{ minWidth: 0 }}><strong>{f.product}</strong><small>{f.company}</small></span></a></td>
+      <td><a className="b-film" href={filmPath(f)}><Poster film={f} sizes="104px"/><span style={{ minWidth: 0 }}><strong>{f.product}</strong><small>{f.company}</small></span></a></td>
       <td className="style-col">{f.category}</td>
       {showParts && <td className="chips-col"><PartChips film={f} byslug={byslug} active={built} onPick={onPick}/></td>}
       <td className="len">{f.duration}</td>
