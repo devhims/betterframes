@@ -5,6 +5,7 @@ import films from '../../../data/source-studies.json';
 import {filmClip, getAlternateCuts, getFilmComponents} from '../../../lib/catalog';
 import FilmComponentGallery from '../../../components/film-component-gallery';
 import SourcePlayer from '../../film/base44-superagent-study/source-player';
+import {filmPoster} from '../../../lib/preview-media.ts';
 
 export const dynamicParams=false;
 export function generateStaticParams(){return films.filter(f=>f.id!=='005').map(({id})=>({id}));}
@@ -17,7 +18,7 @@ export default async function Page({params}: PageProps<'/studies/[id]'>){
       <Link className="back" href="/components/reviewed/">Film tracker</Link></div>
     <header className="detail-title"><h1>{film.title}</h1><p>{film.scope}</p></header>
     {film.video && <div className="film-screen-frame" data-glass=""><SourcePlayer key={film.id} src={film.video}
-      title={film.title} poster={film.poster} clip={filmClip(film.id)}/></div>}
+      title={film.title} poster={filmPoster(film.poster).poster} clip={filmClip(film.id)}/></div>}
     {getAlternateCuts(id).map(cut => <p key={cut.page}><Link className="back" href={cut.page}>Watch the alternate cut · {cut.title} ↗</Link></p>)}
     <FilmComponentGallery items={getFilmComponents(id)}/>
   </div>;

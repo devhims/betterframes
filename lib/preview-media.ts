@@ -1,5 +1,6 @@
 // Logical paths are shared by the renderers. Only verified versioned URLs reach the catalog.
 import media from '../data/preview-media.json' with {type:'json'};
+import filmPosters from '../data/film-posters.json' with {type:'json'};
 
 // Public aliases cover catalog media. Historical comparison paths belong to the local viewer.
 export const catalogMedia = Object.fromEntries(
@@ -33,3 +34,13 @@ export function cardPoster(url: string) {
   return {poster: large.url, posterWidth: large.width, ...(small && {posterSmall: small.url})};
 }
 
+
+// Film posters are WebP sets on the media host. A set is used only once every width is published,
+// so a new poster keeps its original JPG until `npm run previews:publish` runs.
+export function filmPoster(source: string) {
+  const entry = (filmPosters as Record<string, {name: string; widths: number[]}>)[source.split('?')[0]];
+  const urls = entry?.widths.map(width => media['/film-posters/' + entry.name + '.' + width + '.webp']?.url);
+  if (!entry || !urls?.every(Boolean)) return {poster: source, cardPoster: null};
+  const largest = urls.at(-1)!;
+  return {poster: largest, cardPoster: {base: largest.slice(0, -('.' + entry.widths.at(-1) + '.webp').length), widths: entry.widths}};
+}

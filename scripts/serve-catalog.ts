@@ -28,7 +28,5 @@ createServer(async (req,res) => {
   }
   if (pathname.startsWith('/api/review-footage/')) return handleReviewFootage(req,res);
   if (pathname === '/api/film-tracker' || pathname === '/api/film-tracker/') return proxyFilmTracker(req,res);
-  return serve(req,res,{public:'out',directoryListing:false,headers:[
-    {source:'catalog-posters/*.webp',headers:[{key:'Cache-Control',value:'public, max-age=31536000, immutable'}]},
-  ]});
+  return serve(req,res,{public:'out',directoryListing:false});
 }).listen(port, () => console.log('Serving the catalog and shared film tracker on port '+port));
