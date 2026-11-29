@@ -4,7 +4,8 @@ import { ArrowUpRight, Bookmark, ChevronDown, Search } from 'lucide-react';
 import InstallCommand from '../install-command';
 import { searchFilms } from '../../lib/film-search';
 import { clock } from '../../lib/mock-components';
-import { Chips, Poster, Preview } from './kit';
+import { Chips, Poster } from './kit';
+import { Preview } from './kit-preview';
 
 export default function HomeB({ films, components }) {
   const byslug = useMemo(() => Object.fromEntries(components.map(c => [c.slug, c])), [components]);

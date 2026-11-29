@@ -35,12 +35,20 @@ function CardLink({href, children}: {href: string; children: React.ReactNode}) {
   return <Link href={href} prefetch={intent ? null : false} onMouseEnter={() => setIntent(true)}
     onFocus={() => setIntent(true)}>{children}</Link>;
 }
-function ComponentCard({item, matched, missing, matchedUseCase = "", previews, paused}) {
+// Grid cards fill the column on phones and are at most about 400 CSS pixels wide elsewhere.
+const posterSizes = {grid: '(max-width: 760px) 100vw, 400px', list: '(max-width: 760px) 80px, 150px'};
+// The catalog sends the large WebP poster, its width, and a 384 px variant when the source is wider.
+function posterSrcSet(item) {
+  if (!item.posterWidth) return undefined;
+  return (item.posterSmall ? item.posterSmall + ' 384w, ' : '') + item.poster + ' ' + item.posterWidth + 'w';
+}
+function ComponentCard({item, matched, missing, matchedUseCase = "", previews, paused, view}) {
   const {nearby, inPlaybackRange, loadVideo} = usePreviewStatus(previews, item.id);
   return <li data-glass="" data-glass-card="" className={styles.card}>
     <CardLink href={item.preview}>
       <div className={catalog.cardPreview} data-preview-id={item.id}>
-        <img className={styles.poster} loading={nearby ? 'eager' : 'lazy'} fetchPriority={inPlaybackRange ? 'high' : 'auto'} src={item.poster} alt=""/>
+        <img className={styles.poster} loading={nearby ? 'eager' : 'lazy'} fetchPriority={inPlaybackRange ? 'high' : 'auto'}
+          src={item.poster} srcSet={posterSrcSet(item)} sizes={item.posterWidth ? posterSizes[view] : undefined} alt=""/>
         {item.clip && loadVideo &&
           <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={previews.markReady} markBuffered={previews.markBuffered}
             inPlaybackRange={inPlaybackRange} paused={paused}/>}
@@ -296,7 +304,7 @@ export default function ComponentSearch({ components, originals=false }: {compon
         <button type="button" className="mk-link" onClick={()=>applySearch(readComponentSearch())}>Clear all</button>
       </div>}
       <ul ref={deck} className={styles.deck + ' ' + catalog.deck} data-view={view}>{matches.slice(0,limit).map(result =>
-        <ComponentCard key={result.item.id} {...result} previews={previews} paused={previewsPaused}/>)}</ul>
+        <ComponentCard key={result.item.id} {...result} previews={previews} paused={previewsPaused} view={view}/>)}</ul>
       {!!matches.length && <div ref={sentinel} className="e-sentinel"/>}
       {matches.length>limit && <div className="e-more"><button className="mk-link" onClick={()=>setLimit(n=>n+36)}>Show more components</button></div>}
       {!matches.length && <div className="e-empty"><h3>No matching components</h3>

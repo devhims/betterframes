@@ -13,6 +13,7 @@
     "registry": "node --experimental-strip-types scripts/prepare-fluid.ts && node --experimental-strip-types scripts/build-registry.ts && node scripts/component-api.mjs free public/r",
     "previews:render-films": "python3 scripts/render-film-previews.py",
     "previews:render-free": "node --experimental-strip-types scripts/render-free-previews.cts",
+    "previews:posters": "node scripts/build-component-posters.mjs",
     "test": "node --experimental-strip-types --test lib/*.test.ts",
     "typecheck": "next typegen && tsc --noEmit"
   },
