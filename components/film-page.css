@@ -4,6 +4,7 @@
   background: linear-gradient(to bottom, transparent, #0b0c0f);
 }
 .mk-live:has(.film-page) > .mk-foot { position: relative; margin-top: 0; background: #0b0c0f; }
+.film-page .cards .card[data-glass] { padding: 8px; border-radius: 16px; }
 .film-page .detail-grid > div { min-width: 0; }
 .film-page .detail-title h1 { text-wrap: balance; }
 .film-page .detail-nav { justify-content: space-between; }

@@ -14,7 +14,7 @@ export default function FilmComponentGallery({items}) {
   if (!items.length) return null;
   return <section className="film-gallery" aria-labelledby="film-components">
     <h2 id="film-components">Components from this film <span className="mk-count">{items.length}</span></h2>
-    <ul>{items.map(item => <li data-glass="" key={item.id}>
+    <ul>{items.map(item => <li data-glass="" data-glass-card="" key={item.id}>
       <div className="film-card-media">
         {active === item.id && item.clip
           ? <video key={item.id} src={item.clip} poster={item.poster} aria-label={item.name + ' preview'}

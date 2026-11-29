@@ -65,7 +65,7 @@ export default function FilmDetail({film,previous,next,components=[],alternateCu
           }</div></div>
           {belowPlayer}
         </div>{details}</div>}
-    {next && <Link className="next-film" data-glass="" href={filmPath(next)}>
+    {next && <Link className="next-film" data-glass-card="" data-glass="" href={filmPath(next)}>
       <div><span>Next film</span><h2>{next.product}</h2></div><ArrowRight size={20}/>
     </Link>}
   </div>;

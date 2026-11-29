@@ -382,8 +382,8 @@
   .e-browse { flex-direction: column; align-items: stretch; }
   .e-find { width: auto; }
   .e-feat { grid-row: auto; }
-  .lq-film-catalog .e-grid, .mk-live .cards.grid { grid-template-columns: minmax(0,1fr); }
-  .lq-film-catalog .e-feat { grid-column: auto; }
+  .lq-home .e-grid, .mk-live .cards.grid { grid-template-columns: minmax(0,1fr); }
+  .lq-home .e-feat { grid-column: auto; }
   .e-next { flex-direction: column; align-items: flex-start; }
   .e-table .chips-col, .e-table .style-col { display: none; }
 }

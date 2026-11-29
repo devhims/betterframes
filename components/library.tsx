@@ -23,7 +23,7 @@ function Feature({films}) {
   if(!picks.length)return null;
   const {film,text}=picks[index];
   const step=dir=>setIndex((index+dir+picks.length)%picks.length);
-  return <section className="spotlight" data-glass="warm" aria-label="Featured films">
+  return <section className="spotlight" data-glass-card="" data-glass="warm" aria-label="Featured films">
     <div className="spot-copy">
       <div className="eyebrow"><span className="signal"/> In the spotlight</div>
       <h2>{film.product}</h2><p>{text}</p>
@@ -40,7 +40,7 @@ function Feature({films}) {
   </section>;
 }
 function Card({film}) {
-  return <article className="card" data-glass="">
+  return <article className="card" data-glass-card="" data-glass="">
     <div className="card-art"><Link href={filmPath(film)} aria-label={'Review '+film.product}>
       <Thumbnail film={film}/>
       <span className="duration">{film.duration}</span>

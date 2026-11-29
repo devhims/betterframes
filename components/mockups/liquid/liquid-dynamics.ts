@@ -34,7 +34,7 @@ const PANEL_WOBBLE = 0;
 const CALM_FLOW = 0.2;
 function createDynamics(options) {
   const settings = { ...options };
-  const motionAmount = settings.filmCatalog ? 0.3 : 1;
+  const motionAmount = settings.gentleMotion ? 0.3 : 1;
   const reflectionA = new Float32Array(4);
   const reflectionB = new Float32Array(4);
   const blobs = /* @__PURE__ */ new Map();
@@ -279,7 +279,7 @@ function createDynamics(options) {
     rect({
       cx: blob.cx,
       cy: blob.cy,
-      ...opening(blob.hw, blob.hh, corner, settings.filmCatalog ? 0.94 + 0.06 * blob.grow : blob.grow),
+      ...opening(blob.hw, blob.hh, corner, settings.gentleMotion ? 0.94 + 0.06 * blob.grow : blob.grow),
       k,
       layer: blob.layer,
       hue: blob.hue,
@@ -360,7 +360,7 @@ function createDynamics(options) {
       }
       entering.sort((a, b) => a.cy - b.cy || a.cx - b.cx);
       entering.forEach((blob, rank) => {
-        blob.enter = settings.filmCatalog ? 0 : -rank * ENTER_STAGGER;
+        blob.enter = settings.gentleMotion ? 0 : -rank * ENTER_STAGGER;
       });
       for (const [id, blob] of blobs) {
         if (blob.seen) continue;
