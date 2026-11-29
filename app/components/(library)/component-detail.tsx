@@ -1,6 +1,7 @@
 'use client';
 import {useEffect, useState} from 'react';
 import Link from 'next/link';
+import dynamic from 'next/dynamic';
 import {ArrowDownToLine, ArrowUpRight, ChevronDown, ChevronRight, Layers2, ScrollText, Code2, Film} from 'lucide-react';
 import type {ComponentAPI, DocumentedComponent} from '../../../lib/catalog-types';
 import {sourceLink, sourceTime} from '../../../lib/source-link';
@@ -13,7 +14,10 @@ import SourceViewer from './source-viewer';
 import Installation from './installation';
 import PropReference from './prop-reference';
 import {CodeBlock} from './code-block';
+import {hasPlayground} from './preview-controls';
 import styles from './detail.module.css';
+
+const Playground = dynamic(() => import('./playground'));
 
 const sections = [
   {id:'preview', name:'Preview & source'}, {id:'installation', name:'Installation'},
@@ -47,6 +51,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
   const frames = selected?.frames ?? item.frames, clip = selected?.clip ?? item.clip;
   const pro = item.tier === 'pro';
   useEffect(() => {
+    if (!item.presets?.length) return;
     function read() {
       const key = new URLSearchParams(location.search).get('preset');
       setPreset(item.presets?.find(p => p.id === key)?.id ?? first); setOptions({});
@@ -101,7 +106,8 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
     </header>
     <div className={styles.showcase} data-glass-card="" data-view={source ? 'source' : 'preview'} data-glass="warm">
       <SourceViewer id={item.id} pro={pro} fileCount={api.fileCount} source={source} setSource={setSource} presetControl={presetControl}>
-        {pro ? <RecordedPreview key={clip} name={item.name} src={clip} poster={!selected || selected.id === first ? item.poster : undefined}/>
+        {pro && hasPlayground(item.id) ? <Playground key={item.id} item={item} onChange={setOptions}/>
+          : pro ? <RecordedPreview key={clip} name={item.name} src={clip} poster={!selected || selected.id === first ? item.poster : undefined}/>
           : item.format === 'react' ? <StudyPreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>
           : <ComponentPreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>}
 
