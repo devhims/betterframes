@@ -8,8 +8,8 @@ const Playback = createContext<(ReturnType<typeof useCatalogPreviewRanges> & {pa
 
 export function FilmPreviewGroup({children, revision, view, className}) {
   const root = useRef<HTMLDivElement | null>(null);
-  const ranges = useCatalogPreviewRanges(root, revision || 'empty', null, view);
   const [paused, setPaused] = useState(false);
+  const ranges = useCatalogPreviewRanges(root, revision || 'empty', null, view, paused);
   return <Playback.Provider value={{...ranges, paused, setPaused}}>
     <div ref={root} className={className}>{children}</div>
   </Playback.Provider>;
@@ -26,14 +26,26 @@ export function FilmPreviewToggle({className}) {
   </button>;
 }
 
-export function FilmPreviewMedia({film, eager = false}) {
+type FilmMedia = {
+  id: string;
+  poster?: string;
+  cardPoster?: {base:string; widths:number[]} | null;
+  previewClip?: string | null;
+  storyboard?: string;
+};
+
+export function FilmPreviewMedia({film, eager = false, sizes}: {film: FilmMedia; eager?: boolean; sizes?: string}) {
   const playback = useContext(Playback);
-  const poster = <img alt="" loading={eager ? 'eager' : 'lazy'} src={film.poster}/>;
+  const card = film.cardPoster;
+  const source = card ? card.base + '.' + card.widths.at(-1) + '.webp' : film.poster;
+  const srcSet = card?.widths.map(width => card.base + '.' + width + '.webp ' + width + 'w').join(', ');
+  const nearby = playback?.nearby.includes(film.id);
+  const poster = <img alt="" loading={eager || nearby ? 'eager' : 'lazy'} src={source} srcSet={srcSet} sizes={srcSet ? sizes : undefined}/>;
   if (!playback) return <>{poster}{film.storyboard && <span className="board" style={{'--board':'url("'+film.storyboard+'")'}}/>}</>;
   const inPlaybackRange = playback.inPlaybackRange.includes(film.id);
   return <span className="film-preview-media" data-preview-id={film.previewClip ? film.id : undefined}>
     {poster}
-    {film.previewClip && (inPlaybackRange || playback.nearby.includes(film.id)) &&
-      <CatalogPreviewVideo key={film.previewClip} src={film.previewClip} poster={film.poster} inPlaybackRange={inPlaybackRange} paused={playback.paused}/>}
+    {film.previewClip && playback.videos.has(film.id) &&
+      <CatalogPreviewVideo key={film.previewClip} src={film.previewClip} id={film.id} markReady={playback.markReady} inPlaybackRange={inPlaybackRange} paused={playback.paused}/>}
   </span>;
 }

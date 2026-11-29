@@ -109,9 +109,9 @@ export function Install({ slug }) {
   return <InstallCommand id={slug} className="mk-install"/>;
 }
 
-export function Poster({ film, playing = false, eager = false }) {
+export function Poster({ film, playing = false, eager = false, sizes = "(max-width: 760px) 100vw, (max-width: 1100px) 33vw, 25vw" }) {
   return <span className={'mk-poster' + (playing ? ' playing' : '')}>
-    <FilmPreviewMedia film={film} eager={eager}/>
+    <FilmPreviewMedia film={film} eager={eager} sizes={sizes}/>
     <span className="mk-duration">{film.duration}</span>
   </span>;
 }

@@ -29,13 +29,19 @@ function StudyFrame({item}) {
   return <iframe ref={iframe} title={item.name} tabIndex={-1} aria-hidden="true" style={{opacity:ready ? 1 : 0}}
     src={'/registry/studies/player.html#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
 }
-function ComponentCard({item, matched, missing, matchedUseCase = "", nearby, inPlaybackRange, paused}) {
+// A fast scroll can expose dozens of detail routes before someone chooses a card.
+function CardLink({href, children}: {href: string; children: React.ReactNode}) {
+  const [intent, setIntent] = useState(false);
+  return <Link href={href} prefetch={intent ? null : false} onMouseEnter={() => setIntent(true)}
+    onFocus={() => setIntent(true)}>{children}</Link>;
+}
+function ComponentCard({item, matched, missing, matchedUseCase = "", nearby, loadVideo, inPlaybackRange, paused, markReady}) {
   return <li data-glass="" data-glass-card="" className={styles.card}>
-    <Link href={item.preview}>
+    <CardLink href={item.preview}>
       <div className={catalog.cardPreview} data-preview-id={item.id}>
-        <img className={styles.poster} loading="lazy" src={item.poster} alt=""/>
-        {item.clip && (nearby || inPlaybackRange) &&
-          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} poster={item.poster}
+        <img className={styles.poster} loading={nearby ? 'eager' : 'lazy'} fetchPriority={inPlaybackRange ? 'high' : 'auto'} src={item.poster} alt=""/>
+        {item.clip && loadVideo &&
+          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={markReady}
             inPlaybackRange={inPlaybackRange} paused={paused}/>}
         {!item.clip && inPlaybackRange && !paused && <StudyFrame item={item}/>}
       </div>
@@ -47,9 +53,9 @@ function ComponentCard({item, matched, missing, matchedUseCase = "", nearby, inP
           {missing.length>0 && <div><strong>Unmatched</strong> {missing.join(', ')}</div>}
         </div>}
       </div>
-    </Link>
+    </CardLink>
     <div className={styles.credit}>{item.source
-      ? <>{item.edition==='Source-themed primitive' ? 'Visual reference' : 'From'} <Link href={item.edition && item.source.endSeconds==null && !item.source.reference ? item.source.page : sourceLink(item.source,item.fps)}>{item.source.title} <ArrowUpRight size={13}/></Link></>
+      ? <>{item.edition==='Source-themed primitive' ? 'Visual reference' : 'From'} <CardLink href={item.edition && item.source.endSeconds==null && !item.source.reference ? item.source.page : sourceLink(item.source,item.fps)}>{item.source.title} <ArrowUpRight size={13}/></CardLink></>
       : item.origin}</div>
   </li>;
 }
@@ -148,8 +154,9 @@ export default function ComponentSearch({ components, originals=false }: {compon
   const formats=sortedOptions(components.map(item=>item.format));
   const deck = useRef<HTMLUListElement | null>(null);
   const matches=useMemo(()=>rankComponents(components,filters),[components,filters]);
-  const {inPlaybackRange, nearby} = useCatalogPreviewRanges(deck, matches, limit, view);
   const [previewsPaused, setPreviewsPaused] = useState(false);
+  const clips = useMemo(() => new Set(components.filter(item => item.clip).map(item => item.id)), [components]);
+  const {inPlaybackRange, nearby, videos, markReady} = useCatalogPreviewRanges(deck, matches, limit, view, previewsPaused, clips);
   useEffect(() => {
     if (limit >= matches.length || !sentinel.current || !window.IntersectionObserver) return;
     const observer = new IntersectionObserver(([entry]) => {
@@ -288,7 +295,7 @@ export default function ComponentSearch({ components, originals=false }: {compon
         <button type="button" className="mk-link" onClick={()=>applySearch(readComponentSearch())}>Clear all</button>
       </div>}
       <ul ref={deck} className={styles.deck + ' ' + catalog.deck} data-view={view}>{matches.slice(0,limit).map(result =>
-        <ComponentCard key={result.item.id} {...result} nearby={nearby.includes(result.item.id)}
+        <ComponentCard key={result.item.id} {...result} nearby={nearby.includes(result.item.id)} loadVideo={videos.has(result.item.id)} markReady={markReady}
           inPlaybackRange={inPlaybackRange.includes(result.item.id)} paused={previewsPaused}/>)}</ul>
       {!!matches.length && <div ref={sentinel} className="e-sentinel"/>}
       {matches.length>limit && <div className="e-more"><button className="mk-link" onClick={()=>setLimit(n=>n+36)}>Show more components</button></div>}
