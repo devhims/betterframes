@@ -111,7 +111,7 @@ export function Install({ slug }) {
 
 export function Poster({ film, playing = false, eager = false, sizes = "(max-width: 760px) 100vw, (max-width: 1100px) 33vw, 25vw" }) {
   return <span className={'mk-poster' + (playing ? ' playing' : '')}>
-    <FilmPreviewMedia film={film} eager={eager} sizes={sizes}/>
+    <FilmPreviewMedia film={film} eager={eager} sizes={sizes} featured={playing}/>
     <span className="mk-duration">{film.duration}</span>
   </span>;
 }

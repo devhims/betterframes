@@ -12,7 +12,9 @@ export const metadata = {
 export default function Layout({children}: {children: React.ReactNode}) {
   return (
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{__html:initialThemeScript}}/></head>
+      <head><script dangerouslySetInnerHTML={{__html:initialThemeScript}}/>
+        {/* Preview clips and component posters come from the media host. Open the connection before the first card asks. */}
+        <link rel="preconnect" href="https://media.betterframes.dev"/></head>
       <body>
         <a href="#main" className="skip">Skip to content</a>
         <BetterFramesShell>{children}</BetterFramesShell>

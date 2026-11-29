@@ -69,7 +69,7 @@ function CanvasEditor({item, preset, onChange, scene}: PreviewProps & {scene:Mot
   const live = editing || !clip;
   const visible = useVisiblePreviews(stage);
   const frames = option?.frames ?? component.frames;
-  const playback = usePlayback(frames, component.fps, component.posterFrame, true, live && prepared && visible.length > 0);
+  const playback = usePlayback(frames, component.fps, component.posterFrame, true, live && prepared && visible);
   useEffect(() => {
     onChange({...defaults, ...option?.defaults});
   }, [defaults, option, onChange]);

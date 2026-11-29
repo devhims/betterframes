@@ -8,7 +8,7 @@ import detail from './detail.module.css';
 export default function RecordedPreview({name, src, poster, onInspect, tools}: {name: string; src: string; poster?: string; onInspect?: () => void; tools?:ReactNode}) {
   const video = useRef<HTMLVideoElement | null>(null);
   const visible = useVisiblePreviews(video);
-  const active = visible.length > 0;
+  const active = visible;
   const [blocked, setBlocked] = useState(false);
   const [unavailable, setUnavailable] = useState(false);
   useEffect(() => {

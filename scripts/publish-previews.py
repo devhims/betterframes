@@ -73,7 +73,7 @@ def main():
                 parser.error(f"Missing component preview: {name}")
             files.append(file)
     else:
-        files = sorted(file for folder in ("component-previews", "component-review/clips", "film-previews")
+        files = sorted(file for folder in ("component-previews", "component-review/clips", "film-previews", "film-card-previews")
             for file in (RENDERS / folder).glob("*") if file.is_file() and not file.is_symlink()
             and re.fullmatch(r"[a-zA-Z0-9_-]+\.(?:mp4|png|jpg)", file.name))
     if not files:

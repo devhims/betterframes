@@ -7,7 +7,7 @@ import { ArrowUpRight, ChevronDown, Grid2X2, Link2, List, Pause, Play, Search, S
 import { sourceLink } from '../../lib/source-link';
 import {rankComponents} from '../../lib/component-search.ts';
 import {componentSearchParams, componentSearchUrl, readComponentSearch} from '../../lib/component-search-url.ts';
-import {catalogBatchMargin, useCatalogPreviewRanges} from './preview-visibility';
+import {catalogBatchMargin, useCatalogPreviewRanges, usePreviewStatus} from './preview-visibility';
 import CatalogPreviewVideo from '../../components/catalog-preview-video';
 import ComponentTier from '../../components/component-tier';
 import styles from './base44/player.module.css';
@@ -35,13 +35,14 @@ function CardLink({href, children}: {href: string; children: React.ReactNode}) {
   return <Link href={href} prefetch={intent ? null : false} onMouseEnter={() => setIntent(true)}
     onFocus={() => setIntent(true)}>{children}</Link>;
 }
-function ComponentCard({item, matched, missing, matchedUseCase = "", nearby, loadVideo, inPlaybackRange, paused, markReady}) {
+function ComponentCard({item, matched, missing, matchedUseCase = "", previews, paused}) {
+  const {nearby, inPlaybackRange, loadVideo} = usePreviewStatus(previews, item.id);
   return <li data-glass="" data-glass-card="" className={styles.card}>
     <CardLink href={item.preview}>
       <div className={catalog.cardPreview} data-preview-id={item.id}>
         <img className={styles.poster} loading={nearby ? 'eager' : 'lazy'} fetchPriority={inPlaybackRange ? 'high' : 'auto'} src={item.poster} alt=""/>
         {item.clip && loadVideo &&
-          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={markReady}
+          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={previews.markReady} markBuffered={previews.markBuffered}
             inPlaybackRange={inPlaybackRange} paused={paused}/>}
         {!item.clip && inPlaybackRange && !paused && <StudyFrame item={item}/>}
       </div>
@@ -156,7 +157,7 @@ export default function ComponentSearch({ components, originals=false }: {compon
   const matches=useMemo(()=>rankComponents(components,filters),[components,filters]);
   const [previewsPaused, setPreviewsPaused] = useState(false);
   const clips = useMemo(() => new Set(components.filter(item => item.clip).map(item => item.id)), [components]);
-  const {inPlaybackRange, nearby, videos, markReady} = useCatalogPreviewRanges(deck, matches, limit, view, previewsPaused, clips);
+  const previews = useCatalogPreviewRanges(deck, matches, limit, view, previewsPaused, clips);
   useEffect(() => {
     if (limit >= matches.length || !sentinel.current || !window.IntersectionObserver) return;
     const observer = new IntersectionObserver(([entry]) => {
@@ -295,8 +296,7 @@ export default function ComponentSearch({ components, originals=false }: {compon
         <button type="button" className="mk-link" onClick={()=>applySearch(readComponentSearch())}>Clear all</button>
       </div>}
       <ul ref={deck} className={styles.deck + ' ' + catalog.deck} data-view={view}>{matches.slice(0,limit).map(result =>
-        <ComponentCard key={result.item.id} {...result} nearby={nearby.includes(result.item.id)} loadVideo={videos.has(result.item.id)} markReady={markReady}
-          inPlaybackRange={inPlaybackRange.includes(result.item.id)} paused={previewsPaused}/>)}</ul>
+        <ComponentCard key={result.item.id} {...result} previews={previews} paused={previewsPaused}/>)}</ul>
       {!!matches.length && <div ref={sentinel} className="e-sentinel"/>}
       {matches.length>limit && <div className="e-more"><button className="mk-link" onClick={()=>setLimit(n=>n+36)}>Show more components</button></div>}
       {!matches.length && <div className="e-empty"><h3>No matching components</h3>

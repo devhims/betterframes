@@ -11,6 +11,11 @@ from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / ".private/preview-renders/film-previews"
+# Catalog cards show clips at roughly 300-400 CSS pixels. A 480p cut keeps them sharp on
+# high-density screens at about a quarter of the 720p bytes, so previews start sooner.
+CARDS = ROOT / ".private/preview-renders/film-card-previews"
+CARD_ARGS = ["-vf", "scale=-2:480,fps=24", "-c:v", "libx264", "-preset", "slow", "-crf", "27",
+    "-maxrate", "650k", "-bufsize", "1300k", "-g", "48", "-pix_fmt", "yuv420p", "-an", "-movflags", "+faststart"]
 SECONDS = 8
 WATCH_PAGE_ONLY = set(json.loads((ROOT / "data/film-playback.json").read_text())["watchPageOnly"])
 
@@ -48,15 +53,34 @@ def render(job):
             "-c:v", "libx264", "-threads", "2", "-crf", "21", "-preset", "veryfast",
             "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(result)], check=True, timeout=120)
         result.replace(target)
+    render_card(target)
     print(film_id, flush=True)
+
+
+def render_card(clip):
+    """Derive the card-sized cut from the 720p opening clip."""
+    with tempfile.TemporaryDirectory(dir=CARDS) as tmp:
+        result = Path(tmp) / "card.mp4"
+        subprocess.run(["ffmpeg", "-v", "error", "-nostdin", "-i", str(clip), *CARD_ARGS, str(result)],
+            check=True, timeout=120)
+        result.replace(CARDS / clip.name)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*", help="Re-render specific films. By default, render missing clips.")
     parser.add_argument("--source-dir", type=Path, help="Directory of original films named <catalog-id>.mp4")
+    parser.add_argument("--cards-only", action="store_true", help="Only derive missing card cuts from rendered clips")
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
+    CARDS.mkdir(parents=True, exist_ok=True)
+    if args.cards_only:
+        clips = [clip for clip in sorted(OUT.glob("*.mp4"))
+            if (not args.ids or clip.stem in args.ids) and (args.ids or not (CARDS / clip.name).exists())]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            for clip, _ in zip(clips, pool.map(render_card, clips)):
+                print(clip.stem, flush=True)
+        return
     catalog = dict(sources())
     unknown = set(args.ids) - catalog.keys()
     if unknown:
