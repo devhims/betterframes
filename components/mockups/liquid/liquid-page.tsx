@@ -2,7 +2,7 @@ import {publishedPreview} from '../../../lib/preview-media.ts';
 import LiquidPageClient from './liquid-page-client';
 
 // Resolve media URLs on the server, so the browser bundle doesn't include the whole media manifest.
-const backdrop = publishedPreview('/component-previews/bg-studio.png');
+const backdrop = publishedPreview('/component-posters/bg-studio-backdrop.webp');
 const backdropClip = publishedPreview('/component-previews/bg-studio.mp4');
 
 export default function LiquidPage(props: {children: React.ReactNode; homepage?: boolean; staticGlass?: boolean}) {

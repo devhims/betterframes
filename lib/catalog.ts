@@ -11,7 +11,7 @@ import filmPlayback from '../data/film-playback.json';
 import previewMedia from '../data/preview-media.json';
 import channels from './channels.json';
 import {featuredFilmId} from './featured-film.ts';
-import {filmPoster} from './preview-media.ts';
+import {cardPoster, filmPoster} from './preview-media.ts';
 
 // YouTube reports that this publisher permits playback only on its watch page.
 const externalPlaybackOnly = new Set(filmPlayback.watchPageOnly);
@@ -68,6 +68,8 @@ export function getAlternateCuts(id) {
 // Prefer the timestamp from the cut being watched. On a canonical film page,
 // also include components credited exclusively to an alternate cut.
 export type FilmComponentCard = Pick<ComponentEntry,'id' | 'name' | 'preview' | 'poster' | 'clip' | 'tier'> & {
+  posterWidth?: number;
+  posterSmall?: string;
   sourcePage?: string;
   at: number | null;
   alternate: boolean;
@@ -79,7 +81,7 @@ export function getFilmComponents(id: string) {
     const source = sources.find(s => s.id === id) ?? sources.find(s => canonicalFilmId(s.id) === id);
     if (!source) continue;
     const {name, preview, poster, clip, tier} = item;
-    cards.push({id:item.id, name, preview, poster, clip, tier, sourcePage:source.page,
+    cards.push({id:item.id, name, preview, ...cardPoster(poster), clip, tier, sourcePage:source.page,
       at:source.reference ? null : sourceTime(source, item.fps), alternate:source.id !== id});
   }
   return cards.sort((a,b) => Number(a.alternate) - Number(b.alternate) ||
