@@ -9,6 +9,7 @@ import CatalogSearchTool from '../catalog-search-tool';
 import {FilmPreviewGroup, FilmPreviewToggle} from '../film-preview';
 import {catalogBatchMargin} from '../../app/components/preview-visibility';
 import { Poster } from './kit';
+import {featuredFilmId} from '../../lib/featured-film';
 
 const lengths = {
   short: { label: 'Under 45s', test: s => s < 45 },
@@ -137,7 +138,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
   const g = glass ? { 'data-glass': '' } : {};
   const byslug = useMemo(() => Object.fromEntries(components.map(c => [c.slug, c])), [components]);
   const companies = useMemo(() => [...new Set<string>(films.map(f => f.company).filter(Boolean))].sort(), [films]);
-  const featured = films.find(f => f.id === 'FcSzZsEXDFk') || films[0];
+  const featured = films.find(f => f.id === featuredFilmId) || films[0];
   const [saved, toggle] = useSaved();
 
   const [query, setQuery] = useState('');

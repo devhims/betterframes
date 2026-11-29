@@ -1,103 +1,232 @@
 // Observe the preview surface itself so tall cards can play on small screens.
-import {useCallback, useEffect, useState} from 'react';
+import {useEffect, useState, useSyncExternalStore} from 'react';
 
 // Give poster images a head start while a fling passes over video previews.
 const lookAhead = 1600;
 export const catalogBatchMargin = `0px 0px ${lookAhead + 400}px`;
 
-export function useCatalogPreviewRanges(container: React.RefObject<HTMLElement | null>, items: unknown,
-  limit: number | null, view: string, paused: boolean, clips?: ReadonlySet<string>) {
-  const [direction, setDirection] = useState(1);
-  const [fast, setFast] = useState(false);
-  const [saveData, setSaveData] = useState(true);
-  useEffect(() => {
-    setSaveData(Boolean(navigator.connection?.saveData));
-    let lastY = window.scrollY;
-    let lastTime = performance.now();
-    let timer: ReturnType<typeof setTimeout>;
-    function followScroll() {
-      const y = window.scrollY;
-      const distance = y - lastY;
+// Each card reads one small number, so a scroll only re-renders the cards whose state changed.
+export const Nearby = 1, InPlaybackRange = 2, LoadVideo = 4;
+// A fling crosses a card in a fraction of this. Clips seen this long are worth starting mid-scroll.
+const flingDwell = 250;
+
+/*
+ * Schedules catalog previews outside React. Scroll speed, direction and visibility change many
+ * times a second during a fling; keeping them here means the grid itself never re-renders for them.
+ */
+export class PreviewScheduler {
+  private listeners = new Set<() => void>();
+  private status = new Map<string, number>();
+  private surfaces: HTMLElement[] = [];
+  private visible = new Set<HTMLElement>();
+  private near = new Set<HTMLElement>();
+  private ready = new Set<string>();
+  // Played clips stay mounted while off screen so a return scroll resumes without reloading.
+  private lastSeen = new Map<string, number>();
+  private visibleSince = new Map<HTMLElement, number>();
+  private dwellTimer: ReturnType<typeof setTimeout> | undefined;
+  private playback: IntersectionObserver | null = null;
+  private nearbyObserver: IntersectionObserver | null = null;
+  private direction = 1;
+  private fast = false;
+  private paused = false;
+  private reduced = false;
+  private saveData = false;
+  private retain = 4;
+  clips?: ReadonlySet<string>;
+
+  subscribe = (listener: () => void) => {
+    this.listeners.add(listener);
+    return () => { this.listeners.delete(listener); };
+  };
+  get = (id: string) => this.status.get(id) ?? 0;
+
+  markReady = (id: string, value: boolean) => {
+    if (this.ready.has(id) === value) return;
+    if (value) this.ready.add(id);
+    else { this.ready.delete(id); this.lastSeen.delete(id); }
+    this.update();
+  };
+
+  setPaused(paused: boolean) {
+    if (this.paused === paused) return;
+    this.paused = paused;
+    this.update();
+  }
+
+  start(root: HTMLElement) {
+    this.saveData = Boolean(navigator.connection?.saveData);
+    // Phones get fewer decoders. iOS in particular limits how many videos can stay ready at once.
+    this.retain = this.saveData ? 0 : matchMedia('(pointer: coarse)').matches ? 2 : 4;
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    this.reduced = motion.matches;
+    const onMotion = () => { this.reduced = motion.matches; this.update(); };
+    const onVisibility = () => this.update();
+    let lastY = window.scrollY, lastTime = performance.now();
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const onScroll = () => {
+      const y = window.scrollY, distance = y - lastY;
       if (Math.abs(distance) < 16) return;
       const now = performance.now();
-      setDirection(Math.sign(distance));
-      setFast(Math.abs(distance) / Math.max(1, now - lastTime) > 1.2);
+      const direction = Math.sign(distance);
+      const fast = Math.abs(distance) / Math.max(1, now - lastTime) > 1.2;
+      lastY = y; lastTime = now;
       clearTimeout(timer);
-      timer = setTimeout(() => setFast(false), 100);
-      lastY = y;
-      lastTime = now;
-    }
-    window.addEventListener('scroll', followScroll, {passive:true});
+      timer = setTimeout(() => { if (this.fast) { this.fast = false; this.update(); } }, 100);
+      if (direction !== this.direction) {
+        this.direction = direction;
+        this.observeNearby();
+      }
+      if (fast !== this.fast) { this.fast = fast; this.update(); }
+    };
+    this.playback = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const el = entry.target as HTMLElement;
+        if (entry.isIntersecting) {
+          this.visible.add(el);
+          this.visibleSince.set(el, performance.now());
+        } else {
+          this.visible.delete(el);
+          this.visibleSince.delete(el);
+          this.lastSeen.set(el.dataset.previewId!, performance.now());
+        }
+      }
+      this.update();
+    }, {threshold: 0});
+    this.scan(root);
+    window.addEventListener('scroll', onScroll, {passive: true});
+    motion.addEventListener('change', onMotion);
+    document.addEventListener('visibilitychange', onVisibility);
     return () => {
       clearTimeout(timer);
-      window.removeEventListener('scroll', followScroll);
+      clearTimeout(this.dwellTimer);
+      this.playback?.disconnect();
+      this.nearbyObserver?.disconnect();
+      window.removeEventListener('scroll', onScroll);
+      motion.removeEventListener('change', onMotion);
+      document.removeEventListener('visibilitychange', onVisibility);
     };
-  }, []);
-  const margin = direction > 0 ? `320px 0px ${lookAhead}px` : `${lookAhead}px 0px 320px`;
-  const inPlaybackRange = useVisiblePreviews(container, items, limit, view, 0, '0px', true);
-  const nearby = useVisiblePreviews(container, items, limit, view, 0, margin);
-  const [ready, setReady] = useState(() => new Set<string>());
-  // A slot is released when playback begins or fails. Forget it when the element is detached.
-  const markReady = useCallback((id: string, value: boolean) => {
-    setReady(previous => {
-      if (previous.has(id) === value) return previous;
-      const next = new Set(previous);
-      if (value) next.add(id);
-      else next.delete(id);
-      return next;
-    });
-  }, []);
-
-  const visibleClips = inPlaybackRange.filter(id => !clips || clips.has(id));
-  const videos = new Set(visibleClips.filter(id => ready.has(id)));
-  if (!paused) {
-    const waiting = visibleClips.filter(id => !ready.has(id));
-    // During a fling, only spend a startup slot on the most prominent visible clip.
-    const starts = fast ? visibleClips.slice(0, 1) : waiting.slice(0, 2);
-    for (const id of starts) videos.add(id);
-    if (!fast && !saveData && !waiting.length && inPlaybackRange.length) {
-      const ordered = direction > 0 ? nearby : nearby.slice().reverse();
-      const lastVisible = ordered.reduce((last, id, index) => inPlaybackRange.includes(id) ? index : last, -1);
-      if (lastVisible >= 0) {
-        const ahead = ordered.slice(lastVisible + 1);
-        const next = ahead.find(id => !clips || clips.has(id));
-        if (next) videos.add(next);
-      }
-    }
   }
-  return {inPlaybackRange, nearby, videos, markReady};
+
+  // Called when the rendered cards change. Observers keep their state for cards that remain.
+  scan(root: HTMLElement) {
+    const next = [...root.querySelectorAll<HTMLElement>('[data-preview-id]')];
+    const kept = new Set(next);
+    for (const el of this.surfaces) if (!kept.has(el)) {
+      this.playback?.unobserve(el);
+      this.visible.delete(el);
+      this.visibleSince.delete(el);
+      this.near.delete(el);
+    }
+    const known = new Set(this.surfaces);
+    this.surfaces = next;
+    for (const el of next) if (!known.has(el)) this.playback?.observe(el);
+    this.observeNearby();
+  }
+
+  private observeNearby() {
+    this.nearbyObserver?.disconnect();
+    this.near.clear();
+    const rootMargin = this.direction > 0 ? `320px 0px ${lookAhead}px` : `${lookAhead}px 0px 320px`;
+    this.nearbyObserver = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        const el = entry.target as HTMLElement;
+        if (entry.isIntersecting) this.near.add(el);
+        else this.near.delete(el);
+      }
+      this.update();
+    }, {rootMargin});
+    for (const el of this.surfaces) this.nearbyObserver.observe(el);
+  }
+
+  private update() {
+    const next = new Map<string, number>();
+    const hasClip = (id: string) => !this.clips || this.clips.has(id);
+    const off = document.hidden || this.reduced;
+    const nearby = off ? [] : this.surfaces.filter(el => this.near.has(el)).map(el => el.dataset.previewId!);
+    const visibleEls = off ? [] : this.surfaces.filter(el => this.visible.has(el));
+    // Give the clip nearest the middle of the screen the first startup slot.
+    const middle = window.innerHeight / 2;
+    const now = performance.now();
+    const ranked = visibleEls.map(el => {
+      const {top, bottom} = el.getBoundingClientRect();
+      return {id: el.dataset.previewId!, distance: Math.abs((top + bottom) / 2 - middle), since: this.visibleSince.get(el) ?? now};
+    }).sort((a, b) => a.distance - b.distance);
+    const inRange = ranked.map(({id}) => id);
+    for (const id of nearby) next.set(id, Nearby);
+    for (const id of inRange) next.set(id, (next.get(id) ?? 0) | InPlaybackRange);
+    const videos = new Set<string>();
+    if (!this.reduced) {
+      const clips = inRange.filter(hasClip);
+      for (const id of clips) if (this.ready.has(id)) videos.add(id);
+      if (!this.paused && !document.hidden) {
+        const waiting = clips.filter(id => !this.ready.has(id));
+        // During a fling, only start the most central clip, and only once it has stayed in view.
+        // Starting every card the fling passes would abort a request per card and delay the one it lands on.
+        clearTimeout(this.dwellTimer);
+        if (this.fast) {
+          const central = ranked.find(({id}) => hasClip(id));
+          if (central && !this.ready.has(central.id)) {
+            const wait = central.since + flingDwell - now;
+            if (wait <= 0) videos.add(central.id);
+            else this.dwellTimer = setTimeout(() => this.update(), wait);
+          }
+        } else for (const id of waiting.slice(0, 2)) videos.add(id);
+        if (!this.fast && !this.saveData && !waiting.length && inRange.length) {
+          const ordered = this.direction > 0 ? nearby : nearby.slice().reverse();
+          const visible = new Set(inRange);
+          const lastVisible = ordered.findLastIndex(id => visible.has(id));
+          const ahead = lastVisible >= 0 && ordered.slice(lastVisible + 1).find(hasClip);
+          if (ahead) videos.add(ahead);
+        }
+      }
+      const retained = [...this.ready].filter(id => !videos.has(id) && this.lastSeen.has(id))
+        .sort((a, b) => this.lastSeen.get(b)! - this.lastSeen.get(a)!).slice(0, this.retain);
+      for (const id of retained) videos.add(id);
+    }
+    for (const id of videos) next.set(id, (next.get(id) ?? 0) | LoadVideo);
+    let changed = next.size !== this.status.size;
+    if (!changed) for (const [id, value] of next) if (this.status.get(id) !== value) { changed = true; break; }
+    this.status = next;
+    if (changed) for (const listener of this.listeners) listener();
+  }
 }
 
-export function useVisiblePreviews(container: React.RefObject<HTMLElement | null>, items?: unknown, limit?: number | null, view?: string, threshold = 0.5, rootMargin = '0px', prioritizeCenter = false) {
-  const [visible, setVisible] = useState<string[]>([]);
+export function useCatalogPreviewRanges(container: React.RefObject<HTMLElement | null>, items: unknown,
+  limit: number | null, view: string, paused: boolean, clips?: ReadonlySet<string>) {
+  const [scheduler] = useState(() => new PreviewScheduler());
+  scheduler.clips = clips;
+  useEffect(() => {
+    const root = container.current;
+    return root ? scheduler.start(root) : undefined;
+  }, [container, scheduler]);
+  useEffect(() => {
+    if (container.current) scheduler.scan(container.current);
+  }, [container, scheduler, items, limit, view, clips]);
+  useEffect(() => scheduler.setPaused(paused), [scheduler, paused]);
+  return scheduler;
+}
+
+export function usePreviewStatus(scheduler: PreviewScheduler | null | undefined, id: string) {
+  const status = useSyncExternalStore(scheduler?.subscribe ?? noSubscribe,
+    () => scheduler?.get(id) ?? 0, () => 0);
+  return {nearby: Boolean(status & Nearby), inPlaybackRange: Boolean(status & InPlaybackRange), loadVideo: Boolean(status & LoadVideo)};
+}
+const noSubscribe = () => () => {};
+
+export function useVisiblePreviews(container: React.RefObject<HTMLElement | null>, threshold = 0.5) {
+  const [visible, setVisible] = useState(false);
   useEffect(() => {
     const root = container.current;
     if (!root) return;
-    const surfaces = items ? [...root.querySelectorAll<HTMLElement>('[data-preview-id]')] : [root];
-    const inView = new Set<Element>();
+    let inView = false;
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    function update() {
-      if (document.hidden || motion.matches) { setVisible([]); return; }
-      const intersecting = surfaces.filter(el => inView.has(el));
-      if (prioritizeCenter) {
-        const ranked = intersecting.map(el => {
-          const {top, bottom} = el.getBoundingClientRect();
-          return {el, distance: Math.abs((top + bottom - window.innerHeight) / 2)};
-        });
-        ranked.sort((a, b) => a.distance - b.distance);
-        setVisible(ranked.map(({el}) => el.dataset.previewId!));
-      } else {
-        setVisible(intersecting.map(el => el.dataset.previewId || 'detail'));
-      }
-    }
-    const observer = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (entry.isIntersecting && entry.intersectionRatio >= threshold) inView.add(entry.target);
-        else inView.delete(entry.target);
-      }
+    const update = () => setVisible(inView && !document.hidden && !motion.matches);
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting && entry.intersectionRatio >= threshold;
       update();
-    }, {threshold: prioritizeCenter ? [0, 0.5, 1] : threshold, rootMargin});
-    surfaces.forEach(el => observer.observe(el));
+    }, {threshold});
+    observer.observe(root);
     motion.addEventListener('change', update);
     document.addEventListener('visibilitychange', update);
     return () => {
@@ -105,6 +234,6 @@ export function useVisiblePreviews(container: React.RefObject<HTMLElement | null
       motion.removeEventListener('change', update);
       document.removeEventListener('visibilitychange', update);
     };
-  }, [container, items, limit, view, threshold, rootMargin, prioritizeCenter]);
+  }, [container, threshold]);
   return visible;
 }

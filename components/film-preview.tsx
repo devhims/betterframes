@@ -1,16 +1,18 @@
 'use client';
-import {createContext, useContext, useRef, useState} from 'react';
+import {createContext, useContext, useMemo, useRef, useState} from 'react';
 import {Pause, Play} from 'lucide-react';
-import {useCatalogPreviewRanges} from '../app/components/preview-visibility';
+import {type PreviewScheduler, useCatalogPreviewRanges, usePreviewStatus} from '../app/components/preview-visibility';
 import CatalogPreviewVideo from './catalog-preview-video';
 
-const Playback = createContext<(ReturnType<typeof useCatalogPreviewRanges> & {paused:boolean; setPaused:React.Dispatch<React.SetStateAction<boolean>>}) | null>(null);
+const Playback = createContext<{scheduler:PreviewScheduler; paused:boolean; setPaused:React.Dispatch<React.SetStateAction<boolean>>} | null>(null);
 
 export function FilmPreviewGroup({children, revision, view, className}) {
   const root = useRef<HTMLDivElement | null>(null);
   const [paused, setPaused] = useState(false);
-  const ranges = useCatalogPreviewRanges(root, revision || 'empty', null, view, paused);
-  return <Playback.Provider value={{...ranges, paused, setPaused}}>
+  const scheduler = useCatalogPreviewRanges(root, revision || 'empty', null, view, paused);
+  // A stable value keeps cards from re-rendering until their own preview state changes.
+  const value = useMemo(() => ({scheduler, paused, setPaused}), [scheduler, paused]);
+  return <Playback.Provider value={value}>
     <div ref={root} className={className}>{children}</div>
   </Playback.Provider>;
 }
@@ -31,21 +33,22 @@ type FilmMedia = {
   poster?: string;
   cardPoster?: {base:string; widths:number[]} | null;
   previewClip?: string | null;
+  featureClip?: string | null;
   storyboard?: string;
 };
 
-export function FilmPreviewMedia({film, eager = false, sizes}: {film: FilmMedia; eager?: boolean; sizes?: string}) {
+export function FilmPreviewMedia({film, eager = false, sizes, featured = false}: {film: FilmMedia; eager?: boolean; sizes?: string; featured?: boolean}) {
   const playback = useContext(Playback);
+  const {nearby, inPlaybackRange, loadVideo} = usePreviewStatus(playback?.scheduler, film.id);
+  const clip = (featured && film.featureClip) || film.previewClip;
   const card = film.cardPoster;
   const source = card ? card.base + '.' + card.widths.at(-1) + '.webp' : film.poster;
   const srcSet = card?.widths.map(width => card.base + '.' + width + '.webp ' + width + 'w').join(', ');
-  const nearby = playback?.nearby.includes(film.id);
   const poster = <img alt="" loading={eager || nearby ? 'eager' : 'lazy'} src={source} srcSet={srcSet} sizes={srcSet ? sizes : undefined}/>;
   if (!playback) return <>{poster}{film.storyboard && <span className="board" style={{'--board':'url("'+film.storyboard+'")'}}/>}</>;
-  const inPlaybackRange = playback.inPlaybackRange.includes(film.id);
-  return <span className="film-preview-media" data-preview-id={film.previewClip ? film.id : undefined}>
+  return <span className="film-preview-media" data-preview-id={clip ? film.id : undefined}>
     {poster}
-    {film.previewClip && playback.videos.has(film.id) &&
-      <CatalogPreviewVideo key={film.previewClip} src={film.previewClip} id={film.id} markReady={playback.markReady} inPlaybackRange={inPlaybackRange} paused={playback.paused}/>}
+    {clip && loadVideo &&
+      <CatalogPreviewVideo key={clip} src={clip} id={film.id} markReady={playback.scheduler.markReady} inPlaybackRange={inPlaybackRange} paused={playback.paused}/>}
   </span>;
 }

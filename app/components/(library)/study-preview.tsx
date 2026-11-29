@@ -27,7 +27,7 @@ export default function StudyPreview({item, preset, onChange}: {
   const clip = selected?.clip ?? item.clip;
   const live = editing || !clip;
   const visible = useVisiblePreviews(stage);
-  const playback = usePlayback(selected?.frames ?? item.frames, item.fps, item.posterFrame, true, live && ready && visible.length > 0);
+  const playback = usePlayback(selected?.frames ?? item.frames, item.fps, item.posterFrame, true, live && ready && visible);
   useEffect(() => {
     if (!live) return;
     function receive(event:MessageEvent) {

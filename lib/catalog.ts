@@ -10,10 +10,13 @@ import registry from '../public/registry/index.json';
 import filmPlayback from '../data/film-playback.json';
 import previewMedia from '../data/preview-media.json';
 import channels from './channels.json';
+import {featuredFilmId} from './featured-film.ts';
 
 // YouTube reports that this publisher permits playback only on its watch page.
 const externalPlaybackOnly = new Set(filmPlayback.watchPageOnly);
 export const filmClip = id => externalPlaybackOnly.has(id) ? null : previewMedia['/film-previews/'+id+'.mp4']?.url ?? null;
+// Cards use the lighter 480p cut once it is published. The featured card keeps the 720p clip.
+export const filmCardClip = id => externalPlaybackOnly.has(id) ? null : previewMedia['/film-card-previews/'+id+'.mp4']?.url ?? filmClip(id);
 
 function localImage(url) {
   const file = fs.statSync(path.join(process.cwd(), 'public', url), {throwIfNoEntry: false});
@@ -45,10 +48,11 @@ export function getFilmSummaries() {
   const published = getFilms().map(film => ({
     id: film.id, product: film.product, title: film.title, company: film.company,
     channel: film.channel, category: film.category, style: film.style, note: film.note, date: film.date,
-    duration: film.duration, seconds: film.seconds, views: film.views, poster: film.poster, previewClip: film.previewClip,
+    duration: film.duration, seconds: film.seconds, views: film.views, poster: film.poster, previewClip: filmCardClip(film.id),
+    ...(film.id === featuredFilmId && {featureClip: film.previewClip}),
   }));
   const studies = studyFilmSummaries(reviewedFilms, registry.components).map(film => ({
-    ...film, previewClip: filmClip(film.id),
+    ...film, previewClip: filmCardClip(film.id),
   }));
   const posters = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'public/catalog-posters/index.json'), 'utf8'));
   return mergeFilmEditions([...published, ...studies]).map(film => ({
