@@ -3,28 +3,9 @@ import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import digests from '../data/free-module-digests.json' with {type:'json'};
-import renamed from '../data/free-module-renames.json' with {type:'json'};
-import rules from '../data/leftover-rules.json' with {type:'json'};
 
 const publicRoot = fileURLToPath(new URL('../public/', import.meta.url));
 const digest = (bytes: Uint8Array) => createHash('sha256').update(bytes).digest('hex');
-
-// One-time bridge for the module folder rename (/registry/studies/ to /registry/modules/). Until a
-// deploy serves the modules at their new paths, a missing module is read at its old path, checked
-// against its old checksum, and rewritten with data/leftover-rules.json, the same ordered rules the
-// rename tool used, so it matches the new checksum byte for byte. Remove this,
-// data/free-module-renames.json and data/leftover-rules.json once that deploy is live.
-const compiled = (rules as [string, string][]).map(([pattern, replacement]) => [new RegExp(pattern, 'g'), replacement] as const);
-const mediaUrl = /https:\/\/media\.betterframes\.dev\/[^\s"'`)<>]*/g;
-const applyRules = (text: string) => compiled.reduce((out, [pattern, replacement]) => out.replace(pattern, replacement), text);
-export function renameLeftovers(text: string) {
-  let out = '', last = 0;
-  for (const url of text.matchAll(mediaUrl)) {
-    out += applyRules(text.slice(last, url.index)) + url[0];
-    last = url.index + url[0].length;
-  }
-  return out + applyRules(text.slice(last));
-}
 
 export async function prepareFreeModules(free: {module?:string}[]) {
   const allowed = new Set(free.map(item => item.module));
@@ -56,14 +37,7 @@ export async function prepareFreeModules(free: {module?:string}[]) {
       if (!response.ok) throw Error('Free release unavailable: ' + source + ' (HTTP ' + response.status + ')');
       return Buffer.from(await response.arrayBuffer());
     }
-    let bytes = await download(path);
-    const previous = (renamed as Record<string, {from:string; checksum:string}>)[path];
-    if ((!bytes || digest(bytes) !== checksum) && previous) {
-      const old = await download(previous.from);
-      if (!old) throw Error('Free release unavailable: ' + path + ' (also missing as ' + previous.from + ')');
-      if (digest(old) !== previous.checksum) throw Error('Free release checksum mismatch: ' + previous.from);
-      bytes = Buffer.from(renameLeftovers(old.toString('utf8')), 'utf8');
-    }
+    const bytes = await download(path);
     if (!bytes) throw Error('Free release unavailable: ' + path + ' (HTTP 404)');
     if (digest(bytes) !== checksum) throw Error('Free release checksum mismatch: ' + path);
     await mkdir(dirname(target), {recursive:true});
