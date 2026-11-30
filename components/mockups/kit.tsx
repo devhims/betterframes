@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import { ArrowRight, Bookmark, Menu, Search, X } from 'lucide-react';
 import { useSaved } from '../review-state';
 import InstallCommand from '../install-command';
@@ -47,13 +47,14 @@ function AccountAction() {
       document.removeEventListener('visibilitychange', refresh);
     };
   }, []);
-  return <a className="mk-btn sm primary" href={signedIn ? accountURL : '/components/?tier=pro'}>
+  return <Link className="mk-btn sm primary" href={signedIn ? accountURL : '/components/?tier=pro'}>
     {signedIn ? 'My Account' : 'Get Pro'}
-  </a>;
+  </Link>;
 }
 
 export function Shell({ children, homepage = false }: {children: React.ReactNode, homepage?: boolean}) {
   const path = usePathname();
+  const router = useRouter();
   const componentCatalog = path?.startsWith('/components');
   const catalogPage = path === '/' || /^\/components\/?$/.test(path ?? "");
   const searchHref = componentCatalog ? '/components/#hero-catalog-search' : '/#hero-catalog-search';
@@ -63,12 +64,12 @@ export function Shell({ children, homepage = false }: {children: React.ReactNode
     function search(event) {
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
         event.preventDefault();
-        window.location.assign(searchHref);
+        router.push(searchHref);
       }
     }
     window.addEventListener('keydown', search);
     return () => window.removeEventListener('keydown', search);
-  }, [homepage, catalogPage, searchHref]);
+  }, [homepage, catalogPage, searchHref, router]);
   // Inside the compare page's frames, hide the switcher and footer.
   const [embedded, setEmbedded] = useState(false);
   useEffect(() => { setEmbedded(window.self !== window.top); }, []);
