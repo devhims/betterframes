@@ -13,6 +13,14 @@ import { clamp, createDynamics, MAX_PRIMS } from './liquid-dynamics';
 import { createPipeline, DEFAULT_LOOK } from './liquid-pipeline';
 
 const LIGHT_HEIGHT = 420;
+// Hover tiles over the element marked data-glass-tiles (the homepage hero): square size
+// in CSS px, and the easing per 60 fps frame, after the hero canvas on aceternity.com.
+const TILE_BOX = 64;
+const TILE_FOLLOW = 0.12;
+const TILE_RISE = 0.07;
+const TILE_FALL = 0.03;
+// Share of the way per 60 fps frame, scaled to this frame's length.
+const perFrame = (rate: number, dt: number) => 1 - Math.pow(1 - rate, dt * 60);
 // Canvas height in windows, capped in CSS px to bound GPU cost.
 const SPAN = 2;
 const MAX_SPAN_PX = 2200;
@@ -67,14 +75,16 @@ export function createPageRenderer({ canvas, host, variant = 0, gentleMotion = f
   let disposed = false, ticking = false;
   let gpu, output, pipeline, dynamics;
   let time = 0;
-  let pointer: {x:number; y:number; idle:number} | null = null;
+  let pointer: {x:number; y:number; idle:number; hover:boolean} | null = null;
+  // The tiles' cursor in grid px eases after the pointer; its reach grows with speed.
+  const tileCursor = { x: 0, y: 0, reach: 0.6, placed: false };
   let anchor = -1;
   let background = variant;
   const entered = new Set<string>();
   const light = { x: 0, y: 0, placed: false };
   const hoverDevice = matchMedia('(any-hover: hover)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const onMove = (e) => { pointer = { x: e.clientX, y: e.clientY, idle: 0 }; };
+  const onMove = (e) => { pointer = { x: e.clientX, y: e.clientY, idle: 0, hover: e.pointerType !== 'touch' }; };
   const onLeave = () => { pointer = null; };
 
   // Keeps the window inside the canvas. Returns true when the canvas moved.
@@ -91,6 +101,39 @@ export function createPageRenderer({ canvas, host, variant = 0, gentleMotion = f
     anchor = Math.round(clamp(view - (height - innerHeight) / 2, 0, limit));
     canvas.style.transform = `translateY(${anchor}px)`;
     return true;
+  };
+
+  // Measures the tile grid over the hero and moves its cursor. Coordinates are page px,
+  // measured from the top of the host, which is where the canvas offset counts from.
+  const measureTiles = (origin: {left:number; top:number; width:number; height:number}, dt: number) => {
+    const hero = host.querySelector('[data-glass-tiles]');
+    if (!hero || !hoverDevice.matches || reduced) return null;
+    const rect = hero.getBoundingClientRect();
+    if (rect.width < TILE_BOX || rect.bottom < origin.top || rect.top > origin.top + origin.height) { tileCursor.placed = false; return null; }
+    const hostTop = origin.top - anchor;
+    const cols = Math.ceil(rect.width / TILE_BOX), rows = Math.ceil(rect.height / TILE_BOX);
+    const x = rect.left - origin.left - (cols * TILE_BOX - rect.width) / 2;
+    const y = rect.top - hostTop;
+    const width = cols * TILE_BOX, height = rows * TILE_BOX;
+    // Off the hero, the cursor rests far above it, so the squares settle back down.
+    const at = pointer?.hover && pointer.x >= rect.left && pointer.x <= rect.right && pointer.y >= rect.top && pointer.y <= rect.bottom ? pointer : null;
+    const goalX = at ? at.x - origin.left - x : width / 2;
+    const goalY = at ? at.y - hostTop - y : -height;
+    if (!tileCursor.placed) Object.assign(tileCursor, { x: width / 2, y: -height, reach: 0.6, placed: true });
+    const follow = perFrame(TILE_FOLLOW, dt);
+    tileCursor.x += (goalX - tileCursor.x) * follow;
+    tileCursor.y += (goalY - tileCursor.y) * follow;
+    const diagonal = Math.hypot(width, height);
+    const lag = Math.hypot(goalX - tileCursor.x, goalY - tileCursor.y);
+    tileCursor.reach += (0.4 + clamp(lag / diagonal * 6, 0, 1.4) - tileCursor.reach) * perFrame(0.06, dt);
+    return {
+      x, y, box: TILE_BOX, cols, rows,
+      fadeFrom: height * 0.35, fadeTo: height * 0.95,
+      pointer: [tileCursor.x, tileCursor.y] as [number, number],
+      // Only the squares around the pointer: about 1.6 squares at rest, 3 when moving fast.
+      radius: TILE_BOX * (1.2 + tileCursor.reach),
+      rise: perFrame(TILE_RISE, dt), fall: perFrame(TILE_FALL, dt),
+    };
   };
 
   const render = () => {
@@ -116,7 +159,8 @@ export function createPageRenderer({ canvas, host, variant = 0, gentleMotion = f
     light.x += (tx - light.x) * follow;
     light.y += (ty - light.y) * follow;
 
-    pipeline.update({ liquid, light: [light.x, light.y, LIGHT_HEIGHT], dim: 0, offset: anchor, screen: innerHeight, variant: background });
+    const tiles = gentleMotion ? measureTiles(origin, dt) : null;
+    pipeline.update({ liquid, light: [light.x, light.y, LIGHT_HEIGHT], dim: 0, offset: anchor, screen: innerHeight, variant: background, tiles });
     const target = output, chain = pipeline;
     frame(gpu, (f) => chain.encode(f, target));
   };
