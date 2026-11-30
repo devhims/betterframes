@@ -6,11 +6,11 @@ import ComponentSearch from './search';
 
 export default function ComponentCatalog() {
   const components = registry.components.map(({
-    id, name, type, category, collection, posterFrame, tier, tags, useCases, motion, appearance, roles, company,
+    id, name, type, category, posterFrame, tier, tags, useCases, motion, appearance, roles, company,
     origin, source, sources, frames, fps, poster, clip, preview, description, format,
     module, assets, edition, presets,
   }) => ({
-    id, name, type, category, collection, posterFrame, tier, tags, useCases, motion, appearance, roles, company,
+    id, name, type, category, posterFrame, tier, tags, useCases, motion, appearance, roles, company,
     origin, source, sources, frames, fps, ...cardPoster(poster), clip, preview, description, format,
     module, assets, edition, presets,
   }));

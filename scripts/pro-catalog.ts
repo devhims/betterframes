@@ -35,7 +35,7 @@ export function catalogComponents(existing, exported: ComponentEntry[] = preview
     item.clip = publishedPreview(item.clip);
     item.useCases = editorialUses[item.id] ?? item.useCases;
     if (!item.useCases?.length) throw Error('Missing editorial use for ' + item.id);
-    if (item.collection === 'project' && item.source && byFilm.has(item.source.id)) {
+    if (item.source && byFilm.has(item.source.id)) {
       item.source = credit(item.source);
       item.sources = item.sources.map(s => byFilm.has(s.id) ? credit(s) : s);
     }

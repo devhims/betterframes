@@ -6,7 +6,7 @@
     "page": "/film/a2nYw3gao7E/",
     "scope": "Source shot study",
     "components": [
-      "tone-picker"
+      "writing-tone-selector"
     ]
   },
   {
@@ -16,7 +16,7 @@
     "page": "/film/0FFtZc5tTfM/",
     "scope": "Source shot study",
     "components": [
-      "authorship-citation"
+      "ai-authorship-citation-card"
     ]
   },
   {
@@ -32,17 +32,17 @@
     "storyboard": "/study-film-previews/005.webp",
     "catalogId": "005",
     "components": [
-      "ripple-headline",
-      "orb-greeting",
-      "liquid-orb",
-      "naming-exchange",
-      "connect-prompt",
-      "photo-loading-collage",
-      "assistant-status",
-      "gradient-type-panel",
-      "prompt-submit",
-      "study-prompt-composer",
-      "study-integration-list"
+      "ripple-text-reveal",
+      "ai-orb-greeting",
+      "liquid-gradient-orb",
+      "agent-onboarding-chat",
+      "integration-command-input",
+      "photo-collage-loader",
+      "assistant-status-bubble",
+      "gradient-typewriter-panel",
+      "prompt-submit-confirmation",
+      "ai-prompt-and-response",
+      "app-connection-checklist"
     ]
   },
   {
@@ -52,17 +52,17 @@
     "page": "/film/mHUVjd8-BF8/",
     "scope": "Source shot study",
     "components": [
-      "ripple-headline",
-      "orb-greeting",
-      "liquid-orb",
-      "naming-exchange",
-      "connect-prompt",
-      "photo-loading-collage",
-      "assistant-status",
-      "gradient-type-panel",
-      "prompt-submit",
-      "study-prompt-composer",
-      "study-integration-list"
+      "ripple-text-reveal",
+      "ai-orb-greeting",
+      "liquid-gradient-orb",
+      "agent-onboarding-chat",
+      "integration-command-input",
+      "photo-collage-loader",
+      "assistant-status-bubble",
+      "gradient-typewriter-panel",
+      "prompt-submit-confirmation",
+      "ai-prompt-and-response",
+      "app-connection-checklist"
     ]
   },
   {
@@ -77,24 +77,24 @@
     "poster": "/study-film-previews/010.jpg",
     "storyboard": "/study-film-previews/010.webp",
     "components": [
-      "study-prompt-composer",
-      "study-media-gallery",
-      "study-metric-badge",
-      "study-checkout-summary",
-      "study-fluid-backdrop",
-      "study-zoom-focus",
-      "study-device-stage3d",
-      "study-forge-01",
-      "study-forge-03",
-      "study-forge-04",
-      "study-forge-05",
-      "study-forge-06",
-      "study-forge-08",
-      "study-forge-09",
-      "study-forge-11",
-      "study-forge-13",
-      "study-forge-14",
-      "study-forge-16"
+      "ai-prompt-and-response",
+      "image-gallery-focus",
+      "count-up-metric-badge",
+      "checkout-confirmation-card",
+      "flowing-ribbon-background",
+      "product-detail-zoom",
+      "3d-laptop-product-reveal",
+      "fabric-launch-title",
+      "usage-multiplier-counter",
+      "storefront-builder-prompt",
+      "storefront-concept-gallery",
+      "storefront-design-preview",
+      "laptop-feature-title-reveal",
+      "custom-order-prompt-close-up",
+      "send-button-iris-transition",
+      "website-showcase-grid",
+      "pro-plan-offer-reveal",
+      "bolt-closing-wordmark"
     ]
   },
   {
@@ -104,10 +104,10 @@
     "page": "/film/FXLmWojBELE/",
     "scope": "Source shot study",
     "components": [
-      "file-tree-cascade",
-      "calendar-booking-reveal",
-      "command-token-reveal",
-      "security-shield-collapse"
+      "expanding-file-tree",
+      "calendar-booking-blocks-reveal",
+      "terminal-argument-highlighter",
+      "security-scan-shield-reveal"
     ]
   },
   {
@@ -122,14 +122,14 @@
     "poster": "/study-film-previews/006.jpg",
     "storyboard": "/study-film-previews/006.webp",
     "components": [
-      "study-device-frame",
-      "study-word-cycle",
-      "study-app-listing",
-      "study-icon-grid",
-      "study-tilted-composer",
-      "study-mobile-01",
-      "study-mobile-03",
-      "study-mobile-06"
+      "ios-app-launch-sequence",
+      "keyboard-word-carousel",
+      "app-store-listing-reveal",
+      "ios-app-icon-spotlight",
+      "angled-ai-prompt-composer",
+      "app-icon-intro",
+      "mobile-chat-prompt-bar",
+      "chatgpt-wordmark-reveal"
     ]
   },
   {
@@ -144,18 +144,18 @@
     "poster": "/study-film-previews/012.jpg",
     "storyboard": "/study-film-previews/012.webp",
     "components": [
-      "study-sequencer-rail",
-      "study-word-reveal",
-      "study-mark-assembly",
-      "study-key-field3d",
-      "study-cinetic-01",
-      "study-cinetic-02",
-      "study-cinetic-03",
-      "study-cinetic-04",
-      "study-cinetic-05",
-      "study-cinetic-06",
-      "study-cinetic-07",
-      "study-cinetic-08"
+      "step-sequencer-playhead",
+      "word-by-word-headline-reveal",
+      "tiled-logo-assembly",
+      "3d-sequencer-key-grid",
+      "3d-keyboard-announcement",
+      "3d-version-number-reveal",
+      "sequencer-caption-entrance",
+      "playhead-word-reveal",
+      "3d-note-grid-scan",
+      "low-angle-keyboard-flyover",
+      "audio-logo-cutaway",
+      "rising-sequencer-columns"
     ]
   },
   {
@@ -165,7 +165,7 @@
     "page": "/film/XVTMHdcTcuk/",
     "scope": "Source shot study",
     "components": [
-      "perspective-type"
+      "perspective-text-warp"
     ]
   },
   {
@@ -175,7 +175,7 @@
     "page": "/film/cspJ0VzQwFw/",
     "scope": "Source shot study",
     "components": [
-      "people-rail"
+      "team-directory-carousel"
     ]
   },
   {
@@ -190,11 +190,11 @@
     "poster": "/study-film-previews/ref-eizoki.jpg",
     "storyboard": "/study-film-previews/ref-eizoki.webp",
     "components": [
-      "study-cursor-camera-demo",
-      "study-media-stream",
-      "study-card-to-scene-transition",
-      "study-fly-to-target",
-      "study-poster-fan-flip"
+      "cursor-tracking-zoom",
+      "diagonal-media-gallery",
+      "thumbnail-to-fullscreen-transition",
+      "save-to-collection-animation",
+      "flip-out-poster-fan"
     ]
   },
   {
@@ -209,21 +209,21 @@
     "poster": "/study-film-previews/008.jpg",
     "storyboard": "/study-film-previews/008.webp",
     "components": [
-      "study-tool-activity",
-      "study-media-gallery",
-      "study-media-workspace",
-      "study-typewriter",
-      "study-fal-01",
-      "study-fal-03",
-      "study-fal-04",
-      "study-fal-06",
-      "study-fal-07",
-      "study-fal-08",
-      "study-fal-10",
-      "study-fal-11",
-      "study-fal-12",
-      "study-fal-13",
-      "study-fal-14"
+      "agent-tool-activity-log",
+      "image-gallery-focus",
+      "media-library-inspector",
+      "typewriter-text-with-caret",
+      "plugin-launch-title",
+      "image-generation-prompt-input",
+      "codex-chat-submission",
+      "ai-image-generation-workflow",
+      "generated-image-viewer",
+      "image-variation-request",
+      "desktop-image-gallery",
+      "media-library-navigation",
+      "media-collection-browser",
+      "plugin-availability-announcement",
+      "fal-closing-logo"
     ]
   },
   {
@@ -237,13 +237,13 @@
     "poster": "/study-film-previews/ref-firecrawl.jpg",
     "storyboard": "/study-film-previews/ref-firecrawl.webp",
     "components": [
-      "study-parallel-tasks",
-      "study-firecrawl-01",
-      "study-firecrawl-02",
-      "study-firecrawl-03",
-      "study-firecrawl-04",
-      "study-firecrawl-05",
-      "study-firecrawl-07"
+      "parallel-agent-task-board",
+      "mcp-provider-network",
+      "tool-directory-icon-grid",
+      "rate-limit-multiplier-title",
+      "usage-limit-text-reveal",
+      "parallel-subtask-headline",
+      "daily-usage-offer-to-logo"
     ]
   },
   {
@@ -253,7 +253,7 @@
     "page": "/film/6aioEoCdBJw/",
     "scope": "Source shot study",
     "components": [
-      "luminous-corner"
+      "glowing-canvas-edge-reveal"
     ]
   },
   {
@@ -267,18 +267,18 @@
     "poster": "/study-film-previews/ref-supercomputer.jpg",
     "storyboard": "/study-film-previews/ref-supercomputer.webp",
     "components": [
-      "study-campaign-collage",
-      "study-approval-workflow",
-      "study-supercomputer-01",
-      "study-supercomputer-03",
-      "study-supercomputer-04",
-      "study-supercomputer-05",
-      "study-supercomputer-08",
-      "study-supercomputer-09",
-      "study-supercomputer-10",
-      "study-supercomputer-12",
-      "study-supercomputer-14",
-      "study-supercomputer-16"
+      "campaign-mood-board",
+      "creative-approval-card",
+      "campaign-question-opener",
+      "supercomputer-product-title",
+      "campaign-brief-composer",
+      "agent-campaign-plan-checklist",
+      "campaign-attachment-composer",
+      "storefront-hero-preview",
+      "product-collection-card-grid",
+      "eyewear-product-image-card",
+      "storefront-card-transition",
+      "supercomputer-brand-end-card"
     ]
   },
   {
@@ -288,17 +288,17 @@
     "page": "/film/HSVVMgExV9U/",
     "scope": "Source shot study",
     "components": [
-      "record-ruler",
-      "anchored-phrase-rotator",
+      "scrolling-data-ruler",
+      "accelerating-phrase-headline",
       "badge-to-search-caret",
-      "call-waveform-morph",
+      "call-label-to-voice-waveform",
       "drafting-grid-sweep",
-      "extended-record-ruler",
-      "greeting-briefing-composer",
+      "scrolling-data-ruler-extended",
+      "greeting-and-briefing-composer",
       "inline-badge-reel",
       "receding-window-stack",
       "signal-arch-backdrop",
-      "signal-dot-field",
+      "signal-dot-field-headline",
       "status-dot-iris",
       "symbol-turn-end-card",
       "vertical-headline-handoff"
@@ -311,13 +311,13 @@
     "page": "/film/FcSzZsEXDFk/",
     "scope": "Source shot study",
     "components": [
-      "connector-orbit",
+      "orbiting-integration-icons",
       "composer-to-sent-message",
       "connection-approval-sequence",
       "feedback-dashboard-reveal",
       "looping-ribbon-backdrop",
       "multi-app-integration-diagram",
-      "question-wordmark-end-card",
+      "question-and-wordmark-end-card",
       "sequential-use-case-highlights",
       "three-step-travel-workflow"
     ]
@@ -329,7 +329,7 @@
     "page": "/film/R1cF4T4lgI4/",
     "scope": "Source shot study",
     "components": [
-      "accessory-carousel"
+      "avatar-accessory-carousel"
     ]
   },
   {
@@ -339,11 +339,11 @@
     "page": "/film/ZZSROGCVg9M/",
     "scope": "Source shot study",
     "components": [
-      "waveform-tracks",
-      "audio-generator-panel",
-      "reflective-version-reveal",
-      "split-action-buttons",
-      "timeline-comment-pins"
+      "multitrack-waveform-timeline",
+      "audio-editor-tool-panel-transition",
+      "reflective-version-number-reveal",
+      "split-action-button-reveal",
+      "timecoded-review-comment-pins"
     ]
   },
   {
@@ -358,24 +358,24 @@
     "poster": "/study-film-previews/011.jpg",
     "storyboard": "/study-film-previews/011.webp",
     "components": [
-      "study-question-wall",
-      "study-role-chips",
-      "study-photo-strip",
-      "study-jusk-01",
-      "study-jusk-02",
-      "study-jusk-03",
-      "study-jusk-04",
-      "study-jusk-05",
-      "study-jusk-06",
-      "study-jusk-07",
-      "study-jusk-08",
-      "study-jusk-09",
-      "study-jusk-10",
-      "study-jusk-11",
-      "study-jusk-12",
-      "study-jusk-13",
-      "study-jusk-15",
-      "study-jusk-16"
+      "faq-bubble-wall",
+      "photo-and-role-labels",
+      "employee-photo-strip",
+      "employee-portrait-montage",
+      "employee-faq-title-reveal",
+      "employee-question-bubble",
+      "employee-faq-message-wall",
+      "training-cost-counter",
+      "manager-message-overlay",
+      "jusk-mascot-logo-intro",
+      "employee-training-panel",
+      "employee-information-cards",
+      "operations-task-cards",
+      "workplace-photo-brand-reveal",
+      "private-ai-headline",
+      "employee-role-photo-reveal",
+      "minimal-single-word-title",
+      "gradient-closing-headline"
     ]
   },
   {
@@ -389,12 +389,12 @@
     "poster": "/study-film-previews/v2-remix.jpg",
     "storyboard": "/study-film-previews/v2-remix.webp",
     "components": [
-      "study-launch-hook",
-      "study-launch-agent",
-      "study-launch-dashboard",
-      "study-launch-skills",
-      "study-launch-more",
-      "study-launch-end"
+      "video-to-context-title-reveal",
+      "video-agent-workflow-demo",
+      "video-transcript-inspector",
+      "video-agent-setup-terminal",
+      "research-feature-card-grid",
+      "signup-credits-end-card"
     ]
   },
   {
@@ -404,10 +404,10 @@
     "page": "/film/xDwR1_vrIg8/",
     "scope": "Source shot study",
     "components": [
-      "rising-metric-trail",
-      "code-brace-headline",
-      "glow-mode-switch",
-      "publish-domain-card"
+      "gradient-line-chart-counter",
+      "gradient-brace-headline",
+      "code-mode-glow-switch",
+      "custom-domain-publish-card"
     ]
   },
   {
@@ -417,10 +417,10 @@
     "page": "/film/yrEic418kjg/",
     "scope": "Source shot study",
     "components": [
-      "task-conveyor",
-      "collaborator-overflow",
-      "inbox-notification-stack",
-      "kanban-task-triage"
+      "task-card-conveyor",
+      "collaborator-avatar-overflow",
+      "unread-question-inbox-stack",
+      "automated-kanban-triage"
     ]
   },
   {
@@ -430,7 +430,7 @@
     "page": "/film/54l-1NfXnX8/",
     "scope": "Source shot study",
     "components": [
-      "schedule-popover"
+      "inline-calendar-popover"
     ]
   },
   {
@@ -444,20 +444,20 @@
     "poster": "/study-film-previews/ref-nectar.jpg",
     "storyboard": "/study-film-previews/ref-nectar.webp",
     "components": [
-      "study-context-mascot",
-      "study-evidence-workspace",
-      "study-day-night-workspace",
-      "study-nectar-01",
-      "study-nectar-02",
-      "study-nectar-04",
-      "study-nectar-05",
-      "study-nectar-08",
-      "study-nectar-09",
-      "study-nectar-10",
-      "study-nectar-11",
-      "study-nectar-12",
-      "study-nectar-13",
-      "study-nectar-15"
+      "mascot-card-orbit",
+      "ai-evidence-gallery",
+      "day-to-night-laptop-desk",
+      "ai-mascot-introduction",
+      "launch-monitoring-prompt",
+      "headline-to-laptop-transition",
+      "morning-agent-reply",
+      "creator-post-action-grid",
+      "scrolling-social-comment-feed",
+      "creator-activity-summary",
+      "creator-outreach-results",
+      "afternoon-results-notification",
+      "nighttime-agent-metrics",
+      "stacked-feature-headlines"
     ]
   },
   {
@@ -472,15 +472,15 @@
     "poster": "/study-film-previews/002.jpg",
     "storyboard": "/study-film-previews/002.webp",
     "components": [
-      "study-poster-fan",
-      "study-fluid-backdrop-rings",
-      "study-oneplace-01",
-      "study-oneplace-02",
-      "study-oneplace-03",
-      "study-oneplace-05",
-      "study-oneplace-07",
-      "study-oneplace-08",
-      "study-oneplace-09"
+      "radial-poster-fan",
+      "concentric-ring-background",
+      "branching-signal-paths",
+      "connection-ring-reveal",
+      "poster-design-prompt",
+      "animated-code-editor",
+      "branching-context-tree",
+      "sky-headline-sequence",
+      "openai-sky-logo-reveal"
     ]
   },
   {
@@ -494,12 +494,12 @@
     "poster": "/study-film-previews/v2-launch.jpg",
     "storyboard": "/study-film-previews/v2-launch.webp",
     "components": [
-      "study-launch-hook",
-      "study-launch-agent",
-      "study-launch-dashboard",
-      "study-launch-skills",
-      "study-launch-more",
-      "study-launch-end"
+      "video-to-context-title-reveal",
+      "video-agent-workflow-demo",
+      "video-transcript-inspector",
+      "video-agent-setup-terminal",
+      "research-feature-card-grid",
+      "signup-credits-end-card"
     ]
   },
   {
@@ -514,33 +514,33 @@
     "poster": "/study-film-previews/009.jpg",
     "storyboard": "/study-film-previews/009.webp",
     "components": [
-      "study-metric-badge",
-      "study-conversion-flow",
-      "study-notification-toast",
-      "study-attribution-dashboard",
-      "study-event-journey",
-      "study-workspace-dialog",
-      "study-pulse-01",
-      "study-pulse-05",
-      "study-pulse-06",
-      "study-pulse-07",
-      "study-pulse-09",
-      "study-pulse-10",
-      "study-pulse-11",
-      "study-pulse-12",
-      "study-pulse-13",
-      "study-pulse-14",
-      "study-pulse-15",
-      "study-pulse-17",
-      "study-pulse-18",
-      "study-pulse-19",
-      "study-pulse-20",
-      "study-pulse-21",
-      "study-pulse-22",
-      "study-pulse-24",
-      "study-pulse-26",
-      "study-pulse-27",
-      "study-pulse-28"
+      "count-up-metric-badge",
+      "conversion-funnel-steps",
+      "booking-notification-toast",
+      "attribution-metrics-dashboard",
+      "contact-journey-timeline",
+      "workspace-creation-dialog",
+      "inline-lead-counter",
+      "conversion-notification-stack",
+      "video-attribution-question",
+      "side-by-side-video-comparison",
+      "pulse-logo-intro",
+      "conversion-overview-dashboard",
+      "content-attribution-report",
+      "channel-revenue-trend-cards",
+      "inline-brand-logo-reveal",
+      "content-source-connection-graph",
+      "analytics-dashboard-reveal",
+      "top-performing-content-table",
+      "platform-revenue-charts",
+      "lead-tracking-table",
+      "call-booking-dashboard-toast",
+      "prospect-detail-drawer",
+      "customer-touchpoint-timeline",
+      "content-agency-question-card",
+      "payment-notification-stack",
+      "pulse-tagline-end-card",
+      "free-trial-text-highlight"
     ]
   },
   {
@@ -554,24 +554,24 @@
     "poster": "/study-film-previews/ref-ramp.jpg",
     "storyboard": "/study-film-previews/ref-ramp.webp",
     "components": [
-      "study-node-graph",
-      "study-pixel-field",
-      "study-receipt-scan",
-      "study-rolling-words",
-      "study-ramp-01",
-      "study-ramp-02",
-      "study-ramp-03",
-      "study-ramp-04",
-      "study-ramp-07",
-      "study-ramp-09",
-      "study-ramp-10",
-      "study-ramp-11",
-      "study-ramp-12",
-      "study-ramp-13",
-      "study-ramp-14",
-      "study-ramp-16",
-      "study-ramp-17",
-      "study-ramp-19"
+      "context-node-graph",
+      "animated-pixel-grid",
+      "receipt-scan-animation",
+      "rolling-word-slot",
+      "monthly-expense-grid-intro",
+      "expense-amount-counters",
+      "purchase-receipt-stack",
+      "outlined-expense-headline",
+      "modular-wordmark-headline",
+      "expense-workflow-diagram",
+      "expense-approval-flowchart",
+      "itemized-expense-receipt",
+      "code-bracket-text-reveal",
+      "transaction-memo-cards",
+      "bookkeeping-integration-title",
+      "ride-receipt-notification",
+      "oversized-expense-text-sweep",
+      "connected-device-logo-graph"
     ]
   },
   {
@@ -586,17 +586,17 @@
     "poster": "/study-film-previews/004.jpg",
     "storyboard": "/study-film-previews/004.webp",
     "components": [
-      "study-command-palette",
-      "study-keyboard-shortcut",
-      "study-file-browser",
-      "study-masked-headline",
-      "study-raycast-01",
-      "study-raycast-02",
-      "study-raycast-03",
-      "study-raycast-04",
-      "study-raycast-05",
-      "study-raycast-06",
-      "study-raycast-08"
+      "searchable-command-palette",
+      "keyboard-shortcut-keycaps",
+      "file-search-inspector",
+      "masked-text-reveal",
+      "multistep-headline-reveal",
+      "raycast-wordmark-reveal",
+      "backlit-keyboard-shortcut",
+      "command-launcher-intro",
+      "file-search-title-animation",
+      "folder-search-results",
+      "app-launcher-search-results"
     ]
   },
   {
@@ -610,22 +610,22 @@
     "poster": "/study-film-previews/ref-runinfra.jpg",
     "storyboard": "/study-film-previews/ref-runinfra.webp",
     "components": [
-      "study-cache-routing",
-      "study-runinfra-01",
-      "study-runinfra-03",
-      "study-runinfra-04",
-      "study-runinfra-05",
-      "study-runinfra-06",
-      "study-runinfra-07",
-      "study-runinfra-08",
-      "study-runinfra-09",
-      "study-runinfra-10",
-      "study-runinfra-11",
-      "study-runinfra-12",
-      "study-runinfra-13",
-      "study-runinfra-14",
-      "study-runinfra-15",
-      "study-runinfra-16"
+      "cache-request-routing-diagram",
+      "agent-context-history",
+      "session-highlight-reveal",
+      "warm-replica-routing-panel",
+      "cache-routing-convergence",
+      "cache-hit-rate-monitor",
+      "gpu-kernel-code-and-metrics",
+      "model-pricing-comparison-table",
+      "pricing-chart-arrow-transition",
+      "coding-plan-typewriter-title",
+      "supported-agent-slot-counter",
+      "monthly-pricing-banner",
+      "pricing-cta-click",
+      "pricing-tier-comparison",
+      "copy-api-request-demo",
+      "pixel-wipe-logo-reveal"
     ]
   },
   {
@@ -640,19 +640,19 @@
     "poster": "/study-film-previews/007.jpg",
     "storyboard": "/study-film-previews/007.webp",
     "components": [
-      "study-task-queue",
-      "study-phase-queue",
-      "study-settings-panel",
-      "study-letter-stagger",
-      "study-shipper-01",
-      "study-shipper-02",
-      "study-shipper-03",
-      "study-shipper-06",
-      "study-shipper-08",
-      "study-shipper-10",
-      "study-shipper-11",
-      "study-shipper-12",
-      "study-shipper-13"
+      "animated-task-checklist",
+      "phased-task-checklist",
+      "language-settings-panel",
+      "staggered-letter-reveal",
+      "app-builder-problem-statement",
+      "shipper-wordmark-intro",
+      "car-rental-app-prompt",
+      "car-rental-storefront-grid",
+      "stripe-payment-settings",
+      "transactional-email-toggle",
+      "desktop-analytics-monitor",
+      "kinetic-product-slogan",
+      "shipper-closing-wordmark"
     ]
   },
   {
@@ -667,18 +667,18 @@
     "poster": "/study-film-previews/003.jpg",
     "storyboard": "/study-film-previews/003.webp",
     "components": [
-      "study-editorial-collage",
-      "study-word-reveal",
-      "study-mosaic-pixelation",
-      "study-tastegraph-02",
-      "study-tastegraph-03",
-      "study-tastegraph-04",
-      "study-tastegraph-05",
-      "study-tastegraph-06",
-      "study-tastegraph-07",
-      "study-tastegraph-08",
-      "study-tastegraph-10",
-      "study-tastegraph-11"
+      "editorial-mood-board",
+      "word-by-word-headline-reveal",
+      "mosaic-pixel-transition",
+      "editorial-image-collage",
+      "split-screen-profile-card",
+      "design-annotation-board",
+      "design-review-prompt",
+      "design-review-menu",
+      "design-critique-split-view",
+      "storyboard-selection-list",
+      "profile-silhouette-grid",
+      "tastegraph-wordmark-outro"
     ]
   },
   {
@@ -688,7 +688,7 @@
     "page": "/film/QoI7QEvAljo/",
     "scope": "Source shot study",
     "components": [
-      "voice-personas"
+      "writing-persona-picker"
     ]
   },
   {
@@ -698,7 +698,7 @@
     "page": "/film/pHRZm2BwNQc/",
     "scope": "Source shot study",
     "components": [
-      "four-point-flare"
+      "four-point-star-flare"
     ]
   },
   {
@@ -713,12 +713,12 @@
     "poster": "/study-film-previews/001.jpg",
     "storyboard": "/study-film-previews/001.webp",
     "components": [
-      "study-prompt-composer",
-      "study-deployment-card",
-      "study-vercel-01",
-      "study-vercel-02",
-      "study-vercel-03",
-      "study-vercel-08"
+      "ai-prompt-and-response",
+      "deployment-status-card",
+      "build-status-chat-prompt",
+      "deployment-assistant-reply",
+      "live-deployment-build-log",
+      "vercel-logo-end-card"
     ]
   },
   {
@@ -732,13 +732,13 @@
     "poster": "/study-film-previews/v2-agent.jpg",
     "storyboard": "/study-film-previews/v2-agent.webp",
     "components": [
-      "study-agent-hook",
-      "study-agent-modes",
-      "study-agent-inspect",
-      "study-agent-research",
-      "study-agent-cited",
-      "study-agent-compare",
-      "study-agent-end"
+      "video-agent-logo-intro",
+      "ai-research-mode-comparison",
+      "video-evidence-inspector",
+      "multi-video-research-demo",
+      "timestamp-citation-viewer",
+      "agent-benchmark-table",
+      "video-agent-signup-card"
     ]
   },
   {
@@ -752,7 +752,7 @@
     "poster": "/study-film-previews/ref-voxel.jpg",
     "storyboard": "/study-film-previews/ref-voxel.webp",
     "components": [
-      "study-voxel-assembly"
+      "3d-voxel-logo-assembly"
     ]
   },
   {
@@ -762,7 +762,7 @@
     "page": "/film/IZpDoqPaItM/",
     "scope": "Source shot study",
     "components": [
-      "type-reflow-handles"
+      "responsive-headline-resize"
     ]
   },
   {
@@ -772,7 +772,7 @@
     "page": "/film/maDhQ57-gr8/",
     "scope": "Source shot study",
     "components": [
-      "site-mosaic"
+      "website-gallery-zoom-out"
     ]
   },
   {
@@ -797,7 +797,7 @@
     "page": "/film/oIcP3BOvyeY/",
     "scope": "Source shot study",
     "components": [
-      "theme-hue-slider"
+      "live-hue-picker"
     ]
   },
   {
@@ -811,12 +811,12 @@
     "poster": "/study-film-previews/v2-skill.jpg",
     "storyboard": "/study-film-previews/v2-skill.webp",
     "components": [
-      "study-skill-hook",
-      "study-skill-install",
-      "study-skill-search",
-      "study-skill-frames",
-      "study-skill-answer",
-      "study-skill-end"
+      "terminal-wordmark-intro",
+      "cli-skill-install-command",
+      "youtube-search-terminal",
+      "video-frame-extraction-demo",
+      "diagram-evidence-split-view",
+      "cli-install-end-card"
     ]
   }
 ]

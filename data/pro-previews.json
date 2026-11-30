@@ -1,6 +1,6 @@
 [
   {
-    "id": "type-reflow-handles",
+    "id": "responsive-headline-resize",
     "name": "Responsive Headline Resize",
     "type": "Typography reflow",
     "category": "Text & Titles",
@@ -53,18 +53,17 @@
       "Feature demo"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 53,
     "posterFrame": 46,
-    "poster": "/component-previews/type-reflow-handles.png",
-    "preview": "/components/type-reflow-handles/",
+    "poster": "/component-previews/responsive-headline-resize.png",
+    "preview": "/components/responsive-headline-resize/",
     "catalogPosition": 3,
     "tier": "pro",
-    "clip": "/component-previews/type-reflow-handles.mp4"
+    "clip": "/component-previews/responsive-headline-resize.mp4"
   },
   {
-    "id": "four-point-flare",
+    "id": "four-point-star-flare",
     "name": "Four-Point Star Flare",
     "type": "Luminous field",
     "category": "Transitions & Effects",
@@ -120,18 +119,17 @@
       "Product reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 156,
     "posterFrame": 117,
-    "poster": "/component-previews/four-point-flare.png",
-    "preview": "/components/four-point-flare/",
+    "poster": "/component-previews/four-point-star-flare.png",
+    "preview": "/components/four-point-star-flare/",
     "catalogPosition": 4,
     "tier": "pro",
-    "clip": "/component-previews/four-point-flare.mp4"
+    "clip": "/component-previews/four-point-star-flare.mp4"
   },
   {
-    "id": "accessory-carousel",
+    "id": "avatar-accessory-carousel",
     "name": "Avatar Accessory Carousel",
     "type": "Accessory selector",
     "category": "Galleries & Layouts",
@@ -185,18 +183,17 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 24,
     "frames": 85,
     "posterFrame": 67,
-    "poster": "/component-previews/accessory-carousel.png",
-    "preview": "/components/accessory-carousel/",
+    "poster": "/component-previews/avatar-accessory-carousel.png",
+    "preview": "/components/avatar-accessory-carousel/",
     "catalogPosition": 5,
     "tier": "pro",
-    "clip": "/component-previews/accessory-carousel.mp4"
+    "clip": "/component-previews/avatar-accessory-carousel.mp4"
   },
   {
-    "id": "rising-metric-trail",
+    "id": "gradient-line-chart-counter",
     "name": "Gradient Line Chart Counter",
     "type": "Animated counter",
     "category": "Data & Proof",
@@ -250,18 +247,17 @@
       "Proof point"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 50,
     "posterFrame": 43,
-    "poster": "/component-previews/rising-metric-trail.png",
-    "preview": "/components/rising-metric-trail/",
+    "poster": "/component-previews/gradient-line-chart-counter.png",
+    "preview": "/components/gradient-line-chart-counter/",
     "catalogPosition": 6,
     "tier": "pro",
-    "clip": "/component-previews/rising-metric-trail.mp4"
+    "clip": "/component-previews/gradient-line-chart-counter.mp4"
   },
   {
-    "id": "perspective-type",
+    "id": "perspective-text-warp",
     "name": "Perspective Text Warp",
     "type": "Perspective transform",
     "category": "Text & Titles",
@@ -314,18 +310,17 @@
       "Feature demo"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 43,
     "posterFrame": 30,
-    "poster": "/component-previews/perspective-type.png",
-    "preview": "/components/perspective-type/",
+    "poster": "/component-previews/perspective-text-warp.png",
+    "preview": "/components/perspective-text-warp/",
     "catalogPosition": 10,
     "tier": "pro",
-    "clip": "/component-previews/perspective-type.mp4"
+    "clip": "/component-previews/perspective-text-warp.mp4"
   },
   {
-    "id": "waveform-tracks",
+    "id": "multitrack-waveform-timeline",
     "name": "Multitrack Waveform Timeline",
     "type": "Audio timeline",
     "category": "Data & Proof",
@@ -377,18 +372,17 @@
       "Developer workflow"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 114,
     "posterFrame": 52,
-    "poster": "/component-previews/waveform-tracks.png",
-    "preview": "/components/waveform-tracks/",
+    "poster": "/component-previews/multitrack-waveform-timeline.png",
+    "preview": "/components/multitrack-waveform-timeline/",
     "catalogPosition": 11,
     "tier": "pro",
-    "clip": "/component-previews/waveform-tracks.mp4"
+    "clip": "/component-previews/multitrack-waveform-timeline.mp4"
   },
   {
-    "id": "site-mosaic",
+    "id": "website-gallery-zoom-out",
     "name": "Website Gallery Zoom Out",
     "type": "Gallery zoom",
     "category": "Galleries & Layouts",
@@ -440,18 +434,17 @@
       "Gallery showcase"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 62,
     "posterFrame": 47,
-    "poster": "/component-previews/site-mosaic.png",
-    "preview": "/components/site-mosaic/",
+    "poster": "/component-previews/website-gallery-zoom-out.png",
+    "preview": "/components/website-gallery-zoom-out/",
     "catalogPosition": 13,
     "tier": "pro",
-    "clip": "/component-previews/site-mosaic.mp4"
+    "clip": "/component-previews/website-gallery-zoom-out.mp4"
   },
   {
-    "id": "luminous-corner",
+    "id": "glowing-canvas-edge-reveal",
     "name": "Glowing Canvas Edge Reveal",
     "type": "Interface reveal",
     "category": "Transitions & Effects",
@@ -505,18 +498,17 @@
       "Product reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 67,
     "posterFrame": 47,
-    "poster": "/component-previews/luminous-corner.png",
-    "preview": "/components/luminous-corner/",
+    "poster": "/component-previews/glowing-canvas-edge-reveal.png",
+    "preview": "/components/glowing-canvas-edge-reveal/",
     "catalogPosition": 16,
     "tier": "pro",
-    "clip": "/component-previews/luminous-corner.mp4"
+    "clip": "/component-previews/glowing-canvas-edge-reveal.mp4"
   },
   {
-    "id": "orb-greeting",
+    "id": "ai-orb-greeting",
     "name": "AI Orb Greeting",
     "type": "Avatar reveal",
     "category": "Agents & Prompts",
@@ -568,18 +560,17 @@
       "Product reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 132,
     "posterFrame": 60,
-    "poster": "/component-previews/orb-greeting.png",
-    "preview": "/components/orb-greeting/",
+    "poster": "/component-previews/ai-orb-greeting.png",
+    "preview": "/components/ai-orb-greeting/",
     "catalogPosition": 19,
     "tier": "pro",
-    "clip": "/component-previews/orb-greeting.mp4"
+    "clip": "/component-previews/ai-orb-greeting.mp4"
   },
   {
-    "id": "liquid-orb",
+    "id": "liquid-gradient-orb",
     "name": "Liquid Gradient Orb",
     "type": "Avatar overlay",
     "category": "Agents & Prompts",
@@ -631,18 +622,17 @@
       "Background"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 176,
     "posterFrame": 64,
-    "poster": "/component-previews/liquid-orb.png",
-    "preview": "/components/liquid-orb/",
+    "poster": "/component-previews/liquid-gradient-orb.png",
+    "preview": "/components/liquid-gradient-orb/",
     "catalogPosition": 20,
     "tier": "pro",
-    "clip": "/component-previews/liquid-orb.mp4"
+    "clip": "/component-previews/liquid-gradient-orb.mp4"
   },
   {
-    "id": "photo-loading-collage",
+    "id": "photo-collage-loader",
     "name": "Photo Collage Loader",
     "type": "Photo collage",
     "category": "Galleries & Layouts",
@@ -691,18 +681,17 @@
       "Status feedback"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 143,
     "posterFrame": 41,
-    "poster": "/component-previews/photo-loading-collage.png",
-    "preview": "/components/photo-loading-collage/",
+    "poster": "/component-previews/photo-collage-loader.png",
+    "preview": "/components/photo-collage-loader/",
     "catalogPosition": 23,
     "tier": "pro",
-    "clip": "/component-previews/photo-loading-collage.mp4"
+    "clip": "/component-previews/photo-collage-loader.mp4"
   },
   {
-    "id": "gradient-type-panel",
+    "id": "gradient-typewriter-panel",
     "name": "Gradient Typewriter Panel",
     "type": "Kinetic type",
     "category": "Text & Titles",
@@ -755,18 +744,17 @@
       "Section title"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 120,
     "posterFrame": 66,
-    "poster": "/component-previews/gradient-type-panel.png",
-    "preview": "/components/gradient-type-panel/",
+    "poster": "/component-previews/gradient-typewriter-panel.png",
+    "preview": "/components/gradient-typewriter-panel/",
     "catalogPosition": 25,
     "tier": "pro",
-    "clip": "/component-previews/gradient-type-panel.mp4"
+    "clip": "/component-previews/gradient-typewriter-panel.mp4"
   },
   {
-    "id": "prompt-submit",
+    "id": "prompt-submit-confirmation",
     "name": "Prompt Submit Confirmation",
     "type": "Prompt submission",
     "category": "Agents & Prompts",
@@ -818,18 +806,17 @@
       "Workflow step"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 208,
     "posterFrame": 127,
-    "poster": "/component-previews/prompt-submit.png",
-    "preview": "/components/prompt-submit/",
+    "poster": "/component-previews/prompt-submit-confirmation.png",
+    "preview": "/components/prompt-submit-confirmation/",
     "catalogPosition": 26,
     "tier": "pro",
-    "clip": "/component-previews/prompt-submit.mp4"
+    "clip": "/component-previews/prompt-submit-confirmation.mp4"
   },
   {
-    "id": "bg-studio",
+    "id": "fabric-studio-background",
     "name": "Fabric Studio Background",
     "type": "Animated background",
     "category": "Backgrounds",
@@ -866,55 +853,54 @@
       "Background"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 300,
     "posterFrame": 90,
-    "poster": "/component-previews/bg-studio.png",
-    "preview": "/components/bg-studio/",
+    "poster": "/component-previews/fabric-studio-background.png",
+    "preview": "/components/fabric-studio-background/",
     "catalogPosition": 27,
     "tier": "pro",
-    "clip": "/component-previews/bg-studio.mp4",
+    "clip": "/component-previews/fabric-studio-background.mp4",
     "presets": [
       {
         "id": "studio",
         "name": "Studio",
         "sourceName": "Fabric Studio Background",
         "tier": "pro",
-        "clip": "/component-previews/bg-studio.mp4"
+        "clip": "/component-previews/fabric-studio-background.mp4"
       },
       {
         "id": "light-leaks",
         "name": "Light leaks",
         "sourceName": "Light leaks",
         "tier": "pro",
-        "clip": "/component-previews/bg-studio--light-leaks.mp4"
+        "clip": "/component-previews/fabric-studio-background--light-leaks.mp4"
       },
       {
         "id": "spotlight",
         "name": "Spotlight",
         "sourceName": "Spotlight",
         "tier": "pro",
-        "clip": "/component-previews/bg-studio--spotlight.mp4"
+        "clip": "/component-previews/fabric-studio-background--spotlight.mp4"
       },
       {
         "id": "silk",
         "name": "Silk",
         "sourceName": "Silk",
         "tier": "pro",
-        "clip": "/component-previews/bg-studio--silk.mp4"
+        "clip": "/component-previews/fabric-studio-background--silk.mp4"
       },
       {
         "id": "mesh",
         "name": "Mesh",
         "sourceName": "Mesh",
         "tier": "pro",
-        "clip": "/component-previews/bg-studio--mesh.mp4"
+        "clip": "/component-previews/fabric-studio-background--mesh.mp4"
       }
     ]
   },
   {
-    "id": "study-cursor-camera-demo",
+    "id": "cursor-tracking-zoom",
     "name": "Cursor Tracking Zoom",
     "type": "Cursor Camera Demo",
     "category": "Product UI & Devices",
@@ -966,7 +952,6 @@
         "company": "Eizoki"
       }
     ],
-    "origin": "Imported from video-components (CursorCameraDemo).",
     "appearance": [
       "Light UI",
       "Photographic"
@@ -980,20 +965,19 @@
       "Feature demo"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "SVG",
     "fps": 30,
     "frames": 180,
     "posterFrame": 98,
-    "poster": "/component-previews/study-cursor-camera-demo.jpg",
-    "preview": "/components/study-cursor-camera-demo/",
+    "poster": "/component-previews/cursor-tracking-zoom.jpg",
+    "preview": "/components/cursor-tracking-zoom/",
     "catalogPosition": 47,
     "tier": "pro",
-    "clip": "/component-previews/study-cursor-camera-demo.mp4"
+    "clip": "/component-previews/cursor-tracking-zoom.mp4"
   },
   {
-    "id": "study-media-stream",
+    "id": "diagonal-media-gallery",
     "name": "Diagonal Media Gallery",
     "type": "Media Stream",
     "category": "Galleries & Layouts",
@@ -1049,7 +1033,6 @@
         "company": "Eizoki"
       }
     ],
-    "origin": "Imported from video-components (MediaStream).",
     "appearance": [
       "Editorial",
       "Photographic"
@@ -1063,20 +1046,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
     "frames": 180,
     "posterFrame": 30,
-    "poster": "/component-previews/study-media-stream.jpg",
-    "preview": "/components/study-media-stream/",
+    "poster": "/component-previews/diagonal-media-gallery.jpg",
+    "preview": "/components/diagonal-media-gallery/",
     "catalogPosition": 48,
     "tier": "pro",
-    "clip": "/component-previews/study-media-stream.mp4"
+    "clip": "/component-previews/diagonal-media-gallery.mp4"
   },
   {
-    "id": "study-poster-fan-flip",
+    "id": "flip-out-poster-fan",
     "name": "Flip-Out Poster Fan",
     "type": "Poster Fan",
     "category": "Galleries & Layouts",
@@ -1126,7 +1108,6 @@
         "company": "Eizoki"
       }
     ],
-    "origin": "Imported from video-components (poster-fan-flip).",
     "appearance": [
       "Collage",
       "Editorial",
@@ -1140,20 +1121,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
     "frames": 180,
     "posterFrame": 0,
-    "poster": "/component-previews/study-poster-fan-flip.jpg",
-    "preview": "/components/study-poster-fan-flip/",
+    "poster": "/component-previews/flip-out-poster-fan.jpg",
+    "preview": "/components/flip-out-poster-fan/",
     "catalogPosition": 51,
     "tier": "pro",
-    "clip": "/component-previews/study-poster-fan-flip.mp4"
+    "clip": "/component-previews/flip-out-poster-fan.mp4"
   },
   {
-    "id": "study-launch-agent",
+    "id": "video-agent-workflow-demo",
     "name": "Video Agent Workflow Demo",
     "type": "Agent Session",
     "category": "Agents & Prompts",
@@ -1195,7 +1175,6 @@
         "company": "video2ctx"
       }
     ],
-    "origin": "Imported from video-components (launch-agent).",
     "appearance": [
       "Dark UI",
       "Technical"
@@ -1208,20 +1187,19 @@
       "Developer workflow"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Original production preset",
     "runtime": "DOM and canvas",
     "fps": 30,
     "frames": 175,
     "posterFrame": 131,
-    "poster": "/component-previews/study-launch-agent.jpg",
-    "preview": "/components/study-launch-agent/",
+    "poster": "/component-previews/video-agent-workflow-demo.jpg",
+    "preview": "/components/video-agent-workflow-demo/",
     "catalogPosition": 53,
     "tier": "pro",
-    "clip": "/component-previews/study-launch-agent.mp4"
+    "clip": "/component-previews/video-agent-workflow-demo.mp4"
   },
   {
-    "id": "study-launch-dashboard",
+    "id": "video-transcript-inspector",
     "name": "Video Transcript Inspector",
     "type": "Transcript Panel",
     "category": "Product UI & Devices",
@@ -1263,7 +1241,6 @@
         "company": "video2ctx"
       }
     ],
-    "origin": "Imported from video-components (launch-dashboard).",
     "appearance": [
       "Dark UI",
       "Dashboard"
@@ -1276,20 +1253,19 @@
       "UI walkthrough"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Original production preset",
     "runtime": "DOM and canvas",
     "fps": 30,
     "frames": 117,
     "posterFrame": 88,
-    "poster": "/component-previews/study-launch-dashboard.jpg",
-    "preview": "/components/study-launch-dashboard/",
+    "poster": "/component-previews/video-transcript-inspector.jpg",
+    "preview": "/components/video-transcript-inspector/",
     "catalogPosition": 54,
     "tier": "pro",
-    "clip": "/component-previews/study-launch-dashboard.mp4"
+    "clip": "/component-previews/video-transcript-inspector.mp4"
   },
   {
-    "id": "study-agent-inspect",
+    "id": "video-evidence-inspector",
     "name": "Video Evidence Inspector",
     "type": "Agent Session",
     "category": "Agents & Prompts",
@@ -1334,7 +1310,6 @@
         "company": "video2ctx"
       }
     ],
-    "origin": "Imported from video-components (agent-inspect).",
     "appearance": [
       "Dark UI",
       "Technical"
@@ -1347,20 +1322,19 @@
       "Developer workflow"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "DOM and canvas",
     "fps": 30,
     "frames": 187,
     "posterFrame": 186,
-    "poster": "/component-previews/study-agent-inspect.jpg",
-    "preview": "/components/study-agent-inspect/",
+    "poster": "/component-previews/video-evidence-inspector.jpg",
+    "preview": "/components/video-evidence-inspector/",
     "catalogPosition": 60,
     "tier": "pro",
-    "clip": "/component-previews/study-agent-inspect.mp4"
+    "clip": "/component-previews/video-evidence-inspector.mp4"
   },
   {
-    "id": "study-agent-research",
+    "id": "multi-video-research-demo",
     "name": "Multi-Video Research Demo",
     "type": "Agent Session",
     "category": "Agents & Prompts",
@@ -1406,7 +1380,6 @@
         "company": "video2ctx"
       }
     ],
-    "origin": "Imported from video-components (agent-research).",
     "appearance": [
       "Dark UI",
       "Technical"
@@ -1419,20 +1392,19 @@
       "Developer workflow"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "DOM and canvas",
     "fps": 30,
     "frames": 187,
     "posterFrame": 186,
-    "poster": "/component-previews/study-agent-research.jpg",
-    "preview": "/components/study-agent-research/",
+    "poster": "/component-previews/multi-video-research-demo.jpg",
+    "preview": "/components/multi-video-research-demo/",
     "catalogPosition": 61,
     "tier": "pro",
-    "clip": "/component-previews/study-agent-research.mp4"
+    "clip": "/component-previews/multi-video-research-demo.mp4"
   },
   {
-    "id": "study-skill-frames",
+    "id": "video-frame-extraction-demo",
     "name": "Video Frame Extraction Demo",
     "type": "Terminal Session",
     "category": "Product UI & Devices",
@@ -1481,7 +1453,6 @@
         "company": "video2ctx"
       }
     ],
-    "origin": "Imported from video-components (skill-frames).",
     "appearance": [
       "Light UI",
       "Technical"
@@ -1493,20 +1464,19 @@
       "Proof point"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "DOM and canvas",
     "fps": 30,
     "frames": 206,
     "posterFrame": 205,
-    "poster": "/component-previews/study-skill-frames.jpg",
-    "preview": "/components/study-skill-frames/",
+    "poster": "/component-previews/video-frame-extraction-demo.jpg",
+    "preview": "/components/video-frame-extraction-demo/",
     "catalogPosition": 68,
     "tier": "pro",
-    "clip": "/component-previews/study-skill-frames.mp4"
+    "clip": "/component-previews/video-frame-extraction-demo.mp4"
   },
   {
-    "id": "study-media-workspace",
+    "id": "media-library-inspector",
     "name": "Media Library Inspector",
     "type": "Media Workspace",
     "category": "Galleries & Layouts",
@@ -1554,7 +1524,6 @@
         "company": "fal"
       }
     ],
-    "origin": "Imported from video-components (MediaWorkspace).",
     "appearance": [
       "Dark UI",
       "Photographic"
@@ -1567,20 +1536,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
     "frames": 180,
     "posterFrame": 117,
-    "poster": "/component-previews/study-media-workspace.jpg",
-    "preview": "/components/study-media-workspace/",
+    "poster": "/component-previews/media-library-inspector.jpg",
+    "preview": "/components/media-library-inspector/",
     "catalogPosition": 82,
     "tier": "pro",
-    "clip": "/component-previews/study-media-workspace.mp4"
+    "clip": "/component-previews/media-library-inspector.mp4"
   },
   {
-    "id": "study-key-field3d",
+    "id": "3d-sequencer-key-grid",
     "name": "3D Sequencer Key Grid",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -1630,7 +1598,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (KeyField3D).",
     "appearance": [
       "Dimensional",
       "Playful",
@@ -1644,20 +1611,19 @@
       "Feature demo"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-themed primitive",
     "runtime": "WebGL",
     "fps": 30,
     "frames": 180,
     "posterFrame": 117,
-    "poster": "/component-previews/study-key-field3d.jpg",
-    "preview": "/components/study-key-field3d/",
+    "poster": "/component-previews/3d-sequencer-key-grid.jpg",
+    "preview": "/components/3d-sequencer-key-grid/",
     "catalogPosition": 91,
     "tier": "pro",
-    "clip": "/component-previews/study-key-field3d.mp4"
+    "clip": "/component-previews/3d-sequencer-key-grid.mp4"
   },
   {
-    "id": "study-mosaic-pixelation",
+    "id": "mosaic-pixel-transition",
     "name": "Mosaic Pixel Transition",
     "type": "Mosaic Transition",
     "category": "Transitions & Effects",
@@ -1705,7 +1671,6 @@
         "company": "TasteGraph"
       }
     ],
-    "origin": "Imported from video-components (mosaic-pixelation).",
     "appearance": [
       "Pixel art",
       "Photographic",
@@ -1719,24 +1684,23 @@
       "Scene transition"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Preset family",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 90,
     "posterFrame": 30,
-    "poster": "/component-previews/study-mosaic-pixelation.jpg",
-    "preview": "/components/study-mosaic-pixelation/",
+    "poster": "/component-previews/mosaic-pixel-transition.jpg",
+    "preview": "/components/mosaic-pixel-transition/",
     "catalogPosition": 95,
     "tier": "pro",
-    "clip": "/component-previews/study-mosaic-pixelation.mp4",
+    "clip": "/component-previews/mosaic-pixel-transition.mp4",
     "presets": [
       {
         "id": "blocks",
         "name": "Block pixelation",
         "sourceName": "Mosaic Pixel Transition",
         "tier": "pro",
-        "clip": "/component-previews/study-mosaic-pixelation.mp4"
+        "clip": "/component-previews/mosaic-pixel-transition.mp4"
       },
       {
         "id": "tiles",
@@ -1744,12 +1708,12 @@
         "sourceId": "study-tastegraph-09",
         "sourceName": "Mosaic handoff",
         "tier": "pro",
-        "clip": "/component-previews/study-mosaic-pixelation--tiles.mp4"
+        "clip": "/component-previews/mosaic-pixel-transition--tiles.mp4"
       }
     ]
   },
   {
-    "id": "study-context-mascot",
+    "id": "mascot-card-orbit",
     "name": "Mascot Card Orbit",
     "type": "Context Mascot",
     "category": "Agents & Prompts",
@@ -1800,7 +1764,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (ContextMascot).",
     "appearance": [
       "Playful",
       "Illustrated",
@@ -1813,24 +1776,23 @@
       "Product reveal"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Preset family",
     "runtime": "SVG",
     "fps": 30,
     "frames": 116,
     "posterFrame": 40,
-    "poster": "/component-previews/study-context-mascot.jpg",
-    "preview": "/components/study-context-mascot/",
+    "poster": "/component-previews/mascot-card-orbit.jpg",
+    "preview": "/components/mascot-card-orbit/",
     "catalogPosition": 100,
     "tier": "pro",
-    "clip": "/component-previews/study-context-mascot.mp4",
+    "clip": "/component-previews/mascot-card-orbit.mp4",
     "presets": [
       {
         "id": "orbit",
         "name": "Stable orbit",
         "sourceName": "Mascot Card Orbit",
         "tier": "pro",
-        "clip": "/component-previews/study-context-mascot.mp4"
+        "clip": "/component-previews/mascot-card-orbit.mp4"
       },
       {
         "id": "push-fade",
@@ -1838,12 +1800,12 @@
         "sourceId": "study-nectar-14",
         "sourceName": "Mascot surrounded by posts and text chips",
         "tier": "pro",
-        "clip": "/component-previews/study-context-mascot--push-fade.mp4"
+        "clip": "/component-previews/mascot-card-orbit--push-fade.mp4"
       }
     ]
   },
   {
-    "id": "study-evidence-workspace",
+    "id": "ai-evidence-gallery",
     "name": "AI Evidence Gallery",
     "type": "Evidence Workspace",
     "category": "Product UI & Devices",
@@ -1894,7 +1856,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (EvidenceWorkspace).",
     "appearance": [
       "Photographic",
       "Light UI"
@@ -1906,20 +1867,19 @@
       "UI walkthrough"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
     "frames": 108,
     "posterFrame": 62,
-    "poster": "/component-previews/study-evidence-workspace.jpg",
-    "preview": "/components/study-evidence-workspace/",
+    "poster": "/component-previews/ai-evidence-gallery.jpg",
+    "preview": "/components/ai-evidence-gallery/",
     "catalogPosition": 101,
     "tier": "pro",
-    "clip": "/component-previews/study-evidence-workspace.mp4"
+    "clip": "/component-previews/ai-evidence-gallery.mp4"
   },
   {
-    "id": "study-day-night-workspace",
+    "id": "day-to-night-laptop-desk",
     "name": "Day-to-Night Laptop Desk",
     "type": "Day Night Workspace",
     "category": "Product UI & Devices",
@@ -1970,7 +1930,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (DayNightWorkspace).",
     "appearance": [
       "Cinematic",
       "Photographic"
@@ -1982,20 +1941,19 @@
       "Product showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
     "frames": 157,
     "posterFrame": 77,
-    "poster": "/component-previews/study-day-night-workspace.jpg",
-    "preview": "/components/study-day-night-workspace/",
+    "poster": "/component-previews/day-to-night-laptop-desk.jpg",
+    "preview": "/components/day-to-night-laptop-desk/",
     "catalogPosition": 102,
     "tier": "pro",
-    "clip": "/component-previews/study-day-night-workspace.mp4"
+    "clip": "/component-previews/day-to-night-laptop-desk.mp4"
   },
   {
-    "id": "study-campaign-collage",
+    "id": "campaign-mood-board",
     "name": "Campaign Mood Board",
     "type": "Campaign Collage",
     "category": "Galleries & Layouts",
@@ -2050,7 +2008,6 @@
         "company": "Higgsfield"
       }
     ],
-    "origin": "Imported from video-components (CampaignCollage).",
     "appearance": [
       "Collage",
       "Photographic",
@@ -2065,24 +2022,23 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Preset family",
     "runtime": "SVG",
     "fps": 30,
     "frames": 116,
     "posterFrame": 43,
-    "poster": "/component-previews/study-campaign-collage.jpg",
-    "preview": "/components/study-campaign-collage/",
+    "poster": "/component-previews/campaign-mood-board.jpg",
+    "preview": "/components/campaign-mood-board/",
     "catalogPosition": 103,
     "tier": "pro",
-    "clip": "/component-previews/study-campaign-collage.mp4",
+    "clip": "/component-previews/campaign-mood-board.mp4",
     "presets": [
       {
         "id": "spread",
         "name": "Outward spread",
         "sourceName": "Campaign Mood Board",
         "tier": "pro",
-        "clip": "/component-previews/study-campaign-collage.mp4"
+        "clip": "/component-previews/campaign-mood-board.mp4"
       },
       {
         "id": "cluster",
@@ -2090,12 +2046,12 @@
         "sourceId": "study-supercomputer-02",
         "sourceName": "Photos close around an entire campaign",
         "tier": "pro",
-        "clip": "/component-previews/study-campaign-collage--cluster.mp4"
+        "clip": "/component-previews/campaign-mood-board--cluster.mp4"
       }
     ]
   },
   {
-    "id": "study-approval-workflow",
+    "id": "creative-approval-card",
     "name": "Creative Approval Card",
     "type": "Approval Workflow",
     "category": "Product UI & Devices",
@@ -2146,7 +2102,6 @@
         "company": "Higgsfield"
       }
     ],
-    "origin": "Imported from video-components (ApprovalWorkflow).",
     "appearance": [
       "Collage",
       "Photographic"
@@ -2159,24 +2114,23 @@
       "Workflow step"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Preset family",
     "runtime": "SVG",
     "fps": 30,
     "frames": 108,
     "posterFrame": 36,
-    "poster": "/component-previews/study-approval-workflow.jpg",
-    "preview": "/components/study-approval-workflow/",
+    "poster": "/component-previews/creative-approval-card.jpg",
+    "preview": "/components/creative-approval-card/",
     "catalogPosition": 104,
     "tier": "pro",
-    "clip": "/component-previews/study-approval-workflow.mp4",
+    "clip": "/component-previews/creative-approval-card.mp4",
     "presets": [
       {
         "id": "compact",
         "name": "Compact fan",
         "sourceName": "Creative Approval Card",
         "tier": "pro",
-        "clip": "/component-previews/study-approval-workflow.mp4"
+        "clip": "/component-previews/creative-approval-card.mp4"
       },
       {
         "id": "ripple",
@@ -2184,12 +2138,12 @@
         "sourceId": "study-supercomputer-07",
         "sourceName": "Light gradient and approved media fan",
         "tier": "pro",
-        "clip": "/component-previews/study-approval-workflow--ripple.mp4"
+        "clip": "/component-previews/creative-approval-card--ripple.mp4"
       }
     ]
   },
   {
-    "id": "study-raycast-03",
+    "id": "backlit-keyboard-shortcut",
     "name": "Backlit Keyboard Shortcut",
     "type": "Keyboard Shortcut",
     "category": "Product UI & Devices",
@@ -2236,7 +2190,6 @@
         "company": "Raycast"
       }
     ],
-    "origin": "Imported from video-components (raycast-03).",
     "appearance": [
       "Dark UI",
       "Neon",
@@ -2250,20 +2203,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
     "frames": 120,
     "posterFrame": 78,
-    "poster": "/component-previews/study-raycast-03.jpg",
-    "preview": "/components/study-raycast-03/",
+    "poster": "/component-previews/backlit-keyboard-shortcut.jpg",
+    "preview": "/components/backlit-keyboard-shortcut/",
     "catalogPosition": 107,
     "tier": "pro",
-    "clip": "/component-previews/study-raycast-03.mp4"
+    "clip": "/component-previews/backlit-keyboard-shortcut.mp4"
   },
   {
-    "id": "study-raycast-06",
+    "id": "folder-search-results",
     "name": "Folder Search Results",
     "type": "File Browser",
     "category": "Product UI & Devices",
@@ -2305,7 +2257,6 @@
         "company": "Raycast"
       }
     ],
-    "origin": "Imported from video-components (raycast-06).",
     "appearance": [
       "Dark UI",
       "Technical"
@@ -2318,20 +2269,19 @@
       "UI walkthrough"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
     "frames": 152,
     "posterFrame": 113,
-    "poster": "/component-previews/study-raycast-06.jpg",
-    "preview": "/components/study-raycast-06/",
+    "poster": "/component-previews/folder-search-results.jpg",
+    "preview": "/components/folder-search-results/",
     "catalogPosition": 110,
     "tier": "pro",
-    "clip": "/component-previews/study-raycast-06.mp4"
+    "clip": "/component-previews/folder-search-results.mp4"
   },
   {
-    "id": "study-raycast-08",
+    "id": "app-launcher-search-results",
     "name": "App Launcher Search Results",
     "type": "Command Palette",
     "category": "Product UI & Devices",
@@ -2372,7 +2322,6 @@
         "company": "Raycast"
       }
     ],
-    "origin": "Imported from video-components (raycast-08).",
     "appearance": [
       "Dark UI",
       "Technical"
@@ -2385,20 +2334,19 @@
       "UI walkthrough"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 60,
     "frames": 94,
     "posterFrame": 93,
-    "poster": "/component-previews/study-raycast-08.jpg",
-    "preview": "/components/study-raycast-08/",
+    "poster": "/component-previews/app-launcher-search-results.jpg",
+    "preview": "/components/app-launcher-search-results/",
     "catalogPosition": 111,
     "tier": "pro",
-    "clip": "/component-previews/study-raycast-08.mp4"
+    "clip": "/component-previews/app-launcher-search-results.mp4"
   },
   {
-    "id": "study-shipper-06",
+    "id": "car-rental-storefront-grid",
     "name": "Car Rental Storefront Grid",
     "type": "Media Gallery",
     "category": "Galleries & Layouts",
@@ -2439,7 +2387,6 @@
         "company": "Shipper"
       }
     ],
-    "origin": "Imported from video-components (shipper-06).",
     "appearance": [
       "Light UI",
       "Photographic"
@@ -2452,20 +2399,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 24,
     "frames": 37,
     "posterFrame": 36,
-    "poster": "/component-previews/study-shipper-06.jpg",
-    "preview": "/components/study-shipper-06/",
+    "poster": "/component-previews/car-rental-storefront-grid.jpg",
+    "preview": "/components/car-rental-storefront-grid/",
     "catalogPosition": 115,
     "tier": "pro",
-    "clip": "/component-previews/study-shipper-06.mp4"
+    "clip": "/component-previews/car-rental-storefront-grid.mp4"
   },
   {
-    "id": "study-cinetic-01",
+    "id": "3d-keyboard-announcement",
     "name": "3D Keyboard Announcement",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -2513,7 +2459,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-01).",
     "appearance": [
       "Dimensional",
       "Playful",
@@ -2528,20 +2473,19 @@
       "Product reveal"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 186,
     "posterFrame": 185,
-    "poster": "/component-previews/study-cinetic-01.jpg",
-    "preview": "/components/study-cinetic-01/",
+    "poster": "/component-previews/3d-keyboard-announcement.jpg",
+    "preview": "/components/3d-keyboard-announcement/",
     "catalogPosition": 135,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-01.mp4"
+    "clip": "/component-previews/3d-keyboard-announcement.mp4"
   },
   {
-    "id": "study-cinetic-02",
+    "id": "3d-version-number-reveal",
     "name": "3D Version Number Reveal",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -2589,7 +2533,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-02).",
     "appearance": [
       "Dimensional",
       "Playful",
@@ -2603,20 +2546,19 @@
       "Product reveal"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 256,
     "posterFrame": 185,
-    "poster": "/component-previews/study-cinetic-02.jpg",
-    "preview": "/components/study-cinetic-02/",
+    "poster": "/component-previews/3d-version-number-reveal.jpg",
+    "preview": "/components/3d-version-number-reveal/",
     "catalogPosition": 136,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-02.mp4"
+    "clip": "/component-previews/3d-version-number-reveal.mp4"
   },
   {
-    "id": "study-cinetic-03",
+    "id": "sequencer-caption-entrance",
     "name": "Sequencer Caption Entrance",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -2664,7 +2606,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-03).",
     "appearance": [
       "Dimensional",
       "Technical"
@@ -2677,20 +2618,19 @@
       "Section title"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 130,
     "posterFrame": 129,
-    "poster": "/component-previews/study-cinetic-03.jpg",
-    "preview": "/components/study-cinetic-03/",
+    "poster": "/component-previews/sequencer-caption-entrance.jpg",
+    "preview": "/components/sequencer-caption-entrance/",
     "catalogPosition": 137,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-03.mp4"
+    "clip": "/component-previews/sequencer-caption-entrance.mp4"
   },
   {
-    "id": "study-cinetic-04",
+    "id": "playhead-word-reveal",
     "name": "Playhead Word Reveal",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -2738,7 +2678,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-04).",
     "appearance": [
       "Dimensional",
       "Technical"
@@ -2751,20 +2690,19 @@
       "Section title"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 254,
     "posterFrame": 136,
-    "poster": "/component-previews/study-cinetic-04.jpg",
-    "preview": "/components/study-cinetic-04/",
+    "poster": "/component-previews/playhead-word-reveal.jpg",
+    "preview": "/components/playhead-word-reveal/",
     "catalogPosition": 138,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-04.mp4"
+    "clip": "/component-previews/playhead-word-reveal.mp4"
   },
   {
-    "id": "study-cinetic-05",
+    "id": "3d-note-grid-scan",
     "name": "3D Note Grid Scan",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -2812,7 +2750,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-05).",
     "appearance": [
       "Dimensional",
       "Technical"
@@ -2825,20 +2762,19 @@
       "Feature demo"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 207,
     "posterFrame": 147,
-    "poster": "/component-previews/study-cinetic-05.jpg",
-    "preview": "/components/study-cinetic-05/",
+    "poster": "/component-previews/3d-note-grid-scan.jpg",
+    "preview": "/components/3d-note-grid-scan/",
     "catalogPosition": 139,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-05.mp4"
+    "clip": "/component-previews/3d-note-grid-scan.mp4"
   },
   {
-    "id": "study-cinetic-06",
+    "id": "low-angle-keyboard-flyover",
     "name": "Low-Angle Keyboard Flyover",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -2886,7 +2822,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-06).",
     "appearance": [
       "Cinematic",
       "Dimensional",
@@ -2900,20 +2835,19 @@
       "Product showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 130,
     "posterFrame": 84,
-    "poster": "/component-previews/study-cinetic-06.jpg",
-    "preview": "/components/study-cinetic-06/",
+    "poster": "/component-previews/low-angle-keyboard-flyover.jpg",
+    "preview": "/components/low-angle-keyboard-flyover/",
     "catalogPosition": 140,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-06.mp4"
+    "clip": "/component-previews/low-angle-keyboard-flyover.mp4"
   },
   {
-    "id": "study-cinetic-07",
+    "id": "audio-logo-cutaway",
     "name": "Audio Logo Cutaway",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -2961,7 +2895,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-07).",
     "appearance": [
       "Dimensional",
       "Playful",
@@ -2975,20 +2908,19 @@
       "Brand reveal"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 141,
     "posterFrame": 104,
-    "poster": "/component-previews/study-cinetic-07.jpg",
-    "preview": "/components/study-cinetic-07/",
+    "poster": "/component-previews/audio-logo-cutaway.jpg",
+    "preview": "/components/audio-logo-cutaway/",
     "catalogPosition": 141,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-07.mp4"
+    "clip": "/component-previews/audio-logo-cutaway.mp4"
   },
   {
-    "id": "study-cinetic-08",
+    "id": "rising-sequencer-columns",
     "name": "Rising Sequencer Columns",
     "type": "Key Field3D",
     "category": "Product UI & Devices",
@@ -3036,7 +2968,6 @@
         "company": "Cinetic"
       }
     ],
-    "origin": "Imported from video-components (cinetic-08).",
     "appearance": [
       "Dimensional",
       "Technical"
@@ -3049,20 +2980,19 @@
       "Feature demo"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "Three.js",
     "fps": 60,
     "frames": 201,
     "posterFrame": 137,
-    "poster": "/component-previews/study-cinetic-08.jpg",
-    "preview": "/components/study-cinetic-08/",
+    "poster": "/component-previews/rising-sequencer-columns.jpg",
+    "preview": "/components/rising-sequencer-columns/",
     "catalogPosition": 142,
     "tier": "pro",
-    "clip": "/component-previews/study-cinetic-08.mp4"
+    "clip": "/component-previews/rising-sequencer-columns.mp4"
   },
   {
-    "id": "study-ramp-02",
+    "id": "expense-amount-counters",
     "name": "Expense Amount Counters",
     "type": "Pixel Field",
     "category": "Data & Proof",
@@ -3111,7 +3041,6 @@
         "company": "Ramp"
       }
     ],
-    "origin": "Imported from video-components (ramp-02).",
     "appearance": [
       "Light UI",
       "Pixel art",
@@ -3124,20 +3053,19 @@
       "Metric highlight"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 30,
     "frames": 47,
     "posterFrame": 46,
-    "poster": "/component-previews/study-ramp-02.jpg",
-    "preview": "/components/study-ramp-02/",
+    "poster": "/component-previews/expense-amount-counters.jpg",
+    "preview": "/components/expense-amount-counters/",
     "catalogPosition": 144,
     "tier": "pro",
-    "clip": "/component-previews/study-ramp-02.mp4"
+    "clip": "/component-previews/expense-amount-counters.mp4"
   },
   {
-    "id": "study-ramp-04",
+    "id": "outlined-expense-headline",
     "name": "Outlined Expense Headline",
     "type": "Masked Headline",
     "category": "Text & Titles",
@@ -3183,7 +3111,6 @@
         "company": "Ramp"
       }
     ],
-    "origin": "Imported from video-components (ramp-04).",
     "appearance": [
       "Dark background",
       "Bold typography"
@@ -3195,20 +3122,19 @@
       "Problem statement"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 31,
     "posterFrame": 20,
-    "poster": "/component-previews/study-ramp-04.jpg",
-    "preview": "/components/study-ramp-04/",
+    "poster": "/component-previews/outlined-expense-headline.jpg",
+    "preview": "/components/outlined-expense-headline/",
     "catalogPosition": 146,
     "tier": "pro",
-    "clip": "/component-previews/study-ramp-04.mp4"
+    "clip": "/component-previews/outlined-expense-headline.mp4"
   },
   {
-    "id": "study-ramp-09",
+    "id": "expense-workflow-diagram",
     "name": "Expense Workflow Diagram",
     "type": "Node Graph",
     "category": "Data & Proof",
@@ -3255,7 +3181,6 @@
         "company": "Ramp"
       }
     ],
-    "origin": "Imported from video-components (ramp-09).",
     "appearance": [
       "Dark UI",
       "Dark background",
@@ -3268,20 +3193,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 65,
     "posterFrame": 42,
-    "poster": "/component-previews/study-ramp-09.jpg",
-    "preview": "/components/study-ramp-09/",
+    "poster": "/component-previews/expense-workflow-diagram.jpg",
+    "preview": "/components/expense-workflow-diagram/",
     "catalogPosition": 148,
     "tier": "pro",
-    "clip": "/component-previews/study-ramp-09.mp4"
+    "clip": "/component-previews/expense-workflow-diagram.mp4"
   },
   {
-    "id": "study-ramp-12",
+    "id": "code-bracket-text-reveal",
     "name": "Code Bracket Text Reveal",
     "type": "Masked Headline",
     "category": "Text & Titles",
@@ -3327,7 +3251,6 @@
         "company": "Ramp"
       }
     ],
-    "origin": "Imported from video-components (ramp-12).",
     "appearance": [
       "Dark background",
       "Bold typography"
@@ -3339,20 +3262,19 @@
       "Section title"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 69,
     "posterFrame": 45,
-    "poster": "/component-previews/study-ramp-12.jpg",
-    "preview": "/components/study-ramp-12/",
+    "poster": "/component-previews/code-bracket-text-reveal.jpg",
+    "preview": "/components/code-bracket-text-reveal/",
     "catalogPosition": 151,
     "tier": "pro",
-    "clip": "/component-previews/study-ramp-12.mp4"
+    "clip": "/component-previews/code-bracket-text-reveal.mp4"
   },
   {
-    "id": "study-pulse-14",
+    "id": "content-source-connection-graph",
     "name": "Content Source Connection Graph",
     "type": "Node Graph",
     "category": "Data & Proof",
@@ -3399,7 +3321,6 @@
         "company": "Pulse"
       }
     ],
-    "origin": "Imported from video-components (pulse-14).",
     "appearance": [
       "Light UI",
       "Diagrammatic"
@@ -3411,20 +3332,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 68,
     "posterFrame": 41,
-    "poster": "/component-previews/study-pulse-14.jpg",
-    "preview": "/components/study-pulse-14/",
+    "poster": "/component-previews/content-source-connection-graph.jpg",
+    "preview": "/components/content-source-connection-graph/",
     "catalogPosition": 166,
     "tier": "pro",
-    "clip": "/component-previews/study-pulse-14.mp4"
+    "clip": "/component-previews/content-source-connection-graph.mp4"
   },
   {
-    "id": "study-pulse-18",
+    "id": "platform-revenue-charts",
     "name": "Platform Revenue Charts",
     "type": "Attribution Dashboard",
     "category": "Data & Proof",
@@ -3471,7 +3391,6 @@
         "company": "Pulse"
       }
     ],
-    "origin": "Imported from video-components (pulse-18).",
     "appearance": [
       "Light UI",
       "Dashboard"
@@ -3484,20 +3403,19 @@
       "Comparison"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 64,
     "posterFrame": 63,
-    "poster": "/component-previews/study-pulse-18.jpg",
-    "preview": "/components/study-pulse-18/",
+    "poster": "/component-previews/platform-revenue-charts.jpg",
+    "preview": "/components/platform-revenue-charts/",
     "catalogPosition": 169,
     "tier": "pro",
-    "clip": "/component-previews/study-pulse-18.mp4"
+    "clip": "/component-previews/platform-revenue-charts.mp4"
   },
   {
-    "id": "study-pulse-19",
+    "id": "lead-tracking-table",
     "name": "Lead Tracking Table",
     "type": "Data Table",
     "category": "Data & Proof",
@@ -3540,7 +3458,6 @@
         "company": "Pulse"
       }
     ],
-    "origin": "Imported from video-components (pulse-19).",
     "appearance": [
       "Light UI",
       "Dashboard"
@@ -3553,20 +3470,19 @@
       "Feature demo"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 46,
     "posterFrame": 45,
-    "poster": "/component-previews/study-pulse-19.jpg",
-    "preview": "/components/study-pulse-19/",
+    "poster": "/component-previews/lead-tracking-table.jpg",
+    "preview": "/components/lead-tracking-table/",
     "catalogPosition": 170,
     "tier": "pro",
-    "clip": "/component-previews/study-pulse-19.mp4"
+    "clip": "/component-previews/lead-tracking-table.mp4"
   },
   {
-    "id": "study-pulse-27",
+    "id": "pulse-tagline-end-card",
     "name": "Pulse Tagline End Card",
     "type": "Brand Lockup",
     "category": "Logos & Identity",
@@ -3618,7 +3534,6 @@
         "company": "Pulse"
       }
     ],
-    "origin": "Imported from video-components (pulse-27).",
     "appearance": [
       "Dark background",
       "Minimal"
@@ -3630,20 +3545,19 @@
       "End card"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 95,
     "posterFrame": 62,
-    "poster": "/component-previews/study-pulse-27.jpg",
-    "preview": "/components/study-pulse-27/",
+    "poster": "/component-previews/pulse-tagline-end-card.jpg",
+    "preview": "/components/pulse-tagline-end-card/",
     "catalogPosition": 176,
     "tier": "pro",
-    "clip": "/component-previews/study-pulse-27.mp4"
+    "clip": "/component-previews/pulse-tagline-end-card.mp4"
   },
   {
-    "id": "study-forge-05",
+    "id": "storefront-concept-gallery",
     "name": "Storefront Concept Gallery",
     "type": "Media Gallery",
     "category": "Galleries & Layouts",
@@ -3693,7 +3607,6 @@
         "company": "Bolt.new"
       }
     ],
-    "origin": "Imported from video-components (forge-05).",
     "appearance": [
       "Collage",
       "Photographic"
@@ -3706,20 +3619,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 60,
     "frames": 92,
     "posterFrame": 91,
-    "poster": "/component-previews/study-forge-05.jpg",
-    "preview": "/components/study-forge-05/",
+    "poster": "/component-previews/storefront-concept-gallery.jpg",
+    "preview": "/components/storefront-concept-gallery/",
     "catalogPosition": 181,
     "tier": "pro",
-    "clip": "/component-previews/study-forge-05.mp4"
+    "clip": "/component-previews/storefront-concept-gallery.mp4"
   },
   {
-    "id": "study-forge-06",
+    "id": "storefront-design-preview",
     "name": "Storefront Design Preview",
     "type": "Media Workspace",
     "category": "Galleries & Layouts",
@@ -3770,7 +3682,6 @@
         "company": "Bolt.new"
       }
     ],
-    "origin": "Imported from video-components (forge-06).",
     "appearance": [
       "Photographic",
       "Bold typography"
@@ -3782,20 +3693,19 @@
       "Product showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
     "frames": 93,
     "posterFrame": 71,
-    "poster": "/component-previews/study-forge-06.jpg",
-    "preview": "/components/study-forge-06/",
+    "poster": "/component-previews/storefront-design-preview.jpg",
+    "preview": "/components/storefront-design-preview/",
     "catalogPosition": 182,
     "tier": "pro",
-    "clip": "/component-previews/study-forge-06.mp4"
+    "clip": "/component-previews/storefront-design-preview.mp4"
   },
   {
-    "id": "study-forge-13",
+    "id": "website-showcase-grid",
     "name": "Website Showcase Grid",
     "type": "Media Gallery",
     "category": "Galleries & Layouts",
@@ -3845,7 +3755,6 @@
         "company": "Bolt.new"
       }
     ],
-    "origin": "Imported from video-components (forge-13).",
     "appearance": [
       "Collage",
       "Photographic"
@@ -3857,20 +3766,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
     "frames": 108,
     "posterFrame": 58,
-    "poster": "/component-previews/study-forge-13.jpg",
-    "preview": "/components/study-forge-13/",
+    "poster": "/component-previews/website-showcase-grid.jpg",
+    "preview": "/components/website-showcase-grid/",
     "catalogPosition": 186,
     "tier": "pro",
-    "clip": "/component-previews/study-forge-13.mp4"
+    "clip": "/component-previews/website-showcase-grid.mp4"
   },
   {
-    "id": "study-forge-14",
+    "id": "pro-plan-offer-reveal",
     "name": "Pro Plan Offer Reveal",
     "type": "Word Reveal",
     "category": "Text & Titles",
@@ -3919,7 +3827,6 @@
         "company": "Bolt.new"
       }
     ],
-    "origin": "Imported from video-components (forge-14).",
     "appearance": [
       "Gradient",
       "Bold typography"
@@ -3932,20 +3839,19 @@
       "Call to action"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 60,
     "frames": 131,
     "posterFrame": 25,
-    "poster": "/component-previews/study-forge-14.jpg",
-    "preview": "/components/study-forge-14/",
+    "poster": "/component-previews/pro-plan-offer-reveal.jpg",
+    "preview": "/components/pro-plan-offer-reveal/",
     "catalogPosition": 187,
     "tier": "pro",
-    "clip": "/component-previews/study-forge-14.mp4"
+    "clip": "/component-previews/pro-plan-offer-reveal.mp4"
   },
   {
-    "id": "study-forge-16",
+    "id": "bolt-closing-wordmark",
     "name": "Bolt Closing Wordmark",
     "type": "Brand Lockup",
     "category": "Logos & Identity",
@@ -3997,7 +3903,6 @@
         "company": "Bolt.new"
       }
     ],
-    "origin": "Imported from video-components (forge-16).",
     "appearance": [
       "Gradient",
       "Glossy"
@@ -4010,20 +3915,19 @@
       "End card"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
     "frames": 121,
     "posterFrame": 75,
-    "poster": "/component-previews/study-forge-16.jpg",
-    "preview": "/components/study-forge-16/",
+    "poster": "/component-previews/bolt-closing-wordmark.jpg",
+    "preview": "/components/bolt-closing-wordmark/",
     "catalogPosition": 188,
     "tier": "pro",
-    "clip": "/component-previews/study-forge-16.mp4"
+    "clip": "/component-previews/bolt-closing-wordmark.mp4"
   },
   {
-    "id": "study-jusk-16",
+    "id": "gradient-closing-headline",
     "name": "Gradient Closing Headline",
     "type": "Word Reveal",
     "category": "Text & Titles",
@@ -4072,7 +3976,6 @@
         "company": "Jusk"
       }
     ],
-    "origin": "Imported from video-components (jusk-16).",
     "appearance": [
       "Gradient",
       "Restrained"
@@ -4084,20 +3987,19 @@
       "End card"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 29.97002997002997,
     "frames": 12,
     "posterFrame": 9,
-    "poster": "/component-previews/study-jusk-16.jpg",
-    "preview": "/components/study-jusk-16/",
+    "poster": "/component-previews/gradient-closing-headline.jpg",
+    "preview": "/components/gradient-closing-headline/",
     "catalogPosition": 203,
     "tier": "pro",
-    "clip": "/component-previews/study-jusk-16.mp4"
+    "clip": "/component-previews/gradient-closing-headline.mp4"
   },
   {
-    "id": "study-vercel-01",
+    "id": "build-status-chat-prompt",
     "name": "Build Status Chat Prompt",
     "type": "Prompt Composer",
     "category": "Agents & Prompts",
@@ -4144,7 +4046,6 @@
         "company": "Vercel"
       }
     ],
-    "origin": "Imported from video-components (vercel-01).",
     "appearance": [
       "Light UI",
       "Minimal"
@@ -4156,20 +4057,19 @@
       "Workflow step"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 89,
     "posterFrame": 57,
-    "poster": "/component-previews/study-vercel-01.jpg",
-    "preview": "/components/study-vercel-01/",
+    "poster": "/component-previews/build-status-chat-prompt.jpg",
+    "preview": "/components/build-status-chat-prompt/",
     "catalogPosition": 204,
     "tier": "pro",
-    "clip": "/component-previews/study-vercel-01.mp4"
+    "clip": "/component-previews/build-status-chat-prompt.mp4"
   },
   {
-    "id": "study-oneplace-01",
+    "id": "branching-signal-paths",
     "name": "Branching Signal Paths",
     "type": "Node Graph",
     "category": "Data & Proof",
@@ -4216,7 +4116,6 @@
         "company": "OpenAI"
       }
     ],
-    "origin": "Imported from video-components (oneplace-01).",
     "appearance": [
       "Dark UI",
       "Diagrammatic"
@@ -4228,20 +4127,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 230,
     "posterFrame": 149,
-    "poster": "/component-previews/study-oneplace-01.jpg",
-    "preview": "/components/study-oneplace-01/",
+    "poster": "/component-previews/branching-signal-paths.jpg",
+    "preview": "/components/branching-signal-paths/",
     "catalogPosition": 208,
     "tier": "pro",
-    "clip": "/component-previews/study-oneplace-01.mp4"
+    "clip": "/component-previews/branching-signal-paths.mp4"
   },
   {
-    "id": "study-oneplace-05",
+    "id": "animated-code-editor",
     "name": "Animated Code Editor",
     "type": "Code Editor",
     "category": "Product UI & Devices",
@@ -4284,7 +4182,6 @@
         "company": "OpenAI"
       }
     ],
-    "origin": "Imported from video-components (oneplace-05).",
     "appearance": [
       "Dark UI",
       "Technical"
@@ -4297,20 +4194,19 @@
       "Developer workflow"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 162,
     "posterFrame": 105,
-    "poster": "/component-previews/study-oneplace-05.jpg",
-    "preview": "/components/study-oneplace-05/",
+    "poster": "/component-previews/animated-code-editor.jpg",
+    "preview": "/components/animated-code-editor/",
     "catalogPosition": 211,
     "tier": "pro",
-    "clip": "/component-previews/study-oneplace-05.mp4"
+    "clip": "/component-previews/animated-code-editor.mp4"
   },
   {
-    "id": "study-oneplace-07",
+    "id": "branching-context-tree",
     "name": "Branching Context Tree",
     "type": "Node Graph",
     "category": "Data & Proof",
@@ -4357,7 +4253,6 @@
         "company": "OpenAI"
       }
     ],
-    "origin": "Imported from video-components (oneplace-07).",
     "appearance": [
       "Diagrammatic",
       "Editorial"
@@ -4369,20 +4264,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
     "frames": 165,
     "posterFrame": 107,
-    "poster": "/component-previews/study-oneplace-07.jpg",
-    "preview": "/components/study-oneplace-07/",
+    "poster": "/component-previews/branching-context-tree.jpg",
+    "preview": "/components/branching-context-tree/",
     "catalogPosition": 212,
     "tier": "pro",
-    "clip": "/component-previews/study-oneplace-07.mp4"
+    "clip": "/component-previews/branching-context-tree.mp4"
   },
   {
-    "id": "study-tastegraph-02",
+    "id": "editorial-image-collage",
     "name": "Editorial Image Collage",
     "type": "Editorial Collage",
     "category": "Galleries & Layouts",
@@ -4428,7 +4322,6 @@
         "company": "TasteGraph"
       }
     ],
-    "origin": "Imported from video-components (tastegraph-02).",
     "appearance": [
       "Collage",
       "Editorial",
@@ -4442,20 +4335,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 15,
     "frames": 35,
     "posterFrame": 22,
-    "poster": "/component-previews/study-tastegraph-02.jpg",
-    "preview": "/components/study-tastegraph-02/",
+    "poster": "/component-previews/editorial-image-collage.jpg",
+    "preview": "/components/editorial-image-collage/",
     "catalogPosition": 215,
     "tier": "pro",
-    "clip": "/component-previews/study-tastegraph-02.mp4"
+    "clip": "/component-previews/editorial-image-collage.mp4"
   },
   {
-    "id": "study-tastegraph-04",
+    "id": "design-annotation-board",
     "name": "Design Annotation Board",
     "type": "Media Workspace",
     "category": "Galleries & Layouts",
@@ -4503,7 +4395,6 @@
         "company": "TasteGraph"
       }
     ],
-    "origin": "Imported from video-components (tastegraph-04).",
     "appearance": [
       "Photographic",
       "Collage"
@@ -4516,20 +4407,19 @@
       "UI walkthrough"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 15,
     "frames": 84,
     "posterFrame": 54,
-    "poster": "/component-previews/study-tastegraph-04.jpg",
-    "preview": "/components/study-tastegraph-04/",
+    "poster": "/component-previews/design-annotation-board.jpg",
+    "preview": "/components/design-annotation-board/",
     "catalogPosition": 217,
     "tier": "pro",
-    "clip": "/component-previews/study-tastegraph-04.mp4"
+    "clip": "/component-previews/design-annotation-board.mp4"
   },
   {
-    "id": "study-tastegraph-07",
+    "id": "design-critique-split-view",
     "name": "Design Critique Split View",
     "type": "Design Review",
     "category": "Product UI & Devices",
@@ -4571,7 +4461,6 @@
         "company": "TasteGraph"
       }
     ],
-    "origin": "Imported from video-components (tastegraph-07).",
     "appearance": [
       "Editorial",
       "Dark UI"
@@ -4583,20 +4472,19 @@
       "Proof point"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 15,
     "frames": 33,
     "posterFrame": 32,
-    "poster": "/component-previews/study-tastegraph-07.jpg",
-    "preview": "/components/study-tastegraph-07/",
+    "poster": "/component-previews/design-critique-split-view.jpg",
+    "preview": "/components/design-critique-split-view/",
     "catalogPosition": 220,
     "tier": "pro",
-    "clip": "/component-previews/study-tastegraph-07.mp4"
+    "clip": "/component-previews/design-critique-split-view.mp4"
   },
   {
-    "id": "study-tastegraph-08",
+    "id": "storyboard-selection-list",
     "name": "Storyboard Selection List",
     "type": "Media Gallery",
     "category": "Galleries & Layouts",
@@ -4643,7 +4531,6 @@
         "company": "TasteGraph"
       }
     ],
-    "origin": "Imported from video-components (tastegraph-08).",
     "appearance": [
       "Dark background",
       "Editorial"
@@ -4656,20 +4543,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 15,
     "frames": 33,
     "posterFrame": 32,
-    "poster": "/component-previews/study-tastegraph-08.jpg",
-    "preview": "/components/study-tastegraph-08/",
+    "poster": "/component-previews/storyboard-selection-list.jpg",
+    "preview": "/components/storyboard-selection-list/",
     "catalogPosition": 221,
     "tier": "pro",
-    "clip": "/component-previews/study-tastegraph-08.mp4"
+    "clip": "/component-previews/storyboard-selection-list.mp4"
   },
   {
-    "id": "study-tastegraph-10",
+    "id": "profile-silhouette-grid",
     "name": "Profile Silhouette Grid",
     "type": "Profile Grid",
     "category": "Galleries & Layouts",
@@ -4711,7 +4597,6 @@
         "company": "TasteGraph"
       }
     ],
-    "origin": "Imported from video-components (tastegraph-10).",
     "appearance": [
       "Dark background",
       "Monochrome",
@@ -4724,20 +4609,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 15,
     "frames": 42,
     "posterFrame": 27,
-    "poster": "/component-previews/study-tastegraph-10.jpg",
-    "preview": "/components/study-tastegraph-10/",
+    "poster": "/component-previews/profile-silhouette-grid.jpg",
+    "preview": "/components/profile-silhouette-grid/",
     "catalogPosition": 222,
     "tier": "pro",
-    "clip": "/component-previews/study-tastegraph-10.mp4"
+    "clip": "/component-previews/profile-silhouette-grid.mp4"
   },
   {
-    "id": "study-runinfra-01",
+    "id": "agent-context-history",
     "name": "Agent Context History",
     "type": "Tool Activity",
     "category": "Agents & Prompts",
@@ -4784,7 +4668,6 @@
         "company": "RunInfra"
       }
     ],
-    "origin": "Imported from video-components (runinfra-01).",
     "appearance": [
       "Light UI",
       "Technical"
@@ -4796,20 +4679,19 @@
       "Developer workflow"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 60,
     "frames": 238,
     "posterFrame": 237,
-    "poster": "/component-previews/study-runinfra-01.jpg",
-    "preview": "/components/study-runinfra-01/",
+    "poster": "/component-previews/agent-context-history.jpg",
+    "preview": "/components/agent-context-history/",
     "catalogPosition": 230,
     "tier": "pro",
-    "clip": "/component-previews/study-runinfra-01.mp4"
+    "clip": "/component-previews/agent-context-history.mp4"
   },
   {
-    "id": "study-runinfra-03",
+    "id": "session-highlight-reveal",
     "name": "Session Highlight Reveal",
     "type": "Masked Headline",
     "category": "Text & Titles",
@@ -4853,7 +4735,6 @@
         "company": "RunInfra"
       }
     ],
-    "origin": "Imported from video-components (runinfra-03).",
     "appearance": [
       "Minimal",
       "Light UI"
@@ -4866,20 +4747,19 @@
       "Section title"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "SVG",
     "fps": 60,
     "frames": 99,
     "posterFrame": 69,
-    "poster": "/component-previews/study-runinfra-03.jpg",
-    "preview": "/components/study-runinfra-03/",
+    "poster": "/component-previews/session-highlight-reveal.jpg",
+    "preview": "/components/session-highlight-reveal/",
     "catalogPosition": 231,
     "tier": "pro",
-    "clip": "/component-previews/study-runinfra-03.mp4"
+    "clip": "/component-previews/session-highlight-reveal.mp4"
   },
   {
-    "id": "study-runinfra-04",
+    "id": "warm-replica-routing-panel",
     "name": "Warm Replica Routing Panel",
     "type": "Cache Routing",
     "category": "Product UI & Devices",
@@ -4924,7 +4804,6 @@
         "company": "RunInfra"
       }
     ],
-    "origin": "Imported from video-components (runinfra-04).",
     "appearance": [
       "Dark UI",
       "Technical"
@@ -4937,20 +4816,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "SVG",
     "fps": 60,
     "frames": 80,
     "posterFrame": 49,
-    "poster": "/component-previews/study-runinfra-04.jpg",
-    "preview": "/components/study-runinfra-04/",
+    "poster": "/component-previews/warm-replica-routing-panel.jpg",
+    "preview": "/components/warm-replica-routing-panel/",
     "catalogPosition": 232,
     "tier": "pro",
-    "clip": "/component-previews/study-runinfra-04.mp4"
+    "clip": "/component-previews/warm-replica-routing-panel.mp4"
   },
   {
-    "id": "study-runinfra-05",
+    "id": "cache-routing-convergence",
     "name": "Cache Routing Convergence",
     "type": "Cache Routing",
     "category": "Data & Proof",
@@ -4995,7 +4873,6 @@
         "company": "RunInfra"
       }
     ],
-    "origin": "Imported from video-components (runinfra-05).",
     "appearance": [
       "Dark UI",
       "Diagrammatic"
@@ -5007,20 +4884,19 @@
       "Explainer"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 60,
     "frames": 92,
     "posterFrame": 91,
-    "poster": "/component-previews/study-runinfra-05.jpg",
-    "preview": "/components/study-runinfra-05/",
+    "poster": "/component-previews/cache-routing-convergence.jpg",
+    "preview": "/components/cache-routing-convergence/",
     "catalogPosition": 233,
     "tier": "pro",
-    "clip": "/component-previews/study-runinfra-05.mp4"
+    "clip": "/component-previews/cache-routing-convergence.mp4"
   },
   {
-    "id": "study-runinfra-07",
+    "id": "gpu-kernel-code-and-metrics",
     "name": "GPU Kernel Code and Metrics",
     "type": "Code Editor",
     "category": "Product UI & Devices",
@@ -5063,7 +4939,6 @@
         "company": "RunInfra"
       }
     ],
-    "origin": "Imported from video-components (runinfra-07).",
     "appearance": [
       "Light UI",
       "Technical"
@@ -5076,20 +4951,19 @@
       "Developer workflow"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source-motion reconstruction",
     "runtime": "SVG",
     "fps": 60,
     "frames": 95,
     "posterFrame": 63,
-    "poster": "/component-previews/study-runinfra-07.jpg",
-    "preview": "/components/study-runinfra-07/",
+    "poster": "/component-previews/gpu-kernel-code-and-metrics.jpg",
+    "preview": "/components/gpu-kernel-code-and-metrics/",
     "catalogPosition": 235,
     "tier": "pro",
-    "clip": "/component-previews/study-runinfra-07.mp4"
+    "clip": "/component-previews/gpu-kernel-code-and-metrics.mp4"
   },
   {
-    "id": "study-runinfra-10",
+    "id": "coding-plan-typewriter-title",
     "name": "Coding Plan Typewriter Title",
     "type": "Typewriter",
     "category": "Text & Titles",
@@ -5133,7 +5007,6 @@
         "company": "RunInfra"
       }
     ],
-    "origin": "Imported from video-components (runinfra-10).",
     "appearance": [
       "Minimal",
       "Light UI"
@@ -5146,20 +5019,19 @@
       "Section title"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 60,
     "frames": 158,
     "posterFrame": 157,
-    "poster": "/component-previews/study-runinfra-10.jpg",
-    "preview": "/components/study-runinfra-10/",
+    "poster": "/component-previews/coding-plan-typewriter-title.jpg",
+    "preview": "/components/coding-plan-typewriter-title/",
     "catalogPosition": 238,
     "tier": "pro",
-    "clip": "/component-previews/study-runinfra-10.mp4"
+    "clip": "/component-previews/coding-plan-typewriter-title.mp4"
   },
   {
-    "id": "study-nectar-01",
+    "id": "ai-mascot-introduction",
     "name": "AI Mascot Introduction",
     "type": "Context Mascot",
     "category": "Agents & Prompts",
@@ -5206,7 +5078,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-01).",
     "appearance": [
       "Illustrated",
       "Playful",
@@ -5221,20 +5092,19 @@
       "Product reveal"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
     "frames": 127,
     "posterFrame": 90,
-    "poster": "/component-previews/study-nectar-01.jpg",
-    "preview": "/components/study-nectar-01/",
+    "poster": "/component-previews/ai-mascot-introduction.jpg",
+    "preview": "/components/ai-mascot-introduction/",
     "catalogPosition": 245,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-01.mp4"
+    "clip": "/component-previews/ai-mascot-introduction.mp4"
   },
   {
-    "id": "study-nectar-02",
+    "id": "launch-monitoring-prompt",
     "name": "Launch Monitoring Prompt",
     "type": "Prompt Composer",
     "category": "Agents & Prompts",
@@ -5275,7 +5145,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-02).",
     "appearance": [
       "Light UI",
       "Restrained"
@@ -5287,20 +5156,19 @@
       "Workflow step"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 30,
     "frames": 170,
     "posterFrame": 169,
-    "poster": "/component-previews/study-nectar-02.jpg",
-    "preview": "/components/study-nectar-02/",
+    "poster": "/component-previews/launch-monitoring-prompt.jpg",
+    "preview": "/components/launch-monitoring-prompt/",
     "catalogPosition": 246,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-02.mp4"
+    "clip": "/component-previews/launch-monitoring-prompt.mp4"
   },
   {
-    "id": "study-nectar-04",
+    "id": "headline-to-laptop-transition",
     "name": "Headline to Laptop Transition",
     "type": "Day Night Workspace",
     "category": "Product UI & Devices",
@@ -5349,7 +5217,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-04).",
     "appearance": [
       "Cinematic",
       "Photographic",
@@ -5363,20 +5230,19 @@
       "Scene transition"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 30,
     "frames": 64,
     "posterFrame": 63,
-    "poster": "/component-previews/study-nectar-04.jpg",
-    "preview": "/components/study-nectar-04/",
+    "poster": "/component-previews/headline-to-laptop-transition.jpg",
+    "preview": "/components/headline-to-laptop-transition/",
     "catalogPosition": 247,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-04.mp4"
+    "clip": "/component-previews/headline-to-laptop-transition.mp4"
   },
   {
-    "id": "study-nectar-05",
+    "id": "morning-agent-reply",
     "name": "Morning Agent Reply",
     "type": "Day Night Workspace",
     "category": "Product UI & Devices",
@@ -5425,7 +5291,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-05).",
     "appearance": [
       "Cinematic",
       "Photographic",
@@ -5438,20 +5303,19 @@
       "Status feedback"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
     "frames": 67,
     "posterFrame": 33,
-    "poster": "/component-previews/study-nectar-05.jpg",
-    "preview": "/components/study-nectar-05/",
+    "poster": "/component-previews/morning-agent-reply.jpg",
+    "preview": "/components/morning-agent-reply/",
     "catalogPosition": 248,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-05.mp4"
+    "clip": "/component-previews/morning-agent-reply.mp4"
   },
   {
-    "id": "study-nectar-08",
+    "id": "creator-post-action-grid",
     "name": "Creator Post Action Grid",
     "type": "Media Gallery",
     "category": "Galleries & Layouts",
@@ -5492,7 +5356,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-08).",
     "appearance": [
       "Photographic",
       "Collage",
@@ -5505,20 +5368,19 @@
       "Feature demo"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
     "frames": 108,
     "posterFrame": 62,
-    "poster": "/component-previews/study-nectar-08.jpg",
-    "preview": "/components/study-nectar-08/",
+    "poster": "/component-previews/creator-post-action-grid.jpg",
+    "preview": "/components/creator-post-action-grid/",
     "catalogPosition": 249,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-08.mp4"
+    "clip": "/component-previews/creator-post-action-grid.mp4"
   },
   {
-    "id": "study-nectar-09",
+    "id": "scrolling-social-comment-feed",
     "name": "Scrolling Social Comment Feed",
     "type": "Comment Feed",
     "category": "Product UI & Devices",
@@ -5560,7 +5422,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-09).",
     "appearance": [
       "Playful",
       "Light UI"
@@ -5572,20 +5433,19 @@
       "UI walkthrough"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
     "frames": 121,
     "posterFrame": 85,
-    "poster": "/component-previews/study-nectar-09.jpg",
-    "preview": "/components/study-nectar-09/",
+    "poster": "/component-previews/scrolling-social-comment-feed.jpg",
+    "preview": "/components/scrolling-social-comment-feed/",
     "catalogPosition": 250,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-09.mp4"
+    "clip": "/component-previews/scrolling-social-comment-feed.mp4"
   },
   {
-    "id": "study-nectar-12",
+    "id": "afternoon-results-notification",
     "name": "Afternoon Results Notification",
     "type": "Day Night Workspace",
     "category": "Product UI & Devices",
@@ -5634,7 +5494,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-12).",
     "appearance": [
       "Cinematic",
       "Photographic",
@@ -5647,20 +5506,19 @@
       "Status feedback"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
     "frames": 157,
     "posterFrame": 77,
-    "poster": "/component-previews/study-nectar-12.jpg",
-    "preview": "/components/study-nectar-12/",
+    "poster": "/component-previews/afternoon-results-notification.jpg",
+    "preview": "/components/afternoon-results-notification/",
     "catalogPosition": 253,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-12.mp4"
+    "clip": "/component-previews/afternoon-results-notification.mp4"
   },
   {
-    "id": "study-nectar-13",
+    "id": "nighttime-agent-metrics",
     "name": "Nighttime Agent Metrics",
     "type": "Day Night Workspace",
     "category": "Product UI & Devices",
@@ -5709,7 +5567,6 @@
         "company": "Nectar"
       }
     ],
-    "origin": "Imported from video-components (nectar-13).",
     "appearance": [
       "Cinematic",
       "Photographic",
@@ -5722,20 +5579,19 @@
       "Metric highlight"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
     "frames": 130,
     "posterFrame": 80,
-    "poster": "/component-previews/study-nectar-13.jpg",
-    "preview": "/components/study-nectar-13/",
+    "poster": "/component-previews/nighttime-agent-metrics.jpg",
+    "preview": "/components/nighttime-agent-metrics/",
     "catalogPosition": 254,
     "tier": "pro",
-    "clip": "/component-previews/study-nectar-13.mp4"
+    "clip": "/component-previews/nighttime-agent-metrics.mp4"
   },
   {
-    "id": "study-supercomputer-08",
+    "id": "campaign-attachment-composer",
     "name": "Campaign Attachment Composer",
     "type": "Prompt Composer",
     "category": "Agents & Prompts",
@@ -5776,7 +5632,6 @@
         "company": "Higgsfield"
       }
     ],
-    "origin": "Imported from video-components (supercomputer-08).",
     "appearance": [
       "Dark UI",
       "Photographic"
@@ -5789,20 +5644,19 @@
       "Workflow step"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
     "frames": 136,
     "posterFrame": 104,
-    "poster": "/component-previews/study-supercomputer-08.jpg",
-    "preview": "/components/study-supercomputer-08/",
+    "poster": "/component-previews/campaign-attachment-composer.jpg",
+    "preview": "/components/campaign-attachment-composer/",
     "catalogPosition": 260,
     "tier": "pro",
-    "clip": "/component-previews/study-supercomputer-08.mp4"
+    "clip": "/component-previews/campaign-attachment-composer.mp4"
   },
   {
-    "id": "study-supercomputer-09",
+    "id": "storefront-hero-preview",
     "name": "Storefront Hero Preview",
     "type": "Storefront Hero",
     "category": "Product UI & Devices",
@@ -5844,7 +5698,6 @@
         "company": "Higgsfield"
       }
     ],
-    "origin": "Imported from video-components (supercomputer-09).",
     "appearance": [
       "Bold typography",
       "Photographic"
@@ -5856,20 +5709,19 @@
       "Product showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
     "frames": 80,
     "posterFrame": 57,
-    "poster": "/component-previews/study-supercomputer-09.jpg",
-    "preview": "/components/study-supercomputer-09/",
+    "poster": "/component-previews/storefront-hero-preview.jpg",
+    "preview": "/components/storefront-hero-preview/",
     "catalogPosition": 261,
     "tier": "pro",
-    "clip": "/component-previews/study-supercomputer-09.mp4"
+    "clip": "/component-previews/storefront-hero-preview.mp4"
   },
   {
-    "id": "study-supercomputer-10",
+    "id": "product-collection-card-grid",
     "name": "Product Collection Card Grid",
     "type": "Product Grid",
     "category": "Galleries & Layouts",
@@ -5911,7 +5763,6 @@
         "company": "Higgsfield"
       }
     ],
-    "origin": "Imported from video-components (supercomputer-10).",
     "appearance": [
       "Light UI",
       "Photographic"
@@ -5923,20 +5774,19 @@
       "Gallery showcase"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
     "frames": 76,
     "posterFrame": 56,
-    "poster": "/component-previews/study-supercomputer-10.jpg",
-    "preview": "/components/study-supercomputer-10/",
+    "poster": "/component-previews/product-collection-card-grid.jpg",
+    "preview": "/components/product-collection-card-grid/",
     "catalogPosition": 262,
     "tier": "pro",
-    "clip": "/component-previews/study-supercomputer-10.mp4"
+    "clip": "/component-previews/product-collection-card-grid.mp4"
   },
   {
-    "id": "study-supercomputer-14",
+    "id": "storefront-card-transition",
     "name": "Storefront Card Transition",
     "type": "Scene Transition",
     "category": "Transitions & Effects",
@@ -5977,7 +5827,6 @@
         "company": "Higgsfield"
       }
     ],
-    "origin": "Imported from video-components (supercomputer-14).",
     "appearance": [
       "Photographic",
       "Gradient"
@@ -5989,20 +5838,19 @@
       "Scene transition"
     ],
     "format": "react",
-    "collection": "imported",
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
     "frames": 41,
     "posterFrame": 25,
-    "poster": "/component-previews/study-supercomputer-14.jpg",
-    "preview": "/components/study-supercomputer-14/",
+    "poster": "/component-previews/storefront-card-transition.jpg",
+    "preview": "/components/storefront-card-transition/",
     "catalogPosition": 264,
     "tier": "pro",
-    "clip": "/component-previews/study-supercomputer-14.mp4"
+    "clip": "/component-previews/storefront-card-transition.mp4"
   },
   {
-    "id": "morph-tabs",
+    "id": "sliding-tab-indicator",
     "name": "Sliding Tab Indicator",
     "type": "Navigation tabs",
     "category": "Product UI & Devices",
@@ -6024,17 +5872,16 @@
       "UI walkthrough"
     ],
     "format": "react",
-    "collection": "project",
     "fps": 30,
     "frames": 135,
     "posterFrame": 20,
-    "poster": "/component-previews/morph-tabs.jpg",
-    "preview": "/components/morph-tabs/",
+    "poster": "/component-previews/sliding-tab-indicator.jpg",
+    "preview": "/components/sliding-tab-indicator/",
     "tier": "pro",
-    "clip": "/component-previews/morph-tabs.mp4"
+    "clip": "/component-previews/sliding-tab-indicator.mp4"
   },
   {
-    "id": "stack-reveal",
+    "id": "stacked-panel-reveal",
     "name": "Stacked Panel Reveal",
     "type": "Panel stack",
     "category": "Galleries & Layouts",
@@ -6057,17 +5904,16 @@
       "Product showcase"
     ],
     "format": "react",
-    "collection": "project",
     "fps": 30,
     "frames": 96,
     "posterFrame": 20,
-    "poster": "/component-previews/stack-reveal.jpg",
-    "preview": "/components/stack-reveal/",
+    "poster": "/component-previews/stacked-panel-reveal.jpg",
+    "preview": "/components/stacked-panel-reveal/",
     "tier": "pro",
-    "clip": "/component-previews/stack-reveal.mp4"
+    "clip": "/component-previews/stacked-panel-reveal.mp4"
   },
   {
-    "id": "ribbon-reveal",
+    "id": "ribbon-path-draw",
     "name": "Ribbon Path Draw",
     "type": "Path animation",
     "category": "Transitions & Effects",
@@ -6089,17 +5935,16 @@
       "Scene transition"
     ],
     "format": "react",
-    "collection": "project",
     "fps": 30,
     "frames": 102,
     "posterFrame": 20,
-    "poster": "/component-previews/ribbon-reveal.jpg",
-    "preview": "/components/ribbon-reveal/",
+    "poster": "/component-previews/ribbon-path-draw.jpg",
+    "preview": "/components/ribbon-path-draw/",
     "tier": "pro",
-    "clip": "/component-previews/ribbon-reveal.mp4"
+    "clip": "/component-previews/ribbon-path-draw.mp4"
   },
   {
-    "id": "zoom-through",
+    "id": "nested-frame-zoom",
     "name": "Nested Frame Zoom",
     "type": "Frame transition",
     "category": "Transitions & Effects",
@@ -6122,17 +5967,16 @@
       "Scene transition"
     ],
     "format": "react",
-    "collection": "project",
     "fps": 30,
     "frames": 90,
     "posterFrame": 20,
-    "poster": "/component-previews/zoom-through.jpg",
-    "preview": "/components/zoom-through/",
+    "poster": "/component-previews/nested-frame-zoom.jpg",
+    "preview": "/components/nested-frame-zoom/",
     "tier": "pro",
-    "clip": "/component-previews/zoom-through.mp4"
+    "clip": "/component-previews/nested-frame-zoom.mp4"
   },
   {
-    "id": "device-tilt",
+    "id": "perspective-device-tilt",
     "name": "Perspective Device Tilt",
     "type": "Device mockup",
     "category": "Product UI & Devices",
@@ -6154,17 +5998,16 @@
       "Product showcase"
     ],
     "format": "react",
-    "collection": "project",
     "fps": 30,
     "frames": 120,
     "posterFrame": 20,
-    "poster": "/component-previews/device-tilt.jpg",
-    "preview": "/components/device-tilt/",
+    "poster": "/component-previews/perspective-device-tilt.jpg",
+    "preview": "/components/perspective-device-tilt/",
     "tier": "pro",
-    "clip": "/component-previews/device-tilt.mp4"
+    "clip": "/component-previews/perspective-device-tilt.mp4"
   },
   {
-    "id": "anchored-phrase-rotator",
+    "id": "accelerating-phrase-headline",
     "name": "Accelerating Phrase Headline",
     "type": "Text sequence",
     "category": "Kinetic Typography",
@@ -6216,14 +6059,13 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 214,
     "posterFrame": 146,
-    "poster": "/component-previews/anchored-phrase-rotator.png",
-    "preview": "/components/anchored-phrase-rotator/",
+    "poster": "/component-previews/accelerating-phrase-headline.png",
+    "preview": "/components/accelerating-phrase-headline/",
     "tier": "pro",
-    "clip": "/component-previews/anchored-phrase-rotator.mp4",
+    "clip": "/component-previews/accelerating-phrase-headline.mp4",
     "useCases": [
       "Cycle through what an assistant can do before landing on its name"
     ],
@@ -6232,7 +6074,7 @@
         "id": "core",
         "name": "Phrase rotation",
         "tier": "pro",
-        "clip": "/component-previews/anchored-phrase-rotator.mp4"
+        "clip": "/component-previews/accelerating-phrase-headline.mp4"
       },
       {
         "id": "full-sequence",
@@ -6245,12 +6087,12 @@
           "startSeconds": 33.06636666666667,
           "endSeconds": 40.57386666666667
         },
-        "clip": "/component-previews/anchored-phrase-rotator--full-sequence.mp4"
+        "clip": "/component-previews/accelerating-phrase-headline--full-sequence.mp4"
       }
     ]
   },
   {
-    "id": "audio-generator-panel",
+    "id": "audio-editor-tool-panel-transition",
     "name": "Audio Editor Tool Panel Transition",
     "type": "Audio editor",
     "category": "Product UI & Devices",
@@ -6304,14 +6146,13 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 308,
     "posterFrame": 148,
-    "poster": "/component-previews/audio-generator-panel.png",
-    "preview": "/components/audio-generator-panel/",
+    "poster": "/component-previews/audio-editor-tool-panel-transition.png",
+    "preview": "/components/audio-editor-tool-panel-transition/",
     "tier": "pro",
-    "clip": "/component-previews/audio-generator-panel.mp4",
+    "clip": "/component-previews/audio-editor-tool-panel-transition.mp4",
     "useCases": [
       "Introduce a music generation tool and its recent tracks",
       "Switch between voice, music and sound effects in an audio editor",
@@ -6372,7 +6213,6 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 67,
     "posterFrame": 32,
@@ -6385,7 +6225,7 @@
     ]
   },
   {
-    "id": "calendar-booking-reveal",
+    "id": "calendar-booking-blocks-reveal",
     "name": "Calendar Booking Blocks Reveal",
     "type": "Calendar grid",
     "category": "Product UI & Devices",
@@ -6436,20 +6276,19 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 63,
     "posterFrame": 46,
-    "poster": "/component-previews/calendar-booking-reveal.png",
-    "preview": "/components/calendar-booking-reveal/",
+    "poster": "/component-previews/calendar-booking-blocks-reveal.png",
+    "preview": "/components/calendar-booking-blocks-reveal/",
     "tier": "pro",
-    "clip": "/component-previews/calendar-booking-reveal.mp4",
+    "clip": "/component-previews/calendar-booking-blocks-reveal.mp4",
     "useCases": [
       "Turn a set of reservations into a weekly scheduling view"
     ]
   },
   {
-    "id": "call-waveform-morph",
+    "id": "call-label-to-voice-waveform",
     "name": "Call Label to Voice Waveform",
     "type": "Waveform transition",
     "category": "Kinetic Typography",
@@ -6500,14 +6339,13 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 114,
     "posterFrame": 71,
-    "poster": "/component-previews/call-waveform-morph.png",
-    "preview": "/components/call-waveform-morph/",
+    "poster": "/component-previews/call-label-to-voice-waveform.png",
+    "preview": "/components/call-label-to-voice-waveform/",
     "tier": "pro",
-    "clip": "/component-previews/call-waveform-morph.mp4",
+    "clip": "/component-previews/call-label-to-voice-waveform.mp4",
     "useCases": [
       "Turn a call mention into a voice signal"
     ],
@@ -6516,7 +6354,7 @@
         "id": "core",
         "name": "Label to waveform",
         "tier": "pro",
-        "clip": "/component-previews/call-waveform-morph.mp4"
+        "clip": "/component-previews/call-label-to-voice-waveform.mp4"
       },
       {
         "id": "full-sequence",
@@ -6529,7 +6367,7 @@
           "startSeconds": 12.379033333333334,
           "endSeconds": 14.848166666666666
         },
-        "clip": "/component-previews/call-waveform-morph--full-sequence.mp4"
+        "clip": "/component-previews/call-label-to-voice-waveform--full-sequence.mp4"
       }
     ]
   },
@@ -6591,7 +6429,6 @@
       "Feature demo"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 350,
     "posterFrame": 285,
@@ -6675,7 +6512,6 @@
       "Workflow step"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 395,
     "posterFrame": 297,
@@ -6703,7 +6539,7 @@
     ]
   },
   {
-    "id": "code-brace-headline",
+    "id": "gradient-brace-headline",
     "name": "Gradient Brace Headline",
     "type": "Headline reveal",
     "category": "Kinetic Typography",
@@ -6754,20 +6590,19 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 80,
     "posterFrame": 59,
-    "poster": "/component-previews/code-brace-headline.png",
-    "preview": "/components/code-brace-headline/",
+    "poster": "/component-previews/gradient-brace-headline.png",
+    "preview": "/components/gradient-brace-headline/",
     "tier": "pro",
-    "clip": "/component-previews/code-brace-headline.mp4",
+    "clip": "/component-previews/gradient-brace-headline.mp4",
     "useCases": [
       "Type a short capability statement and frame it like code"
     ]
   },
   {
-    "id": "collaborator-overflow",
+    "id": "collaborator-avatar-overflow",
     "name": "Collaborator Avatar Overflow",
     "type": "Presence indicator",
     "category": "Product UI & Devices",
@@ -6817,20 +6652,19 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 75,
     "posterFrame": 54,
-    "poster": "/component-previews/collaborator-overflow.png",
-    "preview": "/components/collaborator-overflow/",
+    "poster": "/component-previews/collaborator-avatar-overflow.png",
+    "preview": "/components/collaborator-avatar-overflow/",
     "tier": "pro",
-    "clip": "/component-previews/collaborator-overflow.mp4",
+    "clip": "/component-previews/collaborator-avatar-overflow.mp4",
     "useCases": [
       "Show collaborators joining a shared report"
     ]
   },
   {
-    "id": "command-token-reveal",
+    "id": "terminal-argument-highlighter",
     "name": "Terminal Argument Highlighter",
     "type": "Command input",
     "category": "Product UI & Devices",
@@ -6883,14 +6717,13 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 65,
     "posterFrame": 40,
-    "poster": "/component-previews/command-token-reveal.png",
-    "preview": "/components/command-token-reveal/",
+    "poster": "/component-previews/terminal-argument-highlighter.png",
+    "preview": "/components/terminal-argument-highlighter/",
     "tier": "pro",
-    "clip": "/component-previews/command-token-reveal.mp4",
+    "clip": "/component-previews/terminal-argument-highlighter.mp4",
     "useCases": [
       "Show which remote and branch a deployment command targets"
     ]
@@ -6955,7 +6788,6 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 167,
     "posterFrame": 123,
@@ -7048,7 +6880,6 @@
       "Explainer"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 220,
     "posterFrame": 72,
@@ -7109,7 +6940,6 @@
       "Background"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 207,
     "posterFrame": 48,
@@ -7122,7 +6952,7 @@
     ]
   },
   {
-    "id": "extended-record-ruler",
+    "id": "scrolling-data-ruler-extended",
     "name": "Scrolling Data Ruler · Extended",
     "type": "Scrolling labels",
     "category": "Data & Proof",
@@ -7173,14 +7003,13 @@
       "Explainer"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 136,
     "posterFrame": 88,
-    "poster": "/component-previews/extended-record-ruler.png",
-    "preview": "/components/extended-record-ruler/",
+    "poster": "/component-previews/scrolling-data-ruler-extended.png",
+    "preview": "/components/scrolling-data-ruler-extended/",
     "tier": "pro",
-    "clip": "/component-previews/extended-record-ruler.mp4",
+    "clip": "/component-previews/scrolling-data-ruler-extended.mp4",
     "useCases": [
       "Introduce record labels one by one before accelerating through the list"
     ],
@@ -7189,7 +7018,7 @@
         "id": "core",
         "name": "Scrolling records",
         "tier": "pro",
-        "clip": "/component-previews/extended-record-ruler.mp4"
+        "clip": "/component-previews/scrolling-data-ruler-extended.mp4"
       },
       {
         "id": "full-sequence",
@@ -7202,7 +7031,7 @@
           "startSeconds": 22.2222,
           "endSeconds": 28.6286
         },
-        "clip": "/component-previews/extended-record-ruler--full-sequence.mp4"
+        "clip": "/component-previews/scrolling-data-ruler-extended--full-sequence.mp4"
       }
     ]
   },
@@ -7266,7 +7095,6 @@
       "Explainer"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 82,
     "posterFrame": 58,
@@ -7280,7 +7108,7 @@
     ]
   },
   {
-    "id": "glow-mode-switch",
+    "id": "code-mode-glow-switch",
     "name": "Code Mode Glow Switch",
     "type": "Toggle switch",
     "category": "Product UI & Devices",
@@ -7332,20 +7160,19 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 68,
     "posterFrame": 34,
-    "poster": "/component-previews/glow-mode-switch.png",
-    "preview": "/components/glow-mode-switch/",
+    "poster": "/component-previews/code-mode-glow-switch.png",
+    "preview": "/components/code-mode-glow-switch/",
     "tier": "pro",
-    "clip": "/component-previews/glow-mode-switch.mp4",
+    "clip": "/component-previews/code-mode-glow-switch.mp4",
     "useCases": [
       "Switch from preview mode to code editing"
     ]
   },
   {
-    "id": "greeting-briefing-composer",
+    "id": "greeting-and-briefing-composer",
     "name": "Greeting and Briefing Composer",
     "type": "Prompt submission",
     "category": "Agents & Prompts",
@@ -7399,20 +7226,19 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 170,
     "posterFrame": 65,
-    "poster": "/component-previews/greeting-briefing-composer.png",
-    "preview": "/components/greeting-briefing-composer/",
+    "poster": "/component-previews/greeting-and-briefing-composer.png",
+    "preview": "/components/greeting-and-briefing-composer/",
     "tier": "pro",
-    "clip": "/component-previews/greeting-briefing-composer.mp4",
+    "clip": "/component-previews/greeting-and-briefing-composer.mp4",
     "useCases": [
       "Introduce a briefing workspace and submit a question"
     ]
   },
   {
-    "id": "inbox-notification-stack",
+    "id": "unread-question-inbox-stack",
     "name": "Unread Question Inbox Stack",
     "type": "Notification stack",
     "category": "Agents & Prompts",
@@ -7464,14 +7290,13 @@
       "Status feedback"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 72,
     "posterFrame": 44,
-    "poster": "/component-previews/inbox-notification-stack.png",
-    "preview": "/components/inbox-notification-stack/",
+    "poster": "/component-previews/unread-question-inbox-stack.png",
+    "preview": "/components/unread-question-inbox-stack/",
     "tier": "pro",
-    "clip": "/component-previews/inbox-notification-stack.mp4",
+    "clip": "/component-previews/unread-question-inbox-stack.mp4",
     "useCases": [
       "Show customer questions arriving in a shared inbox"
     ]
@@ -7525,7 +7350,6 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 108,
     "posterFrame": 68,
@@ -7538,7 +7362,7 @@
     ]
   },
   {
-    "id": "kanban-task-triage",
+    "id": "automated-kanban-triage",
     "name": "Automated Kanban Triage",
     "type": "Kanban board",
     "category": "Agents & Prompts",
@@ -7589,14 +7413,13 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 141,
     "posterFrame": 120,
-    "poster": "/component-previews/kanban-task-triage.png",
-    "preview": "/components/kanban-task-triage/",
+    "poster": "/component-previews/automated-kanban-triage.png",
+    "preview": "/components/automated-kanban-triage/",
     "tier": "pro",
-    "clip": "/component-previews/kanban-task-triage.mp4",
+    "clip": "/component-previews/automated-kanban-triage.mp4",
     "useCases": [
       "Show an agent prioritizing work on a kanban board"
     ]
@@ -7658,7 +7481,6 @@
       "Product demo"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 715,
     "posterFrame": 92,
@@ -7730,7 +7552,6 @@
       "Product reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 122,
     "posterFrame": 92,
@@ -7801,7 +7622,6 @@
       "Explainer"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 345,
     "posterFrame": 157,
@@ -7829,7 +7649,7 @@
     ]
   },
   {
-    "id": "publish-domain-card",
+    "id": "custom-domain-publish-card",
     "name": "Custom Domain Publish Card",
     "type": "Publishing panel",
     "category": "Product UI & Devices",
@@ -7880,20 +7700,19 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 86,
     "posterFrame": 65,
-    "poster": "/component-previews/publish-domain-card.png",
-    "preview": "/components/publish-domain-card/",
+    "poster": "/component-previews/custom-domain-publish-card.png",
+    "preview": "/components/custom-domain-publish-card/",
     "tier": "pro",
-    "clip": "/component-previews/publish-domain-card.mp4",
+    "clip": "/component-previews/custom-domain-publish-card.mp4",
     "useCases": [
       "Demonstrate publishing a site to its own domain"
     ]
   },
   {
-    "id": "question-wordmark-end-card",
+    "id": "question-and-wordmark-end-card",
     "name": "Question & Wordmark End Card",
     "type": "Brand end card",
     "category": "Logos & Identity",
@@ -7952,14 +7771,13 @@
       "Brand reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 58,
     "posterFrame": 43,
-    "poster": "/component-previews/question-wordmark-end-card.png",
-    "preview": "/components/question-wordmark-end-card/",
+    "poster": "/component-previews/question-and-wordmark-end-card.png",
+    "preview": "/components/question-and-wordmark-end-card/",
     "tier": "pro",
-    "clip": "/component-previews/question-wordmark-end-card.mp4",
+    "clip": "/component-previews/question-and-wordmark-end-card.mp4",
     "useCases": [
       "Close a film with a question and brand lockup"
     ]
@@ -8013,7 +7831,6 @@
       "Background"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 52,
     "posterFrame": 24,
@@ -8026,7 +7843,7 @@
     ]
   },
   {
-    "id": "reflective-version-reveal",
+    "id": "reflective-version-number-reveal",
     "name": "Reflective Version Number Reveal",
     "type": "Version reveal",
     "category": "Kinetic Typography",
@@ -8085,14 +7902,13 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 48,
     "posterFrame": 25,
-    "poster": "/component-previews/reflective-version-reveal.png",
-    "preview": "/components/reflective-version-reveal/",
+    "poster": "/component-previews/reflective-version-number-reveal.png",
+    "preview": "/components/reflective-version-number-reveal/",
     "tier": "pro",
-    "clip": "/component-previews/reflective-version-reveal.mp4",
+    "clip": "/component-previews/reflective-version-number-reveal.mp4",
     "useCases": [
       "Announce a product version with reflective metallic numerals",
       "Zoom into a metallic version number and fade it out"
@@ -8156,7 +7972,6 @@
       "Feature demo"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 230,
     "posterFrame": 153,
@@ -8184,7 +7999,7 @@
     ]
   },
   {
-    "id": "security-shield-collapse",
+    "id": "security-scan-shield-reveal",
     "name": "Security Scan Shield Reveal",
     "type": "Security indicator",
     "category": "Product UI & Devices",
@@ -8235,14 +8050,13 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 67,
     "posterFrame": 50,
-    "poster": "/component-previews/security-shield-collapse.png",
-    "preview": "/components/security-shield-collapse/",
+    "poster": "/component-previews/security-scan-shield-reveal.png",
+    "preview": "/components/security-scan-shield-reveal/",
     "tier": "pro",
-    "clip": "/component-previews/security-shield-collapse.mp4",
+    "clip": "/component-previews/security-scan-shield-reveal.mp4",
     "useCases": [
       "Show a security scan finishing with a protected state"
     ]
@@ -8304,7 +8118,6 @@
       "Explainer"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 128,
     "posterFrame": 65,
@@ -8366,7 +8179,6 @@
       "Background"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 133,
     "posterFrame": 96,
@@ -8379,7 +8191,7 @@
     ]
   },
   {
-    "id": "signal-dot-field",
+    "id": "signal-dot-field-headline",
     "name": "Signal Dot Field Headline",
     "type": "Data field",
     "category": "Kinetic Typography",
@@ -8430,20 +8242,19 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 85,
     "posterFrame": 65,
-    "poster": "/component-previews/signal-dot-field.png",
-    "preview": "/components/signal-dot-field/",
+    "poster": "/component-previews/signal-dot-field-headline.png",
+    "preview": "/components/signal-dot-field-headline/",
     "tier": "pro",
-    "clip": "/component-previews/signal-dot-field.mp4",
+    "clip": "/component-previews/signal-dot-field-headline.mp4",
     "useCases": [
       "Show separate events becoming a visible signal"
     ]
   },
   {
-    "id": "split-action-buttons",
+    "id": "split-action-button-reveal",
     "name": "Split Action Button Reveal",
     "type": "Button reveal",
     "category": "Product UI & Devices",
@@ -8495,14 +8306,13 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 76,
     "posterFrame": 44,
-    "poster": "/component-previews/split-action-buttons.png",
-    "preview": "/components/split-action-buttons/",
+    "poster": "/component-previews/split-action-button-reveal.png",
+    "preview": "/components/split-action-button-reveal/",
     "tier": "pro",
-    "clip": "/component-previews/split-action-buttons.mp4",
+    "clip": "/component-previews/split-action-button-reveal.mp4",
     "useCases": [
       "Reveal a second action beside a primary sharing control"
     ]
@@ -8511,7 +8321,7 @@
     "id": "status-dot-iris",
     "name": "Status Dot Iris",
     "type": "Iris wipe",
-    "category": "Transitions",
+    "category": "Transitions & Effects",
     "description": "A traveling glint crosses a status label. The lettering narrows to a dot that opens the next scene.",
     "tags": [
       "Attio",
@@ -8556,7 +8366,6 @@
       "Scene transition"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 56,
     "posterFrame": 48,
@@ -8617,7 +8426,6 @@
       "Outro"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 50,
     "posterFrame": 34,
@@ -8689,7 +8497,6 @@
       "Workflow step"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 25,
     "frames": 90,
     "posterFrame": 56,
@@ -8702,7 +8509,7 @@
     ]
   },
   {
-    "id": "timeline-comment-pins",
+    "id": "timecoded-review-comment-pins",
     "name": "Timecoded Review Comment Pins",
     "type": "Timeline annotation",
     "category": "Product UI & Devices",
@@ -8753,14 +8560,13 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 30,
     "frames": 98,
     "posterFrame": 77,
-    "poster": "/component-previews/timeline-comment-pins.png",
-    "preview": "/components/timeline-comment-pins/",
+    "poster": "/component-previews/timecoded-review-comment-pins.png",
+    "preview": "/components/timecoded-review-comment-pins/",
     "tier": "pro",
-    "clip": "/component-previews/timeline-comment-pins.mp4",
+    "clip": "/component-previews/timecoded-review-comment-pins.mp4",
     "useCases": [
       "Show reviewers leaving feedback at specific moments in a cut"
     ]
@@ -8818,7 +8624,6 @@
       "Transition"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 29.97002997002997,
     "frames": 54,
     "posterFrame": 42,
@@ -8887,7 +8692,6 @@
       "Feature demo"
     ],
     "format": "canvas",
-    "collection": "project",
     "fps": 60,
     "frames": 278,
     "posterFrame": 161,

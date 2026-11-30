@@ -57,10 +57,10 @@ test('alternate film cuts retain their own credits and timing', () => {
   const read = file => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8'));
   const {components} = read('../public/registry/index.json');
   const source = (component, id) => components.find(c => c.id === component).sources.find(s => s.id === id);
-  assert.equal(source('orb-greeting', 'mHUVjd8-BF8').sampleSeconds, 5);
-  assert.equal(source('orb-greeting', 'base44-superagent-study').startFrame, 218);
-  assert.equal(source('study-launch-hook', 'v2-remix').startSeconds, 0);
-  assert.equal(source('study-launch-agent', 'v2-remix').startSeconds, 3.023);
+  assert.equal(source('ai-orb-greeting', 'mHUVjd8-BF8').sampleSeconds, 5);
+  assert.equal(source('ai-orb-greeting', 'base44-superagent-study').startFrame, 218);
+  assert.equal(source('video-to-context-title-reveal', 'v2-remix').startSeconds, 0);
+  assert.equal(source('video-agent-workflow-demo', 'v2-remix').startSeconds, 3.023);
   for (const component of components.filter(c => c.sources.some(s => s.id === 'ref-ramp'))) {
     assert.ok(!source(component.id, 'TaFObXdED08'));
   }

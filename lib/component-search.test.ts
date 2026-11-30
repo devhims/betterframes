@@ -29,15 +29,15 @@ test('each searchable shot has visual and editorial metadata and resolves by its
 
 test('editorial outcomes resolve under paraphrasing and respect required filters', () => {
   for (const [query, id] of [
-    ['an operation finished', 'study-deployment-card'],
-    ['where revenue came from', 'study-pulse-11'],
-    ['human approval for creative work', 'study-approval-workflow'],
+    ['an operation finished', 'deployment-status-card'],
+    ['where revenue came from', 'content-attribution-report'],
+    ['human approval for creative work', 'creative-approval-card'],
   ]) {
     const [first] = search(query);
     assert.equal(first.item.id, id);
     assert.ok(first.matchedUseCase && first.item.useCases?.includes(first.matchedUseCase));
   }
-  const approval = components.find(item => item.id === 'study-approval-workflow')!;
+  const approval = components.find(item => item.id === 'creative-approval-card')!;
   assert.equal(search('human approval for creative work', {tier:'free'}).some(r => r.item.id === approval.id), approval.tier === 'free' || !!approval.presets?.some(p => p.tier === 'free'));
 });
 
@@ -88,7 +88,7 @@ test('strict filters must match the same film credit and an available tier', () 
   }
 });
 
-test('catalog filter values select exactly the credited components in both collections', () => {
+test('catalog filter values select exactly the credited components in the full catalog and the Free tier', () => {
   const values: Record<string,(item:ComponentEntry)=>(string|null|undefined)[]> = {
     company: item => item.sources.length ? item.sources.map(source => source.company) : [item.company],
     film: item => item.sources.map(source => source.title),
@@ -100,7 +100,7 @@ test('catalog filter values select exactly the credited components in both colle
     format: item => [item.format],
     type: item => [item.type],
   };
-  for (const scope of [components, components.filter(item => item.collection === 'project')]) {
+  for (const scope of [components, components.filter(item => item.tier === 'free')]) {
     for (const [field, getValues] of Object.entries(values)) {
       for (const value of new Set(scope.flatMap(getValues).filter((v): v is string => Boolean(v)))) {
         const expected = scope.filter(item => getValues(item).includes(value));

@@ -1,5 +1,5 @@
 {
-  "type-reflow-handles": {
+  "responsive-headline-resize": {
     "props": {
       "first": "string",
       "second": "string",
@@ -12,7 +12,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "four-point-flare": {
+  "four-point-star-flare": {
     "props": {
       "question": "string",
       "accent": "string",
@@ -24,7 +24,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "accessory-carousel": {
+  "avatar-accessory-carousel": {
     "props": {
       "accessories": "string[]",
       "accent": "string",
@@ -35,7 +35,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "rising-metric-trail": {
+  "gradient-line-chart-counter": {
     "props": {
       "startValue": "number",
       "endValue": "number",
@@ -48,7 +48,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "perspective-type": {
+  "perspective-text-warp": {
     "props": {
       "text": "string",
       "accent": "string",
@@ -60,7 +60,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "waveform-tracks": {
+  "multitrack-waveform-timeline": {
     "props": {
       "voice": "string",
       "effect": "string",
@@ -73,7 +73,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "site-mosaic": {
+  "website-gallery-zoom-out": {
     "props": {
       "titles": "string[]",
       "accent": "string",
@@ -84,7 +84,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "luminous-corner": {
+  "glowing-canvas-edge-reveal": {
     "props": {
       "title": "string",
       "tabs": "string[]",
@@ -96,7 +96,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "orb-greeting": {
+  "ai-orb-greeting": {
     "props": {
       "text": "string",
       "ink": "string",
@@ -109,7 +109,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "liquid-orb": {
+  "liquid-gradient-orb": {
     "props": {
       "x": "number",
       "y": "number",
@@ -123,7 +123,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "photo-loading-collage": {
+  "photo-collage-loader": {
     "props": {
       "text": "string",
       "completeLabel": "string",
@@ -135,7 +135,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "gradient-type-panel": {
+  "gradient-typewriter-panel": {
     "props": {
       "text": "string",
       "ink": "string",
@@ -148,7 +148,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "prompt-submit": {
+  "prompt-submit-confirmation": {
     "props": {
       "text": "string",
       "sentLabel": "string",
@@ -162,7 +162,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "bg-studio": {
+  "fabric-studio-background": {
     "props": {
       "light": "string",
       "base": "string",
@@ -174,7 +174,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-cursor-camera-demo": {
+  "cursor-tracking-zoom": {
     "props": {
       "title": "string",
       "src": "string",
@@ -198,7 +198,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-media-stream": {
+  "diagonal-media-gallery": {
     "props": {
       "items": "{ label: string; src: string; }[]",
       "title": "string",
@@ -225,7 +225,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-poster-fan-flip": {
+  "flip-out-poster-fan": {
     "props": {
       "mode": "string",
       "items": "{ label: string; src: string; }[]",
@@ -252,7 +252,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-launch-agent": {
+  "video-agent-workflow-demo": {
     "props": {
       "variant": "string",
       "content": "{ headline: string; label: string; prompt: string; }",
@@ -267,7 +267,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-launch-dashboard": {
+  "video-transcript-inspector": {
     "props": {
       "variant": "string",
       "content": "{ headline: string; label: string; }",
@@ -282,7 +282,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-agent-inspect": {
+  "video-evidence-inspector": {
     "props": {
       "variant": "string",
       "content": "{ headline: string; label: string; prompt: string; }",
@@ -297,7 +297,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-agent-research": {
+  "multi-video-research-demo": {
     "props": {
       "variant": "string",
       "content": "{ headline: string; label: string; prompt: string; }",
@@ -312,7 +312,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-skill-frames": {
+  "video-frame-extraction-demo": {
     "props": {
       "variant": "string",
       "content": "{ headline: string; label: string; }",
@@ -327,7 +327,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-media-workspace": {
+  "media-library-inspector": {
     "props": {
       "title": "string",
       "items": "{ label: string; src: string; }[]",
@@ -343,7 +343,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-key-field3d": {
+  "3d-sequencer-key-grid": {
     "props": {
       "title": "string",
       "rows": "number",
@@ -363,7 +363,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-mosaic-pixelation": {
+  "mosaic-pixel-transition": {
     "props": {
       "mode": "string",
       "fromSrc": "string",
@@ -383,7 +383,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-context-mascot": {
+  "mascot-card-orbit": {
     "props": {
       "variant": "string",
       "title": "string",
@@ -401,7 +401,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-evidence-workspace": {
+  "ai-evidence-gallery": {
     "props": {
       "variant": "string",
       "title": "string",
@@ -417,7 +417,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-day-night-workspace": {
+  "day-to-night-laptop-desk": {
     "props": {
       "variant": "string",
       "title": "string",
@@ -435,7 +435,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-campaign-collage": {
+  "campaign-mood-board": {
     "props": {
       "variant": "string",
       "title": "string",
@@ -452,7 +452,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-approval-workflow": {
+  "creative-approval-card": {
     "props": {
       "variant": "string",
       "title": "string",
@@ -470,7 +470,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-raycast-03": {
+  "backlit-keyboard-shortcut": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -484,7 +484,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-raycast-06": {
+  "folder-search-results": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -498,7 +498,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-raycast-08": {
+  "app-launcher-search-results": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -512,7 +512,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-shipper-06": {
+  "car-rental-storefront-grid": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -526,7 +526,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-01": {
+  "3d-keyboard-announcement": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -544,7 +544,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-02": {
+  "3d-version-number-reveal": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -562,7 +562,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-03": {
+  "sequencer-caption-entrance": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -580,7 +580,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-04": {
+  "playhead-word-reveal": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -598,7 +598,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-05": {
+  "3d-note-grid-scan": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -616,7 +616,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-06": {
+  "low-angle-keyboard-flyover": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -634,7 +634,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-07": {
+  "audio-logo-cutaway": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -652,7 +652,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-cinetic-08": {
+  "rising-sequencer-columns": {
     "props": {
       "activeCells": "number[]",
       "cameraTurn": "number",
@@ -670,7 +670,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-ramp-02": {
+  "expense-amount-counters": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: { \"startups process\": string; }; images: {}; }",
       "name": "string",
@@ -684,7 +684,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-ramp-04": {
+  "outlined-expense-headline": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
       "name": "string",
@@ -699,7 +699,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-ramp-09": {
+  "expense-workflow-diagram": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
       "name": "string",
@@ -714,7 +714,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-ramp-12": {
+  "code-bracket-text-reveal": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
       "name": "string",
@@ -729,7 +729,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-pulse-14": {
+  "content-source-connection-graph": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -743,7 +743,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-pulse-18": {
+  "platform-revenue-charts": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -757,7 +757,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-pulse-19": {
+  "lead-tracking-table": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -771,7 +771,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-pulse-27": {
+  "pulse-tagline-end-card": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -785,7 +785,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-forge-05": {
+  "storefront-concept-gallery": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
@@ -797,7 +797,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-forge-06": {
+  "storefront-design-preview": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
@@ -809,7 +809,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-forge-13": {
+  "website-showcase-grid": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
@@ -821,7 +821,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-forge-14": {
+  "pro-plan-offer-reveal": {
     "props": {
       "headline": "string",
       "brand": "{ foreground: string; }",
@@ -832,7 +832,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-forge-16": {
+  "bolt-closing-wordmark": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
@@ -844,7 +844,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-jusk-16": {
+  "gradient-closing-headline": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
@@ -856,7 +856,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "study-vercel-01": {
+  "build-status-chat-prompt": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; }",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
@@ -867,7 +867,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-oneplace-01": {
+  "branching-signal-paths": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -881,7 +881,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-oneplace-05": {
+  "animated-code-editor": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -895,7 +895,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-oneplace-07": {
+  "branching-context-tree": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -909,7 +909,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-tastegraph-02": {
+  "editorial-image-collage": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -923,7 +923,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-tastegraph-04": {
+  "design-annotation-board": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -937,7 +937,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-tastegraph-07": {
+  "design-critique-split-view": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -951,7 +951,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-tastegraph-08": {
+  "storyboard-selection-list": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -965,7 +965,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-tastegraph-10": {
+  "profile-silhouette-grid": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
       "content": "{}",
@@ -979,7 +979,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-runinfra-01": {
+  "agent-context-history": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
       "name": "string",
@@ -992,7 +992,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-runinfra-03": {
+  "session-highlight-reveal": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
       "name": "string",
@@ -1005,7 +1005,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-runinfra-04": {
+  "warm-replica-routing-panel": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
       "name": "string",
@@ -1018,7 +1018,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-runinfra-05": {
+  "cache-routing-convergence": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
       "name": "string",
@@ -1031,7 +1031,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-runinfra-07": {
+  "gpu-kernel-code-and-metrics": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
       "name": "string",
@@ -1044,7 +1044,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-runinfra-10": {
+  "coding-plan-typewriter-title": {
     "props": {
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
       "name": "string",
@@ -1057,7 +1057,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-nectar-01": {
+  "ai-mascot-introduction": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1073,7 +1073,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-nectar-02": {
+  "launch-monitoring-prompt": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1091,7 +1091,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-nectar-04": {
+  "headline-to-laptop-transition": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1111,7 +1111,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-nectar-05": {
+  "morning-agent-reply": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1127,7 +1127,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-nectar-08": {
+  "creator-post-action-grid": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1143,7 +1143,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-nectar-09": {
+  "scrolling-social-comment-feed": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1159,29 +1159,29 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-nectar-12": {
-    "props": {
-      "variant": "string",
-      "duration": "number",
-      "backdrop": "string",
-      "lighting": "string",
-      "items": "{ label: string; src: string; }[]",
-      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
-      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
-      "frame": "number",
-      "fps": "number"
-    },
-    "requiresAssets": true,
-    "dependencies": [],
-    "fileCount": 3,
-    "prepare": false
-  },
-  "study-nectar-13": {
+  "afternoon-results-notification": {
     "props": {
       "variant": "string",
       "duration": "number",
       "backdrop": "string",
       "lighting": "string",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "requiresAssets": true,
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "nighttime-agent-metrics": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "backdrop": "string",
+      "lighting": "string",
       "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
       "items": "{ label: string; src: string; }[]",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
@@ -1193,7 +1193,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-supercomputer-08": {
+  "campaign-attachment-composer": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1209,7 +1209,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-supercomputer-09": {
+  "storefront-hero-preview": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1224,7 +1224,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-supercomputer-10": {
+  "product-collection-card-grid": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1239,7 +1239,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "study-supercomputer-14": {
+  "storefront-card-transition": {
     "props": {
       "variant": "string",
       "duration": "number",
@@ -1254,37 +1254,37 @@
     "fileCount": 3,
     "prepare": false
   },
-  "morph-tabs": {
+  "sliding-tab-indicator": {
     "props": {},
     "dependencies": [],
     "fileCount": 2,
     "prepare": false
   },
-  "stack-reveal": {
+  "stacked-panel-reveal": {
     "props": {},
     "dependencies": [],
     "fileCount": 2,
     "prepare": false
   },
-  "ribbon-reveal": {
+  "ribbon-path-draw": {
     "props": {},
     "dependencies": [],
     "fileCount": 2,
     "prepare": false
   },
-  "zoom-through": {
+  "nested-frame-zoom": {
     "props": {},
     "dependencies": [],
     "fileCount": 2,
     "prepare": false
   },
-  "device-tilt": {
+  "perspective-device-tilt": {
     "props": {},
     "dependencies": [],
     "fileCount": 2,
     "prepare": false
   },
-  "anchored-phrase-rotator": {
+  "accelerating-phrase-headline": {
     "props": {
       "preset": "string",
       "lead": "string",
@@ -1298,7 +1298,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "audio-generator-panel": {
+  "audio-editor-tool-panel-transition": {
     "props": {
       "heading": "string",
       "prompt": "string",
@@ -1329,7 +1329,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "calendar-booking-reveal": {
+  "calendar-booking-blocks-reveal": {
     "props": {
       "heading": "string",
       "bookings": "string[]",
@@ -1341,7 +1341,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "call-waveform-morph": {
+  "call-label-to-voice-waveform": {
     "props": {
       "preset": "string",
       "ink": "string",
@@ -1380,7 +1380,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "code-brace-headline": {
+  "gradient-brace-headline": {
     "props": {
       "headline": "string",
       "accent": "string",
@@ -1392,7 +1392,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "collaborator-overflow": {
+  "collaborator-avatar-overflow": {
     "props": {
       "mention": "string",
       "title": "string",
@@ -1404,7 +1404,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "command-token-reveal": {
+  "terminal-argument-highlighter": {
     "props": {
       "command": "string",
       "remote": "string",
@@ -1458,7 +1458,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "extended-record-ruler": {
+  "scrolling-data-ruler-extended": {
     "props": {
       "preset": "string",
       "prefix": "string",
@@ -1498,7 +1498,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "glow-mode-switch": {
+  "code-mode-glow-switch": {
     "props": {
       "symbol": "string",
       "light": "string",
@@ -1510,7 +1510,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "greeting-briefing-composer": {
+  "greeting-and-briefing-composer": {
     "props": {
       "greeting": "string",
       "hint": "string",
@@ -1529,7 +1529,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "inbox-notification-stack": {
+  "unread-question-inbox-stack": {
     "props": {
       "senders": "string[]",
       "questions": "string[]",
@@ -1555,7 +1555,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "kanban-task-triage": {
+  "automated-kanban-triage": {
     "props": {
       "tasks": "string[]",
       "priorities": "string[]",
@@ -1618,7 +1618,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "publish-domain-card": {
+  "custom-domain-publish-card": {
     "props": {
       "domains": "string[]",
       "heading": "string",
@@ -1630,7 +1630,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "question-wordmark-end-card": {
+  "question-and-wordmark-end-card": {
     "props": {
       "headline": "string",
       "brand": "string",
@@ -1656,7 +1656,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "reflective-version-reveal": {
+  "reflective-version-number-reveal": {
     "props": {
       "version": "string",
       "accent": "string",
@@ -1685,7 +1685,7 @@
     "fileCount": 3,
     "prepare": true
   },
-  "security-shield-collapse": {
+  "security-scan-shield-reveal": {
     "props": {
       "safeColor": "string",
       "warningColor": "string",
@@ -1724,7 +1724,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "signal-dot-field": {
+  "signal-dot-field-headline": {
     "props": {
       "verb": "string",
       "opening": "string",
@@ -1738,7 +1738,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "split-action-buttons": {
+  "split-action-button-reveal": {
     "props": {
       "primary": "string",
       "secondary": "string",
@@ -1788,7 +1788,7 @@
     "fileCount": 3,
     "prepare": false
   },
-  "timeline-comment-pins": {
+  "timecoded-review-comment-pins": {
     "props": {
       "reviewers": "string[]",
       "comments": "string[]",

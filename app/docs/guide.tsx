@@ -20,9 +20,9 @@ const sections = [
   ]},
 ];
 const topics = sections.flatMap(section => section.links);
-const exampleId = 'study-deployment-card';
+const exampleId = 'deployment-status-card';
 const componentPath = '/components/' + exampleId + '/';
-const usage = `import DeploymentCard from "@/components/betterframes/study-deployment-card";
+const usage = `import DeploymentCard from "@/components/betterframes/deployment-status-card";
 
 export default function Preview() {
   return (
@@ -109,9 +109,9 @@ export default function Guide({example}: {example:Example}) {
           <summary><FolderOpen size={15}/> Installed files <ChevronDown size={14}/></summary>
           <p>Under your configured components directory, you’ll find these three files.</p>
           <pre tabIndex={0}><code>{`betterframes/
-  study-deployment-card.tsx
-  study-deployment-card-renderer.js
-  study-deployment-card-renderer.d.ts`}</code></pre>
+  deployment-status-card.tsx
+  deployment-status-card-renderer.js
+  deployment-status-card-renderer.d.ts`}</code></pre>
         </details>
       </section>
       <aside className={styles.example} aria-label="Quickstart example">
@@ -155,7 +155,7 @@ export default function Guide({example}: {example:Example}) {
           <div><dt>Multiple files</dt><dd>Choose <strong>Download files</strong> to get the source ZIP. Put all the extracted files together in your components directory, preserving their relative paths. The Source tab also lets you copy each file individually.</dd></div>
           <div><dt>Licensed source</dt><dd>Choose <strong>Pro source</strong> and enter your install key, or open a registry JSON you already downloaded.</dd></div>
         </dl>
-        <p>For example, <Link href="/components/theme-hue-slider/">Live Hue Picker</Link> imports its artwork from a sibling file. Its ZIP includes both the TSX and the artwork helper.</p>
+        <p>For example, <Link href="/components/live-hue-picker/">Live Hue Picker</Link> imports its artwork from a sibling file. Its ZIP includes both the TSX and the artwork helper.</p>
       </section>
       <section id="troubleshooting" className={styles.topic}>
         <h2>Troubleshooting</h2>

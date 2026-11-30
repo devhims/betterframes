@@ -20,14 +20,14 @@ export const componentBySlug = Object.fromEntries(components.map(c => [c.slug, c
 const rules: [RegExp, string[]][] = [
   [/typograph|kinetic|type|word|headline|title/i, ['split-text', 'blur-in']],
   [/prompt|chat|ask|typed|types|search/i, ['prompt-box', 'typewriter']],
-  [/interface|editor|dashboard|app|workflow|ui\b/i, ['cursor-click', 'morph-tabs']],
+  [/interface|editor|dashboard|app|workflow|ui\b/i, ['cursor-click', 'sliding-tab-indicator']],
   [/number|count|chart|stat|data|metric/i, ['number-ticker']],
   [/collage|cutout|photo|montage|imagery|album/i, ['collage-drop', 'card-fan']],
-  [/card|tile|panel|window/i, ['card-fan', 'stack-reveal']],
+  [/card|tile|panel|window/i, ['card-fan', 'stacked-panel-reveal']],
   [/logo|icon|ring of/i, ['logo-marquee']],
-  [/ribbon|line|path|thread/i, ['ribbon-reveal']],
+  [/ribbon|line|path|thread/i, ['ribbon-path-draw']],
   [/wipe|transition|cut to|gives way/i, ['mask-wipe']],
-  [/3d|device|phone|render|perspective|laptop/i, ['device-tilt', 'zoom-through']],
+  [/3d|device|phone|render|perspective|laptop/i, ['perspective-device-tilt', 'nested-frame-zoom']],
   [/light|glow|gradient|abstract|shape/i, ['light-sweep']],
 ];
 

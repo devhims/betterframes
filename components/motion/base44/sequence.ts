@@ -7,8 +7,8 @@ const lastSourceFrame = 471;
 export const frameCount = lastSourceFrame - firstSourceFrame + 1;
 
 export const chapters = [
-  {id:'orb-greeting', name:'AI Orb Greeting', frame:0, hold:60, editable:false},
-  ...['naming-exchange', 'connect-prompt'].map(id => {
+  {id:'ai-orb-greeting', name:'AI Orb Greeting', frame:0, hold:60, editable:false},
+  ...['agent-onboarding-chat', 'integration-command-input'].map(id => {
     const item = registry.components.find(row => row.id === id)!;
     const frame = item.source!.startFrame! - firstSourceFrame;
     return {id, name:item.name, frame, hold:frame + item.posterFrame, editable:item.tier === 'free'};
