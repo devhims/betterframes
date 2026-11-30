@@ -27,6 +27,9 @@ const GROW_DAMPING = 0.62;
 const SOFT_OPEN_FROM = 0.99;
 const SOFT_GROW_DAMPING = 1;
 const SOFT_ENTER_GLOW = 0.35;
+// On the same pages, a shape that resizes or moves (a panel switching views) stretches
+// and settles without wobbling.
+const SOFT_JELLY_DAMPING = 0.85;
 const MAX_EXITS = 9;
 const HOLD_START = 4;
 const LIFT_TAU = 0.06;
@@ -204,7 +207,7 @@ function createDynamics(options) {
     const targets = [target00, target01, target11];
     const kicks = [kickX * motionAmount, 0, kickY * motionAmount];
     const omega2 = JELLY_OMEGA * JELLY_OMEGA;
-    const damping = 2 * JELLY_DAMPING * JELLY_OMEGA;
+    const damping = 2 * (settings.softEntrance ? SOFT_JELLY_DAMPING : JELLY_DAMPING) * JELLY_OMEGA;
     for (let c = 0; c < 3; c++) {
       const accel = omega2 * (targets[c] - blob.strain[c]) - damping * blob.strainVelocity[c] + kicks[c];
       blob.strainVelocity[c] = blob.strainVelocity[c] + accel * dt;
