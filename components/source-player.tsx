@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 
-export default function SourcePlayer({ src, poster, clip, title = "Base44 Superagent by Lordy Visuals" }) {
+export default function SourcePlayer({ src, poster, clip, title }: { src: string; poster?: string; clip?: string | null; title: string }) {
   const video = useRef<HTMLVideoElement | null>(null);
   const [failedSource, setFailedSource] = useState<string | null>(null);
   useEffect(() => {

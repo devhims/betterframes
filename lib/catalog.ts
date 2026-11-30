@@ -1,4 +1,4 @@
-import type {ComponentEntry} from './catalog-types.ts';
+import type {ComponentEntry, ReviewedFilm} from './catalog-types.ts';
 import {sourceTime} from './source-link';
 import path from 'node:path';
 import { readFilmCatalog, filmCompany } from './film-credits.ts';
@@ -10,7 +10,7 @@ import filmPlayback from '../data/film-playback.json';
 import previewMedia from '../data/preview-media.json';
 import channels from './channels.json';
 import {featuredFilmId} from './featured-film.ts';
-import {cardPoster, filmPoster} from './preview-media.ts';
+import {cardPoster, filmPoster, publishedPreview} from './preview-media.ts';
 
 // YouTube reports that this publisher permits playback only on its watch page.
 const externalPlaybackOnly = new Set(filmPlayback.watchPageOnly);
@@ -52,6 +52,25 @@ export function getFilmSummaries() {
     ...film, ...(film.poster ? filmPoster(film.poster) : {cardPoster: null}), previewClip: filmCardClip(film.id),
   }));
   return mergeFilmEditions([...published, ...studies]);
+}
+
+// Films with their own recording rather than a YouTube upload. They share the film page and
+// play the recording from the media host. The address comes from the film's title.
+export function getRecordedFilms() {
+  return (reviewedFilms as ReviewedFilm[]).filter(film => film.video && film.page?.startsWith('/film/')).map(film => {
+    const credit = (registry.components as ComponentEntry[]).flatMap(c => c.sources ?? []).find(source => source.id === film.id);
+    const seconds = Math.round(film.seconds ?? 0);
+    return {
+      id: film.id, slug: film.page!.split('/')[2], page: film.page!, product: film.title, title: film.title,
+      company: credit?.company || '', ycCompanyUrl: null as string | null, channel: credit?.creator || '', channelId: undefined as string | undefined,
+      category: film.category ?? '', style: '', note: film.scope, date: '', duration: Math.floor(seconds/60) + ':' + String(seconds%60).padStart(2,'0'),
+      seconds: film.seconds ?? 0, views: null as number | null, likes: null as number | null, comments: null as number | null, checked: '',
+      url: null as string | null, rank: 0, embeddable: false, previewClip: filmClip(film.id), video: publishedPreview(film.video!),
+      ...filmPoster(film.poster ?? '/posters/'+film.id+'.jpg'),
+      // The Base44 cut keeps the link to its interactive sequence.
+      related: film.id === 'base44-superagent-study' ? [{page: '/components/base44/', title: 'Play the greeting, reply, and prompt sequence'}] : [],
+    };
+  });
 }
 
 export function getAlternateCuts(id) {

@@ -63,6 +63,7 @@ export interface ReviewedFilm {
   seconds?: number;
   poster?: string;
   storyboard?: string;
+  category?: string;
 }
 export interface MediaRecord {
   url: string;

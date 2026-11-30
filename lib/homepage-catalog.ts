@@ -31,8 +31,8 @@ export function homepageCatalog<T extends {id:string}>(films: T[], registry: {id
   };
 }
 
-// The reviewed-film index already resolves aliases such as study 005 to the
-// Base44 film page. Only its reference recordings belong alongside the YouTube rows.
+// The reviewed-film index already resolves aliases such as the Base44 cut to its
+// film page. Only films with their own recording belong alongside the YouTube rows.
 export function studyFilmSummaries(reviewedFilms: ReviewedFilm[], registry: ComponentEntry[]) {
   const byId = new Map(registry.map(component => [component.id, component]));
   return reviewedFilms.filter(film => film.video && film.components.length).map(film => {
@@ -42,7 +42,7 @@ export function studyFilmSummaries(reviewedFilms: ReviewedFilm[], registry: Comp
     const seconds = Math.round(film.seconds ?? 0);
     return {
       id:film.id, page:film.page, product:film.title, title:film.title,
-      company:credit?.company || '', channel:credit?.creator || '', category:'Film study',
+      company:credit?.company || '', channel:credit?.creator || '', category:film.category ?? '',
       style:[...styles].join(', '), note:film.scope, date:'', views:null,
       seconds:film.seconds ?? 0, duration:Math.floor(seconds/60) + ':' + String(seconds%60).padStart(2,'0'),
       poster:film.poster, storyboard:film.storyboard,
