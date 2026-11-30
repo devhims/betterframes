@@ -176,7 +176,8 @@ export default function HomeE({ films, components, glass = false, homepage = fal
         return;
       }
       if (e.key !== '/' || ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName ?? "")) return;
-      e.preventDefault(); searchRef.current?.focus();
+      e.preventDefault();
+      (searchRef.current ?? document.getElementById('hero-catalog-search'))?.focus();
     };
     window.addEventListener('keydown', key);
     return () => window.removeEventListener('keydown', key);
@@ -215,6 +216,15 @@ export default function HomeE({ films, components, glass = false, homepage = fal
   const pick = slug => setBuilt(b => b.includes(slug) ? b.filter(s => s !== slug) : [...b, slug]);
   const top = [...components].sort((a, b) => b.films - a.films).slice(0, 3);
   const props = { byslug, saved, toggle, built, onPick: pick, showParts: !homepage };
+  // The full placeholder needs about 400px of screen width; narrower phones get the short one instead of a cut-off one.
+  const [narrow, setNarrow] = useState(false);
+  useEffect(() => {
+    const query = matchMedia('(max-width: 399px)');
+    const update = () => setNarrow(query.matches);
+    update();
+    query.addEventListener('change', update);
+    return () => query.removeEventListener('change', update);
+  }, []);
 
   function applySearch(filters) {
     setQuery(filters.query);
@@ -230,12 +240,12 @@ export default function HomeE({ films, components, glass = false, homepage = fal
   return <FilmPreviewGroup className="mk-wrap" revision={(showFeatured ? featured.id : '') + shown.map(f=>f.id).join(',')} view={view}>
     {homepage && <CatalogSearchTool films={films} companies={companies} componentsBySlug={byslug} applyFilters={applySearch}/>}
     <section className="d-hero e-hero film-catalog-hero">
-      <span className="mk-eyebrow catalog-counts"><span className="dot"/><span>{films.length} films</span>
-        {homepage ? <a href="/components/">{componentCount} components</a> : <span>{componentCount} components</span>}</span>
+      <span className="mk-eyebrow catalog-counts"><span>{films.length} launch films</span><span className="dot" aria-hidden="true"/>
+        {homepage ? <a href="/components/">{componentCount} installable components</a> : <span>{componentCount} installable components</span>}</span>
       <h1>Learn motion from the best launch films.</h1>
-      <p>Watch how great products are launched, then install the motion behind them.</p>
+      <p>Watch how great products launch, then install the motion behind them.</p>
       <form {...g} className="d-search e-search" onSubmit={e => { e.preventDefault(); toCatalog(); }}>
-        <input id="hero-catalog-search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Search films, companies or components" aria-label="Search the catalog" aria-keyshortcuts="Meta+K Control+K"/>
+        <input id="hero-catalog-search" value={query} onChange={e => setQuery(e.target.value)} placeholder={narrow ? 'Search styles, companies' : 'Search styles, companies, components'} aria-label="Search the catalog" aria-keyshortcuts={homepage ? 'Meta+K Control+K /' : 'Meta+K Control+K'}/>
         <button type="submit" data-glass={glass ? 'panel' : undefined} className="mk-btn film-search-action" aria-label="Search the catalog" title="Search the catalog (⌘K to focus)">
           <Search size={17} strokeWidth={1.8} aria-hidden="true"/>
         </button>
@@ -271,7 +281,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
       </div>
 
       <div className="e-browse">
-        <div {...g} className="mk-input e-find">
+        {!homepage && <div {...g} className="mk-input e-find">
           <label className="e-find-field">
             <Search size={14} aria-hidden="true"/>
             <input id="film-catalog-filter" ref={searchRef} value={query} onChange={e => setQuery(e.target.value)} placeholder="Search the catalog" aria-label="Filter catalog results" aria-keyshortcuts="/"/>
@@ -282,7 +292,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
           ) : (
             <label htmlFor="film-catalog-filter" data-glass={glass ? 'panel' : undefined} className="e-find-key" aria-hidden="true"><kbd>/</kbd></label>
           )}
-        </div>
+        </div>}
         <div className="e-styles" role="group" aria-label="Motion style">
           {['', ...motionStyles].map(s => <button {...g} type="button" key={s} className={'mk-chip' + (style === s ? ' on' : '')} aria-pressed={style === s} onClick={() => setStyle(s)}>{s || 'All styles'}</button>)}
         </div>
