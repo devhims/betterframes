@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRight, ArrowUpRight, Bookmark, BookOpen, Clapperboard, Layers2 } from 'lucide-react';
+import {accountOrigin,accountURL} from '../../lib/account-url';
 import InstallCommand from '../install-command';
 import {FilmPreviewMedia} from '../film-preview';
 import ThemeToggle from '../theme-toggle';
@@ -13,13 +14,13 @@ export function Mark() {
   return <img className="mk-mark" src="/icon.svg" width={32} height={32} alt=""/>;
 }
 
-const accountURL = 'https://api.betterframes.dev/pro/account';
+
 
 function AccountAction({showArrow}: {showArrow:boolean}) {
   const [signedIn, setSignedIn] = useState(false);
   useEffect(() => {
     // The session cookie belongs to the account host on the production site.
-    if (!['https://betterframes.dev', 'https://www.betterframes.dev'].includes(location.origin)) return;
+    if (accountOrigin === 'https://api.betterframes.dev' && !['https://betterframes.dev', 'https://www.betterframes.dev'].includes(location.origin)) return;
     let pending: AbortController | undefined;
     async function refresh() {
       if (document.visibilityState === 'hidden') return;
