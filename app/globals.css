@@ -159,5 +159,7 @@
 }
 
 .film-preview-media { display: block; position: relative; width: 100%; height: 100%; }
-.film-preview-media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+/* The clip runs 1px past each side; the poster's rounded box clips it. At half-pixel positions the
+   GPU can draw a video a device pixel short on the right, and the poster behind showed as a line. */
+.film-preview-media video { position: absolute; inset: -1px; width: calc(100% + 2px); height: calc(100% + 2px); object-fit: cover; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { button.film-preview-toggle { display: none; } }
