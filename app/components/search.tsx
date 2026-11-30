@@ -230,7 +230,7 @@ export default function ComponentSearch({ components, filmCount }: {components: 
   }
 
   return <div className={'mk-wrap ' + catalog.library}>
-    <section className="d-hero e-hero film-catalog-hero">
+    <section className="d-hero e-hero film-catalog-hero" data-glass-tiles="">
       <span className="mk-eyebrow catalog-counts"><span>{components.length} installable components</span><span className="dot" aria-hidden="true"/>
         <a href="/#catalog">{filmCount} launch films</a></span>
       <h1>Install the motion from the best launch films.</h1>

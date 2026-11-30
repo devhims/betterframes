@@ -239,7 +239,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
 
   return <FilmPreviewGroup className="mk-wrap" revision={(showFeatured ? featured.id : '') + shown.map(f=>f.id).join(',')} view={view}>
     {homepage && <CatalogSearchTool films={films} companies={companies} componentsBySlug={byslug} applyFilters={applySearch}/>}
-    <section className="d-hero e-hero film-catalog-hero">
+    <section className="d-hero e-hero film-catalog-hero" data-glass-tiles={glass && homepage ? '' : undefined}>
       <span className="mk-eyebrow catalog-counts"><span>{films.length} launch films</span><span className="dot" aria-hidden="true"/>
         {homepage ? <a href="/components/">{componentCount} installable components</a> : <span>{componentCount} installable components</span>}</span>
       <h1>Learn motion from the best launch films.</h1>

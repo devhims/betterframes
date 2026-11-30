@@ -36,12 +36,21 @@ struct Shade {
   // Upper-left corner in CSS pixels, reach along the rim, hover intensity.
   reflectionA: vec4f,
   reflectionB: vec4f,
+  // Better Frames hover tiles. Where this canvas starts on the page (CSS px), so the
+  // tile grid stays put when the canvas re-anchors.
+  offset: f32,
+  // Grid top-left on the page (CSS px), square size (CSS px), 1 when tiles are on.
+  tileGrid: vec4f,
+  // Columns, rows, and where (grid px from the top) the tiles start and finish fading out.
+  tileSpan: vec4f,
 }
 
 @group(0) @binding(0) var fieldTex: texture_2d<f32>;
 @group(0) @binding(1) var backdropTex: texture_2d<f32>;
 @group(0) @binding(2) var samp: sampler;
 @group(0) @binding(3) var<uniform> shade: Shade;
+// One texel per hero square: how far it has lifted (see tiles.wgsl).
+@group(0) @binding(4) var tileTex: texture_2d<f32>;
 
 // Width (CSS px) over which the Fresnel edge fades from the rim, and the cool
 // room light it reflects there.
@@ -230,6 +239,105 @@ fn cornerReflection(p: vec2f, reflection: vec4f) -> f32 {
   return reflection.w * (1.0 - smoothstep(8.0, max(9.0, reflection.z), distance));
 }
 
+// ---- Hover tiles. Around the pointer, some squares of the hero floor lift into small
+// panes of glass. As a square lifts, its pane grows out from the middle of the square,
+// fades in and softly zooms in on the floor beneath it, the way a loupe comes into focus.
+// The pane bends the floor at its bevel, catches the key light on its upper-left rim,
+// dims on the far bevel, and casts a soft shadow on the floor around it. Panes fill
+// their squares edge to edge.
+
+// Gap (CSS px) between a pane and the edge of its square, and its corner radius.
+const TILE_GAP = 0.0;
+const TILE_CORNER = 5.0;
+// Size of a pane as it starts to lift, as a share of its full size.
+const TILE_GROW = 0.82;
+// How far a fully lifted pane zooms in on the floor (0.3 = 1.3×).
+const TILE_ZOOM = 0.3;
+// Bevel width and how far it reaches inward for what it shows (CSS px).
+const TILE_BEVEL = 6.0;
+const TILE_BEND = 5.0;
+// Glass the pane adds over the floor, its rim hairline, and the shadow it casts.
+const TILE_BODY = vec3f(0.006, 0.0063, 0.0074);
+const TILE_RIM = vec3f(0.11, 0.115, 0.125);
+const TILE_SHADOW = 0.22;
+
+fn tileBox(p: vec2f, half: f32) -> f32 {
+  return sdRoundRect(p, vec2f(half), min(TILE_CORNER, half));
+}
+
+fn sdRoundRect(p: vec2f, half: vec2f, corner: f32) -> f32 {
+  let q = abs(p) - half + corner;
+  return length(max(q, vec2f(0.0))) + min(max(q.x, q.y), 0.0) - corner;
+}
+
+// How far the square at `cell` has lifted; 0 off the grid.
+fn liftAt(cell: vec2f) -> f32 {
+  if (any(cell < vec2f(0.0)) || any(cell >= shade.tileSpan.xy)) {
+    return 0.0;
+  }
+  return textureLoad(tileTex, vec2i(cell), 0).r;
+}
+
+fn tiledFloor(uv: vec2f) -> vec3f {
+  let box = shade.tileGrid.z;
+  if (shade.tileGrid.w < 0.5 || box < 1.0) {
+    return backdropAt(uv);
+  }
+  let local = uv * shade.viewport + vec2f(0.0, shade.offset) - shade.tileGrid.xy;
+  let cell = floor(local / box);
+  if (any(cell < vec2f(0.0)) || any(cell >= shade.tileSpan.xy)) {
+    return backdropAt(uv);
+  }
+  // Like the reference, the tiles fade out down the lower part of the hero.
+  let fade = 1.0 - smoothstep(shade.tileSpan.z, shade.tileSpan.w, local.y);
+  return tilePane(uv, local, cell, fade);
+}
+
+// The floor in one square of the grid, with its pane of glass as far as it has lifted.
+fn tilePane(uv: vec2f, local: vec2f, cell: vec2f, fade: f32) -> vec3f {
+  let box = shade.tileGrid.z;
+  let grid = shade.tileGrid.xy;
+  let lift = liftAt(cell) * fade;
+  let floorColour = backdropAt(uv);
+  if (lift < 0.002) {
+    return floorColour;
+  }
+  // Ease in and out, so the pane settles into place instead of stopping dead.
+  let ease = lift * lift * (3.0 - 2.0 * lift);
+  let centre = (cell + 0.5) * box;
+  let p = local - centre;
+  let half = (0.5 * box - TILE_GAP) * mix(TILE_GROW, 1.0, ease);
+  let d = tileBox(p, half);
+
+  // Outside the pane: the floor, darkened by the pane's soft shadow just below it.
+  let fall = tileBox(p - vec2f(1.5, 4.0), half);
+  let shadow = TILE_SHADOW * ease * exp(-max(fall, 0.0) / 7.0) * smoothstep(-10.0, 0.0, fall);
+  let cov = clamp(0.5 - d * shade.dpr, 0.0, 1.0) * smoothstep(0.0, 0.35, ease);
+  if (cov <= 0.0) {
+    return floorColour * (1.0 - shadow);
+  }
+
+  // Inside the pane: the floor, zoomed in about the pane's middle and bent at the bevel.
+  let e = 0.5;
+  let normal = normalize(vec2f(tileBox(p + vec2f(e, 0.0), half) - tileBox(p - vec2f(e, 0.0), half),
+                               tileBox(p + vec2f(0.0, e), half) - tileBox(p - vec2f(0.0, e), half)) + 1e-5);
+  let depth = -d;
+  let bevel = clamp(1.0 - depth / TILE_BEVEL, 0.0, 1.0);
+  let seenAt = centre + p / (1.0 + TILE_ZOOM * ease) - normal * TILE_BEND * bevel * bevel * ease;
+  let toUv = vec2f(0.0, shade.offset) - grid;
+  var colour = backdropAt((seenAt - toUv) / shade.viewport);
+
+  let toward = dot(normal, KEY);
+  colour *= 1.0 - 0.3 * max(-toward, 0.0) * bevel * ease;
+  let q = p / max(half, 1.0);
+  colour += TILE_BODY * ease * (1.1 - 0.5 * (q.x + q.y));
+  colour += SOFT_LIGHT * 0.6 * pow(max(toward, 0.0), SOFT_FOCUS) * pow(bevel, 2.5) * ease;
+  let w = max(0.55, 1.0 / shade.dpr);
+  let rimU = max(depth - 0.6, 0.0) / w;
+  colour += TILE_RIM * exp(-rimU * rimU) * (0.1 + 0.9 * pow(max(toward, 0.0), 2.0) + 0.2 * pow(max(-toward, 0.0), 4.0)) * ease;
+  return mix(floorColour * (1.0 - shadow), colour, cov);
+}
+
 // The lit grid layer at uv, including its soft shadow on the floor.
 fn gridShade(uv: vec2f, centre: vec4f) -> vec3f {
   let d = centre.r;
@@ -239,7 +347,7 @@ fn gridShade(uv: vec2f, centre: vec4f) -> vec3f {
   }
   // A fine dark hairline just outside the edge keeps the silhouette crisp.
   let hairline = 0.1 * exp(-max(d, 0.0) / 0.7);
-  let outside = backdropAt(uv) * (1.0 - shadowAt(uv)) * (1.0 - hairline);
+  let outside = tiledFloor(uv) * (1.0 - shadowAt(uv)) * (1.0 - hairline);
   if (d > 2.0) {
     return outside * fade;
   }
