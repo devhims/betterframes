@@ -39,8 +39,6 @@
 .film-gallery h3 svg { flex: none; color: var(--muted); }
 .film-card-meta { margin: auto 3px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .film-card-meta a:hover { color: var(--ink); text-decoration: underline; }
-.film-study { max-width: 1000px; }
-.film-study .detail-title { margin-bottom: 20px; }
 @media (max-width: 760px) {
   .film-page { padding-top: 58px; }
   .film-page .film-screen-frame { --frame-pad: 6px; --frame-radius: 16px; }

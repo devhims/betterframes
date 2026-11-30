@@ -7241,10 +7241,10 @@ var { prepare: prepare2, paint: paint2 } = /* @__PURE__ */ fluidField({ "version
 
 // motion/base44/source.ts
 var sourceFilm = {
-  id: "base44-superagent-study",
+  id: "base44-superagent",
   film: "Base44 Superagent",
   creator: "Lordy Visuals",
-  page: "/film/base44-superagent/",
+  page: "/films/base44-superagent/",
   video: "/reference-films/base44-superagent.mp4"
 };
 

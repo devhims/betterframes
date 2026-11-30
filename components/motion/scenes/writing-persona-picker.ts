@@ -18,7 +18,7 @@ export const component = {
     "id": "QoI7QEvAljo",
     "film": "Grammarly Humanizer",
     "creator": "Grammarly",
-    "page": "/film/QoI7QEvAljo/",
+    "page": "/films/QoI7QEvAljo/",
     "video": "https://www.youtube.com/watch?v=QoI7QEvAljo",
     "startFrame": 921,
     "endFrame": 1070,
@@ -32,7 +32,7 @@ export const component = {
 
 import { box } from './graphics.ts';
 import { keys, pointer, text, wash } from './shot-graphics.ts';
-import { portrait } from '../studies/voice-portraits.ts';
+import { portrait } from '../shared/voice-portraits.ts';
 
 export const defaults = {
   voices: ['The Everyday Voice', 'The Executive', 'The Scholar', 'The Precisionist'],

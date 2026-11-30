@@ -39,10 +39,10 @@ export default function Base44Player({clips}: {clips: Record<string, string>}) {
     else video.pause();
   }, [chapter.frame, frame, playback.playing, editable]);
 
-  return <div className={'wrap ' + styles.study}>
+  return <div className={'wrap ' + styles.page}>
     <Link className={styles.link} href="/components/">← Component library</Link>
     <h1>Base44 motion components</h1>
-    <p>Three shots from <Link className={styles.inlineLink} href="/film/base44-superagent/">Lordy Visuals’ Base44 Superagent</Link>. Select a shot to inspect its hold frame.</p>
+    <p>Three shots from <Link className={styles.inlineLink} href="/films/base44-superagent/">Lordy Visuals’ Base44 Superagent</Link>. Select a shot to inspect its hold frame.</p>
     <div className={styles.grid}>
       <section aria-label="Motion preview">
         {!editable ? <video key={chapter.id} ref={greeting} className={styles.stage} muted playsInline

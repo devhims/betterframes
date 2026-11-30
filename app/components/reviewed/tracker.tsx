@@ -135,6 +135,6 @@ export default function FilmTracker({films}) {
       </tr>)}</tbody>
     </table>
     {!visible.length && <p className={styles.empty}>{!working && ['pending','working'].includes(tab) ? 'Waiting for shared status…' : 'No films match this view.'}</p>}
-    <a className={styles.back} href="/registry/reviewed-films.json"><Layers2 size={14}/>Download source study index</a>
+    <a className={styles.back} href="/registry/reviewed-films.json"><Layers2 size={14}/>Download film review index</a>
   </section>;
 }

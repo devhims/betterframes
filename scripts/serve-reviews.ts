@@ -33,7 +33,7 @@ createServer(async (req,res) => {
       else res.writeHead(200, {'Content-Type':'text/html; charset=utf-8'}).end(shell);
     } else if (media[path]?.url) {
       res.writeHead(302, {Location:media[path].url}).end();
-    } else if (/^\/(?:components|film|studies)(?:\/|$)/.test(path)) {
+    } else if (/^\/(?:components|films)(?:\/|$)/.test(path)) {
       res.writeHead(302, {Location:catalogOrigin + path + url.search}).end();
     } else {
       const local = path.startsWith('/data/') || path.startsWith('/component-review/');

@@ -7,7 +7,7 @@ import {sourceLink, sourceTime} from '../../../lib/source-link';
 import ComponentTier from '../../../components/component-tier';
 import PreviewDownload from '../../../components/preview-download';
 import ComponentPreview from './preview';
-import StudyPreview from './study-preview';
+import ModulePreview from './module-preview';
 import RecordedPreview from './recorded-preview';
 import SourceViewer from './source-viewer';
 import Installation from './installation';
@@ -102,7 +102,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
     <div className={styles.showcase} data-glass-card="" data-view={source ? 'source' : 'preview'} data-glass="warm">
       <SourceViewer id={item.id} pro={pro} fileCount={api.fileCount} source={source} setSource={setSource} presetControl={presetControl}>
         {pro ? <RecordedPreview key={clip} name={item.name} src={clip} poster={!selected || selected.id === first ? item.poster : undefined}/>
-          : item.format === 'react' ? <StudyPreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>
+          : item.format === 'react' ? <ModulePreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>
           : <ComponentPreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>}
 
       </SourceViewer>

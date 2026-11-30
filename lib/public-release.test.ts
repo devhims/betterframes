@@ -5,7 +5,7 @@ import { basename, extname } from 'node:path';
 import test from 'node:test';
 import { components as primitives } from '../components/mockups/primitive-catalog.ts';
 import tiers from '../data/component-tiers.json' with {type:'json'};
-import digests from '../data/free-study-digests.json' with {type:'json'};
+import digests from '../data/free-module-digests.json' with {type:'json'};
 import archived from '../data/component-archive.json' with {type:'json'};
 
 const root = new URL('../', import.meta.url);

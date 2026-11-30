@@ -68,7 +68,7 @@ export default function HomeB({ films, components }) {
             <InstallCommand id={p.slug} tier={byslug[p.slug].pro ? 'pro' : 'free'} compact/>
           </li>)}</ul>
           <div className="actions">
-            <a className="mk-btn primary" href={`/film/${selected.id}/`}>Open film <ArrowUpRight size={14}/></a>
+            <a className="mk-btn primary" href={`/films/${selected.id}/`}>Open film <ArrowUpRight size={14}/></a>
             <button type="button" className="mk-btn ghost"><Bookmark size={14}/>Save</button>
           </div>
           <p className="b-hint"><kbd>↑</kbd><kbd>↓</kbd> to browse films</p>

@@ -17,7 +17,7 @@ export const component = {
     "id": "oIcP3BOvyeY",
     "film": "Base44",
     "creator": "Base44",
-    "page": "/film/oIcP3BOvyeY/",
+    "page": "/films/oIcP3BOvyeY/",
     "video": "https://www.youtube.com/watch?v=oIcP3BOvyeY",
     "startFrame": 934,
     "endFrame": 983,
@@ -31,7 +31,7 @@ export const component = {
 
 import { box } from './graphics.ts';
 import { ease, keys, pointer, text } from './shot-graphics.ts';
-import { leaf } from '../studies/theme-leaf.ts';
+import { leaf } from '../shared/theme-leaf.ts';
 
 export const defaults = { heading: 'Learn.', label: 'Title', startColor: '#e3ff9c', endColor: '#07491a' };
 
