@@ -5,6 +5,7 @@ import LiquidPageClient from './liquid-page-client';
 const backdrop = publishedPreview('/component-posters/bg-studio-backdrop.webp');
 const backdropClip = publishedPreview('/component-previews/bg-studio.mp4');
 
-export default function LiquidPage(props: {children: React.ReactNode; homepage?: boolean; staticGlass?: boolean}) {
+// softEntrance: glass opens without the springy overshoot (film pages).
+export default function LiquidPage(props: {children: React.ReactNode; homepage?: boolean; staticGlass?: boolean; softEntrance?: boolean}) {
   return <LiquidPageClient {...props} backdrop={backdrop} backdropClip={backdropClip}/>;
 }

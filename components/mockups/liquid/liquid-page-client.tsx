@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import './liquid-page.css';
 
-export default function LiquidPageClient({ children, homepage = false, staticGlass = false, backdrop, backdropClip }) {
+export default function LiquidPageClient({ children, homepage = false, staticGlass = false, softEntrance = false, backdrop, backdropClip }) {
   const canvas = useRef<HTMLCanvasElement | null>(null);
   const root = useRef<HTMLDivElement | null>(null);
   const [mode, setMode] = useState('css');
@@ -32,7 +32,7 @@ export default function LiquidPageClient({ children, homepage = false, staticGla
     async function start() {
       const {createPageRenderer} = await import('./page-renderer');
       if (!active) return;
-      renderer = createPageRenderer({canvas:canvas.current, host:root.current, gentleMotion:homepage, onError:fallback});
+      renderer = createPageRenderer({canvas:canvas.current, host:root.current, gentleMotion:homepage, softEntrance, onError:fallback});
       await renderer.ready;
       if (active) setMode('gpu');
     }
@@ -41,7 +41,7 @@ export default function LiquidPageClient({ children, homepage = false, staticGla
       active = false;
       renderer?.dispose();
     };
-  }, [reduceMotion, staticGlass, homepage]);
+  }, [reduceMotion, staticGlass, homepage, softEntrance]);
 
   return <div ref={root} style={homepage ? {'--home-poster':'url('+backdrop+')'} : undefined} className={'lq-page is-' + (!staticGlass && mode === 'gpu' && !reduceMotion ? 'gpu' : 'css') + (homepage ? ' lq-home' : '')}>
     {homepage && !reduceMotion && (staticGlass || mode === 'fallback') &&
