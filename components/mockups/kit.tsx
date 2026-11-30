@@ -85,9 +85,9 @@ export function Shell({ children, homepage = false }: {children: React.ReactNode
     <header className="mk-header"><div className="mk-wrap">
       <Link href="/mockups/" className="mk-logo"><Mark/>Better Frames</Link>
       <nav className="mk-nav" aria-label="Main">
-        <a href="/#catalog" aria-current={filmPage ? "page" : undefined}>Catalog</a>
-        <a href="/components/" aria-current={componentCatalog ? "page" : undefined}>Components</a>
-        <a href="/docs/" aria-current={path?.startsWith("/docs") ? "page" : undefined}>Docs</a>
+        <Link href="/#catalog" aria-current={filmPage ? "page" : undefined}>Catalog</Link>
+        <Link href="/components/" aria-current={componentCatalog ? "page" : undefined}>Components</Link>
+        <Link href="/docs/" aria-current={path?.startsWith("/docs") ? "page" : undefined}>Docs</Link>
       </nav>
       <div className="mk-actions">
         <Link className="mk-icon-btn" href="/saved/" aria-label="Saved films" title="Saved films" aria-current={path?.startsWith('/saved') ? 'page' : undefined}><Bookmark size={17} aria-hidden="true"/></Link>
@@ -146,12 +146,12 @@ function SiteHeader({path, filmPage, componentCatalog, searchHref}) {
     <div className="site-bar">
       <Link href="/" className="site-logo"><Mark/>Better Frames</Link>
       <nav className="site-links" aria-label="Main">
-        {links.map(l => <a key={l.href} href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
+        {links.map(l => <Link key={l.href} href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</Link>)}
       </nav>
       <div className="site-actions">
-        <a className={'site-search' + (heroSearch ? ' hidden' : '')} aria-hidden={heroSearch || undefined} tabIndex={heroSearch ? -1 : undefined} href={searchHref} onClick={search} aria-keyshortcuts="Meta+K Control+K">
+        <Link className={'site-search' + (heroSearch ? ' hidden' : '')} aria-hidden={heroSearch || undefined} tabIndex={heroSearch ? -1 : undefined} href={searchHref} onClick={search} aria-keyshortcuts="Meta+K Control+K">
           <Search size={14} aria-hidden="true"/><span>Search films and components</span><kbd>⌘K</kbd>
-        </a>
+        </Link>
         <Link className="site-saved" href="/saved/" aria-current={path?.startsWith('/saved') ? 'page' : undefined}>
           <Bookmark size={15} aria-hidden="true"/>Saved
           {saved.size > 0 && <span className="site-count">{saved.size}</span>}
@@ -163,8 +163,8 @@ function SiteHeader({path, filmPage, componentCatalog, searchHref}) {
       </div>
     </div>
     {open && <nav id="site-sheet" className="site-sheet" aria-label="Main">
-      {links.map(l => <a key={l.href} href={l.href} aria-current={l.current ? 'page' : undefined} onClick={() => setOpen(false)}>{l.label}</a>)}
-      <a href="/saved/">Saved{saved.size > 0 && <span className="site-count">{saved.size}</span>}</a>
+      {links.map(l => <Link key={l.href} href={l.href} aria-current={l.current ? 'page' : undefined} onClick={() => setOpen(false)}>{l.label}</Link>)}
+      <Link href="/saved/" onClick={() => setOpen(false)}>Saved{saved.size > 0 && <span className="site-count">{saved.size}</span>}</Link>
     </nav>}
   </header>;
 }
@@ -185,14 +185,14 @@ export function Chips({ film, byslug, limit = 2, active = "" }) {
   const shown = film.parts.slice(0, limit);
   const rest = film.parts.length - shown.length;
   return <div className="mk-chips">
-    {shown.map(p => <a key={p.slug} href="/components/" className={'mk-chip' + (active === p.slug ? ' on' : '')}>{byslug[p.slug].name}</a>)}
+    {shown.map(p => <Link key={p.slug} href="/components/" className={'mk-chip' + (active === p.slug ? ' on' : '')}>{byslug[p.slug].name}</Link>)}
     {rest > 0 && <span className="mk-chip">+{rest}</span>}
   </div>;
 }
 
 export function FilmCard({ film, byslug, limit = 2, active = "" }) {
   return <article className="mk-film">
-    <a href={`/film/${film.id}/`}><Poster film={film}/></a>
+    <Link href={`/film/${film.id}/`}><Poster film={film}/></Link>
     <div className="mk-film-meta"><h3>{film.product}</h3><span>{film.company}</span></div>
     <Chips film={film} byslug={byslug} limit={limit} active={active}/>
   </article>;
@@ -200,6 +200,6 @@ export function FilmCard({ film, byslug, limit = 2, active = "" }) {
 
 
 export function MoreLink({ children, href = '/components/' }) {
-  return <a className="mk-link" href={href}>{children}<ArrowRight size={14}/></a>;
+  return <Link className="mk-link" href={href}>{children}<ArrowRight size={14}/></Link>;
 }
 

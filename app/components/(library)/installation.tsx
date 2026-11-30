@@ -1,6 +1,7 @@
 'use client';
 
 import {useState} from 'react';
+import Link from 'next/link';
 import {ArrowUpRight, ChevronDown} from 'lucide-react';
 import type {ComponentAPI, DocumentedComponent} from '../../../lib/catalog-types';
 import {CodeBlock} from './code-block';
@@ -35,7 +36,7 @@ export default function Installation({item, api, openSource}: {item:DocumentedCo
           {pro && <> Set <code>BETTERFRAMES_PRO_TOKEN</code> in your shell to the install key from your <a href="https://api.betterframes.dev/pro/account">Better Frames account</a>.</>}</p>
         <CodeBlock title="components.json" code={registryConfig(pro)}/>
         {!pro && <><p>To skip namespace setup, install directly by URL.</p><CodeBlock title="Terminal" code={runner + ' add https://betterframes.dev/r/' + item.id + '.json'}/></>}
-        <a className={styles.setupLink} href={pro ? '/docs/#pro-access' : '/docs/#free-registry'}>Read the setup guide <ArrowUpRight size={13}/></a>
+        <Link className={styles.setupLink} href={pro ? '/docs/#pro-access' : '/docs/#free-registry'}>Read the setup guide <ArrowUpRight size={13}/></Link>
       </details>
     </>}
     </div></PanelHeight>
