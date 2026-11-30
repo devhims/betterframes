@@ -6,7 +6,7 @@ import {useWebMCP} from 'use-webmcp-tool';
 import { ArrowUpRight, ChevronDown, Grid2X2, Link2, List, Pause, Play, Search, SlidersHorizontal, X } from 'lucide-react';
 import { sourceLink } from '../../lib/source-link';
 import {rankComponents} from '../../lib/component-search.ts';
-import {componentSearchParams, componentSearchUrl, readComponentSearch} from '../../lib/component-search-url.ts';
+import {componentSearchUrl, readComponentSearch} from '../../lib/component-search-url.ts';
 import {catalogBatchMargin, useCatalogPreviewRanges, usePreviewStatus} from './preview-visibility';
 import CatalogPreviewVideo from '../../components/catalog-preview-video';
 import ComponentTier from '../../components/component-tier';
@@ -69,7 +69,7 @@ function ComponentCard({item, matched, missing, matchedUseCase = "", previews, p
   </li>;
 }
 
-export default function ComponentSearch({ components, originals=false }: {components: ComponentEntry[]; originals?: boolean}) {
+export default function ComponentSearch({ components, filmCount }: {components: ComponentEntry[]; filmCount: number}) {
   const [filters, setFilters] = useState(readComponentSearch);
   const [limit, setLimit] = useState(36);
   const [view, setView] = useState('grid');
@@ -224,30 +224,32 @@ export default function ComponentSearch({ components, originals=false }: {compon
   ];
   const active = Object.entries(filters).filter(([, value]) => value);
   const menuCount = fields.filter(([key]) => filters[key]).length;
-  const params = componentSearchParams(filters);
-  const collectionQuery = params.size ? '?' + params : '';
   function closeMenu() {
     setMenuOpen(false);
     trigger.current?.focus();
   }
 
   return <div className={'mk-wrap ' + catalog.library}>
-    <section className="d-hero e-hero">
-      <nav className={catalog.collections} aria-label="Component collection">
-        <Link href={'/components/' + collectionQuery} aria-current={originals ? undefined : 'page'}>All components</Link>
-        <Link href={'/components/originals/' + collectionQuery} aria-current={originals ? 'page' : undefined}>Built here</Link>
-      </nav>
-      <h1>{originals ? 'Components built here.' : 'Motion components.'}</h1>
-      <p>Find a shot by what you want to show, how it moves, or the film it came from.</p>
+    <section className="d-hero e-hero film-catalog-hero">
+      <span className="mk-eyebrow catalog-counts"><span>{components.length} installable components</span><span className="dot" aria-hidden="true"/>
+        <a href="/#catalog">{filmCount} launch films</a></span>
+      <h1>Install the motion from the best launch films.</h1>
+      <p>Every shot rebuilt from a real launch film.</p>
       <form data-glass="" className="d-search e-search" onSubmit={event => {
         event.preventDefault();
         results.current?.scrollIntoView({block:'start'});
       }}>
-        <Search size={18}/>
         <input id="hero-catalog-search" ref={heroSearch} aria-label="Search components" type="search" value={query}
-          onChange={e=>changeFilter('query',e.target.value)} placeholder="Try “show where revenue came from”"/>
-        <button type="submit" className="mk-btn sm primary">Search</button>
+          onChange={e=>changeFilter('query',e.target.value)} placeholder="Describe a shot, style or film"/>
+        <button type="submit" data-glass="panel" className="mk-btn film-search-action" aria-label="Search components" title="Search components (⌘K to focus)">
+          <Search size={17} strokeWidth={1.8} aria-hidden="true"/>
+        </button>
       </form>
+      <div className="d-suggest">
+        <span className="e-try">Try</span>
+        {['Typography', '3D & devices', 'Image collage'].map(term => <button type="button" key={term} data-glass="" className="mk-chip"
+          onClick={() => { changeFilter('query', term); results.current?.scrollIntoView({behavior: 'smooth', block: 'start'}); }}>{term}</button>)}
+      </div>
     </section>
     <section id="catalog" ref={results} className="e-catalog" aria-labelledby="component-catalog-title">
       <div className={"e-cat-head " + catalog.toolbar}>

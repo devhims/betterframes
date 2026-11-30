@@ -44,7 +44,7 @@ test('editorial outcomes resolve under paraphrasing and respect required filters
 test('shared catalog links round-trip every search field and leave the current route intact', () => {
   const filters = {query:'café + R&D?', company:'A & B', film:'One / Two', motion:'Line draw', tier:'free',
     category:'Data', appearance:'Dark UI', role:'Proof point', format:'canvas', type:'Chart'};
-  for (const path of ['/components/', '/components/originals/']) {
+  for (const path of ['/components/']) {
     const base = 'https://catalog.example' + path + '?ref=email#main';
     const url = new URL(componentSearchUrl(base, filters));
     assert.equal(url.pathname, path);
