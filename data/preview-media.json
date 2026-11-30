@@ -6999,11 +6999,11 @@
     "sha256": "3c036a3f61c69f7e909b05bece4224ba12d93f0356aa36fef8395dd4e6046b2f",
     "url": "https://media.betterframes.dev/film-card-previews/bXG-bS0PpJY.3c036a3f61c69f7e909b.mp4"
   },
-  "/film-card-previews/base44-superagent-study.mp4": {
+  "/film-card-previews/base44-superagent.mp4": {
     "fps": 24.0,
     "frames": 192,
     "sha256": "475f21c398ff929f43227c409c9be987771151ebb8511dfe71bde28b7f820bbc",
-    "url": "https://media.betterframes.dev/film-card-previews/base44-superagent-study.475f21c398ff929f4322.mp4"
+    "url": "https://media.betterframes.dev/film-card-previews/base44-superagent.475f21c398ff929f4322.mp4"
   },
   "/film-card-previews/bi9KeInb5Nk.mp4": {
     "fps": 24.0,
@@ -10155,281 +10155,281 @@
     "sha256": "1c023cd10fc4ec3aeb64c01b1dda754f854de2e0612928bcd578f5d6fdc96893",
     "url": "https://media.betterframes.dev/film-posters/posters-zKyxcnEIHU0.78c3512b41166081e606.768.webp"
   },
-  "/film-posters/study-film-previews-001.63f5c6b2d4d06093bdbb.192.webp": {
+  "/film-posters/recorded-films-001.63f5c6b2d4d06093bdbb.192.webp": {
     "sha256": "ec3cf82ca14986004406aa8188ebcdd000d124a1ce4bf925d4fd8e62bec4ea3d",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-001.63f5c6b2d4d06093bdbb.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-001.63f5c6b2d4d06093bdbb.192.webp"
   },
-  "/film-posters/study-film-previews-001.63f5c6b2d4d06093bdbb.384.webp": {
+  "/film-posters/recorded-films-001.63f5c6b2d4d06093bdbb.384.webp": {
     "sha256": "e308aa811e777c0111b4733e8da53d4ee81396b38d0f75287ce3e8fca840a77d",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-001.63f5c6b2d4d06093bdbb.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-001.63f5c6b2d4d06093bdbb.384.webp"
   },
-  "/film-posters/study-film-previews-001.63f5c6b2d4d06093bdbb.768.webp": {
+  "/film-posters/recorded-films-001.63f5c6b2d4d06093bdbb.768.webp": {
     "sha256": "99092139043a48eaaa2e8a09f7681ffa283b878d9b6ad618d8c01242026c95d0",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-001.63f5c6b2d4d06093bdbb.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-001.63f5c6b2d4d06093bdbb.768.webp"
   },
-  "/film-posters/study-film-previews-002.daae137636d71d8e3b1d.192.webp": {
+  "/film-posters/recorded-films-002.daae137636d71d8e3b1d.192.webp": {
     "sha256": "2bdfa0f9b1b249e75f62661ea2cab5d8c1f25f9b4571a78ecd3429589573d5b4",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-002.daae137636d71d8e3b1d.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-002.daae137636d71d8e3b1d.192.webp"
   },
-  "/film-posters/study-film-previews-002.daae137636d71d8e3b1d.384.webp": {
+  "/film-posters/recorded-films-002.daae137636d71d8e3b1d.384.webp": {
     "sha256": "61ad58e32b7783e6185d426e0513d12828bac672e4d2d7a94ba0e747b70e081b",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-002.daae137636d71d8e3b1d.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-002.daae137636d71d8e3b1d.384.webp"
   },
-  "/film-posters/study-film-previews-002.daae137636d71d8e3b1d.768.webp": {
+  "/film-posters/recorded-films-002.daae137636d71d8e3b1d.768.webp": {
     "sha256": "08cb963880b529845b352aebfa3fa26856d63bf50dc413989be80a331359ceaf",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-002.daae137636d71d8e3b1d.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-002.daae137636d71d8e3b1d.768.webp"
   },
-  "/film-posters/study-film-previews-003.4839e4a5167173eb3a9f.192.webp": {
+  "/film-posters/recorded-films-003.4839e4a5167173eb3a9f.192.webp": {
     "sha256": "64424e8860c203bb33558db5c833f8d49f0970ce3e6c9eb3d5159e1c74cabb53",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-003.4839e4a5167173eb3a9f.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-003.4839e4a5167173eb3a9f.192.webp"
   },
-  "/film-posters/study-film-previews-003.4839e4a5167173eb3a9f.384.webp": {
+  "/film-posters/recorded-films-003.4839e4a5167173eb3a9f.384.webp": {
     "sha256": "601564aea7a4a9b60042f9503d4f40e03517b1deb91c090d6871f797f508e75b",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-003.4839e4a5167173eb3a9f.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-003.4839e4a5167173eb3a9f.384.webp"
   },
-  "/film-posters/study-film-previews-003.4839e4a5167173eb3a9f.768.webp": {
+  "/film-posters/recorded-films-003.4839e4a5167173eb3a9f.768.webp": {
     "sha256": "ecbe12935f0ddc731ff0f47482591b02b6381df1814819218b0551dc81868bed",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-003.4839e4a5167173eb3a9f.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-003.4839e4a5167173eb3a9f.768.webp"
   },
-  "/film-posters/study-film-previews-004.b885b0ff57396da99f9e.192.webp": {
+  "/film-posters/recorded-films-004.b885b0ff57396da99f9e.192.webp": {
     "sha256": "889b0cbaa9a4b33d23e23447259900799a5d6570a14dc95536708e46d83a9f69",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-004.b885b0ff57396da99f9e.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-004.b885b0ff57396da99f9e.192.webp"
   },
-  "/film-posters/study-film-previews-004.b885b0ff57396da99f9e.384.webp": {
+  "/film-posters/recorded-films-004.b885b0ff57396da99f9e.384.webp": {
     "sha256": "237418eff91146667811774f3665d8ab0f2b13b5db0600f549c6ae44bb7fe8b2",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-004.b885b0ff57396da99f9e.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-004.b885b0ff57396da99f9e.384.webp"
   },
-  "/film-posters/study-film-previews-004.b885b0ff57396da99f9e.768.webp": {
+  "/film-posters/recorded-films-004.b885b0ff57396da99f9e.768.webp": {
     "sha256": "ed761a91092d3b168a0161778a317359b0dc281bc0a59d3a0f4423cf58c01ddb",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-004.b885b0ff57396da99f9e.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-004.b885b0ff57396da99f9e.768.webp"
   },
-  "/film-posters/study-film-previews-005.48ac36dbb972a2f70bc6.192.webp": {
+  "/film-posters/recorded-films-005.48ac36dbb972a2f70bc6.192.webp": {
     "sha256": "80b2f42828890038fabb6769c73cd8fb2210432a86ca39ee2a1fb4f11d216b9c",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-005.48ac36dbb972a2f70bc6.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-005.48ac36dbb972a2f70bc6.192.webp"
   },
-  "/film-posters/study-film-previews-005.48ac36dbb972a2f70bc6.384.webp": {
+  "/film-posters/recorded-films-005.48ac36dbb972a2f70bc6.384.webp": {
     "sha256": "13edb5863f1895fc78cf80d0508980d26d8e0641e8c23e884489231604498260",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-005.48ac36dbb972a2f70bc6.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-005.48ac36dbb972a2f70bc6.384.webp"
   },
-  "/film-posters/study-film-previews-005.48ac36dbb972a2f70bc6.768.webp": {
+  "/film-posters/recorded-films-005.48ac36dbb972a2f70bc6.768.webp": {
     "sha256": "2bdd8641d0ec8f64122ef30b7c276805de31e9b3e2ced7f51a2fda4f70cc05ed",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-005.48ac36dbb972a2f70bc6.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-005.48ac36dbb972a2f70bc6.768.webp"
   },
-  "/film-posters/study-film-previews-006.4e2c53875da5c93c3019.192.webp": {
+  "/film-posters/recorded-films-006.4e2c53875da5c93c3019.192.webp": {
     "sha256": "d71b5950aff5a52d2b8a5172694914a9ee5684e9c642e71ab61fea859515b127",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-006.4e2c53875da5c93c3019.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-006.4e2c53875da5c93c3019.192.webp"
   },
-  "/film-posters/study-film-previews-006.4e2c53875da5c93c3019.384.webp": {
+  "/film-posters/recorded-films-006.4e2c53875da5c93c3019.384.webp": {
     "sha256": "76f89a896ccb71c3a946790a5f4443a22964b5fd9b117ef31b48813ed74173cb",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-006.4e2c53875da5c93c3019.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-006.4e2c53875da5c93c3019.384.webp"
   },
-  "/film-posters/study-film-previews-006.4e2c53875da5c93c3019.768.webp": {
+  "/film-posters/recorded-films-006.4e2c53875da5c93c3019.768.webp": {
     "sha256": "b9a47a8e028cc05d6bf3a0e8981d8c5826db428c9e89da3d8f8058d018b81a7a",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-006.4e2c53875da5c93c3019.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-006.4e2c53875da5c93c3019.768.webp"
   },
-  "/film-posters/study-film-previews-007.f2b8fb7e2a6eb4c999c2.192.webp": {
+  "/film-posters/recorded-films-007.f2b8fb7e2a6eb4c999c2.192.webp": {
     "sha256": "2a90b87c46675ff99c3d31a88619a70ef6641d9231f73754b21d93b66af4402e",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-007.f2b8fb7e2a6eb4c999c2.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-007.f2b8fb7e2a6eb4c999c2.192.webp"
   },
-  "/film-posters/study-film-previews-007.f2b8fb7e2a6eb4c999c2.384.webp": {
+  "/film-posters/recorded-films-007.f2b8fb7e2a6eb4c999c2.384.webp": {
     "sha256": "ba80f58b1597b5adbee4bb03f1e6e955e3ebe8951a5ffa6ee05e707851d6b451",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-007.f2b8fb7e2a6eb4c999c2.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-007.f2b8fb7e2a6eb4c999c2.384.webp"
   },
-  "/film-posters/study-film-previews-007.f2b8fb7e2a6eb4c999c2.768.webp": {
+  "/film-posters/recorded-films-007.f2b8fb7e2a6eb4c999c2.768.webp": {
     "sha256": "aed35b16a25ab44278865bb4fc6d856c8fc0a5898f3797b363c93bb15a9067eb",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-007.f2b8fb7e2a6eb4c999c2.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-007.f2b8fb7e2a6eb4c999c2.768.webp"
   },
-  "/film-posters/study-film-previews-008.19e80d282683b573a4d0.192.webp": {
+  "/film-posters/recorded-films-008.19e80d282683b573a4d0.192.webp": {
     "sha256": "037907eb8878dec0e63e70ae95ee550256b7def370de1ee56e4a5ebfd7a02db7",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-008.19e80d282683b573a4d0.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-008.19e80d282683b573a4d0.192.webp"
   },
-  "/film-posters/study-film-previews-008.19e80d282683b573a4d0.384.webp": {
+  "/film-posters/recorded-films-008.19e80d282683b573a4d0.384.webp": {
     "sha256": "83bb6d71125c2985fb75d936f5002d83d12a99c5beec087b2d76999e63e979e0",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-008.19e80d282683b573a4d0.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-008.19e80d282683b573a4d0.384.webp"
   },
-  "/film-posters/study-film-previews-008.19e80d282683b573a4d0.768.webp": {
+  "/film-posters/recorded-films-008.19e80d282683b573a4d0.768.webp": {
     "sha256": "fbb04d8343db5013bf034171cff5deab9e685397d86f0e65c910cb14eebcc7ac",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-008.19e80d282683b573a4d0.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-008.19e80d282683b573a4d0.768.webp"
   },
-  "/film-posters/study-film-previews-009.32bc7b5927f21f5b9ab1.192.webp": {
+  "/film-posters/recorded-films-009.32bc7b5927f21f5b9ab1.192.webp": {
     "sha256": "32ad16841a3d20a5335424358458f914c2c9151e313b288ae7b553c781507318",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-009.32bc7b5927f21f5b9ab1.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-009.32bc7b5927f21f5b9ab1.192.webp"
   },
-  "/film-posters/study-film-previews-009.32bc7b5927f21f5b9ab1.384.webp": {
+  "/film-posters/recorded-films-009.32bc7b5927f21f5b9ab1.384.webp": {
     "sha256": "a05913c1f84b60e226a0c59c0b72fa943d7abc3798317a94908301c3849a7f6f",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-009.32bc7b5927f21f5b9ab1.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-009.32bc7b5927f21f5b9ab1.384.webp"
   },
-  "/film-posters/study-film-previews-009.32bc7b5927f21f5b9ab1.768.webp": {
+  "/film-posters/recorded-films-009.32bc7b5927f21f5b9ab1.768.webp": {
     "sha256": "419dcb5a973b8411b0d4ecd1a13060fc0fabe11f8ab494eca0263235a00be6b9",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-009.32bc7b5927f21f5b9ab1.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-009.32bc7b5927f21f5b9ab1.768.webp"
   },
-  "/film-posters/study-film-previews-010.c2d0b7d09e62bcad7235.192.webp": {
+  "/film-posters/recorded-films-010.c2d0b7d09e62bcad7235.192.webp": {
     "sha256": "9790c61bca683b5ba9928942670595666e813528040ee303d6808dae81f3f64a",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-010.c2d0b7d09e62bcad7235.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-010.c2d0b7d09e62bcad7235.192.webp"
   },
-  "/film-posters/study-film-previews-010.c2d0b7d09e62bcad7235.384.webp": {
+  "/film-posters/recorded-films-010.c2d0b7d09e62bcad7235.384.webp": {
     "sha256": "2d9cfcc30412bad958d3c4a52001045ac5b29594d0639a52ec765ece83ffbda6",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-010.c2d0b7d09e62bcad7235.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-010.c2d0b7d09e62bcad7235.384.webp"
   },
-  "/film-posters/study-film-previews-010.c2d0b7d09e62bcad7235.768.webp": {
+  "/film-posters/recorded-films-010.c2d0b7d09e62bcad7235.768.webp": {
     "sha256": "31005564550acbd0a4db865ac4065347dbdc97002162a76cfd0bac0306bb94be",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-010.c2d0b7d09e62bcad7235.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-010.c2d0b7d09e62bcad7235.768.webp"
   },
-  "/film-posters/study-film-previews-011.ced6a640415c1df70758.192.webp": {
+  "/film-posters/recorded-films-011.ced6a640415c1df70758.192.webp": {
     "sha256": "1f31cebee18ada44fb9102ce9f3191d25d782431d3ca1ef38bbc80cc56b7a62c",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-011.ced6a640415c1df70758.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-011.ced6a640415c1df70758.192.webp"
   },
-  "/film-posters/study-film-previews-011.ced6a640415c1df70758.384.webp": {
+  "/film-posters/recorded-films-011.ced6a640415c1df70758.384.webp": {
     "sha256": "9b2e113d79180bfcf2cf1906c1b5ae4a6f95ccd175da6b941e1fef384a369f5d",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-011.ced6a640415c1df70758.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-011.ced6a640415c1df70758.384.webp"
   },
-  "/film-posters/study-film-previews-011.ced6a640415c1df70758.768.webp": {
+  "/film-posters/recorded-films-011.ced6a640415c1df70758.768.webp": {
     "sha256": "e5b4673898ab38bc1f9d9a3c085c329cc974d2f9fd86cc2a4736642793fb68c6",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-011.ced6a640415c1df70758.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-011.ced6a640415c1df70758.768.webp"
   },
-  "/film-posters/study-film-previews-012.970126cf2bc8e6b31757.192.webp": {
+  "/film-posters/recorded-films-012.970126cf2bc8e6b31757.192.webp": {
     "sha256": "c24e473dce96714d8670383752608bf06a05b24358b0a5d8abf89489508195f7",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-012.970126cf2bc8e6b31757.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-012.970126cf2bc8e6b31757.192.webp"
   },
-  "/film-posters/study-film-previews-012.970126cf2bc8e6b31757.384.webp": {
+  "/film-posters/recorded-films-012.970126cf2bc8e6b31757.384.webp": {
     "sha256": "4aca56a21427fd59edad4594237137cabb6db39c8eb05736bc04cd7540d18d57",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-012.970126cf2bc8e6b31757.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-012.970126cf2bc8e6b31757.384.webp"
   },
-  "/film-posters/study-film-previews-012.970126cf2bc8e6b31757.768.webp": {
+  "/film-posters/recorded-films-012.970126cf2bc8e6b31757.768.webp": {
     "sha256": "352f2111dae9031317e67f9bee6fd7a28f1c9517c3c45e0fdfe390f7c92c5bfa",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-012.970126cf2bc8e6b31757.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-012.970126cf2bc8e6b31757.768.webp"
   },
-  "/film-posters/study-film-previews-ref-eizoki.7339a7ef641f5d703186.192.webp": {
+  "/film-posters/recorded-films-ref-eizoki.7339a7ef641f5d703186.192.webp": {
     "sha256": "e982b99fa5e4f27d2911b0da53c76d68791226b508426b02758bff64d0b8c125",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-eizoki.7339a7ef641f5d703186.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-eizoki.7339a7ef641f5d703186.192.webp"
   },
-  "/film-posters/study-film-previews-ref-eizoki.7339a7ef641f5d703186.384.webp": {
+  "/film-posters/recorded-films-ref-eizoki.7339a7ef641f5d703186.384.webp": {
     "sha256": "1fb4e1b4788d77183b02239f4174fa73307eb49f5c755fcf95d0208c98ea050c",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-eizoki.7339a7ef641f5d703186.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-eizoki.7339a7ef641f5d703186.384.webp"
   },
-  "/film-posters/study-film-previews-ref-eizoki.7339a7ef641f5d703186.768.webp": {
+  "/film-posters/recorded-films-ref-eizoki.7339a7ef641f5d703186.768.webp": {
     "sha256": "da1fb5700d0e9769bc9d2075af04b078d5995b66fbb50794af96b0fa91903268",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-eizoki.7339a7ef641f5d703186.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-eizoki.7339a7ef641f5d703186.768.webp"
   },
-  "/film-posters/study-film-previews-ref-firecrawl.5542926ae81ecf17fdd2.192.webp": {
+  "/film-posters/recorded-films-ref-firecrawl.5542926ae81ecf17fdd2.192.webp": {
     "sha256": "35b28e08916471cded9585591e0a27b14fec1511647592c91e89f5838590a615",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-firecrawl.5542926ae81ecf17fdd2.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-firecrawl.5542926ae81ecf17fdd2.192.webp"
   },
-  "/film-posters/study-film-previews-ref-firecrawl.5542926ae81ecf17fdd2.384.webp": {
+  "/film-posters/recorded-films-ref-firecrawl.5542926ae81ecf17fdd2.384.webp": {
     "sha256": "2b4c1284568a3652118221bd5e36b824383196c0ee9985d7edbc2b183c202649",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-firecrawl.5542926ae81ecf17fdd2.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-firecrawl.5542926ae81ecf17fdd2.384.webp"
   },
-  "/film-posters/study-film-previews-ref-firecrawl.5542926ae81ecf17fdd2.768.webp": {
+  "/film-posters/recorded-films-ref-firecrawl.5542926ae81ecf17fdd2.768.webp": {
     "sha256": "822f55aa109ec2993fc34f13facc79f0b0ee64fbd3301a020a13caae4abb1dbf",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-firecrawl.5542926ae81ecf17fdd2.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-firecrawl.5542926ae81ecf17fdd2.768.webp"
   },
-  "/film-posters/study-film-previews-ref-nectar.69d1794b145897955786.192.webp": {
+  "/film-posters/recorded-films-ref-nectar.69d1794b145897955786.192.webp": {
     "sha256": "3768fe7c6232e819879ebb8f8bb09b513bd6ea8ee6fec80f00d434b6bd4d2a87",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-nectar.69d1794b145897955786.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-nectar.69d1794b145897955786.192.webp"
   },
-  "/film-posters/study-film-previews-ref-nectar.69d1794b145897955786.384.webp": {
+  "/film-posters/recorded-films-ref-nectar.69d1794b145897955786.384.webp": {
     "sha256": "9b0d1b872adbf74339042d48a525830760bbb1d8834e46e3add9bea5e06204b9",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-nectar.69d1794b145897955786.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-nectar.69d1794b145897955786.384.webp"
   },
-  "/film-posters/study-film-previews-ref-nectar.69d1794b145897955786.768.webp": {
+  "/film-posters/recorded-films-ref-nectar.69d1794b145897955786.768.webp": {
     "sha256": "870483e382c0281c860b95d3812e79ffd06577157e903f41df075593beb40567",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-nectar.69d1794b145897955786.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-nectar.69d1794b145897955786.768.webp"
   },
-  "/film-posters/study-film-previews-ref-ramp.d51f4559633c874b74db.192.webp": {
+  "/film-posters/recorded-films-ref-ramp.d51f4559633c874b74db.192.webp": {
     "sha256": "91458bfc91929df0cf6b4f905ed520f68a1745514b0ff31d414a870fcf14975e",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-ramp.d51f4559633c874b74db.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-ramp.d51f4559633c874b74db.192.webp"
   },
-  "/film-posters/study-film-previews-ref-ramp.d51f4559633c874b74db.384.webp": {
+  "/film-posters/recorded-films-ref-ramp.d51f4559633c874b74db.384.webp": {
     "sha256": "86edd3c2060d95b60fa1956ac2419c103bf259ba3592fa380ffb9fc1d422c029",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-ramp.d51f4559633c874b74db.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-ramp.d51f4559633c874b74db.384.webp"
   },
-  "/film-posters/study-film-previews-ref-ramp.d51f4559633c874b74db.768.webp": {
+  "/film-posters/recorded-films-ref-ramp.d51f4559633c874b74db.768.webp": {
     "sha256": "f743354e8d30e69c2b844ec28925e6810417d9a37ffe5cdd7277082d34100c7a",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-ramp.d51f4559633c874b74db.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-ramp.d51f4559633c874b74db.768.webp"
   },
-  "/film-posters/study-film-previews-ref-runinfra.00e81806844d17af6225.192.webp": {
+  "/film-posters/recorded-films-ref-runinfra.00e81806844d17af6225.192.webp": {
     "sha256": "2bc5e6265cb33bc8c36868866a09a2ef021e925a877e7462b2be3efd1caf52cc",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-runinfra.00e81806844d17af6225.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-runinfra.00e81806844d17af6225.192.webp"
   },
-  "/film-posters/study-film-previews-ref-runinfra.00e81806844d17af6225.384.webp": {
+  "/film-posters/recorded-films-ref-runinfra.00e81806844d17af6225.384.webp": {
     "sha256": "4145285ffd62ce16e49b0af9ac5cffeb24100beb8ca62232e1a9fea6bde9d31f",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-runinfra.00e81806844d17af6225.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-runinfra.00e81806844d17af6225.384.webp"
   },
-  "/film-posters/study-film-previews-ref-runinfra.00e81806844d17af6225.768.webp": {
+  "/film-posters/recorded-films-ref-runinfra.00e81806844d17af6225.768.webp": {
     "sha256": "957a1969ac1d6666846ff9a8b99df5f2c9e219cc10769ab9b40ff8cdf973d997",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-runinfra.00e81806844d17af6225.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-runinfra.00e81806844d17af6225.768.webp"
   },
-  "/film-posters/study-film-previews-ref-supercomputer.57c50e8391889714d6c5.192.webp": {
+  "/film-posters/recorded-films-ref-supercomputer.57c50e8391889714d6c5.192.webp": {
     "sha256": "1825c4b6777f356b4cc4c2a226563577c7802fd7204d060de41a1dd5ab2e1302",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-supercomputer.57c50e8391889714d6c5.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-supercomputer.57c50e8391889714d6c5.192.webp"
   },
-  "/film-posters/study-film-previews-ref-supercomputer.57c50e8391889714d6c5.384.webp": {
+  "/film-posters/recorded-films-ref-supercomputer.57c50e8391889714d6c5.384.webp": {
     "sha256": "9c602ed2381aad7480253e6e8628267a169a4b5671b3a59e61d30600e7817ef2",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-supercomputer.57c50e8391889714d6c5.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-supercomputer.57c50e8391889714d6c5.384.webp"
   },
-  "/film-posters/study-film-previews-ref-supercomputer.57c50e8391889714d6c5.768.webp": {
+  "/film-posters/recorded-films-ref-supercomputer.57c50e8391889714d6c5.768.webp": {
     "sha256": "68d473b08f28204e0387a793afd0dce0d4c1dd73d4917957c537b55a43565c51",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-supercomputer.57c50e8391889714d6c5.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-supercomputer.57c50e8391889714d6c5.768.webp"
   },
-  "/film-posters/study-film-previews-ref-voxel.956a53c5df654d2c2a13.192.webp": {
+  "/film-posters/recorded-films-ref-voxel.956a53c5df654d2c2a13.192.webp": {
     "sha256": "4438815c943b64541b20c78a2333999cc9cb062e113d129fbd68dc2aafdd34ca",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-voxel.956a53c5df654d2c2a13.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-voxel.956a53c5df654d2c2a13.192.webp"
   },
-  "/film-posters/study-film-previews-ref-voxel.956a53c5df654d2c2a13.384.webp": {
+  "/film-posters/recorded-films-ref-voxel.956a53c5df654d2c2a13.384.webp": {
     "sha256": "8a29514f03107acbcd207e9c18b42416aa9420ba3d242e153fd86a9923f47e74",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-voxel.956a53c5df654d2c2a13.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-voxel.956a53c5df654d2c2a13.384.webp"
   },
-  "/film-posters/study-film-previews-ref-voxel.956a53c5df654d2c2a13.768.webp": {
+  "/film-posters/recorded-films-ref-voxel.956a53c5df654d2c2a13.768.webp": {
     "sha256": "1dc7ed1e43e5270cd55212f2c6551b3003e419d7d5efc57b69f6a15fa5805359",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-ref-voxel.956a53c5df654d2c2a13.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-ref-voxel.956a53c5df654d2c2a13.768.webp"
   },
-  "/film-posters/study-film-previews-v2-agent.2dfcf564bf4605ba489f.192.webp": {
+  "/film-posters/recorded-films-v2-agent.2dfcf564bf4605ba489f.192.webp": {
     "sha256": "b25a8444beb33f3c6b028fbe0307f446d90b48174e760333bd12881a251aee5e",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-agent.2dfcf564bf4605ba489f.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-agent.2dfcf564bf4605ba489f.192.webp"
   },
-  "/film-posters/study-film-previews-v2-agent.2dfcf564bf4605ba489f.384.webp": {
+  "/film-posters/recorded-films-v2-agent.2dfcf564bf4605ba489f.384.webp": {
     "sha256": "0f300520dd90a200eb0154fdf78e7d07e97f472a5cca3f2e2b98103d8b973000",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-agent.2dfcf564bf4605ba489f.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-agent.2dfcf564bf4605ba489f.384.webp"
   },
-  "/film-posters/study-film-previews-v2-agent.2dfcf564bf4605ba489f.768.webp": {
+  "/film-posters/recorded-films-v2-agent.2dfcf564bf4605ba489f.768.webp": {
     "sha256": "f14e5defa46ddf6dbc300b22fc0b4ce9d1c96257e7f9e4f34d5c901566ea9f01",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-agent.2dfcf564bf4605ba489f.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-agent.2dfcf564bf4605ba489f.768.webp"
   },
-  "/film-posters/study-film-previews-v2-launch.79c0ca852704d4c77982.192.webp": {
+  "/film-posters/recorded-films-v2-launch.79c0ca852704d4c77982.192.webp": {
     "sha256": "0f26e28f602801b56d01040d1a110c2dfa9cec51246f91c829ed941340e58cc6",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-launch.79c0ca852704d4c77982.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-launch.79c0ca852704d4c77982.192.webp"
   },
-  "/film-posters/study-film-previews-v2-launch.79c0ca852704d4c77982.384.webp": {
+  "/film-posters/recorded-films-v2-launch.79c0ca852704d4c77982.384.webp": {
     "sha256": "6c11efcbeecbddb7101ae963c609d2f5f00a23d2b420c87eb6786c30722ba51a",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-launch.79c0ca852704d4c77982.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-launch.79c0ca852704d4c77982.384.webp"
   },
-  "/film-posters/study-film-previews-v2-launch.79c0ca852704d4c77982.768.webp": {
+  "/film-posters/recorded-films-v2-launch.79c0ca852704d4c77982.768.webp": {
     "sha256": "749b7e617dad8503029bff9b1fd1257a56b8bbdac9cd816ad3d6902320b87b3e",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-launch.79c0ca852704d4c77982.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-launch.79c0ca852704d4c77982.768.webp"
   },
-  "/film-posters/study-film-previews-v2-remix.eb87bd36110ed741179a.192.webp": {
+  "/film-posters/recorded-films-v2-remix.eb87bd36110ed741179a.192.webp": {
     "sha256": "f9ff55641df6f48cfef179ccc2e77984359e4ada3a597a5d0ab7e9e48c2e7c43",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-remix.eb87bd36110ed741179a.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-remix.eb87bd36110ed741179a.192.webp"
   },
-  "/film-posters/study-film-previews-v2-remix.eb87bd36110ed741179a.384.webp": {
+  "/film-posters/recorded-films-v2-remix.eb87bd36110ed741179a.384.webp": {
     "sha256": "77f803fcdced19e754a95912f41c1fa48504b1742a7636c9df0f2c30811e66a5",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-remix.eb87bd36110ed741179a.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-remix.eb87bd36110ed741179a.384.webp"
   },
-  "/film-posters/study-film-previews-v2-remix.eb87bd36110ed741179a.768.webp": {
+  "/film-posters/recorded-films-v2-remix.eb87bd36110ed741179a.768.webp": {
     "sha256": "cc72a5dcac1a26ff17062c58c385398946fbbee863a6a21dc1214ca5a62d3a2c",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-remix.eb87bd36110ed741179a.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-remix.eb87bd36110ed741179a.768.webp"
   },
-  "/film-posters/study-film-previews-v2-skill.3677b8694f04a9515555.192.webp": {
+  "/film-posters/recorded-films-v2-skill.3677b8694f04a9515555.192.webp": {
     "sha256": "c371135037da7877231116eaa7a77139fe8e82fbf9417e849ebd7854407e4aaa",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-skill.3677b8694f04a9515555.192.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-skill.3677b8694f04a9515555.192.webp"
   },
-  "/film-posters/study-film-previews-v2-skill.3677b8694f04a9515555.384.webp": {
+  "/film-posters/recorded-films-v2-skill.3677b8694f04a9515555.384.webp": {
     "sha256": "519e422d6803893c994b8da31e7b1f74cc471d03e3b63e4510d6dfae7fd3a845",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-skill.3677b8694f04a9515555.384.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-skill.3677b8694f04a9515555.384.webp"
   },
-  "/film-posters/study-film-previews-v2-skill.3677b8694f04a9515555.768.webp": {
+  "/film-posters/recorded-films-v2-skill.3677b8694f04a9515555.768.webp": {
     "sha256": "6c49a258368ecf4d5fe34a464ec37c6dd1b6427679e002553927c0243a907499",
-    "url": "https://media.betterframes.dev/film-posters/study-film-previews-v2-skill.3677b8694f04a9515555.768.webp"
+    "url": "https://media.betterframes.dev/film-posters/recorded-films-v2-skill.3677b8694f04a9515555.768.webp"
   },
   "/film-previews/-28j9HvTYV0.mp4": {
     "fps": 24,
@@ -11367,11 +11367,11 @@
     "sha256": "f466c8a81dfdb89465174c62330d1d42f89fee3d6b062700b359e9dec5143e2d",
     "url": "https://media.betterframes.dev/film-previews/bXG-bS0PpJY.f466c8a81dfdb8946517.mp4"
   },
-  "/film-previews/base44-superagent-study.mp4": {
+  "/film-previews/base44-superagent.mp4": {
     "fps": 60,
     "frames": 480,
     "sha256": "acc19b279d5b6f71f326cdaa32c9441eb4b98b22ceb23dbc3021c5504fc64458",
-    "url": "https://media.betterframes.dev/film-previews/base44-superagent-study.acc19b279d5b6f71f326.mp4"
+    "url": "https://media.betterframes.dev/film-previews/base44-superagent.acc19b279d5b6f71f326.mp4"
   },
   "/film-previews/bi9KeInb5Nk.mp4": {
     "fps": 30,

@@ -58,7 +58,7 @@ export function Shell({ children, homepage = false }: {children: React.ReactNode
   const componentCatalog = path?.startsWith('/components');
   const catalogPage = path === '/' || /^\/components\/?$/.test(path ?? "");
   const searchHref = componentCatalog ? '/components/#hero-catalog-search' : '/#hero-catalog-search';
-  const filmPage = path === '/' || path?.startsWith('/film/');
+  const filmPage = path === '/' || path?.startsWith('/films/');
   useEffect(() => {
     if (!homepage || catalogPage) return;
     function search(event) {
@@ -193,7 +193,7 @@ export function Chips({ film, byslug, limit = 2, active = "" }) {
 
 export function FilmCard({ film, byslug, limit = 2, active = "" }) {
   return <article className="mk-film">
-    <Link href={`/film/${film.id}/`}><Poster film={film}/></Link>
+    <Link href={`/films/${film.id}/`}><Poster film={film}/></Link>
     <div className="mk-film-meta"><h3>{film.product}</h3><span>{film.company}</span></div>
     <Chips film={film} byslug={byslug} limit={limit} active={active}/>
   </article>;

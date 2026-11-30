@@ -3,8 +3,8 @@
     "id": "a2nYw3gao7E",
     "title": "Adapt Your Writing for Any Style With Grammarly’s Paraphraser Agent",
     "company": "Grammarly",
-    "page": "/film/a2nYw3gao7E/",
-    "scope": "Source shot study",
+    "page": "/films/a2nYw3gao7E/",
+    "scope": "Source shot review",
     "components": [
       "writing-tone-selector"
     ]
@@ -13,23 +13,23 @@
     "id": "0FFtZc5tTfM",
     "title": "Authorship Report Proves Your Writing Is Yours | Try Grammarly",
     "company": "Grammarly",
-    "page": "/film/0FFtZc5tTfM/",
-    "scope": "Source shot study",
+    "page": "/films/0FFtZc5tTfM/",
+    "scope": "Source shot review",
     "components": [
       "ai-authorship-citation-card"
     ]
   },
   {
-    "id": "base44-superagent-study",
+    "id": "base44-superagent",
     "title": "Base44 Superagent",
     "scope": "Film with extracted components",
     "sha256": "94ff181078a7e64aa414ac32bfe8d0fa4bd5df47779edbce1cfbbe0435f67a35",
     "catalogReference": "references/Lordy_Visuals_-_Let_me_see_if_Ai_can_recreate_this_V8zsfK.mp4",
     "video": "/reference-films/base44-superagent.mp4",
-    "page": "/film/base44-superagent/",
+    "page": "/films/base44-superagent/",
     "seconds": 17.642667,
-    "poster": "/study-film-previews/005.jpg",
-    "storyboard": "/study-film-previews/005.webp",
+    "poster": "/film-assets/posters/005.jpg",
+    "storyboard": "/film-assets/posters/005.webp",
     "category": "Personal AI assistant",
     "catalogId": "005",
     "components": [
@@ -50,8 +50,8 @@
     "id": "mHUVjd8-BF8",
     "title": "Base44 Superagents - Your Personal AI Agent",
     "company": "Base44",
-    "page": "/film/mHUVjd8-BF8/",
-    "scope": "Source shot study",
+    "page": "/films/mHUVjd8-BF8/",
+    "scope": "Source shot review",
     "components": [
       "ripple-text-reveal",
       "ai-orb-greeting",
@@ -73,10 +73,10 @@
     "sha256": "b1e0b28e39781ee00ed88553c311dc88f46d18cbf6dd9d73f28f490da637cef4",
     "catalogReference": "references/53JRs_SNrl5W5I-m.mp4",
     "video": "/reference-films/010.mp4",
-    "page": "/film/bolt-forge/",
+    "page": "/films/bolt-forge/",
     "seconds": 24.32,
-    "poster": "/study-film-previews/010.jpg",
-    "storyboard": "/study-film-previews/010.webp",
+    "poster": "/film-assets/posters/010.jpg",
+    "storyboard": "/film-assets/posters/010.webp",
     "category": "App development",
     "components": [
       "ai-prompt-and-response",
@@ -103,8 +103,8 @@
     "id": "FXLmWojBELE",
     "title": "Build it your way with Base44.",
     "company": "Base44",
-    "page": "/film/FXLmWojBELE/",
-    "scope": "Source shot study",
+    "page": "/films/FXLmWojBELE/",
+    "scope": "Source shot review",
     "components": [
       "expanding-file-tree",
       "calendar-booking-blocks-reveal",
@@ -119,10 +119,10 @@
     "sha256": "3146dd4885c3bbd9e4bf2b59149f6f3bb79abca5b700461f97fdf0f0029ce8ef",
     "catalogReference": "references/jl0tuS0v8SXieHCF.mp4",
     "video": "/reference-films/006.mp4",
-    "page": "/film/chatgpt-mobile-concept/",
+    "page": "/films/chatgpt-mobile-concept/",
     "seconds": 10.867007,
-    "poster": "/study-film-previews/006.jpg",
-    "storyboard": "/study-film-previews/006.webp",
+    "poster": "/film-assets/posters/006.jpg",
+    "storyboard": "/film-assets/posters/006.webp",
     "category": "AI assistant",
     "components": [
       "ios-app-launch-sequence",
@@ -142,10 +142,10 @@
     "sha256": "47a46e257d83f4a813bf7f02cbf1b78c14fc22f00ae68cf24ea09da0d01fef3b",
     "catalogReference": "references/Leon_Lin_-_Cinetic_v1.1_is_here_Cinetic_is_my_skill_for_creating_good_motion_d_iQbTDX.mp4",
     "video": "/reference-films/012.mp4",
-    "page": "/film/cinetic-v1-1/",
+    "page": "/films/cinetic-v1-1/",
     "seconds": 30.058667,
-    "poster": "/study-film-previews/012.jpg",
-    "storyboard": "/study-film-previews/012.webp",
+    "poster": "/film-assets/posters/012.jpg",
+    "storyboard": "/film-assets/posters/012.webp",
     "category": "Music production",
     "components": [
       "step-sequencer-playhead",
@@ -166,8 +166,8 @@
     "id": "XVTMHdcTcuk",
     "title": "Creative Freedom",
     "company": "Affinity",
-    "page": "/film/XVTMHdcTcuk/",
-    "scope": "Source shot study",
+    "page": "/films/XVTMHdcTcuk/",
+    "scope": "Source shot review",
     "components": [
       "perspective-text-warp"
     ]
@@ -176,8 +176,8 @@
     "id": "cspJ0VzQwFw",
     "title": "Dropbox Dash: Search videos, images, and create content fast",
     "company": "Dropbox",
-    "page": "/film/cspJ0VzQwFw/",
-    "scope": "Source shot study",
+    "page": "/films/cspJ0VzQwFw/",
+    "scope": "Source shot review",
     "components": [
       "team-directory-carousel"
     ]
@@ -185,14 +185,14 @@
   {
     "id": "ref-eizoki",
     "title": "Eizoki",
-    "scope": "Film and source-code study",
+    "scope": "Film and source code",
     "video": "/reference-films/ref-eizoki.mp4",
     "sha256": "44647997769ee775cf4fc234bcf81a35481254c816824944010eef4eae3ff10e",
     "reference": "https://github.com/kaihere14/eizoki/blob/32cc6d115cd68361e63f055de8eefdb61b08166a/promo-video/renders/promo-video_2026-11-10_20-29-55.mp4",
-    "page": "/film/eizoki/",
+    "page": "/films/eizoki/",
     "seconds": 17.4,
-    "poster": "/study-film-previews/ref-eizoki.jpg",
-    "storyboard": "/study-film-previews/ref-eizoki.webp",
+    "poster": "/film-assets/posters/ref-eizoki.jpg",
+    "storyboard": "/film-assets/posters/ref-eizoki.webp",
     "category": "Creative software",
     "components": [
       "cursor-tracking-zoom",
@@ -209,10 +209,10 @@
     "sha256": "f1ff3b7e574a5675ba116fec1f80fd7ba7c71d40f190a4501bcbf776c15ff736",
     "catalogReference": "references/output_progressive_83719f3b-7e47-4595-8d73-c4b6f17fe9e1.mp4",
     "video": "/reference-films/008.mp4",
-    "page": "/film/fal-plugin-for-codex/",
+    "page": "/films/fal-plugin-for-codex/",
     "seconds": 30.016009,
-    "poster": "/study-film-previews/008.jpg",
-    "storyboard": "/study-film-previews/008.webp",
+    "poster": "/film-assets/posters/008.jpg",
+    "storyboard": "/film-assets/posters/008.webp",
     "category": "Coding assistant",
     "components": [
       "agent-tool-activity-log",
@@ -238,10 +238,10 @@
     "scope": "Film with extracted components",
     "sha256": "db1b4a2363a9a156b9317e16570e8fc421b8364d451f6e3b5531f96021a5ff1f",
     "video": "/reference-films/ref-firecrawl.mp4",
-    "page": "/film/firecrawl-mcp-v3/",
+    "page": "/films/firecrawl-mcp-v3/",
     "seconds": 23.433333,
-    "poster": "/study-film-previews/ref-firecrawl.jpg",
-    "storyboard": "/study-film-previews/ref-firecrawl.webp",
+    "poster": "/film-assets/posters/ref-firecrawl.jpg",
+    "storyboard": "/film-assets/posters/ref-firecrawl.webp",
     "category": "Developer tools",
     "components": [
       "parallel-agent-task-board",
@@ -257,8 +257,8 @@
     "id": "6aioEoCdBJw",
     "title": "Framer 3.0 with Agents, Branching, and a new Community",
     "company": "Framer",
-    "page": "/film/6aioEoCdBJw/",
-    "scope": "Source shot study",
+    "page": "/films/6aioEoCdBJw/",
+    "scope": "Source shot review",
     "components": [
       "glowing-canvas-edge-reveal"
     ]
@@ -269,10 +269,10 @@
     "scope": "Film with extracted components",
     "sha256": "18a61d130adaed7dd29c142616b323e79f35821a06e852f7589ee7c919e837a4",
     "video": "/reference-films/ref-supercomputer.mp4",
-    "page": "/film/higgsfield-supercomputer/",
+    "page": "/films/higgsfield-supercomputer/",
     "seconds": 29.205333,
-    "poster": "/study-film-previews/ref-supercomputer.jpg",
-    "storyboard": "/study-film-previews/ref-supercomputer.webp",
+    "poster": "/film-assets/posters/ref-supercomputer.jpg",
+    "storyboard": "/film-assets/posters/ref-supercomputer.webp",
     "category": "Creative automation",
     "components": [
       "campaign-mood-board",
@@ -293,8 +293,8 @@
     "id": "HSVVMgExV9U",
     "title": "Introducing Ask Attio",
     "company": "Attio",
-    "page": "/film/HSVVMgExV9U/",
-    "scope": "Source shot study",
+    "page": "/films/HSVVMgExV9U/",
+    "scope": "Source shot review",
     "components": [
       "scrolling-data-ruler",
       "accelerating-phrase-headline",
@@ -316,8 +316,8 @@
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",
-    "page": "/film/FcSzZsEXDFk/",
-    "scope": "Source shot study",
+    "page": "/films/FcSzZsEXDFk/",
+    "scope": "Source shot review",
     "components": [
       "orbiting-integration-icons",
       "composer-to-sent-message",
@@ -334,8 +334,8 @@
     "id": "R1cF4T4lgI4",
     "title": "Introducing Notion 3.0: Agents",
     "company": "Notion",
-    "page": "/film/R1cF4T4lgI4/",
-    "scope": "Source shot study",
+    "page": "/films/R1cF4T4lgI4/",
+    "scope": "Source shot review",
     "components": [
       "avatar-accessory-carousel"
     ]
@@ -344,8 +344,8 @@
     "id": "ZZSROGCVg9M",
     "title": "Introducing Studio 3.0 — The Best AI Audio Models in One Editor",
     "company": "ElevenLabs",
-    "page": "/film/ZZSROGCVg9M/",
-    "scope": "Source shot study",
+    "page": "/films/ZZSROGCVg9M/",
+    "scope": "Source shot review",
     "components": [
       "multitrack-waveform-timeline",
       "audio-editor-tool-panel-transition",
@@ -361,10 +361,10 @@
     "sha256": "de140bb33e740e9afca02920eb6a109ae1acc72b65a8f9a91c6c49bd6053c0b2",
     "catalogReference": "references/jIUBDD-_i1bjr1PE.mp4",
     "video": "/reference-films/011.mp4",
-    "page": "/film/jusk/",
+    "page": "/films/jusk/",
     "seconds": 27.050667,
-    "poster": "/study-film-previews/011.jpg",
-    "storyboard": "/study-film-previews/011.webp",
+    "poster": "/film-assets/posters/011.jpg",
+    "storyboard": "/film-assets/posters/011.webp",
     "category": "Workplace AI assistant",
     "components": [
       "faq-bubble-wall",
@@ -393,10 +393,10 @@
     "scope": "Film with extracted components",
     "sha256": "526fa61c58ffa52f67d99c45dda89b201b7c013e26ff04cf4170123dac518a16",
     "video": "/reference-films/v2-remix.mp4",
-    "page": "/film/launch-remix/",
+    "page": "/films/launch-remix/",
     "seconds": 30.4,
-    "poster": "/study-film-previews/v2-remix.jpg",
-    "storyboard": "/study-film-previews/v2-remix.webp",
+    "poster": "/film-assets/posters/v2-remix.jpg",
+    "storyboard": "/film-assets/posters/v2-remix.webp",
     "category": "Research software",
     "components": [
       "video-to-context-title-reveal",
@@ -411,8 +411,8 @@
     "id": "xDwR1_vrIg8",
     "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
     "company": "Lovable",
-    "page": "/film/xDwR1_vrIg8/",
-    "scope": "Source shot study",
+    "page": "/films/xDwR1_vrIg8/",
+    "scope": "Source shot review",
     "components": [
       "gradient-line-chart-counter",
       "gradient-brace-headline",
@@ -424,8 +424,8 @@
     "id": "yrEic418kjg",
     "title": "Meet Custom Agents: Your 24/7 AI Team",
     "company": "Notion",
-    "page": "/film/yrEic418kjg/",
-    "scope": "Source shot study",
+    "page": "/films/yrEic418kjg/",
+    "scope": "Source shot review",
     "components": [
       "task-card-conveyor",
       "collaborator-avatar-overflow",
@@ -437,8 +437,8 @@
     "id": "54l-1NfXnX8",
     "title": "Meet Notion Mail",
     "company": "Notion",
-    "page": "/film/54l-1NfXnX8/",
-    "scope": "Source shot study",
+    "page": "/films/54l-1NfXnX8/",
+    "scope": "Source shot review",
     "components": [
       "inline-calendar-popover"
     ]
@@ -449,10 +449,10 @@
     "scope": "Film with extracted components",
     "sha256": "ed554c48a911b153391f9d42e6999e3a7a87325e172fe46ccc1cf04056c4a694",
     "video": "/reference-films/ref-nectar.mp4",
-    "page": "/film/nectar-ren/",
+    "page": "/films/nectar-ren/",
     "seconds": 51.861333,
-    "poster": "/study-film-previews/ref-nectar.jpg",
-    "storyboard": "/study-film-previews/ref-nectar.webp",
+    "poster": "/film-assets/posters/ref-nectar.jpg",
+    "storyboard": "/film-assets/posters/ref-nectar.webp",
     "category": "AI assistant",
     "components": [
       "mascot-card-orbit",
@@ -478,10 +478,10 @@
     "sha256": "e9c77f7ca2a09c989a08cfbb081d1260c359d5059827ca87a697853c2fa57c98",
     "catalogReference": "references/x-video-2116938402595549392-1-720p.mp4",
     "video": "/reference-films/002.mp4",
-    "page": "/film/one-place-to-build/",
+    "page": "/films/one-place-to-build/",
     "seconds": 31.082667,
-    "poster": "/study-film-previews/002.jpg",
-    "storyboard": "/study-film-previews/002.webp",
+    "poster": "/film-assets/posters/002.jpg",
+    "storyboard": "/film-assets/posters/002.webp",
     "category": "AI assistant",
     "components": [
       "radial-poster-fan",
@@ -501,10 +501,10 @@
     "scope": "Film with extracted components",
     "sha256": "0e42126aa3a2e2bd01014ab8d04888b721056dda314cf92dec9300f7c6bfe63e",
     "video": "/reference-films/v2-launch.mp4",
-    "page": "/film/product-launch/",
+    "page": "/films/product-launch/",
     "seconds": 30.4,
-    "poster": "/study-film-previews/v2-launch.jpg",
-    "storyboard": "/study-film-previews/v2-launch.webp",
+    "poster": "/film-assets/posters/v2-launch.jpg",
+    "storyboard": "/film-assets/posters/v2-launch.webp",
     "category": "Research software",
     "components": [
       "video-to-context-title-reveal",
@@ -522,10 +522,10 @@
     "sha256": "10049f9df5c3a6c44ead2801c9e9fbdae0286f5a7a07800a29d7fe439134d0a9",
     "catalogReference": "references/Abdullah.A_-_taking_launch_videos_to_a_whole_new_level_Lmm6ES.mp4",
     "video": "/reference-films/009.mp4",
-    "page": "/film/pulse/",
+    "page": "/films/pulse/",
     "seconds": 52.096,
-    "poster": "/study-film-previews/009.jpg",
-    "storyboard": "/study-film-previews/009.webp",
+    "poster": "/film-assets/posters/009.jpg",
+    "storyboard": "/film-assets/posters/009.webp",
     "category": "Product analytics",
     "components": [
       "count-up-metric-badge",
@@ -563,10 +563,10 @@
     "scope": "Film with extracted components",
     "sha256": "d77d69556887180bc361d4da7a9a77f56e60c05fd0abfde769eb8a81f5e75cbf",
     "video": "/reference-films/ref-ramp.mp4",
-    "page": "/film/ramp/",
+    "page": "/films/ramp/",
     "seconds": 32.149333,
-    "poster": "/study-film-previews/ref-ramp.jpg",
-    "storyboard": "/study-film-previews/ref-ramp.webp",
+    "poster": "/film-assets/posters/ref-ramp.jpg",
+    "storyboard": "/film-assets/posters/ref-ramp.webp",
     "category": "Financial software",
     "components": [
       "context-node-graph",
@@ -596,10 +596,10 @@
     "sha256": "7c1c187875fdb18c6703e2ea25aba0d128797054f8cb62b2c26970eb5be4ab6c",
     "catalogReference": "references/81o31LxLDj9jkJJI.mp4",
     "video": "/reference-films/004.mp4",
-    "page": "/film/raycast/",
+    "page": "/films/raycast/",
     "seconds": 12.840635,
-    "poster": "/study-film-previews/004.jpg",
-    "storyboard": "/study-film-previews/004.webp",
+    "poster": "/film-assets/posters/004.jpg",
+    "storyboard": "/film-assets/posters/004.webp",
     "category": "Desktop AI assistant",
     "components": [
       "searchable-command-palette",
@@ -621,10 +621,10 @@
     "scope": "Film with extracted components",
     "sha256": "7d24a5e6425224193109c8232a069366d23f5f767b9eace22a3463f0ac924648",
     "video": "/reference-films/ref-runinfra.mp4",
-    "page": "/film/runinfra/",
+    "page": "/films/runinfra/",
     "seconds": 37.098667,
-    "poster": "/study-film-previews/ref-runinfra.jpg",
-    "storyboard": "/study-film-previews/ref-runinfra.webp",
+    "poster": "/film-assets/posters/ref-runinfra.jpg",
+    "storyboard": "/film-assets/posters/ref-runinfra.webp",
     "category": "AI model routing",
     "components": [
       "cache-request-routing-diagram",
@@ -652,10 +652,10 @@
     "sha256": "a7c73d1b3dab173c2f26758723f9c838a554cef415fe7275de7e47ec03bb58dc",
     "catalogReference": "references/Shipper_-_Introducing_epstein.md____A_927_400_Character_.MD_File_that_s_specif_GYSqjC.mp4",
     "video": "/reference-films/007.mp4",
-    "page": "/film/shipper/",
+    "page": "/films/shipper/",
     "seconds": 26.645333,
-    "poster": "/study-film-previews/007.jpg",
-    "storyboard": "/study-film-previews/007.webp",
+    "poster": "/film-assets/posters/007.jpg",
+    "storyboard": "/film-assets/posters/007.webp",
     "category": "App development",
     "components": [
       "animated-task-checklist",
@@ -680,10 +680,10 @@
     "sha256": "eb0ecaf3232d93fc3016c762853d554031ce9cb1206c4aca713ecc5288541e19",
     "catalogReference": "references/x-video-2116887447753871477-1-720p.mp4",
     "video": "/reference-films/003.mp4",
-    "page": "/film/tastegraph/",
+    "page": "/films/tastegraph/",
     "seconds": 27.050667,
-    "poster": "/study-film-previews/003.jpg",
-    "storyboard": "/study-film-previews/003.webp",
+    "poster": "/film-assets/posters/003.jpg",
+    "storyboard": "/film-assets/posters/003.webp",
     "category": "Creative software",
     "components": [
       "editorial-mood-board",
@@ -704,8 +704,8 @@
     "id": "QoI7QEvAljo",
     "title": "Transform Robotic Text Into Natural Writing With Grammarly’s Humanizer",
     "company": "Grammarly",
-    "page": "/film/QoI7QEvAljo/",
-    "scope": "Source shot study",
+    "page": "/films/QoI7QEvAljo/",
+    "scope": "Source shot review",
     "components": [
       "writing-persona-picker"
     ]
@@ -714,8 +714,8 @@
     "id": "pHRZm2BwNQc",
     "title": "Unity AI Open Beta | Launch Trailer",
     "company": "Unity",
-    "page": "/film/pHRZm2BwNQc/",
-    "scope": "Source shot study",
+    "page": "/films/pHRZm2BwNQc/",
+    "scope": "Source shot review",
     "components": [
       "four-point-star-flare"
     ]
@@ -727,10 +727,10 @@
     "sha256": "eba925650093cca13de672ba93c29c5cc0bd78ebe163c3a90faf5ae0f3f444f8",
     "catalogReference": "references/x-video-2117385775109325045-1-1080p.mp4",
     "video": "/reference-films/001.mp4",
-    "page": "/film/vercel-preview-deployment/",
+    "page": "/films/vercel-preview-deployment/",
     "seconds": 18.666667,
-    "poster": "/study-film-previews/001.jpg",
-    "storyboard": "/study-film-previews/001.webp",
+    "poster": "/film-assets/posters/001.jpg",
+    "storyboard": "/film-assets/posters/001.webp",
     "category": "Developer tools",
     "components": [
       "ai-prompt-and-response",
@@ -747,10 +747,10 @@
     "scope": "Film with extracted components",
     "sha256": "4dedeffeba25f6bacc7429239826cc8149f677235020f1116dd89dbf36bf8aee",
     "video": "/reference-films/v2-agent.mp4",
-    "page": "/film/video-agent/",
+    "page": "/films/video-agent/",
     "seconds": 30,
-    "poster": "/study-film-previews/v2-agent.jpg",
-    "storyboard": "/study-film-previews/v2-agent.webp",
+    "poster": "/film-assets/posters/v2-agent.jpg",
+    "storyboard": "/film-assets/posters/v2-agent.webp",
     "category": "Research software",
     "components": [
       "video-agent-logo-intro",
@@ -765,13 +765,13 @@
   {
     "id": "ref-voxel",
     "title": "Voxel geometry",
-    "scope": "Single geometry study",
+    "scope": "Single geometry",
     "sha256": "9e6d261a02297ddb49475140a28dda58b96c1f3cd948967d95a8bdb1c682ce41",
     "video": "/reference-films/ref-voxel.mp4",
-    "page": "/film/voxel-geometry/",
+    "page": "/films/voxel-geometry/",
     "seconds": 60.053333,
-    "poster": "/study-film-previews/ref-voxel.jpg",
-    "storyboard": "/study-film-previews/ref-voxel.webp",
+    "poster": "/film-assets/posters/ref-voxel.jpg",
+    "storyboard": "/film-assets/posters/ref-voxel.webp",
     "category": "3D creation",
     "components": [
       "3d-voxel-logo-assembly"
@@ -781,8 +781,8 @@
     "id": "IZpDoqPaItM",
     "title": "Wix Harmony: The new way to create",
     "company": "Wix",
-    "page": "/film/IZpDoqPaItM/",
-    "scope": "Source shot study",
+    "page": "/films/IZpDoqPaItM/",
+    "scope": "Source shot review",
     "components": [
       "responsive-headline-resize"
     ]
@@ -791,8 +791,8 @@
     "id": "maDhQ57-gr8",
     "title": "Wix Studio | Handle, design and scale from one place",
     "company": "Wix",
-    "page": "/film/maDhQ57-gr8/",
-    "scope": "Source shot study",
+    "page": "/films/maDhQ57-gr8/",
+    "scope": "Source shot review",
     "components": [
       "website-gallery-zoom-out"
     ]
@@ -801,8 +801,8 @@
     "id": "TM3ToSRY8GE",
     "title": "Workers IO - Software Verification",
     "company": "Workers IO",
-    "page": "/film/TM3ToSRY8GE/",
-    "scope": "Source shot study",
+    "page": "/films/TM3ToSRY8GE/",
+    "scope": "Source shot review",
     "components": [
       "verification-sweep-backdrop",
       "checkpoint-branches",
@@ -816,8 +816,8 @@
     "id": "oIcP3BOvyeY",
     "title": "Your ideas, your apps—Base44",
     "company": "Base44",
-    "page": "/film/oIcP3BOvyeY/",
-    "scope": "Source shot study",
+    "page": "/films/oIcP3BOvyeY/",
+    "scope": "Source shot review",
     "components": [
       "live-hue-picker"
     ]
@@ -828,10 +828,10 @@
     "scope": "Film with extracted components",
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "video": "/reference-films/v2-skill.mp4",
-    "page": "/film/youtube-ctx/",
+    "page": "/films/youtube-ctx/",
     "seconds": 33.9,
-    "poster": "/study-film-previews/v2-skill.jpg",
-    "storyboard": "/study-film-previews/v2-skill.webp",
+    "poster": "/film-assets/posters/v2-skill.jpg",
+    "storyboard": "/film-assets/posters/v2-skill.webp",
     "category": "Developer tools",
     "components": [
       "terminal-wordmark-intro",

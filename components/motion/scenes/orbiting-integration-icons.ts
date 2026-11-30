@@ -20,7 +20,7 @@ export const component = {
     "id": "FcSzZsEXDFk",
     "film": "Replit Connectors",
     "creator": "Replit",
-    "page": "/film/FcSzZsEXDFk/",
+    "page": "/films/FcSzZsEXDFk/",
     "video": "https://www.youtube.com/watch?v=FcSzZsEXDFk",
     "startFrame": 0,
     "endFrame": 67,
@@ -31,7 +31,7 @@ export const component = {
   "frames": 68,
   "posterFrame": 43
 };
-import {drawLogo} from '../studies/connector-logos.ts';
+import {drawLogo} from '../shared/connector-logos.ts';
 const filmServices=['GitHub','Spotify','Outlook','YouTube','Google Sheets','Dropbox','Linear','Asana','Google Docs','Notion'];
 export const defaults={text:'Connectors',prefix:'Introducing',services:[...filmServices],accent:'#ff862e'};
 export function draw(c: CanvasRenderingContext2D, t: number, options: Partial<typeof defaults> & {icons?: Record<string, CanvasImageSource>} = {}){

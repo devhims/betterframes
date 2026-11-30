@@ -14,20 +14,20 @@ import styles from './base44/player.module.css';
 import catalog from './catalog.module.css';
 
 const sortedOptions = (values: (string | null | undefined)[]) => [...new Set(values.filter((v): v is string => Boolean(v)))].sort((a,b)=>a.localeCompare(b));
-function StudyFrame({item}) {
+function ModuleFrame({item}) {
   const iframe = useRef<HTMLIFrameElement | null>(null);
   const [ready, setReady] = useState(false);
   useEffect(() => {
     function receive(event) {
       if (event.origin === location.origin && event.source === iframe.current?.contentWindow &&
-          event.data?.type === 'study-ready') setReady(true);
+          event.data?.type === 'module-ready') setReady(true);
     }
     window.addEventListener('message', receive);
-    iframe.current?.contentWindow?.postMessage({type:'study-handshake'}, location.origin);
+    iframe.current?.contentWindow?.postMessage({type:'module-handshake'}, location.origin);
     return () => window.removeEventListener('message', receive);
   }, []);
   return <iframe ref={iframe} title={item.name} tabIndex={-1} aria-hidden="true" style={{opacity:ready ? 1 : 0}}
-    src={'/registry/studies/player.html#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
+    src={'/registry/modules/player.html#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
 }
 // A fast scroll can expose dozens of detail routes before someone chooses a card.
 function CardLink({href, children}: {href: string; children: React.ReactNode}) {
@@ -52,7 +52,7 @@ function ComponentCard({item, matched, missing, matchedUseCase = "", previews, p
         {item.clip && loadVideo &&
           <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={previews.markReady} markBuffered={previews.markBuffered}
             inPlaybackRange={inPlaybackRange} paused={paused}/>}
-        {!item.clip && inPlaybackRange && !paused && <StudyFrame item={item}/>}
+        {!item.clip && inPlaybackRange && !paused && <ModuleFrame item={item}/>}
       </div>
       <div className={styles.cardBody}>
         <div className={styles.cardMeta}><span>{item.type}</span><span>{(item.frames / item.fps).toFixed(2)} s</span><ComponentTier tier={item.tier} presets={item.presets}/></div>

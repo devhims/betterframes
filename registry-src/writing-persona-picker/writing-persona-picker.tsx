@@ -24,7 +24,7 @@ export const component = {
     "id": "QoI7QEvAljo",
     "film": "Grammarly Humanizer",
     "creator": "Grammarly",
-    "page": "/film/QoI7QEvAljo/",
+    "page": "/films/QoI7QEvAljo/",
     "video": "https://www.youtube.com/watch?v=QoI7QEvAljo",
     "startFrame": 921,
     "endFrame": 1070,

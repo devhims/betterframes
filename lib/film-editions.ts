@@ -1,7 +1,7 @@
 // These recordings share a launch with another catalog entry. Their source pages
 // and component timings still refer to the individual cuts.
 const editions = new Map([
-  ['base44-superagent-study', 'mHUVjd8-BF8'],
+  ['base44-superagent', 'mHUVjd8-BF8'],
   ['v2-remix', 'v2-launch'],
 ]);
 

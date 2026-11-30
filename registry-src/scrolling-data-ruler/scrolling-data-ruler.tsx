@@ -22,7 +22,7 @@ export const component = {
     "id": "HSVVMgExV9U",
     "film": "Ask Attio",
     "creator": "Attio",
-    "page": "/film/HSVVMgExV9U/",
+    "page": "/films/HSVVMgExV9U/",
     "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
     "startFrame": 714,
     "endFrame": 849,

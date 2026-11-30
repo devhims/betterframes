@@ -20,7 +20,7 @@ export const component = {
     "id": "cspJ0VzQwFw",
     "film": "Dropbox Dash",
     "creator": "Dropbox",
-    "page": "/film/cspJ0VzQwFw/",
+    "page": "/films/cspJ0VzQwFw/",
     "video": "https://www.youtube.com/watch?v=cspJ0VzQwFw",
     "startFrame": 753,
     "endFrame": 812,
@@ -31,7 +31,7 @@ export const component = {
   "frames": 60,
   "posterFrame": 37
 };
-import {drawPortrait} from '../studies/people-portraits.ts';
+import {drawPortrait} from '../shared/people-portraits.ts';
 export const defaults={names:['Mariah Casey','Bethany Frazier','Robert Standen'],roles:['Digital Marketing Specialist','Senior Director, Brand Marketing','VP of Marketing'],accent:'#b8a0e1'};
 export function draw(c: CanvasRenderingContext2D, t: number, options: Partial<typeof defaults> = {}){
   const p={...defaults,...options},f=t*24,index=keys(f,[[0,0],[7,0],[17,1],[24,1],[33,2],[59,2]]),zoom=1+.11*ease(f,37,53);

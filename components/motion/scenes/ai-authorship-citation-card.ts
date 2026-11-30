@@ -18,7 +18,7 @@ export const component = {
     "id": "0FFtZc5tTfM",
     "film": "Grammarly Authorship Report",
     "creator": "Grammarly",
-    "page": "/film/0FFtZc5tTfM/",
+    "page": "/films/0FFtZc5tTfM/",
     "video": "https://www.youtube.com/watch?v=0FFtZc5tTfM",
     "startFrame": 975,
     "endFrame": 1020,

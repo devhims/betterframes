@@ -44,14 +44,14 @@ test('paid modules, including retired presets, have no public install or source 
   for (const [id,tier] of Object.entries(tiers)) {
     if (tier !== 'pro') continue;
     assert.ok(!installs.has(id),id);
-    for (const path of ['r/'+id+'.json', ...['registry/','registry/studies/','registry/presets/'].map(dir=>dir+id+'.mjs')]) {
+    for (const path of ['r/'+id+'.json', ...['registry/','registry/modules/','registry/presets/'].map(dir=>dir+id+'.mjs')]) {
       assert.ok(!exists(path),path);
     }
   }
 });
 
 test('all recorded film comparisons have playable media paths', () => {
-  for (const item of Object.values(json('registry/studies/pro-previews.json') as Record<string,{fps:number; clip:string; presets?:Record<string,string>}>)) {
+  for (const item of Object.values(json('registry/modules/pro-previews.json') as Record<string,{fps:number; clip:string; presets?:Record<string,string>}>)) {
     assert.ok(item.fps > 0 && published.has(item.clip),item.clip);
     for (const clip of Object.values(item.presets || {})) assert.ok(published.has(clip),clip);
   }
@@ -59,8 +59,8 @@ test('all recorded film comparisons have playable media paths', () => {
 
 test('the public registries and standalone files exclude archived components', () => {
   const archived = new Set<string>(json('../data/component-archive.json'));
-  const recordings = json('registry/studies/pro-previews.json');
-  const layouts = ['registry/','registry/studies/','registry/presets/'];
+  const recordings = json('registry/modules/pro-previews.json');
+  const layouts = ['registry/','registry/modules/','registry/presets/'];
   for (const id of archived) {
     assert.ok(!components.some(item => item.id === id) && !installs.has(id) && !Object.hasOwn(recordings,id), id);
     const files = [...layouts.map(dir => dir+id+'.mjs'), 'r/'+id+'.json', 'component-review/clips/'+id+'.mp4',

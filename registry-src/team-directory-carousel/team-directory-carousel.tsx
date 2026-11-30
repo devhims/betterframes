@@ -23,7 +23,7 @@ export const component = {
     "id": "cspJ0VzQwFw",
     "film": "Dropbox Dash",
     "creator": "Dropbox",
-    "page": "/film/cspJ0VzQwFw/",
+    "page": "/films/cspJ0VzQwFw/",
     "video": "https://www.youtube.com/watch?v=cspJ0VzQwFw",
     "startFrame": 753,
     "endFrame": 812,

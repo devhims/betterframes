@@ -22,7 +22,7 @@ export const component = {
     "id": "54l-1NfXnX8",
     "film": "Notion Mail",
     "creator": "Notion",
-    "page": "/film/54l-1NfXnX8/",
+    "page": "/films/54l-1NfXnX8/",
     "video": "https://www.youtube.com/watch?v=54l-1NfXnX8",
     "startFrame": 827,
     "endFrame": 907,

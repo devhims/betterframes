@@ -8,7 +8,7 @@ Fresh checkouts and hosted builds read the film catalog from the tracked `data/f
 
 Film cards play a muted, continuous opening excerpt from the media domain. Run `npm run previews:render-films` to render missing clips with FFmpeg and yt-dlp. Pass film IDs after `--` to refresh selected cuts, or pass `--source-dir` for local originals named by catalog ID. Run `npm run previews:publish` before building. The player respects reduced motion and keeps the film poster visible when no clip is available. Film detail pages still open the full film through its original player or watch link.
 
-Film-study pages that play local reference footage expect the corresponding files under `public/reference-films/`. Their filenames are listed in `data/source-studies.json`. Supply those recordings when exporting the study pages with full-length reference playback.
+Film-study pages that play local reference footage expect the corresponding files under `public/reference-films/`. Their filenames are listed in `data/recorded-films.json`. Supply those recordings when exporting the study pages with full-length reference playback.
 
 ## Local film reviews
 
@@ -40,11 +40,11 @@ Author components in the private library. Its registry build bundles Canvas scen
 
 Edit `components.tier` in the `betterframes-components` D1 database to change download access immediately. The private library’s `component:prepare` command stores source when a component is added or edited. When ready to update the website labels and checked-in Free source, run `npm --prefix ../betterframes-pro run tiers:publish` here and merge the resulting website PR. Download access is independent of the PR. The generated `data/component-tiers.json` records the website snapshot.
 
-Some older Free React studies use the same authoring renderers as paid studies. The public repository pins these published Free modules in `data/free-study-digests.json`. The first registry build retrieves each module from the public Better Frames release and verifies its SHA-256 digest before writing an ignored local copy. Subsequent builds reuse the verified copies. To build offline or host the catalog independently, set `BETTERFRAMES_FREE_REGISTRY_DIR` to a local release mirror whose `registry/` directory contains the pinned files. Preserve that release mirror when replacing the production host.
+Some older Free React studies use the same authoring renderers as paid studies. The public repository pins these published Free modules in `data/free-module-digests.json`. The first registry build retrieves each module from the public Better Frames release and verifies its SHA-256 digest before writing an ignored local copy. Subsequent builds reuse the verified copies. To build offline or host the catalog independently, set `BETTERFRAMES_FREE_REGISTRY_DIR` to a local release mirror whose `registry/` directory contains the pinned files. Preserve that release mirror when replacing the production host.
 
 ## Publish
 
-Run `npm run build` and deploy the contents of `out/` at the root of a static host that serves directory indexes. To preview that exact export locally, run `npm start`. Each film has a static page at `/film/<youtube-video-id>/`. Official YouTube embeds require an internet connection and are subject to the publisher's playback settings. The original watch link is always available.
+Run `npm run build` and deploy the contents of `out/` at the root of a static host that serves directory indexes. To preview that exact export locally, run `npm start`. Each film has a static page at `/films/<youtube-video-id>/`. Official YouTube embeds require an internet connection and are subject to the publisher's playback settings. The original watch link is always available.
 
 ## Try the WebMCP pilot
 

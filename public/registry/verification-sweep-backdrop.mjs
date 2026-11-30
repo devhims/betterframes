@@ -32,7 +32,7 @@ var credit = {
   film: "Workers IO - Software Verification",
   creator: "Chai",
   company: "Workers IO",
-  page: "/film/TM3ToSRY8GE/",
+  page: "/films/TM3ToSRY8GE/",
   video: "https://www.youtube.com/watch?v=TM3ToSRY8GE"
 };
 function stage(ctx, background) {

@@ -2,7 +2,7 @@ import type {ComponentEntry, ReviewedFilm} from './catalog-types.ts';
 import {sourceTime} from './source-link';
 import path from 'node:path';
 import { readFilmCatalog, filmCompany } from './film-credits.ts';
-import { studyFilmSummaries } from './homepage-catalog.ts';
+import { recordedFilmSummaries } from './homepage-catalog.ts';
 import { canonicalFilmId, mergeFilmEditions } from './film-editions.ts';
 import reviewedFilms from '../public/registry/reviewed-films.json';
 import registry from '../public/registry/index.json';
@@ -48,16 +48,16 @@ export function getFilmSummaries() {
     previewClip: filmCardClip(film.id),
     ...(film.id === featuredFilmId && {featureClip: film.previewClip}),
   }));
-  const studies = studyFilmSummaries(reviewedFilms, registry.components).map(film => ({
+  const recorded = recordedFilmSummaries(reviewedFilms, registry.components).map(film => ({
     ...film, ...(film.poster ? filmPoster(film.poster) : {cardPoster: null}), previewClip: filmCardClip(film.id),
   }));
-  return mergeFilmEditions([...published, ...studies]);
+  return mergeFilmEditions([...published, ...recorded]);
 }
 
 // Films with their own recording rather than a YouTube upload. They share the film page and
 // play the recording from the media host. The address comes from the film's title.
 export function getRecordedFilms() {
-  return (reviewedFilms as ReviewedFilm[]).filter(film => film.video && film.page?.startsWith('/film/')).map(film => {
+  return (reviewedFilms as ReviewedFilm[]).filter(film => film.video && film.page?.startsWith('/films/')).map(film => {
     const credit = (registry.components as ComponentEntry[]).flatMap(c => c.sources ?? []).find(source => source.id === film.id);
     const seconds = Math.round(film.seconds ?? 0);
     return {
@@ -68,7 +68,7 @@ export function getRecordedFilms() {
       url: null as string | null, rank: 0, embeddable: false, previewClip: filmClip(film.id), video: publishedPreview(film.video!),
       ...filmPoster(film.poster ?? '/posters/'+film.id+'.jpg'),
       // The Base44 cut keeps the link to its interactive sequence.
-      related: film.id === 'base44-superagent-study' ? [{page: '/components/base44/', title: 'Play the greeting, reply, and prompt sequence'}] : [],
+      related: film.id === 'base44-superagent' ? [{page: '/components/base44/', title: 'Play the greeting, reply, and prompt sequence'}] : [],
     };
   });
 }

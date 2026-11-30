@@ -57,7 +57,7 @@ export default function SourceViewer({id, pro, fileCount, children, source, setS
     if (source && !pro && !pkg) void load().catch(() => {});
   }, [source, pro, pkg, load]);
   const openSource = () => setSource(true);
-  const archive = pro && pkg?.docs?.match(/\/registry\/studies\/([a-z0-9-]+\.zip)\b/)?.[1];
+  const archive = pro && pkg?.docs?.match(/\/registry\/modules\/([a-z0-9-]+\.zip)\b/)?.[1];
   const file = pkg?.files.find(file => file.path === path);
   return <section id="preview" className={styles.workbench} aria-label="Component playground">
     <div className={styles.panelHead}>
@@ -114,7 +114,7 @@ export default function SourceViewer({id, pro, fileCount, children, source, setS
         </select></label>
         <CodeBlock title={file.path} code={file.content} label="Copy file"/>
         {pro && pkg.docs && <p>{pkg.docs}</p>}
-        {archive && <CodeBlock title="Download artwork and fonts" code={'curl --fail -H "Authorization: Bearer $BETTERFRAMES_PRO_TOKEN" https://media.betterframes.dev/pro/registry/studies/' + archive + ' -o ' + archive + '\nunzip ' + archive + ' -d public/'}/>}
+        {archive && <CodeBlock title="Download artwork and fonts" code={'curl --fail -H "Authorization: Bearer $BETTERFRAMES_PRO_TOKEN" https://media.betterframes.dev/pro/registry/modules/' + archive + ' -o ' + archive + '\nunzip ' + archive + ' -d public/'}/>}
       </>}
       {error && <p role="alert">{error}</p>}
       {!pro && !pkg && (error ? <button className={styles.smallButton} onClick={() => void load().catch(() => {})}>Retry loading files</button>

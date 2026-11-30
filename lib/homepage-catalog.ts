@@ -33,7 +33,7 @@ export function homepageCatalog<T extends {id:string}>(films: T[], registry: {id
 
 // The reviewed-film index already resolves aliases such as the Base44 cut to its
 // film page. Only films with their own recording belong alongside the YouTube rows.
-export function studyFilmSummaries(reviewedFilms: ReviewedFilm[], registry: ComponentEntry[]) {
+export function recordedFilmSummaries(reviewedFilms: ReviewedFilm[], registry: ComponentEntry[]) {
   const byId = new Map(registry.map(component => [component.id, component]));
   return reviewedFilms.filter(film => film.video && film.components.length).map(film => {
     const components = film.components.map(id => byId.get(id)!);

@@ -179,10 +179,10 @@ function renderTree(
     attrs.src = props.media?.[original] ??
       (props.logoSrc && original.endsWith("logo.png")
         ? props.logoSrc
-        : assetUrl(original, props.assetBase || "/film-studies", definition.group));
+        : assetUrl(original, props.assetBase || "/film-assets", definition.group));
   }
   if (typeof attrs.href === "string" && attrs.href.startsWith("assets/")) {
-    attrs.href = assetUrl(attrs.href, props.assetBase || "/film-studies", definition.group);
+    attrs.href = assetUrl(attrs.href, props.assetBase || "/film-assets", definition.group);
   }
   let children: ReactNode[] = mounts && String(node.props.id) in mounts
     ? [mounts[String(node.props.id)]]
@@ -283,14 +283,14 @@ export function NativeScene(
     return map;
   }, [signature, definition]);
   const scope = `[data-film-instance="${id}"]`;
-  const css = assetUrl(definition.css, props.assetBase || "/film-studies", definition.group)
+  const css = assetUrl(definition.css, props.assetBase || "/film-assets", definition.group)
     .replaceAll("__SCOPE__", scope);
   const time = seconds(props.frame, props.fps) * (props.timeScale ?? 1) +
     (props.offsetSeconds ?? 0);
   useLayoutEffect(() => {
     const element = root.current!;
     const initialNodes = new Set(element.querySelectorAll("*"));
-    const local = nativeDocument(element, props.assetBase || "/film-studies", definition.group);
+    const local = nativeDocument(element, props.assetBase || "/film-assets", definition.group);
     const engine = scopedEngine(local.queryAll),
       ownWindow = { __timelines: {} as Record<string, gsap.core.Timeline>, ...definition.aux };
     const context = gsap.context(() => {

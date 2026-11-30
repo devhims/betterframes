@@ -23,7 +23,7 @@ export const component = {
     "id": "FcSzZsEXDFk",
     "film": "Replit Connectors",
     "creator": "Replit",
-    "page": "/film/FcSzZsEXDFk/",
+    "page": "/films/FcSzZsEXDFk/",
     "video": "https://www.youtube.com/watch?v=FcSzZsEXDFk",
     "startFrame": 0,
     "endFrame": 67,

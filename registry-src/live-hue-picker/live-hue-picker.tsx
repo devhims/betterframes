@@ -23,7 +23,7 @@ export const component = {
     "id": "oIcP3BOvyeY",
     "film": "Base44",
     "creator": "Base44",
-    "page": "/film/oIcP3BOvyeY/",
+    "page": "/films/oIcP3BOvyeY/",
     "video": "https://www.youtube.com/watch?v=oIcP3BOvyeY",
     "startFrame": 934,
     "endFrame": 983,

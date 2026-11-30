@@ -84,7 +84,7 @@ var component = {
     "id": "a2nYw3gao7E",
     "film": "Grammarly Paraphraser Agent",
     "creator": "Grammarly",
-    "page": "/film/a2nYw3gao7E/",
+    "page": "/films/a2nYw3gao7E/",
     "video": "https://www.youtube.com/watch?v=a2nYw3gao7E",
     "startFrame": 676,
     "endFrame": 844,

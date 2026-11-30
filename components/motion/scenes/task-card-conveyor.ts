@@ -18,7 +18,7 @@ export const component = {
     "id": "yrEic418kjg",
     "film": "Notion Custom Agents",
     "creator": "Notion",
-    "page": "/film/yrEic418kjg/",
+    "page": "/films/yrEic418kjg/",
     "video": "https://www.youtube.com/watch?v=yrEic418kjg",
     "startFrame": 0,
     "endFrame": 230,

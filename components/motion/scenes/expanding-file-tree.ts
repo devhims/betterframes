@@ -18,7 +18,7 @@ export const component = {
     "id": "FXLmWojBELE",
     "film": "Build it your way with Base44",
     "creator": "Base44",
-    "page": "/film/FXLmWojBELE/",
+    "page": "/films/FXLmWojBELE/",
     "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
     "startFrame": 249,
     "endFrame": 287,
