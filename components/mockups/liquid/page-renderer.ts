@@ -71,7 +71,7 @@ function sampleGlass(root: HTMLElement, origin: Pick<DOMRect,"left"|"top"|"width
   return samples;
 }
 
-export function createPageRenderer({ canvas, host, variant = 0, gentleMotion = false, onError }) {
+export function createPageRenderer({ canvas, host, variant = 0, gentleMotion = false, softEntrance = false, onError }) {
   let disposed = false, ticking = false;
   let gpu, output, pipeline, dynamics;
   let time = 0;
@@ -181,7 +181,7 @@ export function createPageRenderer({ canvas, host, variant = 0, gentleMotion = f
     if (disposed) { next.dispose(); return; }
     gpu = next;
     output = surface(gpu, canvas, { dpr: [1, 1.5] });
-    dynamics = createDynamics({ smoothness: 1.4, reducedMotion: reduced, gentleMotion });
+    dynamics = createDynamics({ smoothness: 1.4, reducedMotion: reduced, gentleMotion, softEntrance });
     // No vignette: it is tied to the canvas, which re-anchors as the page scrolls.
     pipeline = createPipeline(gpu, output.size, output.dpr, { ...DEFAULT_LOOK, vignette: 0 });
     await pipeline.prewarm(output);
