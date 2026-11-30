@@ -42,7 +42,7 @@ export function enableComparisons(root: HTMLElement) {
       }
     }
     window.addEventListener('message',arrive);
-    iframe.src='/registry/modules/player.html#id='+encodeURIComponent(component);
+    iframe.src='/registry/modules/player/#id='+encodeURIComponent(component);
     video.onloadedmetadata=()=>{seek(0);enableControls();};
     video.onerror=()=>{pause();status.textContent='The original film could not be loaded.'};
     video.onended=()=>{pause();seek(frames-1);play.textContent='Replay'};

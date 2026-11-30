@@ -27,7 +27,7 @@ function ModuleFrame({item}) {
     return () => window.removeEventListener('message', receive);
   }, []);
   return <iframe ref={iframe} title={item.name} tabIndex={-1} aria-hidden="true" style={{opacity:ready ? 1 : 0}}
-    src={'/registry/modules/player.html#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
+    src={'/registry/modules/player/#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
 }
 // A fast scroll can expose dozens of detail routes before someone chooses a card.
 function CardLink({href, children}: {href: string; children: React.ReactNode}) {
