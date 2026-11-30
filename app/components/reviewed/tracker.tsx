@@ -1,5 +1,7 @@
 'use client';
 import {useEffect, useRef, useState} from 'react';
+import Link from 'next/link';
+import IntentLink from '../../../components/intent-link';
 import {ArrowLeft, Check, Circle, Clock3, Layers2, Search} from 'lucide-react';
 import styles from './tracker.module.css';
 
@@ -92,7 +94,7 @@ export default function FilmTracker({films}) {
   }
 
   return <section className={'wrap '+styles.tracker}>
-    <a className={styles.back} href="/components/"><ArrowLeft size={14}/>Component library</a>
+    <Link className={styles.back} href="/components/"><ArrowLeft size={14}/>Component library</Link>
     <h1>Film tracker</h1>
     <p className={styles.intro}>Track component coverage and choose which films to work on next.</p>
     <div className={styles.toolbar}>
@@ -124,10 +126,10 @@ export default function FilmTracker({films}) {
         <th scope="col">Film</th><th scope="col">Components</th><th scope="col">Work status</th></tr></thead>
       <tbody>{visible.map(f => <tr key={f.id}>
         <td><input type="checkbox" aria-label={'Select '+f.title} checked={selected.has(f.id)} disabled={busy} onChange={() => toggle(f.id)}/></td>
-        <td><a className={styles.film} href={f.page}>{f.poster && <img src={f.poster} alt="" loading="lazy" width={64} height={36}/>}
-          <span><strong>{f.title}</strong><small>{f.company}</small></span></a></td>
+        <td><IntentLink className={styles.film} href={f.page}>{f.poster && <img src={f.poster} alt="" loading="lazy" width={64} height={36}/>}
+          <span><strong>{f.title}</strong><small>{f.company}</small></span></IntentLink></td>
         <td>{f.components.length ? <details className={styles.credits}><summary>{f.components.length}</summary>
-          <ul>{f.components.map(c => <li key={c.href}><a href={c.href}>{c.name}</a></li>)}</ul></details> : <span className={styles.zero}>0</span>}</td>
+          <ul>{f.components.map(c => <li key={c.href}><IntentLink href={c.href}>{c.name}</IntentLink></li>)}</ul></details> : <span className={styles.zero}>0</span>}</td>
         <td><span className={styles.status}>{!working ? '—' : working.has(f.id) ? <><Clock3 size={13}/>Working on</> :
           f.components.length ? <><Check size={13}/>Has components</> : <><Circle size={11}/>Pending</>}</span></td>
       </tr>)}</tbody>

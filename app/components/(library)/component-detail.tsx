@@ -74,9 +74,9 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
     const company = credit.company && !title.toLowerCase().includes(credit.company.toLowerCase()) ? credit.company : '';
     const label = [title, company].filter(Boolean).join(' · ');
     const stamp = seconds == null ? '' : Math.floor(seconds / 60) + ':' + (seconds % 60).toFixed(2).padStart(5, '0');
-    return <a className={styles.credit} key={source.id} href={sourceLink(credit, item.fps)} title={[label, stamp].filter(Boolean).join(' · ')}>
+    return <Link className={styles.credit} key={source.id} href={sourceLink(credit, item.fps)} title={[label, stamp].filter(Boolean).join(' · ')}>
       <Film size={14}/><span>{label}</span>{stamp && <time>{stamp}</time>}<ArrowUpRight size={13}/>
-    </a>;
+    </Link>;
   }
   const presetControl = item.presets && <label className={styles.preset}>Preset<select aria-label="Preset" value={preset} onChange={e => {
           setPreset(e.target.value); setOptions({});

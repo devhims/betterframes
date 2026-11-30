@@ -1,5 +1,7 @@
 'use client';
 import { useEffect, useMemo, useRef, useState } from 'react';
+import Link from 'next/link';
+import IntentLink from '../intent-link';
 import { ArrowDownWideNarrow, ArrowRight, Bookmark, Check, ChevronDown, Grid2X2, List, Play, Search, SlidersHorizontal, X } from 'lucide-react';
 import { motionStyles, searchFilms } from '../../lib/film-search';
 import { compact, filmPath } from '../../lib/format';
@@ -54,10 +56,10 @@ function PartChips({ film, byslug, active, onPick, limit = 2 }) {
 function Card({ film, byslug, saved, toggle, built, onPick, glass, showParts }) {
   return <article className="mk-film e-card" data-glass-card="" data-glass={glass ? '' : undefined}>
     <div className="e-thumb">
-      <a href={filmPath(film)} aria-label={`Open ${film.product}`}><Poster film={film}/><span className="e-play"><Play size={14} fill="currentColor"/></span></a>
+      <IntentLink href={filmPath(film)} aria-label={`Open ${film.product}`}><Poster film={film}/><span className="e-play"><Play size={14} fill="currentColor"/></span></IntentLink>
       <SaveButton film={film} saved={saved} toggle={toggle}/>
     </div>
-    <div className="mk-film-meta"><h3><a href={filmPath(film)}>{film.product}</a></h3>{film.views != null && <span>{compact(film.views)} views</span>}</div>
+    <div className="mk-film-meta"><h3><IntentLink href={filmPath(film)}>{film.product}</IntentLink></h3>{film.views != null && <span>{compact(film.views)} views</span>}</div>
     <p className="e-sub">{film.company && film.company + ' · '}{film.category}</p>
     {showParts && <PartChips film={film} byslug={byslug} active={built} onPick={onPick}/>}
   </article>;
@@ -67,14 +69,14 @@ function Card({ film, byslug, saved, toggle, built, onPick, glass, showParts }) 
 function Featured({ film, byslug, saved, toggle, onPick, glass, estimated, showParts }) {
   return <article className="e-feat" data-glass-card="" data-glass={glass ? 'warm' : undefined}>
     <div className="e-thumb">
-      <a href={filmPath(film)} aria-label={`Open ${film.product}, the film of the week`}>
+      <IntentLink href={filmPath(film)} aria-label={`Open ${film.product}, the film of the week`}>
         <Poster film={film} playing eager sizes="(max-width: 760px) 100vw, (max-width: 1100px) 66vw, 50vw"/>
         <span className="e-feat-tag"><span className="dot"/>Film of the week</span>
-      </a>
+      </IntentLink>
       <SaveButton film={film} saved={saved} toggle={toggle}/>
     </div>
     <div className="e-feat-body">
-      <div className="mk-film-meta"><h3><a href={filmPath(film)}>{film.product}</a></h3>{film.views != null && <span>{compact(film.views)} views</span>}</div>
+      <div className="mk-film-meta"><h3><IntentLink href={filmPath(film)}>{film.product}</IntentLink></h3>{film.views != null && <span>{compact(film.views)} views</span>}</div>
       <p className="e-sub">{film.company && film.company + ' · '}{film.category} · {film.duration}</p>
       <p className="e-feat-note">{film.note}</p>
       {showParts && <div className="e-feat-parts" aria-label="Components in this film">
@@ -90,7 +92,7 @@ function Rows({ films, byslug, saved, toggle, built, onPick, showParts }) {
     <colgroup><col/><col className="style-col" style={{ width: '20%' }}/>{showParts && <col className="chips-col" style={{ width: '26%' }}/>}<col style={{ width: '8%' }}/><col style={{ width: '10%' }}/></colgroup>
     <thead><tr><th>Film</th><th className="style-col">Category</th>{showParts && <th className="chips-col">Built with</th>}<th className="len">Length</th><th className="len">Save</th></tr></thead>
     <tbody>{films.map(f => <tr key={f.id}>
-      <td><a className="b-film" href={filmPath(f)}><Poster film={f} sizes="104px"/><span style={{ minWidth: 0 }}><strong>{f.product}</strong><small>{f.company}</small></span></a></td>
+      <td><IntentLink className="b-film" href={filmPath(f)}><Poster film={f} sizes="104px"/><span style={{ minWidth: 0 }}><strong>{f.product}</strong><small>{f.company}</small></span></IntentLink></td>
       <td className="style-col">{f.category}</td>
       {showParts && <td className="chips-col"><PartChips film={f} byslug={byslug} active={built} onPick={onPick}/></td>}
       <td className="len">{f.duration}</td>
@@ -241,7 +243,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
     {homepage && <CatalogSearchTool films={films} companies={companies} componentsBySlug={byslug} applyFilters={applySearch}/>}
     <section className="d-hero e-hero film-catalog-hero" data-glass-tiles={glass && homepage ? '' : undefined}>
       <span className="mk-eyebrow catalog-counts"><span>{films.length} launch films</span><span className="dot" aria-hidden="true"/>
-        {homepage ? <a href="/components/">{componentCount} installable components</a> : <span>{componentCount} installable components</span>}</span>
+        {homepage ? <Link href="/components/">{componentCount} installable components</Link> : <span>{componentCount} installable components</span>}</span>
       <h1>Learn motion from the best launch films.</h1>
       <p>Watch how great products launch, then install the motion behind them.</p>
       <form {...g} className="d-search e-search" onSubmit={e => { e.preventDefault(); toCatalog(); }}>
@@ -332,7 +334,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
 
     <section className="e-next">
       <div><h2>Every film is made of components.</h2><p>Install the motion you just watched with one command.</p></div>
-      <a className="mk-btn primary" href="/components/">Browse components <ArrowRight size={14}/></a>
+      <Link className="mk-btn primary" href="/components/">Browse components <ArrowRight size={14}/></Link>
     </section>
   </FilmPreviewGroup>;
 }

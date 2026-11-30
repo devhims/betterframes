@@ -32,14 +32,18 @@ export default function FilmComponentGallery({items}) {
       </div>
       <h3><Link href={item.preview}>{item.name}<ArrowUpRight size={13}/></Link></h3>
       <div className="film-card-meta"><ComponentTier tier={item.tier}/>
-        {item.at != null && <a href={(item.alternate ? item.sourcePage : '') + '#t=' + item.at}
-          aria-label={'See ' + item.name + ' at ' + sourceStamp(item.at) + (item.alternate ? ' in the alternate cut' : ' in the film')}
-          onClick={event => {
-            if (item.alternate || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-            setActive(null);
-            document.querySelector('.film-screen-frame, [aria-label="Film segment review"]')?.scrollIntoView({block:'center'});
-            if (location.hash === '#t=' + item.at) window.dispatchEvent(new Event('hashchange'));
-          }}>{item.alternate && 'Alternate cut · '}{sourceStamp(item.at)}</a>}
+        {item.at != null && (item.alternate
+          // The alternate cut is another film page.
+          ? <Link href={item.sourcePage + '#t=' + item.at} aria-label={'See ' + item.name + ' at ' + sourceStamp(item.at) + ' in the alternate cut'}>
+              Alternate cut · {sourceStamp(item.at)}</Link>
+          // A plain hash link, so the browser fires the hashchange the player seeks on.
+          : <a href={'#t=' + item.at} aria-label={'See ' + item.name + ' at ' + sourceStamp(item.at) + ' in the film'}
+              onClick={event => {
+                if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                setActive(null);
+                document.querySelector('.film-screen-frame, [aria-label="Film segment review"]')?.scrollIntoView({block:'center'});
+                if (location.hash === '#t=' + item.at) window.dispatchEvent(new Event('hashchange'));
+              }}>{sourceStamp(item.at)}</a>)}
       </div>
     </li>)}</ul>
   </section>;
