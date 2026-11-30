@@ -2,6 +2,8 @@ import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import { authoredFiles, motionFiles } from './installer-files.mjs';
+import { placeholderArt } from './placeholder-art.mjs';
+import artworkSizes from '../data/artwork-sizes.json' with {type:'json'};
 import { components as primitives } from '../components/mockups/primitive-catalog.ts';
 
 const publicRoot = new URL('../public/', import.meta.url);
@@ -49,7 +51,9 @@ export async function buildShadcnRegistry(components, archived) {
     const source = await readFile(new URL(item.module.slice(1), publicRoot), 'utf8');
     // React and its JSX runtime are supplied by the host React app.
     const dependencies = packageImports.get(item.id)!.filter(peer => peer !== 'react');
-    const files = await authoredFiles(root, item.id) ?? motionFiles(item, source);
+    let files = await authoredFiles(root, item.id) ?? motionFiles(item, source);
+    // Installed copies use generated placeholders; the website preview keeps the film artwork.
+    if (item.placeholderImages) files = files.map(file => ({...file, content: placeholderArt(file.content, artworkSizes)}));
     const assets = item.assets
       ? 'For the supplied artwork and fonts, extract ' + item.assets + ' from the Better Frames site into your public directory.'
       : undefined;

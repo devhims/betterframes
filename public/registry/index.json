@@ -2577,7 +2577,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/003-art.zip",
       "module": "/registry/modules/editorial-mood-board.mjs",
       "preview": "/components/editorial-mood-board/",
       "poster": "https://media.betterframes.dev/component-previews/editorial-mood-board.c6338d5e6efcf717a191.jpg",
@@ -2599,7 +2598,8 @@
       "clip": "https://media.betterframes.dev/component-previews/editorial-mood-board.fdcd4e8a39049f00fe0f.mp4",
       "useCases": [
         "Combine reference images around an editorial title"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "searchable-command-palette",
@@ -8953,6 +8953,7 @@
           "clip": "https://media.betterframes.dev/component-previews/mosaic-pixel-transition--tiles.4b7636d3a557446ea757.mp4"
         }
       ],
+      "placeholderImages": true,
       "useCases": [
         "Switch between images through a pixel wipe"
       ]
@@ -19971,6 +19972,7 @@
       "preview": "/components/editorial-image-collage/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/editorial-image-collage.f84d5730e498a4e99d58.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Collect visual references for a design direction"
       ]
@@ -20047,7 +20049,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/003-art.zip",
       "module": "/registry/modules/split-screen-profile-card.mjs",
       "preview": "/components/split-screen-profile-card/",
       "poster": "https://media.betterframes.dev/component-previews/split-screen-profile-card.b816bbd274c9912ff6fb.jpg",
@@ -20067,7 +20068,8 @@
       "clip": "https://media.betterframes.dev/component-previews/split-screen-profile-card.7e70bd15338b82cbbdd2.mp4",
       "useCases": [
         "Introduce a designer through their visual taste"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "design-annotation-board",
@@ -20139,6 +20141,7 @@
       "preview": "/components/design-annotation-board/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/design-annotation-board.1c9424e40d09179f371b.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Point out a detail on a reference poster"
       ]
@@ -20216,7 +20219,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/003-art.zip",
       "module": "/registry/modules/design-review-prompt.mjs",
       "preview": "/components/design-review-prompt/",
       "poster": "https://media.betterframes.dev/component-previews/design-review-prompt.cbcbdcf1f00b0860f64e.jpg",
@@ -20235,7 +20237,8 @@
       "clip": "https://media.betterframes.dev/component-previews/design-review-prompt.73a851f5366fbdc95b17.mp4",
       "useCases": [
         "Ask for feedback on a design against a reference"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "design-review-menu",
@@ -20305,7 +20308,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/003-art.zip",
       "module": "/registry/modules/design-review-menu.mjs",
       "preview": "/components/design-review-menu/",
       "poster": "https://media.betterframes.dev/component-previews/design-review-menu.f77cc68e76c0bcf5014d.jpg",
@@ -20324,7 +20326,8 @@
       "clip": "https://media.betterframes.dev/component-previews/design-review-menu.f281be5be851e099e544.mp4",
       "useCases": [
         "Choose a way to review a design"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "design-critique-split-view",
@@ -20389,6 +20392,7 @@
       "preview": "/components/design-critique-split-view/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/design-critique-split-view.a58bf1c12c7b5d2a9046.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Compare written feedback with the design it describes"
       ]
@@ -20462,6 +20466,7 @@
       "preview": "/components/storyboard-selection-list/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storyboard-selection-list.93143db9af48fc7703fe.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Select a storyboard and preview it"
       ]
@@ -20530,6 +20535,7 @@
       "preview": "/components/profile-silhouette-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/profile-silhouette-grid.88acf2e5efc14d27771e.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show a range of visual identities through silhouettes"
       ]
@@ -20609,7 +20615,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/003-art.zip",
       "module": "/registry/modules/tastegraph-wordmark-outro.mjs",
       "preview": "/components/tastegraph-wordmark-outro/",
       "poster": "https://media.betterframes.dev/component-previews/tastegraph-wordmark-outro.97263115203ce37c7d3a.jpg",
@@ -20629,7 +20634,8 @@
       "clip": "https://media.betterframes.dev/component-previews/tastegraph-wordmark-outro.98d071636ef8773e50a0.mp4",
       "useCases": [
         "End a design review with a wordmark"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "mcp-provider-network",

@@ -1710,7 +1710,8 @@
         "tier": "pro",
         "clip": "/component-previews/mosaic-pixel-transition--tiles.mp4"
       }
-    ]
+    ],
+    "placeholderImages": true
   },
   {
     "id": "mascot-card-orbit",
@@ -4344,7 +4345,8 @@
     "preview": "/components/editorial-image-collage/",
     "catalogPosition": 215,
     "tier": "pro",
-    "clip": "/component-previews/editorial-image-collage.mp4"
+    "clip": "/component-previews/editorial-image-collage.mp4",
+    "placeholderImages": true
   },
   {
     "id": "design-annotation-board",
@@ -4416,7 +4418,8 @@
     "preview": "/components/design-annotation-board/",
     "catalogPosition": 217,
     "tier": "pro",
-    "clip": "/component-previews/design-annotation-board.mp4"
+    "clip": "/component-previews/design-annotation-board.mp4",
+    "placeholderImages": true
   },
   {
     "id": "design-critique-split-view",
@@ -4481,7 +4484,8 @@
     "preview": "/components/design-critique-split-view/",
     "catalogPosition": 220,
     "tier": "pro",
-    "clip": "/component-previews/design-critique-split-view.mp4"
+    "clip": "/component-previews/design-critique-split-view.mp4",
+    "placeholderImages": true
   },
   {
     "id": "storyboard-selection-list",
@@ -4552,7 +4556,8 @@
     "preview": "/components/storyboard-selection-list/",
     "catalogPosition": 221,
     "tier": "pro",
-    "clip": "/component-previews/storyboard-selection-list.mp4"
+    "clip": "/component-previews/storyboard-selection-list.mp4",
+    "placeholderImages": true
   },
   {
     "id": "profile-silhouette-grid",
@@ -4618,7 +4623,8 @@
     "preview": "/components/profile-silhouette-grid/",
     "catalogPosition": 222,
     "tier": "pro",
-    "clip": "/component-previews/profile-silhouette-grid.mp4"
+    "clip": "/component-previews/profile-silhouette-grid.mp4",
+    "placeholderImages": true
   },
   {
     "id": "agent-context-history",
