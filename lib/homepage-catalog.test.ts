@@ -5,6 +5,7 @@ import {readFilmCatalog} from './film-credits.ts';
 import {defaultFilters, searchFilms} from './film-search.ts';
 import {homepageCatalog, recordedFilmSummaries} from './homepage-catalog.ts';
 import {canonicalFilmId, mergeFilmEditions} from './film-editions.ts';
+import filmPosters from '../data/film-posters.json' with {type:'json'};
 
 const film = (id, company = 'Studio') => ({id, company, product:id, style:'Typography', views:0});
 
@@ -41,7 +42,9 @@ test('each live homepage option returns precisely the films in its registry cred
   assert.ok(films.some(f => f.id === 'ref-ramp') && films.some(f => f.id === 'TaFObXdED08'));
   for (const film of recorded) {
     assert.ok(film.seconds > 0 && film.duration, film.id);
-    for (const url of [film.poster, film.storyboard]) assert.ok(existsSync(new URL('../public' + url, import.meta.url)), url);
+    // Recorded films ship only published posters; their sources stay in .private, like the YouTube films'.
+    assert.ok(film.poster && filmPosters[film.poster], film.id);
+    assert.equal(film.storyboard, undefined, film.id);
     assert.equal(film.page, reviewed.find(r => r.id === film.id).page);
   }
   assert.equal(components.length, registry.filter(c => c.sources.length).length);

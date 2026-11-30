@@ -28,8 +28,7 @@
     "video": "/reference-films/base44-superagent.mp4",
     "page": "/films/base44-superagent/",
     "seconds": 17.642667,
-    "poster": "/film-assets/posters/005.jpg",
-    "storyboard": "/film-assets/posters/005.webp",
+    "poster": "/recorded-films/005.jpg",
     "category": "Personal AI assistant",
     "catalogId": "005",
     "components": [
@@ -75,8 +74,7 @@
     "video": "/reference-films/010.mp4",
     "page": "/films/bolt-forge/",
     "seconds": 24.32,
-    "poster": "/film-assets/posters/010.jpg",
-    "storyboard": "/film-assets/posters/010.webp",
+    "poster": "/recorded-films/010.jpg",
     "category": "App development",
     "components": [
       "ai-prompt-and-response",
@@ -121,8 +119,7 @@
     "video": "/reference-films/006.mp4",
     "page": "/films/chatgpt-mobile-concept/",
     "seconds": 10.867007,
-    "poster": "/film-assets/posters/006.jpg",
-    "storyboard": "/film-assets/posters/006.webp",
+    "poster": "/recorded-films/006.jpg",
     "category": "AI assistant",
     "components": [
       "ios-app-launch-sequence",
@@ -144,8 +141,7 @@
     "video": "/reference-films/012.mp4",
     "page": "/films/cinetic-v1-1/",
     "seconds": 30.058667,
-    "poster": "/film-assets/posters/012.jpg",
-    "storyboard": "/film-assets/posters/012.webp",
+    "poster": "/recorded-films/012.jpg",
     "category": "Music production",
     "components": [
       "step-sequencer-playhead",
@@ -191,8 +187,7 @@
     "reference": "https://github.com/kaihere14/eizoki/blob/32cc6d115cd68361e63f055de8eefdb61b08166a/promo-video/renders/promo-video_2026-11-10_20-29-55.mp4",
     "page": "/films/eizoki/",
     "seconds": 17.4,
-    "poster": "/film-assets/posters/ref-eizoki.jpg",
-    "storyboard": "/film-assets/posters/ref-eizoki.webp",
+    "poster": "/recorded-films/ref-eizoki.jpg",
     "category": "Creative software",
     "components": [
       "cursor-tracking-zoom",
@@ -211,8 +206,7 @@
     "video": "/reference-films/008.mp4",
     "page": "/films/fal-plugin-for-codex/",
     "seconds": 30.016009,
-    "poster": "/film-assets/posters/008.jpg",
-    "storyboard": "/film-assets/posters/008.webp",
+    "poster": "/recorded-films/008.jpg",
     "category": "Coding assistant",
     "components": [
       "agent-tool-activity-log",
@@ -240,8 +234,7 @@
     "video": "/reference-films/ref-firecrawl.mp4",
     "page": "/films/firecrawl-mcp-v3/",
     "seconds": 23.433333,
-    "poster": "/film-assets/posters/ref-firecrawl.jpg",
-    "storyboard": "/film-assets/posters/ref-firecrawl.webp",
+    "poster": "/recorded-films/ref-firecrawl.jpg",
     "category": "Developer tools",
     "components": [
       "parallel-agent-task-board",
@@ -271,8 +264,7 @@
     "video": "/reference-films/ref-supercomputer.mp4",
     "page": "/films/higgsfield-supercomputer/",
     "seconds": 29.205333,
-    "poster": "/film-assets/posters/ref-supercomputer.jpg",
-    "storyboard": "/film-assets/posters/ref-supercomputer.webp",
+    "poster": "/recorded-films/ref-supercomputer.jpg",
     "category": "Creative automation",
     "components": [
       "campaign-mood-board",
@@ -363,8 +355,7 @@
     "video": "/reference-films/011.mp4",
     "page": "/films/jusk/",
     "seconds": 27.050667,
-    "poster": "/film-assets/posters/011.jpg",
-    "storyboard": "/film-assets/posters/011.webp",
+    "poster": "/recorded-films/011.jpg",
     "category": "Workplace AI assistant",
     "components": [
       "faq-bubble-wall",
@@ -395,8 +386,7 @@
     "video": "/reference-films/v2-remix.mp4",
     "page": "/films/launch-remix/",
     "seconds": 30.4,
-    "poster": "/film-assets/posters/v2-remix.jpg",
-    "storyboard": "/film-assets/posters/v2-remix.webp",
+    "poster": "/recorded-films/v2-remix.jpg",
     "category": "Research software",
     "components": [
       "video-to-context-title-reveal",
@@ -451,8 +441,7 @@
     "video": "/reference-films/ref-nectar.mp4",
     "page": "/films/nectar-ren/",
     "seconds": 51.861333,
-    "poster": "/film-assets/posters/ref-nectar.jpg",
-    "storyboard": "/film-assets/posters/ref-nectar.webp",
+    "poster": "/recorded-films/ref-nectar.jpg",
     "category": "AI assistant",
     "components": [
       "mascot-card-orbit",
@@ -480,8 +469,7 @@
     "video": "/reference-films/002.mp4",
     "page": "/films/one-place-to-build/",
     "seconds": 31.082667,
-    "poster": "/film-assets/posters/002.jpg",
-    "storyboard": "/film-assets/posters/002.webp",
+    "poster": "/recorded-films/002.jpg",
     "category": "AI assistant",
     "components": [
       "radial-poster-fan",
@@ -503,8 +491,7 @@
     "video": "/reference-films/v2-launch.mp4",
     "page": "/films/product-launch/",
     "seconds": 30.4,
-    "poster": "/film-assets/posters/v2-launch.jpg",
-    "storyboard": "/film-assets/posters/v2-launch.webp",
+    "poster": "/recorded-films/v2-launch.jpg",
     "category": "Research software",
     "components": [
       "video-to-context-title-reveal",
@@ -524,8 +511,7 @@
     "video": "/reference-films/009.mp4",
     "page": "/films/pulse/",
     "seconds": 52.096,
-    "poster": "/film-assets/posters/009.jpg",
-    "storyboard": "/film-assets/posters/009.webp",
+    "poster": "/recorded-films/009.jpg",
     "category": "Product analytics",
     "components": [
       "count-up-metric-badge",
@@ -565,8 +551,7 @@
     "video": "/reference-films/ref-ramp.mp4",
     "page": "/films/ramp/",
     "seconds": 32.149333,
-    "poster": "/film-assets/posters/ref-ramp.jpg",
-    "storyboard": "/film-assets/posters/ref-ramp.webp",
+    "poster": "/recorded-films/ref-ramp.jpg",
     "category": "Financial software",
     "components": [
       "context-node-graph",
@@ -598,8 +583,7 @@
     "video": "/reference-films/004.mp4",
     "page": "/films/raycast/",
     "seconds": 12.840635,
-    "poster": "/film-assets/posters/004.jpg",
-    "storyboard": "/film-assets/posters/004.webp",
+    "poster": "/recorded-films/004.jpg",
     "category": "Desktop AI assistant",
     "components": [
       "searchable-command-palette",
@@ -623,8 +607,7 @@
     "video": "/reference-films/ref-runinfra.mp4",
     "page": "/films/runinfra/",
     "seconds": 37.098667,
-    "poster": "/film-assets/posters/ref-runinfra.jpg",
-    "storyboard": "/film-assets/posters/ref-runinfra.webp",
+    "poster": "/recorded-films/ref-runinfra.jpg",
     "category": "AI model routing",
     "components": [
       "cache-request-routing-diagram",
@@ -654,8 +637,7 @@
     "video": "/reference-films/007.mp4",
     "page": "/films/shipper/",
     "seconds": 26.645333,
-    "poster": "/film-assets/posters/007.jpg",
-    "storyboard": "/film-assets/posters/007.webp",
+    "poster": "/recorded-films/007.jpg",
     "category": "App development",
     "components": [
       "animated-task-checklist",
@@ -682,8 +664,7 @@
     "video": "/reference-films/003.mp4",
     "page": "/films/tastegraph/",
     "seconds": 27.050667,
-    "poster": "/film-assets/posters/003.jpg",
-    "storyboard": "/film-assets/posters/003.webp",
+    "poster": "/recorded-films/003.jpg",
     "category": "Creative software",
     "components": [
       "editorial-mood-board",
@@ -729,8 +710,7 @@
     "video": "/reference-films/001.mp4",
     "page": "/films/vercel-preview-deployment/",
     "seconds": 18.666667,
-    "poster": "/film-assets/posters/001.jpg",
-    "storyboard": "/film-assets/posters/001.webp",
+    "poster": "/recorded-films/001.jpg",
     "category": "Developer tools",
     "components": [
       "ai-prompt-and-response",
@@ -749,8 +729,7 @@
     "video": "/reference-films/v2-agent.mp4",
     "page": "/films/video-agent/",
     "seconds": 30,
-    "poster": "/film-assets/posters/v2-agent.jpg",
-    "storyboard": "/film-assets/posters/v2-agent.webp",
+    "poster": "/recorded-films/v2-agent.jpg",
     "category": "Research software",
     "components": [
       "video-agent-logo-intro",
@@ -770,8 +749,7 @@
     "video": "/reference-films/ref-voxel.mp4",
     "page": "/films/voxel-geometry/",
     "seconds": 60.053333,
-    "poster": "/film-assets/posters/ref-voxel.jpg",
-    "storyboard": "/film-assets/posters/ref-voxel.webp",
+    "poster": "/recorded-films/ref-voxel.jpg",
     "category": "3D creation",
     "components": [
       "3d-voxel-logo-assembly"
@@ -830,8 +808,7 @@
     "video": "/reference-films/v2-skill.mp4",
     "page": "/films/youtube-ctx/",
     "seconds": 33.9,
-    "poster": "/film-assets/posters/v2-skill.jpg",
-    "storyboard": "/film-assets/posters/v2-skill.webp",
+    "poster": "/recorded-films/v2-skill.jpg",
     "category": "Developer tools",
     "components": [
       "terminal-wordmark-intro",
