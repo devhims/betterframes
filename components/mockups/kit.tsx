@@ -57,7 +57,7 @@ export function Shell({ children, homepage = false }: {children: React.ReactNode
   const componentCatalog = path?.startsWith('/components');
   const catalogPage = path === '/' || /^\/components\/?$/.test(path ?? "");
   const searchHref = componentCatalog ? '/components/#hero-catalog-search' : '/#hero-catalog-search';
-  const filmPage = path === '/' || path?.startsWith('/film/') || path?.startsWith('/studies/');
+  const filmPage = path === '/' || path?.startsWith('/film/');
   useEffect(() => {
     if (!homepage || catalogPage) return;
     function search(event) {
