@@ -11,8 +11,9 @@ const out = path.join(root, '.private/preview-renders/film-posters');
 await mkdir(out, {recursive: true});
 const index = {};
 let written = 0;
-// Film poster sources are YouTube thumbnails kept outside git and the deployed site. Study posters are still served.
-const sources = {posters: '.private/film-poster-sources', 'recorded-films': 'public/study-film-previews'};
+// Film poster sources are kept outside git and the deployed site: YouTube thumbnails in
+// .private/film-poster-sources and the recorded films' stills in its recorded-films folder.
+const sources = {posters: '.private/film-poster-sources', 'recorded-films': '.private/film-poster-sources/recorded-films'};
 for (const dir of Object.values(sources)) {
   // Without the sources this script would write an index with no film posters, and every card would fall back.
   if (!await access(path.join(root, dir)).then(() => true, () => false)) {
