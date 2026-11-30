@@ -41,7 +41,5 @@ export default function Installation({item, api, openSource}: {item:DocumentedCo
     </>}
     </div></PanelHeight>
     {item.placeholderImages && <p className={styles.assetNote}>The installed version uses placeholder images in place of the film’s artwork. Pass your own images through its props.</p>}
-    {item.assets && <p className={styles.assetNote}><a href={item.assets} download>Download the assets <ArrowUpRight size={13}/></a> and extract the archive into your app’s <code>public/</code> directory.</p>}
-    {pro && api.requiresAssets && <p>This shot uses a separate asset archive. <button className={styles.textLink} onClick={openSource}>Open Pro source</button> for the authenticated download and extraction commands.</p>}
   </section>;
 }

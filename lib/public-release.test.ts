@@ -9,6 +9,8 @@ import digests from '../data/free-module-digests.json' with {type:'json'};
 import archived from '../data/component-archive.json' with {type:'json'};
 import {placeholderArt} from '../scripts/placeholder-art.mjs';
 import artworkSizes from '../data/artwork-sizes.json' with {type:'json'};
+import artworkEmbeds from '../data/artwork-embeds.json' with {type:'json'};
+import approvedLogos from '../data/approved-inline-logos.json' with {type:'json'};
 
 const root = new URL('../', import.meta.url);
 const json = path => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
@@ -38,8 +40,9 @@ test('only released Free modules and primitives produce installers', () => {
       const item = free.find(row => row.id === id);
       const preview = readFileSync(new URL('public' + item.module, root), 'utf8');
       // Installers swap film artwork for placeholders; every other byte matches the site preview.
-      assert.equal(renderer.content, item.placeholderImages ? placeholderArt(preview, artworkSizes) : preview, id);
-      if (item.placeholderImages) assert.doesNotMatch(renderer.content, /\/(?:component-art|film-assets)\//, id);
+      const context = {sizes:artworkSizes, embeds:artworkEmbeds, approved:approvedLogos, id, licenses:new Set(), placeholders:0};
+      assert.equal(renderer.content, placeholderArt(preview, context), id);
+      assert.doesNotMatch(renderer.content, /(?<![\w.-])\/(?:component-art|film-assets|video2ctx|fonts)\//, id);
     }
   }
   for (const id of readdirSync(new URL('registry-src/', root))) assert.ok(names.includes(id), id);

@@ -978,5 +978,217 @@
   "/film-assets/skill/assets/logo.png": [
     512,
     512
+  ],
+  "/video2ctx/agent-citations.jpg": [
+    1280,
+    720
+  ],
+  "/video2ctx/agent-research.jpg": [
+    1280,
+    720
+  ],
+  "/video2ctx/campaign-eyewear.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-portrait.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-runner.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-shoe.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-stairs.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-vest.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/embedding-15m14s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/embedding-15m18s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/embedding-15m22s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/embedding-production-15m18s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/evidence-v5/agent-11.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/agent-21.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/agent-3.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/lens-25.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-48.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-5.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-50.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-52.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/skill-19.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/skill-26.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/skill-7.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/skill-motion.jpg": [
+    2880,
+    1296
+  ],
+  "/video2ctx/evidence-v6/skill-result-motion.jpg": [
+    3200,
+    1440
+  ],
+  "/video2ctx/evidence-v7/nectar-laptop.jpg": [
+    1672,
+    941
+  ],
+  "/video2ctx/frame-01m40s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-03m32s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-05m00s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-10m45s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-16m44s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-21m12s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-21m56s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-24m40s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/horizon.webp": [
+    900,
+    507
+  ],
+  "/video2ctx/logo.png": [
+    120,
+    120
+  ],
+  "/video2ctx/nectar-desk.jpg": [
+    1672,
+    941
+  ],
+  "/video2ctx/nectar-v2-creator-1.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-2.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-3.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-4.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-5.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-6.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-desk.jpg": [
+    1672,
+    941
+  ],
+  "/video2ctx/production-agent-result.jpg": [
+    804,
+    342
+  ],
+  "/video2ctx/skill-install.jpg": [
+    1280,
+    720
+  ],
+  "/video2ctx/super-v2-campaign-1.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-2.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-3.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-4.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-5.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-6.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-cutout.png": [
+    512,
+    512
   ]
 }

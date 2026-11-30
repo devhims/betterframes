@@ -2475,7 +2475,8 @@
       "tier": "free",
       "useCases": [
         "Introduce a collection of posters"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "editorial-mood-board",
@@ -3383,7 +3384,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/image-gallery-focus.mjs",
       "preview": "/components/image-gallery-focus/",
       "poster": "https://media.betterframes.dev/component-previews/image-gallery-focus.379e8186f6d6afda423e.jpg",
@@ -3402,7 +3402,8 @@
       "clip": "https://media.betterframes.dev/component-previews/image-gallery-focus.63134383e2be0a1bd1b0.mp4",
       "useCases": [
         "Pick one image from a gallery for a closer look"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "count-up-metric-badge",
@@ -3921,7 +3922,6 @@
         },
         "preset": "grid"
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/presets/photo-and-role-labels.mjs",
       "preview": "/components/photo-and-role-labels/",
       "poster": "https://media.betterframes.dev/component-previews/photo-and-role-labels.28d47095123e94812623.jpg",
@@ -3956,7 +3956,8 @@
       "clip": "https://media.betterframes.dev/component-previews/photo-and-role-labels.e891df6fc0b084b34311.mp4",
       "useCases": [
         "Show which people a product is for"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "step-sequencer-playhead",
@@ -4254,6 +4255,7 @@
       "preview": "/components/cursor-tracking-zoom/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/cursor-tracking-zoom.9a224f5c6d0ceb13570a.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Guide attention to the button a user clicks"
       ]
@@ -4337,6 +4339,7 @@
       "preview": "/components/diagonal-media-gallery/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/diagonal-media-gallery.f49229850a09ce87efd3.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show a stream of design inspiration"
       ]
@@ -4447,7 +4450,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-eizoki-art.zip",
       "module": "/registry/modules/thumbnail-to-fullscreen-transition.mjs",
       "preview": "/components/thumbnail-to-fullscreen-transition/",
       "poster": "https://media.betterframes.dev/component-previews/thumbnail-to-fullscreen-transition.25689b8c1274be5aa913.jpg",
@@ -4466,7 +4468,8 @@
       "clip": "https://media.betterframes.dev/component-previews/thumbnail-to-fullscreen-transition.551bcd53dc3e31c0c79e.mp4",
       "useCases": [
         "Go from a small preview to a full-screen image"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "save-to-collection-animation",
@@ -4570,7 +4573,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-eizoki-art.zip",
       "module": "/registry/modules/save-to-collection-animation.mjs",
       "preview": "/components/save-to-collection-animation/",
       "poster": "https://media.betterframes.dev/component-previews/save-to-collection-animation.7db21f4784eacb7cc6b0.jpg",
@@ -4590,7 +4592,8 @@
       "clip": "https://media.betterframes.dev/component-previews/save-to-collection-animation.b3a961e66139bc61b847.mp4",
       "useCases": [
         "Save an image to a collection"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "flip-out-poster-fan",
@@ -4665,6 +4668,7 @@
       "preview": "/components/flip-out-poster-fan/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/flip-out-poster-fan.9b1a6bda5f6c07a66102.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Open one cover to reveal a series of posters"
       ]
@@ -4745,7 +4749,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-launch.zip",
       "module": "/registry/modules/video-to-context-title-reveal.mjs",
       "preview": "/components/video-to-context-title-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/video-to-context-title-reveal.476edf53b495e30a649d.jpg",
@@ -5012,7 +5015,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-launch.zip",
       "module": "/registry/modules/video-agent-setup-terminal.mjs",
       "preview": "/components/video-agent-setup-terminal/",
       "poster": "https://media.betterframes.dev/component-previews/video-agent-setup-terminal.7c2ee67b6a56d33fde52.jpg",
@@ -5032,7 +5034,8 @@
       "clip": "https://media.betterframes.dev/component-previews/video-agent-setup-terminal.470a0c7e872e942e9b04.mp4",
       "useCases": [
         "Set up an agent to ask questions about a video"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "research-feature-card-grid",
@@ -5109,7 +5112,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-launch.zip",
       "module": "/registry/modules/research-feature-card-grid.mjs",
       "preview": "/components/research-feature-card-grid/",
       "poster": "https://media.betterframes.dev/component-previews/research-feature-card-grid.053f69ddff26ec5e46a0.jpg",
@@ -5211,7 +5213,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-launch.zip",
       "module": "/registry/modules/signup-credits-end-card.mjs",
       "preview": "/components/signup-credits-end-card/",
       "poster": "https://media.betterframes.dev/component-previews/signup-credits-end-card.e641c41021b61c2956af.jpg",
@@ -5301,7 +5302,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-agent.zip",
       "module": "/registry/modules/video-agent-logo-intro.mjs",
       "preview": "/components/video-agent-logo-intro/",
       "poster": "https://media.betterframes.dev/component-previews/video-agent-logo-intro.12e81e9da4b3d3043dda.jpg",
@@ -5388,7 +5388,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-agent.zip",
       "module": "/registry/modules/ai-research-mode-comparison.mjs",
       "preview": "/components/ai-research-mode-comparison/",
       "poster": "https://media.betterframes.dev/component-previews/ai-research-mode-comparison.e4c51835b58619487ed6.jpg",
@@ -5407,7 +5406,8 @@
       "clip": "https://media.betterframes.dev/component-previews/ai-research-mode-comparison.722a046c6a972b74aaba.mp4",
       "useCases": [
         "Compare single-video inspection with multi-video research"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "video-evidence-inspector",
@@ -5476,6 +5476,7 @@
       "preview": "/components/video-evidence-inspector/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/video-evidence-inspector.43522dfabef7c49a817f.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show how an agent verifies a claim against video evidence"
       ]
@@ -5548,6 +5549,7 @@
       "preview": "/components/multi-video-research-demo/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/multi-video-research-demo.fedba29a1daa43abfc2e.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Research a question across several videos"
       ]
@@ -5619,7 +5621,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-agent.zip",
       "module": "/registry/modules/timestamp-citation-viewer.mjs",
       "preview": "/components/timestamp-citation-viewer/",
       "poster": "https://media.betterframes.dev/component-previews/timestamp-citation-viewer.3a652e4144b7f5e308c3.jpg",
@@ -5640,7 +5641,8 @@
       "useCases": [
         "Jump from a cited answer to the exact frame",
         "Show the evidence behind a claim"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "agent-benchmark-table",
@@ -5706,7 +5708,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-agent.zip",
       "module": "/registry/modules/agent-benchmark-table.mjs",
       "preview": "/components/agent-benchmark-table/",
       "poster": "https://media.betterframes.dev/component-previews/agent-benchmark-table.7acb47d7ab97e6cc408b.jpg",
@@ -5725,7 +5726,8 @@
       "clip": "https://media.betterframes.dev/component-previews/agent-benchmark-table.bf1fb5e110e6fd0dc586.mp4",
       "useCases": [
         "Compare how much two agent workflows cost and how long they take"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "video-agent-signup-card",
@@ -5794,7 +5796,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-agent.zip",
       "module": "/registry/modules/video-agent-signup-card.mjs",
       "preview": "/components/video-agent-signup-card/",
       "poster": "https://media.betterframes.dev/component-previews/video-agent-signup-card.f0cdf023106922ab1ac5.jpg",
@@ -5879,7 +5880,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-skill.zip",
       "module": "/registry/modules/terminal-wordmark-intro.mjs",
       "preview": "/components/terminal-wordmark-intro/",
       "poster": "https://media.betterframes.dev/component-previews/terminal-wordmark-intro.7743eedcc2ea0a5ada79.jpg",
@@ -5977,7 +5977,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-skill.zip",
       "module": "/registry/modules/cli-skill-install-command.mjs",
       "preview": "/components/cli-skill-install-command/",
       "poster": "https://media.betterframes.dev/component-previews/cli-skill-install-command.6ba66780a4ffd09e0760.jpg",
@@ -6072,7 +6071,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-skill.zip",
       "module": "/registry/modules/youtube-search-terminal.mjs",
       "preview": "/components/youtube-search-terminal/",
       "poster": "https://media.betterframes.dev/component-previews/youtube-search-terminal.27965f8508c76dd0e761.jpg",
@@ -6092,7 +6090,8 @@
       "clip": "https://media.betterframes.dev/component-previews/youtube-search-terminal.7618a0486ba2bba66640.mp4",
       "useCases": [
         "Find and compare YouTube videos from the command line"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "video-frame-extraction-demo",
@@ -6164,6 +6163,7 @@
       "preview": "/components/video-frame-extraction-demo/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/video-frame-extraction-demo.f82111f07b15deefae34.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Extract still frames from a video"
       ]
@@ -6233,7 +6233,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-skill.zip",
       "module": "/registry/modules/diagram-evidence-split-view.mjs",
       "preview": "/components/diagram-evidence-split-view/",
       "poster": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.3387f926da277dd06f4b.jpg",
@@ -6252,7 +6251,8 @@
       "clip": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4",
       "useCases": [
         "Explain a diagram beside the video frame it came from"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "cli-install-end-card",
@@ -6324,7 +6324,6 @@
           "fontFamily": "Geist, Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/film-assets-skill.zip",
       "module": "/registry/modules/cli-install-end-card.mjs",
       "preview": "/components/cli-install-end-card/",
       "poster": "https://media.betterframes.dev/component-previews/cli-install-end-card.890bb894b7709e35ee2a.jpg",
@@ -6345,7 +6344,8 @@
       "clip": "https://media.betterframes.dev/component-previews/cli-install-end-card.560c27704e37b893b3f9.mp4",
       "useCases": [
         "Close with a command viewers can use to install the tool"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "parallel-agent-task-board",
@@ -6889,7 +6889,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/004-art.zip",
       "module": "/registry/modules/file-search-inspector.mjs",
       "preview": "/components/file-search-inspector/",
       "poster": "https://media.betterframes.dev/component-previews/file-search-inspector.53c977a0b61e6bddaaaf.jpg",
@@ -6909,7 +6908,8 @@
       "clip": "https://media.betterframes.dev/component-previews/file-search-inspector.45fe9625ff064acfe437.mp4",
       "useCases": [
         "Find a file and inspect its contents"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "app-store-listing-reveal",
@@ -7638,6 +7638,7 @@
       "preview": "/components/media-library-inspector/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/media-library-inspector.25edc195bb6348fd8919.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Browse media and inspect a selected asset"
       ]
@@ -8079,7 +8080,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-photo-strip.mjs",
       "preview": "/components/employee-photo-strip/",
       "poster": "https://media.betterframes.dev/component-previews/employee-photo-strip.882c8d7657a3bb7c95ba.jpg",
@@ -8099,7 +8099,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-photo-strip.29ef8ba7f71af95acdfd.mp4",
       "useCases": [
         "Introduce the employees a product serves"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "flowing-ribbon-background",
@@ -8266,7 +8267,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/012-art.zip",
       "module": "/registry/modules/tiled-logo-assembly.mjs",
       "preview": "/components/tiled-logo-assembly/",
       "poster": "https://media.betterframes.dev/component-previews/tiled-logo-assembly.c1061516ee6a56ab9a1e.jpg",
@@ -8366,7 +8366,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/010-art.zip",
       "module": "/registry/modules/product-detail-zoom.mjs",
       "preview": "/components/product-detail-zoom/",
       "poster": "https://media.betterframes.dev/component-previews/product-detail-zoom.d368f1854c3ed4ce2618.jpg",
@@ -8385,7 +8384,8 @@
       "clip": "https://media.betterframes.dev/component-previews/product-detail-zoom.e6dc0f9c7957d5b1f365.mp4",
       "useCases": [
         "Zoom in on a detail of a product"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "receipt-scan-animation",
@@ -8665,7 +8665,8 @@
       "tier": "free",
       "useCases": [
         "Reveal a storefront running on a laptop"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "3d-voxel-logo-assembly",
@@ -9408,6 +9409,7 @@
           "clip": "https://media.betterframes.dev/component-previews/mascot-card-orbit--push-fade.3b5d5c0c028c09876d60.mp4"
         }
       ],
+      "placeholderImages": true,
       "useCases": [
         "Introduce a mascot alongside its reference materials"
       ]
@@ -9484,6 +9486,7 @@
       "preview": "/components/ai-evidence-gallery/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/ai-evidence-gallery.b2a4133ae334f1e60c59.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show the posts an agent used as evidence"
       ]
@@ -9560,6 +9563,7 @@
       "preview": "/components/day-to-night-laptop-desk/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/day-to-night-laptop-desk.005f802d65ef0b1c93be.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show an assistant working throughout the day"
       ]
@@ -9657,6 +9661,7 @@
           "clip": "https://media.betterframes.dev/component-previews/campaign-mood-board--cluster.5822f0a0d9ffb3505dac.mp4"
         }
       ],
+      "placeholderImages": true,
       "useCases": [
         "Frame a campaign question with reference photos"
       ]
@@ -9748,6 +9753,7 @@
           "clip": "https://media.betterframes.dev/component-previews/creative-approval-card--ripple.ae601967810dc07de530.mp4"
         }
       ],
+      "placeholderImages": true,
       "useCases": [
         "Show a human approving creative work"
       ]
@@ -9822,7 +9828,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/004-art.zip",
       "module": "/registry/modules/multistep-headline-reveal.mjs",
       "preview": "/components/multistep-headline-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/multistep-headline-reveal.74add7c09689d7c1a672.jpg",
@@ -9842,7 +9847,8 @@
       "clip": "https://media.betterframes.dev/component-previews/multistep-headline-reveal.e006bb45a4bd5f8bfa7f.mp4",
       "useCases": [
         "Introduce a task that takes too many steps"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "raycast-wordmark-reveal",
@@ -9911,7 +9917,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/004-art.zip",
       "module": "/registry/modules/raycast-wordmark-reveal.mjs",
       "preview": "/components/raycast-wordmark-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/raycast-wordmark-reveal.347a79e028a9f153832e.jpg",
@@ -9930,7 +9935,8 @@
       "clip": "https://media.betterframes.dev/component-previews/raycast-wordmark-reveal.9c3feafc92ad4bc1ccdf.mp4",
       "useCases": [
         "Introduce Raycast with its logo"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "backlit-keyboard-shortcut",
@@ -10002,6 +10008,7 @@
       "preview": "/components/backlit-keyboard-shortcut/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/backlit-keyboard-shortcut.c73de146cc171d512905.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show how a keyboard shortcut saves steps"
       ]
@@ -10073,7 +10080,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/004-art.zip",
       "module": "/registry/modules/command-launcher-intro.mjs",
       "preview": "/components/command-launcher-intro/",
       "poster": "https://media.betterframes.dev/component-previews/command-launcher-intro.e45023b4a1a0203990af.jpg",
@@ -10093,7 +10099,8 @@
       "clip": "https://media.betterframes.dev/component-previews/command-launcher-intro.d302295a57ecf4bf35b5.mp4",
       "useCases": [
         "Open a launcher to find available commands"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "file-search-title-animation",
@@ -10162,7 +10169,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/004-art.zip",
       "module": "/registry/modules/file-search-title-animation.mjs",
       "preview": "/components/file-search-title-animation/",
       "poster": "https://media.betterframes.dev/component-previews/file-search-title-animation.0147bf5121084a141580.jpg",
@@ -10183,7 +10189,8 @@
       "clip": "https://media.betterframes.dev/component-previews/file-search-title-animation.c0dc9a90c1a0af38b6f0.mp4",
       "useCases": [
         "Introduce the ability to find files"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "folder-search-results",
@@ -10249,6 +10256,7 @@
       "preview": "/components/folder-search-results/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/folder-search-results.03856175d58d38902353.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Locate a folder and preview the search result"
       ]
@@ -10316,6 +10324,7 @@
       "preview": "/components/app-launcher-search-results/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/app-launcher-search-results.4876814d8a32098b8fd1.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Find an app or destination in a launcher"
       ]
@@ -10387,7 +10396,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/app-builder-problem-statement.mjs",
       "preview": "/components/app-builder-problem-statement/",
       "poster": "https://media.betterframes.dev/component-previews/app-builder-problem-statement.f0e5811497b64f998a90.jpg",
@@ -10407,7 +10415,8 @@
       "clip": "https://media.betterframes.dev/component-previews/app-builder-problem-statement.a098d52c5fd0979cf72c.mp4",
       "useCases": [
         "Introduce the challenge of building an app"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "shipper-wordmark-intro",
@@ -10476,7 +10485,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/shipper-wordmark-intro.mjs",
       "preview": "/components/shipper-wordmark-intro/",
       "poster": "https://media.betterframes.dev/component-previews/shipper-wordmark-intro.529fc11ce0a262c90fad.jpg",
@@ -10497,7 +10505,8 @@
       "clip": "https://media.betterframes.dev/component-previews/shipper-wordmark-intro.6d799d3862bd3d1888e3.mp4",
       "useCases": [
         "Introduce the app builder by name"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "car-rental-app-prompt",
@@ -10567,7 +10576,6 @@
         },
         "prompt": "Build an Airbnb-inspired car rental platform"
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/car-rental-app-prompt.mjs",
       "preview": "/components/car-rental-app-prompt/",
       "poster": "https://media.betterframes.dev/component-previews/car-rental-app-prompt.78c1f0c541837b6b276f.jpg",
@@ -10586,7 +10594,8 @@
       "clip": "https://media.betterframes.dev/component-previews/car-rental-app-prompt.1ca5080ec76fae8378cb.mp4",
       "useCases": [
         "Describe a car rental app in a prompt"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "car-rental-storefront-grid",
@@ -10651,6 +10660,7 @@
       "preview": "/components/car-rental-storefront-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/car-rental-storefront-grid.0d2415cc3fbee3374ef9.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show a catalog of cars available to rent"
       ]
@@ -10722,7 +10732,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/stripe-payment-settings.mjs",
       "preview": "/components/stripe-payment-settings/",
       "poster": "https://media.betterframes.dev/component-previews/stripe-payment-settings.51050c2be0ee3a62233f.jpg",
@@ -10740,7 +10749,8 @@
       "clip": "https://media.betterframes.dev/component-previews/stripe-payment-settings.224d6f9b7dbef4de330e.mp4",
       "useCases": [
         "Enable payments for an online store"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "transactional-email-toggle",
@@ -10809,7 +10819,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/transactional-email-toggle.mjs",
       "preview": "/components/transactional-email-toggle/",
       "poster": "https://media.betterframes.dev/component-previews/transactional-email-toggle.e23e736769f00e34aece.jpg",
@@ -10828,7 +10837,8 @@
       "clip": "https://media.betterframes.dev/component-previews/transactional-email-toggle.ce3048718ea0ce928eb8.mp4",
       "useCases": [
         "Turn on transactional emails"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "desktop-analytics-monitor",
@@ -10912,7 +10922,6 @@
         ],
         "metricValue": "1,284"
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/desktop-analytics-monitor.mjs",
       "preview": "/components/desktop-analytics-monitor/",
       "poster": "https://media.betterframes.dev/component-previews/desktop-analytics-monitor.19b266286f0b870fc7f5.jpg",
@@ -10932,7 +10941,8 @@
       "clip": "https://media.betterframes.dev/component-previews/desktop-analytics-monitor.bca4604f13eeea3a5295.mp4",
       "useCases": [
         "Review an app's analytics on a desktop monitor"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "kinetic-product-slogan",
@@ -11001,7 +11011,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/kinetic-product-slogan.mjs",
       "preview": "/components/kinetic-product-slogan/",
       "poster": "https://media.betterframes.dev/component-previews/kinetic-product-slogan.6bda9bf89baa93bbe246.jpg",
@@ -11020,7 +11029,8 @@
       "clip": "https://media.betterframes.dev/component-previews/kinetic-product-slogan.89daf0bbb1ef078e4b72.mp4",
       "useCases": [
         "Sum up a product benefit with a slogan"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "shipper-closing-wordmark",
@@ -11089,7 +11099,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/007-art.zip",
       "module": "/registry/modules/shipper-closing-wordmark.mjs",
       "preview": "/components/shipper-closing-wordmark/",
       "poster": "https://media.betterframes.dev/component-previews/shipper-closing-wordmark.0bc6d8fe68f8eb2a88e5.jpg",
@@ -11109,7 +11118,8 @@
       "clip": "https://media.betterframes.dev/component-previews/shipper-closing-wordmark.d6701605d73b97fcb9c8.mp4",
       "useCases": [
         "Close an app builder demo with its brand"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "plugin-launch-title",
@@ -11180,7 +11190,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/plugin-launch-title.mjs",
       "preview": "/components/plugin-launch-title/",
       "poster": "https://media.betterframes.dev/component-previews/plugin-launch-title.e1317ea2349e83ea43ad.jpg",
@@ -11199,7 +11208,8 @@
       "clip": "https://media.betterframes.dev/component-previews/plugin-launch-title.f9fffa74ef893d667a91.mp4",
       "useCases": [
         "Announce a new plugin"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "image-generation-prompt-input",
@@ -11269,7 +11279,6 @@
         },
         "prompt": "image of empire state building in 2072"
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/image-generation-prompt-input.mjs",
       "preview": "/components/image-generation-prompt-input/",
       "poster": "https://media.betterframes.dev/component-previews/image-generation-prompt-input.a3368807aeeeeb286f05.jpg",
@@ -11288,7 +11297,8 @@
       "clip": "https://media.betterframes.dev/component-previews/image-generation-prompt-input.783e4fe129a5d99ea2ef.mp4",
       "useCases": [
         "Describe the image you want an AI to generate"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "codex-chat-submission",
@@ -11360,7 +11370,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/codex-chat-submission.mjs",
       "preview": "/components/codex-chat-submission/",
       "poster": "https://media.betterframes.dev/component-previews/codex-chat-submission.ce3dd02f77b17763d7eb.jpg",
@@ -11380,7 +11389,8 @@
       "clip": "https://media.betterframes.dev/component-previews/codex-chat-submission.3425f63cebed44cecaec.mp4",
       "useCases": [
         "Send a request to Codex"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "ai-image-generation-workflow",
@@ -11469,7 +11479,8 @@
       "tier": "free",
       "useCases": [
         "Show how a prompt becomes a generated image"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "generated-image-viewer",
@@ -11553,7 +11564,8 @@
       "tier": "free",
       "useCases": [
         "Inspect the finished image"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "image-variation-request",
@@ -11622,7 +11634,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/image-variation-request.mjs",
       "preview": "/components/image-variation-request/",
       "poster": "https://media.betterframes.dev/component-previews/image-variation-request.3128153d7c8b527f9c20.jpg",
@@ -11641,7 +11652,8 @@
       "clip": "https://media.betterframes.dev/component-previews/image-variation-request.bec27eeb2f09fd31a5f1.mp4",
       "useCases": [
         "Request a variation of a generated image"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "desktop-image-gallery",
@@ -11711,7 +11723,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/desktop-image-gallery.mjs",
       "preview": "/components/desktop-image-gallery/",
       "poster": "https://media.betterframes.dev/component-previews/desktop-image-gallery.f619f592b2b95527dfa7.jpg",
@@ -11730,7 +11741,8 @@
       "clip": "https://media.betterframes.dev/component-previews/desktop-image-gallery.382fe03eaf4b2602ba21.mp4",
       "useCases": [
         "Review generated images together on the desktop"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "media-library-navigation",
@@ -11800,7 +11812,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/media-library-navigation.mjs",
       "preview": "/components/media-library-navigation/",
       "poster": "https://media.betterframes.dev/component-previews/media-library-navigation.f03c60daaa0e7a6c5ea0.jpg",
@@ -11820,7 +11831,8 @@
       "clip": "https://media.betterframes.dev/component-previews/media-library-navigation.f08dbc3969a72ecc6622.mp4",
       "useCases": [
         "Navigate between sections of a media library"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "media-collection-browser",
@@ -11892,7 +11904,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/media-collection-browser.mjs",
       "preview": "/components/media-collection-browser/",
       "poster": "https://media.betterframes.dev/component-previews/media-collection-browser.198a945a7c0ad7f044c9.jpg",
@@ -11911,7 +11922,8 @@
       "clip": "https://media.betterframes.dev/component-previews/media-collection-browser.4c8f2597ad9392640255.mp4",
       "useCases": [
         "Browse assets saved to a collection"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "plugin-availability-announcement",
@@ -11981,7 +11993,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/plugin-availability-announcement.mjs",
       "preview": "/components/plugin-availability-announcement/",
       "poster": "https://media.betterframes.dev/component-previews/plugin-availability-announcement.650b92b3837509eea194.jpg",
@@ -12000,7 +12011,8 @@
       "clip": "https://media.betterframes.dev/component-previews/plugin-availability-announcement.23ab5746571830837369.mp4",
       "useCases": [
         "Tell viewers where a plugin is available"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "fal-closing-logo",
@@ -12069,7 +12081,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/008-art.zip",
       "module": "/registry/modules/fal-closing-logo.mjs",
       "preview": "/components/fal-closing-logo/",
       "poster": "https://media.betterframes.dev/component-previews/fal-closing-logo.36c04daa485e0faf4058.jpg",
@@ -12089,7 +12100,8 @@
       "clip": "https://media.betterframes.dev/component-previews/fal-closing-logo.de4a6e9e9936103557d9.mp4",
       "useCases": [
         "Close an image generation demo with its brand"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "app-icon-intro",
@@ -12166,7 +12178,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/006-art.zip",
       "module": "/registry/modules/app-icon-intro.mjs",
       "preview": "/components/app-icon-intro/",
       "poster": "https://media.betterframes.dev/component-previews/app-icon-intro.a11eb80d4bf2d396e03c.jpg",
@@ -12185,7 +12196,8 @@
       "clip": "https://media.betterframes.dev/component-previews/app-icon-intro.3fa63d1d7791d8fdcc86.mp4",
       "useCases": [
         "Introduce a mobile app through its icon"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "mobile-chat-prompt-bar",
@@ -12260,7 +12272,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/006-art.zip",
       "module": "/registry/modules/mobile-chat-prompt-bar.mjs",
       "preview": "/components/mobile-chat-prompt-bar/",
       "poster": "https://media.betterframes.dev/component-previews/mobile-chat-prompt-bar.7e615f8d36ddb185a92f.jpg",
@@ -12280,7 +12291,8 @@
       "clip": "https://media.betterframes.dev/component-previews/mobile-chat-prompt-bar.f800d0f9f44c9bd7c694.mp4",
       "useCases": [
         "Ask a question from a phone"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "chatgpt-wordmark-reveal",
@@ -12357,7 +12369,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/006-art.zip",
       "module": "/registry/modules/chatgpt-wordmark-reveal.mjs",
       "preview": "/components/chatgpt-wordmark-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/chatgpt-wordmark-reveal.0768d627e87c2cd3e458.jpg",
@@ -12377,7 +12388,8 @@
       "clip": "https://media.betterframes.dev/component-previews/chatgpt-wordmark-reveal.7f56ea68053c4447d614.mp4",
       "useCases": [
         "Introduce ChatGPT by name"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "3d-keyboard-announcement",
@@ -13273,7 +13285,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-ramp-art.zip",
       "module": "/registry/modules/purchase-receipt-stack.mjs",
       "preview": "/components/purchase-receipt-stack/",
       "poster": "https://media.betterframes.dev/component-previews/purchase-receipt-stack.976b3a24fc6096c2aa20.jpg",
@@ -13292,7 +13303,8 @@
       "clip": "https://media.betterframes.dev/component-previews/purchase-receipt-stack.560d133923c58d5df965.mp4",
       "useCases": [
         "Show several purchase receipts piling up"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "outlined-expense-headline",
@@ -13361,6 +13373,7 @@
       "preview": "/components/outlined-expense-headline/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/outlined-expense-headline.d7b0866609ba5ff59df3.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Introduce a topic about expenses"
       ]
@@ -13521,6 +13534,7 @@
       "preview": "/components/expense-workflow-diagram/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/expense-workflow-diagram.1f6aba497b11f0ae222e.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Explain the steps in an expense workflow"
       ]
@@ -13751,7 +13765,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-ramp-art.zip",
       "module": "/registry/modules/itemized-expense-receipt.mjs",
       "preview": "/components/itemized-expense-receipt/",
       "poster": "https://media.betterframes.dev/component-previews/itemized-expense-receipt.5408c53dbc72cb721192.jpg",
@@ -13770,7 +13783,8 @@
       "clip": "https://media.betterframes.dev/component-previews/itemized-expense-receipt.db8dbdebd80826d737dc.mp4",
       "useCases": [
         "Break down the charges on a receipt"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "code-bracket-text-reveal",
@@ -13839,6 +13853,7 @@
       "preview": "/components/code-bracket-text-reveal/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/code-bracket-text-reveal.477474541d6825f924f7.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Introduce a statement with a developer motif"
       ]
@@ -14184,7 +14199,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-ramp-art.zip",
       "module": "/registry/modules/ride-receipt-notification.mjs",
       "preview": "/components/ride-receipt-notification/",
       "poster": "https://media.betterframes.dev/component-previews/ride-receipt-notification.df4de756f00efa762e12.jpg",
@@ -14202,7 +14216,8 @@
       "clip": "https://media.betterframes.dev/component-previews/ride-receipt-notification.c5b9c26d41d09c2acf45.mp4",
       "useCases": [
         "Notify someone that a ride receipt arrived"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "oversized-expense-text-sweep",
@@ -14519,7 +14534,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/inline-lead-counter.mjs",
       "preview": "/components/inline-lead-counter/",
       "poster": "https://media.betterframes.dev/component-previews/inline-lead-counter.4a63a1ef92d8476a7f31.jpg",
@@ -14539,7 +14553,8 @@
       "clip": "https://media.betterframes.dev/component-previews/inline-lead-counter.8eec3fb92be0fadc1877.mp4",
       "useCases": [
         "Show new leads accumulating in a headline"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "conversion-notification-stack",
@@ -14610,7 +14625,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/conversion-notification-stack.mjs",
       "preview": "/components/conversion-notification-stack/",
       "poster": "https://media.betterframes.dev/component-previews/conversion-notification-stack.e1beb991b44a8069b456.jpg",
@@ -14631,7 +14645,8 @@
       "clip": "https://media.betterframes.dev/component-previews/conversion-notification-stack.f58ad3f4653080eeca79.mp4",
       "useCases": [
         "Show conversions arriving in real time"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "video-attribution-question",
@@ -14705,7 +14720,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/video-attribution-question.mjs",
       "preview": "/components/video-attribution-question/",
       "poster": "https://media.betterframes.dev/component-previews/video-attribution-question.14a6a0edbbe235cdf786.jpg",
@@ -14724,7 +14738,8 @@
       "clip": "https://media.betterframes.dev/component-previews/video-attribution-question.ff18f7ccfbd7315b69ca.mp4",
       "useCases": [
         "Ask which videos drive conversions"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "side-by-side-video-comparison",
@@ -14798,7 +14813,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/side-by-side-video-comparison.mjs",
       "preview": "/components/side-by-side-video-comparison/",
       "poster": "https://media.betterframes.dev/component-previews/side-by-side-video-comparison.c22a4697a4e271c45c78.jpg",
@@ -14816,7 +14830,8 @@
       "clip": "https://media.betterframes.dev/component-previews/side-by-side-video-comparison.95ac187cac68e78156a4.mp4",
       "useCases": [
         "Compare two videos side by side"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "pulse-logo-intro",
@@ -14898,7 +14913,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/pulse-logo-intro.mjs",
       "preview": "/components/pulse-logo-intro/",
       "poster": "https://media.betterframes.dev/component-previews/pulse-logo-intro.131fe7184c35af5070f2.jpg",
@@ -14917,7 +14931,8 @@
       "clip": "https://media.betterframes.dev/component-previews/pulse-logo-intro.b195af3ddbb18ca0e7b4.mp4",
       "useCases": [
         "Introduce Pulse with its logo"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "conversion-overview-dashboard",
@@ -14992,7 +15007,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/conversion-overview-dashboard.mjs",
       "preview": "/components/conversion-overview-dashboard/",
       "poster": "https://media.betterframes.dev/component-previews/conversion-overview-dashboard.ac42e3d29b2317015626.jpg",
@@ -15011,7 +15025,8 @@
       "clip": "https://media.betterframes.dev/component-previews/conversion-overview-dashboard.5a25ee49d29c8491ba27.mp4",
       "useCases": [
         "Track conversions across the funnel"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "content-attribution-report",
@@ -15086,7 +15101,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/content-attribution-report.mjs",
       "preview": "/components/content-attribution-report/",
       "poster": "https://media.betterframes.dev/component-previews/content-attribution-report.ae1bb4fc67b213ea968c.jpg",
@@ -15107,7 +15121,8 @@
         "Show where revenue came from",
         "Attribute sales to organic content",
         "Find which posts drove sales"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "channel-revenue-trend-cards",
@@ -15182,7 +15197,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/channel-revenue-trend-cards.mjs",
       "preview": "/components/channel-revenue-trend-cards/",
       "poster": "https://media.betterframes.dev/component-previews/channel-revenue-trend-cards.1e54fcc184e04f45ae71.jpg",
@@ -15201,7 +15215,8 @@
       "clip": "https://media.betterframes.dev/component-previews/channel-revenue-trend-cards.6754f76d5f3046f1f81e.mp4",
       "useCases": [
         "Trace revenue back to its first marketing channel"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "inline-brand-logo-reveal",
@@ -15278,7 +15293,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/inline-brand-logo-reveal.mjs",
       "preview": "/components/inline-brand-logo-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/inline-brand-logo-reveal.e3a0e1dda45c68e2ba54.jpg",
@@ -15298,7 +15312,8 @@
       "clip": "https://media.betterframes.dev/component-previews/inline-brand-logo-reveal.5bb541359766f85054bc.mp4",
       "useCases": [
         "Introduce a product in the middle of a sentence"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "content-source-connection-graph",
@@ -15368,6 +15383,7 @@
       "preview": "/components/content-source-connection-graph/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/content-source-connection-graph.ff1298750bbb67e1dd72.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show which social channels feed an analytics workspace"
       ]
@@ -15445,7 +15461,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/analytics-dashboard-reveal.mjs",
       "preview": "/components/analytics-dashboard-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/analytics-dashboard-reveal.0f092bca23c7bfc99270.jpg",
@@ -15465,7 +15480,8 @@
       "clip": "https://media.betterframes.dev/component-previews/analytics-dashboard-reveal.41bfa7d0f81538ec1b01.mp4",
       "useCases": [
         "Introduce an analytics overview"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "top-performing-content-table",
@@ -15535,7 +15551,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/top-performing-content-table.mjs",
       "preview": "/components/top-performing-content-table/",
       "poster": "https://media.betterframes.dev/component-previews/top-performing-content-table.ff2a489158d8c23b14d0.jpg",
@@ -15556,7 +15571,8 @@
       "useCases": [
         "Find which posts to double down on",
         "Rank content by performance"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "platform-revenue-charts",
@@ -15627,6 +15643,7 @@
       "preview": "/components/platform-revenue-charts/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/platform-revenue-charts.d231be955c1db43b840d.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Compare revenue across social channels"
       ]
@@ -15696,6 +15713,7 @@
       "preview": "/components/lead-tracking-table/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/lead-tracking-table.5a407ff1978681fcdddf.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Find the acquisition source of a lead"
       ]
@@ -15772,7 +15790,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/call-booking-dashboard-toast.mjs",
       "preview": "/components/call-booking-dashboard-toast/",
       "poster": "https://media.betterframes.dev/component-previews/call-booking-dashboard-toast.9a45e94c8c237dcdbfc5.jpg",
@@ -15792,7 +15809,8 @@
       "clip": "https://media.betterframes.dev/component-previews/call-booking-dashboard-toast.c30ed7b2dc9adbe95344.mp4",
       "useCases": [
         "Show a new sales call being booked"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "prospect-detail-drawer",
@@ -15862,7 +15880,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/prospect-detail-drawer.mjs",
       "preview": "/components/prospect-detail-drawer/",
       "poster": "https://media.betterframes.dev/component-previews/prospect-detail-drawer.b1274cefdc58ea726155.jpg",
@@ -15882,7 +15899,8 @@
       "clip": "https://media.betterframes.dev/component-previews/prospect-detail-drawer.c23655841b009d2f08ce.mp4",
       "useCases": [
         "Look up a prospect's details"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "customer-touchpoint-timeline",
@@ -15956,7 +15974,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/customer-touchpoint-timeline.mjs",
       "preview": "/components/customer-touchpoint-timeline/",
       "poster": "https://media.betterframes.dev/component-previews/customer-touchpoint-timeline.c05489fafa9c2fe042b1.jpg",
@@ -15976,7 +15993,8 @@
       "useCases": [
         "Trace the touchpoints before a customer pays",
         "Trace where a paying customer came from"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "content-agency-question-card",
@@ -16050,7 +16068,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/content-agency-question-card.mjs",
       "preview": "/components/content-agency-question-card/",
       "poster": "https://media.betterframes.dev/component-previews/content-agency-question-card.ee39aa7f470c29f663ea.jpg",
@@ -16069,7 +16086,8 @@
       "clip": "https://media.betterframes.dev/component-previews/content-agency-question-card.67043bb85ceaa1db18ec.mp4",
       "useCases": [
         "Ask whether the viewer runs a content agency"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "payment-notification-stack",
@@ -16143,7 +16161,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/payment-notification-stack.mjs",
       "preview": "/components/payment-notification-stack/",
       "poster": "https://media.betterframes.dev/component-previews/payment-notification-stack.61a074a1081312f9fce8.jpg",
@@ -16161,7 +16178,8 @@
       "clip": "https://media.betterframes.dev/component-previews/payment-notification-stack.3dadd9ac0d7e017a9c11.mp4",
       "useCases": [
         "Show payments coming in"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "pulse-tagline-end-card",
@@ -16236,6 +16254,7 @@
       "preview": "/components/pulse-tagline-end-card/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/pulse-tagline-end-card.7f90086611c2cbf41418.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Close with a lead tracking promise"
       ]
@@ -16312,7 +16331,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/009-art.zip",
       "module": "/registry/modules/free-trial-text-highlight.mjs",
       "preview": "/components/free-trial-text-highlight/",
       "poster": "https://media.betterframes.dev/component-previews/free-trial-text-highlight.48443b8eafee7d8b0c9f.jpg",
@@ -16331,7 +16349,8 @@
       "clip": "https://media.betterframes.dev/component-previews/free-trial-text-highlight.3ed95a9c999fc1b47ec3.mp4",
       "useCases": [
         "Invite the viewer to start a free trial"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "fabric-launch-title",
@@ -16424,7 +16443,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/010-art.zip",
       "module": "/registry/modules/fabric-launch-title.mjs",
       "preview": "/components/fabric-launch-title/",
       "poster": "https://media.betterframes.dev/component-previews/fabric-launch-title.e25ae302ab627f4d6999.jpg",
@@ -16445,7 +16463,8 @@
       "clip": "https://media.betterframes.dev/component-previews/fabric-launch-title.7392006f2b9750fdb8e8.mp4",
       "useCases": [
         "Open a launch film over moving fabric"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "usage-multiplier-counter",
@@ -16538,7 +16557,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/010-art.zip",
       "module": "/registry/modules/usage-multiplier-counter.mjs",
       "preview": "/components/usage-multiplier-counter/",
       "poster": "https://media.betterframes.dev/component-previews/usage-multiplier-counter.602a3bbbe57f080db8f4.jpg",
@@ -16557,7 +16575,8 @@
       "clip": "https://media.betterframes.dev/component-previews/usage-multiplier-counter.24c2450fd0e39f79293c.mp4",
       "useCases": [
         "Show a multiple of previous usage"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "storefront-builder-prompt",
@@ -16724,6 +16743,7 @@
       "preview": "/components/storefront-concept-gallery/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-concept-gallery.8f12a07ca4997b4f0b1f.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Compare design directions for the same storefront"
       ]
@@ -16800,6 +16820,7 @@
       "preview": "/components/storefront-design-preview/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-design-preview.eb506f562ff0ec3a2820.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Preview a generated store design"
       ]
@@ -16906,7 +16927,8 @@
       "clip": "https://media.betterframes.dev/component-previews/laptop-feature-title-reveal.c69223760fb3c470cc16.mp4",
       "useCases": [
         "Move from a product demo to a feature headline"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "custom-order-prompt-close-up",
@@ -17002,7 +17024,6 @@
         "prompt": "Now add a checkout flow and a page for custom orders.",
         "status": "Custom order brief"
       },
-      "assets": "/registry/modules/010-art.zip",
       "module": "/registry/modules/custom-order-prompt-close-up.mjs",
       "preview": "/components/custom-order-prompt-close-up/",
       "poster": "https://media.betterframes.dev/component-previews/custom-order-prompt-close-up.9b2b1f7aef05d818ce9e.jpg",
@@ -17022,7 +17043,8 @@
       "clip": "https://media.betterframes.dev/component-previews/custom-order-prompt-close-up.bba1bd56181900d4f7bb.mp4",
       "useCases": [
         "Ask for a custom checkout page"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "send-button-iris-transition",
@@ -17185,6 +17207,7 @@
       "preview": "/components/website-showcase-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/website-showcase-grid.be7855f4f9b75b5812b3.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show several websites built with the product"
       ]
@@ -17338,6 +17361,7 @@
       "preview": "/components/bolt-closing-wordmark/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/bolt-closing-wordmark.f8f478a36ddb74f694a2.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Close a website builder demo with its logo"
       ]
@@ -17429,7 +17453,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-portrait-montage.mjs",
       "preview": "/components/employee-portrait-montage/",
       "poster": "https://media.betterframes.dev/component-previews/employee-portrait-montage.71c12b567fdd8a80fc86.jpg",
@@ -17448,7 +17471,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-portrait-montage.1408850b33ffa5050756.mp4",
       "useCases": [
         "Introduce the people affected by employee turnover"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "employee-faq-title-reveal",
@@ -17542,7 +17566,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-faq-title-reveal.mjs",
       "preview": "/components/employee-faq-title-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/employee-faq-title-reveal.c4eb1ff969d560fb64f1.jpg",
@@ -17561,7 +17584,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-faq-title-reveal.1d501b2563ced4b15b33.mp4",
       "useCases": [
         "Ask why employees keep asking the same questions"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "employee-question-bubble",
@@ -17656,7 +17680,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-question-bubble.mjs",
       "preview": "/components/employee-question-bubble/",
       "poster": "https://media.betterframes.dev/component-previews/employee-question-bubble.4ddc0a576a9371c20061.jpg",
@@ -17675,7 +17698,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-question-bubble.bc58ac8a4d34b5fc0e3b.mp4",
       "useCases": [
         "Show a question from one employee"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "employee-faq-message-wall",
@@ -17770,7 +17794,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-faq-message-wall.mjs",
       "preview": "/components/employee-faq-message-wall/",
       "poster": "https://media.betterframes.dev/component-previews/employee-faq-message-wall.0108d3e2baedf3f2bbe9.jpg",
@@ -17789,7 +17812,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-faq-message-wall.4a6819042e1c1593db33.mp4",
       "useCases": [
         "Show repeated questions piling up"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "training-cost-counter",
@@ -17879,7 +17903,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/training-cost-counter.mjs",
       "preview": "/components/training-cost-counter/",
       "poster": "https://media.betterframes.dev/component-previews/training-cost-counter.f8a38b4ac719dd495cf3.jpg",
@@ -17899,7 +17922,8 @@
       "clip": "https://media.betterframes.dev/component-previews/training-cost-counter.cc80db3b4ee0c2131b16.mp4",
       "useCases": [
         "Show the cost of training employees"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "manager-message-overlay",
@@ -17989,7 +18013,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/manager-message-overlay.mjs",
       "preview": "/components/manager-message-overlay/",
       "poster": "https://media.betterframes.dev/component-previews/manager-message-overlay.6edecfccd60bed71e7ee.jpg",
@@ -18009,7 +18032,8 @@
       "clip": "https://media.betterframes.dev/component-previews/manager-message-overlay.3e1aaf15d0f1a17026fb.mp4",
       "useCases": [
         "Show a manager overwhelmed by incoming messages"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "jusk-mascot-logo-intro",
@@ -18101,7 +18125,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/jusk-mascot-logo-intro.mjs",
       "preview": "/components/jusk-mascot-logo-intro/",
       "poster": "https://media.betterframes.dev/component-previews/jusk-mascot-logo-intro.bdfeb588648047c7a6e0.jpg",
@@ -18120,7 +18143,8 @@
       "clip": "https://media.betterframes.dev/component-previews/jusk-mascot-logo-intro.cc127be2d4ce01657c8e.mp4",
       "useCases": [
         "Introduce a workplace assistant with a mascot"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "employee-training-panel",
@@ -18210,7 +18234,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-training-panel.mjs",
       "preview": "/components/employee-training-panel/",
       "poster": "https://media.betterframes.dev/component-previews/employee-training-panel.ad0ae17eb6f528a58cce.jpg",
@@ -18229,7 +18252,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-training-panel.62dffc7ebcf514c055cd.mp4",
       "useCases": [
         "Onboard an employee with training resources"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "employee-information-cards",
@@ -18319,7 +18343,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-information-cards.mjs",
       "preview": "/components/employee-information-cards/",
       "poster": "https://media.betterframes.dev/component-previews/employee-information-cards.0339415f85959fda4112.jpg",
@@ -18338,7 +18361,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-information-cards.bc0bf79198b05d917ab3.mp4",
       "useCases": [
         "Show how staff get answers at work"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "operations-task-cards",
@@ -18428,7 +18452,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/operations-task-cards.mjs",
       "preview": "/components/operations-task-cards/",
       "poster": "https://media.betterframes.dev/component-previews/operations-task-cards.d1c24f1aa935f2ccdd23.jpg",
@@ -18447,7 +18470,8 @@
       "clip": "https://media.betterframes.dev/component-previews/operations-task-cards.36dbc0bebc6291e3d3b4.mp4",
       "useCases": [
         "Show which operations tasks the team has completed"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "workplace-photo-brand-reveal",
@@ -18536,7 +18560,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/workplace-photo-brand-reveal.mjs",
       "preview": "/components/workplace-photo-brand-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/workplace-photo-brand-reveal.de8cfe1e0f1f416efcd0.jpg",
@@ -18554,7 +18577,8 @@
       "clip": "https://media.betterframes.dev/component-previews/workplace-photo-brand-reveal.05cc7bc502ca57086fa7.mp4",
       "useCases": [
         "Bring employee resources together under one brand"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "private-ai-headline",
@@ -18643,7 +18667,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/private-ai-headline.mjs",
       "preview": "/components/private-ai-headline/",
       "poster": "https://media.betterframes.dev/component-previews/private-ai-headline.e5d2fabe27ffb8ff0370.jpg",
@@ -18662,7 +18685,8 @@
       "clip": "https://media.betterframes.dev/component-previews/private-ai-headline.e5b0511c0bd74700f1ab.mp4",
       "useCases": [
         "Introduce private AI for the workplace"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "employee-role-photo-reveal",
@@ -18751,7 +18775,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/employee-role-photo-reveal.mjs",
       "preview": "/components/employee-role-photo-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/employee-role-photo-reveal.9045be369ffcb731b0ed.jpg",
@@ -18771,7 +18794,8 @@
       "clip": "https://media.betterframes.dev/component-previews/employee-role-photo-reveal.f6bf725e920c82529955.mp4",
       "useCases": [
         "Show the range of employee roles the product supports"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "minimal-single-word-title",
@@ -18865,7 +18889,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/011-art.zip",
       "module": "/registry/modules/minimal-single-word-title.mjs",
       "preview": "/components/minimal-single-word-title/",
       "poster": "https://media.betterframes.dev/component-previews/minimal-single-word-title.31710ef5b0f90c04c186.jpg",
@@ -18884,7 +18907,8 @@
       "clip": "https://media.betterframes.dev/component-previews/minimal-single-word-title.d168a80b68c87f20bd0d.mp4",
       "useCases": [
         "Emphasize how quickly something happens"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "gradient-closing-headline",
@@ -18956,6 +18980,7 @@
       "preview": "/components/gradient-closing-headline/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/gradient-closing-headline.d38fb9f9ab7518a03309.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Close with a promise of no waiting"
       ]
@@ -19028,6 +19053,7 @@
       "preview": "/components/build-status-chat-prompt/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/build-status-chat-prompt.2f0a25d811df09917797.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Ask whether a software build is ready"
       ]
@@ -19122,7 +19148,8 @@
       "clip": "https://media.betterframes.dev/component-previews/deployment-assistant-reply.30eff8495465d3aaceb4.mp4",
       "useCases": [
         "Show an assistant reporting deployment status"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "live-deployment-build-log",
@@ -19215,7 +19242,8 @@
       "clip": "https://media.betterframes.dev/component-previews/live-deployment-build-log.27eea644bd3bdba988f1.mp4",
       "useCases": [
         "Inspect what happened during a build"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "vercel-logo-end-card",
@@ -19310,7 +19338,8 @@
       "clip": "https://media.betterframes.dev/component-previews/vercel-logo-end-card.10e8fc3a5362460e79e1.mp4",
       "useCases": [
         "Close a deployment demo with its logo"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "branching-signal-paths",
@@ -19380,6 +19409,7 @@
       "preview": "/components/branching-signal-paths/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/branching-signal-paths.66fe00a8cf654517ac4d.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show incoming signals branching across a network"
       ]
@@ -19452,7 +19482,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/002-art.zip",
       "module": "/registry/modules/connection-ring-reveal.mjs",
       "preview": "/components/connection-ring-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/connection-ring-reveal.ea507600ed2f8e62f002.jpg",
@@ -19473,7 +19502,8 @@
       "clip": "https://media.betterframes.dev/component-previews/connection-ring-reveal.697b2688f64774d08aa3.mp4",
       "useCases": [
         "Confirm a connection before revealing a brand"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "poster-design-prompt",
@@ -19550,7 +19580,6 @@
         "prompt": "Design typography posters that keep evolving",
         "status": "Request sent"
       },
-      "assets": "/registry/modules/002-art.zip",
       "module": "/registry/modules/poster-design-prompt.mjs",
       "preview": "/components/poster-design-prompt/",
       "poster": "https://media.betterframes.dev/component-previews/poster-design-prompt.5c4dbeb9de1f57625368.jpg",
@@ -19569,7 +19598,8 @@
       "clip": "https://media.betterframes.dev/component-previews/poster-design-prompt.325f9111bb331e8b510d.mp4",
       "useCases": [
         "Commission a poster series through a prompt"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "animated-code-editor",
@@ -19636,6 +19666,7 @@
       "preview": "/components/animated-code-editor/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/animated-code-editor.3c8bfcf1311331a5c189.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show code turning into visual output"
       ]
@@ -19708,6 +19739,7 @@
       "preview": "/components/branching-context-tree/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/branching-context-tree.4844b5faee3f2c695828.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Explain how pieces of context branch from one idea"
       ]
@@ -19785,7 +19817,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/002-art.zip",
       "module": "/registry/modules/sky-headline-sequence.mjs",
       "preview": "/components/sky-headline-sequence/",
       "poster": "https://media.betterframes.dev/component-previews/sky-headline-sequence.936162f99b29464a3a4d.jpg",
@@ -19804,7 +19835,8 @@
       "clip": "https://media.betterframes.dev/component-previews/sky-headline-sequence.ef3ed46b68eccaa457e2.mp4",
       "useCases": [
         "Build a closing statement over outdoor footage"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "openai-sky-logo-reveal",
@@ -19881,7 +19913,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/002-art.zip",
       "module": "/registry/modules/openai-sky-logo-reveal.mjs",
       "preview": "/components/openai-sky-logo-reveal/",
       "poster": "https://media.betterframes.dev/component-previews/openai-sky-logo-reveal.7170ea5ef2e0d749ec3a.jpg",
@@ -19901,7 +19932,8 @@
       "clip": "https://media.betterframes.dev/component-previews/openai-sky-logo-reveal.d800dd0163119521ca70.mp4",
       "useCases": [
         "Reveal a brand against a natural background"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "editorial-image-collage",
@@ -20724,7 +20756,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-firecrawl-art.zip",
       "module": "/registry/modules/mcp-provider-network.mjs",
       "preview": "/components/mcp-provider-network/",
       "poster": "https://media.betterframes.dev/component-previews/mcp-provider-network.1e6ddecaa3b0d8d19e81.jpg",
@@ -20744,7 +20775,8 @@
       "clip": "https://media.betterframes.dev/component-previews/mcp-provider-network.86306dc3e13094284759.mp4",
       "useCases": [
         "Explain how MCP providers connect to a service"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "tool-directory-icon-grid",
@@ -20820,7 +20852,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-firecrawl-art.zip",
       "module": "/registry/modules/tool-directory-icon-grid.mjs",
       "preview": "/components/tool-directory-icon-grid/",
       "poster": "https://media.betterframes.dev/component-previews/tool-directory-icon-grid.68a65d0fb28b5cd8c1ae.jpg",
@@ -20839,7 +20870,8 @@
       "clip": "https://media.betterframes.dev/component-previews/tool-directory-icon-grid.0e242c72be40b40445c2.mp4",
       "useCases": [
         "Show how many tools are available"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "rate-limit-multiplier-title",
@@ -21101,7 +21133,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-firecrawl-art.zip",
       "module": "/registry/modules/parallel-subtask-headline.mjs",
       "preview": "/components/parallel-subtask-headline/",
       "poster": "https://media.betterframes.dev/component-previews/parallel-subtask-headline.e08f6f480d27216c3aa3.jpg",
@@ -21120,7 +21151,8 @@
       "clip": "https://media.betterframes.dev/component-previews/parallel-subtask-headline.219969395f664160d0be.mp4",
       "useCases": [
         "Introduce the ability to run subtasks in parallel"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "daily-usage-offer-to-logo",
@@ -22575,6 +22607,7 @@
       "preview": "/components/ai-mascot-introduction/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/ai-mascot-introduction.020ee6f4dc8728cca6a2.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Introduce an AI assistant as a character"
       ]
@@ -22641,6 +22674,7 @@
       "preview": "/components/launch-monitoring-prompt/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/launch-monitoring-prompt.29affaf9ae7a41cf29a4.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Ask an agent to monitor a product launch"
       ]
@@ -22717,6 +22751,7 @@
       "preview": "/components/headline-to-laptop-transition/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/headline-to-laptop-transition.404ea6666fd7397fcf23.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Move from a headline into a laptop demo"
       ]
@@ -22792,6 +22827,7 @@
       "preview": "/components/morning-agent-reply/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/morning-agent-reply.a5767cd24af19f746b54.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show an assistant replying in the morning"
       ]
@@ -22859,6 +22895,7 @@
       "preview": "/components/creator-post-action-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/creator-post-action-grid.136d1f6e2cff1af13c8d.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show actions available for selected creator posts"
       ]
@@ -22926,6 +22963,7 @@
       "preview": "/components/scrolling-social-comment-feed/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/scrolling-social-comment-feed.c0120f4cb101879a0631.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Show audience reactions arriving in a comment feed"
       ]
@@ -23026,7 +23064,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-nectar-art.zip",
       "module": "/registry/modules/creator-activity-summary.mjs",
       "preview": "/components/creator-activity-summary/",
       "poster": "https://media.betterframes.dev/component-previews/creator-activity-summary.dfdb53d805fac38ddbc1.jpg",
@@ -23045,7 +23082,8 @@
       "clip": "https://media.betterframes.dev/component-previews/creator-activity-summary.d2defaeec90befc71dc1.mp4",
       "useCases": [
         "Summarize creator activity in a morning briefing"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "creator-outreach-results",
@@ -23151,7 +23189,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-nectar-art.zip",
       "module": "/registry/modules/creator-outreach-results.mjs",
       "preview": "/components/creator-outreach-results/",
       "poster": "https://media.betterframes.dev/component-previews/creator-outreach-results.a5a7d0cdc76f2f4e52db.jpg",
@@ -23171,7 +23208,8 @@
       "clip": "https://media.betterframes.dev/component-previews/creator-outreach-results.c78390ad37d47c71fc55.mp4",
       "useCases": [
         "Report the results of creator outreach"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "afternoon-results-notification",
@@ -23244,6 +23282,7 @@
       "preview": "/components/afternoon-results-notification/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/afternoon-results-notification.9a431f5105a3709e47cb.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Notify the viewer of an afternoon result"
       ]
@@ -23319,6 +23358,7 @@
       "preview": "/components/nighttime-agent-metrics/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/nighttime-agent-metrics.43c957535767339d910c.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Report an agent's progress at the end of the day"
       ]
@@ -23420,7 +23460,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-nectar-art.zip",
       "module": "/registry/modules/stacked-feature-headlines.mjs",
       "preview": "/components/stacked-feature-headlines/",
       "poster": "https://media.betterframes.dev/component-previews/stacked-feature-headlines.c26db7c558bc8febb9dc.jpg",
@@ -23439,7 +23478,8 @@
       "clip": "https://media.betterframes.dev/component-previews/stacked-feature-headlines.8805aca14a38d05de009.mp4",
       "useCases": [
         "Introduce trend monitoring and competitor tracking"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "campaign-question-opener",
@@ -23542,7 +23582,6 @@
         },
         "headline": "What if one AI launches an entire campaign?"
       },
-      "assets": "/registry/modules/ref-supercomputer-art.zip",
       "module": "/registry/modules/campaign-question-opener.mjs",
       "preview": "/components/campaign-question-opener/",
       "poster": "https://media.betterframes.dev/component-previews/campaign-question-opener.2ede04a87c6d8e9cf805.jpg",
@@ -23561,7 +23600,8 @@
       "clip": "https://media.betterframes.dev/component-previews/campaign-question-opener.7cc881b2acd5d64531e7.mp4",
       "useCases": [
         "Ask if one AI can launch an entire campaign"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "supercomputer-product-title",
@@ -23662,7 +23702,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-supercomputer-art.zip",
       "module": "/registry/modules/supercomputer-product-title.mjs",
       "preview": "/components/supercomputer-product-title/",
       "poster": "https://media.betterframes.dev/component-previews/supercomputer-product-title.14a8b1c1d10e6343ff5d.jpg",
@@ -23682,7 +23721,8 @@
       "clip": "https://media.betterframes.dev/component-previews/supercomputer-product-title.53269ee082fb9bf03d5f.mp4",
       "useCases": [
         "Introduce a campaign production tool"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "campaign-brief-composer",
@@ -23880,7 +23920,6 @@
           "Campaign assets"
         ]
       },
-      "assets": "/registry/modules/ref-supercomputer-art.zip",
       "module": "/registry/modules/agent-campaign-plan-checklist.mjs",
       "preview": "/components/agent-campaign-plan-checklist/",
       "poster": "https://media.betterframes.dev/component-previews/agent-campaign-plan-checklist.4272c8338be6583a2655.jpg",
@@ -23900,7 +23939,8 @@
       "clip": "https://media.betterframes.dev/component-previews/agent-campaign-plan-checklist.2818c2228d8120761826.mp4",
       "useCases": [
         "Show an agent planning the work for a campaign"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "campaign-attachment-composer",
@@ -23965,6 +24005,7 @@
       "preview": "/components/campaign-attachment-composer/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/campaign-attachment-composer.4424a3c02c4fa06440d1.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Attach reference photos to a landing page request"
       ]
@@ -24032,6 +24073,7 @@
       "preview": "/components/storefront-hero-preview/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-hero-preview.29d0f6192e15633a2ab5.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Preview the hero of a fashion storefront"
       ]
@@ -24099,6 +24141,7 @@
       "preview": "/components/product-collection-card-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/product-collection-card-grid.7081fe6d78c391703f75.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Browse products and prices in a collection"
       ]
@@ -24202,7 +24245,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-supercomputer-art.zip",
       "module": "/registry/modules/eyewear-product-image-card.mjs",
       "preview": "/components/eyewear-product-image-card/",
       "poster": "https://media.betterframes.dev/component-previews/eyewear-product-image-card.dd4048944cc7e263eded.jpg",
@@ -24221,7 +24263,8 @@
       "clip": "https://media.betterframes.dev/component-previews/eyewear-product-image-card.c2c66e3a93aab603c114.mp4",
       "useCases": [
         "Spotlight one product in a collection"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "storefront-card-transition",
@@ -24285,6 +24328,7 @@
       "preview": "/components/storefront-card-transition/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-card-transition.53679bd34d01436aaf25.mp4",
+      "placeholderImages": true,
       "useCases": [
         "Move from a full storefront into a floating preview"
       ]
@@ -24389,7 +24433,6 @@
           "fontFamily": "Arial, sans-serif"
         }
       },
-      "assets": "/registry/modules/ref-supercomputer-art.zip",
       "module": "/registry/modules/supercomputer-brand-end-card.mjs",
       "preview": "/components/supercomputer-brand-end-card/",
       "poster": "https://media.betterframes.dev/component-previews/supercomputer-brand-end-card.e749356eb561443da67f.jpg",
@@ -24409,7 +24452,8 @@
       "clip": "https://media.betterframes.dev/component-previews/supercomputer-brand-end-card.7e02dea34462091c9567.mp4",
       "useCases": [
         "Close a campaign demo with the product identity"
-      ]
+      ],
+      "placeholderImages": true
     },
     {
       "id": "verification-sweep-backdrop",

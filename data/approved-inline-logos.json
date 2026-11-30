@@ -1,0 +1,13 @@
+{
+ "3a39daa7519c1c3fc04f498e5073ca7a8f77041ba1715c5174599beb78552b4a": "app-connection-checklist: Calender_default",
+ "f11c07fb2a51c997393ad489f3e0237d0c2af1990f80b9259bb4e9f710a94ccd": "app-connection-checklist: Elevanlabs_default",
+ "a59dbf91e1705cbbff3121755e01f41622d0961da37c0271a770311e5847a0c2": "app-connection-checklist: Notion_default",
+ "189e170f5f8941fa62f455e252a9de5815d57d3952d7accb8ee41f7f513371ed": "app-connection-checklist: Paypal_default",
+ "9eb1e0cc63942ce8dff08592677462438072f795e011a44d13245a2bfd4e5d1e": "app-connection-checklist: Sheets_default",
+ "aef54670748b6643b6f3ced0e9c9df9f7091010a762b0ffb77bd41fd59bb3a1e": "app-connection-checklist: Shopify_default",
+ "4733e273d306c276beb94b6b08a815ffa44286b3c75a63924e91975bebc90139": "app-connection-checklist: Slack_default",
+ "a0359ffe8dd6af4af675b13bc4722710ef9adb3d2d1f5357251fe8154adcc4b4": "app-connection-checklist: Spotify_default",
+ "31a93e9a66ba4b03cab57ed4784ba1e16ba11218b52a4d339c0d0b26206415a7": "app-connection-checklist: Stripe_default",
+ "8f76510647707756a5207914e4559d378783add7b322133d498e3f7ab4223188": "app-connection-checklist: Whatsapp_default",
+ "fe29f52b78f6fe9def1543e3c141304474708f74aa708b2304f9c9b96bdf787e": "storefront-builder-prompt: bolt_default"
+}

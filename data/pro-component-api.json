@@ -193,7 +193,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -220,7 +220,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -247,7 +247,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -260,7 +260,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
@@ -275,7 +275,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
@@ -290,7 +290,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
@@ -305,7 +305,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
@@ -320,7 +320,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
@@ -338,7 +338,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -356,7 +356,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [
       "three"
     ],
@@ -396,7 +396,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -412,7 +412,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -430,7 +430,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -447,7 +447,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -465,7 +465,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -479,7 +479,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -493,7 +493,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -507,7 +507,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -521,7 +521,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -694,7 +694,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -709,7 +709,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -724,7 +724,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -738,7 +738,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -752,7 +752,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -766,7 +766,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -780,7 +780,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -792,7 +792,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -804,7 +804,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -816,7 +816,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -839,7 +839,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -851,7 +851,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -876,7 +876,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -890,7 +890,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -904,7 +904,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1068,7 +1068,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1086,7 +1086,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1106,7 +1106,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1122,7 +1122,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1138,7 +1138,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1154,7 +1154,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1171,7 +1171,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1188,7 +1188,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1204,7 +1204,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1219,7 +1219,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1234,7 +1234,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1249,7 +1249,7 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": true,
+    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
