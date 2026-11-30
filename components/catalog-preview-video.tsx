@@ -38,7 +38,7 @@ export default function CatalogPreviewVideo({id, src, className, inPlaybackRange
     return () => { active = false; };
   }, [id, paused, inPlaybackRange, src, markReady]);
 
-  return <video ref={ref} className={className} aria-hidden="true" style={{opacity: showFrame ? 1 : 0}}
+  return <video ref={ref} className={className} aria-hidden="true" style={{opacity: showFrame ? 1 : 0}} data-showing={showFrame || undefined}
     preload={inPlaybackRange ? 'auto' : 'metadata'} muted loop playsInline
     onPlaying={() => { setShowFrame(true); markReady(id, true); }}
     onProgress={event => { if (markBuffered && downloaded(event.currentTarget)) markBuffered(id); }}
