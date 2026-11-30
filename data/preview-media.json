@@ -11882,5 +11882,143 @@
     "frames": 240,
     "sha256": "60b9569a0ef8017404a502457564b7d82049337ede83b8f0d63bf4dd9072fbc2",
     "url": "https://media.betterframes.dev/film-previews/zKyxcnEIHU0.60b9569a0ef8017404a5.mp4"
+  },
+  "/reference-films/001.mp4": {
+    "fps": 30.0,
+    "frames": 560,
+    "sha256": "eba925650093cca13de672ba93c29c5cc0bd78ebe163c3a90faf5ae0f3f444f8",
+    "url": "https://media.betterframes.dev/reference-films/001.eba925650093cca13de6.mp4"
+  },
+  "/reference-films/002.mp4": {
+    "fps": 30.0,
+    "frames": 932,
+    "sha256": "e9c77f7ca2a09c989a08cfbb081d1260c359d5059827ca87a697853c2fa57c98",
+    "url": "https://media.betterframes.dev/reference-films/002.e9c77f7ca2a09c989a08.mp4"
+  },
+  "/reference-films/003.mp4": {
+    "fps": 15.0,
+    "frames": 405,
+    "sha256": "eb0ecaf3232d93fc3016c762853d554031ce9cb1206c4aca713ecc5288541e19",
+    "url": "https://media.betterframes.dev/reference-films/003.eb0ecaf3232d93fc3016.mp4"
+  },
+  "/reference-films/004.mp4": {
+    "fps": 60.0,
+    "frames": 767,
+    "sha256": "7c1c187875fdb18c6703e2ea25aba0d128797054f8cb62b2c26970eb5be4ab6c",
+    "url": "https://media.betterframes.dev/reference-films/004.7c1c187875fdb18c6703.mp4"
+  },
+  "/reference-films/006.mp4": {
+    "fps": 30.0,
+    "frames": 326,
+    "sha256": "3146dd4885c3bbd9e4bf2b59149f6f3bb79abca5b700461f97fdf0f0029ce8ef",
+    "url": "https://media.betterframes.dev/reference-films/006.3146dd4885c3bbd9e4bf.mp4"
+  },
+  "/reference-films/007.mp4": {
+    "fps": 24.0,
+    "frames": 638,
+    "sha256": "a7c73d1b3dab173c2f26758723f9c838a554cef415fe7275de7e47ec03bb58dc",
+    "url": "https://media.betterframes.dev/reference-films/007.a7c73d1b3dab173c2f26.mp4"
+  },
+  "/reference-films/008.mp4": {
+    "fps": 30.0,
+    "frames": 900,
+    "sha256": "f1ff3b7e574a5675ba116fec1f80fd7ba7c71d40f190a4501bcbf776c15ff736",
+    "url": "https://media.betterframes.dev/reference-films/008.f1ff3b7e574a5675ba11.mp4"
+  },
+  "/reference-films/009.mp4": {
+    "fps": 30.0,
+    "frames": 1561,
+    "sha256": "10049f9df5c3a6c44ead2801c9e9fbdae0286f5a7a07800a29d7fe439134d0a9",
+    "url": "https://media.betterframes.dev/reference-films/009.10049f9df5c3a6c44ead.mp4"
+  },
+  "/reference-films/010.mp4": {
+    "fps": 60.0,
+    "frames": 1456,
+    "sha256": "b1e0b28e39781ee00ed88553c311dc88f46d18cbf6dd9d73f28f490da637cef4",
+    "url": "https://media.betterframes.dev/reference-films/010.b1e0b28e39781ee00ed8.mp4"
+  },
+  "/reference-films/011.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 810,
+    "sha256": "de140bb33e740e9afca02920eb6a109ae1acc72b65a8f9a91c6c49bd6053c0b2",
+    "url": "https://media.betterframes.dev/reference-films/011.de140bb33e740e9afca0.mp4"
+  },
+  "/reference-films/012.mp4": {
+    "fps": 60.0,
+    "frames": 1800,
+    "sha256": "47a46e257d83f4a813bf7f02cbf1b78c14fc22f00ae68cf24ea09da0d01fef3b",
+    "url": "https://media.betterframes.dev/reference-films/012.47a46e257d83f4a813bf.mp4"
+  },
+  "/reference-films/base44-superagent.mp4": {
+    "fps": 60.0,
+    "frames": 1055,
+    "sha256": "94ff181078a7e64aa414ac32bfe8d0fa4bd5df47779edbce1cfbbe0435f67a35",
+    "url": "https://media.betterframes.dev/reference-films/base44-superagent.94ff181078a7e64aa414.mp4"
+  },
+  "/reference-films/ref-eizoki.mp4": {
+    "fps": 30.0,
+    "frames": 522,
+    "sha256": "44647997769ee775cf4fc234bcf81a35481254c816824944010eef4eae3ff10e",
+    "url": "https://media.betterframes.dev/reference-films/ref-eizoki.44647997769ee775cf4f.mp4"
+  },
+  "/reference-films/ref-firecrawl.mp4": {
+    "fps": 60.0,
+    "frames": 1406,
+    "sha256": "db1b4a2363a9a156b9317e16570e8fc421b8364d451f6e3b5531f96021a5ff1f",
+    "url": "https://media.betterframes.dev/reference-films/ref-firecrawl.db1b4a2363a9a156b931.mp4"
+  },
+  "/reference-films/ref-nectar.mp4": {
+    "fps": 30.0,
+    "frames": 1554,
+    "sha256": "ed554c48a911b153391f9d42e6999e3a7a87325e172fe46ccc1cf04056c4a694",
+    "url": "https://media.betterframes.dev/reference-films/ref-nectar.ed554c48a911b153391f.mp4"
+  },
+  "/reference-films/ref-ramp.mp4": {
+    "fps": 30.0,
+    "frames": 963,
+    "sha256": "d77d69556887180bc361d4da7a9a77f56e60c05fd0abfde769eb8a81f5e75cbf",
+    "url": "https://media.betterframes.dev/reference-films/ref-ramp.d77d69556887180bc361.mp4"
+  },
+  "/reference-films/ref-runinfra.mp4": {
+    "fps": 60.0,
+    "frames": 2223,
+    "sha256": "7d24a5e6425224193109c8232a069366d23f5f767b9eace22a3463f0ac924648",
+    "url": "https://media.betterframes.dev/reference-films/ref-runinfra.7d24a5e6425224193109.mp4"
+  },
+  "/reference-films/ref-supercomputer.mp4": {
+    "fps": 60.0,
+    "frames": 1748,
+    "sha256": "18a61d130adaed7dd29c142616b323e79f35821a06e852f7589ee7c919e837a4",
+    "url": "https://media.betterframes.dev/reference-films/ref-supercomputer.18a61d130adaed7dd29c.mp4"
+  },
+  "/reference-films/ref-voxel.mp4": {
+    "fps": 60.0,
+    "frames": 3600,
+    "sha256": "9e6d261a02297ddb49475140a28dda58b96c1f3cd948967d95a8bdb1c682ce41",
+    "url": "https://media.betterframes.dev/reference-films/ref-voxel.9e6d261a02297ddb4947.mp4"
+  },
+  "/reference-films/v2-agent.mp4": {
+    "fps": 30.0,
+    "frames": 900,
+    "sha256": "4dedeffeba25f6bacc7429239826cc8149f677235020f1116dd89dbf36bf8aee",
+    "url": "https://media.betterframes.dev/reference-films/v2-agent.4dedeffeba25f6bacc74.mp4"
+  },
+  "/reference-films/v2-launch.mp4": {
+    "fps": 30.0,
+    "frames": 912,
+    "sha256": "0e42126aa3a2e2bd01014ab8d04888b721056dda314cf92dec9300f7c6bfe63e",
+    "url": "https://media.betterframes.dev/reference-films/v2-launch.0e42126aa3a2e2bd0101.mp4"
+  },
+  "/reference-films/v2-remix.mp4": {
+    "fps": 30.0,
+    "frames": 912,
+    "sha256": "526fa61c58ffa52f67d99c45dda89b201b7c013e26ff04cf4170123dac518a16",
+    "url": "https://media.betterframes.dev/reference-films/v2-remix.526fa61c58ffa52f67d9.mp4"
+  },
+  "/reference-films/v2-skill.mp4": {
+    "fps": 30.0,
+    "frames": 1017,
+    "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
+    "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
   }
 }

@@ -75,7 +75,7 @@ def main():
             files.append(file)
     else:
         files = sorted(file for folder in ("component-previews", "component-review/clips", "film-previews", "film-card-previews",
-                "component-posters", "film-posters")
+                "component-posters", "film-posters", "reference-films")
             for file in (RENDERS / folder).glob("*") if file.is_file() and not file.is_symlink()
             and re.fullmatch(r"[a-zA-Z0-9_-]+(?:\.[0-9a-f]{20})?(?:\.[0-9]+)?\.(?:mp4|png|jpg|webp)", file.name))
     if not files:
