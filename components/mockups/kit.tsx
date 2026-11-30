@@ -55,7 +55,7 @@ function AccountAction() {
 export function Shell({ children, homepage = false }: {children: React.ReactNode, homepage?: boolean}) {
   const path = usePathname();
   const componentCatalog = path?.startsWith('/components');
-  const catalogPage = path === '/' || /^\/components(?:\/originals)?\/?$/.test(path ?? "");
+  const catalogPage = path === '/' || /^\/components\/?$/.test(path ?? "");
   const searchHref = componentCatalog ? '/components/#hero-catalog-search' : '/#hero-catalog-search';
   const filmPage = path === '/' || path?.startsWith('/film/') || path?.startsWith('/studies/');
   useEffect(() => {
