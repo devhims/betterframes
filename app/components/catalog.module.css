@@ -8,6 +8,11 @@
 .deck { margin-top: 16px; }
 .deck > li { min-width: 0; border-radius: 16px; padding: 8px; }
 .deck > li > a > :first-child { border-radius: 10px; object-fit: cover; }
+/* Grid cards are tall enough that the WebGPU glass draws them with its largest corner, 22px
+   (cornerRadius in liquid-dynamics.ts). 10px of padding and a 12px preview corner (22 - 10)
+   keep the frame the same width around the corners as along the sides. */
+.deck[data-view="grid"] > li { border-width: 0; border-radius: 22px; padding: 10px; }
+.deck[data-view="grid"] > li > a > :first-child { border-radius: 12px; }
 .deck h3 { margin: 8px 0 5px; font-size: 20px; }
 .deck p { color: var(--muted); }
 .deck[data-view="list"] { grid-template-columns: 1fr; gap: 8px; }
