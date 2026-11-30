@@ -2,7 +2,8 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { ArrowRight, ArrowUpRight, Bookmark, BookOpen, Clapperboard, Layers2 } from 'lucide-react';
+import { ArrowRight, Bookmark, Menu, Search, X } from 'lucide-react';
+import { useSaved } from '../review-state';
 import InstallCommand from '../install-command';
 import {FilmPreviewMedia} from '../film-preview';
 import ThemeToggle from '../theme-toggle';
@@ -15,7 +16,7 @@ export function Mark() {
 
 const accountURL = 'https://api.betterframes.dev/pro/account';
 
-function AccountAction({showArrow}: {showArrow:boolean}) {
+function AccountAction() {
   const [signedIn, setSignedIn] = useState(false);
   useEffect(() => {
     // The session cookie belongs to the account host on the production site.
@@ -47,11 +48,11 @@ function AccountAction({showArrow}: {showArrow:boolean}) {
     };
   }, []);
   return <a className="mk-btn sm primary" href={signedIn ? accountURL : '/components/?tier=pro'}>
-    {signedIn ? 'My Account' : 'Get Pro'}{showArrow && <ArrowUpRight size={14} aria-hidden="true"/>}
+    {signedIn ? 'My Account' : 'Get Pro'}
   </a>;
 }
 
-export function Shell({ children, homepage = false }) {
+export function Shell({ children, homepage = false }: {children: React.ReactNode, homepage?: boolean}) {
   const path = usePathname();
   const componentCatalog = path?.startsWith('/components');
   const catalogPage = path === '/' || /^\/components(?:\/originals)?\/?$/.test(path ?? "");
@@ -80,19 +81,20 @@ export function Shell({ children, homepage = false }) {
       </nav>
       <span className="mk-note"><i/>Component tags are placeholders, generated from each film’s style notes</span>
     </div></div>}
+    {homepage ? <SiteHeader path={path} filmPage={filmPage} componentCatalog={componentCatalog} searchHref={searchHref}/> :
     <header className="mk-header"><div className="mk-wrap">
-      <Link href={homepage ? "/" : "/mockups/"} className="mk-logo"><Mark/>Better Frames</Link>
+      <Link href="/mockups/" className="mk-logo"><Mark/>Better Frames</Link>
       <nav className="mk-nav" aria-label="Main">
-        <a href="/#catalog" aria-current={filmPage ? "page" : undefined}>{homepage && <Clapperboard size={15} aria-hidden="true"/>}Catalog</a>
-        <a href="/components/" aria-current={componentCatalog ? "page" : undefined}>{homepage && <Layers2 size={15} aria-hidden="true"/>}Components</a>
-        <a href="/docs/" aria-current={path?.startsWith("/docs") ? "page" : undefined}>{homepage && <BookOpen size={15} aria-hidden="true"/>}Docs</a>
+        <a href="/#catalog" aria-current={filmPage ? "page" : undefined}>Catalog</a>
+        <a href="/components/" aria-current={componentCatalog ? "page" : undefined}>Components</a>
+        <a href="/docs/" aria-current={path?.startsWith("/docs") ? "page" : undefined}>Docs</a>
       </nav>
       <div className="mk-actions">
         <Link className="mk-icon-btn" href="/saved/" aria-label="Saved films" title="Saved films" aria-current={path?.startsWith('/saved') ? 'page' : undefined}><Bookmark size={17} aria-hidden="true"/></Link>
-        {!homepage && <ThemeToggle/>}
-        <AccountAction showArrow={homepage}/>
+        <ThemeToggle/>
+        <AccountAction/>
       </div>
-    </div></header>
+    </div></header>}
     <main id="main">{children}</main>
     <footer className="mk-foot"><div className="mk-wrap">
       <span className="mk-logo" style={{fontSize: 13}}><Mark/>Better Frames</span>
@@ -100,6 +102,71 @@ export function Shell({ children, homepage = false }) {
       <span>Film credits and sources appear on each film page.</span>
     </div></footer>
   </div>;
+}
+
+// The site header: a flat, full-width bar. Transparent over the hero, it gains a hairline and blur once the page scrolls.
+function SiteHeader({path, filmPage, componentCatalog, searchHref}) {
+  const [scrolled, setScrolled] = useState(false);
+  const [open, setOpen] = useState(false);
+  const [saved] = useSaved();
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 8);
+    update();
+    window.addEventListener('scroll', update, {passive: true});
+    return () => window.removeEventListener('scroll', update);
+  }, []);
+  // On catalog pages the hero already has a search field, so the bar shows its own only once that one scrolls away.
+  const [heroSearch, setHeroSearch] = useState(false);
+  useEffect(() => {
+    const field = document.getElementById('hero-catalog-search');
+    if (!field) return;
+    const watch = new IntersectionObserver(([entry]) => setHeroSearch(entry.isIntersecting), {rootMargin: '-56px 0px 0px 0px'});
+    watch.observe(field);
+    return () => watch.disconnect();
+  }, [path]);
+  useEffect(() => {
+    if (!open) return;
+    const close = (event: KeyboardEvent) => { if (event.key === 'Escape') setOpen(false); };
+    window.addEventListener('keydown', close);
+    return () => window.removeEventListener('keydown', close);
+  }, [open]);
+  function search(event: React.MouseEvent) {
+    const field = document.getElementById('hero-catalog-search');
+    if (!field) return;
+    event.preventDefault();
+    field.scrollIntoView({block: 'center', behavior: 'smooth'});
+    field.focus({preventScroll: true});
+  }
+  const links = [
+    {href: '/#catalog', label: 'Catalog', current: filmPage},
+    {href: '/components/', label: 'Components', current: componentCatalog},
+    {href: '/docs/', label: 'Docs', current: path?.startsWith('/docs')},
+  ];
+  return <header className={'site-header' + (scrolled || open ? ' scrolled' : '')}>
+    <div className="site-bar">
+      <Link href="/" className="site-logo"><Mark/>Better Frames</Link>
+      <nav className="site-links" aria-label="Main">
+        {links.map(l => <a key={l.href} href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
+      </nav>
+      <div className="site-actions">
+        <a className={'site-search' + (heroSearch ? ' hidden' : '')} aria-hidden={heroSearch || undefined} tabIndex={heroSearch ? -1 : undefined} href={searchHref} onClick={search} aria-keyshortcuts="Meta+K Control+K">
+          <Search size={14} aria-hidden="true"/><span>Search films and components</span><kbd>⌘K</kbd>
+        </a>
+        <Link className="site-saved" href="/saved/" aria-current={path?.startsWith('/saved') ? 'page' : undefined}>
+          <Bookmark size={15} aria-hidden="true"/>Saved
+          {saved.size > 0 && <span className="site-count">{saved.size}</span>}
+        </Link>
+        <AccountAction/>
+        <button type="button" className="site-menu" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="site-sheet" onClick={() => setOpen(!open)}>
+          {open ? <X size={18}/> : <Menu size={18}/>}
+        </button>
+      </div>
+    </div>
+    {open && <nav id="site-sheet" className="site-sheet" aria-label="Main">
+      {links.map(l => <a key={l.href} href={l.href} aria-current={l.current ? 'page' : undefined} onClick={() => setOpen(false)}>{l.label}</a>)}
+      <a href="/saved/">Saved{saved.size > 0 && <span className="site-count">{saved.size}</span>}</a>
+    </nav>}
+  </header>;
 }
 
 export function Install({ slug }) {
