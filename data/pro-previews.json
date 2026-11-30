@@ -974,7 +974,8 @@
     "preview": "/components/cursor-tracking-zoom/",
     "catalogPosition": 47,
     "tier": "pro",
-    "clip": "/component-previews/cursor-tracking-zoom.mp4"
+    "clip": "/component-previews/cursor-tracking-zoom.mp4",
+    "placeholderImages": true
   },
   {
     "id": "diagonal-media-gallery",
@@ -1055,7 +1056,8 @@
     "preview": "/components/diagonal-media-gallery/",
     "catalogPosition": 48,
     "tier": "pro",
-    "clip": "/component-previews/diagonal-media-gallery.mp4"
+    "clip": "/component-previews/diagonal-media-gallery.mp4",
+    "placeholderImages": true
   },
   {
     "id": "flip-out-poster-fan",
@@ -1130,7 +1132,8 @@
     "preview": "/components/flip-out-poster-fan/",
     "catalogPosition": 51,
     "tier": "pro",
-    "clip": "/component-previews/flip-out-poster-fan.mp4"
+    "clip": "/component-previews/flip-out-poster-fan.mp4",
+    "placeholderImages": true
   },
   {
     "id": "video-agent-workflow-demo",
@@ -1331,7 +1334,8 @@
     "preview": "/components/video-evidence-inspector/",
     "catalogPosition": 60,
     "tier": "pro",
-    "clip": "/component-previews/video-evidence-inspector.mp4"
+    "clip": "/component-previews/video-evidence-inspector.mp4",
+    "placeholderImages": true
   },
   {
     "id": "multi-video-research-demo",
@@ -1401,7 +1405,8 @@
     "preview": "/components/multi-video-research-demo/",
     "catalogPosition": 61,
     "tier": "pro",
-    "clip": "/component-previews/multi-video-research-demo.mp4"
+    "clip": "/component-previews/multi-video-research-demo.mp4",
+    "placeholderImages": true
   },
   {
     "id": "video-frame-extraction-demo",
@@ -1473,7 +1478,8 @@
     "preview": "/components/video-frame-extraction-demo/",
     "catalogPosition": 68,
     "tier": "pro",
-    "clip": "/component-previews/video-frame-extraction-demo.mp4"
+    "clip": "/component-previews/video-frame-extraction-demo.mp4",
+    "placeholderImages": true
   },
   {
     "id": "media-library-inspector",
@@ -1545,7 +1551,8 @@
     "preview": "/components/media-library-inspector/",
     "catalogPosition": 82,
     "tier": "pro",
-    "clip": "/component-previews/media-library-inspector.mp4"
+    "clip": "/component-previews/media-library-inspector.mp4",
+    "placeholderImages": true
   },
   {
     "id": "3d-sequencer-key-grid",
@@ -1710,7 +1717,8 @@
         "tier": "pro",
         "clip": "/component-previews/mosaic-pixel-transition--tiles.mp4"
       }
-    ]
+    ],
+    "placeholderImages": true
   },
   {
     "id": "mascot-card-orbit",
@@ -1802,7 +1810,8 @@
         "tier": "pro",
         "clip": "/component-previews/mascot-card-orbit--push-fade.mp4"
       }
-    ]
+    ],
+    "placeholderImages": true
   },
   {
     "id": "ai-evidence-gallery",
@@ -1876,7 +1885,8 @@
     "preview": "/components/ai-evidence-gallery/",
     "catalogPosition": 101,
     "tier": "pro",
-    "clip": "/component-previews/ai-evidence-gallery.mp4"
+    "clip": "/component-previews/ai-evidence-gallery.mp4",
+    "placeholderImages": true
   },
   {
     "id": "day-to-night-laptop-desk",
@@ -1950,7 +1960,8 @@
     "preview": "/components/day-to-night-laptop-desk/",
     "catalogPosition": 102,
     "tier": "pro",
-    "clip": "/component-previews/day-to-night-laptop-desk.mp4"
+    "clip": "/component-previews/day-to-night-laptop-desk.mp4",
+    "placeholderImages": true
   },
   {
     "id": "campaign-mood-board",
@@ -2048,7 +2059,8 @@
         "tier": "pro",
         "clip": "/component-previews/campaign-mood-board--cluster.mp4"
       }
-    ]
+    ],
+    "placeholderImages": true
   },
   {
     "id": "creative-approval-card",
@@ -2140,7 +2152,8 @@
         "tier": "pro",
         "clip": "/component-previews/creative-approval-card--ripple.mp4"
       }
-    ]
+    ],
+    "placeholderImages": true
   },
   {
     "id": "backlit-keyboard-shortcut",
@@ -2212,7 +2225,8 @@
     "preview": "/components/backlit-keyboard-shortcut/",
     "catalogPosition": 107,
     "tier": "pro",
-    "clip": "/component-previews/backlit-keyboard-shortcut.mp4"
+    "clip": "/component-previews/backlit-keyboard-shortcut.mp4",
+    "placeholderImages": true
   },
   {
     "id": "folder-search-results",
@@ -2278,7 +2292,8 @@
     "preview": "/components/folder-search-results/",
     "catalogPosition": 110,
     "tier": "pro",
-    "clip": "/component-previews/folder-search-results.mp4"
+    "clip": "/component-previews/folder-search-results.mp4",
+    "placeholderImages": true
   },
   {
     "id": "app-launcher-search-results",
@@ -2343,7 +2358,8 @@
     "preview": "/components/app-launcher-search-results/",
     "catalogPosition": 111,
     "tier": "pro",
-    "clip": "/component-previews/app-launcher-search-results.mp4"
+    "clip": "/component-previews/app-launcher-search-results.mp4",
+    "placeholderImages": true
   },
   {
     "id": "car-rental-storefront-grid",
@@ -2408,7 +2424,8 @@
     "preview": "/components/car-rental-storefront-grid/",
     "catalogPosition": 115,
     "tier": "pro",
-    "clip": "/component-previews/car-rental-storefront-grid.mp4"
+    "clip": "/component-previews/car-rental-storefront-grid.mp4",
+    "placeholderImages": true
   },
   {
     "id": "3d-keyboard-announcement",
@@ -3131,7 +3148,8 @@
     "preview": "/components/outlined-expense-headline/",
     "catalogPosition": 146,
     "tier": "pro",
-    "clip": "/component-previews/outlined-expense-headline.mp4"
+    "clip": "/component-previews/outlined-expense-headline.mp4",
+    "placeholderImages": true
   },
   {
     "id": "expense-workflow-diagram",
@@ -3202,7 +3220,8 @@
     "preview": "/components/expense-workflow-diagram/",
     "catalogPosition": 148,
     "tier": "pro",
-    "clip": "/component-previews/expense-workflow-diagram.mp4"
+    "clip": "/component-previews/expense-workflow-diagram.mp4",
+    "placeholderImages": true
   },
   {
     "id": "code-bracket-text-reveal",
@@ -3271,7 +3290,8 @@
     "preview": "/components/code-bracket-text-reveal/",
     "catalogPosition": 151,
     "tier": "pro",
-    "clip": "/component-previews/code-bracket-text-reveal.mp4"
+    "clip": "/component-previews/code-bracket-text-reveal.mp4",
+    "placeholderImages": true
   },
   {
     "id": "content-source-connection-graph",
@@ -3341,7 +3361,8 @@
     "preview": "/components/content-source-connection-graph/",
     "catalogPosition": 166,
     "tier": "pro",
-    "clip": "/component-previews/content-source-connection-graph.mp4"
+    "clip": "/component-previews/content-source-connection-graph.mp4",
+    "placeholderImages": true
   },
   {
     "id": "platform-revenue-charts",
@@ -3412,7 +3433,8 @@
     "preview": "/components/platform-revenue-charts/",
     "catalogPosition": 169,
     "tier": "pro",
-    "clip": "/component-previews/platform-revenue-charts.mp4"
+    "clip": "/component-previews/platform-revenue-charts.mp4",
+    "placeholderImages": true
   },
   {
     "id": "lead-tracking-table",
@@ -3479,7 +3501,8 @@
     "preview": "/components/lead-tracking-table/",
     "catalogPosition": 170,
     "tier": "pro",
-    "clip": "/component-previews/lead-tracking-table.mp4"
+    "clip": "/component-previews/lead-tracking-table.mp4",
+    "placeholderImages": true
   },
   {
     "id": "pulse-tagline-end-card",
@@ -3554,7 +3577,8 @@
     "preview": "/components/pulse-tagline-end-card/",
     "catalogPosition": 176,
     "tier": "pro",
-    "clip": "/component-previews/pulse-tagline-end-card.mp4"
+    "clip": "/component-previews/pulse-tagline-end-card.mp4",
+    "placeholderImages": true
   },
   {
     "id": "storefront-concept-gallery",
@@ -3628,7 +3652,8 @@
     "preview": "/components/storefront-concept-gallery/",
     "catalogPosition": 181,
     "tier": "pro",
-    "clip": "/component-previews/storefront-concept-gallery.mp4"
+    "clip": "/component-previews/storefront-concept-gallery.mp4",
+    "placeholderImages": true
   },
   {
     "id": "storefront-design-preview",
@@ -3702,7 +3727,8 @@
     "preview": "/components/storefront-design-preview/",
     "catalogPosition": 182,
     "tier": "pro",
-    "clip": "/component-previews/storefront-design-preview.mp4"
+    "clip": "/component-previews/storefront-design-preview.mp4",
+    "placeholderImages": true
   },
   {
     "id": "website-showcase-grid",
@@ -3775,7 +3801,8 @@
     "preview": "/components/website-showcase-grid/",
     "catalogPosition": 186,
     "tier": "pro",
-    "clip": "/component-previews/website-showcase-grid.mp4"
+    "clip": "/component-previews/website-showcase-grid.mp4",
+    "placeholderImages": true
   },
   {
     "id": "pro-plan-offer-reveal",
@@ -3924,7 +3951,8 @@
     "preview": "/components/bolt-closing-wordmark/",
     "catalogPosition": 188,
     "tier": "pro",
-    "clip": "/component-previews/bolt-closing-wordmark.mp4"
+    "clip": "/component-previews/bolt-closing-wordmark.mp4",
+    "placeholderImages": true
   },
   {
     "id": "gradient-closing-headline",
@@ -3996,7 +4024,8 @@
     "preview": "/components/gradient-closing-headline/",
     "catalogPosition": 203,
     "tier": "pro",
-    "clip": "/component-previews/gradient-closing-headline.mp4"
+    "clip": "/component-previews/gradient-closing-headline.mp4",
+    "placeholderImages": true
   },
   {
     "id": "build-status-chat-prompt",
@@ -4066,7 +4095,8 @@
     "preview": "/components/build-status-chat-prompt/",
     "catalogPosition": 204,
     "tier": "pro",
-    "clip": "/component-previews/build-status-chat-prompt.mp4"
+    "clip": "/component-previews/build-status-chat-prompt.mp4",
+    "placeholderImages": true
   },
   {
     "id": "branching-signal-paths",
@@ -4136,7 +4166,8 @@
     "preview": "/components/branching-signal-paths/",
     "catalogPosition": 208,
     "tier": "pro",
-    "clip": "/component-previews/branching-signal-paths.mp4"
+    "clip": "/component-previews/branching-signal-paths.mp4",
+    "placeholderImages": true
   },
   {
     "id": "animated-code-editor",
@@ -4203,7 +4234,8 @@
     "preview": "/components/animated-code-editor/",
     "catalogPosition": 211,
     "tier": "pro",
-    "clip": "/component-previews/animated-code-editor.mp4"
+    "clip": "/component-previews/animated-code-editor.mp4",
+    "placeholderImages": true
   },
   {
     "id": "branching-context-tree",
@@ -4273,7 +4305,8 @@
     "preview": "/components/branching-context-tree/",
     "catalogPosition": 212,
     "tier": "pro",
-    "clip": "/component-previews/branching-context-tree.mp4"
+    "clip": "/component-previews/branching-context-tree.mp4",
+    "placeholderImages": true
   },
   {
     "id": "editorial-image-collage",
@@ -4344,7 +4377,8 @@
     "preview": "/components/editorial-image-collage/",
     "catalogPosition": 215,
     "tier": "pro",
-    "clip": "/component-previews/editorial-image-collage.mp4"
+    "clip": "/component-previews/editorial-image-collage.mp4",
+    "placeholderImages": true
   },
   {
     "id": "design-annotation-board",
@@ -4416,7 +4450,8 @@
     "preview": "/components/design-annotation-board/",
     "catalogPosition": 217,
     "tier": "pro",
-    "clip": "/component-previews/design-annotation-board.mp4"
+    "clip": "/component-previews/design-annotation-board.mp4",
+    "placeholderImages": true
   },
   {
     "id": "design-critique-split-view",
@@ -4481,7 +4516,8 @@
     "preview": "/components/design-critique-split-view/",
     "catalogPosition": 220,
     "tier": "pro",
-    "clip": "/component-previews/design-critique-split-view.mp4"
+    "clip": "/component-previews/design-critique-split-view.mp4",
+    "placeholderImages": true
   },
   {
     "id": "storyboard-selection-list",
@@ -4552,7 +4588,8 @@
     "preview": "/components/storyboard-selection-list/",
     "catalogPosition": 221,
     "tier": "pro",
-    "clip": "/component-previews/storyboard-selection-list.mp4"
+    "clip": "/component-previews/storyboard-selection-list.mp4",
+    "placeholderImages": true
   },
   {
     "id": "profile-silhouette-grid",
@@ -4618,7 +4655,8 @@
     "preview": "/components/profile-silhouette-grid/",
     "catalogPosition": 222,
     "tier": "pro",
-    "clip": "/component-previews/profile-silhouette-grid.mp4"
+    "clip": "/component-previews/profile-silhouette-grid.mp4",
+    "placeholderImages": true
   },
   {
     "id": "agent-context-history",
@@ -5101,7 +5139,8 @@
     "preview": "/components/ai-mascot-introduction/",
     "catalogPosition": 245,
     "tier": "pro",
-    "clip": "/component-previews/ai-mascot-introduction.mp4"
+    "clip": "/component-previews/ai-mascot-introduction.mp4",
+    "placeholderImages": true
   },
   {
     "id": "launch-monitoring-prompt",
@@ -5165,7 +5204,8 @@
     "preview": "/components/launch-monitoring-prompt/",
     "catalogPosition": 246,
     "tier": "pro",
-    "clip": "/component-previews/launch-monitoring-prompt.mp4"
+    "clip": "/component-previews/launch-monitoring-prompt.mp4",
+    "placeholderImages": true
   },
   {
     "id": "headline-to-laptop-transition",
@@ -5239,7 +5279,8 @@
     "preview": "/components/headline-to-laptop-transition/",
     "catalogPosition": 247,
     "tier": "pro",
-    "clip": "/component-previews/headline-to-laptop-transition.mp4"
+    "clip": "/component-previews/headline-to-laptop-transition.mp4",
+    "placeholderImages": true
   },
   {
     "id": "morning-agent-reply",
@@ -5312,7 +5353,8 @@
     "preview": "/components/morning-agent-reply/",
     "catalogPosition": 248,
     "tier": "pro",
-    "clip": "/component-previews/morning-agent-reply.mp4"
+    "clip": "/component-previews/morning-agent-reply.mp4",
+    "placeholderImages": true
   },
   {
     "id": "creator-post-action-grid",
@@ -5377,7 +5419,8 @@
     "preview": "/components/creator-post-action-grid/",
     "catalogPosition": 249,
     "tier": "pro",
-    "clip": "/component-previews/creator-post-action-grid.mp4"
+    "clip": "/component-previews/creator-post-action-grid.mp4",
+    "placeholderImages": true
   },
   {
     "id": "scrolling-social-comment-feed",
@@ -5442,7 +5485,8 @@
     "preview": "/components/scrolling-social-comment-feed/",
     "catalogPosition": 250,
     "tier": "pro",
-    "clip": "/component-previews/scrolling-social-comment-feed.mp4"
+    "clip": "/component-previews/scrolling-social-comment-feed.mp4",
+    "placeholderImages": true
   },
   {
     "id": "afternoon-results-notification",
@@ -5515,7 +5559,8 @@
     "preview": "/components/afternoon-results-notification/",
     "catalogPosition": 253,
     "tier": "pro",
-    "clip": "/component-previews/afternoon-results-notification.mp4"
+    "clip": "/component-previews/afternoon-results-notification.mp4",
+    "placeholderImages": true
   },
   {
     "id": "nighttime-agent-metrics",
@@ -5588,7 +5633,8 @@
     "preview": "/components/nighttime-agent-metrics/",
     "catalogPosition": 254,
     "tier": "pro",
-    "clip": "/component-previews/nighttime-agent-metrics.mp4"
+    "clip": "/component-previews/nighttime-agent-metrics.mp4",
+    "placeholderImages": true
   },
   {
     "id": "campaign-attachment-composer",
@@ -5653,7 +5699,8 @@
     "preview": "/components/campaign-attachment-composer/",
     "catalogPosition": 260,
     "tier": "pro",
-    "clip": "/component-previews/campaign-attachment-composer.mp4"
+    "clip": "/component-previews/campaign-attachment-composer.mp4",
+    "placeholderImages": true
   },
   {
     "id": "storefront-hero-preview",
@@ -5718,7 +5765,8 @@
     "preview": "/components/storefront-hero-preview/",
     "catalogPosition": 261,
     "tier": "pro",
-    "clip": "/component-previews/storefront-hero-preview.mp4"
+    "clip": "/component-previews/storefront-hero-preview.mp4",
+    "placeholderImages": true
   },
   {
     "id": "product-collection-card-grid",
@@ -5783,7 +5831,8 @@
     "preview": "/components/product-collection-card-grid/",
     "catalogPosition": 262,
     "tier": "pro",
-    "clip": "/component-previews/product-collection-card-grid.mp4"
+    "clip": "/component-previews/product-collection-card-grid.mp4",
+    "placeholderImages": true
   },
   {
     "id": "storefront-card-transition",
@@ -5847,7 +5896,8 @@
     "preview": "/components/storefront-card-transition/",
     "catalogPosition": 264,
     "tier": "pro",
-    "clip": "/component-previews/storefront-card-transition.mp4"
+    "clip": "/component-previews/storefront-card-transition.mp4",
+    "placeholderImages": true
   },
   {
     "id": "sliding-tab-indicator",

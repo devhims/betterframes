@@ -2,6 +2,12 @@ import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import { authoredFiles, motionFiles } from './installer-files.mjs';
+import { placeholderArt } from './placeholder-art.mjs';
+import artworkSizes from '../data/artwork-sizes.json' with {type:'json'};
+import artworkEmbeds from '../data/artwork-embeds.json' with {type:'json'};
+import approvedLogos from '../data/approved-inline-logos.json' with {type:'json'};
+import fontLicenses from '../data/font-licenses.json' with {type:'json'};
+const artwork = {sizes:artworkSizes, embeds:artworkEmbeds, approved:approvedLogos};
 import { components as primitives } from '../components/mockups/primitive-catalog.ts';
 
 const publicRoot = new URL('../public/', import.meta.url);
@@ -49,13 +55,17 @@ export async function buildShadcnRegistry(components, archived) {
     const source = await readFile(new URL(item.module.slice(1), publicRoot), 'utf8');
     // React and its JSX runtime are supplied by the host React app.
     const dependencies = packageImports.get(item.id)!.filter(peer => peer !== 'react');
-    const files = await authoredFiles(root, item.id) ?? motionFiles(item, source);
-    const assets = item.assets
-      ? 'For the supplied artwork and fonts, extract ' + item.assets + ' from the Better Frames site into your public directory.'
-      : undefined;
+    let files = await authoredFiles(root, item.id) ?? motionFiles(item, source);
+    // Installed copies use generated placeholders and embedded logos and fonts; the website preview keeps
+    // the film artwork. The flag drives the page note, so it must match what the installer does.
+    const context = {...artwork, id:item.id, licenses:new Set<string>(), placeholders:0};
+    files = files.map(file => ({...file, content: placeholderArt(file.content, context)}));
+    if (Boolean(context.placeholders) !== Boolean(item.placeholderImages)) throw Error('placeholderImages does not match the installer for ' + item.id);
+    if (context.licenses.size) files.push({path:item.id + '-font-license.txt', type:'registry:file', target:'@components/betterframes/' + item.id + '-font-license.txt',
+      content:[...context.licenses].sort().map(key => fontLicenses[key]).join('\n\n' + '-'.repeat(72) + '\n\n')});
     const presetDocs=item.presets?'Set the preset property to one of '+item.presets.map(option=>option.id).join(', ')+'.':'';
     const fontDocs=item.typeface?'Call await prepare() before drawing the first frame to load the bundled '+item.typeface+' font.':'';
-    const docs=[assets,fontDocs,presetDocs].filter(Boolean).join(' ')||undefined;
+    const docs=[fontDocs,presetDocs].filter(Boolean).join(' ')||undefined;
     await writeItem(item.id, item.name, item.description, dependencies,
       files, docs);
   }
