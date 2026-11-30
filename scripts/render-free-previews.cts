@@ -35,7 +35,7 @@ async function capture(page, session, {item, preset, stem}) {
       };
     }, {url:item.module, props});
   } else {
-    await page.goto(origin + '/registry/modules/player.html#id=' + item.id + (preset ? '&presets=1' : ''));
+    await page.goto(origin + '/registry/modules/player/#id=' + item.id + (preset ? '&presets=1' : ''));
     await page.waitForFunction(() => window.seekComponent || document.querySelector('#error')?.textContent);
     const error = await page.locator('#error').textContent();
     if (error) throw Error(error);

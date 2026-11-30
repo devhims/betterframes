@@ -54,7 +54,7 @@ export default function ModulePreview({item, preset, onChange}: {
   return <>
     <div ref={stage}>{live ? <>
       <div className={styles.recordingScreen}><iframe ref={iframe} className={styles.stage} title={item.name + ' live preview'}
-        src={'/registry/modules/player.html#id=' + item.id + (item.module?.includes('/presets/') ? '&presets=1' : '') + '&frame=0'}/></div>
+        src={'/registry/modules/player/#id=' + item.id + (item.module?.includes('/presets/') ? '&presets=1' : '') + '&frame=0'}/></div>
       <Transport {...playback}/>{customize}
       {clip && <button className={styles.reset} onClick={() => {
         setProps(defaults); setDraft(JSON.stringify(defaults, null, 2)); onChange(defaults);
