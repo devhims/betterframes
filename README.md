@@ -22,9 +22,9 @@
 Click a card to play the component. The film links below open the moment that inspired it.
 
 <p align="center">
-  <a href="https://betterframes.dev/components/type-reflow-handles/"><img src="https://media.betterframes.dev/readme/type-reflow-handles.8a7be5b4ff537655ccc8.webp" width="245" alt="Play Responsive Headline Resize, a Wix typography shot where dragging a handle reflows the headline"></a>
-  <a href="https://betterframes.dev/components/theme-hue-slider/"><img src="https://media.betterframes.dev/readme/theme-hue-slider.e2dde1e0405e6f648e38.webp" width="245" alt="Play Live Hue Picker, a Base44 interface shot where a cursor changes the headline color"></a>
-  <a href="https://betterframes.dev/components/glow-mode-switch/"><img src="https://media.betterframes.dev/readme/glow-mode-switch.a7c661c905c2deb588da.webp" width="245" alt="Play Code Mode Glow Switch, a Lovable interface transition with a luminous toggle"></a>
+  <a href="https://betterframes.dev/components/responsive-headline-resize/"><img src="https://media.betterframes.dev/readme/type-reflow-handles.8a7be5b4ff537655ccc8.webp" width="245" alt="Play Responsive Headline Resize, a Wix typography shot where dragging a handle reflows the headline"></a>
+  <a href="https://betterframes.dev/components/live-hue-picker/"><img src="https://media.betterframes.dev/readme/theme-hue-slider.e2dde1e0405e6f648e38.webp" width="245" alt="Play Live Hue Picker, a Base44 interface shot where a cursor changes the headline color"></a>
+  <a href="https://betterframes.dev/components/code-mode-glow-switch/"><img src="https://media.betterframes.dev/readme/glow-mode-switch.a7c661c905c2deb588da.webp" width="245" alt="Play Code Mode Glow Switch, a Lovable interface transition with a luminous toggle"></a>
 </p>
 
 <p align="center">
@@ -53,16 +53,16 @@ Add `@betterframes` alongside any existing registries in your project's `compone
 </details>
 
 ```sh
-npx shadcn add @betterframes/theme-hue-slider
+npx shadcn add @betterframes/live-hue-picker
 ```
 
-The shadcn CLI copies the editable component source into the `betterframes/` subfolder of your configured components directory. Open `theme-hue-slider.tsx` to edit the hue picker. Pass the current animation frame and override the colors or headline as React props.
+The shadcn CLI copies the editable component source into the `betterframes/` subfolder of your configured components directory. Open `live-hue-picker.tsx` to edit the hue picker. Pass the current animation frame and override the colors or headline as React props.
 
 ```tsx
-import ThemeHueSlider from "@/components/betterframes/theme-hue-slider";
+import LiveHuePicker from "@/components/betterframes/live-hue-picker";
 
 export function Shot({ frame }: { frame: number }) {
-  return <ThemeHueSlider frame={frame} heading="Play." endColor="#2734be" />;
+  return <LiveHuePicker frame={frame} heading="Play." endColor="#2734be" />;
 }
 ```
 

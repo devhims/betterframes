@@ -1,0 +1,70 @@
+export const component = {
+  "id": "expanding-file-tree",
+  "name": "Expanding File Tree",
+  "category": "Product UI & Devices",
+  "type": "File navigation",
+  "description": "Nested project folders open level by level as the file tree scrolls to the active route.",
+  appearance: ["Minimal", "Light UI"],
+  roles: ["UI walkthrough"],
+  motion: ["Expand", "Scroll"],
+  "tags": [
+    "code",
+    "tree",
+    "expand",
+    "files",
+    "indent"
+  ],
+  "source": {
+    "id": "FXLmWojBELE",
+    "film": "Build it your way with Base44",
+    "creator": "Base44",
+    "page": "/film/FXLmWojBELE/",
+    "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
+    "startFrame": 249,
+    "endFrame": 287,
+    "startSeconds": 9.96,
+    "endSeconds": 11.52
+  },
+  "fps": 25,
+  "frames": 39,
+  "posterFrame": 34
+};
+
+import { keys, line, text, ease } from './shot-graphics.ts';
+
+export const defaults = { heading: 'Code Files', files: ['Dashboard','MyRentals','Components','BikeFilters','RouteCard','RouteBuilder','Route Planning'], ink: '#24221e' };
+
+function fileIcon(ctx, x, y, color) {
+  ctx.save(); ctx.translate(x,y); ctx.strokeStyle=color; ctx.lineWidth=1.6;
+  const icon=new Path2D('M1 12 V1 Q1 0 2 0 H10 L15 5 V18 H9 M10 0 V5 H15 M3 12 L0 15 L3 18 M5 12 L8 15 L5 18');
+  ctx.stroke(icon); ctx.restore();
+}
+
+export function draw(ctx: CanvasRenderingContext2D, seconds: number, options: Partial<typeof defaults> = {}) {
+  const props = { ...defaults, ...options };
+  const f = seconds * component.fps;
+  ctx.fillStyle = '#eae7e0'; ctx.fillRect(0,0,640,360);
+  const top=keys(f,[[0,119],[4,111],[9,85],[18,62],[23,55],[29,47],[38,47]]);
+  const xs=[37,117,117,203,274,274,274,402];
+  const times=[-3,-1,4,7,12,15,18,23];
+  const names=[props.heading,...props.files.slice(0,7)];
+  [[0,0,1],[1,2,3],[3,3,4],[4,6,7]].forEach(([depth,start,end])=>{
+    const x=xs[depth]+6;
+    line(ctx,x,top+start*37+15,x,top+Math.max(start,end)*37+110*ease(f,times[end],times[end]+8),'#dedbd5',1);
+  });
+  names.forEach((name,i)=>{
+    const appear=ease(f,times[i],times[i]+3);
+    if(!appear)return;
+    const y=top+i*37;
+    const x=xs[i]-5*(1-appear);
+    const isFolder=i===0||i===3;
+    const color=i===0||i===7?props.ink:'#b3b0a9';
+    ctx.save();ctx.globalAlpha=appear;
+    if(isFolder){
+      ctx.save();ctx.translate(x+6,y);ctx.rotate(-Math.PI/2*(1-ease(f,times[i]+1,times[i]+7)));
+      line(ctx,-6,-3,0,3,'#adaaa3',1.8);line(ctx,0,3,6,-3,'#adaaa3',1.8);ctx.restore();
+    } else fileIcon(ctx,x,y-8,color);
+    text(ctx,name,x+(isFolder?16:25),y+1,26,color,'left',450,'Helvetica Neue, Arial');
+    ctx.restore();
+  });
+}

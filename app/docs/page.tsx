@@ -9,6 +9,6 @@ export const metadata = {
 };
 
 export default function Docs() {
-  const {name, poster, clip, frames, fps} = registry.components.find(item => item.id === 'study-deployment-card')!;
+  const {name, poster, clip, frames, fps} = registry.components.find(item => item.id === 'deployment-status-card')!;
   return <LiquidPage homepage staticGlass><Guide example={{name, poster:detailPoster(poster), clip, frames, fps}}/></LiquidPage>;
 }

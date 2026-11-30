@@ -1,0 +1,610 @@
+{
+  "/registry/presets/agent-tool-activity-log.mjs": {
+    "from": "/registry/presets/study-tool-activity.mjs",
+    "checksum": "93c814510aac6c41008d0f4772f5082b86e25681a230006b510e5509819e902c"
+  },
+  "/registry/presets/conversion-funnel-steps.mjs": {
+    "from": "/registry/presets/study-conversion-flow.mjs",
+    "checksum": "a56c8b0017dd0b03e906ac16cd4528d99154304f1616f6cbe519389f95c3bea6"
+  },
+  "/registry/presets/deployment-status-card.mjs": {
+    "from": "/registry/presets/study-deployment-card.mjs",
+    "checksum": "6eae34433960f258e4246f7238bd11ec52d5d67dd207ed61e47367d6ad646743"
+  },
+  "/registry/presets/language-settings-panel.mjs": {
+    "from": "/registry/presets/study-settings-panel.mjs",
+    "checksum": "f5c950cbd89009712adb21064490b5c22dcff385def1f6a5261c9ac6fdb484be"
+  },
+  "/registry/presets/parallel-agent-task-board.mjs": {
+    "from": "/registry/presets/study-parallel-tasks.mjs",
+    "checksum": "769027f858e8acdaac1afeb88d99d0c2fea51e086bce60ada3a2a87b57a9a8cc"
+  },
+  "/registry/presets/phased-task-checklist.mjs": {
+    "from": "/registry/presets/study-phase-queue.mjs",
+    "checksum": "9329e6932bf473bc2fdf021eccd4e432d6c5dcafa315283dbfc1a990c1a8115a"
+  },
+  "/registry/presets/photo-and-role-labels.mjs": {
+    "from": "/registry/presets/study-role-chips.mjs",
+    "checksum": "8369908f5df1219e9f05a590193cf316b9209825e6d9fca820db59bff0937d80"
+  },
+  "/registry/presets/word-by-word-headline-reveal.mjs": {
+    "from": "/registry/presets/study-word-reveal.mjs",
+    "checksum": "04a27286953e1d473f5537a1275795a3cf4316b2d68d0908b269d2ba06211319"
+  },
+  "/registry/presets/workspace-creation-dialog.mjs": {
+    "from": "/registry/presets/study-workspace-dialog.mjs",
+    "checksum": "75d9bb98a4d833854856b597b8b034ad48d9b3341ef2c5cf86a3df82ff7e342b"
+  },
+  "/registry/studies/3d-laptop-product-reveal.mjs": {
+    "from": "/registry/studies/study-device-stage3d.mjs",
+    "checksum": "f40430eae6b59ff3f368a363ee2afaeee2ed9bd7fc5a2e08c2636d80f6111174"
+  },
+  "/registry/studies/3d-voxel-logo-assembly.mjs": {
+    "from": "/registry/studies/study-voxel-assembly.mjs",
+    "checksum": "13368d420cce3f011d64ecc530b855784284854aad565fa46a64d7656a81906d"
+  },
+  "/registry/studies/agent-benchmark-table.mjs": {
+    "from": "/registry/studies/study-agent-compare.mjs",
+    "checksum": "7ffc87ff1e0bcdd5b21c5fe4b25b294c102f5045dc61449d81ca402ca0abe931"
+  },
+  "/registry/studies/agent-campaign-plan-checklist.mjs": {
+    "from": "/registry/studies/study-supercomputer-05.mjs",
+    "checksum": "328b1884276fb8820e2f56cfa286624689f9d724ead25df228bb94865dbff73b"
+  },
+  "/registry/studies/ai-prompt-and-response.mjs": {
+    "from": "/registry/studies/study-prompt-composer.mjs",
+    "checksum": "9e0db173afe5e75eaddffe36a92fc8b291a21ea9df4b98792eccdefcda3d2195"
+  },
+  "/registry/studies/ai-research-mode-comparison.mjs": {
+    "from": "/registry/studies/study-agent-modes.mjs",
+    "checksum": "03481736cdb2d9c8df3fd9aca466f9d4522ab9ff5f05d2e3fd68dbad6cc500f1"
+  },
+  "/registry/studies/analytics-dashboard-reveal.mjs": {
+    "from": "/registry/studies/study-pulse-15.mjs",
+    "checksum": "65203fa4c152f475798b3a483c6dad9a4b66795402d5af81961d7b8e275a66e1"
+  },
+  "/registry/studies/angled-ai-prompt-composer.mjs": {
+    "from": "/registry/studies/study-tilted-composer.mjs",
+    "checksum": "bb7b3d1f6c89bf49d289c10b700cefe18359876744e39c3861fafb0cb7c443a7"
+  },
+  "/registry/studies/animated-pixel-grid.mjs": {
+    "from": "/registry/studies/study-pixel-field.mjs",
+    "checksum": "b2fc1ed074ac2ca3c4b4f37f976aa63ab320a448b269c7916109f2cb438f5006"
+  },
+  "/registry/studies/app-builder-problem-statement.mjs": {
+    "from": "/registry/studies/study-shipper-01.mjs",
+    "checksum": "03bf4e954569be8e57db3e65d5b78fce27a5fbb55c327010819ba02b7c3d4009"
+  },
+  "/registry/studies/app-icon-intro.mjs": {
+    "from": "/registry/studies/study-mobile-01.mjs",
+    "checksum": "c938979847cc781ee457445fdcef85170e116969e1015192c935421e4bf23c6f"
+  },
+  "/registry/studies/attribution-metrics-dashboard.mjs": {
+    "from": "/registry/studies/study-attribution-dashboard.mjs",
+    "checksum": "0801c7aac7616ee2ad1b64a593429e111dbf4b8e3abc09968509546f3fe645ed"
+  },
+  "/registry/studies/booking-notification-toast.mjs": {
+    "from": "/registry/studies/study-notification-toast.mjs",
+    "checksum": "6199529a276fabc2e8c5273e4e644871bbf04c16bef8296944eefa2164e04196"
+  },
+  "/registry/studies/bookkeeping-integration-title.mjs": {
+    "from": "/registry/studies/study-ramp-14.mjs",
+    "checksum": "69955f56af1bfed8ddc0637bbb3c19fb8f6066167600c07305e49b17e34d5491"
+  },
+  "/registry/studies/cache-hit-rate-monitor.mjs": {
+    "from": "/registry/studies/study-runinfra-06.mjs",
+    "checksum": "e106bba0ed58919265218eb349bf6975626ae2cc7aaa9cee9f9855fb11d984bd"
+  },
+  "/registry/studies/cache-request-routing-diagram.mjs": {
+    "from": "/registry/studies/study-cache-routing.mjs",
+    "checksum": "4a9d1fd6f90341b4bbae10d206c44349e1ff19661d03217bc54e773f885d84d7"
+  },
+  "/registry/studies/call-booking-dashboard-toast.mjs": {
+    "from": "/registry/studies/study-pulse-20.mjs",
+    "checksum": "f12fcaf1a0c4e495bd6b89782ae9e3a5fd7afeeb49d9a93cb004894983d39194"
+  },
+  "/registry/studies/campaign-question-opener.mjs": {
+    "from": "/registry/studies/study-supercomputer-01.mjs",
+    "checksum": "92d93b82b72c9ab65dd06003d29dc5da6fdfa1b8bbad2ed8315e2a7824086095"
+  },
+  "/registry/studies/car-rental-app-prompt.mjs": {
+    "from": "/registry/studies/study-shipper-03.mjs",
+    "checksum": "28bc010eb66dcb1a11b36e627c2dee3aa6690db45efd749b95959d9e6af2bc6a"
+  },
+  "/registry/studies/channel-revenue-trend-cards.mjs": {
+    "from": "/registry/studies/study-pulse-12.mjs",
+    "checksum": "32f783625a9d5d8861db645c86c92e38ec2f429b644b550cfb020c2e69c806f4"
+  },
+  "/registry/studies/chatgpt-wordmark-reveal.mjs": {
+    "from": "/registry/studies/study-mobile-06.mjs",
+    "checksum": "ec4df271aed8dc261b1c58bea3a8f0c4451388df4dbfd8143e414be31e594ee1"
+  },
+  "/registry/studies/checkout-confirmation-card.mjs": {
+    "from": "/registry/studies/study-checkout-summary.mjs",
+    "checksum": "fc374ea538288c4cfcee78b4e9b7dca495c429fcb55cf3020110966eacc0ec7f"
+  },
+  "/registry/studies/cli-install-end-card.mjs": {
+    "from": "/registry/studies/study-skill-end.mjs",
+    "checksum": "65342d85ecd01cc09e749294777c994e3403f27c5fae4742c1d877a66076ecaf"
+  },
+  "/registry/studies/cli-skill-install-command.mjs": {
+    "from": "/registry/studies/study-skill-install.mjs",
+    "checksum": "e4a2886ad5d29c75e95720fb7dd076b4f57f3924f9a9dced8c83a7d7cffc4732"
+  },
+  "/registry/studies/codex-chat-submission.mjs": {
+    "from": "/registry/studies/study-fal-04.mjs",
+    "checksum": "1a173796724c52e16c6bba6914d58131a40e3259675bdd0928159c88c4474028"
+  },
+  "/registry/studies/command-launcher-intro.mjs": {
+    "from": "/registry/studies/study-raycast-04.mjs",
+    "checksum": "6c1400cd66febf4f22f2bff8ce8e98a03fda643dc2c6430816c7b3821937d7f9"
+  },
+  "/registry/studies/concentric-ring-background.mjs": {
+    "from": "/registry/studies/study-fluid-backdrop-rings.mjs",
+    "checksum": "c834c21a9ece6d9e16dda0a7f9bb82f3e7f17e86ca8c1e16faf76eb79ed7f35b"
+  },
+  "/registry/studies/connected-device-logo-graph.mjs": {
+    "from": "/registry/studies/study-ramp-19.mjs",
+    "checksum": "83e10280fd56c5d75445e2709b2c509669b450118f951f5ef49747db187cea3f"
+  },
+  "/registry/studies/connection-ring-reveal.mjs": {
+    "from": "/registry/studies/study-oneplace-02.mjs",
+    "checksum": "c9d16b3f5f6757df9e4d0a321825e201b4d33f9221e6e4134d0be10028ca25a0"
+  },
+  "/registry/studies/contact-journey-timeline.mjs": {
+    "from": "/registry/studies/study-event-journey.mjs",
+    "checksum": "7b6f249a3ded12a4b2dd70f18900b080a50f91d9b62079f05cc9243bf9418116"
+  },
+  "/registry/studies/content-agency-question-card.mjs": {
+    "from": "/registry/studies/study-pulse-24.mjs",
+    "checksum": "eafad6a93ea8478f6f0ced2118d55c3f42ca07103e4d15adea1b7c25a3c8f2f5"
+  },
+  "/registry/studies/content-attribution-report.mjs": {
+    "from": "/registry/studies/study-pulse-11.mjs",
+    "checksum": "15542cd8540f1fda1fa2199a999e8c074e6336670bbc3b6d39571e44e136fd3c"
+  },
+  "/registry/studies/context-node-graph.mjs": {
+    "from": "/registry/studies/study-node-graph.mjs",
+    "checksum": "44d3b10793ad336f5aedff6b534534232aa298c645efb78171720734bc8a6d42"
+  },
+  "/registry/studies/conversion-notification-stack.mjs": {
+    "from": "/registry/studies/study-pulse-05.mjs",
+    "checksum": "8730cfc189281422ca00ee5598cd89af7647fb3bb10d02c9c2687c4ab756ccd8"
+  },
+  "/registry/studies/conversion-overview-dashboard.mjs": {
+    "from": "/registry/studies/study-pulse-10.mjs",
+    "checksum": "942725bff563363e8c8cb12cce8534a930a7e9b3eb5c7ac573c66da96344358a"
+  },
+  "/registry/studies/copy-api-request-demo.mjs": {
+    "from": "/registry/studies/study-runinfra-15.mjs",
+    "checksum": "52b6d04454f0a995ae6932b91230c3ce59dce6ad31398628875768fa207bf61b"
+  },
+  "/registry/studies/count-up-metric-badge.mjs": {
+    "from": "/registry/studies/study-metric-badge.mjs",
+    "checksum": "dc78b916148d97f57aa12a1da741b50fda740275d1877cac46e0dceb90c1cc2d"
+  },
+  "/registry/studies/creator-activity-summary.mjs": {
+    "from": "/registry/studies/study-nectar-10.mjs",
+    "checksum": "72962a7b27d2483bae1510f4e163ba4884278939bc40d492016e450d12d4b2d7"
+  },
+  "/registry/studies/creator-outreach-results.mjs": {
+    "from": "/registry/studies/study-nectar-11.mjs",
+    "checksum": "3803bc4513ef8d4fbb9b796ebcc186f877843c56511761501cee695a05783fa9"
+  },
+  "/registry/studies/custom-order-prompt-close-up.mjs": {
+    "from": "/registry/studies/study-forge-09.mjs",
+    "checksum": "db7e54d8941827f80491e5fd38bd689e2e250aa7860f5826e016fbfe9445cda5"
+  },
+  "/registry/studies/customer-touchpoint-timeline.mjs": {
+    "from": "/registry/studies/study-pulse-22.mjs",
+    "checksum": "6df530074f1fa9b247d0ef8455df23eca856496d8bb27060cfc7a0c0222d8c9a"
+  },
+  "/registry/studies/daily-usage-offer-to-logo.mjs": {
+    "from": "/registry/studies/study-firecrawl-07.mjs",
+    "checksum": "7632a94e7f6b95b4c8b29231461d81a98f59c4ea14d03dee64ffc15235ff2b85"
+  },
+  "/registry/studies/deployment-assistant-reply.mjs": {
+    "from": "/registry/studies/study-vercel-02.mjs",
+    "checksum": "64bbcb3e395960d0f12b01b5ea4ee899f6e4b19a02df31a2727c77046fef3962"
+  },
+  "/registry/studies/design-review-menu.mjs": {
+    "from": "/registry/studies/study-tastegraph-06.mjs",
+    "checksum": "aa3e4a8414a9944054079f6003d038cd1e7f2df7a15b62d7885381d246de001d"
+  },
+  "/registry/studies/design-review-prompt.mjs": {
+    "from": "/registry/studies/study-tastegraph-05.mjs",
+    "checksum": "a6df8e5e023fd3e25b5bd5f6d3f8dee69c1d50927c23156737dd3c3e56a53ca1"
+  },
+  "/registry/studies/desktop-analytics-monitor.mjs": {
+    "from": "/registry/studies/study-shipper-11.mjs",
+    "checksum": "4f46bc0fd52bd21ada8453411dae2356a83aa7a1f35c40e42757fe7428865690"
+  },
+  "/registry/studies/desktop-image-gallery.mjs": {
+    "from": "/registry/studies/study-fal-10.mjs",
+    "checksum": "6c7fbc7b0d648d71a49c50a44314de137f737022f25433343616a9e4bf9229e4"
+  },
+  "/registry/studies/diagram-evidence-split-view.mjs": {
+    "from": "/registry/studies/study-skill-answer.mjs",
+    "checksum": "82598ebb04acbd0aa8fe4538daa0bc925b68a862c49d69154635143d466ab1c3"
+  },
+  "/registry/studies/editorial-mood-board.mjs": {
+    "from": "/registry/studies/study-editorial-collage.mjs",
+    "checksum": "969a4e88edeecfc71467aa4ec3049befebb11d10debfccf9221709969015b70d"
+  },
+  "/registry/studies/employee-faq-message-wall.mjs": {
+    "from": "/registry/studies/study-jusk-04.mjs",
+    "checksum": "9c7f6202d80fa4ab3ac67899a4796fb0c8a78c27501cbcd35ba17e160f13d660"
+  },
+  "/registry/studies/employee-faq-title-reveal.mjs": {
+    "from": "/registry/studies/study-jusk-02.mjs",
+    "checksum": "b27530fc780d68095ce7e437779f60a100b879260a4f4d6082f7b01edf45d7aa"
+  },
+  "/registry/studies/employee-information-cards.mjs": {
+    "from": "/registry/studies/study-jusk-09.mjs",
+    "checksum": "ec5ae639772809b1596a3c02d630315a2b2db0a036548161bb097764845ea37a"
+  },
+  "/registry/studies/employee-photo-strip.mjs": {
+    "from": "/registry/studies/study-photo-strip.mjs",
+    "checksum": "5f635181a4e30058e523e26f3f2e4eb080d98275fb8934cef633f5e05da9acee"
+  },
+  "/registry/studies/employee-portrait-montage.mjs": {
+    "from": "/registry/studies/study-jusk-01.mjs",
+    "checksum": "d3ca24b9b16ac8e93bdf357128407a4a5a85bc8e74cda18301b52a4c069d0384"
+  },
+  "/registry/studies/employee-question-bubble.mjs": {
+    "from": "/registry/studies/study-jusk-03.mjs",
+    "checksum": "3862a770f5db03bf8437e13bffbd9f479c87966ed420ec94f3e809cb33121f5f"
+  },
+  "/registry/studies/employee-role-photo-reveal.mjs": {
+    "from": "/registry/studies/study-jusk-13.mjs",
+    "checksum": "ab80a13d8d790b4e400e20ea44bf5f8ee1e1f8e32ebd221f88aee6e85772f546"
+  },
+  "/registry/studies/employee-training-panel.mjs": {
+    "from": "/registry/studies/study-jusk-08.mjs",
+    "checksum": "e3c4eb47c41281ae223fe2ee8f34b39d04fddcc29773b772dd700a85bd0ff55c"
+  },
+  "/registry/studies/expense-approval-flowchart.mjs": {
+    "from": "/registry/studies/study-ramp-10.mjs",
+    "checksum": "80a9d2001c82a2c0165cb820bb66719f80a623d8d3728cbcfe2a60e44d67311f"
+  },
+  "/registry/studies/eyewear-product-image-card.mjs": {
+    "from": "/registry/studies/study-supercomputer-12.mjs",
+    "checksum": "39f8d8d3295c739ccddc38d896c0281a3898619175abf32ad82c24657efe41db"
+  },
+  "/registry/studies/fabric-launch-title.mjs": {
+    "from": "/registry/studies/study-forge-01.mjs",
+    "checksum": "eed7476082ebb01b34a6e0bf93548a6d291401d5eb183f6b1c0ef90ae09eb1f1"
+  },
+  "/registry/studies/fal-closing-logo.mjs": {
+    "from": "/registry/studies/study-fal-14.mjs",
+    "checksum": "4cdefbfc86e3eb627967c4d8f0b97790fd930e9a0743b54daceeefb1085fb478"
+  },
+  "/registry/studies/faq-bubble-wall.mjs": {
+    "from": "/registry/studies/study-question-wall.mjs",
+    "checksum": "befdc0dcce3588795d829f4242a72b293992dd2bf651f05b683475b5f964c0fa"
+  },
+  "/registry/studies/file-search-inspector.mjs": {
+    "from": "/registry/studies/study-file-browser.mjs",
+    "checksum": "041939d2c7dfef750e5dc20fee1beb3efedf1dee410a1139f1c187f010cf8e04"
+  },
+  "/registry/studies/file-search-title-animation.mjs": {
+    "from": "/registry/studies/study-raycast-05.mjs",
+    "checksum": "a2795115dd873265e36eb6fa963d9d90f2a50068ee6b862b07d9ab723dbdfb70"
+  },
+  "/registry/studies/flowing-ribbon-background.mjs": {
+    "from": "/registry/studies/study-fluid-backdrop.mjs",
+    "checksum": "c5811bb30096081ecd61c8088ca065155c37843a1e2d1e72fb8f64b97bf8fc1e"
+  },
+  "/registry/studies/free-trial-text-highlight.mjs": {
+    "from": "/registry/studies/study-pulse-28.mjs",
+    "checksum": "789e54ba70a6a07714052eadf378e65b2e9794ea907b3f6a5f47629bd98b2bce"
+  },
+  "/registry/studies/image-gallery-focus.mjs": {
+    "from": "/registry/studies/study-media-gallery.mjs",
+    "checksum": "6d5ab67e1f1191d8f16f4159889f13578e0bc0d01ee3191796eb387e7f418899"
+  },
+  "/registry/studies/image-generation-prompt-input.mjs": {
+    "from": "/registry/studies/study-fal-03.mjs",
+    "checksum": "01f425c37e42f22cd145d8a910f71ebb20d6b81c8f7a8773da229b78be0335ac"
+  },
+  "/registry/studies/image-variation-request.mjs": {
+    "from": "/registry/studies/study-fal-08.mjs",
+    "checksum": "b00ab321fd55b89cd5c8333442030437f13a7b23e55944505d168f30b2d90b3d"
+  },
+  "/registry/studies/inline-brand-logo-reveal.mjs": {
+    "from": "/registry/studies/study-pulse-13.mjs",
+    "checksum": "9ccfeb121df7b98998fb0f62c4884b25745b90bf769ce20c3526862ab02dd212"
+  },
+  "/registry/studies/inline-lead-counter.mjs": {
+    "from": "/registry/studies/study-pulse-01.mjs",
+    "checksum": "3a62362c7b59ae107767b9284ff6c6aa3ec0caa9f9f6b12fd0ffeb173ba4240d"
+  },
+  "/registry/studies/itemized-expense-receipt.mjs": {
+    "from": "/registry/studies/study-ramp-11.mjs",
+    "checksum": "cb8fd6c30cbdf2e40fecab5eaeb618b15ef373e47e3c0a2656ee339421744320"
+  },
+  "/registry/studies/jusk-mascot-logo-intro.mjs": {
+    "from": "/registry/studies/study-jusk-07.mjs",
+    "checksum": "5bab14eac2a7d0484a1ef38dd9f777e3543881fb596589351876b13512894379"
+  },
+  "/registry/studies/keyboard-shortcut-keycaps.mjs": {
+    "from": "/registry/studies/study-keyboard-shortcut.mjs",
+    "checksum": "5cd028e621803c1e0ce2381edb775212763a192c3cd3df07803e78d856a8b888"
+  },
+  "/registry/studies/kinetic-product-slogan.mjs": {
+    "from": "/registry/studies/study-shipper-12.mjs",
+    "checksum": "6a4f09ce60ad75353e63d0955d1043667996c16f61ea46ea917cb2c4d572c6f5"
+  },
+  "/registry/studies/laptop-feature-title-reveal.mjs": {
+    "from": "/registry/studies/study-forge-08.mjs",
+    "checksum": "a1c6ff42f44ea914faf03d2931bad19aace5a6325b31015ce1dd93e5ff3d2879"
+  },
+  "/registry/studies/live-deployment-build-log.mjs": {
+    "from": "/registry/studies/study-vercel-03.mjs",
+    "checksum": "ea605ac8bd286970150e67709e2f080ff05cd56b20c38fd636193819a9280139"
+  },
+  "/registry/studies/manager-message-overlay.mjs": {
+    "from": "/registry/studies/study-jusk-06.mjs",
+    "checksum": "f161d68f45b4f8525f0758ea8c8e57a028c815dc4fc1bb832d199b995d800e27"
+  },
+  "/registry/studies/masked-text-reveal.mjs": {
+    "from": "/registry/studies/study-masked-headline.mjs",
+    "checksum": "ef248162e2e7eaff0fb94d16382c2d73b125c08fd793f25a56c5fa99451b0022"
+  },
+  "/registry/studies/mcp-provider-network.mjs": {
+    "from": "/registry/studies/study-firecrawl-01.mjs",
+    "checksum": "85e49196694f2f7c5a53a741c4ef3363a6cf02c4348b0a5327fb3995fc859447"
+  },
+  "/registry/studies/media-collection-browser.mjs": {
+    "from": "/registry/studies/study-fal-12.mjs",
+    "checksum": "08195cda0f9b88bef54ebd521748377f45ff64605e128c53cbce02f1d14fc7bb"
+  },
+  "/registry/studies/media-library-navigation.mjs": {
+    "from": "/registry/studies/study-fal-11.mjs",
+    "checksum": "ce396170641a48372a86a262dc92e6ca0cdfbe691cc523ae4f017e1eca960b6a"
+  },
+  "/registry/studies/minimal-single-word-title.mjs": {
+    "from": "/registry/studies/study-jusk-15.mjs",
+    "checksum": "5d1ca971e4df7e3261d78fc686f2f6f2290ea35ad17221c96536a8863688c60d"
+  },
+  "/registry/studies/mobile-chat-prompt-bar.mjs": {
+    "from": "/registry/studies/study-mobile-03.mjs",
+    "checksum": "8e5d554293d6e8be9f83fc77bac64d85ce6b421fafa646ea7562e25f339f446a"
+  },
+  "/registry/studies/model-pricing-comparison-table.mjs": {
+    "from": "/registry/studies/study-runinfra-08.mjs",
+    "checksum": "5e4d4785b8719770447341598f0073a7c32cf484f023f4a59d94c6149522414b"
+  },
+  "/registry/studies/monthly-expense-grid-intro.mjs": {
+    "from": "/registry/studies/study-ramp-01.mjs",
+    "checksum": "17613797ef3ba7f972edb131461f71d2e891f8494c7961d075f5c0c33fa5b4e8"
+  },
+  "/registry/studies/monthly-pricing-banner.mjs": {
+    "from": "/registry/studies/study-runinfra-12.mjs",
+    "checksum": "263cd86e855cb0b597b2598f58bb7fcd5aee3cdc20d1bc9bf80d011fcf17860a"
+  },
+  "/registry/studies/multistep-headline-reveal.mjs": {
+    "from": "/registry/studies/study-raycast-01.mjs",
+    "checksum": "5d5ae9c69baf0d70f4cd92610fcd6192baba372ea6160f447f58e630feef4cd1"
+  },
+  "/registry/studies/openai-sky-logo-reveal.mjs": {
+    "from": "/registry/studies/study-oneplace-09.mjs",
+    "checksum": "9155cfeac0c5ea37560ef06fcc46da4194b92e46dcdb686e32768461b9c2eb44"
+  },
+  "/registry/studies/operations-task-cards.mjs": {
+    "from": "/registry/studies/study-jusk-10.mjs",
+    "checksum": "9f511cd055066c87757c32fb769bc5eb277e8528c8026bd23b10175e1b86adf7"
+  },
+  "/registry/studies/oversized-expense-text-sweep.mjs": {
+    "from": "/registry/studies/study-ramp-17.mjs",
+    "checksum": "23e8783abcda42cac73c9071cb8391829bdf6971b3604742a99830915d3c4433"
+  },
+  "/registry/studies/parallel-subtask-headline.mjs": {
+    "from": "/registry/studies/study-firecrawl-05.mjs",
+    "checksum": "6cfb73b2f72b9d0863cb9496023e205072dbed85c25f8641941b24c1d0a8fb07"
+  },
+  "/registry/studies/payment-notification-stack.mjs": {
+    "from": "/registry/studies/study-pulse-26.mjs",
+    "checksum": "6d86a161686fabe4d34245515117dd4414760d3ed8d367de5af0ec95b6522b5b"
+  },
+  "/registry/studies/pixel-wipe-logo-reveal.mjs": {
+    "from": "/registry/studies/study-runinfra-16.mjs",
+    "checksum": "c6a718ac4be74c12077f9d91149968ac990311462dd16811ac26afd55b2bd09e"
+  },
+  "/registry/studies/plugin-availability-announcement.mjs": {
+    "from": "/registry/studies/study-fal-13.mjs",
+    "checksum": "023b54472b094e3164de49268c176af20ebb211ed22940f9a8534fa5781b8799"
+  },
+  "/registry/studies/plugin-launch-title.mjs": {
+    "from": "/registry/studies/study-fal-01.mjs",
+    "checksum": "0ad68e15f4e7c13f483fd25adc9abd77e09bbad26789759b6fde49910bc9cf65"
+  },
+  "/registry/studies/poster-design-prompt.mjs": {
+    "from": "/registry/studies/study-oneplace-03.mjs",
+    "checksum": "fc3e8d00ac4f2dd6b0ca8c779eb0694699025941b99d22d8216312e73614bb00"
+  },
+  "/registry/studies/pricing-chart-arrow-transition.mjs": {
+    "from": "/registry/studies/study-runinfra-09.mjs",
+    "checksum": "4d8d794146b3484cfa1a9ea4894baaae84ba7d0369c59ce4e7f8aa232b8dfa06"
+  },
+  "/registry/studies/pricing-cta-click.mjs": {
+    "from": "/registry/studies/study-runinfra-13.mjs",
+    "checksum": "18ea098ae1790c867e3c2543b4cb239d47d03f487a6f038f26e90ca256fe5399"
+  },
+  "/registry/studies/pricing-tier-comparison.mjs": {
+    "from": "/registry/studies/study-runinfra-14.mjs",
+    "checksum": "0148d9c84dbebb0ab85d67e4a4c4092ce3d995d3798ab80ce0d09bf52188ddee"
+  },
+  "/registry/studies/private-ai-headline.mjs": {
+    "from": "/registry/studies/study-jusk-12.mjs",
+    "checksum": "445b7f9c28f63f55cdc68755d372478ba65b761b4b31805344822da8e0d8cc3e"
+  },
+  "/registry/studies/product-detail-zoom.mjs": {
+    "from": "/registry/studies/study-zoom-focus.mjs",
+    "checksum": "cf7be6007d919c7eefcdc69b4aaaf3ab10c162addabbb302698542c81584b23c"
+  },
+  "/registry/studies/prospect-detail-drawer.mjs": {
+    "from": "/registry/studies/study-pulse-21.mjs",
+    "checksum": "34feec808915ad27f27a9c77fbd5460d224e1bd73947a90c7dbf394d09a8a4ab"
+  },
+  "/registry/studies/pulse-logo-intro.mjs": {
+    "from": "/registry/studies/study-pulse-09.mjs",
+    "checksum": "7904bd9ccc2de5921fd14a728c5b33a0ecfde963e16acf2b31a0d862e86a578a"
+  },
+  "/registry/studies/purchase-receipt-stack.mjs": {
+    "from": "/registry/studies/study-ramp-03.mjs",
+    "checksum": "5b5864a0c9a34b598b5de655ffc8507efcf313f7e00e55a42d5ee15bf1ded8f2"
+  },
+  "/registry/studies/rate-limit-multiplier-title.mjs": {
+    "from": "/registry/studies/study-firecrawl-03.mjs",
+    "checksum": "94ea40d0d4ab6ba9e878d764c8e95938fb2c53293fe39a91054974c92f38d96c"
+  },
+  "/registry/studies/raycast-wordmark-reveal.mjs": {
+    "from": "/registry/studies/study-raycast-02.mjs",
+    "checksum": "81d5509fa34477df905bc7fe7ddeda802f7d99fd1338717ca6739bd02cd1d449"
+  },
+  "/registry/studies/receipt-scan-animation.mjs": {
+    "from": "/registry/studies/study-receipt-scan.mjs",
+    "checksum": "ed61adabcd4f9899913da01037f25b15a11bba6d146015c6cadeb03f38fc07d9"
+  },
+  "/registry/studies/research-feature-card-grid.mjs": {
+    "from": "/registry/studies/study-launch-more.mjs",
+    "checksum": "36c0a085dc3de639777b610e90fbfdae72e90a9196c0e0fc840838d917e28d4b"
+  },
+  "/registry/studies/ride-receipt-notification.mjs": {
+    "from": "/registry/studies/study-ramp-16.mjs",
+    "checksum": "6a02ff0967a7128d1fc814c40badc5fc525e5f98c5d2f35a5ff00c1ace8086e1"
+  },
+  "/registry/studies/searchable-command-palette.mjs": {
+    "from": "/registry/studies/study-command-palette.mjs",
+    "checksum": "8adf47308bf8d9514b44ecc0b2b2230360409af5dae6d18568531505feaa8a82"
+  },
+  "/registry/studies/shipper-closing-wordmark.mjs": {
+    "from": "/registry/studies/study-shipper-13.mjs",
+    "checksum": "9862dbd2865dadcd257b12bcf8af467def386e72f50126f328f2ddc9bcd1ee18"
+  },
+  "/registry/studies/shipper-wordmark-intro.mjs": {
+    "from": "/registry/studies/study-shipper-02.mjs",
+    "checksum": "912b306570f1634531575178bf5d5326da611c59d0ae7b83394086ba28cb1825"
+  },
+  "/registry/studies/side-by-side-video-comparison.mjs": {
+    "from": "/registry/studies/study-pulse-07.mjs",
+    "checksum": "b0dc3257b9dda872d66555b4c1f2136f70bfc2796765056136cf8689d93ad745"
+  },
+  "/registry/studies/signup-credits-end-card.mjs": {
+    "from": "/registry/studies/study-launch-end.mjs",
+    "checksum": "66d5562ef09455e8cfe0d278f2125b65f9ca3183a33767862623f3aef32cf67e"
+  },
+  "/registry/studies/sky-headline-sequence.mjs": {
+    "from": "/registry/studies/study-oneplace-08.mjs",
+    "checksum": "36cba01ebbfb647e4ea415315aec28f74716a481f48c5df6f35efa8b0103578b"
+  },
+  "/registry/studies/split-screen-profile-card.mjs": {
+    "from": "/registry/studies/study-tastegraph-03.mjs",
+    "checksum": "c6570375d18212cf5986a768f81ac377db6cbb8c30abb7b14d24f33dc939032f"
+  },
+  "/registry/studies/stacked-feature-headlines.mjs": {
+    "from": "/registry/studies/study-nectar-15.mjs",
+    "checksum": "441b91c10cce07299f2786172ee3bf74b5c0bac049df1da29e109694a568300a"
+  },
+  "/registry/studies/storefront-builder-prompt.mjs": {
+    "from": "/registry/studies/study-forge-04.mjs",
+    "checksum": "33539721b32ae66cc9ff8d4bb0f454b7c81523ceb0882300ec89c567ae083188"
+  },
+  "/registry/studies/stripe-payment-settings.mjs": {
+    "from": "/registry/studies/study-shipper-08.mjs",
+    "checksum": "487105cd80d0030b4162a5cc04b4ef4c932ab53cd9f51b617fa8e4462fe52ead"
+  },
+  "/registry/studies/supercomputer-brand-end-card.mjs": {
+    "from": "/registry/studies/study-supercomputer-16.mjs",
+    "checksum": "a468ca0bd8c0e317c399ed7f0d1ea80a59a7e7ff98a175c824db00c1bd79090d"
+  },
+  "/registry/studies/supercomputer-product-title.mjs": {
+    "from": "/registry/studies/study-supercomputer-03.mjs",
+    "checksum": "5bda60e2e06692e01cfe86b0fb5952e700d1ac5eb346793517e154d7888d718e"
+  },
+  "/registry/studies/supported-agent-slot-counter.mjs": {
+    "from": "/registry/studies/study-runinfra-11.mjs",
+    "checksum": "25660071c92a260772bcf31eb808748ec0ea51b58f740a37266d9ce898e99d3f"
+  },
+  "/registry/studies/tastegraph-wordmark-outro.mjs": {
+    "from": "/registry/studies/study-tastegraph-11.mjs",
+    "checksum": "d952fe1d15b66d09deaf5b9f4db4ff457eb35abbf2375a06b687b0bade09cb41"
+  },
+  "/registry/studies/terminal-wordmark-intro.mjs": {
+    "from": "/registry/studies/study-skill-hook.mjs",
+    "checksum": "cb2efac01c983eaabd10d9b81e67de822eca1ca1e32be766ce41ac04ef2c5010"
+  },
+  "/registry/studies/tiled-logo-assembly.mjs": {
+    "from": "/registry/studies/study-mark-assembly.mjs",
+    "checksum": "95ab036affd7b47b2a1dd25dc5638820b129c9f598b016b78ebb1ad5ad43ef17"
+  },
+  "/registry/studies/timestamp-citation-viewer.mjs": {
+    "from": "/registry/studies/study-agent-cited.mjs",
+    "checksum": "7c45088c82b1ddcebbc0bab3faab152b4a1d08447819b422a2a5e32f9d6379b4"
+  },
+  "/registry/studies/tool-directory-icon-grid.mjs": {
+    "from": "/registry/studies/study-firecrawl-02.mjs",
+    "checksum": "63a874bcda255d023146d1a0181d33773f6fbcf2f47885477d65a9cf5e8ac5ed"
+  },
+  "/registry/studies/top-performing-content-table.mjs": {
+    "from": "/registry/studies/study-pulse-17.mjs",
+    "checksum": "876b78eaaf70534835e1a6dbbf9283372a4b91cf02fe62082a088a55bbd1cd75"
+  },
+  "/registry/studies/training-cost-counter.mjs": {
+    "from": "/registry/studies/study-jusk-05.mjs",
+    "checksum": "78133f13aee3b58fe225e91bc9208aefd75dc48d8531a361743805e69b832b29"
+  },
+  "/registry/studies/transaction-memo-cards.mjs": {
+    "from": "/registry/studies/study-ramp-13.mjs",
+    "checksum": "379d878bac3fa17c50ac39bd91b259bdd8cea6eb9fdbb7a1d07f2083d2f4ee78"
+  },
+  "/registry/studies/transactional-email-toggle.mjs": {
+    "from": "/registry/studies/study-shipper-10.mjs",
+    "checksum": "1316797befd49317157d092b010f9bfda477b06a03a4c72e75ca90a8bbf370d7"
+  },
+  "/registry/studies/typewriter-text-with-caret.mjs": {
+    "from": "/registry/studies/study-typewriter.mjs",
+    "checksum": "02a9c8b2d8d94b30de0e1f1ded4443cafa22dafe39b0435ca909694ba142508c"
+  },
+  "/registry/studies/usage-limit-text-reveal.mjs": {
+    "from": "/registry/studies/study-firecrawl-04.mjs",
+    "checksum": "f14c826b318ef973fa1c5b86042961afcb3e4f4a923a565d7d09d9b0222de5a6"
+  },
+  "/registry/studies/usage-multiplier-counter.mjs": {
+    "from": "/registry/studies/study-forge-03.mjs",
+    "checksum": "c0e55e1ac6f328c2f597511257234a7baa528face406cbfd82403bae28750915"
+  },
+  "/registry/studies/vercel-logo-end-card.mjs": {
+    "from": "/registry/studies/study-vercel-08.mjs",
+    "checksum": "9c48d8d6c8a6af34dc99f82f41da9ba00bdfea2a1f5b4487d3a9267c588254b2"
+  },
+  "/registry/studies/video-agent-logo-intro.mjs": {
+    "from": "/registry/studies/study-agent-hook.mjs",
+    "checksum": "a1feda8b415003933906a36c2f844149e9ed6a61e67217efff72838622e05fed"
+  },
+  "/registry/studies/video-agent-setup-terminal.mjs": {
+    "from": "/registry/studies/study-launch-skills.mjs",
+    "checksum": "14dcae2df6cf8d160e7ed005ecf9f0706eb1576e3819a0023b5cf16494759add"
+  },
+  "/registry/studies/video-agent-signup-card.mjs": {
+    "from": "/registry/studies/study-agent-end.mjs",
+    "checksum": "c2af829f689c8707fe369db3dfe697e7d77254248d48d4ee695a6be400ce36b1"
+  },
+  "/registry/studies/video-attribution-question.mjs": {
+    "from": "/registry/studies/study-pulse-06.mjs",
+    "checksum": "658b6e82ab7aeed29ceda96102525b9e3214e02715ca983d99da56b1d67cbbe4"
+  },
+  "/registry/studies/video-to-context-title-reveal.mjs": {
+    "from": "/registry/studies/study-launch-hook.mjs",
+    "checksum": "b55b68afcdf8367f3b1ff3479e681b35b584aca139b3a96f3f58ab7718867c22"
+  },
+  "/registry/studies/workplace-photo-brand-reveal.mjs": {
+    "from": "/registry/studies/study-jusk-11.mjs",
+    "checksum": "ce1702a7e48bbda0dd7b761c318df7882e3ed8224cf597e48d555f2fd86cf4fe"
+  },
+  "/registry/studies/youtube-search-terminal.mjs": {
+    "from": "/registry/studies/study-skill-search.mjs",
+    "checksum": "004eade305d5b5d797e80a955a53305e4ff815ebd67d07a8908cff3cffacf18d"
+  }
+}

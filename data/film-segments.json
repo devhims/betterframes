@@ -122,7 +122,7 @@
         "decision": "Built",
         "pick": true,
         "note": "The question and wordmark settle while the ribbon continues around the edges.",
-        "preview": "/components/question-wordmark-end-card/"
+        "preview": "/components/question-and-wordmark-end-card/"
       }
     ]
   },
@@ -136,7 +136,7 @@
         "decision": "Built · shortlist",
         "note": "Watch the greeting travel up the left margin to make room for the input, suggested prompts and meeting list. The camera pushes in as the question types. After the cut, those same words appear as a sent bubble opposite Thinking. Try a support dashboard with a shift briefing and open tickets.",
         "pick": true,
-        "preview": "/components/greeting-briefing-composer/"
+        "preview": "/components/greeting-and-briefing-composer/"
       },
       {
         "start": 3.7037,
@@ -184,7 +184,7 @@
         "decision": "Built · shortlist",
         "note": "Call drops into the email slot and its letters spread into a waveform. The standalone component gives the opening label time to rise into place and the final pulse time to settle.",
         "pick": true,
-        "preview": "/components/call-waveform-morph/?preset=full-sequence"
+        "preview": "/components/call-label-to-voice-waveform/?preset=full-sequence"
       },
       {
         "start": 14.948267,
@@ -236,7 +236,7 @@
         "decision": "Built · shortlist",
         "note": "The bridge holds while fine ticks arrive underneath. The first record rises over its tick, then labels and ticks travel left together, picking up speed until the dark panel cuts across them. Reuse for a timeline of events or a fast inventory of integrations.",
         "pick": true,
-        "preview": "/components/extended-record-ruler/?preset=full-sequence"
+        "preview": "/components/scrolling-data-ruler-extended/?preset=full-sequence"
       },
       {
         "start": 28.361667,
@@ -268,7 +268,7 @@
         "decision": "Built · shortlist",
         "note": "The dark lead appears first. The first gray completion rises beside it. Later completions swap at shorter intervals, the last suffix disappears behind the lead, and the lead settles in the center. Use it to compress a list of jobs into one product promise.",
         "pick": true,
-        "preview": "/components/anchored-phrase-rotator/?preset=full-sequence"
+        "preview": "/components/accelerating-phrase-headline/?preset=full-sequence"
       },
       {
         "start": 42.909533,
@@ -291,7 +291,7 @@
         "decision": "Built",
         "pick": true,
         "note": "Oversized reflective numerals fill the frame. A reflection moves over the curved walls of the zero as the number zooms toward the viewer and fades to black.",
-        "preview": "/components/reflective-version-reveal/"
+        "preview": "/components/reflective-version-number-reveal/"
       },
       {
         "start": 12.6,
@@ -300,7 +300,7 @@
         "decision": "Built",
         "pick": true,
         "note": "A video editor contracts into a tool panel that cycles through speech, music and sound effects. Its history rows fly out and expand into waveform clips on the timeline.",
-        "preview": "/components/audio-generator-panel/"
+        "preview": "/components/audio-editor-tool-panel-transition/"
       },
       {
         "start": 49.96666666666667,
@@ -309,7 +309,7 @@
         "decision": "Built",
         "pick": true,
         "note": "A second action slides out from behind a centered button. The pair separates and the original action pulses.",
-        "preview": "/components/split-action-buttons/"
+        "preview": "/components/split-action-button-reveal/"
       },
       {
         "start": 53.5,
@@ -318,7 +318,7 @@
         "decision": "Built",
         "pick": true,
         "note": "Color markers grow out of the video timeline into comments pinned to their own timecodes.",
-        "preview": "/components/timeline-comment-pins/"
+        "preview": "/components/timecoded-review-comment-pins/"
       }
     ]
   },
@@ -332,7 +332,7 @@
         "decision": "Built",
         "pick": true,
         "note": "Floating bars of color pull back into a weekly calendar, resolving into labeled reservations.",
-        "preview": "/components/calendar-booking-reveal/"
+        "preview": "/components/calendar-booking-blocks-reveal/"
       },
       {
         "start": 23.32,
@@ -341,7 +341,7 @@
         "decision": "Built",
         "pick": true,
         "note": "A terminal types a command in steps, pulls back to fit its arguments and moves the selection from the remote to the branch.",
-        "preview": "/components/command-token-reveal/"
+        "preview": "/components/terminal-argument-highlighter/"
       },
       {
         "start": 39.64,
@@ -350,7 +350,7 @@
         "decision": "Built",
         "pick": true,
         "note": "An array of lock and shield symbols turns green, contracts in steps, and resolves into one outlined shield.",
-        "preview": "/components/security-shield-collapse/"
+        "preview": "/components/security-scan-shield-reveal/"
       }
     ]
   },
@@ -364,7 +364,7 @@
         "decision": "Built",
         "pick": true,
         "note": "A blinking caret pulls back as a line types on. Two oversized gradient braces enclose the completed statement.",
-        "preview": "/components/code-brace-headline/"
+        "preview": "/components/gradient-brace-headline/"
       },
       {
         "start": 57.9,
@@ -373,7 +373,7 @@
         "decision": "Built",
         "pick": true,
         "note": "A floating publish panel turns toward the viewer while the site address resolves and a hand lands on Publish.",
-        "preview": "/components/publish-domain-card/"
+        "preview": "/components/custom-domain-publish-card/"
       },
       {
         "start": 64.93333333333334,
@@ -382,7 +382,7 @@
         "decision": "Built",
         "pick": true,
         "note": "A hand presses a dark code toggle. Its thumb slides across a luminous two-color track as the camera moves closer.",
-        "preview": "/components/glow-mode-switch/"
+        "preview": "/components/code-mode-glow-switch/"
       }
     ]
   },
@@ -396,7 +396,7 @@
         "decision": "Built",
         "pick": true,
         "note": "A checkmark agent moves down a task board, exposing assignments and priority labels as it processes the queue.",
-        "preview": "/components/kanban-task-triage/"
+        "preview": "/components/automated-kanban-triage/"
       },
       {
         "start": 35,
@@ -405,7 +405,7 @@
         "decision": "Built",
         "pick": true,
         "note": "Three incoming questions stack under an unread badge while a reply marker sweeps across the first message.",
-        "preview": "/components/inbox-notification-stack/"
+        "preview": "/components/unread-question-inbox-stack/"
       },
       {
         "start": 50.1,
@@ -414,7 +414,7 @@
         "decision": "Built",
         "pick": true,
         "note": "One collaborator becomes an overlapping portrait stack. A count appears beside it as more people join the document.",
-        "preview": "/components/collaborator-overflow/"
+        "preview": "/components/collaborator-avatar-overflow/"
       }
     ]
   },

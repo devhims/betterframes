@@ -27,7 +27,7 @@ for (const name of names) {
   }
 }
 // The page backdrop is stretched across the viewport, so it keeps full width at a higher quality.
-const backdrop = path.join(source, 'bg-studio.png'), backdropTarget = path.join(out, 'bg-studio-backdrop.webp');
+const backdrop = path.join(source, 'fabric-studio-background.png'), backdropTarget = path.join(out, 'fabric-studio-background-backdrop.webp');
 const backdropCurrent = await stat(backdropTarget).catch(() => null);
 if (!backdropCurrent || backdropCurrent.mtimeMs < (await stat(backdrop)).mtimeMs) {
   await sharp(backdrop).webp({quality: 92}).toFile(backdropTarget);

@@ -29,7 +29,6 @@ export interface ComponentEntry {
   type: string;
   category: string;
   tier: string;
-  collection: string;
   format: string;
   fps: number;
   frames: number;
