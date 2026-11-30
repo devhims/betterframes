@@ -8,6 +8,11 @@
 .deck { margin-top: 16px; }
 .deck > li { min-width: 0; border-radius: 16px; padding: 8px; }
 .deck > li > a > :first-child { border-radius: 10px; object-fit: cover; }
+/* Grid cards are tall enough that the WebGPU glass draws them with its largest corner, 22px
+   (cornerRadius in liquid-dynamics.ts). 10px of padding and a 12px preview corner (22 - 10)
+   keep the frame the same width around the corners as along the sides. */
+.deck[data-view="grid"] > li { border-width: 0; border-radius: 22px; padding: 10px; }
+.deck[data-view="grid"] > li > a > :first-child { border-radius: 12px; }
 .deck h3 { margin: 8px 0 5px; font-size: 20px; }
 .deck p { color: var(--muted); }
 .deck[data-view="list"] { grid-template-columns: 1fr; gap: 8px; }
@@ -23,7 +28,10 @@
   .deck[data-view="list"] h3 { font-size: 16px; }
   .fieldGrid { gap: 12px; }
 }
-.cardPreview { position: relative; aspect-ratio: 16/9; overflow: hidden; }
+/* The placeholder colour sits on the clipping box, as on the homepage posters. A light background
+   on the poster or video shows as a hairline where a frame stops short of a fractional edge. */
+.cardPreview { position: relative; aspect-ratio: 16/9; overflow: hidden; background: var(--well); }
+.cardPreview :is(img, video) { background: transparent; }
 .cardPreview iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; }
 .cardPreview video, .cardPreview img { height: 100%; object-fit: contain; }
 .cardPreview video { position: absolute; inset: 0; }
