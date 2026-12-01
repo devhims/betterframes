@@ -1,4 +1,5 @@
 import {readFile, readdir} from 'node:fs/promises';
+import {componentName} from '../lib/component-name.ts';
 
 function file(path, content) {
   return {path, type:'registry:file', target:'@components/betterframes/' + path, content};
@@ -31,7 +32,7 @@ export async function authoredFiles(root, id) {
 
 export function motionFiles(item, source) {
   const {id, fps, frames} = item;
-  const name = id.split('-').map(word => word[0].toUpperCase() + word.slice(1)).join('');
+  const name = componentName(id);
   const renderer = './' + id + '-renderer.js';
   const canvas = item.format === 'canvas';
   const prepare = Boolean(item.initialize);
