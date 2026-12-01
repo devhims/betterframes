@@ -1,9 +1,5 @@
-.film-page { --footer-space: clamp(36px, 5vw, 72px); position: relative; padding: 55px 0 var(--footer-space); }
-.film-page::after {
-  content: ''; position: absolute; inset: auto 0 0; height: var(--footer-space); pointer-events: none;
-  background: linear-gradient(to bottom, transparent, #0b0c0f);
-}
-.mk-live:has(.film-page) > .mk-foot { position: relative; margin-top: 0; background: #0b0c0f; }
+.lq-page:has(.film-page) { --footer-space: clamp(36px, 5vw, 72px); }
+.film-page { position: relative; padding-top: 55px; }
 .film-page .cards .card[data-glass] { padding: 8px; border-radius: 16px; }
 .film-page .detail-grid > div { min-width: 0; }
 .film-page .detail-title h1 { text-wrap: balance; }
