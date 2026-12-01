@@ -140,7 +140,7 @@ export default function Guide({example}: {example:Example}) {
       <section id="pro-access" className={styles.topic}>
         <h2>Pro access</h2>
         <p>Pro components are in preview. You can watch them on their component pages, and installation opens when Pro launches, soon.</p>
-        <p>Create a free <a href="https://api.betterframes.dev/pro/account">Better Frames account</a> now, and it will be ready for Pro on launch day. <Link href="/components/?tier=pro">Preview Pro components</Link></p>
+        <p>Create a free <Link href="/login/">Better Frames account</Link> now, and it will be ready for Pro on launch day. <Link href="/components/?tier=pro">Preview Pro components</Link></p>
       </section>
       <section id="manual-installation" className={styles.topic}>
         <h2>Manual installation</h2>
