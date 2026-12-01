@@ -70,7 +70,7 @@ Frame-driven components take a zero-based frame. Older scenes include a local Ja
 
 ## Find your next shot
 
-Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Both tiers ship editable component source. Free components have a public installer. Pro installs use the `@betterframes-pro` namespace and an access token. [Pro setup](https://betterframes.dev/docs/#pro-access) · [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
+Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Free components install from a public URL with editable source. Pro components are preview-only until Pro launches. [Pro access](https://betterframes.dev/docs/#pro-access) · [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
 
 Tools and coding agents can read component metadata, preview URLs, and film credits from the catalog. [Catalog JSON](https://betterframes.dev/registry/index.json) · [Free installer index](https://betterframes.dev/r/registry.json)
 
