@@ -35,12 +35,16 @@ Click a card to play the component. The film links below open the moment that in
 
 ## Try the hue picker
 
-In a project initialized with shadcn, register Better Frames once, then install the middle shot from the gallery.
+In a project initialized with shadcn, install the middle shot from the gallery. No registry setup is needed.
+
+```sh
+npx shadcn@latest add https://betterframes.dev/r/live-hue-picker.json
+```
 
 <details>
-<summary>One-time setup in <code>components.json</code></summary>
+<summary>Prefer short names? Add the registry to <code>components.json</code></summary>
 
-Add `@betterframes` alongside any existing registries in your project's `components.json`.
+Add `@betterframes` alongside any existing registries in your project's `components.json`, then install with `npx shadcn@latest add @betterframes/live-hue-picker`.
 
 ```json
 {
@@ -51,10 +55,6 @@ Add `@betterframes` alongside any existing registries in your project's `compone
 ```
 
 </details>
-
-```sh
-npx shadcn add @betterframes/live-hue-picker
-```
 
 The shadcn CLI copies the editable component source into the `betterframes/` subfolder of your configured components directory. Open `live-hue-picker.tsx` to edit the hue picker. Pass the current animation frame and override the colors or headline as React props.
 

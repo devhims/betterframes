@@ -2,6 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "^/films/?$",
+      "status": 307,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
       "src": "^/film/(.*)$",
       "status": 308,
       "headers": {

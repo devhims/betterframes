@@ -132,7 +132,7 @@ export default function Guide({example}: {example:Example}) {
       </section>
       <section id="free-registry" className={styles.topic}>
         <h2>Free registry</h2>
-        <p>For repeat installs, add the <code>@betterframes</code> entry to the <code>registries</code> object in your existing configuration. Keep your aliases and other registries.</p>
+        <p>Free components install from their registry URL with no setup. If you prefer short names such as <code>@betterframes/{exampleId}</code>, add the <code>@betterframes</code> entry to the <code>registries</code> object in your existing configuration. Keep your aliases and other registries.</p>
         <CodeBlock title="components.json" code={registryConfig(false)} label="Copy Free registry configuration"/>
         <h3>Install by name</h3>
         <RegistryCommand args={'add @betterframes/' + exampleId} preference={preference}/>
@@ -145,7 +145,7 @@ export default function Guide({example}: {example:Example}) {
         <CodeBlock title="components.json" code={registryConfig(true)} label="Copy Pro registry configuration"/>
         <h3>Install a Pro component</h3>
         <RegistryCommand args="add @betterframes-pro/looping-ribbon-backdrop" preference={preference}/>
-        <p>Some Pro shots also use an artwork or font archive. Follow the asset instructions on the component page. <Link href="/components/?tier=pro">Browse Pro components</Link></p>
+        <p><Link href="/components/?tier=pro">Browse Pro components</Link></p>
       </section>
       <section id="manual-installation" className={styles.topic}>
         <h2>Manual installation</h2>
