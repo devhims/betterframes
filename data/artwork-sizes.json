@@ -1,0 +1,994 @@
+{
+  "/component-art/002/assets/beach.jpg": [
+    834,
+    468
+  ],
+  "/component-art/002/assets/blossom-white.png": [
+    100,
+    99
+  ],
+  "/component-art/002/assets/foliage-motion.jpg": [
+    4032,
+    3780
+  ],
+  "/component-art/002/assets/forest.jpg": [
+    834,
+    468
+  ],
+  "/component-art/002/assets/poster0.jpg": [
+    294,
+    441
+  ],
+  "/component-art/002/assets/poster1.jpg": [
+    293,
+    441
+  ],
+  "/component-art/002/assets/poster10.jpg": [
+    293,
+    441
+  ],
+  "/component-art/002/assets/poster11.jpg": [
+    294,
+    441
+  ],
+  "/component-art/002/assets/poster2.jpg": [
+    293,
+    441
+  ],
+  "/component-art/002/assets/poster3.jpg": [
+    294,
+    441
+  ],
+  "/component-art/002/assets/poster4.jpg": [
+    294,
+    442
+  ],
+  "/component-art/002/assets/poster5.jpg": [
+    293,
+    442
+  ],
+  "/component-art/002/assets/poster6.jpg": [
+    293,
+    442
+  ],
+  "/component-art/002/assets/poster7.jpg": [
+    294,
+    442
+  ],
+  "/component-art/002/assets/poster8.jpg": [
+    294,
+    441
+  ],
+  "/component-art/002/assets/poster9.jpg": [
+    293,
+    441
+  ],
+  "/component-art/002/assets/sky.jpg": [
+    834,
+    469
+  ],
+  "/component-art/002/assets/wordmark-black.png": [
+    236,
+    68
+  ],
+  "/component-art/002/assets/wordmark-white.png": [
+    236,
+    68
+  ],
+  "/component-art/002/visual-v9/opening-details.jpg": [
+    1275,
+    386
+  ],
+  "/component-art/003/assets/bust.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/cathedral-redraw.png": [
+    679,
+    610
+  ],
+  "/component-art/003/assets/diptych.jpg": [
+    510,
+    510
+  ],
+  "/component-art/003/assets/dome.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/earth.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/engraving.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/eyes.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/geometry.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/hiker.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/magazine.jpg": [
+    510,
+    510
+  ],
+  "/component-art/003/assets/map.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/menu.jpg": [
+    510,
+    510
+  ],
+  "/component-art/003/assets/monitor.jpg": [
+    510,
+    510
+  ],
+  "/component-art/003/assets/mountains.jpg": [
+    834,
+    469
+  ],
+  "/component-art/003/assets/racket-redraw.png": [
+    625,
+    1100
+  ],
+  "/component-art/003/assets/racket.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/reader.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/tag.jpg": [
+    510,
+    510
+  ],
+  "/component-art/003/assets/valley.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/vase.jpg": [
+    360,
+    360
+  ],
+  "/component-art/003/assets/western.jpg": [
+    510,
+    510
+  ],
+  "/component-art/003/visual-tests/eyes/comparison.png": [
+    1008,
+    226
+  ],
+  "/component-art/003/visual-tests/eyes/redraw.jpg": [
+    984,
+    552
+  ],
+  "/component-art/003/visual-tests/eyes/test-frame.png": [
+    1280,
+    720
+  ],
+  "/component-art/003/visual-v10/art/bakery.jpg": [
+    574,
+    720
+  ],
+  "/component-art/003/visual-v10/art/blueprint.jpg": [
+    822,
+    1100
+  ],
+  "/component-art/003/visual-v10/art/engraving.jpg": [
+    620,
+    620
+  ],
+  "/component-art/003/visual-v10/art/figure.png": [
+    300,
+    720
+  ],
+  "/component-art/003/visual-v10/art/landscape.jpg": [
+    1600,
+    899
+  ],
+  "/component-art/003/visual-v10/art/magazine.jpg": [
+    543,
+    720
+  ],
+  "/component-art/003/visual-v10/art/map.jpg": [
+    568,
+    720
+  ],
+  "/component-art/003/visual-v10/art/monitor.jpg": [
+    620,
+    655
+  ],
+  "/component-art/003/visual-v10/art/monogram.jpg": [
+    579,
+    720
+  ],
+  "/component-art/003/visual-v10/art/pink.jpg": [
+    543,
+    720
+  ],
+  "/component-art/003/visual-v10/art/poster.jpg": [
+    822,
+    1100
+  ],
+  "/component-art/003/visual-v10/art/stitch.jpg": [
+    537,
+    720
+  ],
+  "/component-art/003/visual-v10/art/tag.jpg": [
+    581,
+    720
+  ],
+  "/component-art/003/visual-v10/art/vase.jpg": [
+    576,
+    720
+  ],
+  "/component-art/003/visual-v10/art/western.jpg": [
+    540,
+    720
+  ],
+  "/component-art/003/visual-v9/45.jpg": [
+    1280,
+    720
+  ],
+  "/component-art/003/visual-v9/art/globe.jpg": [
+    400,
+    400
+  ],
+  "/component-art/003/visual-v9/art/harbor.jpg": [
+    620,
+    620
+  ],
+  "/component-art/003/visual-v9/art/horses.jpg": [
+    240,
+    430
+  ],
+  "/component-art/003/visual-v9/art/mat.jpg": [
+    1004,
+    504
+  ],
+  "/component-art/003/visual-v9/art/news.jpg": [
+    280,
+    280
+  ],
+  "/component-art/003/visual-v9/art/portrait.jpg": [
+    280,
+    280
+  ],
+  "/component-art/003/visual-v9/art/reader.jpg": [
+    640,
+    565
+  ],
+  "/component-art/003/visual-v9/art/stamp.jpg": [
+    240,
+    174
+  ],
+  "/component-art/003/visual-v9/art/type.jpg": [
+    400,
+    231
+  ],
+  "/component-art/004/assets/raycast.png": [
+    763,
+    201
+  ],
+  "/component-art/005/assets/Calender.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Elevanlabs.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Notion.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Paypal.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Sheets.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Shopify.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Slack.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Spotify.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Stripe.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/Whatsapp.png": [
+    50,
+    50
+  ],
+  "/component-art/005/assets/base44.png": [
+    334,
+    82
+  ],
+  "/component-art/005/assets/wildlife-details.jpg": [
+    900,
+    600
+  ],
+  "/component-art/005/assets/wildlife.jpg": [
+    1440,
+    720
+  ],
+  "/component-art/006/assets/blossom.png": [
+    89,
+    88
+  ],
+  "/component-art/007/assets/art1.jpg": [
+    512,
+    341
+  ],
+  "/component-art/007/assets/art2.jpg": [
+    512,
+    341
+  ],
+  "/component-art/007/assets/art3.jpg": [
+    512,
+    341
+  ],
+  "/component-art/007/assets/grid1.jpg": [
+    512,
+    341
+  ],
+  "/component-art/007/assets/grid2.jpg": [
+    512,
+    341
+  ],
+  "/component-art/007/assets/grid3.jpg": [
+    512,
+    341
+  ],
+  "/component-art/008/assets/art1.jpg": [
+    512,
+    342
+  ],
+  "/component-art/008/assets/art2.jpg": [
+    512,
+    342
+  ],
+  "/component-art/008/assets/art3.jpg": [
+    512,
+    342
+  ],
+  "/component-art/008/assets/collection1.jpg": [
+    512,
+    341
+  ],
+  "/component-art/008/assets/collection2.jpg": [
+    512,
+    341
+  ],
+  "/component-art/008/assets/collection3.jpg": [
+    512,
+    341
+  ],
+  "/component-art/008/assets/product1.jpg": [
+    512,
+    342
+  ],
+  "/component-art/008/assets/product2.jpg": [
+    512,
+    342
+  ],
+  "/component-art/008/assets/product3.jpg": [
+    512,
+    342
+  ],
+  "/component-art/009/assets/art1.jpg": [
+    512,
+    341
+  ],
+  "/component-art/009/assets/art2.jpg": [
+    512,
+    341
+  ],
+  "/component-art/009/assets/art3.jpg": [
+    512,
+    341
+  ],
+  "/component-art/010/bolt-new.png": [
+    800,
+    224
+  ],
+  "/component-art/010/bolt.png": [
+    540,
+    238
+  ],
+  "/component-art/010/checkout.jpg": [
+    840,
+    468
+  ],
+  "/component-art/010/site-0.jpg": [
+    400,
+    232
+  ],
+  "/component-art/010/site-1.jpg": [
+    400,
+    232
+  ],
+  "/component-art/010/site-2.jpg": [
+    400,
+    232
+  ],
+  "/component-art/010/site-3.jpg": [
+    400,
+    232
+  ],
+  "/component-art/010/site-4.jpg": [
+    840,
+    468
+  ],
+  "/component-art/010/site-5.jpg": [
+    400,
+    232
+  ],
+  "/component-art/010/site-6.jpg": [
+    400,
+    232
+  ],
+  "/component-art/010/site-7.jpg": [
+    400,
+    232
+  ],
+  "/component-art/010/site-8.jpg": [
+    400,
+    232
+  ],
+  "/component-art/011/cafe-12.jpg": [
+    1920,
+    1620
+  ],
+  "/component-art/011/cafe-5.jpg": [
+    1920,
+    900
+  ],
+  "/component-art/011/cafe-6.jpg": [
+    1920,
+    1260
+  ],
+  "/component-art/011/cafe-8.jpg": [
+    1920,
+    540
+  ],
+  "/component-art/011/jusk.png": [
+    600,
+    416
+  ],
+  "/component-art/011/photo-0.jpg": [
+    512,
+    341
+  ],
+  "/component-art/011/photo-1.jpg": [
+    512,
+    341
+  ],
+  "/component-art/011/photo-2.jpg": [
+    512,
+    341
+  ],
+  "/component-art/011/photo-3.jpg": [
+    512,
+    342
+  ],
+  "/component-art/011/photo-4.jpg": [
+    512,
+    342
+  ],
+  "/component-art/011/photo-5.jpg": [
+    512,
+    342
+  ],
+  "/component-art/011/photo-6.jpg": [
+    512,
+    341
+  ],
+  "/component-art/011/photo-7.jpg": [
+    512,
+    341
+  ],
+  "/component-art/011/photo-8.jpg": [
+    512,
+    341
+  ],
+  "/component-art/012/lockup.png": [
+    1083,
+    216
+  ],
+  "/component-art/012/mark.png": [
+    529,
+    484
+  ],
+  "/component-art/ref-eizoki/feed-long.webp": [
+    3840,
+    9350
+  ],
+  "/component-art/ref-eizoki/p1.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p10.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p11.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p13.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p14.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p15.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p16.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p17.webp": [
+    720,
+    600
+  ],
+  "/component-art/ref-eizoki/p18.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p19.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p2.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p21.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p22.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p23.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p24.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p25.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p27.webp": [
+    720,
+    540
+  ],
+  "/component-art/ref-eizoki/p28.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p3.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p30.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p32.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p35.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p36.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p37.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p38.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p39.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p40.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p41.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p42.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p44.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p5.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p6.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/p9.webp": [
+    720,
+    405
+  ],
+  "/component-art/ref-eizoki/window-view.jpg": [
+    2400,
+    1600
+  ],
+  "/component-art/ref-firecrawl/mark.png": [
+    48,
+    65
+  ],
+  "/component-art/ref-nectar/device.jpg": [
+    1672,
+    941
+  ],
+  "/component-art/ref-nectar/nectar-v2-creator-1.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-nectar/nectar-v2-creator-2.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-nectar/nectar-v2-creator-3.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-nectar/nectar-v2-creator-4.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-nectar/nectar-v2-creator-5.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-nectar/nectar-v2-creator-6.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-nectar/nectar-v2-desk.jpg": [
+    1672,
+    941
+  ],
+  "/component-art/ref-ramp/mark.png": [
+    36,
+    32
+  ],
+  "/component-art/ref-runinfra/mark.png": [
+    42,
+    44
+  ],
+  "/component-art/ref-supercomputer/super-v2-campaign-1.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-supercomputer/super-v2-campaign-2.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-supercomputer/super-v2-campaign-3.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-supercomputer/super-v2-campaign-4.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-supercomputer/super-v2-campaign-5.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-supercomputer/super-v2-campaign-6.jpg": [
+    512,
+    512
+  ],
+  "/component-art/ref-supercomputer/super-v2-campaign-cutout.png": [
+    512,
+    512
+  ],
+  "/film-assets/agent/assets/frames/bCz4OMemCcA-1224s.jpg": [
+    640,
+    360
+  ],
+  "/film-assets/agent/assets/frames/eMlx5fFNoYc-57500.jpg": [
+    640,
+    360
+  ],
+  "/film-assets/agent/assets/frames/wjZofJX0v4M-15m18s.jpg": [
+    640,
+    360
+  ],
+  "/film-assets/agent/assets/logo.png": [
+    512,
+    512
+  ],
+  "/film-assets/launch/assets/frames/holly-vest-9m40s.jpg": [
+    192,
+    108
+  ],
+  "/film-assets/launch/assets/frames/romain-dots-34m30s.jpg": [
+    192,
+    108
+  ],
+  "/film-assets/launch/assets/frames/romain-flight-39m30s.jpg": [
+    192,
+    108
+  ],
+  "/film-assets/launch/assets/logo.png": [
+    512,
+    512
+  ],
+  "/film-assets/skill/assets/frames/wjZofJX0v4M-15m14s.jpg": [
+    640,
+    360
+  ],
+  "/film-assets/skill/assets/frames/wjZofJX0v4M-15m18s.jpg": [
+    640,
+    360
+  ],
+  "/film-assets/skill/assets/frames/wjZofJX0v4M-15m22s.jpg": [
+    640,
+    360
+  ],
+  "/film-assets/skill/assets/logo.png": [
+    512,
+    512
+  ],
+  "/video2ctx/agent-citations.jpg": [
+    1280,
+    720
+  ],
+  "/video2ctx/agent-research.jpg": [
+    1280,
+    720
+  ],
+  "/video2ctx/campaign-eyewear.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-portrait.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-runner.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-shoe.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-stairs.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/campaign-vest.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/embedding-15m14s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/embedding-15m18s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/embedding-15m22s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/embedding-production-15m18s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/evidence-v5/agent-11.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/agent-21.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/agent-3.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/lens-25.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-48.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-5.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-50.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/lens-52.jpg": [
+    1920,
+    1080
+  ],
+  "/video2ctx/evidence-v5/skill-19.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/skill-26.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/skill-7.jpg": [
+    960,
+    540
+  ],
+  "/video2ctx/evidence-v5/skill-motion.jpg": [
+    2880,
+    1296
+  ],
+  "/video2ctx/evidence-v6/skill-result-motion.jpg": [
+    3200,
+    1440
+  ],
+  "/video2ctx/evidence-v7/nectar-laptop.jpg": [
+    1672,
+    941
+  ],
+  "/video2ctx/frame-01m40s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-03m32s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-05m00s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-10m45s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-16m44s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-21m12s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-21m56s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/frame-24m40s.jpg": [
+    640,
+    360
+  ],
+  "/video2ctx/horizon.webp": [
+    900,
+    507
+  ],
+  "/video2ctx/logo.png": [
+    120,
+    120
+  ],
+  "/video2ctx/nectar-desk.jpg": [
+    1672,
+    941
+  ],
+  "/video2ctx/nectar-v2-creator-1.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-2.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-3.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-4.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-5.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-creator-6.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/nectar-v2-desk.jpg": [
+    1672,
+    941
+  ],
+  "/video2ctx/production-agent-result.jpg": [
+    804,
+    342
+  ],
+  "/video2ctx/skill-install.jpg": [
+    1280,
+    720
+  ],
+  "/video2ctx/super-v2-campaign-1.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-2.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-3.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-4.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-5.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-6.jpg": [
+    512,
+    512
+  ],
+  "/video2ctx/super-v2-campaign-cutout.png": [
+    512,
+    512
+  ]
+}

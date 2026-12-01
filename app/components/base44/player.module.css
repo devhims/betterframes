@@ -1,6 +1,6 @@
-.study { padding-block: 36px 64px; }
-.study h1 { font-size: clamp(32px, 4.3vw, 62px); line-height: 1.05; letter-spacing: -.06em; }
-.study p { color: var(--muted); margin-block: 12px 28px; }
+.page { padding-block: 36px 64px; }
+.page h1 { font-size: clamp(32px, 4.3vw, 62px); line-height: 1.05; letter-spacing: -.06em; }
+.page p { color: var(--muted); margin-block: 12px 28px; }
 .grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(210px, 265px); gap: clamp(18px, 3vw, 48px); }
 .stage { width: 100%; height: auto; display: block; background: #cbcbcb; border-radius: 10px; }
 .transport { display: flex; align-items: center; gap: 12px; margin-top: 12px; }

@@ -1,7 +1,8 @@
 'use client';
 import { useMemo } from 'react';
 import { ArrowRight, Search } from 'lucide-react';
-import { ComponentCard, FilmCard, MoreLink, Poster } from './kit';
+import { FilmCard, MoreLink, Poster } from './kit';
+import { ComponentCard } from './kit-preview';
 
 export default function HomeD({ films, components }) {
   const byslug = useMemo(() => Object.fromEntries(components.map(c => [c.slug, c])), [components]);

@@ -24,7 +24,7 @@ export async function playRecording(id: string, params: URLSearchParams, record:
     }
     if (video.readyState >= 1) video.currentTime = Math.min(frame / record.fps,video.duration);
   }
-  const ready = () => parent.postMessage({type:'study-ready',id},location.origin);
+  const ready = () => parent.postMessage({type:'module-ready',id},location.origin);
   video.addEventListener('loadedmetadata', () => {
     video.currentTime = Math.min(frame / record.fps,video.duration);
     ready();
@@ -37,7 +37,7 @@ export async function playRecording(id: string, params: URLSearchParams, record:
   window.addEventListener('message', event => {
     if (event.origin !== location.origin || event.source !== parent) return;
     if (event.data?.type === 'seek') seek(event.data.frame,event.data.props);
-    if (event.data?.type === 'study-handshake' && video.readyState >= 1) ready();
+    if (event.data?.type === 'module-handshake' && video.readyState >= 1) ready();
   });
   window.seekComponent = seek;
   seek(frame);

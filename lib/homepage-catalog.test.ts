@@ -3,8 +3,9 @@ import {existsSync, readFileSync} from 'node:fs';
 import test from 'node:test';
 import {readFilmCatalog} from './film-credits.ts';
 import {defaultFilters, searchFilms} from './film-search.ts';
-import {homepageCatalog, studyFilmSummaries} from './homepage-catalog.ts';
+import {homepageCatalog, recordedFilmSummaries} from './homepage-catalog.ts';
 import {canonicalFilmId, mergeFilmEditions} from './film-editions.ts';
+import filmPosters from '../data/film-posters.json' with {type:'json'};
 
 const film = (id, company = 'Studio') => ({id, company, product:id, style:'Typography', views:0});
 
@@ -32,17 +33,19 @@ test('each live homepage option returns precisely the films in its registry cred
   const rows = readFilmCatalog(new URL('../data/films.csv', import.meta.url));
   const catalogFilms = rows.map(row => film(new URL(row.youtube_url).searchParams.get('v')!));
   const reviewed = JSON.parse(readFileSync(new URL('../public/registry/reviewed-films.json', import.meta.url), 'utf8'));
-  const studies = studyFilmSummaries(reviewed, registry);
-  const allFilms = [...catalogFilms, ...studies];
+  const recorded = recordedFilmSummaries(reviewed, registry);
+  const allFilms = [...catalogFilms, ...recorded];
   const {films, components} = homepageCatalog(mergeFilmEditions(allFilms), registry);
   assert.equal(new Set(films.map(f => f.id)).size, films.length);
   assert.equal(films.length, allFilms.length - 2);
   assert.deepEqual(searchFilms(films, {...defaultFilters, query:'Launch remix'}).map(f => f.id), ['v2-launch']);
   assert.ok(films.some(f => f.id === 'ref-ramp') && films.some(f => f.id === 'TaFObXdED08'));
-  for (const study of studies) {
-    assert.ok(study.seconds > 0 && study.duration, study.id);
-    for (const url of [study.poster, study.storyboard]) assert.ok(existsSync(new URL('../public' + url, import.meta.url)), url);
-    assert.equal(study.page, reviewed.find(r => r.id === study.id).page);
+  for (const film of recorded) {
+    assert.ok(film.seconds > 0 && film.duration, film.id);
+    // Recorded films ship only published posters; their sources stay in .private, like the YouTube films'.
+    assert.ok(film.poster && filmPosters[film.poster], film.id);
+    assert.equal(film.storyboard, undefined, film.id);
+    assert.equal(film.page, reviewed.find(r => r.id === film.id).page);
   }
   assert.equal(components.length, registry.filter(c => c.sources.length).length);
   for (const item of registry) {
@@ -57,10 +60,10 @@ test('alternate film cuts retain their own credits and timing', () => {
   const read = file => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8'));
   const {components} = read('../public/registry/index.json');
   const source = (component, id) => components.find(c => c.id === component).sources.find(s => s.id === id);
-  assert.equal(source('orb-greeting', 'mHUVjd8-BF8').sampleSeconds, 5);
-  assert.equal(source('orb-greeting', 'base44-superagent-study').startFrame, 218);
-  assert.equal(source('study-launch-hook', 'v2-remix').startSeconds, 0);
-  assert.equal(source('study-launch-agent', 'v2-remix').startSeconds, 3.023);
+  assert.equal(source('ai-orb-greeting', 'mHUVjd8-BF8').sampleSeconds, 5);
+  assert.equal(source('ai-orb-greeting', 'base44-superagent').startFrame, 218);
+  assert.equal(source('video-to-context-title-reveal', 'v2-remix').startSeconds, 0);
+  assert.equal(source('video-agent-workflow-demo', 'v2-remix').startSeconds, 3.023);
   for (const component of components.filter(c => c.sources.some(s => s.id === 'ref-ramp'))) {
     assert.ok(!source(component.id, 'TaFObXdED08'));
   }
@@ -69,8 +72,8 @@ test('alternate film cuts retain their own credits and timing', () => {
 test('catalog films and alternate cuts have eight-second openings on the media domain', () => {
   const read = file => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8'));
   const rows = readFilmCatalog(new URL('../data/films.csv', import.meta.url));
-  const studies = read('../public/registry/reviewed-films.json').filter(f => f.video && f.components.length);
-  const ids = rows.map(row => new URL(row.youtube_url).searchParams.get('v')!).concat(studies.map(f => f.id));
+  const recorded = read('../public/registry/reviewed-films.json').filter(f => f.video && f.components.length);
+  const ids = rows.map(row => new URL(row.youtube_url).searchParams.get('v')!).concat(recorded.map(f => f.id));
   const {watchPageOnly} = read('../data/film-playback.json');
   const media = read('../data/preview-media.json');
   for (const id of ids) {

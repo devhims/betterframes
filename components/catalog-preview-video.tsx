@@ -1,24 +1,46 @@
 'use client';
-import {useEffect, useRef} from 'react';
+import {useEffect, useRef, useState} from 'react';
 
-export default function CatalogPreviewVideo({src, poster, className, inPlaybackRange, paused}: {src:string; poster?:string; className?:string; inPlaybackRange:boolean; paused:boolean}) {
-  const ref = useRef<HTMLVideoElement | null>(null);
+type Props = {
+  id: string;
+  src: string;
+  className?: string;
+  inPlaybackRange: boolean;
+  paused: boolean;
+  markReady: (id: string, ready: boolean) => void;
+  markBuffered?: (id: string) => void;
+};
+
+// A clip counts as downloaded once its buffer reaches the end.
+function downloaded(video: HTMLVideoElement) {
+  const {buffered, duration} = video;
+  return buffered.length > 0 && Number.isFinite(duration) && buffered.end(buffered.length - 1) >= duration - 0.1;
+}
+
+export default function CatalogPreviewVideo({id, src, className, inPlaybackRange, paused, markReady, markBuffered}: Props) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const [showFrame, setShowFrame] = useState(false);
   useEffect(() => {
-    const video = ref.current;
-    if (!video) return;
+    const video = ref.current!;
     video.src = src;
     return () => {
-      // Removing a video from the DOM alone can leave its download running.
       video.removeAttribute('src');
       video.load();
+      markReady(id, false);
     };
-  }, [src]);
+  }, [id, src, markReady]);
+
   useEffect(() => {
-    const video = ref.current;
-    if (!video) return;
+    const video = ref.current!;
+    let active = true;
     if (paused || !inPlaybackRange) video.pause();
-    else video.play().catch(() => {});
-  }, [paused, inPlaybackRange, src]);
-  return <video ref={ref} className={className} aria-hidden="true" poster={poster}
-    preload={paused ? 'none' : 'auto'} muted loop playsInline onError={event=>{event.currentTarget.hidden=true;}}/>;
+    else video.play().catch(() => { if (active) markReady(id, true); });
+    return () => { active = false; };
+  }, [id, paused, inPlaybackRange, src, markReady]);
+
+  return <video ref={ref} className={className} aria-hidden="true" style={{opacity: showFrame ? 1 : 0}} data-showing={showFrame || undefined}
+    preload={inPlaybackRange ? 'auto' : 'metadata'} muted loop playsInline
+    onPlaying={() => { setShowFrame(true); markReady(id, true); }}
+    onProgress={event => { if (markBuffered && downloaded(event.currentTarget)) markBuffered(id); }}
+    onError={() => { setShowFrame(false); markReady(id, true); }}/>;
 }

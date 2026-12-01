@@ -19,7 +19,7 @@ export default function CatalogSearchTool({ films, companies, applyFilters, comp
 
   useWebMCP({
     name: 'search_films',
-    description: 'Search launch films and film studies in Better Frames. Replaces the visible catalog filters. Omit filters to search the entire catalog. Returns the total and the first 12 matches with titles, durations, and page URLs.',
+    description: 'Search launch films in Better Frames. Replaces the visible catalog filters. Omit filters to search the entire catalog. Returns the total and the first 12 matches with titles, durations, and page URLs.',
     inputSchema: { type: 'object', properties, additionalProperties: false },
     execute(input) {
       if (!input || typeof input !== 'object' || Array.isArray(input)) {

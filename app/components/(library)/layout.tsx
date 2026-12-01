@@ -7,7 +7,7 @@ import styles from './detail.module.css';
 const entries = registry.components.map(({id, name, category, tier}) => ({id, name, category, tier}));
 
 export default function ComponentLayout({children}: {children:ReactNode}) {
-  return <LiquidPage homepage staticGlass>
+  return <LiquidPage homepage softEntrance>
     <div className={styles.shell}>
       <LibrarySidebar entries={entries}/>
       {children}

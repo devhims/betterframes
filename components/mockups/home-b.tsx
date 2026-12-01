@@ -4,7 +4,8 @@ import { ArrowUpRight, Bookmark, ChevronDown, Search } from 'lucide-react';
 import InstallCommand from '../install-command';
 import { searchFilms } from '../../lib/film-search';
 import { clock } from '../../lib/mock-components';
-import { Chips, Poster, Preview } from './kit';
+import { Chips, Poster } from './kit';
+import { Preview } from './kit-preview';
 
 export default function HomeB({ films, components }) {
   const byslug = useMemo(() => Object.fromEntries(components.map(c => [c.slug, c])), [components]);
@@ -67,7 +68,7 @@ export default function HomeB({ films, components }) {
             <InstallCommand id={p.slug} tier={byslug[p.slug].pro ? 'pro' : 'free'} compact/>
           </li>)}</ul>
           <div className="actions">
-            <a className="mk-btn primary" href={`/film/${selected.id}/`}>Open film <ArrowUpRight size={14}/></a>
+            <a className="mk-btn primary" href={`/films/${selected.id}/`}>Open film <ArrowUpRight size={14}/></a>
             <button type="button" className="mk-btn ghost"><Bookmark size={14}/>Save</button>
           </div>
           <p className="b-hint"><kbd>↑</kbd><kbd>↓</kbd> to browse films</p>

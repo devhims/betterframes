@@ -2,12 +2,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { chapters, drawBase44Frame, fps, frameCount } from '../../../components/motion/base44/sequence.ts';
 import {loadScene, type MotionScene} from '../../../components/motion/scenes/index.ts';
-import { publishedPreview } from '../../../lib/preview-media.ts';
 import styles from './player.module.css';
 import Link from 'next/link';
 import { Transport, usePlayback } from '../playback';
 
-export default function Base44Player() {
+export default function Base44Player({clips}: {clips: Record<string, string>}) {
   const canvas = useRef<HTMLCanvasElement | null>(null);
   const greeting = useRef<HTMLVideoElement | null>(null);
   const playback = usePlayback(frameCount, fps, chapters[0].hold);
@@ -40,14 +39,14 @@ export default function Base44Player() {
     else video.pause();
   }, [chapter.frame, frame, playback.playing, editable]);
 
-  return <div className={'wrap ' + styles.study}>
+  return <div className={'wrap ' + styles.page}>
     <Link className={styles.link} href="/components/">← Component library</Link>
     <h1>Base44 motion components</h1>
-    <p>Three shots from <Link className={styles.inlineLink} href="/film/base44-superagent-study/">Lordy Visuals’ Base44 Superagent</Link>. Select a shot to inspect its hold frame.</p>
+    <p>Three shots from <Link className={styles.inlineLink} href="/films/base44-superagent/">Lordy Visuals’ Base44 Superagent</Link>. Select a shot to inspect its hold frame.</p>
     <div className={styles.grid}>
       <section aria-label="Motion preview">
         {!editable ? <video key={chapter.id} ref={greeting} className={styles.stage} muted playsInline
-          aria-label={chapter.name + ' animation preview'} src={publishedPreview('/component-previews/' + chapter.id + '.mp4')}
+          aria-label={chapter.name + ' animation preview'} src={clips[chapter.id]}
           onLoadedMetadata={e => {e.currentTarget.currentTime = (frame - chapter.frame) / fps;}}/>
           : <canvas ref={canvas} width="1280" height="720" className={styles.stage} role="img" aria-label={chapter.name + ' animation preview'} />}
         <Transport {...playback} />

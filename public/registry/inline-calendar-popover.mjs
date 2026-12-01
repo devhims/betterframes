@@ -1,0 +1,171 @@
+// Inline Calendar Popover · Draw onto a 640 × 360 logical canvas. Pass local time in seconds.
+
+// motion/scenes/graphics.ts
+function box(ctx, x, y, width, height, radius, color) {
+  ctx.beginPath();
+  ctx.roundRect(x, y, width, height, radius);
+  ctx.fillStyle = color;
+  ctx.fill();
+}
+function glow(ctx, x, y, rx, ry, color) {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(rx, ry);
+  const gradient = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+  gradient.addColorStop(0, color);
+  gradient.addColorStop(1, "rgb(from " + color + " r g b / 0)");
+  ctx.fillStyle = gradient;
+  ctx.fillRect(-1, -1, 2, 2);
+  ctx.restore();
+}
+
+// motion/scenes/shot-graphics.ts
+function ease(t, a, b) {
+  const p = Math.max(0, Math.min(1, (t - a) / (b - a)));
+  return p * p * (3 - 2 * p);
+}
+function keys(t, stops) {
+  for (let i = 1; i < stops.length; i++) {
+    const [b, y] = stops[i];
+    if (t <= b) {
+      const [a, x] = stops[i - 1];
+      return x + (y - x) * ease(t, a, b);
+    }
+  }
+  return stops[stops.length - 1][1];
+}
+function line(c, x, y, xx, yy, color, width = 1) {
+  c.beginPath();
+  c.moveTo(x, y);
+  c.lineTo(xx, yy);
+  c.strokeStyle = color;
+  c.lineWidth = width;
+  c.stroke();
+}
+function wash(c, a, b) {
+  const g = c.createLinearGradient(0, 0, 0, 360);
+  g.addColorStop(0, a);
+  g.addColorStop(1, b);
+  c.fillStyle = g;
+  c.fillRect(0, 0, 640, 360);
+}
+function pointer(c, x, y, k = 1) {
+  c.save();
+  c.translate(x, y);
+  c.scale(k, k);
+  c.beginPath();
+  c.moveTo(0, 0);
+  c.lineTo(0, 19);
+  c.lineTo(5, 14);
+  c.lineTo(9, 22);
+  c.lineTo(12, 20);
+  c.lineTo(8, 12);
+  c.lineTo(15, 12);
+  c.closePath();
+  c.fillStyle = "#17181b";
+  c.strokeStyle = "#fff";
+  c.lineWidth = 1.25;
+  c.fill();
+  c.stroke();
+  c.restore();
+}
+function text(c, str, x, y, size, color, align = "left", weight = 400, family = "Arial") {
+  c.font = weight + " " + size + "px " + family;
+  c.fillStyle = color;
+  c.textAlign = align;
+  c.textBaseline = "middle";
+  c.fillText(str, x, y);
+}
+
+// motion/scenes/inline-calendar-popover.ts
+var component = {
+  "id": "inline-calendar-popover",
+  "name": "Inline Calendar Popover",
+  "category": "Product UI & Devices",
+  "type": "Calendar picker",
+  "description": "A slash command opens a five-day scheduling calendar inside an email draft. The cursor picks an available time.",
+  appearance: ["Light UI", "Restrained"],
+  roles: ["UI walkthrough", "Workflow step"],
+  motion: ["Cursor movement", "Panel reveal"],
+  "tags": [
+    "schedule",
+    "calendar",
+    "email",
+    "command"
+  ],
+  "source": {
+    "id": "54l-1NfXnX8",
+    "film": "Notion Mail",
+    "creator": "Notion",
+    "page": "/films/54l-1NfXnX8/",
+    "video": "https://www.youtube.com/watch?v=54l-1NfXnX8",
+    "startFrame": 827,
+    "endFrame": 907,
+    "startSeconds": 34.458333333333336,
+    "endSeconds": 37.833333333333336
+  },
+  "fps": 24,
+  "frames": 81,
+  "posterFrame": 50
+};
+var defaults = { recipient: "Trey", headline: "Meeting with Trey", days: ["May 14", "May 15", "May 16", "May 17", "May 18"], action: "Schedule", accent: "#3787bc" };
+function draw(c, t, options = {}) {
+  const p = { ...defaults, ...options }, f = t * 24, open = ease(f, 24, 31), zoom = 1 - 0.09 * ease(f, 25, 42);
+  wash(c, "#c4dbe8", "#ddebe6");
+  glow(c, 57, 195, 125, 280, "#add2dc");
+  c.save();
+  c.translate(320, 180);
+  c.scale(zoom, zoom);
+  c.translate(-320, -180);
+  c.shadowBlur = 10;
+  c.shadowColor = "#63798437";
+  box(c, 48, 19, 544, 388, 8, "white");
+  c.shadowBlur = 0;
+  text(c, "To   " + p.recipient, 66, 44, 11, "#505356");
+  line(c, 48, 62, 592, 62, "#eee");
+  text(c, "Hi " + p.recipient + ",", 66, 93, 13, "#252629");
+  ["Thanks for reaching out! I\u2019d love to chat and learn more about how", "we could support us. Feel free to book a time below."].forEach((s, i) => text(c, s, 66, 122 + i * 16, 12, "#333"));
+  text(c, "/" + p.action.toLowerCase(), 66, 189, 13, "#17191a");
+  if (f < 25) {
+    const a = ease(f, 3, 12) * (1 - ease(f, 20, 25));
+    c.save();
+    c.globalAlpha = a;
+    box(c, 65, 197, 251, 52, 5, "#fcfcfc");
+    text(c, "Add block", 74, 207, 9, "#8a8a8a");
+    box(c, 68, 216, 244, 25, 3, "#f2f2f2");
+    text(c, "\u25A6  " + p.action, 79, 228, 11, "#242424");
+    c.restore();
+  }
+  if (open) {
+    c.save();
+    c.globalAlpha = open;
+    c.translate(0, 6 * (1 - open));
+    const x = 134, y = 93;
+    c.shadowBlur = 12;
+    c.shadowColor = "#0002";
+    box(c, x, y, 407, 222, 7, "white");
+    c.shadowBlur = 0;
+    text(c, p.headline, x + 12, y + 16, 10, "#202020", "left", 600);
+    text(c, "30 min   \xB7   Next week  \u203A", x + 397, y + 16, 9, "#5b5e64", "right");
+    const count = Math.max(1, Math.min(7, p.days.length)), width = 382 / count;
+    p.days.slice(0, count).forEach((v, i) => {
+      const xx = x + 12 + i * width;
+      text(c, v, xx + 2, y + 43, 9, "#494949");
+      line(c, xx, y + 54, xx, y + 184, "#e3e4e6");
+      box(c, xx + 2, y + 55 + i % 3 * 8, width - 5, 35, 3, "#ebebeb");
+      text(c, ["Team sync", "Research", "Check-in"][i % 3], xx + 5, y + 63 + i % 3 * 8, 7, "#393939");
+    });
+    const chosen = ease(f, 39, 53);
+    if (chosen) box(c, x + 13 + width * 3, y + 137, width - 6, 17, 3, "#d7e7ef");
+    line(c, x + 13 + width * 3, y + 138, x + 13 + width * 3, y + 154, p.accent, 2);
+    text(c, "Mon, May 14 \u2013 18    1:00 PM", x + 13, y + 203, 9, "#676c70");
+    c.restore();
+  }
+  pointer(c, keys(f, [[0, 121], [20, 142], [35, 237], [52, 398], [80, 441]]), keys(f, [[0, 279], [20, 230], [35, 245], [52, 230], [80, 273]]), 0.9);
+  c.restore();
+}
+export {
+  component,
+  defaults,
+  draw
+};

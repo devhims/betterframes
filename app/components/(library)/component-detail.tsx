@@ -7,18 +7,21 @@ import {sourceLink, sourceTime} from '../../../lib/source-link';
 import ComponentTier from '../../../components/component-tier';
 import PreviewDownload from '../../../components/preview-download';
 import ComponentPreview from './preview';
-import StudyPreview from './study-preview';
+import ModulePreview from './module-preview';
 import RecordedPreview from './recorded-preview';
 import SourceViewer from './source-viewer';
 import Installation from './installation';
+import ProAccess from './pro-access';
 import PropReference from './prop-reference';
 import {CodeBlock} from './code-block';
 import styles from './detail.module.css';
 
-const sections = [
+const freeSections = [
   {id:'preview', name:'Preview & source'}, {id:'installation', name:'Installation'},
   {id:'usage', name:'Usage'}, {id:'props', name:'Props'},
 ];
+// Pro components are preview-only until Pro launches: no source, install or usage details.
+const proSections = [{id:'preview', name:'Preview'}, {id:'pro-access', name:'Pro access'}];
 
 function usage(item:DocumentedComponent, api:ComponentAPI, overrides:Record<string,unknown>) {
   const name = item.id.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
@@ -46,6 +49,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
   const selected = item.presets?.find(p => p.id === preset);
   const frames = selected?.frames ?? item.frames, clip = selected?.clip ?? item.clip;
   const pro = item.tier === 'pro';
+  const sections = pro ? proSections : freeSections;
   useEffect(() => {
     function read() {
       const key = new URLSearchParams(location.search).get('preset');
@@ -64,7 +68,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
     }
     sync(); window.addEventListener('scroll', sync, {passive:true});
     return () => window.removeEventListener('scroll', sync);
-  }, []);
+  }, [sections]);
   const changed = Object.fromEntries(Object.entries(options).filter(([key,v]) => JSON.stringify(v) !== JSON.stringify(item.defaults?.[key])));
   if (preset && preset !== first && api.props.preset) changed.preset = preset;
   function creditLink(source:DocumentedComponent['sources'][number]) {
@@ -74,9 +78,9 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
     const company = credit.company && !title.toLowerCase().includes(credit.company.toLowerCase()) ? credit.company : '';
     const label = [title, company].filter(Boolean).join(' · ');
     const stamp = seconds == null ? '' : Math.floor(seconds / 60) + ':' + (seconds % 60).toFixed(2).padStart(5, '0');
-    return <a className={styles.credit} key={source.id} href={sourceLink(credit, item.fps)} title={[label, stamp].filter(Boolean).join(' · ')}>
+    return <Link className={styles.credit} key={source.id} href={sourceLink(credit, item.fps)} title={[label, stamp].filter(Boolean).join(' · ')}>
       <Film size={14}/><span>{label}</span>{stamp && <time>{stamp}</time>}<ArrowUpRight size={13}/>
-    </a>;
+    </Link>;
   }
   const presetControl = item.presets && <label className={styles.preset}>Preset<select aria-label="Preset" value={preset} onChange={e => {
           setPreset(e.target.value); setOptions({});
@@ -102,7 +106,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
     <div className={styles.showcase} data-glass-card="" data-view={source ? 'source' : 'preview'} data-glass="warm">
       <SourceViewer id={item.id} pro={pro} fileCount={api.fileCount} source={source} setSource={setSource} presetControl={presetControl}>
         {pro ? <RecordedPreview key={clip} name={item.name} src={clip} poster={!selected || selected.id === first ? item.poster : undefined}/>
-          : item.format === 'react' ? <StudyPreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>
+          : item.format === 'react' ? <ModulePreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>
           : <ComponentPreview key={preset ?? item.id} item={item} preset={preset} onChange={setOptions}/>}
 
       </SourceViewer>
@@ -126,12 +130,14 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
       </div>
     </aside>
     <div className={styles.docsPanel}>
+      {pro ? <ProAccess/> : <>
       <Installation item={item} api={api} openSource={() => { setSource(true); document.getElementById('preview')?.scrollIntoView(); }}/>
       <section id="usage" className={styles.section}><div className={styles.sectionHead}><h2>Usage</h2><small>TSX</small></div>
         <p>{api.props.frame ? 'Pass a zero-based frame from your timeline. This shot runs for ' + frames + ' frames at ' + Number(item.fps.toFixed(3)) + ' fps.' : 'Import the component and mount it in your React app.'}</p>
         <CodeBlock title="Shot.tsx" code={usage(item, api, changed)} label="Copy example"/>
       </section>
       <PropReference item={item} api={api}/>
+      </>}
       <details className={styles.context}><summary>Component details<ChevronDown size={14}/></summary>
         <dl>{shotDetails.map(([label, value]) => <div key={label} className={styles.inlineSpec}><dt>{label}</dt><dd>{value}</dd></div>)}
           {[['Motion',item.motion.join(', ')],['Appearance',item.appearance.join(', ')],['Editorial role',item.roles.join(', ')],['Typeface',item.typeface],['Edition',item.edition],['Origin',item.origin]]

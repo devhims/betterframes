@@ -22,6 +22,14 @@ const ENTER_STAGGER = 0.06;
 const ENTER_SWELL = 0.5;
 const GROW_OMEGA = 2 * Math.PI * 1.1;
 const GROW_DAMPING = 0.62;
+// Better Frames soft entrance (film pages): shapes open from nearly full size on a
+// critically damped spring, so they settle without overshoot, and glow less as they open.
+const SOFT_OPEN_FROM = 0.99;
+const SOFT_GROW_DAMPING = 1;
+const SOFT_ENTER_GLOW = 0.35;
+// On the same pages, a shape that resizes or moves (a panel switching views) stretches
+// and settles without wobbling.
+const SOFT_JELLY_DAMPING = 0.85;
 const MAX_EXITS = 9;
 const HOLD_START = 4;
 const LIFT_TAU = 0.06;
@@ -199,7 +207,7 @@ function createDynamics(options) {
     const targets = [target00, target01, target11];
     const kicks = [kickX * motionAmount, 0, kickY * motionAmount];
     const omega2 = JELLY_OMEGA * JELLY_OMEGA;
-    const damping = 2 * JELLY_DAMPING * JELLY_OMEGA;
+    const damping = 2 * (settings.softEntrance ? SOFT_JELLY_DAMPING : JELLY_DAMPING) * JELLY_OMEGA;
     for (let c = 0; c < 3; c++) {
       const accel = omega2 * (targets[c] - blob.strain[c]) - damping * blob.strainVelocity[c] + kicks[c];
       blob.strainVelocity[c] = blob.strainVelocity[c] + accel * dt;
@@ -273,17 +281,20 @@ function createDynamics(options) {
       });
       return;
     }
-    const accel = GROW_OMEGA * GROW_OMEGA * (1 - blob.grow) - 2 * GROW_DAMPING * GROW_OMEGA * blob.growVelocity;
+    const soft = settings.softEntrance;
+    const damping = soft ? SOFT_GROW_DAMPING : GROW_DAMPING;
+    const accel = GROW_OMEGA * GROW_OMEGA * (1 - blob.grow) - 2 * damping * GROW_OMEGA * blob.growVelocity;
     blob.growVelocity += accel * dt;
     blob.grow += blob.growVelocity * dt;
     rect({
       cx: blob.cx,
       cy: blob.cy,
-      ...opening(blob.hw, blob.hh, corner, settings.gentleMotion ? 0.94 + 0.06 * blob.grow : blob.grow),
+      ...opening(blob.hw, blob.hh, corner, soft ? SOFT_OPEN_FROM + (1 - SOFT_OPEN_FROM) * blob.grow
+        : settings.gentleMotion ? 0.94 + 0.06 * blob.grow : blob.grow),
       k,
       layer: blob.layer,
       hue: blob.hue,
-      energy: Math.max(energy, 1 - clamp(blob.grow, 0, 1)),
+      energy: Math.max(energy, (1 - clamp(blob.grow, 0, 1)) * (soft ? SOFT_ENTER_GLOW : 1)),
       rotation: blob.rotation,
       strain: blob.strain
     });

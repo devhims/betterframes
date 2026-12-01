@@ -22,24 +22,33 @@
 .lq-page-canvas { position: absolute; top: 0; left: 0; z-index: 0; display: block; width: 100%; height: 200vh; pointer-events: none; will-change: transform; }
 .lq-page { overflow: clip; }
 .lq-page-content { position: relative; z-index: 1; }
+/* The glass only reaches the bottom of the page, so the space above the footer is part of
+   the page: the glass runs down to the footer and fades into it, instead of stopping short. */
+.lq-page { --footer-space: 96px; }
+.lq-page-content { padding-bottom: var(--footer-space); }
+.lq-page-content::after {
+  content: ''; position: absolute; inset: auto 0 0; height: var(--footer-space); pointer-events: none;
+  background: linear-gradient(to bottom, transparent, #0b0c0f);
+}
+.mk-live:has(.lq-page) > .mk-foot { position: relative; margin-top: 0; background: #0b0c0f; }
 :root:has(.lq-page) .mk-header { z-index: 20; }
 
-/* Share the top of the catalog with the floating nav so the backdrop reaches the viewport edge. */
+/* Share the top of the catalog with the site header so the backdrop reaches the viewport edge. */
 .mk-live:has(> main > .lq-home) {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
 }
-.mk-live:has(> main > .lq-home) > :is(.mk-header, main) { grid-area: 1 / 1; }
-.mk-live:has(> main > .lq-home) > .mk-header { align-self: start; }
-.mk-live .lq-home .e-hero { padding-top: 112px; }
+.mk-live:has(> main > .lq-home) > :is(.site-header, main) { grid-area: 1 / 1; }
+.mk-live:has(> main > .lq-home) > .site-header { align-self: start; }
+.mk-live .lq-home .e-hero { padding-top: 91px; }
 .mk-live .lq-home .film-catalog-hero {
   --hero-gap: clamp(44px, 5vw, 64px);
-  --nav-bottom: 68px;
+  --nav-bottom: 47px;
   padding-block: calc(var(--nav-bottom) + var(--hero-gap)) calc(var(--hero-gap) - 8px);
 }
 @media (max-width: 760px) {
-  .mk-live .lq-home .e-hero:not(.film-catalog-hero) { padding-top: 136px; }
-  .mk-live .lq-home .film-catalog-hero { --nav-bottom: 103px; }
+  .mk-live .lq-home .e-hero:not(.film-catalog-hero) { padding-top: 84px; }
+  .mk-live .lq-home .film-catalog-hero { --nav-bottom: 51px; }
 }
 
 :root:has(.lq-page) [data-glass] {

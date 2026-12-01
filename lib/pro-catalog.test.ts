@@ -4,8 +4,8 @@ import media from '../data/preview-media.json' with {type:'json'};
 import {catalogComponents, reviewedFilms} from '../scripts/pro-catalog.ts';
 
 test('a refreshed Pro export adds new cuts, replaces old metadata and updates film credits', () => {
-  const original = {id:'question-wordmark-end-card', name:'End card', tier:'pro', type:'End card', category:'Text', description:'', tags:[], appearance:[], motion:[], roles:[], format:'canvas', collection:'project',
-    fps:30,frames:30,posterFrame:0,poster:'/component-previews/question-wordmark-end-card.png',clip:'/component-previews/question-wordmark-end-card.mp4',preview:'/components/question-wordmark-end-card/',
+  const original = {id:'question-and-wordmark-end-card', name:'End card', tier:'pro', type:'End card', category:'Text', description:'', tags:[], appearance:[], motion:[], roles:[], format:'canvas',
+    fps:30,frames:30,posterFrame:0,poster:'/component-previews/question-and-wordmark-end-card.png',clip:'/component-previews/question-and-wordmark-end-card.mp4',preview:'/components/question-and-wordmark-end-card/',
     useCases:['End a film'], source:{id:'test-film',title:'Test film'}, sources:[{id:'test-film',title:'Test film'}]};
 
   const sourceId = original.source.id;

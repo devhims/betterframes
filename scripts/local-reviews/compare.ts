@@ -37,12 +37,12 @@ export function enableComparisons(root: HTMLElement) {
       pause();display(n);video.currentTime=start+span*current/frames+.00001;
     }
     function arrive(e){
-      if(e.origin===location.origin&&e.source===iframe.contentWindow&&e.data?.type==='study-ready'){
+      if(e.origin===location.origin&&e.source===iframe.contentWindow&&e.data?.type==='module-ready'){
         ready=true;display(current,true);enableControls();
       }
     }
     window.addEventListener('message',arrive);
-    iframe.src='/registry/studies/player.html#id='+encodeURIComponent(component);
+    iframe.src='/registry/modules/player/#id='+encodeURIComponent(component);
     video.onloadedmetadata=()=>{seek(0);enableControls();};
     video.onerror=()=>{pause();status.textContent='The original film could not be loaded.'};
     video.onended=()=>{pause();seek(frames-1);play.textContent='Replay'};

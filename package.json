@@ -13,6 +13,7 @@
     "registry": "node --experimental-strip-types scripts/prepare-fluid.ts && node --experimental-strip-types scripts/build-registry.ts && node scripts/component-api.mjs free public/r",
     "previews:render-films": "python3 scripts/render-film-previews.py",
     "previews:render-free": "node --experimental-strip-types scripts/render-free-previews.cts",
+    "previews:posters": "node scripts/build-component-posters.mjs && node scripts/build-film-posters.mjs",
     "test": "node --experimental-strip-types --test lib/*.test.ts",
     "typecheck": "next typegen && tsc --noEmit"
   },
@@ -33,6 +34,7 @@
     "react-dom": "^19.3.1",
     "serve": "^14.2.8",
     "serve-handler": "6.1.7",
+    "sharp": "0.35.5",
     "use-webmcp-tool": "0.3.1",
     "vgpu": "0.6.0"
   },

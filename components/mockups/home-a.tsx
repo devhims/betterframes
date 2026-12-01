@@ -3,7 +3,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, ChevronDown, Play, Search } from 'lucide-react';
 import { motionStyles, searchFilms } from '../../lib/film-search';
 import { clock } from '../../lib/mock-components';
-import { ComponentCard, FilmCard, Install, MoreLink, Poster, Preview } from './kit';
+import { FilmCard, Install, MoreLink, Poster } from './kit';
+import { ComponentCard, Preview } from './kit-preview';
 
 export function Breakdown({ film, byslug }) {
   const [active, setActive] = useState(0);
@@ -17,7 +18,7 @@ export function Breakdown({ film, byslug }) {
   const component = byslug[part.slug];
   const pct = s => `${Math.min(97, Math.max(3, (s / film.seconds) * 100))}%`;
   return <div className="a-player">
-    <a href={`/film/${film.id}/`}><Poster film={film} playing eager/></a>
+    <a href={`/films/${film.id}/`}><Poster film={film} playing eager/></a>
     <div className="a-timeline">
       <div className="a-track">
         <span className="rail"/><span className="progress" style={{ width: pct(part.at) }}/>
@@ -57,7 +58,7 @@ export default function HomeA({ films, components }) {
         <h1>{featured.product}, <em>broken down.</em></h1>
         <p className="lead">{featured.parts.length} components in {featured.duration}. Watch the film, then install the motion behind it.</p>
         <div className="cta">
-          <a className="mk-btn primary" href={`/film/${featured.id}/`}><Play size={14} fill="currentColor"/>Watch film</a>
+          <a className="mk-btn primary" href={`/films/${featured.id}/`}><Play size={14} fill="currentColor"/>Watch film</a>
           <a className="mk-btn ghost" href="#components">Browse components</a>
         </div>
         <div className="a-facts">

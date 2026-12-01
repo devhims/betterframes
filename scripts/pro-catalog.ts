@@ -2,8 +2,8 @@ import type {ComponentEntry, ReviewedFilm} from '../lib/catalog-types.ts';
 // Rebuild the paid portion from the public metadata export; Free entries are maintained in this checkout.
 import {existsSync} from 'node:fs';
 import previews from '../data/pro-previews.json' with {type:'json'};
-import studies from '../data/source-studies.json' with {type:'json'};
-import brands from '../data/study-brands.json' with {type:'json'};
+import recordedFilms from '../data/recorded-films.json' with {type:'json'};
+import brands from '../data/film-brands.json' with {type:'json'};
 import additional from '../data/additional-film-credits.json' with {type:'json'};
 import editorialUses from '../data/component-use-cases.json' with {type:'json'};
 import {filmCompany, readFilmCatalog} from '../lib/film-credits.ts';
@@ -35,15 +35,15 @@ export function catalogComponents(existing, exported: ComponentEntry[] = preview
     item.clip = publishedPreview(item.clip);
     item.useCases = editorialUses[item.id] ?? item.useCases;
     if (!item.useCases?.length) throw Error('Missing editorial use for ' + item.id);
-    if (item.collection === 'project' && item.source && byFilm.has(item.source.id)) {
+    if (item.source && byFilm.has(item.source.id)) {
       item.source = credit(item.source);
       item.sources = item.sources.map(s => byFilm.has(s.id) ? credit(s) : s);
     }
     for (const [id, {shots}] of Object.entries(additional)) {
       if (!shots[item.id] || item.sources.some(s => s.id === id)) continue;
-      const study = studies.find(s => s.id === id);
-      const source = study ? {id, film:study.title, video:study.video, page:study.page}
-        : {id, film:byFilm.get(id)?.title, video:'https://www.youtube.com/watch?v=' + id, page:'/film/' + id + '/'};
+      const film = recordedFilms.find(s => s.id === id);
+      const source = film ? {id, film:film.title, video:film.video, page:film.page}
+        : {id, film:byFilm.get(id)?.title, video:'https://www.youtube.com/watch?v=' + id, page:'/films/' + id + '/'};
       if (!source.film) throw Error('Missing credited film: ' + id);
       item.sources = [...item.sources, {...credit(source), ...shots[item.id]}];
     }
@@ -56,14 +56,14 @@ export function catalogComponents(existing, exported: ComponentEntry[] = preview
 }
 
 export function reviewedFilms(components) {
-  const films = new Map<string,ReviewedFilm>(studies.map(study => {
-    const id = study.id === '005' ? 'base44-superagent-study' : study.id;
-    return [id, {...study, ...(id !== study.id && {id, catalogId:study.id}), components:[]}];
+  const films = new Map<string,ReviewedFilm>(recordedFilms.map(film => {
+    const id = film.id === '005' ? 'base44-superagent' : film.id;
+    return [id, {...film, ...(id !== film.id && {id, catalogId:film.id}), components:[]}];
   }));
   for (const item of components) {
     for (const source of item.sources ?? []) {
       if (!films.has(source.id)) films.set(source.id, {id:source.id, title:source.title,
-        company:source.company, page:source.page, scope:'Source shot study', components:[]});
+        company:source.company, page:source.page, scope:'Source shot review', components:[]});
       const ids = films.get(source.id)!.components;
       if (!ids.includes(item.id)) ids.push(item.id);
     }

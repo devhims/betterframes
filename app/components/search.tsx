@@ -6,38 +6,53 @@ import {useWebMCP} from 'use-webmcp-tool';
 import { ArrowUpRight, ChevronDown, Grid2X2, Link2, List, Pause, Play, Search, SlidersHorizontal, X } from 'lucide-react';
 import { sourceLink } from '../../lib/source-link';
 import {rankComponents} from '../../lib/component-search.ts';
-import {componentSearchParams, componentSearchUrl, readComponentSearch} from '../../lib/component-search-url.ts';
-import {catalogBatchMargin, useCatalogPreviewRanges} from './preview-visibility';
+import {componentSearchUrl, readComponentSearch} from '../../lib/component-search-url.ts';
+import {catalogBatchMargin, useCatalogPreviewRanges, usePreviewStatus} from './preview-visibility';
 import CatalogPreviewVideo from '../../components/catalog-preview-video';
 import ComponentTier from '../../components/component-tier';
 import styles from './base44/player.module.css';
 import catalog from './catalog.module.css';
 
 const sortedOptions = (values: (string | null | undefined)[]) => [...new Set(values.filter((v): v is string => Boolean(v)))].sort((a,b)=>a.localeCompare(b));
-function StudyFrame({item}) {
+function ModuleFrame({item}) {
   const iframe = useRef<HTMLIFrameElement | null>(null);
   const [ready, setReady] = useState(false);
   useEffect(() => {
     function receive(event) {
       if (event.origin === location.origin && event.source === iframe.current?.contentWindow &&
-          event.data?.type === 'study-ready') setReady(true);
+          event.data?.type === 'module-ready') setReady(true);
     }
     window.addEventListener('message', receive);
-    iframe.current?.contentWindow?.postMessage({type:'study-handshake'}, location.origin);
+    iframe.current?.contentWindow?.postMessage({type:'module-handshake'}, location.origin);
     return () => window.removeEventListener('message', receive);
   }, []);
   return <iframe ref={iframe} title={item.name} tabIndex={-1} aria-hidden="true" style={{opacity:ready ? 1 : 0}}
-    src={'/registry/studies/player.html#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
+    src={'/registry/modules/player/#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
 }
-function ComponentCard({item, matched, missing, matchedUseCase = "", nearby, inPlaybackRange, paused}) {
+// A fast scroll can expose dozens of detail routes before someone chooses a card.
+function CardLink({href, children}: {href: string; children: React.ReactNode}) {
+  const [intent, setIntent] = useState(false);
+  return <Link href={href} prefetch={intent ? null : false} onMouseEnter={() => setIntent(true)}
+    onFocus={() => setIntent(true)}>{children}</Link>;
+}
+// Grid cards fill the column on phones and are at most about 400 CSS pixels wide elsewhere.
+const posterSizes = {grid: '(max-width: 760px) 100vw, 400px', list: '(max-width: 760px) 80px, 150px'};
+// The catalog sends the large WebP poster, its width, and a 384 px variant when the source is wider.
+function posterSrcSet(item) {
+  if (!item.posterWidth) return undefined;
+  return (item.posterSmall ? item.posterSmall + ' 384w, ' : '') + item.poster + ' ' + item.posterWidth + 'w';
+}
+function ComponentCard({item, matched, missing, matchedUseCase = "", previews, paused, view}) {
+  const {nearby, inPlaybackRange, loadVideo} = usePreviewStatus(previews, item.id);
   return <li data-glass="" data-glass-card="" className={styles.card}>
-    <Link href={item.preview}>
+    <CardLink href={item.preview}>
       <div className={catalog.cardPreview} data-preview-id={item.id}>
-        <img className={styles.poster} loading="lazy" src={item.poster} alt=""/>
-        {item.clip && (nearby || inPlaybackRange) &&
-          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} poster={item.poster}
+        <img className={styles.poster} loading={nearby ? 'eager' : 'lazy'} fetchPriority={inPlaybackRange ? 'high' : 'auto'}
+          src={item.poster} srcSet={posterSrcSet(item)} sizes={item.posterWidth ? posterSizes[view] : undefined} alt=""/>
+        {item.clip && loadVideo &&
+          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={previews.markReady} markBuffered={previews.markBuffered}
             inPlaybackRange={inPlaybackRange} paused={paused}/>}
-        {!item.clip && inPlaybackRange && !paused && <StudyFrame item={item}/>}
+        {!item.clip && inPlaybackRange && !paused && <ModuleFrame item={item}/>}
       </div>
       <div className={styles.cardBody}>
         <div className={styles.cardMeta}><span>{item.type}</span><span>{(item.frames / item.fps).toFixed(2)} s</span><ComponentTier tier={item.tier} presets={item.presets}/></div>
@@ -47,14 +62,14 @@ function ComponentCard({item, matched, missing, matchedUseCase = "", nearby, inP
           {missing.length>0 && <div><strong>Unmatched</strong> {missing.join(', ')}</div>}
         </div>}
       </div>
-    </Link>
+    </CardLink>
     <div className={styles.credit}>{item.source
-      ? <>{item.edition==='Source-themed primitive' ? 'Visual reference' : 'From'} <Link href={item.edition && item.source.endSeconds==null && !item.source.reference ? item.source.page : sourceLink(item.source,item.fps)}>{item.source.title} <ArrowUpRight size={13}/></Link></>
+      ? <>{item.edition==='Source-themed primitive' ? 'Visual reference' : 'From'} <CardLink href={item.edition && item.source.endSeconds==null && !item.source.reference ? item.source.page : sourceLink(item.source,item.fps)}>{item.source.title} <ArrowUpRight size={13}/></CardLink></>
       : item.origin}</div>
   </li>;
 }
 
-export default function ComponentSearch({ components, originals=false }: {components: ComponentEntry[]; originals?: boolean}) {
+export default function ComponentSearch({ components, filmCount }: {components: ComponentEntry[]; filmCount: number}) {
   const [filters, setFilters] = useState(readComponentSearch);
   const [limit, setLimit] = useState(36);
   const [view, setView] = useState('grid');
@@ -148,8 +163,9 @@ export default function ComponentSearch({ components, originals=false }: {compon
   const formats=sortedOptions(components.map(item=>item.format));
   const deck = useRef<HTMLUListElement | null>(null);
   const matches=useMemo(()=>rankComponents(components,filters),[components,filters]);
-  const {inPlaybackRange, nearby} = useCatalogPreviewRanges(deck, matches, limit, view);
   const [previewsPaused, setPreviewsPaused] = useState(false);
+  const clips = useMemo(() => new Set(components.filter(item => item.clip).map(item => item.id)), [components]);
+  const previews = useCatalogPreviewRanges(deck, matches, limit, view, previewsPaused, clips);
   useEffect(() => {
     if (limit >= matches.length || !sentinel.current || !window.IntersectionObserver) return;
     const observer = new IntersectionObserver(([entry]) => {
@@ -208,30 +224,32 @@ export default function ComponentSearch({ components, originals=false }: {compon
   ];
   const active = Object.entries(filters).filter(([, value]) => value);
   const menuCount = fields.filter(([key]) => filters[key]).length;
-  const params = componentSearchParams(filters);
-  const collectionQuery = params.size ? '?' + params : '';
   function closeMenu() {
     setMenuOpen(false);
     trigger.current?.focus();
   }
 
   return <div className={'mk-wrap ' + catalog.library}>
-    <section className="d-hero e-hero">
-      <nav className={catalog.collections} aria-label="Component collection">
-        <Link href={'/components/' + collectionQuery} aria-current={originals ? undefined : 'page'}>All components</Link>
-        <Link href={'/components/originals/' + collectionQuery} aria-current={originals ? 'page' : undefined}>Built here</Link>
-      </nav>
-      <h1>{originals ? 'Components built here.' : 'Motion components.'}</h1>
-      <p>Find a shot by what you want to show, how it moves, or the film it came from.</p>
+    <section className="d-hero e-hero film-catalog-hero" data-glass-tiles="">
+      <span className="mk-eyebrow catalog-counts"><span>{components.length} installable components</span><span className="dot" aria-hidden="true"/>
+        <Link href="/#catalog">{filmCount} launch films</Link></span>
+      <h1>Install the motion from the best launch films.</h1>
+      <p>Every shot rebuilt from a real launch film.</p>
       <form data-glass="" className="d-search e-search" onSubmit={event => {
         event.preventDefault();
         results.current?.scrollIntoView({block:'start'});
       }}>
-        <Search size={18}/>
         <input id="hero-catalog-search" ref={heroSearch} aria-label="Search components" type="search" value={query}
-          onChange={e=>changeFilter('query',e.target.value)} placeholder="Try “show where revenue came from”"/>
-        <button type="submit" className="mk-btn sm primary">Search</button>
+          onChange={e=>changeFilter('query',e.target.value)} placeholder="Describe a shot, style or film"/>
+        <button type="submit" data-glass="panel" className="mk-btn film-search-action" aria-label="Search components" title="Search components (⌘K to focus)">
+          <Search size={17} strokeWidth={1.8} aria-hidden="true"/>
+        </button>
       </form>
+      <div className="d-suggest">
+        <span className="e-try">Try</span>
+        {['Typography', '3D & devices', 'Image collage'].map(term => <button type="button" key={term} data-glass="" className="mk-chip"
+          onClick={() => { changeFilter('query', term); results.current?.scrollIntoView({behavior: 'smooth', block: 'start'}); }}>{term}</button>)}
+      </div>
     </section>
     <section id="catalog" ref={results} className="e-catalog" aria-labelledby="component-catalog-title">
       <div className={"e-cat-head " + catalog.toolbar}>
@@ -288,8 +306,7 @@ export default function ComponentSearch({ components, originals=false }: {compon
         <button type="button" className="mk-link" onClick={()=>applySearch(readComponentSearch())}>Clear all</button>
       </div>}
       <ul ref={deck} className={styles.deck + ' ' + catalog.deck} data-view={view}>{matches.slice(0,limit).map(result =>
-        <ComponentCard key={result.item.id} {...result} nearby={nearby.includes(result.item.id)}
-          inPlaybackRange={inPlaybackRange.includes(result.item.id)} paused={previewsPaused}/>)}</ul>
+        <ComponentCard key={result.item.id} {...result} previews={previews} paused={previewsPaused} view={view}/>)}</ul>
       {!!matches.length && <div ref={sentinel} className="e-sentinel"/>}
       {matches.length>limit && <div className="e-more"><button className="mk-link" onClick={()=>setLimit(n=>n+36)}>Show more components</button></div>}
       {!matches.length && <div className="e-empty"><h3>No matching components</h3>

@@ -2,22 +2,44 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "^/films/?$",
+      "status": 307,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
+      "src": "^/film/(.*)$",
+      "status": 308,
+      "headers": {
+        "Location": "/films/$1"
+      }
+    },
+    {
       "src": "^/api/film-tracker/?$",
       "dest": "https://api.betterframes.dev/api/film-tracker/",
       "override": true
     },
     {
       "src": "^/r/([a-z0-9-]+)\\.json$",
-      "methods": ["GET", "HEAD"],
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
       "dest": "https://media.betterframes.dev/r/$1.json",
       "override": true
     },
     {
-      "src": "^/registry/studies/([a-z0-9-]+)\\.zip$",
-      "methods": ["GET", "HEAD"],
-      "dest": "https://media.betterframes.dev/pro/registry/studies/$1.zip",
+      "src": "^/registry/modules/([a-z0-9-]+)\\.zip$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "dest": "https://media.betterframes.dev/pro/registry/modules/$1.zip",
       "override": true
     },
-    { "handle": "filesystem" }
+    {
+      "handle": "filesystem"
+    }
   ]
 }

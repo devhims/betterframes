@@ -1,6 +1,7 @@
 import LiquidPage from '../../components/mockups/liquid/liquid-page';
 import registry from '../../public/registry/index.json';
 import Guide from './guide';
+import {detailPoster} from '../../lib/preview-media.ts';
 
 export const metadata = {
   title:'Component documentation',
@@ -8,6 +9,6 @@ export const metadata = {
 };
 
 export default function Docs() {
-  const {name, poster, clip, frames, fps} = registry.components.find(item => item.id === 'study-deployment-card')!;
-  return <LiquidPage homepage staticGlass><Guide example={{name, poster, clip, frames, fps}}/></LiquidPage>;
+  const {name, poster, clip, frames, fps} = registry.components.find(item => item.id === 'deployment-status-card')!;
+  return <LiquidPage homepage staticGlass><Guide example={{name, poster:detailPoster(poster), clip, frames, fps}}/></LiquidPage>;
 }

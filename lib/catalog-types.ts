@@ -29,7 +29,6 @@ export interface ComponentEntry {
   type: string;
   category: string;
   tier: string;
-  collection: string;
   format: string;
   fps: number;
   frames: number;
@@ -52,6 +51,8 @@ export interface ComponentEntry {
   catalogPosition?: number;
   module?: string;
   assets?: string;
+  // The installer swaps film artwork for generated placeholders; the site preview keeps it.
+  placeholderImages?: boolean;
 }
 export interface ReviewedFilm {
   id: string;
@@ -64,6 +65,7 @@ export interface ReviewedFilm {
   seconds?: number;
   poster?: string;
   storyboard?: string;
+  category?: string;
 }
 export interface MediaRecord {
   url: string;

@@ -22,9 +22,9 @@
 Click a card to play the component. The film links below open the moment that inspired it.
 
 <p align="center">
-  <a href="https://betterframes.dev/components/type-reflow-handles/"><img src="https://media.betterframes.dev/readme/type-reflow-handles.8a7be5b4ff537655ccc8.webp" width="245" alt="Play Responsive Headline Resize, a Wix typography shot where dragging a handle reflows the headline"></a>
-  <a href="https://betterframes.dev/components/theme-hue-slider/"><img src="https://media.betterframes.dev/readme/theme-hue-slider.e2dde1e0405e6f648e38.webp" width="245" alt="Play Live Hue Picker, a Base44 interface shot where a cursor changes the headline color"></a>
-  <a href="https://betterframes.dev/components/glow-mode-switch/"><img src="https://media.betterframes.dev/readme/glow-mode-switch.a7c661c905c2deb588da.webp" width="245" alt="Play Code Mode Glow Switch, a Lovable interface transition with a luminous toggle"></a>
+  <a href="https://betterframes.dev/components/responsive-headline-resize/"><img src="https://media.betterframes.dev/readme/type-reflow-handles.8a7be5b4ff537655ccc8.webp" width="245" alt="Play Responsive Headline Resize, a Wix typography shot where dragging a handle reflows the headline"></a>
+  <a href="https://betterframes.dev/components/live-hue-picker/"><img src="https://media.betterframes.dev/readme/theme-hue-slider.e2dde1e0405e6f648e38.webp" width="245" alt="Play Live Hue Picker, a Base44 interface shot where a cursor changes the headline color"></a>
+  <a href="https://betterframes.dev/components/code-mode-glow-switch/"><img src="https://media.betterframes.dev/readme/glow-mode-switch.a7c661c905c2deb588da.webp" width="245" alt="Play Code Mode Glow Switch, a Lovable interface transition with a luminous toggle"></a>
 </p>
 
 <p align="center">
@@ -35,12 +35,16 @@ Click a card to play the component. The film links below open the moment that in
 
 ## Try the hue picker
 
-In a project initialized with shadcn, register Better Frames once, then install the middle shot from the gallery.
+In a project initialized with shadcn, install the middle shot from the gallery. No registry setup is needed.
+
+```sh
+npx shadcn@latest add https://betterframes.dev/r/live-hue-picker.json
+```
 
 <details>
-<summary>One-time setup in <code>components.json</code></summary>
+<summary>Prefer short names? Add the registry to <code>components.json</code></summary>
 
-Add `@betterframes` alongside any existing registries in your project's `components.json`.
+Add `@betterframes` alongside any existing registries in your project's `components.json`, then install with `npx shadcn@latest add @betterframes/live-hue-picker`.
 
 ```json
 {
@@ -52,17 +56,13 @@ Add `@betterframes` alongside any existing registries in your project's `compone
 
 </details>
 
-```sh
-npx shadcn add @betterframes/theme-hue-slider
-```
-
-The shadcn CLI copies the editable component source into the `betterframes/` subfolder of your configured components directory. Open `theme-hue-slider.tsx` to edit the hue picker. Pass the current animation frame and override the colors or headline as React props.
+The shadcn CLI copies the editable component source into the `betterframes/` subfolder of your configured components directory. Open `live-hue-picker.tsx` to edit the hue picker. Pass the current animation frame and override the colors or headline as React props.
 
 ```tsx
-import ThemeHueSlider from "@/components/betterframes/theme-hue-slider";
+import LiveHuePicker from "@/components/betterframes/live-hue-picker";
 
 export function Shot({ frame }: { frame: number }) {
-  return <ThemeHueSlider frame={frame} heading="Play." endColor="#2734be" />;
+  return <LiveHuePicker frame={frame} heading="Play." endColor="#2734be" />;
 }
 ```
 
@@ -70,7 +70,7 @@ Frame-driven components take a zero-based frame. Older scenes include a local Ja
 
 ## Find your next shot
 
-Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Both tiers ship editable component source. Free components have a public installer. Pro installs use the `@betterframes-pro` namespace and an access token. [Pro setup](https://betterframes.dev/docs/#pro-access) · [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
+Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Free components install from a public URL with editable source. Pro components are preview-only until Pro launches. [Pro access](https://betterframes.dev/docs/#pro-access) · [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
 
 Tools and coding agents can read component metadata, preview URLs, and film credits from the catalog. [Catalog JSON](https://betterframes.dev/registry/index.json) · [Free installer index](https://betterframes.dev/r/registry.json)
 

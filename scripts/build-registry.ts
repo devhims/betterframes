@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import { buildShadcnRegistry } from './shadcn-registry.ts';
 import { catalogComponents, reviewedFilms } from './pro-catalog.ts';
-import { prepareFreeStudies } from './prepare-free-studies.ts';
+import { prepareFreeModules } from './prepare-free-modules.ts';
 import {catalogMedia} from '../lib/preview-media.ts';
 import tiers from '../data/component-tiers.json' with {type:'json'};
 import {components as primitives} from '../components/mockups/primitive-catalog.ts';
@@ -21,7 +21,7 @@ for (const item of components) {
   }
   ids.add(item.id);
   if (item.tier === 'free') {
-    const validPaths = ['registry', 'registry/studies', 'registry/presets'].map(dir => '/' + dir + '/' + item.id + '.mjs');
+    const validPaths = ['registry', 'registry/modules', 'registry/presets'].map(dir => '/' + dir + '/' + item.id + '.mjs');
     if (!validPaths.includes(item.module)) throw Error('Unexpected Free module path for ' + item.id);
   } else if (item.tier !== 'pro' || ['module','assets','defaults','files'].some(key => key in item)) {
     throw Error('Invalid Pro preview: ' + item.id);
@@ -31,10 +31,10 @@ for (const [id, tier] of Object.entries(tiers)) {
   if (tier === 'pro' && !archived.has(id) && !ids.has(id) && !primitives.some(item => item.slug === id)) throw Error('Missing Pro preview: ' + id);
 }
 const free = components.filter(item => item.tier === 'free');
-await prepareFreeStudies(free);
+await prepareFreeModules(free);
 await build({
   entryPoints: [fileURLToPath(new URL('../components/motion/recorded-player.ts', import.meta.url))],
-  outfile: fileURLToPath(new URL('studies/recorded-player.mjs', directory)),
+  outfile: fileURLToPath(new URL('modules/recorded-player.mjs', directory)),
   format: 'esm', platform: 'browser', target: 'es2022',
 });
 await buildShadcnRegistry(free, archived);
