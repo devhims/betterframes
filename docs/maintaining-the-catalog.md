@@ -30,7 +30,7 @@ Run `npm run previews:posters` after rendering. It writes 384 and 768 px WebP ca
 
 ## Build the component registry
 
-Vercel forwards package and artwork downloads to the Worker on `media.betterframes.dev`. The Worker checks the active component’s D1 tier on every install and reads its editable component source from private R2. The Free discovery index at `/r/registry.json` also reads current tiers. Local development uses the generated files in this checkout.
+Free install URLs point straight at the Worker on `media.betterframes.dev/r/{name}.json`. Vercel still forwards `betterframes.dev/r/*` and artwork downloads to that Worker, so `components.json` files that use the old URL keep working. The Worker checks the active component’s D1 tier on every install and reads its editable component source from private R2. The Free discovery index at `/r/registry.json` also reads current tiers. Local development uses the generated files in this checkout.
 
 New components start in the private source checkout. After the build and preview checks pass, the public catalog shows their rendered Pro previews. The owner explicitly chooses which components move to Free.
 

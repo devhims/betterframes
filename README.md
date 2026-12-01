@@ -38,23 +38,8 @@ Click a card to play the component. The film links below open the moment that in
 In a project initialized with shadcn, install the middle shot from the gallery. No registry setup is needed.
 
 ```sh
-npx shadcn@latest add https://betterframes.dev/r/live-hue-picker.json
+npx shadcn@latest add https://media.betterframes.dev/r/live-hue-picker.json
 ```
-
-<details>
-<summary>Prefer short names? Add the registry to <code>components.json</code></summary>
-
-Add `@betterframes` alongside any existing registries in your project's `components.json`, then install with `npx shadcn@latest add @betterframes/live-hue-picker`.
-
-```json
-{
-  "registries": {
-    "@betterframes": "https://betterframes.dev/r/{name}.json"
-  }
-}
-```
-
-</details>
 
 The shadcn CLI copies the editable component source into the `betterframes/` subfolder of your configured components directory. Open `live-hue-picker.tsx` to edit the hue picker. Pass the current animation frame and override the colors or headline as React props.
 
@@ -72,7 +57,7 @@ Frame-driven components take a zero-based frame. Older scenes include a local Ja
 
 Search the catalog by what happens on screen, like “a cursor changes a color” or “letters enter one by one.” Filter by motion, source film, or tier. Both tiers have public previews. Free components install from a public URL with editable source. Pro components are preview-only until Pro launches. [Pro access](https://betterframes.dev/docs/#pro-access) · [Browse Free](https://betterframes.dev/components/?tier=free) · [Explore Pro](https://betterframes.dev/components/?tier=pro)
 
-Tools and coding agents can read component metadata, preview URLs, and film credits from the catalog. [Catalog JSON](https://betterframes.dev/registry/index.json) · [Free installer index](https://betterframes.dev/r/registry.json)
+Tools and coding agents can read component metadata, preview URLs, and film credits from the catalog. [Catalog JSON](https://betterframes.dev/registry/index.json) · [Free installer index](https://media.betterframes.dev/r/registry.json)
 
 ## Run locally
 
