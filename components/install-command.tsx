@@ -3,6 +3,7 @@
 import { useEffect, useState, type MouseEvent } from 'react';
 import { Check, Copy } from 'lucide-react';
 import Link from 'next/link';
+import { freeRegistryUrl } from '../lib/registry-url';
 
 type InstallCommandProps = {
   id: string;
@@ -14,8 +15,7 @@ type InstallCommandProps = {
 
 export default function InstallCommand({ id, tier = 'free', className = '', compact = false, showSetup = false }: InstallCommandProps) {
   const [status, setStatus] = useState('');
-  const namespace = tier === 'pro' ? '@betterframes-pro' : '@betterframes';
-  const command = `npx shadcn add ${namespace}/${id}`;
+  const command = 'npx shadcn@latest add ' + (tier === 'pro' ? '@betterframes-pro/' + id : freeRegistryUrl(id));
   useEffect(() => {
     if (!status) return;
     const timer = setTimeout(() => setStatus(''), 2500);
@@ -44,7 +44,7 @@ export default function InstallCommand({ id, tier = 'free', className = '', comp
       {status && <small role="status">{status}</small>}
     </div>
     {showSetup && <Link href={tier === 'pro' ? '/docs/#pro-access' : '/docs/#free-registry'}>
-      {tier === 'pro' ? 'Configure Pro registry access' : 'First install? Set up the Free registry'}
+      {tier === 'pro' ? 'Configure Pro registry access' : 'Install by name instead'}
     </Link>}
   </>;
 }
