@@ -48,7 +48,7 @@ function Directory({entries, slug, close}: {entries:Entry[]; slug:string; close?
           <div className={styles.groupReveal} data-expanded={open} inert={!open}><div><div className={styles.groupLinks}>{items.map(entry => <Link key={entry.id} href={'/components/' + entry.id + '/'}
             prefetch={false} onClick={close} aria-current={entry.id === slug ? 'page' : undefined}>
             <span className={styles.entryName}>{entry.name}</span>
-            {entry.tier === 'pro' && <span className={styles.proBadge}>Pro</span>}
+            {entry.tier === 'pro' && <>{' '}<span className={styles.proBadge}>Pro</span></>}
           </Link>)}</div></div></div>
         </div>;
       })}
