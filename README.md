@@ -19,7 +19,7 @@
 
 ## Inside the library
 
-Each card loops the component it opens. The film links below jump to the moment that inspired it.
+Each card loops the component it opens. The film links below each row jump to the moment that inspired it.
 
 <p align="center">
   <a href="https://betterframes.dev/components/responsive-headline-resize/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.betterframes.dev/readme/type-reflow-handles.8a7be5b4ff537655ccc8.webp"><img src="https://media.betterframes.dev/readme/responsive-headline-resize.ba592bf772e16ad41156.webp" width="245" alt="Responsive Headline Resize, a Wix typography shot where dragging a handle reflows the headline"></picture></a>
@@ -33,9 +33,21 @@ Each card loops the component it opens. The film links below jump to the moment 
   <a href="https://betterframes.dev/film/xDwR1_vrIg8/#t=64.93">Lovable · 1:04.93</a>
 </p>
 
+<p align="center">
+  <a href="https://betterframes.dev/components/glowing-canvas-edge-reveal/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.betterframes.dev/readme/glowing-canvas-edge-reveal-still.7f7e6f9b167da5a05b8b.webp"><img src="https://media.betterframes.dev/readme/glowing-canvas-edge-reveal.037df6df8fad5af9da5b.webp" width="245" alt="Glowing Canvas Edge Reveal, a Framer transition where a neon edge traces the canvas panel into view"></picture></a>
+  <a href="https://betterframes.dev/components/avatar-accessory-carousel/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.betterframes.dev/readme/avatar-accessory-carousel-still.f30d8ad991839e8bdc24.webp"><img src="https://media.betterframes.dev/readme/avatar-accessory-carousel.4d1639b2fa28245a6f88.webp" width="245" alt="Avatar Accessory Carousel, a Notion interface shot where picking an item dresses the avatar"></picture></a>
+  <a href="https://betterframes.dev/components/raycast-wordmark-reveal/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://media.betterframes.dev/readme/raycast-wordmark-reveal-still.dd825c6dc2098890249b.webp"><img src="https://media.betterframes.dev/readme/raycast-wordmark-reveal.4ea427af0693d7fa0c1c.webp" width="245" alt="Raycast Wordmark Reveal, a logo shot where red light sweeps away to reveal the wordmark"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://betterframes.dev/film/6aioEoCdBJw/#t=0">Framer · 0:00.00</a> &nbsp; · &nbsp;
+  <a href="https://betterframes.dev/film/R1cF4T4lgI4/#t=10.17">Notion · 0:10.17</a> &nbsp; · &nbsp;
+  <a href="https://betterframes.dev/film/raycast/#t=1.57">Raycast · 0:01.57</a>
+</p>
+
 ## Try the hue picker
 
-In a project initialized with shadcn, install the middle shot from the gallery. No registry setup is needed.
+In a project initialized with shadcn, install Live Hue Picker, the middle card in the first row. No registry setup is needed.
 
 ```sh
 npx shadcn@latest add https://media.betterframes.dev/r/live-hue-picker.json
