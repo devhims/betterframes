@@ -20,8 +20,7 @@
 }
 .directoryTitle, .search, .group button, .openLibrary, .crumb, .crumb a, .heading, .sectionHead, .panelHead,
 .codeHead, .codeHead > span, .copy, .smallButton, .mode, .mode button, .neighbors a, .credit, .preset,
-.docNav, .docNav a, .sourceStrip, .resources, .resources > *,
-.setupLink { display: flex; align-items: center; }
+.docNav, .docNav a, .sourceStrip, .resources, .resources > * { display: flex; align-items: center; }
 .directoryTitle { gap: 8px; margin: 2px 5px 14px; font-size: 14px; font-weight: 550; }
 .directoryTitle small, .directoryTitle button { margin-left: auto; }
 .directoryTitle small, .group small { font: 10px var(--mono); color: #c1bec7; font-variant-numeric: tabular-nums; }
@@ -80,7 +79,7 @@
 .reset { margin: 0 14px 10px; }
 .previewBody output { font: 12px var(--mono); color: var(--soft); }
 .controls, .preset { border-top: 1px solid var(--edge); padding: 11px 16px; }
-.controls summary, .setup summary { cursor: pointer; font-size: 13px; font-weight: 500; }
+.controls summary { cursor: pointer; font-size: 13px; font-weight: 500; }
 .controls label, .fileSelect, .fileInput { display: grid; gap: 6px; margin: 12px 0; font-size: 12px; color: #c6c3d1; }
 .fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(210px,100%),1fr)); gap: 0 14px; }
 .controls :is(input,textarea), .page select { width: 100%; border: 1px solid #45424f; color: #edebf2; background: #101015; border-radius: 6px; padding: 7px 9px; min-width: 0; }
@@ -100,9 +99,6 @@
 .managers { display: flex; gap: 3px; }
 .managers button { font-family: var(--mono); font-size: 12px; color: var(--soft); border-radius: 5px; padding: 5px 8px; }
 .managers [aria-pressed=true] { color: #e4d6ff; background: #312a3d; }
-.setup { border-bottom: 1px solid var(--edge); padding-block: 15px; }
-.setup .codeBox + p { margin-top: 16px; }
-.setupLink { width: fit-content; gap: 5px; margin-top: 13px; font-size: 12px; }
 .assetNote a svg { vertical-align: middle; }
 .sourceBody { padding: 16px; }.sourceBody h3 { font-size: 18px; }.fileSelect select { width: fit-content; max-width: 100%; }
 .fileInput input { font: inherit; }.fileInput input::file-selector-button { padding: 6px 10px; background: #302c38; border: 1px solid #494352; border-radius: 6px; cursor: pointer; }
@@ -130,10 +126,9 @@
 .previewBody .customize { margin-left: auto; }
 .previewBody button[aria-expanded=true] { background: #f2edf6; color: #232028; }
 .controls[hidden] { display: none; }
-.setup { padding: 12px 14px; margin-top: 10px; border: 1px solid #ffffff16; border-radius: 9px; background: #ffffff04; }
-.setup summary, .context summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; list-style: none; cursor: pointer; }
-.setup summary::-webkit-details-marker, .context summary::-webkit-details-marker { display: none; }
-.setup[open] summary svg, .context[open] summary svg { transform: rotate(180deg); }
+.context summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; list-style: none; cursor: pointer; }
+.context summary::-webkit-details-marker { display: none; }
+.context[open] summary svg { transform: rotate(180deg); }
 .context { margin-top: 25px; padding-block: 14px; border-block: 1px solid var(--edge); color: #ccc9d2; font-size: 12px; }
 .context dl { display: grid; grid-template-columns: repeat(auto-fit,minmax(150px,1fr)); gap: 14px; margin: 13px 0 0; }
 .context dt { color: #a9a7ad; }.context dd { margin: 4px 0; line-height: 1.5; }
@@ -188,7 +183,7 @@
   .page { animation: appear 220ms ease-out; }
   .groupReveal { transition: grid-template-rows 180ms var(--ease), visibility 0s 180ms; }
   .groupReveal[data-expanded=true] { transition-delay: 0s; }
-  .group button svg, .setup summary svg, .context summary svg { transition: transform 180ms var(--ease); }
+  .group button svg, .context summary svg { transition: transform 180ms var(--ease); }
   .panelHeight { transition: height 220ms var(--ease); }
   .previewBody:not([hidden]), .sourceBody, .viewContent, .controls:not([hidden]), .previewBody :is(video,canvas,iframe) {
     animation: appear 180ms ease-out;

@@ -2,7 +2,6 @@
 
 import {useEffect, useState} from 'react';
 import {CopyButton} from './code-block';
-import {freeRegistryTemplate} from '../../../lib/registry-url';
 import styles from './detail.module.css';
 
 const runners = {npm:'npx', pnpm:'pnpm dlx', yarn:'yarn dlx', bun:'bunx'};
@@ -38,8 +37,4 @@ export function RegistryCommand({args, preference}: {args:string; preference:Pre
     <div className={styles.codeHead}><ManagerSelector preference={preference}/><CopyButton value={command} label="Copy command"/></div>
     <pre tabIndex={0}><code><span className={styles.prompt} aria-hidden="true">$ </span>{command}</code></pre>
   </div>;
-}
-
-export function registryConfig() {
-  return JSON.stringify({registries:{'@betterframes':freeRegistryTemplate}}, null, 2);
 }

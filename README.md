@@ -41,21 +41,6 @@ In a project initialized with shadcn, install the middle shot from the gallery. 
 npx shadcn@latest add https://media.betterframes.dev/r/live-hue-picker.json
 ```
 
-<details>
-<summary>Prefer short names? Add the registry to <code>components.json</code></summary>
-
-Add `@betterframes` alongside any existing registries in your project's `components.json`, then install with `npx shadcn@latest add @betterframes/live-hue-picker`.
-
-```json
-{
-  "registries": {
-    "@betterframes": "https://media.betterframes.dev/r/{name}.json"
-  }
-}
-```
-
-</details>
-
 The shadcn CLI copies the editable component source into the `betterframes/` subfolder of your configured components directory. Open `live-hue-picker.tsx` to edit the hue picker. Pass the current animation frame and override the colors or headline as React props.
 
 ```tsx

@@ -1,18 +1,17 @@
 'use client';
 
 import {useState} from 'react';
-import Link from 'next/link';
-import {ArrowUpRight, ChevronDown} from 'lucide-react';
+import {ArrowUpRight} from 'lucide-react';
 import type {ComponentAPI, DocumentedComponent} from '../../../lib/catalog-types';
 import {CodeBlock} from './code-block';
-import {ManagerSelector, RegistryCommand, registryConfig, usePackageManager} from './registry-commands';
+import {ManagerSelector, RegistryCommand, usePackageManager} from './registry-commands';
 import {freeRegistryUrl} from '../../../lib/registry-url';
 import PanelHeight from './panel-height';
 import styles from './detail.module.css';
 
 export default function Installation({item, api, openSource}: {item:DocumentedComponent; api:ComponentAPI; openSource:() => void}) {
   const preference = usePackageManager();
-  const {manager, runner} = preference;
+  const {manager} = preference;
   const [manual, setManual] = useState(false);
   return <section id="installation" className={styles.section}>
     <div className={styles.sectionHead}><h2>Installation</h2><div className={styles.mode}>
@@ -28,12 +27,6 @@ export default function Installation({item, api, openSource}: {item:DocumentedCo
     </> : <>
       <p>Add {api.fileCount > 1 ? 'all ' + api.fileCount + ' source files' : 'the source file'} to your React project with shadcn.{api.dependencies.length > 0 && ' The CLI also installs ' + api.dependencies.join(', ') + '.'}</p>
       <RegistryCommand preference={preference} args={'add ' + freeRegistryUrl(item.id)}/>
-      <details className={styles.setup}><summary>Prefer short names? Add the Free registry<ChevronDown size={14}/></summary>
-        <p>The command above needs no setup. To install by name instead, merge this entry into the registries in <code>components.json</code>.</p>
-        <CodeBlock title="components.json" code={registryConfig()}/>
-        <CodeBlock title="Terminal" code={runner + ' add @betterframes/' + item.id}/>
-        <Link className={styles.setupLink} href="/docs/#free-registry">Read the setup guide <ArrowUpRight size={13}/></Link>
-      </details>
     </>}
     </div></PanelHeight>
     {item.placeholderImages && <p className={styles.assetNote}>The installed version uses placeholder images in place of the film’s artwork. Pass your own images through its props.</p>}

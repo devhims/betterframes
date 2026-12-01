@@ -2,7 +2,6 @@
 
 import { useEffect, useState, type MouseEvent } from 'react';
 import { Check, Copy } from 'lucide-react';
-import Link from 'next/link';
 import { freeRegistryUrl } from '../lib/registry-url';
 
 type InstallCommandProps = {
@@ -10,10 +9,9 @@ type InstallCommandProps = {
   tier?: 'free' | 'pro';
   className?: string;
   compact?: boolean;
-  showSetup?: boolean;
 };
 
-export default function InstallCommand({ id, tier = 'free', className = '', compact = false, showSetup = false }: InstallCommandProps) {
+export default function InstallCommand({ id, tier = 'free', className = '', compact = false }: InstallCommandProps) {
   const [status, setStatus] = useState('');
   const command = 'npx shadcn@latest add ' + freeRegistryUrl(id);
   useEffect(() => {
@@ -40,11 +38,8 @@ export default function InstallCommand({ id, tier = 'free', className = '', comp
   if (tier === 'pro') return compact ? null : <div className={className}><span>Pro · launching soon</span></div>;
   if (compact && !status.includes('Select')) return button;
 
-  return <>
-    <div className={className}>
-      <code>{command}</code>{button}
-      {status && <small role="status">{status}</small>}
-    </div>
-    {showSetup && <Link href="/docs/#free-registry">Install by name instead</Link>}
-  </>;
+  return <div className={className}>
+    <code>{command}</code>{button}
+    {status && <small role="status">{status}</small>}
+  </div>;
 }
