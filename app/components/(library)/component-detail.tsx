@@ -4,6 +4,7 @@ import Link from 'next/link';
 import {ArrowDownToLine, ArrowUpRight, ChevronDown, ChevronRight, Layers2, ScrollText, Code2, Film} from 'lucide-react';
 import type {ComponentAPI, DocumentedComponent} from '../../../lib/catalog-types';
 import {sourceLink, sourceTime} from '../../../lib/source-link';
+import {componentName} from '../../../lib/component-name';
 import ComponentTier from '../../../components/component-tier';
 import PreviewDownload from '../../../components/preview-download';
 import ComponentPreview from './preview';
@@ -24,7 +25,7 @@ const freeSections = [
 const proSections = [{id:'preview', name:'Preview'}, {id:'pro-access', name:'Pro access'}];
 
 function usage(item:DocumentedComponent, api:ComponentAPI, overrides:Record<string,unknown>) {
-  const name = item.id.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
+  const name = componentName(item.id);
   const framed = Object.hasOwn(api.props, 'frame');
   const prepare = api.prepare && item.format === 'react';
   const args = framed ? '({ frame }: { frame: number })' : '()';
