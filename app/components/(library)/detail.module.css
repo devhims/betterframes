@@ -246,7 +246,6 @@
 }
 
 .panelHead .copy { margin-left: auto; }
-.proSignup { width: fit-content; }
 .panelHead .preset { border: 0; padding: 0; gap: 6px; color: var(--soft); }
 .panelHead .preset select { min-width: 0; width: auto; max-width: 18ch; padding: 5px 6px; }
 @media(max-width: 620px) {

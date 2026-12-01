@@ -8,13 +8,13 @@ import InstallCommand from '../install-command';
 import {FilmPreviewMedia} from '../film-preview';
 import ThemeToggle from '../theme-toggle';
 import { componentBySlug, mockups } from '../../lib/mock-components';
+import { accountAPI } from '../../lib/account-api';
 
 
 export function Mark() {
   return <img className="mk-mark" src="/icon.svg" width={32} height={32} alt=""/>;
 }
 
-const accountURL = 'https://api.betterframes.dev/pro/account';
 
 function AccountAction() {
   const [signedIn, setSignedIn] = useState(false);
@@ -28,7 +28,7 @@ function AccountAction() {
       const request = new AbortController();
       pending = request;
       try {
-        const response = await fetch(accountURL + '/status', {
+        const response = await fetch(accountAPI + '/pro/account/status', {
           credentials:'include', cache:'no-store', signal:request.signal,
         });
         if (response.ok) {
@@ -47,11 +47,10 @@ function AccountAction() {
       document.removeEventListener('visibilitychange', refresh);
     };
   }, []);
-  // Both labels open the account page on the API host: signed-out visitors sign in or create an
-  // account there, and members manage their install key.
-  return <a className="mk-btn sm primary" href={accountURL}>
+  // Signed-out visitors sign in or create an account; members manage Pro on their account page.
+  return <Link className="mk-btn sm primary" href={signedIn ? '/account/' : '/login/'}>
     {signedIn ? 'My Account' : 'Get Pro'}
-  </a>;
+  </Link>;
 }
 
 export function Shell({ children, homepage = false }: {children: React.ReactNode, homepage?: boolean}) {

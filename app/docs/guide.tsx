@@ -133,14 +133,20 @@ export default function Guide({example}: {example:Example}) {
       <section id="free-registry" className={styles.topic}>
         <h2>Free registry</h2>
         <p>Free components install from their registry URL with no setup. If you prefer short names such as <code>@betterframes/{exampleId}</code>, add the <code>@betterframes</code> entry to the <code>registries</code> object in your existing configuration. Keep your aliases and other registries.</p>
-        <CodeBlock title="components.json" code={registryConfig()} label="Copy Free registry configuration"/>
+        <CodeBlock title="components.json" code={registryConfig(false)} label="Copy Free registry configuration"/>
         <h3>Install by name</h3>
         <RegistryCommand args={'add @betterframes/' + exampleId} preference={preference}/>
       </section>
       <section id="pro-access" className={styles.topic}>
         <h2>Pro access</h2>
-        <p>Pro components are in preview. You can watch them on their component pages, and installation opens when Pro launches, soon.</p>
-        <p>Create a free <a href="https://api.betterframes.dev/pro/account">Better Frames account</a> now, and it will be ready for Pro on launch day. <Link href="/components/?tier=pro">Preview Pro components</Link></p>
+        <p>Pro is a one-time purchase with lifetime access to every Pro component, including future releases. Get it from your <Link href="/account/">Better Frames account</Link>, then generate your install key on the same page.</p>
+        <p>Set <code>BETTERFRAMES_PRO_TOKEN</code> in the shell where you run shadcn. Replace the placeholder with your own key.</p>
+        <CodeBlock title="macOS / Linux shell" code={'export BETTERFRAMES_PRO_TOKEN="your-install-key"'} label="Copy shell example"/>
+        <p>Add this entry alongside the Free registry. Keep the environment variable reference in the JSON so the key stays out of your project files.</p>
+        <CodeBlock title="components.json" code={registryConfig(true)} label="Copy Pro registry configuration"/>
+        <h3>Install a Pro component</h3>
+        <RegistryCommand args="add @betterframes-pro/looping-ribbon-backdrop" preference={preference}/>
+        <p><Link href="/components/?tier=pro">Browse Pro components</Link></p>
       </section>
       <section id="manual-installation" className={styles.topic}>
         <h2>Manual installation</h2>
@@ -148,6 +154,7 @@ export default function Guide({example}: {example:Example}) {
         <dl className={styles.methods}>
           <div><dt>Single file</dt><dd>Choose <strong>Copy component</strong> and save the TSX file under the name shown in Source.</dd></div>
           <div><dt>Multiple files</dt><dd>Choose <strong>Download files</strong> to get the source ZIP. Put all the extracted files together in your components directory, preserving their relative paths. The Source tab also lets you copy each file individually.</dd></div>
+          <div><dt>Licensed source</dt><dd>Choose <strong>Pro source</strong> and enter your install key, or open a registry JSON you already downloaded.</dd></div>
         </dl>
         <p>For example, <Link href="/components/live-hue-picker/">Live Hue Picker</Link> imports its artwork from a sibling file. Its ZIP includes both the TSX and the artwork helper.</p>
       </section>
@@ -156,6 +163,7 @@ export default function Guide({example}: {example:Example}) {
         {[
           ['shadcn cannot find the registry', 'Run the command from the directory containing components.json. Check that the namespace matches the entry under registries. For a Free component, you can also use its full registry URL.'],
           ['A local import cannot be resolved', 'Check which file the import names. If it starts with ./, restore the sibling file from the source ZIP. If it starts with @/, match the import path to the component alias in your project.'],
+          ['A Pro download returns 401 or 403', 'Confirm your account has Pro access and that the shell running shadcn has your current install key. After rotating a key, update the environment variable before trying again.'],
         ].map(([question,answer]) => <details key={question}><summary>{question}<ChevronDown size={15}/></summary><p>{answer}</p></details>)}
       </section>
       <section id="licensing" className={styles.topic}>
