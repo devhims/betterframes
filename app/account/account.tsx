@@ -41,10 +41,9 @@ export default function Account(props:Props) {
         </section>}
   </div>;
 
-  const pro = account.plan === 'pro';
   return <div className={styles.shell}>
-    <Identity account={account} pro={pro}/>
-    <ComingSoon pro={pro} {...props}/>
+    <Identity account={account}/>
+    <ComingSoon {...props}/>
     <section className={styles.panel}>
       <h2 className={styles.panelTitle}>Free components</h2>
       <p className={styles.muted}>Install any of the {props.freeCount} Free components today, with no key or account needed.</p>
@@ -57,7 +56,7 @@ export default function Account(props:Props) {
   </div>;
 }
 
-function Identity({account, pro}: {account:SignedIn; pro:boolean}) {
+function Identity({account}: {account:SignedIn}) {
   const [leaving, setLeaving] = useState(false);
   const {name, email, image} = account.user;
   const display = name || email.split('@')[0];
@@ -73,19 +72,18 @@ function Identity({account, pro}: {account:SignedIn; pro:boolean}) {
       <h1>{display}</h1>
       <p>{email}</p>
     </div>
-    <span className={pro ? styles.planPro : styles.plan}>{pro ? 'Pro · Early access' : 'Free account'}</span>
+    <span className={styles.plan}>Free account</span>
     <button type="button" className={styles.ghost} onClick={signOut} disabled={leaving}><LogOut size={15}/>{leaving ? 'Signing out…' : 'Sign out'}</button>
   </header>;
 }
 
-function ComingSoon({pro, proCount, posters}: Props & {pro:boolean}) {
+// Signing in only creates an account. Pro is a paid plan, and buying it opens here at launch.
+function ComingSoon({proCount, posters}: Props) {
   return <section className={styles.offer} aria-labelledby="pro-title">
     <div className={styles.offerCopy}>
       <span className={styles.kicker}><Sparkles size={14}/>Better Frames Pro<span className={styles.soon}>Coming soon</span></span>
-      <h2 id="pro-title">{pro ? 'You’re on the Pro list.' : 'Pro components are almost here.'}</h2>
-      <p className={styles.lede}>{pro
-        ? 'Your account already has Pro. Downloads and your install key move to this page when Pro launches.'
-        : 'Downloads for all ' + proCount + ' Pro motion components open on this page soon. Your account is ready, so you can get Pro the moment it launches.'}</p>
+      <h2 id="pro-title">Pro components are almost here.</h2>
+      <p className={styles.lede}>Pro is a paid plan that opens on this page soon. Once you get it, you can download all {proCount} Pro motion components. Your free account is ready for it.</p>
       <ul className={styles.checks}>
         <li><Check size={15}/><span>All {proCount} Pro components, with editable source</span></li>
         <li><Check size={15}/><span>A private shadcn registry with your own install key</span></li>

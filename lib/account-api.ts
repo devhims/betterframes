@@ -7,8 +7,7 @@ export const siteOrigin = 'https://www.betterframes.dev';
 export type Providers = {github:boolean; google:boolean};
 export type Account =
   | {signedIn:false; providers:Providers}
-  | {signedIn:true; providers:Providers; user:{name:string; email:string; image:string | null};
-     plan:'free' | 'pro'; admin:boolean};
+  | {signedIn:true; providers:Providers; user:{name:string; email:string; image:string | null}; admin:boolean};
 
 export async function readAccount(signal?:AbortSignal): Promise<Account> {
   const response = await fetch(accountAPI + '/pro/account/me', {credentials:'include', cache:'no-store', signal});
