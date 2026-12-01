@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { ArrowRight, Bookmark, Menu, Search, X } from 'lucide-react';
+import { ArrowRight, Bookmark, Menu, Search, UserRound, X } from 'lucide-react';
 import { useSaved } from '../review-state';
 import InstallCommand from '../install-command';
 import {FilmPreviewMedia} from '../film-preview';
@@ -17,6 +17,7 @@ export function Mark() {
 
 
 function AccountAction() {
+  const path = usePathname();
   const [signedIn, setSignedIn] = useState(false);
   useEffect(() => {
     // The session cookie belongs to the account host on the production site.
@@ -47,10 +48,10 @@ function AccountAction() {
       document.removeEventListener('visibilitychange', refresh);
     };
   }, []);
-  // Signed-out visitors sign in or create their free account; signed-in visitors open it.
-  return <Link className="mk-btn sm primary" href={signedIn ? '/account/' : '/login/'}>
-    {signedIn ? 'My Account' : 'Get Pro'}
-  </Link>;
+  // Signed-out visitors sign in or create their free account. Signed-in visitors get a person icon.
+  if (signedIn) return <Link className="site-account" href="/account/" aria-label="Your account" title="Your account"
+    aria-current={path?.startsWith('/account') ? 'page' : undefined}><UserRound size={17} aria-hidden="true"/></Link>;
+  return <Link className="mk-btn sm primary" href="/login/">Get Pro</Link>;
 }
 
 export function Shell({ children, homepage = false }: {children: React.ReactNode, homepage?: boolean}) {
