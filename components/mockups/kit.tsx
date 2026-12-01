@@ -47,9 +47,11 @@ function AccountAction() {
       document.removeEventListener('visibilitychange', refresh);
     };
   }, []);
-  return <Link className="mk-btn sm primary" href={signedIn ? accountURL : '/components/?tier=pro'}>
+  // Both labels open the account page on the API host: signed-out visitors sign in or create an
+  // account there, and members manage their install key.
+  return <a className="mk-btn sm primary" href={accountURL}>
     {signedIn ? 'My Account' : 'Get Pro'}
-  </Link>;
+  </a>;
 }
 
 export function Shell({ children, homepage = false }: {children: React.ReactNode, homepage?: boolean}) {

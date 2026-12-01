@@ -95,7 +95,7 @@ function ComponentRow({item, previews, paused}) {
   </tr>;
 }
 
-// A Next.js link to this page with a new query, such as the header's Get Pro, changes the URL without
+// A Next.js link to this page with a new query, such as /components/?tier=pro, changes the URL without
 // remounting the catalog or firing popstate. This reports each query the router lands on. It renders
 // nothing inside its own Suspense boundary, so the prerendered catalog HTML is unchanged.
 function QueryListener({onChange}: {onChange: () => void}) {
