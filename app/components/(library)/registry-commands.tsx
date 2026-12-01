@@ -2,6 +2,7 @@
 
 import {useEffect, useState} from 'react';
 import {CopyButton} from './code-block';
+import {freeRegistryTemplate} from '../../../lib/registry-url';
 import styles from './detail.module.css';
 
 const runners = {npm:'npx', pnpm:'pnpm dlx', yarn:'yarn dlx', bun:'bunx'};
@@ -40,5 +41,5 @@ export function RegistryCommand({args, preference}: {args:string; preference:Pre
 }
 
 export function registryConfig() {
-  return JSON.stringify({registries:{'@betterframes':'https://betterframes.dev/r/{name}.json'}}, null, 2);
+  return JSON.stringify({registries:{'@betterframes':freeRegistryTemplate}}, null, 2);
 }

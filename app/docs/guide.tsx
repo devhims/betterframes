@@ -5,6 +5,7 @@ import Link from 'next/link';
 import {ArrowUpRight, BookOpen, Boxes, ChevronDown, Clock3, Code2, FileStack, FolderOpen, KeyRound, LifeBuoy, List, Play, Scale, Terminal} from 'lucide-react';
 import {CodeBlock} from '../components/(library)/code-block';
 import {RegistryCommand, registryConfig, usePackageManager} from '../components/(library)/registry-commands';
+import {freeRegistryUrl} from '../../lib/registry-url';
 import styles from './guide.module.css';
 
 const sections = [
@@ -104,7 +105,7 @@ export default function Guide({example}: {example:Example}) {
         <p>Run this once at the project root. If you already have a <code>components.json</code>, go straight to the install command.</p>
         <RegistryCommand args="init" preference={preference}/>
         <h3>Add the card</h3>
-        <RegistryCommand args={'add https://betterframes.dev/r/' + exampleId + '.json'} preference={preference}/>
+        <RegistryCommand args={'add ' + freeRegistryUrl(exampleId)} preference={preference}/>
         <details className={styles.files}>
           <summary><FolderOpen size={15}/> Installed files <ChevronDown size={14}/></summary>
           <p>Under your configured components directory, you’ll find these three files.</p>
