@@ -9,6 +9,7 @@ import {FilmPreviewMedia} from '../film-preview';
 import ThemeToggle from '../theme-toggle';
 import { componentBySlug, mockups } from '../../lib/mock-components';
 import { accountAPI } from '../../lib/account-api';
+import { showAuthState } from '../../lib/auth-hint';
 
 
 export function Mark() {
@@ -18,7 +19,6 @@ export function Mark() {
 
 function AccountAction() {
   const path = usePathname();
-  const [signedIn, setSignedIn] = useState(false);
   useEffect(() => {
     // The session cookie belongs to the account host on the production site.
     if (!['https://betterframes.dev', 'https://www.betterframes.dev'].includes(location.origin)) return;
@@ -34,7 +34,7 @@ function AccountAction() {
         });
         if (response.ok) {
           const status = await response.json();
-          if (!request.signal.aborted) setSignedIn(status.signedIn === true);
+          if (!request.signal.aborted) showAuthState(status.signedIn === true);
         }
       } catch { /* Keep the last known state while the service is unavailable. */ }
     }
@@ -48,10 +48,13 @@ function AccountAction() {
       document.removeEventListener('visibilitychange', refresh);
     };
   }, []);
-  // Signed-out visitors sign in or create their free account. Signed-in visitors get a person icon.
-  if (signedIn) return <Link className="site-account" href="/account/" aria-label="Your account" title="Your account"
-    aria-current={path?.startsWith('/account') ? 'page' : undefined}><UserRound size={17} aria-hidden="true"/></Link>;
-  return <Link className="mk-btn sm primary" href="/login/">Get Pro</Link>;
+  // Both controls ship in the static HTML. The head script marks <html data-auth> from the sign-in
+  // hint before the first paint, CSS shows one of them, and the status check above confirms it.
+  return <>
+    <Link className="mk-btn sm primary" data-auth-show="out" href="/login/">Get Pro</Link>
+    <Link className="site-account" data-auth-show="in" href="/account/" aria-label="Your account" title="Your account"
+      aria-current={path?.startsWith('/account') ? 'page' : undefined}><UserRound size={17} aria-hidden="true"/></Link>
+  </>;
 }
 
 export function Shell({ children, homepage = false }: {children: React.ReactNode, homepage?: boolean}) {
