@@ -17,7 +17,7 @@
   "/registry/modules/cache-request-routing-diagram.mjs": "d25a18cf7b2e4b5ba0fdda1076aef1ea482f523d68c942630dfd358170502c52",
   "/registry/modules/checkout-confirmation-card.mjs": "759a055a9a7dc94d3c74730b1f2616f570695c07cc86788cb3b6211d6e911b15",
   "/registry/modules/searchable-command-palette.mjs": "c8f1fab08f6697acef62a40c48636edb5a48739719ccc67684cd26d375c1d58d",
-  "/registry/modules/3d-laptop-product-reveal.mjs": "5054639789700a1ed78e1fdc47c95cf060ab23c2e7d1e91619e71899150ae8e2",
+  "/registry/modules/3d-laptop-product-reveal.mjs": "d5b7242e32372b09270e3a02fe0632fd3de322025a9a898c439e9e2a5f9f49d4",
   "/registry/modules/editorial-mood-board.mjs": "fe6a022dc556d8bda150c887756b0dc0ee07a1f41e2f6e037e378fb34ed98f3b",
   "/registry/modules/contact-journey-timeline.mjs": "61120ae851a8344ca5d6b4ee4700697d8948d9acb5a9d1b5fbd92961c6a105d3",
   "/registry/modules/plugin-launch-title.mjs": "39c6d6c1cf1a1b65c83891d7047dbcf5870f08f793d3e96c42bae1b816dbd16f",
@@ -149,6 +149,6 @@
   "/registry/modules/deployment-assistant-reply.mjs": "f29a8f46201cc697ac5fdcf45e6affdbb5cb14fc0538b394899f9bc7c6cb38b3",
   "/registry/modules/live-deployment-build-log.mjs": "f3813b76ea770bc9849da688db2c88df8b4d0ba79db3000f515247910f4bdb99",
   "/registry/modules/vercel-logo-end-card.mjs": "0abc9b6a44357488e26f76043dbd9880e3d0a15336f4383d412a7dd946585619",
-  "/registry/modules/3d-voxel-logo-assembly.mjs": "c841f383239e35aba219db205d67a16eb4382c3fdb29d0ab2e5d009de97efe41",
+  "/registry/modules/3d-voxel-logo-assembly.mjs": "43f183c7a64a3bee39fb107dd244220ba2b1705a61d64fab847e53565e018ce9",
   "/registry/modules/product-detail-zoom.mjs": "ad13ca689168a905ba4eaaf2b7c08f7cb3b294165c6becd544d89644666e9f7f"
 }

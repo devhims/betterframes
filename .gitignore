@@ -54,7 +54,6 @@ out/
 /public/registry/modules/cache-request-routing-diagram.mjs
 /public/registry/modules/checkout-confirmation-card.mjs
 /public/registry/modules/searchable-command-palette.mjs
-/public/registry/modules/3d-laptop-product-reveal.mjs
 /public/registry/modules/editorial-mood-board.mjs
 /public/registry/modules/contact-journey-timeline.mjs
 /public/registry/modules/plugin-launch-title.mjs
@@ -186,7 +185,6 @@ out/
 /public/registry/modules/deployment-assistant-reply.mjs
 /public/registry/modules/live-deployment-build-log.mjs
 /public/registry/modules/vercel-logo-end-card.mjs
-/public/registry/modules/3d-voxel-logo-assembly.mjs
 /public/registry/modules/product-detail-zoom.mjs
 
 /public/registry/**/*.mjs.*.tmp
