@@ -39,6 +39,11 @@ export function RegistryCommand({args, preference}: {args:string; preference:Pre
   </div>;
 }
 
-export function registryConfig() {
-  return JSON.stringify({registries:{'@betterframes':'https://betterframes.dev/r/{name}.json'}}, null, 2);
+export function registryConfig(pro:boolean) {
+  return JSON.stringify({registries:pro ? {
+    '@betterframes-pro':{
+      url:'https://media.betterframes.dev/pro/r/{name}.json',
+      headers:{Authorization:'Bearer ${BETTERFRAMES_PRO_TOKEN}'},
+    },
+  } : {'@betterframes':'https://betterframes.dev/r/{name}.json'}}, null, 2);
 }
