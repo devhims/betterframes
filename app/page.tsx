@@ -3,15 +3,17 @@ import { homepageCatalog } from '../lib/homepage-catalog.ts';
 import registry from '../public/registry/index.json';
 import HomeF from '../components/mockups/home-f';
 
-const title = 'Launch Video Catalog · Motion-led product launch films';
-const description = 'Browse motion-led product launch films from software and SaaS companies. Explore animated interfaces, kinetic typography, and image collage, with playable components from credited films.';
+// The counts come from the catalog at build time, like the hero and the share image.
+const catalog = homepageCatalog(getFilmSummaries(), registry.components);
+const title = 'Better Frames: Learn motion from the best launch films';
+const description = `Watch how great products launch, then install the motion behind them. ${catalog.films.length} launch films from software companies, rebuilt shot by shot as React components.`;
 
 export const metadata = {
-  title,
+  title: { absolute: title },
   description,
   openGraph: { type: 'website', siteName: 'Better Frames', title, description },
 };
 
 export default function Home() {
-  return <HomeF homepage componentCount={registry.components.length} {...homepageCatalog(getFilmSummaries(), registry.components)}/>;
+  return <HomeF homepage componentCount={registry.components.length} {...catalog}/>;
 }

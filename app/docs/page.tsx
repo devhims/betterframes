@@ -5,7 +5,7 @@ import {detailPoster} from '../../lib/preview-media.ts';
 
 export const metadata = {
   title:'Component documentation',
-  description:'Install your first Better Frames component, use it in React, and configure Free and Pro registries.',
+  description:'Install your first Better Frames component and use it in React. Free components install with one shadcn command.',
 };
 
 export default function Docs() {

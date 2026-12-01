@@ -3,7 +3,7 @@ import Login from './login';
 
 export const metadata = {
   title:'Sign in',
-  description:'Sign in to Better Frames to get Pro and manage your install key.',
+  description:'Sign in to Better Frames. Pro components launch soon.',
   robots:{index:false},
 };
 
