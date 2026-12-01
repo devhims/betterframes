@@ -1,7 +1,8 @@
 'use client';
 import type {ComponentEntry} from '../../lib/catalog-types';
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import {useWebMCP} from 'use-webmcp-tool';
 import { ArrowUpRight, ChevronDown, Grid2X2, Link2, List, Pause, Play, Search, SlidersHorizontal, X } from 'lucide-react';
 import { sourceLink } from '../../lib/source-link';
@@ -94,6 +95,15 @@ function ComponentRow({item, previews, paused}) {
   </tr>;
 }
 
+// A Next.js link to this page with a new query, such as the header's Get Pro, changes the URL without
+// remounting the catalog or firing popstate. This reports each query the router lands on. It renders
+// nothing inside its own Suspense boundary, so the prerendered catalog HTML is unchanged.
+function QueryListener({onChange}: {onChange: () => void}) {
+  const search = useSearchParams()?.toString();
+  useEffect(() => { onChange(); }, [search, onChange]);
+  return null;
+}
+
 export default function ComponentSearch({ components, filmCount }: {components: ComponentEntry[]; filmCount: number}) {
   const [filters, setFilters] = useState(readComponentSearch);
   const [limit, setLimit] = useState(36);
@@ -138,19 +148,28 @@ export default function ComponentSearch({ components, filmCount }: {components: 
   const [shareStatus, setShareStatus] = useState('');
   const {query, category, tier, company} = filters;
 
+  // The query string the filters last came from or were written to. Router updates for that same
+  // query, including the catalog's own pushState and replaceState calls, are skipped.
+  const shownSearch = useRef<string | null>(null);
+  const restoreSearch = useCallback(() => {
+    shownSearch.current = window.location.search;
+    setFilters(readComponentSearch(window.location.search));
+    setLimit(36);
+    setShareStatus('');
+  }, []);
+  const followQuery = useCallback(() => {
+    if (window.location.search !== shownSearch.current) restoreSearch();
+  }, [restoreSearch]);
+
   useLayoutEffect(() => {
-    function restoreSearch() {
-      setFilters(readComponentSearch(window.location.search));
-      setLimit(36);
-      setShareStatus('');
-    }
     restoreSearch();
     window.addEventListener('popstate', restoreSearch);
     return () => window.removeEventListener('popstate', restoreSearch);
-  }, []);
+  }, [restoreSearch]);
 
   function applySearch(next, replace = false) {
     const href = componentSearchUrl(window.location.href, next);
+    shownSearch.current = new URL(href).search;
     if (href !== window.location.href) {
       if (replace) window.history.replaceState(null, '', href);
       else window.history.pushState(null, '', href);
@@ -255,6 +274,7 @@ export default function ComponentSearch({ components, filmCount }: {components: 
   }
 
   return <div className={'mk-wrap ' + catalog.library}>
+    <Suspense fallback={null}><QueryListener onChange={followQuery}/></Suspense>
     <section className="d-hero e-hero film-catalog-hero" data-glass-tiles="">
       <span className="mk-eyebrow catalog-counts"><span>{components.length} installable components</span><span className="dot" aria-hidden="true"/>
         <Link href="/#catalog">{filmCount} launch films</Link></span>
