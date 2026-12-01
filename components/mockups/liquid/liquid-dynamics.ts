@@ -376,7 +376,10 @@ function createDynamics(options) {
       for (const [id, blob] of blobs) {
         if (blob.seen) continue;
         blobs.delete(id);
-        startExit(blob);
+        // Better Frames: with gentle motion the glass leaves with its element. The exit
+        // collapses each shape into a shrinking circle where the element used to be, which
+        // reads as stray circles when a whole layout swaps, such as grid to list view.
+        if (!settings.gentleMotion) startExit(blob);
       }
       count = 0;
       reflectionA.fill(0);
