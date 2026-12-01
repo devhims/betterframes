@@ -11,14 +11,17 @@ import ModulePreview from './module-preview';
 import RecordedPreview from './recorded-preview';
 import SourceViewer from './source-viewer';
 import Installation from './installation';
+import ProAccess from './pro-access';
 import PropReference from './prop-reference';
 import {CodeBlock} from './code-block';
 import styles from './detail.module.css';
 
-const sections = [
+const freeSections = [
   {id:'preview', name:'Preview & source'}, {id:'installation', name:'Installation'},
   {id:'usage', name:'Usage'}, {id:'props', name:'Props'},
 ];
+// Pro components are preview-only until Pro launches: no source, install or usage details.
+const proSections = [{id:'preview', name:'Preview'}, {id:'pro-access', name:'Pro access'}];
 
 function usage(item:DocumentedComponent, api:ComponentAPI, overrides:Record<string,unknown>) {
   const name = item.id.split('-').map(part => part[0].toUpperCase() + part.slice(1)).join('');
@@ -46,6 +49,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
   const selected = item.presets?.find(p => p.id === preset);
   const frames = selected?.frames ?? item.frames, clip = selected?.clip ?? item.clip;
   const pro = item.tier === 'pro';
+  const sections = pro ? proSections : freeSections;
   useEffect(() => {
     function read() {
       const key = new URLSearchParams(location.search).get('preset');
@@ -64,7 +68,7 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
     }
     sync(); window.addEventListener('scroll', sync, {passive:true});
     return () => window.removeEventListener('scroll', sync);
-  }, []);
+  }, [sections]);
   const changed = Object.fromEntries(Object.entries(options).filter(([key,v]) => JSON.stringify(v) !== JSON.stringify(item.defaults?.[key])));
   if (preset && preset !== first && api.props.preset) changed.preset = preset;
   function creditLink(source:DocumentedComponent['sources'][number]) {
@@ -126,12 +130,14 @@ export default function ComponentDetail({item, api}: {item:DocumentedComponent; 
       </div>
     </aside>
     <div className={styles.docsPanel}>
+      {pro ? <ProAccess/> : <>
       <Installation item={item} api={api} openSource={() => { setSource(true); document.getElementById('preview')?.scrollIntoView(); }}/>
       <section id="usage" className={styles.section}><div className={styles.sectionHead}><h2>Usage</h2><small>TSX</small></div>
         <p>{api.props.frame ? 'Pass a zero-based frame from your timeline. This shot runs for ' + frames + ' frames at ' + Number(item.fps.toFixed(3)) + ' fps.' : 'Import the component and mount it in your React app.'}</p>
         <CodeBlock title="Shot.tsx" code={usage(item, api, changed)} label="Copy example"/>
       </section>
       <PropReference item={item} api={api}/>
+      </>}
       <details className={styles.context}><summary>Component details<ChevronDown size={14}/></summary>
         <dl>{shotDetails.map(([label, value]) => <div key={label} className={styles.inlineSpec}><dt>{label}</dt><dd>{value}</dd></div>)}
           {[['Motion',item.motion.join(', ')],['Appearance',item.appearance.join(', ')],['Editorial role',item.roles.join(', ')],['Typeface',item.typeface],['Edition',item.edition],['Origin',item.origin]]

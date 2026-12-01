@@ -15,7 +15,7 @@ type InstallCommandProps = {
 
 export default function InstallCommand({ id, tier = 'free', className = '', compact = false, showSetup = false }: InstallCommandProps) {
   const [status, setStatus] = useState('');
-  const command = 'npx shadcn@latest add ' + (tier === 'pro' ? '@betterframes-pro/' + id : freeRegistryUrl(id));
+  const command = 'npx shadcn@latest add ' + freeRegistryUrl(id);
   useEffect(() => {
     if (!status) return;
     const timer = setTimeout(() => setStatus(''), 2500);
@@ -36,6 +36,8 @@ export default function InstallCommand({ id, tier = 'free', className = '', comp
     aria-label={status || 'Copy install command'} title={status || command}>
     {status === 'Copied' ? <Check size={15}/> : <Copy size={15}/>}
   </button>;
+  // Pro components are preview-only until Pro launches, so they get no install command.
+  if (tier === 'pro') return compact ? null : <div className={className}><span>Pro · launching soon</span></div>;
   if (compact && !status.includes('Select')) return button;
 
   return <>
@@ -43,8 +45,6 @@ export default function InstallCommand({ id, tier = 'free', className = '', comp
       <code>{command}</code>{button}
       {status && <small role="status">{status}</small>}
     </div>
-    {showSetup && <Link href={tier === 'pro' ? '/docs/#pro-access' : '/docs/#free-registry'}>
-      {tier === 'pro' ? 'Configure Pro registry access' : 'Install by name instead'}
-    </Link>}
+    {showSetup && <Link href="/docs/#free-registry">Install by name instead</Link>}
   </>;
 }
