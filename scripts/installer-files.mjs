@@ -81,10 +81,35 @@ ${prepare ? '  const resources = useRef<Promise<unknown> | null>(null);\n' : ''}
   return <canvas ref={canvas} width={1280} height={720} className={className}
     style={{ display: "block", width: "100%", height: "auto" }} aria-label={${JSON.stringify(item.name)}} />;
 }
+` : prepare ? `"use client";
+
+import { useEffect, useState } from "react";
+import Scene, { prepare } from "${renderer}";
+
+export { prepare };
+${otherExports}${controls}
+
+export type ${propsName} = Partial<typeof defaults> & {
+  frame?: number;
+  fps?: number;
+  [option: string]: unknown;
+};
+
+export default function ${name}({ frame = 0, ...props }: ${propsName}) {
+  // Until prepare() finishes, the scene paints a fallback. Draw it again once it is ready.
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let active = true;
+    const done = () => { if (active) setReady(true); };
+    void prepare().then(done, done);
+    return () => { active = false; };
+  }, []);
+  return <Scene key={ready ? "ready" : "loading"} {...defaults} {...props} frame={frame} />;
+}
 ` : `"use client";
 
 import Scene from "${renderer}";
-${prepare ? `export { prepare } from "${renderer}";\n` : ''}${otherExports}
+${otherExports}
 ${controls}
 
 export type ${propsName} = Partial<typeof defaults> & {

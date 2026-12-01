@@ -6,7 +6,7 @@ function animateBackdrop(
   window: { __timelines: Record<string, gsap.core.Timeline> },
 ) {
   const tl = gsap2.timeline({ paused: true });
-  const BEAT = 60 / 124, BAR = 4 * BEAT;
+  const BEAT = 60 / 124;
   const PULSE = Array.from({ length: 16 }, (_, k) => 4 * k);
   PULSE.forEach((b, i) => {
     const len = (i + 1 < PULSE.length ? PULSE[i + 1] - b : 4) * BEAT;
@@ -19,7 +19,7 @@ function animateBackdrop(
     }, 0.12 + b * BEAT);
   });
   tl.fromTo("#bgFloor", { y: 0 }, { y: 270, duration: 30.4, ease: "none" }, 0);
-  [3.023, 8.83, 12.701, 16.572, 20.443, 24.314, 27.217].forEach((t, i) => {
+  [3.023, 8.83, 12.701, 16.572, 20.443, 24.314, 27.217].forEach((t) => {
     tl.fromTo("#flash", { opacity: 0.22 }, {
       opacity: 0,
       duration: 0.28,

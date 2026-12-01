@@ -80,6 +80,9 @@ interface Definition {
   root: boolean;
 }
 export const sceneDefinitions = rawDefinitions as unknown as Record<string, Definition>;
+// The Geist fonts load from the Better Frames site, which allows cross-origin use.
+// To serve them yourself, copy film-assets/launch/assets/fonts/ and pass assetBase.
+const ASSET_BASE = "https://www.betterframes.dev/film-assets";
 const selector = (s: string) => s.replace(/#([A-Za-z][\w-]*)/g, '[data-scene-id="$1"]');
 const assetUrl = (value: string, base: string, group: string) =>
   value.replace(/(?<![\w/])assets\//g, `${base.replace(/\/$/, "")}/${group}/assets/`);
@@ -179,10 +182,10 @@ function renderTree(
     attrs.src = props.media?.[original] ??
       (props.logoSrc && original.endsWith("logo.png")
         ? props.logoSrc
-        : assetUrl(original, props.assetBase || "/film-assets", definition.group));
+        : assetUrl(original, props.assetBase || ASSET_BASE, definition.group));
   }
   if (typeof attrs.href === "string" && attrs.href.startsWith("assets/")) {
-    attrs.href = assetUrl(attrs.href, props.assetBase || "/film-assets", definition.group);
+    attrs.href = assetUrl(attrs.href, props.assetBase || ASSET_BASE, definition.group);
   }
   let children: ReactNode[] = mounts && String(node.props.id) in mounts
     ? [mounts[String(node.props.id)]]
@@ -194,7 +197,7 @@ function renderTree(
         typeof n !== "string" && String(n.props.className || "").split(" ").includes("ch");
       const first = node.children.findIndex(isChar);
       let inserted = false;
-      children = node.children.flatMap((n, i) => {
+      children = node.children.flatMap((n) => {
         if (isChar(n)) {
           if (inserted) return [];
           inserted = true;
@@ -283,14 +286,14 @@ export function NativeScene(
     return map;
   }, [signature, definition]);
   const scope = `[data-film-instance="${id}"]`;
-  const css = assetUrl(definition.css, props.assetBase || "/film-assets", definition.group)
+  const css = assetUrl(definition.css, props.assetBase || ASSET_BASE, definition.group)
     .replaceAll("__SCOPE__", scope);
   const time = seconds(props.frame, props.fps) * (props.timeScale ?? 1) +
     (props.offsetSeconds ?? 0);
   useLayoutEffect(() => {
     const element = root.current!;
     const initialNodes = new Set(element.querySelectorAll("*"));
-    const local = nativeDocument(element, props.assetBase || "/film-assets", definition.group);
+    const local = nativeDocument(element, props.assetBase || ASSET_BASE, definition.group);
     const engine = scopedEngine(local.queryAll),
       ownWindow = { __timelines: {} as Record<string, gsap.core.Timeline>, ...definition.aux };
     const context = gsap.context(() => {
