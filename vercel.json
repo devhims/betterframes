@@ -39,6 +39,14 @@
       "override": true
     },
     {
+      "src": "^/(?:.+/)?opengraph-image(?:-[a-z0-9]+)?(?:/[^/]+)?$",
+      "headers": {
+        "Content-Type": "image/png",
+        "Cache-Control": "public, max-age=31536000, immutable"
+      },
+      "continue": true
+    },
+    {
       "handle": "filesystem"
     }
   ]

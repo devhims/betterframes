@@ -7,23 +7,31 @@ import segmentReviews from '../../../data/film-segments.json';
 // YouTube films use their video ID. Films with their own recording use a name from their title.
 export const dynamicParams=false;
 export function generateStaticParams(){return [...getFilms().map(f=>({id:f.id})), ...getRecordedFilms().map(f=>({id:f.slug}))];}
+// "Watch Ramp's launch film and the 18 motion components rebuilt from it."
+// Films without components yet name their motion style instead.
+function filmDescription(product: string, id: string, style = '') {
+  const count = getFilmComponents(id).length;
+  const film = `Watch ${product}${product.endsWith('s') ? '’' : '’s'} launch film`;
+  if (count) return `${film} and the ${count} motion ${count === 1 ? 'component' : 'components'} rebuilt from it.`;
+  return style ? `${film}, with ${style.charAt(0).toLowerCase() + style.slice(1)}.` : film + '.';
+}
 export async function generateMetadata({params}: PageProps<'/films/[id]'>) {
   const {id}=await params;
   const recorded=getRecordedFilms().find(f=>f.slug===id);
   if(recorded){
     const title = recorded.product + ' — Product launch film';
-    const description = `Watch the product launch film for ${recorded.product} and the motion components built from it.`;
-    return {title, description, openGraph: {type:'article', siteName:'Better Frames', title, description, images:[recorded.poster]}};
+    const description = filmDescription(recorded.product, recorded.id);
+    // The share image comes from opengraph-image.tsx next to this page.
+    return {title, description, openGraph: {type:'article', siteName:'Better Frames', title, description}};
   }
   const film=getFilms().find(f=>f.id===id);
   if(!film)return {};
   const title = film.product + ' — Product launch film';
-  const style = film.style.charAt(0).toLowerCase() + film.style.slice(1);
-  const description = `Watch the product launch film for ${film.product}. See ${style} in the original film.`;
+  const description = filmDescription(film.product, film.id, film.style);
   return {
     title,
     description,
-    openGraph: {type:'article', siteName:'Better Frames', title, description, images:['https://i.ytimg.com/vi/'+film.id+'/hqdefault.jpg']},
+    openGraph: {type:'article', siteName:'Better Frames', title, description},
   };
 }
 export default async function FilmPage({params}: PageProps<'/films/[id]'>) {

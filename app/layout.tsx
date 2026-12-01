@@ -9,7 +9,10 @@ import BetterFramesShell from '../components/better-frames-shell';
 import './mockups/mockups.css';
 
 export const metadata = {
+  // Share images and links resolve against the live site.
+  metadataBase: new URL('https://www.betterframes.dev'),
   title: { default: 'Better Frames', template: '%s · Better Frames' },
+  twitter: { card: 'summary_large_image' },
 };
 export default function Layout({children}: {children: React.ReactNode}) {
   return (

@@ -16,7 +16,11 @@ export async function generateMetadata({params}: PageProps<'/components/[slug]'>
   const {slug} = await params;
   const item = registry.components.find(item => item.id === slug);
   if (!item) notFound();
-  return {title:item.name, description:item.description};
+  // "… Rebuilt from Wix Harmony by Wix." The film credit tells people where the shot comes from.
+  const film = item.source?.film, company = item.source?.company;
+  const credit = !film ? '' : item.edition === 'Source-themed primitive' ? ` Inspired by ${film}.`
+    : ` Rebuilt from ${film}${company && !film.toLowerCase().includes(company.toLowerCase()) ? ' by ' + company : ''}.`;
+  return {title:item.name, description:item.description + credit};
 }
 
 export default async function Page({params}: PageProps<'/components/[slug]'>) {
