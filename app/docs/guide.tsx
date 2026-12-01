@@ -2,9 +2,10 @@
 
 import {useEffect, useRef, useState} from 'react';
 import Link from 'next/link';
-import {ArrowUpRight, BookOpen, Boxes, ChevronDown, Clock3, Code2, FileStack, FolderOpen, KeyRound, LifeBuoy, List, Play, Scale, Terminal} from 'lucide-react';
+import {ArrowUpRight, BookOpen, ChevronDown, Clock3, Code2, FileStack, FolderOpen, KeyRound, LifeBuoy, List, Play, Scale, Terminal} from 'lucide-react';
 import {CodeBlock} from '../components/(library)/code-block';
-import {RegistryCommand, registryConfig, usePackageManager} from '../components/(library)/registry-commands';
+import {RegistryCommand, usePackageManager} from '../components/(library)/registry-commands';
+import {freeRegistryUrl} from '../../lib/registry-url';
 import styles from './guide.module.css';
 
 const sections = [
@@ -12,7 +13,7 @@ const sections = [
     {id:'quickstart', label:'Quickstart', Icon:Terminal}, {id:'usage', label:'React usage', Icon:Code2},
   ]},
   {group:'Installation', links:[
-    {id:'free-registry', label:'Free registry', Icon:Boxes}, {id:'pro-access', label:'Pro access', Icon:KeyRound},
+    {id:'pro-access', label:'Pro access', Icon:KeyRound},
     {id:'manual-installation', label:'Manual installation', Icon:FileStack},
   ]},
   {group:'Reference', links:[
@@ -104,7 +105,7 @@ export default function Guide({example}: {example:Example}) {
         <p>Run this once at the project root. If you already have a <code>components.json</code>, go straight to the install command.</p>
         <RegistryCommand args="init" preference={preference}/>
         <h3>Add the card</h3>
-        <RegistryCommand args={'add https://betterframes.dev/r/' + exampleId + '.json'} preference={preference}/>
+        <RegistryCommand args={'add ' + freeRegistryUrl(exampleId)} preference={preference}/>
         <details className={styles.files}>
           <summary><FolderOpen size={15}/> Installed files <ChevronDown size={14}/></summary>
           <p>Under your configured components directory, you’ll find these three files.</p>
@@ -130,13 +131,6 @@ export default function Guide({example}: {example:Example}) {
         <CodeBlock title="Preview.tsx" code={usage} label="Copy React example"/>
         <p>Open the <Link href={componentPath}>component preview</Link> to inspect individual frames, explore presets, and see the full prop table.</p>
       </section>
-      <section id="free-registry" className={styles.topic}>
-        <h2>Free registry</h2>
-        <p>Free components install from their registry URL with no setup. If you prefer short names such as <code>@betterframes/{exampleId}</code>, add the <code>@betterframes</code> entry to the <code>registries</code> object in your existing configuration. Keep your aliases and other registries.</p>
-        <CodeBlock title="components.json" code={registryConfig()} label="Copy Free registry configuration"/>
-        <h3>Install by name</h3>
-        <RegistryCommand args={'add @betterframes/' + exampleId} preference={preference}/>
-      </section>
       <section id="pro-access" className={styles.topic}>
         <h2>Pro access</h2>
         <p>Pro components are in preview. You can watch them on their component pages, and installation opens when Pro launches, soon.</p>
@@ -154,7 +148,7 @@ export default function Guide({example}: {example:Example}) {
       <section id="troubleshooting" className={styles.topic}>
         <h2>Troubleshooting</h2>
         {[
-          ['shadcn cannot find the registry', 'Run the command from the directory containing components.json. Check that the namespace matches the entry under registries. For a Free component, you can also use its full registry URL.'],
+          ['shadcn cannot find the component', 'Run the command from the directory containing components.json, and copy the full registry URL from the component’s Installation panel.'],
           ['A local import cannot be resolved', 'Check which file the import names. If it starts with ./, restore the sibling file from the source ZIP. If it starts with @/, match the import path to the component alias in your project.'],
         ].map(([question,answer]) => <details key={question}><summary>{question}<ChevronDown size={15}/></summary><p>{answer}</p></details>)}
       </section>

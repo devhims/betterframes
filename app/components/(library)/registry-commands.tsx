@@ -38,7 +38,3 @@ export function RegistryCommand({args, preference}: {args:string; preference:Pre
     <pre tabIndex={0}><code><span className={styles.prompt} aria-hidden="true">$ </span>{command}</code></pre>
   </div>;
 }
-
-export function registryConfig() {
-  return JSON.stringify({registries:{'@betterframes':'https://betterframes.dev/r/{name}.json'}}, null, 2);
-}
