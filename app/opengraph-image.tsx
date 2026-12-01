@@ -1,11 +1,9 @@
 // The share image for the site: a contact sheet of launch-film frames beside the headline and the
 // catalog counts. It is rendered at build time from the same data as the homepage, so the counts
 // and frames follow the catalog on every deploy.
-import {readFile} from 'node:fs/promises';
-import {join} from 'node:path';
 import {ImageResponse} from 'next/og';
-import sharp from 'sharp';
 import {getFilmSummaries} from '../lib/catalog';
+import {glass, ogFonts, ogFrame, ogIcon} from '../lib/og-image.tsx';
 import {homepageCatalog} from '../lib/homepage-catalog.ts';
 import registry from '../public/registry/index.json';
 
@@ -42,32 +40,17 @@ function pickFrames(films: Film[]) {
   return [...first, ...rest].map(company => best.get(company)!);
 }
 
-// The posters are WebP, which the image renderer cannot read, so each becomes a small JPEG.
-async function frame(film: Film) {
-  const {base, widths} = film.cardPoster!;
-  const width = widths.find(w => w >= 384) ?? widths.at(-1);
-  const response = await fetch(base + '.' + width + '.webp', {signal: AbortSignal.timeout(30000)});
-  if (!response.ok) throw Error('Share image poster unavailable: ' + film.id + ' (HTTP ' + response.status + ')');
-  const jpeg = await sharp(Buffer.from(await response.arrayBuffer())).resize({width: 384}).jpeg({quality: 78}).toBuffer();
-  return 'data:image/jpeg;base64,' + jpeg.toString('base64');
-}
-
-const font = (file: string) => readFile(join(process.cwd(), 'assets/og', file));
-
 export default async function Image() {
   const {films, filmCount, componentCount} = catalog();
   // A poster that fails to load gives its cell to the next film rather than failing the build.
   const candidates = pickFrames(films).slice(0, CELLS + 8);
-  const [loaded, icon, regular, medium, semibold, mono] = await Promise.all([
-    Promise.allSettled(candidates.map(frame)),
-    readFile(join(process.cwd(), 'app/icon.svg'), 'base64'),
-    font('Geist-Regular.ttf'), font('Geist-Medium.ttf'), font('Geist-SemiBold.ttf'), font('GeistMono-Regular.ttf'),
+  const [loaded, icon, fonts] = await Promise.all([
+    Promise.all(candidates.map(film => ogFrame(film.cardPoster!.base + '.' + (film.cardPoster!.widths.find(w => w >= 384) ?? film.cardPoster!.widths.at(-1)) + '.webp', 384))),
+    ogIcon(), ogFonts(),
   ]);
-  const shown = candidates.map((film, i) => ({film, result: loaded[i]})).filter(({result}) => result.status === 'fulfilled').slice(0, CELLS);
+  const shown = candidates.map((film, i) => ({film, frame: loaded[i]})).filter(({frame}) => frame).slice(0, CELLS);
   const picked = shown.map(({film}) => film);
-  const frames = shown.map(({result}) => (result as PromiseFulfilledResult<string>).value);
-  const glass = {background: 'linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03))',
-    border: '1px solid rgba(255,255,255,.11)'};
+  const frames = shown.map(({frame}) => frame!);
   const dot = <div style={{width: 6, height: 6, borderRadius: 6, background: '#e8e8e8', boxShadow: '0 0 0 4px rgba(255,255,255,.08)'}}/>;
   return new ImageResponse(
     <div style={{width: '100%', height: '100%', display: 'flex', position: 'relative', background: '#0b0c0f', color: '#fafafa', fontFamily: 'Geist'}}>
@@ -87,7 +70,7 @@ export default async function Image() {
         backgroundImage: 'linear-gradient(0deg, rgba(11,12,15,.7), rgba(11,12,15,0) 30%)'}}/>
       <div style={{position: 'absolute', left: 56, top: 52, bottom: 52, width: 500, display: 'flex', flexDirection: 'column'}}>
         <div style={{display: 'flex', alignItems: 'center', gap: 11, fontSize: 21, fontWeight: 600}}>
-          <img src={'data:image/svg+xml;base64,' + icon} width={34} height={34}/>Better Frames
+          <img src={icon} width={34} height={34}/>Better Frames
         </div>
         <div style={{marginTop: 'auto', fontSize: 60, fontWeight: 600, letterSpacing: -2.1, lineHeight: 1.02}}>
           Learn motion from the best launch films.
@@ -99,9 +82,6 @@ export default async function Image() {
         <div style={{marginTop: 28, fontFamily: 'Geist Mono', fontSize: 14, color: '#8b8b93'}}>betterframes.dev</div>
       </div>
     </div>,
-    {...size, fonts: [
-      {name: 'Geist', data: regular, weight: 400}, {name: 'Geist', data: medium, weight: 500},
-      {name: 'Geist', data: semibold, weight: 600}, {name: 'Geist Mono', data: mono, weight: 400},
-    ]},
+    {...size, fonts},
   );
 }

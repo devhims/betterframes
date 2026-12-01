@@ -21,7 +21,8 @@ export async function generateMetadata({params}: PageProps<'/films/[id]'>) {
   if(recorded){
     const title = recorded.product + ' — Product launch film';
     const description = filmDescription(recorded.product, recorded.id);
-    return {title, description, openGraph: {type:'article', siteName:'Better Frames', title, description, images:[recorded.poster]}};
+    // The share image comes from opengraph-image.tsx next to this page.
+    return {title, description, openGraph: {type:'article', siteName:'Better Frames', title, description}};
   }
   const film=getFilms().find(f=>f.id===id);
   if(!film)return {};
@@ -30,7 +31,7 @@ export async function generateMetadata({params}: PageProps<'/films/[id]'>) {
   return {
     title,
     description,
-    openGraph: {type:'article', siteName:'Better Frames', title, description, images:['https://i.ytimg.com/vi/'+film.id+'/hqdefault.jpg']},
+    openGraph: {type:'article', siteName:'Better Frames', title, description},
   };
 }
 export default async function FilmPage({params}: PageProps<'/films/[id]'>) {
