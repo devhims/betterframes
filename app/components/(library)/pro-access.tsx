@@ -1,7 +1,7 @@
 import {ArrowUpRight} from 'lucide-react';
 import styles from './detail.module.css';
 
-export const proAccountURL = 'https://api.betterframes.dev/pro/account';
+export const proAccountURL = '/login/';
 
 // Shown on Pro component pages in place of installation and usage until Pro launches.
 export default function ProAccess() {
