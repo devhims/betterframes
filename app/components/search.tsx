@@ -30,9 +30,9 @@ function ModuleFrame({item}) {
     src={'/registry/modules/player/#id='+item.id+(item.presets?'&presets=1':'')+'&loop=1'}/>;
 }
 // A fast scroll can expose dozens of detail routes before someone chooses a card.
-function CardLink({href, children}: {href: string; children: React.ReactNode}) {
+function CardLink({href, className, children}: {href: string; className?: string; children: React.ReactNode}) {
   const [intent, setIntent] = useState(false);
-  return <Link href={href} prefetch={intent ? null : false} onMouseEnter={() => setIntent(true)}
+  return <Link href={href} className={className} prefetch={intent ? null : false} onMouseEnter={() => setIntent(true)}
     onFocus={() => setIntent(true)}>{children}</Link>;
 }
 // Grid cards fill the column on phones and are at most about 400 CSS pixels wide elsewhere.
@@ -67,6 +67,31 @@ function ComponentCard({item, matched, missing, matchedUseCase = "", previews, p
       ? <>{item.edition==='Source-themed primitive' ? 'Visual reference' : 'From'} <CardLink href={item.edition && item.source.endSeconds==null && !item.source.reference ? item.source.page : sourceLink(item.source,item.fps)}>{item.source.title} <ArrowUpRight size={13}/></CardLink></>
       : item.origin}</div>
   </li>;
+}
+
+// The list view is a table like the film catalog's: a small playing preview, name and type, then
+// category, source film, length and tier. Rows carry no glass, so the list reads as one sheet.
+function ComponentRow({item, previews, paused}) {
+  const {nearby, inPlaybackRange, loadVideo} = usePreviewStatus(previews, item.id);
+  const source = item.source;
+  return <tr>
+    <td><CardLink className="b-film" href={item.preview}>
+      <div className={catalog.cardPreview + ' ' + catalog.rowPreview} data-preview-id={item.id}>
+        <img className={styles.poster} loading={nearby ? 'eager' : 'lazy'} src={item.posterSmall || item.poster} alt=""/>
+        {item.clip && loadVideo &&
+          <CatalogPreviewVideo key={item.clip} className={styles.poster} src={item.clip} id={item.id} markReady={previews.markReady} markBuffered={previews.markBuffered}
+            inPlaybackRange={inPlaybackRange} paused={paused}/>}
+        {!item.clip && inPlaybackRange && !paused && <ModuleFrame item={item}/>}
+      </div>
+      <span style={{minWidth: 0}}><strong>{item.name}</strong><small>{item.type}</small></span>
+    </CardLink></td>
+    <td className="style-col">{item.category}</td>
+    <td className="style-col">{source
+      ? <CardLink className={catalog.rowSource} href={item.edition && source.endSeconds==null && !source.reference ? source.page : sourceLink(source,item.fps)}>{source.title}</CardLink>
+      : item.origin}</td>
+    <td className="len">{(item.frames / item.fps).toFixed(1)} s</td>
+    <td className="len"><ComponentTier tier={item.tier} presets={item.presets}/></td>
+  </tr>;
 }
 
 export default function ComponentSearch({ components, filmCount }: {components: ComponentEntry[]; filmCount: number}) {
@@ -161,7 +186,7 @@ export default function ComponentSearch({ components, filmCount }: {components: 
   const appearances=sortedOptions(components.flatMap(item=>item.appearance));
   const roles=sortedOptions(components.flatMap(item=>item.roles));
   const formats=sortedOptions(components.map(item=>item.format));
-  const deck = useRef<HTMLUListElement | null>(null);
+  const deck = useRef<HTMLElement | null>(null);
   const matches=useMemo(()=>rankComponents(components,filters),[components,filters]);
   const [previewsPaused, setPreviewsPaused] = useState(false);
   const clips = useMemo(() => new Set(components.filter(item => item.clip).map(item => item.id)), [components]);
@@ -305,8 +330,14 @@ export default function ComponentSearch({ components, filmCount }: {components: 
           onClick={()=>changeFilter(key,'')}>{value}<X size={12}/></button>)}
         <button type="button" className="mk-link" onClick={()=>applySearch(readComponentSearch())}>Clear all</button>
       </div>}
-      <ul ref={deck} className={styles.deck + ' ' + catalog.deck} data-view={view}>{matches.slice(0,limit).map(result =>
-        <ComponentCard key={result.item.id} {...result} previews={previews} paused={previewsPaused} view={view}/>)}</ul>
+      {view === 'grid'
+        ? <ul ref={deck as React.RefObject<HTMLUListElement | null>} className={styles.deck + ' ' + catalog.deck} data-view={view}>{matches.slice(0,limit).map(result =>
+          <ComponentCard key={result.item.id} {...result} previews={previews} paused={previewsPaused} view={view}/>)}</ul>
+        : !!matches.length && <table ref={deck as React.RefObject<HTMLTableElement | null>} className={'b-table e-table ' + catalog.rows}>
+          <colgroup><col/><col className="style-col" style={{width:'17%'}}/><col className="style-col" style={{width:'24%'}}/><col className={catalog.rowNarrow}/><col className={catalog.rowNarrow}/></colgroup>
+          <thead><tr><th>Component</th><th className="style-col">Category</th><th className="style-col">Source</th><th className="len">Length</th><th className="len">Tier</th></tr></thead>
+          <tbody>{matches.slice(0,limit).map(({item}) => <ComponentRow key={item.id} item={item} previews={previews} paused={previewsPaused}/>)}</tbody>
+        </table>}
       {!!matches.length && <div ref={sentinel} className="e-sentinel"/>}
       {matches.length>limit && <div className="e-more"><button className="mk-link" onClick={()=>setLimit(n=>n+36)}>Show more components</button></div>}
       {!matches.length && <div className="e-empty"><h3>No matching components</h3>

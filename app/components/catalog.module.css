@@ -20,12 +20,20 @@
 .deck[data-view="list"] > li > a { display: grid; grid-template-columns: minmax(85px, 150px) 1fr; align-items: center; }
 .deck[data-view="list"] > li > div { width: 22%; border-top: none; flex-wrap: wrap; }
 .resources { margin-top: 54px; font-size: 13px; color: var(--muted); }
+.rows { margin-top: 16px; }
+.rowPreview { width: 104px; flex: none; border-radius: 7px; }
+.rowNarrow { width: 72px; }
+.rowSource { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: inherit; }
+.rowSource:hover { color: var(--ink); }
 @media (max-width: 760px) {
   .deck[data-view="grid"] { grid-template-columns: minmax(0,1fr); }
   .deck[data-view="list"] > li { flex-direction: column; align-items: stretch; }
   .deck[data-view="list"] > li > a { grid-template-columns: 80px 1fr; }
   .deck[data-view="list"] > li > div { width: auto; }
   .deck[data-view="list"] h3 { font-size: 16px; }
+  .rowPreview { width: 72px; }
+  .rowNarrow { width: 52px; }
+  .rows :is(th, td) { padding-inline: 6px; }
   .fieldGrid { gap: 12px; }
 }
 /* The placeholder colour sits on the clipping box, as on the homepage posters. A light background
