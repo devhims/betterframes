@@ -79,7 +79,6 @@ export interface ComponentAPI {
   dependencies: string[];
   fileCount: number;
   required?: string[];
-  requiresAssets?: boolean;
   prepare: boolean;
 }
 

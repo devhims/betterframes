@@ -1,7 +1,7 @@
 // Read the same TypeScript signatures and dependencies that ship to the consumer.
 // Only documentation crosses the Pro release boundary.
 import ts from 'typescript';
-import {mkdir, readFile, writeFile} from 'node:fs/promises';
+import {readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 
@@ -46,9 +46,8 @@ for (const pkg of packages) {
         .replace(/ \| undefined$/, '').replace(/import\("[^"]+"\)\./g, '');
     }
   }
-  docs[pkg.name] = {props, ...(required.length && {required}), ...(pkg.docs?.includes('.zip') && {requiresAssets:true}), dependencies:pkg.dependencies ?? [], fileCount:pkg.files.length,
+  docs[pkg.name] = {props, ...(required.length && {required}), dependencies:pkg.dependencies ?? [], fileCount:pkg.files.length,
     prepare: /export\s*\{[^}]*\bprepare\b[^}]*\}/.test(source.text)};
 }
-const destination = path.join(site, tier === 'free' ? '.private/free-component-api.json' : 'data/pro-component-api.json');
-await mkdir(path.dirname(destination), {recursive:true});
+const destination = path.join(site, 'data', tier + '-component-api.json');
 await writeFile(destination, JSON.stringify(docs, null, 2) + '\n');

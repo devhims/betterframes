@@ -30,7 +30,7 @@ export default async function Page({params}: PageProps<'/components/[slug]'>) {
   if (!item) notFound();
   // Pro pages are preview-only until Pro launches, so none of their props or files reach the browser.
   const api:ComponentAPI = item.tier === 'pro' ? {props:{}, dependencies:[], fileCount:0, prepare:false}
-    : JSON.parse(await readFile(join(process.cwd(), '.private/free-component-api.json'), 'utf8'))[slug];
+    : JSON.parse(await readFile(join(process.cwd(), 'data/free-component-api.json'), 'utf8'))[slug];
   const previous = registry.components[index - 1], next = registry.components[index + 1];
   return <article className={styles.page}>
     <ComponentDetail key={slug} item={{...item, poster:detailPoster(item.poster)}} api={api}/>
