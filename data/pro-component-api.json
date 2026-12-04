@@ -193,7 +193,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -220,7 +219,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -247,7 +245,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -260,11 +257,10 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": false
   },
   "video-transcript-inspector": {
@@ -275,11 +271,10 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": false
   },
   "video-evidence-inspector": {
@@ -290,11 +285,10 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": false
   },
   "multi-video-research-demo": {
@@ -305,11 +299,10 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": false
   },
   "video-frame-extraction-demo": {
@@ -320,11 +313,10 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [
       "gsap"
     ],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": false
   },
   "media-library-inspector": {
@@ -338,7 +330,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -356,7 +347,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [
       "three"
     ],
@@ -378,7 +368,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -396,7 +385,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -412,7 +400,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -430,7 +417,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -447,7 +433,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -465,7 +450,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -479,7 +463,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -493,7 +476,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -507,7 +489,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -521,7 +502,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -694,7 +674,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -709,7 +688,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -724,7 +702,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -738,7 +715,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -752,7 +728,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -766,7 +741,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -780,7 +754,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -792,7 +765,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -804,7 +776,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -816,7 +787,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -839,7 +809,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -851,7 +820,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": true
@@ -876,7 +844,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -890,7 +857,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -904,7 +870,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -918,7 +883,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -932,7 +896,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -946,7 +909,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -960,7 +922,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -974,7 +935,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1068,7 +1028,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1086,7 +1045,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1106,7 +1064,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1122,7 +1079,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1138,7 +1094,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1154,7 +1109,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1171,7 +1125,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1188,7 +1141,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1204,7 +1156,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1219,7 +1170,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1234,7 +1184,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1249,7 +1198,6 @@
       "frame": "number",
       "fps": "number"
     },
-    "requiresAssets": false,
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
@@ -1295,7 +1243,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "audio-editor-tool-panel-transition": {
@@ -1326,7 +1274,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "calendar-booking-blocks-reveal": {
@@ -1352,7 +1300,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "checkpoint-branches": {
@@ -1365,7 +1313,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "checks-to-timeline": {
@@ -1377,7 +1325,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "gradient-brace-headline": {
@@ -1468,7 +1416,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "feedback-dashboard-reveal": {
@@ -1526,7 +1474,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "unread-question-inbox-stack": {
@@ -1552,7 +1500,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "automated-kanban-triage": {
@@ -1615,7 +1563,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "custom-domain-publish-card": {
@@ -1682,7 +1630,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "security-scan-shield-reveal": {
@@ -1759,7 +1707,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "symbol-turn-end-card": {
@@ -1771,7 +1719,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "three-step-travel-workflow": {
@@ -1809,7 +1757,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "virtual-clock-jump": {
@@ -1827,7 +1775,7 @@
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   }
 }
