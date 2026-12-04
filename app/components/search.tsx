@@ -4,7 +4,7 @@ import { Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, use
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import {useWebMCP} from 'use-webmcp-tool';
-import { ArrowUpRight, ChevronDown, Grid2X2, Link2, List, Pause, Play, Search, SlidersHorizontal, X } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, Grid2X2, List, Pause, Play, Search, SlidersHorizontal, X } from 'lucide-react';
 import { sourceLink } from '../../lib/source-link';
 import {rankComponents} from '../../lib/component-search.ts';
 import {componentSearchUrl, readComponentSearch} from '../../lib/component-search-url.ts';
@@ -145,7 +145,6 @@ export default function ComponentSearch({ components, filmCount }: {components: 
       document.removeEventListener('keydown', escape);
     };
   }, [menuOpen]);
-  const [shareStatus, setShareStatus] = useState('');
   const {query, category, tier, company} = filters;
 
   // The query string the filters last came from or were written to. Router updates for that same
@@ -155,7 +154,6 @@ export default function ComponentSearch({ components, filmCount }: {components: 
     shownSearch.current = window.location.search;
     setFilters(readComponentSearch(window.location.search));
     setLimit(36);
-    setShareStatus('');
   }, []);
   const followQuery = useCallback(() => {
     if (window.location.search !== shownSearch.current) restoreSearch();
@@ -176,7 +174,6 @@ export default function ComponentSearch({ components, filmCount }: {components: 
     }
     setFilters(next);
     setLimit(36);
-    setShareStatus('');
     return href;
   }
 
@@ -184,15 +181,6 @@ export default function ComponentSearch({ components, filmCount }: {components: 
     const next: Record<string,string> = {...filters, [field]: value};
     if (field === 'company' && value && !sources.some(s => s.company === value && s.title === next.film)) next.film = '';
     applySearch(next, field === 'query');
-  }
-
-  async function copySearch() {
-    try {
-      await navigator.clipboard.writeText(window.location.href);
-      setShareStatus('Copied');
-    } catch {
-      setShareStatus('manual');
-    }
   }
 
   const types = sortedOptions(components.map(item => item.type));
@@ -307,7 +295,7 @@ export default function ComponentSearch({ components, filmCount }: {components: 
           </button>
           <div className="mk-pill-tabs" data-glass="" role="group" aria-label="Subscription tier">
             {['','free','pro'].map(value=><button type="button" key={value} aria-pressed={tier === value}
-              onClick={()=>changeFilter('tier',value)}>{value ? value === 'pro' ? 'Pro' : 'Free' : 'All tiers'}</button>)}
+              onClick={()=>changeFilter('tier',value)}>{value ? value === 'pro' ? 'Pro' : 'Free' : 'All'}</button>)}
           </div>
           <div className={catalog.menuWrap} ref={menu}>
             <button type="button" data-glass="" ref={trigger} className="mk-btn sm ghost" aria-expanded={menuOpen}
@@ -330,16 +318,12 @@ export default function ComponentSearch({ components, filmCount }: {components: 
               </div>
             </div>}
           </div>
-          <button type="button" data-glass="" className="mk-btn sm ghost" onClick={copySearch}>
-            <Link2 size={14}/>{shareStatus === 'Copied' ? 'Link copied' : 'Copy search link'}
-          </button>
           <div className="mk-pill-tabs" data-glass="" role="group" aria-label="Component view">
             {['grid','list'].map(value=><button key={value} type="button" aria-label={value === 'grid' ? 'Grid' : 'List'}
               aria-pressed={view === value} onClick={()=>setView(value)}>{value==='grid'?<Grid2X2 size={14}/>:<List size={15}/>}</button>)}
           </div>
         </div>
       </div>
-      {shareStatus === 'manual' && <input aria-label="Search link to copy" readOnly value={window.location.href} onFocus={e=>e.target.select()} autoFocus/>}
       <div className={'e-browse ' + catalog.categories}><div className="e-styles" role="group" aria-label="Category">
         {['',...categories].map(value=><button type="button" key={value} data-glass=""
           className={'mk-chip'+(category===value?' on':'')} aria-pressed={category===value}
