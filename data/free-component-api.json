@@ -1,0 +1,2557 @@
+{
+  "live-hue-picker": {
+    "props": {
+      "heading": "string",
+      "label": "string",
+      "startColor": "string",
+      "endColor": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "writing-persona-picker": {
+    "props": {
+      "voices": "string[]",
+      "traits": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "expanding-file-tree": {
+    "props": {
+      "heading": "string",
+      "files": "string[]",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 1,
+    "prepare": false
+  },
+  "ai-authorship-citation-card": {
+    "props": {
+      "heading": "string",
+      "provider": "string",
+      "publisher": "string",
+      "year": "string",
+      "url": "string",
+      "stats": "string[]",
+      "accent": "string",
+      "passage": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 1,
+    "prepare": false
+  },
+  "task-card-conveyor": {
+    "props": {
+      "tasks": "string[]",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 1,
+    "prepare": false
+  },
+  "writing-tone-selector": {
+    "props": {
+      "heading": "string",
+      "styles": "string[]",
+      "document": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 1,
+    "prepare": false
+  },
+  "orbiting-integration-icons": {
+    "props": {
+      "text": "string",
+      "prefix": "string",
+      "services": "string[]",
+      "accent": "string",
+      "icons": "Record<string, CanvasImageSource>",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "scrolling-data-ruler": {
+    "props": {
+      "prefix": "string",
+      "records": "string[]",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 1,
+    "prepare": false
+  },
+  "inline-calendar-popover": {
+    "props": {
+      "recipient": "string",
+      "headline": "string",
+      "days": "string[]",
+      "action": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 1,
+    "prepare": false
+  },
+  "team-directory-carousel": {
+    "props": {
+      "names": "string[]",
+      "roles": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 2,
+    "prepare": false
+  },
+  "ripple-text-reveal": {
+    "props": {
+      "text": "string",
+      "ink": "string",
+      "accent": "string",
+      "rim": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "agent-onboarding-chat": {
+    "props": {
+      "lines": "string[]",
+      "reply": "string",
+      "ink": "string",
+      "orbColor": "string",
+      "orbLight": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "integration-command-input": {
+    "props": {
+      "text": "string",
+      "hint": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "assistant-status-bubble": {
+    "props": {
+      "name": "string",
+      "status": "string",
+      "question": "string",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "ai-prompt-and-response": {
+    "props": {
+      "title": "string",
+      "prompt": "string",
+      "result": "string",
+      "sendAt": "number",
+      "resultAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "deployment-status-card": {
+    "props": {
+      "project": "string",
+      "url": "string",
+      "host": "string",
+      "status": "string",
+      "pendingLabel": "string",
+      "detail": "string",
+      "actionLabel": "string",
+      "pendingActionLabel": "string",
+      "readyAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "initialState": "string",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "radial-poster-fan": {
+    "props": {
+      "items": "{ label: string; src: string; }[]",
+      "title": "string",
+      "radius": "number",
+      "turns": "number",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "editorial-mood-board": {
+    "props": {
+      "items": "{ label: string; src: string; }[]",
+      "title": "string",
+      "stagger": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "searchable-command-palette": {
+    "props": {
+      "title": "string",
+      "query": "string",
+      "commands": "string[]",
+      "searchAt": "number",
+      "selectAt": "number",
+      "selectedIndex": "number",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "keyboard-shortcut-keycaps": {
+    "props": {
+      "keys": "string[]",
+      "title": "string",
+      "pressAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "app-connection-checklist": {
+    "props": {
+      "items": "string[]",
+      "title": "string",
+      "completeLabel": "string",
+      "summaryLabel": "string",
+      "startAt": "number",
+      "interval": "number",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "ios-app-launch-sequence": {
+    "props": {
+      "title": "string",
+      "src": "null",
+      "alt": "string",
+      "prompt": "string",
+      "brand": "{ background: string; foreground: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "keyboard-word-carousel": {
+    "props": {
+      "prefix": "string",
+      "words": "string[]",
+      "interval": "number",
+      "decorations": "string[][]",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "animated-task-checklist": {
+    "props": {
+      "title": "string",
+      "tasks": "string[]",
+      "startAt": "number",
+      "interval": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "agent-tool-activity-log": {
+    "props": {
+      "title": "string",
+      "steps": "string[]",
+      "startAt": "number",
+      "interval": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "prompt": "string",
+      "completeLabel": "string",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "image-gallery-focus": {
+    "props": {
+      "items": "{ label: string; src: string; }[]",
+      "title": "string",
+      "columns": "number",
+      "focusAt": "number",
+      "focusIndex": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "count-up-metric-badge": {
+    "props": {
+      "value": "number",
+      "label": "string",
+      "prefix": "string",
+      "suffix": "string",
+      "countFrom": "number",
+      "countAt": "number",
+      "countDuration": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "conversion-funnel-steps": {
+    "props": {
+      "title": "string",
+      "steps": "{ label: string; value: number; }[]",
+      "startAt": "number",
+      "interval": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "booking-notification-toast": {
+    "props": {
+      "title": "string",
+      "message": "string",
+      "at": "number",
+      "hold": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "faq-bubble-wall": {
+    "props": {
+      "title": "string",
+      "questions": "string[]",
+      "stagger": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "photo-and-role-labels": {
+    "props": {
+      "items": "{ label: string; image: string; }[]",
+      "words": "string[]",
+      "interval": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "step-sequencer-playhead": {
+    "props": {
+      "rows": "number",
+      "columns": "number",
+      "activeCells": "number[]",
+      "title": "string",
+      "cycle": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "word-by-word-headline-reveal": {
+    "props": {
+      "text": "string",
+      "emphasis": "string",
+      "startAt": "number",
+      "stagger": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "thumbnail-to-fullscreen-transition": {
+    "props": {
+      "title": "string",
+      "artwork": "{ label: string; src: string; }",
+      "imageWidth": "number",
+      "imageHeight": "number",
+      "sourceRect": "{ x: number; y: number; width: number; height: number; }",
+      "destinationRect": "{ x: number; y: number; width: number; height: number; }",
+      "sourceFocus": "{ x: number; y: number; }",
+      "destinationFocus": "{ x: number; y: number; }",
+      "sourceRadius": "number",
+      "destinationRadius": "number",
+      "mode": "string",
+      "curve": "string",
+      "startAt": "number",
+      "duration": "number",
+      "click": "boolean",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "save-to-collection-animation": {
+    "props": {
+      "title": "string",
+      "artwork": "{ label: string; src: string; }",
+      "sourceRect": "{ x: number; y: number; width: number; height: number; }",
+      "targetRect": "{ x: number; y: number; width: number; height: number; }",
+      "sourceRadius": "number",
+      "startAt": "number",
+      "duration": "number",
+      "arcHeight": "number",
+      "endScale": "number",
+      "tilt": "number",
+      "arrivalDuration": "number",
+      "pulseScale": "number",
+      "showSource": "boolean",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "video-to-context-title-reveal": {
+    "props": {
+      "assetBase": "string",
+      "logoSrc": "string",
+      "media": "Record<string, string>",
+      "text": "Record<string, string>",
+      "content": "SceneContent",
+      "data": "Record<string, unknown>",
+      "timeScale": "number",
+      "offsetSeconds": "number",
+      "embedded": "boolean",
+      "frame": "number",
+      "fps": "number",
+      "brand": "Partial<Brand>",
+      "className": "string",
+      "style": "CSSProperties",
+      "variant": "string"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "video-agent-setup-terminal": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; command: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "research-feature-card-grid": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "signup-credits-end-card": {
+    "props": {
+      "variant": "string",
+      "content": "{ url: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "video-agent-logo-intro": {
+    "props": {
+      "variant": "string",
+      "content": "{ title: string; subtitle: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "ai-research-mode-comparison": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "timestamp-citation-viewer": {
+    "props": {
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "agent-benchmark-table": {
+    "props": {
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "video-agent-signup-card": {
+    "props": {
+      "variant": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "terminal-wordmark-intro": {
+    "props": {
+      "variant": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "cli-skill-install-command": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "youtube-search-terminal": {
+    "props": {
+      "variant": "string",
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "diagram-evidence-split-view": {
+    "props": {
+      "content": "{ headline: string; label: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "cli-install-end-card": {
+    "props": {
+      "variant": "string",
+      "content": "{ url: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "gsap"
+    ],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "parallel-agent-task-board": {
+    "props": {
+      "title": "string",
+      "tasks": "{ label: string; detail: string; at: number; duration: number; }[]",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "cache-request-routing-diagram": {
+    "props": {
+      "title": "string",
+      "requests": "{ label: string; cached: boolean; }[]",
+      "replicas": "string[]",
+      "startAt": "number",
+      "interval": "number",
+      "travelDuration": "number",
+      "warmAt": "number",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "context-node-graph": {
+    "props": {
+      "hub": "string",
+      "nodes": "string[]",
+      "startAt": "number",
+      "interval": "number",
+      "grid": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "animated-pixel-grid": {
+    "props": {
+      "text": "string",
+      "columns": "number",
+      "rows": "number",
+      "density": "number",
+      "seed": "number",
+      "startAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "file-search-inspector": {
+    "props": {
+      "title": "string",
+      "query": "string",
+      "files": "string[]",
+      "selectedIndex": "number",
+      "preview": "{ label: string; src: string; }",
+      "searchAt": "number",
+      "selectAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "app-store-listing-reveal": {
+    "props": {
+      "name": "string",
+      "subtitle": "string",
+      "action": "string",
+      "logoSrc": "null",
+      "features": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "startAt": "number",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "ios-app-icon-spotlight": {
+    "props": {
+      "items": "{ label: string; }[]",
+      "title": "string",
+      "focusIndex": "number",
+      "focusAt": "number",
+      "badge": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "angled-ai-prompt-composer": {
+    "props": {
+      "prompt": "string",
+      "title": "string",
+      "angle": "number",
+      "sendAt": "number",
+      "startAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "phased-task-checklist": {
+    "props": {
+      "title": "string",
+      "phases": "{ label: string; tasks: string[]; }[]",
+      "startAt": "number",
+      "interval": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "completeLabel": "string",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "language-settings-panel": {
+    "props": {
+      "title": "string",
+      "rows": "{ label: string; value: string; enabled: boolean; countryCode: string; }[]",
+      "action": "string",
+      "activateAt": "number",
+      "interval": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "checkout-confirmation-card": {
+    "props": {
+      "title": "string",
+      "items": "{ label: string; value: string; }[]",
+      "totalLabel": "string",
+      "total": "string",
+      "action": "string",
+      "confirmAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "attribution-metrics-dashboard": {
+    "props": {
+      "title": "string",
+      "metrics": "{ label: string; value: number; }[]",
+      "series": "number[]",
+      "seriesLabel": "string",
+      "startAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "contact-journey-timeline": {
+    "props": {
+      "title": "string",
+      "events": "{ time: string; label: string; detail: string; }[]",
+      "startAt": "number",
+      "interval": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "workspace-creation-dialog": {
+    "props": {
+      "title": "string",
+      "name": "string",
+      "description": "string",
+      "action": "string",
+      "openAt": "number",
+      "submitAt": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "completeLabel": "string",
+      "preset": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "employee-photo-strip": {
+    "props": {
+      "items": "{ label: string; src: string; }[]",
+      "title": "string",
+      "stagger": "number",
+      "drift": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "flowing-ribbon-background": {
+    "props": {
+      "title": "string",
+      "speed": "number",
+      "amplitude": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "tiled-logo-assembly": {
+    "props": {
+      "logoSrc": "string",
+      "name": "string",
+      "tagline": "string",
+      "columns": "number",
+      "assembleAt": "number",
+      "stagger": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "product-detail-zoom": {
+    "props": {
+      "artwork": "{ label: string; src: string; }",
+      "targetX": "number",
+      "targetY": "number",
+      "zoom": "number",
+      "zoomAt": "number",
+      "zoomDuration": "number",
+      "title": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "receipt-scan-animation": {
+    "props": {
+      "title": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "footer": "string",
+      "scanAt": "number",
+      "scanDuration": "number",
+      "copies": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "3d-laptop-product-reveal": {
+    "props": {
+      "title": "string",
+      "screenSrc": "null",
+      "device": "string",
+      "platform": "string",
+      "turn": "number",
+      "openAt": "number",
+      "openDuration": "number",
+      "brand": "{ surface: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "3d-voxel-logo-assembly": {
+    "props": {
+      "title": "string",
+      "pattern": "string[]",
+      "assembleAt": "number",
+      "assembleDuration": "number",
+      "spread": "number",
+      "turn": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [
+      "three"
+    ],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "concentric-ring-background": {
+    "props": {
+      "mode": "string",
+      "title": "string",
+      "startAt": "number",
+      "duration": "number",
+      "ringCount": "number",
+      "reducedMotion": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "masked-text-reveal": {
+    "props": {
+      "text": "string",
+      "startAt": "number",
+      "revealDuration": "number",
+      "size": "number",
+      "direction": "string",
+      "align": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "staggered-letter-reveal": {
+    "props": {
+      "text": "string",
+      "startAt": "number",
+      "stagger": "number",
+      "size": "number",
+      "lift": "number",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "rolling-word-slot": {
+    "props": {
+      "prefix": "string",
+      "words": "string[]",
+      "startAt": "number",
+      "interval": "number",
+      "size": "number",
+      "icons": "never[]",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "typewriter-text-with-caret": {
+    "props": {
+      "text": "string",
+      "startAt": "number",
+      "typeDuration": "number",
+      "size": "number",
+      "cursor": "boolean",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "multistep-headline-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "raycast-wordmark-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "command-launcher-intro": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "file-search-title-animation": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "app-builder-problem-statement": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "shipper-wordmark-intro": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "car-rental-app-prompt": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "prompt": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "stripe-payment-settings": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "transactional-email-toggle": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "desktop-analytics-monitor": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "heading": "string",
+      "metricLabel": "string",
+      "series": "number[]",
+      "metricValue": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "kinetic-product-slogan": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "shipper-closing-wordmark": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "plugin-launch-title": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "image-generation-prompt-input": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "prompt": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "codex-chat-submission": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "ai-image-generation-workflow": {
+    "props": {
+      "prompt": "string",
+      "reply": "null",
+      "toolSteps": "string[]",
+      "resultSrc": "string",
+      "resultAlt": "string",
+      "model": "string",
+      "brand": "{ background: string; foreground: string; accent: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "generated-image-viewer": {
+    "props": {
+      "resultSrc": "string",
+      "resultAlt": "string",
+      "model": "string",
+      "brand": "{ background: string; foreground: string; accent: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "image-variation-request": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "desktop-image-gallery": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "media-library-navigation": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "media-collection-browser": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "plugin-availability-announcement": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "fal-closing-logo": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "app-icon-intro": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "mobile-chat-prompt-bar": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "chatgpt-wordmark-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "monthly-expense-grid-intro": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "purchase-receipt-stack": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "modular-wordmark-headline": {
+    "props": {
+      "cinematic": "{ shot: string; content: {}; }",
+      "brand": "{ accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "expense-approval-flowchart": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "itemized-expense-receipt": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "transaction-memo-cards": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "bookkeeping-integration-title": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "ride-receipt-notification": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "oversized-expense-text-sweep": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "headline": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "connected-device-logo-graph": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "inline-lead-counter": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "conversion-notification-stack": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "video-attribution-question": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "side-by-side-video-comparison": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "pulse-logo-intro": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "conversion-overview-dashboard": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "content-attribution-report": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "channel-revenue-trend-cards": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "inline-brand-logo-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "analytics-dashboard-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "top-performing-content-table": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "call-booking-dashboard-toast": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "prospect-detail-drawer": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "customer-touchpoint-timeline": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "content-agency-question-card": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "payment-notification-stack": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "free-trial-text-highlight": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "fabric-launch-title": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "usage-multiplier-counter": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "storefront-builder-prompt": {
+    "props": {
+      "prompt": "string",
+      "model": "string",
+      "buttonLabel": "string",
+      "sentLabel": "string",
+      "brand": "{ surface: string; foreground: string; accent: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "laptop-feature-title-reveal": {
+    "props": {
+      "device": "string",
+      "platform": "string",
+      "openAt": "number",
+      "openDuration": "number",
+      "turn": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "screenSrc": "null",
+      "title": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "custom-order-prompt-close-up": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { site0: string; site1: string; site2: string; site3: string; site4: string; site5: string; site6: string; site7: string; site8: string; checkout: string; logo: string; boltNew: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "prompt": "string",
+      "status": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "send-button-iris-transition": {
+    "props": {
+      "prompt": "string",
+      "brand": "{ accent: string; }",
+      "destinationTitle": "string",
+      "product": "string",
+      "action": "string",
+      "toSrc": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "employee-portrait-montage": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "employee-faq-title-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "employee-question-bubble": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "employee-faq-message-wall": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "training-cost-counter": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "manager-message-overlay": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "jusk-mascot-logo-intro": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "employee-training-panel": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "employee-information-cards": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "operations-task-cards": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "workplace-photo-brand-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "private-ai-headline": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "employee-role-photo-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "minimal-single-word-title": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; cafe5: string; cafe6: string; cafe8: string; cafe12: string; rover: string; arctic: string; dusk: string; sneaker: string; mug: string; glass: string; summer: string; bloom: string; white: string; }; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "deployment-assistant-reply": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "live-deployment-build-log": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "vercel-logo-end-card": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "connection-ring-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "poster-design-prompt": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "prompt": "string",
+      "status": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "sky-headline-sequence": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "openai-sky-logo-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "split-screen-profile-card": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "design-review-prompt": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "design-review-menu": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "tastegraph-wordmark-outro": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; }",
+      "content": "{}",
+      "images": "{}",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "mcp-provider-network": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "hub": "string",
+      "nodes": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "tool-directory-icon-grid": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "rate-limit-multiplier-title": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "usage-limit-text-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "parallel-subtask-headline": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: { logo: string; }; }",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "daily-usage-offer-to-logo": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "cache-hit-rate-monitor": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "model-pricing-comparison-table": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "pricing-chart-arrow-transition": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "destinationTitle": "string",
+      "toSrc": "string",
+      "action": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "supported-agent-slot-counter": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "monthly-pricing-banner": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "pricing-cta-click": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "pricing-tier-comparison": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "copy-api-request-demo": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "status": "string",
+      "heading": "string",
+      "code": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "pixel-wipe-logo-reveal": {
+    "props": {
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; content: {}; images: {}; }",
+      "name": "string",
+      "replicas": "string[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "creator-activity-summary": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "backdrop": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "creator-outreach-results": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "backdrop": "string",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "stacked-feature-headlines": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "backdrop": "string",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "campaign-question-opener": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "headline": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "supercomputer-product-title": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "campaign-brief-composer": {
+    "props": {
+      "prompt": "string",
+      "model": "string",
+      "quality": "string",
+      "mode": "string",
+      "placeholder": "string",
+      "brand": "{ accent: string; }",
+      "status": "string",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "agent-campaign-plan-checklist": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "heading": "string",
+      "status": "string",
+      "completedItems": "string[]",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "eyewear-product-image-card": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "items": "{ label: string; src: string; }[]",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "supercomputer-brand-end-card": {
+    "props": {
+      "variant": "string",
+      "duration": "number",
+      "cinematic": "{ family: string; shot: string; sourceStart: number; sourceFps: number; referenceScene: number; referenceMotion: string; }",
+      "items": "{ label: string; src: string; }[]",
+      "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "frame": "number",
+      "fps": "number"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "verification-sweep-backdrop": {
+    "props": {
+      "background": "string",
+      "cell": "string",
+      "verified": "string",
+      "scan": "string",
+      "columns": "number",
+      "horizon": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": false
+  }
+}

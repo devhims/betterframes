@@ -36,6 +36,8 @@ New components start in the private source checkout. After the build and preview
 
 The registry build generates `public/r/{name}.json` for each Free item and a discovery index at `/r/registry.json`. Each item’s JSON contains the editable component source and the destination paths the shadcn CLI uses when writing those files. The build checks the published motion modules’ imports against their catalog metadata. Set `SITE_URL` to the deployed catalog origin when building to populate the index’s homepage field.
 
+Both tiers keep their generated prop metadata in Git. The website registry build writes `data/free-component-api.json` from the Free installers. The private catalog build writes `data/pro-component-api.json` from the Pro installers and runs the website registry build. Tier-release PRs include changes to both files.
+
 Author components in the private library. Its registry build bundles Canvas scenes into individual modules. The catalog export copies released Free modules and their authored source files, when available, into this checkout. Development startup and production builds regenerate Free installers from the exported snapshot.
 
 Edit `components.tier` in the `betterframes-components` D1 database to change download access immediately. The private library’s `component:prepare` command stores source when a component is added or edited. When ready to update the website labels and checked-in Free source, run `npm --prefix ../betterframes-pro run tiers:publish` here and merge the resulting website PR. Download access is independent of the PR. The generated `data/component-tiers.json` records the website snapshot.
