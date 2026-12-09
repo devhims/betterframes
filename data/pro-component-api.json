@@ -1777,5 +1777,103 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "branching-storyboard-pullback": {
+    "props": {
+      "root": "string",
+      "nodes": "({ id: string; image: string; parent?: undefined; } | { id: string; parent: string; image: string; })[]",
+      "images": "{}",
+      "paper": "string",
+      "wire": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "client-workspaces-to-mosaic": {
+    "props": {
+      "clients": "{ id: string; name: string; layout: string; image: string; shadow: string; light: string; }[]",
+      "focused": "string",
+      "images": "{}",
+      "engine": "string",
+      "inputLabel": "string",
+      "outputLabel": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "gathered-particle-shell": {
+    "props": {
+      "heading": "string",
+      "count": "number",
+      "paper": "string",
+      "ink": "string",
+      "near": "string",
+      "far": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reference-cards-into-generation-node": {
+    "props": {
+      "references": "{ id: string; label: string; image: string; }[]",
+      "generation": "{ id: string; model: string; prompt: string; refs: string[]; }",
+      "images": "{}",
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "shared-effect-across-client-workspaces": {
+    "props": {
+      "clients": "{ id: string; name: string; layout: string; image: string; shadow: string; light: string; }[]",
+      "images": "{}",
+      "engine": "string",
+      "inputLabel": "string",
+      "outputLabel": "string",
+      "paper": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "shared-prompt-to-paired-variants": {
+    "props": {
+      "references": "{ id: string; label: string; image: string; }[]",
+      "generation": "{ id: string; model: string; prompt: string; refs: string[]; }",
+      "variants": "{ id: string; node: string; label: string; image: string; }[]",
+      "images": "{}",
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

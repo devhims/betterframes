@@ -3193,6 +3193,16 @@
     "sha256": "66fe00a8cf654517ac4d4f84eb554e12eae93ea258471e832971fca13c87576c",
     "url": "https://media.betterframes.dev/component-previews/branching-signal-paths.66fe00a8cf654517ac4d.mp4"
   },
+  "/component-previews/branching-storyboard-pullback.mp4": {
+    "fps": 30.0,
+    "frames": 134,
+    "sha256": "7b7c8966b7b340f617a8fbf0eabdaea7bf9cf9ccee18fdf9969c34a14023f9c9",
+    "url": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.7b7c8966b7b340f617a8.mp4"
+  },
+  "/component-previews/branching-storyboard-pullback.png": {
+    "sha256": "676d751feaa7cf52c5ba2f62a6662747556303887002477c365b4f4cb676e358",
+    "url": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.676d751feaa7cf52c5ba.png"
+  },
   "/component-previews/build-status-chat-prompt.jpg": {
     "sha256": "64aa3c2eb6b5cee63da1898435150865a2372365c081d9a68f2758e37f70d9e6",
     "url": "https://media.betterframes.dev/component-previews/build-status-chat-prompt.64aa3c2eb6b5cee63da1.jpg"
@@ -3416,6 +3426,16 @@
     "frames": 179,
     "sha256": "444425bf707d203f1c843669107a4b14f011a48d9e2f34dc4f32112b2da2dd5c",
     "url": "https://media.betterframes.dev/component-previews/cli-skill-install-command.444425bf707d203f1c84.mp4"
+  },
+  "/component-previews/client-workspaces-to-mosaic.mp4": {
+    "fps": 30.0,
+    "frames": 35,
+    "sha256": "beac19c76b69ac0f05341f79025a217760b296b11742c3944a2b587558a8973b",
+    "url": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.beac19c76b69ac0f0534.mp4"
+  },
+  "/component-previews/client-workspaces-to-mosaic.png": {
+    "sha256": "b5eda258268be66a4c802dc8afc480093947091c9de7e90b14f983fae712f650",
+    "url": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.b5eda258268be66a4c80.png"
   },
   "/component-previews/code-bracket-text-reveal.jpg": {
     "sha256": "73d57cf1196d580314c27b83670452df86659d42f5f68b012e768024e2778101",
@@ -4166,6 +4186,16 @@
     "frames": 69,
     "sha256": "3ed95a9c999fc1b47ec3c247ffdcc1db3fb590b7bd3a25a9adc5c7d2a6d06a4a",
     "url": "https://media.betterframes.dev/component-previews/free-trial-text-highlight.3ed95a9c999fc1b47ec3.mp4"
+  },
+  "/component-previews/gathered-particle-shell.mp4": {
+    "fps": 30.0,
+    "frames": 108,
+    "sha256": "5a51068f062d2d6ee1316ade540aeff2c8c049875018236f11336182f859cc86",
+    "url": "https://media.betterframes.dev/component-previews/gathered-particle-shell.5a51068f062d2d6ee131.mp4"
+  },
+  "/component-previews/gathered-particle-shell.png": {
+    "sha256": "0cad189fc16de7d49df0919e15e46deb0a03238e83f9a13adbabccf250a9a246",
+    "url": "https://media.betterframes.dev/component-previews/gathered-particle-shell.0cad189fc16de7d49df0.png"
   },
   "/component-previews/generated-image-viewer.jpg": {
     "sha256": "98efc12c724b38fb6ac19ebf5836bd61590263bf1221ccda582eb670a70a6712",
@@ -5139,6 +5169,16 @@
     "sha256": "c4bfccf8b9ee3695d87c18858a44831f17726ceeafb5f5c5edd6405b3bd8d9ec",
     "url": "https://media.betterframes.dev/component-previews/receipt-scan-animation.c4bfccf8b9ee3695d87c.mp4"
   },
+  "/component-previews/reference-cards-into-generation-node.mp4": {
+    "fps": 30.0,
+    "frames": 101,
+    "sha256": "2e3a323c43c20e5ab8009d2a7c2a0c068bf207a6bc4be284b967054043e2074b",
+    "url": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.2e3a323c43c20e5ab800.mp4"
+  },
+  "/component-previews/reference-cards-into-generation-node.png": {
+    "sha256": "b24405950829cd09d14f7523f498d833af16311544a3e3f8ecc4d90f87207b9e",
+    "url": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.b24405950829cd09d14f.png"
+  },
   "/component-previews/reflective-version-number-reveal.mp4": {
     "fps": 30,
     "frames": 48,
@@ -5340,6 +5380,26 @@
     "frames": 99,
     "sha256": "763d509293d5a267b021460c72e04c0aa0983ba7628e653b49c3f82ad5ce3b8e",
     "url": "https://media.betterframes.dev/component-previews/session-highlight-reveal.763d509293d5a267b021.mp4"
+  },
+  "/component-previews/shared-effect-across-client-workspaces.mp4": {
+    "fps": 30.0,
+    "frames": 92,
+    "sha256": "d942b14979eb84dfbcce7241e49f418d229cb94e334cd283bda7eb1b60b31c33",
+    "url": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.d942b14979eb84dfbcce.mp4"
+  },
+  "/component-previews/shared-effect-across-client-workspaces.png": {
+    "sha256": "8658b03608adaf0a33979c8911af301f7fad22d45921f5fd3a5358b9a362d57f",
+    "url": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.8658b03608adaf0a3397.png"
+  },
+  "/component-previews/shared-prompt-to-paired-variants.mp4": {
+    "fps": 30.0,
+    "frames": 76,
+    "sha256": "a2a4ae0ca367fe772b04fc666b36e180a4e817eea1a1b5399196e8d9bcb4f503",
+    "url": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.a2a4ae0ca367fe772b04.mp4"
+  },
+  "/component-previews/shared-prompt-to-paired-variants.png": {
+    "sha256": "6eb677992d44aaeab754e2e95d3f9d2650c623a532602a43d4f7a931abe2d84c",
+    "url": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.6eb677992d44aaeab754.png"
   },
   "/component-previews/shipper-closing-wordmark.jpg": {
     "sha256": "0bc6d8fe68f8eb2a88e55c0da3065d90649b39ad5c78d7224ac2162a9b9b7e6d",

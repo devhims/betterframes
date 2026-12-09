@@ -347,6 +347,21 @@
     ]
   },
   {
+    "id": "vK-hX1ScTUs",
+    "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+    "company": "Luma",
+    "page": "/films/vK-hX1ScTUs/",
+    "scope": "Source shot review",
+    "components": [
+      "branching-storyboard-pullback",
+      "client-workspaces-to-mosaic",
+      "gathered-particle-shell",
+      "reference-cards-into-generation-node",
+      "shared-effect-across-client-workspaces",
+      "shared-prompt-to-paired-variants"
+    ]
+  },
+  {
     "id": "011",
     "title": "Jusk",
     "scope": "Film with extracted components",
