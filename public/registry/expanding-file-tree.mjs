@@ -78,21 +78,26 @@ function draw(ctx, seconds, options = {}) {
   const f = seconds * component.fps;
   ctx.fillStyle = "#eae7e0";
   ctx.fillRect(0, 0, 640, 360);
-  const top = keys(f, [[0, 119], [4, 111], [9, 85], [18, 62], [23, 55], [29, 47], [38, 47]]);
   const xs = [37, 117, 117, 203, 274, 274, 274, 402];
   const times = [-3, -1, 4, 7, 12, 15, 18, 23];
   const names = [props.heading, ...props.files.slice(0, 7)];
+  const lastRow = names.length - 1;
+  const top = Math.max(keys(f, [[0, 119], [4, 111], [9, 85], [18, 62], [23, 55], [29, 47], [38, 47]]), Math.min(119, 306 - lastRow * 37));
   [[0, 0, 1], [1, 2, 3], [3, 3, 4], [4, 6, 7]].forEach(([depth, start, end]) => {
+    if (start >= lastRow) return;
     const x = xs[depth] + 6;
-    line(ctx, x, top + start * 37 + 15, x, top + Math.max(start, end) * 37 + 110 * ease(f, times[end], times[end] + 8), "#dedbd5", 1);
+    const revealStart = times[Math.min(end, lastRow)];
+    const bottom = end * 37 + 110 * ease(f, revealStart, revealStart + 8);
+    const guideEnd = lastRow === xs.length - 1 ? bottom : Math.min(bottom, lastRow * 37);
+    line(ctx, x, top + start * 37 + 15, x, top + guideEnd, "#dedbd5", 1);
   });
   names.forEach((name, i) => {
     const appear = ease(f, times[i], times[i] + 3);
     if (!appear) return;
     const y = top + i * 37;
     const x = xs[i] - 5 * (1 - appear);
-    const isFolder = i === 0 || i === 3;
-    const color = i === 0 || i === 7 ? props.ink : "#b3b0a9";
+    const isFolder = i === 0 || i === 3 && i < lastRow;
+    const color = i === 0 || i === lastRow ? props.ink : "#b3b0a9";
     ctx.save();
     ctx.globalAlpha = appear;
     if (isFolder) {
