@@ -27432,6 +27432,206 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "contour-material-stroke",
+      "name": "Contour Material Stroke",
+      "type": "Material preview",
+      "category": "Product UI & Devices",
+      "description": "A tiled swatch follows a curved edge in short placements. The high-contrast guide gives way to a faceted material with the same silhouette.",
+      "tags": [
+        "brush stroke",
+        "arched edge",
+        "knurling",
+        "repeat pattern",
+        "material preview",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "EFLKCWqQ1mk",
+        "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+        "creator": "Adobe Substance 3D",
+        "company": "Adobe",
+        "page": "/films/EFLKCWqQ1mk/",
+        "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+        "startFrame": 434,
+        "endFrame": 593,
+        "startSeconds": 14.481133333333334,
+        "endSeconds": 19.8198,
+        "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+      },
+      "sources": [
+        {
+          "id": "EFLKCWqQ1mk",
+          "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+          "creator": "Adobe Substance 3D",
+          "company": "Adobe",
+          "page": "/films/EFLKCWqQ1mk/",
+          "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+          "startFrame": 434,
+          "endFrame": 593,
+          "startSeconds": 14.481133333333334,
+          "endSeconds": 19.8198,
+          "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+        }
+      ],
+      "appearance": [
+        "Texture",
+        "Pattern"
+      ],
+      "motion": [
+        "Draw",
+        "Wipe"
+      ],
+      "roles": [
+        "Feature reveal",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 29.97002997002997,
+      "frames": 160,
+      "posterFrame": 115,
+      "poster": "https://media.betterframes.dev/component-previews/contour-material-stroke.9cc3a15fd644e4d23a34.png",
+      "preview": "/components/contour-material-stroke/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/contour-material-stroke.b20885db02e306977a16.mp4",
+      "useCases": [
+        "Demonstrate applying a knurled finish along a product edge"
+      ]
+    },
+    {
+      "id": "expanding-frame-label",
+      "name": "Expanding Frame Label",
+      "type": "Feature label",
+      "category": "Kinetic Typography",
+      "description": "A small solid square stretches around an empty center. Heavy lettering wipes on from the left inside the open frame.",
+      "tags": [
+        "lower third",
+        "tool label",
+        "outline",
+        "overlay",
+        "feature name",
+        "pro"
+      ],
+      "source": {
+        "id": "EFLKCWqQ1mk",
+        "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+        "creator": "Adobe Substance 3D",
+        "company": "Adobe",
+        "page": "/films/EFLKCWqQ1mk/",
+        "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+        "startFrame": 389,
+        "endFrame": 593,
+        "startSeconds": 12.979633333333334,
+        "endSeconds": 19.8198,
+        "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+      },
+      "sources": [
+        {
+          "id": "EFLKCWqQ1mk",
+          "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+          "creator": "Adobe Substance 3D",
+          "company": "Adobe",
+          "page": "/films/EFLKCWqQ1mk/",
+          "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+          "startFrame": 389,
+          "endFrame": 593,
+          "startSeconds": 12.979633333333334,
+          "endSeconds": 19.8198,
+          "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Minimal"
+      ],
+      "motion": [
+        "Expand",
+        "Wipe"
+      ],
+      "roles": [
+        "Feature reveal",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 29.97002997002997,
+      "frames": 205,
+      "posterFrame": 75,
+      "poster": "https://media.betterframes.dev/component-previews/expanding-frame-label.f2d75ac0aff2386bf4a5.png",
+      "preview": "/components/expanding-frame-label/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.3206805d8b430032c922.mp4",
+      "useCases": [
+        "Label a new editing tool over a screencast"
+      ]
+    },
+    {
+      "id": "mirrored-motif-placement",
+      "name": "Mirrored Motif Placement",
+      "type": "Symmetry preview",
+      "category": "Product UI & Devices",
+      "description": "An ornament is placed on one side of a centerline. Its reflection appears on the other side and both rotate together as an editing handle turns.",
+      "tags": [
+        "symmetry",
+        "mirror",
+        "paired motifs",
+        "ornament",
+        "placement",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "EFLKCWqQ1mk",
+        "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+        "creator": "Adobe Substance 3D",
+        "company": "Adobe",
+        "page": "/films/EFLKCWqQ1mk/",
+        "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+        "startFrame": 914,
+        "endFrame": 1079,
+        "startSeconds": 30.497133333333334,
+        "endSeconds": 36.036,
+        "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+      },
+      "sources": [
+        {
+          "id": "EFLKCWqQ1mk",
+          "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+          "creator": "Adobe Substance 3D",
+          "company": "Adobe",
+          "page": "/films/EFLKCWqQ1mk/",
+          "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+          "startFrame": 914,
+          "endFrame": 1079,
+          "startSeconds": 30.497133333333334,
+          "endSeconds": 36.036,
+          "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+        }
+      ],
+      "appearance": [
+        "Illustration",
+        "Minimal"
+      ],
+      "motion": [
+        "Rotate",
+        "Reveal"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 29.97002997002997,
+      "frames": 175,
+      "posterFrame": 130,
+      "poster": "https://media.betterframes.dev/component-previews/mirrored-motif-placement.2a6ede635e0d76c3d236.png",
+      "preview": "/components/mirrored-motif-placement/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/mirrored-motif-placement.73c286e552c2d7f08344.mp4",
+      "useCases": [
+        "Show a packaging ornament mirrored and adjusted around a label"
+      ]
     }
   ]
 }
