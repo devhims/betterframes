@@ -589,7 +589,8 @@
         "end": 9.566666666666666,
         "name": "Posted request and list attachment",
         "decision": "Reuse",
-        "note": "Codex Chat Submission covers the sent request. The attached sorting example supplies context for the thread."
+        "note": "Codex Chat Submission covers the sent request. The attached sorting example supplies context for the thread.",
+        "preview": "/components/codex-chat-submission/"
       },
       {
         "start": 9.566666666666666,
@@ -607,7 +608,8 @@
         "end": 31.7,
         "name": "Follow-up task and results message",
         "decision": "Reuse",
-        "note": "Morning Agent Reply and the new threaded correction cover the additional task and response."
+        "note": "Morning Agent Reply and the new threaded correction cover the additional task and response.",
+        "preview": "/components/morning-agent-reply/"
       },
       {
         "start": 31.7,
@@ -625,7 +627,8 @@
         "end": 42.06666666666667,
         "name": "Workspace recedes and another notification arrives",
         "decision": "Reuse",
-        "note": "Afternoon Results Notification provides the incoming badge, and the workspace pulls back."
+        "note": "Afternoon Results Notification provides the incoming badge, and the workspace pulls back.",
+        "preview": "/components/afternoon-results-notification/"
       },
       {
         "start": 42.06666666666667,
