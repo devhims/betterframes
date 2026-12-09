@@ -569,5 +569,136 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "Yb538H1YWWk": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 11.333333333333334,
+        "name": "Avenue and title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal carries the white product name and byline. Product Detail Zoom carries an illustrated street push. The first cut identifies the film clearly.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "start": 11.333333333333334,
+        "end": 18.566666666666666,
+        "name": "Amphitheater reconstruction",
+        "decision": "Partial reuse",
+        "note": "The expanding aperture introduces a sharp amphitheater. A flat camera push cannot expose its far wall as the reference orbit does.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": true
+      },
+      {
+        "start": 18.566666666666666,
+        "end": 26.25,
+        "name": "Stadium reconstruction",
+        "decision": "Partial reuse",
+        "note": "The sharp pitch appears on cue. The stands in the still keep their relative position throughout the camera push.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 26.25,
+        "end": 33.333333333333336,
+        "name": "Coastal site reconstruction",
+        "decision": "Partial reuse",
+        "note": "The landmark appears against the water. The reference circles the shore until land changes sides in the frame.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 33.333333333333336,
+        "end": 39.78333333333333,
+        "name": "Warehouse reconstruction",
+        "decision": "Partial reuse",
+        "note": "A warehouse roof resolves on the site. Changing scale preserves one facade and loses the source orbit.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 39.78333333333333,
+        "end": 40.833333333333336,
+        "name": "Approach the estate",
+        "decision": "Coverage gap",
+        "note": "The source begins on a city-wide satellite view. A close view of the estate leaves the geographic approach unexplained.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": true
+      },
+      {
+        "start": 40.833333333333336,
+        "end": 43.916666666666664,
+        "name": "Estate fly-in",
+        "decision": "Partial reuse",
+        "note": "The estate grows while the camera approaches. The source changes altitude sharply enough to reveal a different side of the tower.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 43.916666666666664,
+        "end": 51.0,
+        "name": "Estate rebuild and orbit",
+        "decision": "Partial reuse",
+        "note": "The central model appears on the original beat. The continuing orbit and accurately placed surrounding terrain need a spatial asset.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 51.0,
+        "end": 55.016666666666666,
+        "name": "Construction site reveal",
+        "decision": "Partial reuse",
+        "note": "A circular detail reveal points to the construction site. The first cut cannot show the volume of the upper floors.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 55.016666666666666,
+        "end": 58.416666666666664,
+        "name": "Neighborhood survey",
+        "decision": "Partial reuse",
+        "note": "An aerial neighborhood view carries the survey beat. The fixed still cannot uncover the ground behind the trees.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 58.416666666666664,
+        "end": 61.86666666666667,
+        "name": "Downtown pass",
+        "decision": "Partial reuse",
+        "note": "The camera pushes toward the downtown block. Nearby and distant roofs remain fixed relative to one another.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 61.86666666666667,
+        "end": 64.98333333333333,
+        "name": "Campus detail",
+        "decision": "Partial reuse",
+        "note": "The campus is recognizable during the push. The relationship between the roads and buildings stays in one perspective.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 64.98333333333333,
+        "end": 68.61666666666666,
+        "name": "Antenna detail",
+        "decision": "Partial reuse",
+        "note": "The antenna hardware is readable. A single still magnifies existing dishes and cannot uncover new ones as the source camera descends.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "start": 68.61666666666666,
+        "end": 72.08333333333333,
+        "name": "Avenue and closing lockup",
+        "decision": "Partial reuse",
+        "note": "The opening avenue and name return. The first cut held the title through the black tail. Timing the picture fade separately restores the end hold to within one frame.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": true
+      }
+    ]
   }
 }
