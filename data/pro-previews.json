@@ -8767,5 +8767,272 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "artboard-word-chase",
+    "name": "Artboard Word Chase",
+    "type": "Typography sequence",
+    "category": "Kinetic Typography",
+    "description": "A camera and cursor dart around a design workspace. Each stop reads one piece of a sentence, printed on a different artboard, with neighboring designs still visible at the edges.",
+    "tags": [
+      "workspace",
+      "type specimens",
+      "sentence",
+      "cursor chase",
+      "pro"
+    ],
+    "source": {
+      "id": "DyDa7QpSf40",
+      "film": "The Design Tool You've Been Asking For Is Finally Here",
+      "creator": "Kittl",
+      "page": "/films/DyDa7QpSf40/",
+      "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+      "startFrame": 724,
+      "endFrame": 840,
+      "startSeconds": 28.96,
+      "endSeconds": 33.64,
+      "title": "The Design Tool You've Been Asking For Is Finally Here",
+      "company": "Kittl"
+    },
+    "sources": [
+      {
+        "id": "DyDa7QpSf40",
+        "film": "The Design Tool You've Been Asking For Is Finally Here",
+        "creator": "Kittl",
+        "page": "/films/DyDa7QpSf40/",
+        "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+        "startFrame": 724,
+        "endFrame": 840,
+        "startSeconds": 28.96,
+        "endSeconds": 33.64,
+        "title": "The Design Tool You've Been Asking For Is Finally Here",
+        "company": "Kittl"
+      }
+    ],
+    "appearance": [
+      "Artboards",
+      "Mixed typography"
+    ],
+    "motion": [
+      "Pan",
+      "Zoom",
+      "Hold"
+    ],
+    "roles": [
+      "Title",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 117,
+    "posterFrame": 51,
+    "poster": "/component-previews/artboard-word-chase.png",
+    "preview": "/components/artboard-word-chase/",
+    "tier": "pro",
+    "clip": "/component-previews/artboard-word-chase.mp4",
+    "useCases": [
+      "Write a short campaign idea across different-sized brand deliverables"
+    ]
+  },
+  {
+    "id": "bezier-letter-pullback",
+    "name": "Bézier Letter Pullback",
+    "type": "Vector edit reveal",
+    "category": "Product UI & Devices",
+    "description": "A cursor lifts the tangent of a letterform and adjusts its opposite handle. The edited outline becomes a letter in a two-line title as the camera pulls away.",
+    "tags": [
+      "Bézier",
+      "glyph",
+      "tangent handles",
+      "letterform",
+      "camera",
+      "pro"
+    ],
+    "source": {
+      "id": "DyDa7QpSf40",
+      "film": "The Design Tool You've Been Asking For Is Finally Here",
+      "creator": "Kittl",
+      "page": "/films/DyDa7QpSf40/",
+      "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+      "startFrame": 424,
+      "endFrame": 483,
+      "startSeconds": 16.96,
+      "endSeconds": 19.36,
+      "title": "The Design Tool You've Been Asking For Is Finally Here",
+      "company": "Kittl"
+    },
+    "sources": [
+      {
+        "id": "DyDa7QpSf40",
+        "film": "The Design Tool You've Been Asking For Is Finally Here",
+        "creator": "Kittl",
+        "page": "/films/DyDa7QpSf40/",
+        "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+        "startFrame": 424,
+        "endFrame": 483,
+        "startSeconds": 16.96,
+        "endSeconds": 19.36,
+        "title": "The Design Tool You've Been Asking For Is Finally Here",
+        "company": "Kittl"
+      }
+    ],
+    "appearance": [
+      "Vector",
+      "Type"
+    ],
+    "motion": [
+      "Deform",
+      "Pull back"
+    ],
+    "roles": [
+      "Feature reveal",
+      "Title"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 64,
+    "posterFrame": 21,
+    "poster": "/component-previews/bezier-letter-pullback.png",
+    "preview": "/components/bezier-letter-pullback/",
+    "tier": "pro",
+    "clip": "/component-previews/bezier-letter-pullback.mp4",
+    "useCases": [
+      "Demonstrate a vector tangent adjustment and reveal the larger title it belongs to"
+    ]
+  },
+  {
+    "id": "blank-artboard-to-template-wall",
+    "name": "Blank Artboard to Template Wall",
+    "type": "Template reveal",
+    "category": "Transitions & Effects",
+    "description": "A selected blank sheet loses its title and shrinks into an array of colorful designs. As the templates arrive, a second line settles over them and holds while the wall fades away.",
+    "tags": [
+      "blank canvas",
+      "template library",
+      "poster wall",
+      "empty state",
+      "pro"
+    ],
+    "source": {
+      "id": "DyDa7QpSf40",
+      "film": "The Design Tool You've Been Asking For Is Finally Here",
+      "creator": "Kittl",
+      "page": "/films/DyDa7QpSf40/",
+      "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+      "startFrame": 966,
+      "endFrame": 1036,
+      "startSeconds": 38.64,
+      "endSeconds": 41.48,
+      "title": "The Design Tool You've Been Asking For Is Finally Here",
+      "company": "Kittl"
+    },
+    "sources": [
+      {
+        "id": "DyDa7QpSf40",
+        "film": "The Design Tool You've Been Asking For Is Finally Here",
+        "creator": "Kittl",
+        "page": "/films/DyDa7QpSf40/",
+        "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+        "startFrame": 966,
+        "endFrame": 1036,
+        "startSeconds": 38.64,
+        "endSeconds": 41.48,
+        "title": "The Design Tool You've Been Asking For Is Finally Here",
+        "company": "Kittl"
+      }
+    ],
+    "appearance": [
+      "Artboards",
+      "Poster grid"
+    ],
+    "motion": [
+      "Pull back",
+      "Populate",
+      "Fade"
+    ],
+    "roles": [
+      "Transition",
+      "Title"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 77,
+    "posterFrame": 46,
+    "poster": "/component-previews/blank-artboard-to-template-wall.png",
+    "preview": "/components/blank-artboard-to-template-wall/",
+    "tier": "pro",
+    "clip": "/component-previews/blank-artboard-to-template-wall.mp4",
+    "useCases": [
+      "Contrast a blank project with a ready-made library of starting points"
+    ]
+  },
+  {
+    "id": "collaborator-artwork-review",
+    "name": "Collaborator Artwork Review",
+    "type": "Multiplayer review",
+    "category": "Product UI & Devices",
+    "description": "Colored collaborators converge on a sticker design, select regions on a package proof and leave a note on the front of a stacked presentation.",
+    "tags": [
+      "collaboration",
+      "graphic design",
+      "shared canvas",
+      "review notes",
+      "pro"
+    ],
+    "source": {
+      "id": "DyDa7QpSf40",
+      "film": "The Design Tool You've Been Asking For Is Finally Here",
+      "creator": "Kittl",
+      "page": "/films/DyDa7QpSf40/",
+      "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+      "startFrame": 835,
+      "endFrame": 929,
+      "startSeconds": 33.4,
+      "endSeconds": 37.2,
+      "title": "The Design Tool You've Been Asking For Is Finally Here",
+      "company": "Kittl"
+    },
+    "sources": [
+      {
+        "id": "DyDa7QpSf40",
+        "film": "The Design Tool You've Been Asking For Is Finally Here",
+        "creator": "Kittl",
+        "page": "/films/DyDa7QpSf40/",
+        "video": "https://www.youtube.com/watch?v=DyDa7QpSf40",
+        "startFrame": 835,
+        "endFrame": 929,
+        "startSeconds": 33.4,
+        "endSeconds": 37.2,
+        "title": "The Design Tool You've Been Asking For Is Finally Here",
+        "company": "Kittl"
+      }
+    ],
+    "appearance": [
+      "Colored cursors",
+      "Artwork"
+    ],
+    "motion": [
+      "Select",
+      "Comment",
+      "Stack"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 100,
+    "posterFrame": 45,
+    "poster": "/component-previews/collaborator-artwork-review.png",
+    "preview": "/components/collaborator-artwork-review/",
+    "tier": "pro",
+    "clip": "/component-previews/collaborator-artwork-review.mp4",
+    "useCases": [
+      "Show collaborators marking up a graphic, reviewing its packaging and commenting on the proof"
+    ]
   }
 ]
