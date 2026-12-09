@@ -8772,7 +8772,7 @@
     "id": "checkout-recommendation-insert",
     "name": "Checkout Recommendation Insert",
     "type": "Commerce walkthrough",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "An editable code sample types beside a checkout. A shelf opens under the order, placeholders resolve into recommended items, and the checkout scrolls to recover its total.",
     "tags": [
       "commerce recommendations",
@@ -8839,7 +8839,7 @@
     "id": "inverting-editor-choice",
     "name": "Inverting Editor Choice",
     "type": "Developer workflow",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "An action floats over a full-width editor. A second editor pushes in from the right, the buttons stay centered in their panels, and a click exchanges their color themes.",
     "tags": [
       "editor comparison",
@@ -8903,7 +8903,7 @@
     "id": "publish-product-to-storefront",
     "name": "Publish Product to Storefront",
     "type": "Commerce walkthrough",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "A publish click places the draft product at the head of the neighboring storefront grid. Existing tiles slide aside to admit the same picture, title and price.",
     "tags": [
       "ecommerce",
@@ -8970,7 +8970,7 @@
     "id": "widget-sketch-to-live-meter",
     "name": "Widget Sketch to Live Meter",
     "type": "Widget walkthrough",
-    "category": "UI Sequences",
+    "category": "Data & Proof",
     "description": "A compact widget brief opens into a wireframe. An editor overlays the design and the meter lights up as its readout rises to the supplied value.",
     "tags": [
       "wireframe to UI",
