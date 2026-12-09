@@ -569,5 +569,183 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "boJG84Jcf-4": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.8,
+        "name": "Choice List to Unified Mode",
+        "decision": "Built",
+        "note": "A compact choice expands into its alternatives. The full list contracts into one new mode and the confirmation lands afterward.",
+        "preview": "/components/choice-list-to-unified-mode/",
+        "pick": true,
+        "editorialUse": "Introduce a single product that replaces several specialized modes",
+        "closestMatch": "Writing Persona Picker"
+      },
+      {
+        "start": 5.8,
+        "end": 16.1,
+        "name": "Introduce the model and its reasoning capability",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal handles the successive centered claims.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 16.1,
+        "end": 19.133333333333333,
+        "name": "Enter an analytical brief",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response handles entry of the assumptions and submission.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 19.133333333333333,
+        "end": 23.7,
+        "name": "Traveling Highlight Status Phrases",
+        "decision": "Built",
+        "note": "A moving band of dark ink passes across each phrase. One stage travels off to the right while the next arrives from the left.",
+        "preview": "/components/traveling-highlight-status-phrases/",
+        "pick": true,
+        "editorialUse": "Show changing work stages while an analysis is running",
+        "closestMatch": "Assistant Status Bubble"
+      },
+      {
+        "start": 23.7,
+        "end": 28.033333333333335,
+        "name": "Assumptions to Scenario Lines",
+        "decision": "Built",
+        "note": "The assumptions scroll away to reveal the plot. Colored scenarios draw separately against the same axes, with each label tied to its series.",
+        "preview": "/components/assumptions-to-scenario-lines/",
+        "pick": true,
+        "editorialUse": "Reveal how multiple simulations diverge over a shared set of periods",
+        "closestMatch": "Commented Bar to Line Chart"
+      },
+      {
+        "start": 28.033333333333335,
+        "end": 30.733333333333334,
+        "name": "Quick-answer chapter",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the centered chapter claim.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 30.733333333333334,
+        "end": 35.4,
+        "name": "Attach a report and submit the question",
+        "decision": "Reuse",
+        "note": "Context to Draft can carry a supplied file into a short written request.",
+        "preview": "https://media.betterframes.dev/component-previews/context-to-draft.6d1172cafb006879f9a0.mp4"
+      },
+      {
+        "start": 35.4,
+        "end": 39.0,
+        "name": "Read the report summary and table",
+        "decision": "Reuse",
+        "note": "Document Summary and Status covers a structured result. Use a benign document with approved figures for a new film.",
+        "preview": "https://media.betterframes.dev/component-previews/document-summary-and-status.02f2ff86ad76db35c3c7.mp4"
+      },
+      {
+        "start": 39.0,
+        "end": 41.03333333333333,
+        "name": "Announce the coding demonstration",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the short chapter.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 41.03333333333333,
+        "end": 50.3,
+        "name": "Write a brief for a visual canvas",
+        "decision": "Reuse",
+        "note": "Prompt to Layered App covers entering a creative brief and inspecting the result.",
+        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4"
+      },
+      {
+        "start": 50.3,
+        "end": 54.86666666666667,
+        "name": "Show the generated canvas and adjustment tools",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus supplies the photo stack. Prompt to Layered App supplies the transition from code to preview.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 54.86666666666667,
+        "end": 59.0,
+        "name": "Product maker and interactive applications",
+        "decision": "Skip",
+        "note": "The live camera, 3D prototype and gameplay are demo-specific recordings."
+      },
+      {
+        "start": 59.0,
+        "end": 63.8,
+        "name": "Ask to revise an existing app",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation covers composing and submitting the follow-up.",
+        "preview": "/components/prompt-submit-confirmation/"
+      },
+      {
+        "start": 63.8,
+        "end": 65.73333333333333,
+        "name": "Review the edited project in a code editor",
+        "decision": "Reuse",
+        "note": "Prompt to Layered App covers an editor beside its output.",
+        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4"
+      },
+      {
+        "start": 65.73333333333333,
+        "end": 70.46666666666667,
+        "name": "Open the writing sample and read its paragraphs",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response supplies the writing request and draft.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 70.46666666666667,
+        "end": 75.26666666666667,
+        "name": "Selected Sentence to Follow Up",
+        "decision": "Built",
+        "note": "The selection grows across one sentence. A contextual action attaches that same sentence to a follow-up field before the new question is entered.",
+        "preview": "/components/selected-sentence-to-follow-up/",
+        "pick": true,
+        "editorialUse": "Ask a question about the exact sentence selected in a draft",
+        "closestMatch": "Selection to Bold Toolbar"
+      },
+      {
+        "start": 75.26666666666667,
+        "end": 77.2,
+        "name": "Personalization chapter",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the invitation to customize.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 77.2,
+        "end": 81.03333333333333,
+        "name": "Message Color Cycle and Reply",
+        "decision": "Built",
+        "note": "The same question stays readable as the bubble cycles through swatches. The final choice anchors the bubble above the answer associated with that swatch.",
+        "preview": "/components/message-color-cycle-and-reply/",
+        "pick": true,
+        "editorialUse": "Show one message in several colors and reveal the reply for the chosen color",
+        "closestMatch": "One Message Across Deck Themes"
+      },
+      {
+        "start": 81.03333333333333,
+        "end": 86.26666666666667,
+        "name": "Availability statement and invitation",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal handles the two closing lines.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 86.26666666666667,
+        "end": 89.4,
+        "name": "Official publisher signature",
+        "decision": "Skip",
+        "note": "The publisher wordmark folds into its identity symbol."
+      }
+    ]
   }
 }

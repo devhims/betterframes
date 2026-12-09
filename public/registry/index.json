@@ -27432,6 +27432,322 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "assumptions-to-scenario-lines",
+      "name": "Assumptions to Scenario Lines",
+      "type": "Scenario comparison",
+      "category": "Data & Proof",
+      "description": "The assumptions scroll away to reveal the plot. Colored scenarios draw separately against the same axes, with each label tied to its series.",
+      "tags": [
+        "scenario comparison",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "boJG84Jcf-4",
+        "film": "Introducing GPT-5",
+        "creator": "OpenAI",
+        "page": "/films/boJG84Jcf-4/",
+        "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+        "startFrame": 711,
+        "endFrame": 840,
+        "startSeconds": 23.7,
+        "endSeconds": 28.033333333333335,
+        "title": "Introducing GPT-5",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "boJG84Jcf-4",
+          "film": "Introducing GPT-5",
+          "creator": "OpenAI",
+          "page": "/films/boJG84Jcf-4/",
+          "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+          "startFrame": 711,
+          "endFrame": 840,
+          "startSeconds": 23.7,
+          "endSeconds": 28.033333333333335,
+          "title": "Introducing GPT-5",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Scenario lines",
+        "Shared axes"
+      ],
+      "motion": [
+        "Scroll",
+        "Draw"
+      ],
+      "roles": [
+        "Scenario comparison"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 130,
+      "posterFrame": 110,
+      "poster": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.aceea1834b1db5d1aeb5.png",
+      "preview": "/components/assumptions-to-scenario-lines/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.1f85315bf24e274bff3c.mp4",
+      "useCases": [
+        "Reveal how multiple simulations diverge over a shared set of periods"
+      ]
+    },
+    {
+      "id": "choice-list-to-unified-mode",
+      "name": "Choice List to Unified Mode",
+      "type": "Mode reveal",
+      "category": "Product UI & Devices",
+      "description": "A compact choice expands into its alternatives. The full list contracts into one new mode and the confirmation lands afterward.",
+      "tags": [
+        "mode reveal",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "boJG84Jcf-4",
+        "film": "Introducing GPT-5",
+        "creator": "OpenAI",
+        "page": "/films/boJG84Jcf-4/",
+        "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+        "startFrame": 0,
+        "endFrame": 173,
+        "startSeconds": 0,
+        "endSeconds": 5.8,
+        "title": "Introducing GPT-5",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "boJG84Jcf-4",
+          "film": "Introducing GPT-5",
+          "creator": "OpenAI",
+          "page": "/films/boJG84Jcf-4/",
+          "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+          "startFrame": 0,
+          "endFrame": 173,
+          "startSeconds": 0,
+          "endSeconds": 5.8,
+          "title": "Introducing GPT-5",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Choice list",
+        "Checked result"
+      ],
+      "motion": [
+        "Expand",
+        "Consolidate"
+      ],
+      "roles": [
+        "Mode reveal"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 174,
+      "posterFrame": 62,
+      "poster": "https://media.betterframes.dev/component-previews/choice-list-to-unified-mode.455a5ac60b8231000796.png",
+      "preview": "/components/choice-list-to-unified-mode/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/choice-list-to-unified-mode.f2dea871df83b6a950e2.mp4",
+      "useCases": [
+        "Introduce a single product that replaces several specialized modes"
+      ]
+    },
+    {
+      "id": "message-color-cycle-and-reply",
+      "name": "Message Color Cycle and Reply",
+      "type": "Personalization",
+      "category": "Agents & Prompts",
+      "description": "The same question stays readable as the bubble cycles through swatches. The final choice anchors the bubble above the answer associated with that swatch.",
+      "tags": [
+        "personalization",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "boJG84Jcf-4",
+        "film": "Introducing GPT-5",
+        "creator": "OpenAI",
+        "page": "/films/boJG84Jcf-4/",
+        "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+        "startFrame": 2316,
+        "endFrame": 2430,
+        "startSeconds": 77.2,
+        "endSeconds": 81.03333333333333,
+        "title": "Introducing GPT-5",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "boJG84Jcf-4",
+          "film": "Introducing GPT-5",
+          "creator": "OpenAI",
+          "page": "/films/boJG84Jcf-4/",
+          "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+          "startFrame": 2316,
+          "endFrame": 2430,
+          "startSeconds": 77.2,
+          "endSeconds": 81.03333333333333,
+          "title": "Introducing GPT-5",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Tinted bubble",
+        "Matching answer"
+      ],
+      "motion": [
+        "Cycle colors",
+        "Respond"
+      ],
+      "roles": [
+        "Personalization"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 115,
+      "posterFrame": 90,
+      "poster": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.490a25b52ee4209fb0cf.png",
+      "preview": "/components/message-color-cycle-and-reply/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.67f6275b4caaa1edc91c.mp4",
+      "useCases": [
+        "Show one message in several colors and reveal the reply for the chosen color"
+      ]
+    },
+    {
+      "id": "selected-sentence-to-follow-up",
+      "name": "Selected Sentence to Follow Up",
+      "type": "Quoted follow-up",
+      "category": "Agents & Prompts",
+      "description": "The selection grows across one sentence. A contextual action attaches that same sentence to a follow-up field before the new question is entered.",
+      "tags": [
+        "quoted follow-up",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "boJG84Jcf-4",
+        "film": "Introducing GPT-5",
+        "creator": "OpenAI",
+        "page": "/films/boJG84Jcf-4/",
+        "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+        "startFrame": 2114,
+        "endFrame": 2257,
+        "startSeconds": 70.46666666666667,
+        "endSeconds": 75.26666666666667,
+        "title": "Introducing GPT-5",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "boJG84Jcf-4",
+          "film": "Introducing GPT-5",
+          "creator": "OpenAI",
+          "page": "/films/boJG84Jcf-4/",
+          "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+          "startFrame": 2114,
+          "endFrame": 2257,
+          "startSeconds": 70.46666666666667,
+          "endSeconds": 75.26666666666667,
+          "title": "Introducing GPT-5",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Text selection",
+        "Quoted passage"
+      ],
+      "motion": [
+        "Select",
+        "Quote",
+        "Compose"
+      ],
+      "roles": [
+        "Quoted follow-up"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 144,
+      "posterFrame": 109,
+      "poster": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.4da1789bc691a78139fa.png",
+      "preview": "/components/selected-sentence-to-follow-up/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.51351bdd7347d1ee5f80.mp4",
+      "useCases": [
+        "Ask a question about the exact sentence selected in a draft"
+      ]
+    },
+    {
+      "id": "traveling-highlight-status-phrases",
+      "name": "Traveling Highlight Status Phrases",
+      "type": "Status type",
+      "category": "Kinetic Typography",
+      "description": "A moving band of dark ink passes across each phrase. One stage travels off to the right while the next arrives from the left.",
+      "tags": [
+        "status type",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "boJG84Jcf-4",
+        "film": "Introducing GPT-5",
+        "creator": "OpenAI",
+        "page": "/films/boJG84Jcf-4/",
+        "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+        "startFrame": 574,
+        "endFrame": 710,
+        "startSeconds": 19.133333333333333,
+        "endSeconds": 23.7,
+        "title": "Introducing GPT-5",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "boJG84Jcf-4",
+          "film": "Introducing GPT-5",
+          "creator": "OpenAI",
+          "page": "/films/boJG84Jcf-4/",
+          "video": "https://www.youtube.com/watch?v=boJG84Jcf-4",
+          "startFrame": 574,
+          "endFrame": 710,
+          "startSeconds": 19.133333333333333,
+          "endSeconds": 23.7,
+          "title": "Introducing GPT-5",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Moving highlight",
+        "Centered type"
+      ],
+      "motion": [
+        "Sweep",
+        "Replace"
+      ],
+      "roles": [
+        "Status type"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 137,
+      "posterFrame": 79,
+      "poster": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.56e965f3188d4f058c36.png",
+      "preview": "/components/traveling-highlight-status-phrases/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.3a0dd0ea419d3fc34af6.mp4",
+      "useCases": [
+        "Show changing work stages while an analysis is running"
+      ]
     }
   ]
 }

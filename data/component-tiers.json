@@ -409,5 +409,10 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "assumptions-to-scenario-lines": "pro",
+  "choice-list-to-unified-mode": "pro",
+  "message-color-cycle-and-reply": "pro",
+  "selected-sentence-to-follow-up": "pro",
+  "traveling-highlight-status-phrases": "pro"
 }
