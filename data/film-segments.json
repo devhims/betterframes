@@ -569,5 +569,138 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "bkC265GDMKw": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.041666666666667,
+        "name": "Enter the workspace and reveal its quick actions",
+        "decision": "Reuse",
+        "note": "Agent Onboarding Chat covers the welcome state and suggestions.",
+        "preview": "/components/agent-onboarding-chat/"
+      },
+      {
+        "start": 4.041666666666667,
+        "end": 12.166666666666666,
+        "name": "Daylight Two Color Haze",
+        "decision": "Built",
+        "note": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap.",
+        "preview": "/components/daylight-two-color-haze/",
+        "pick": true,
+        "editorialUse": "Carry several titles and product controls across a bright, colored field",
+        "closestMatch": "Defocused Color Pools"
+      },
+      {
+        "start": 4.041666666666667,
+        "end": 6.125,
+        "name": "Introduce the name and phrase",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal handles the words before the photographic window.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 6.125,
+        "end": 8.208333333333334,
+        "name": "Split Photo Word to Pill",
+        "decision": "Built",
+        "note": "Two pieces of a name flank the photograph as the window pulls back. The picture contracts into a pill and the pieces converge into one readable name.",
+        "preview": "/components/split-photo-word-to-pill/",
+        "pick": true,
+        "editorialUse": "Introduce a compound name around a hero image and finish on the joined name",
+        "closestMatch": "Inline Badge Reel"
+      },
+      {
+        "start": 8.208333333333334,
+        "end": 12.166666666666666,
+        "name": "Stopped Tracks to Continuing Line",
+        "decision": "Built",
+        "note": "Several tracks stop at individual red end marks. The highlighted line travels past their ends as the view follows it into the final claim.",
+        "preview": "/components/stopped-tracks-to-continuing-line/",
+        "pick": true,
+        "editorialUse": "Show where several processes stop while one continues",
+        "closestMatch": "Cache Request Routing Diagram"
+      },
+      {
+        "start": 12.166666666666666,
+        "end": 13.041666666666666,
+        "name": "Four-person call",
+        "decision": "Skip",
+        "note": "The brief source portrait grid establishes the actual meeting and its participants."
+      },
+      {
+        "start": 13.041666666666666,
+        "end": 17.166666666666668,
+        "name": "Approval Button to Sent Phrase",
+        "decision": "Built",
+        "note": "A prepared message gives way to the action subject and an approval button. After the pointer presses it, the same subject becomes a completed phrase.",
+        "preview": "/components/approval-button-to-sent-phrase/",
+        "pick": true,
+        "editorialUse": "Turn a proposed action into a confirmed outcome after explicit approval",
+        "closestMatch": "Connection Approval Sequence"
+      },
+      {
+        "start": 17.166666666666668,
+        "end": 24.083333333333332,
+        "name": "Meeting Context to Executed Task",
+        "decision": "Built",
+        "note": "A typed request receives a meeting context chip. The proposed task appears, gains a check, and is created only after the execution control is pressed.",
+        "preview": "/components/meeting-context-to-executed-task/",
+        "pick": true,
+        "editorialUse": "Show how an action from a specific meeting becomes a checked task and a confirmed creation",
+        "closestMatch": "Meeting Notes to Workback Plan"
+      },
+      {
+        "start": 24.083333333333332,
+        "end": 30.5,
+        "name": "Enabled Sources to Briefing Answer",
+        "decision": "Built",
+        "note": "Connectors are checked in order. After the request, the reply names the materials belonging to the enabled sources.",
+        "preview": "/components/enabled-sources-to-briefing-answer/",
+        "pick": true,
+        "editorialUse": "Demonstrate which enabled inputs support a requested briefing",
+        "closestMatch": "App Connection Checklist"
+      },
+      {
+        "start": 30.5,
+        "end": 33.291666666666664,
+        "name": "Transition to follow-through",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal handles successive centered claims.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 33.291666666666664,
+        "end": 34.166666666666664,
+        "name": "Choose an output format",
+        "decision": "Reuse",
+        "note": "Mention Picker to Send covers the pointer selection. The film shows a row of available actions.",
+        "preview": "https://media.betterframes.dev/component-previews/mention-picker-to-send.6ac41529489f2063ce9c.mp4"
+      },
+      {
+        "start": 34.166666666666664,
+        "end": 39.125,
+        "name": "Cycle through deliverables",
+        "decision": "Reuse",
+        "note": "Accelerating Phrase Headline supplies changing deliverables and their common ending.",
+        "preview": "/components/accelerating-phrase-headline/"
+      },
+      {
+        "start": 39.125,
+        "end": 42.083333333333336,
+        "name": "Customer at work",
+        "decision": "Skip",
+        "note": "The original filmed portrait provides the human closing image."
+      },
+      {
+        "start": 42.083333333333336,
+        "end": 45.25,
+        "name": "Close on the product and action",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the end-card text over the reusable field.",
+        "preview": "/components/masked-text-reveal/"
+      }
+    ]
   }
 }

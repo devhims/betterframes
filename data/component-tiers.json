@@ -409,5 +409,11 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "approval-button-to-sent-phrase": "pro",
+  "daylight-two-color-haze": "pro",
+  "enabled-sources-to-briefing-answer": "pro",
+  "meeting-context-to-executed-task": "pro",
+  "split-photo-word-to-pill": "pro",
+  "stopped-tracks-to-continuing-line": "pro"
 }

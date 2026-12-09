@@ -3063,6 +3063,16 @@
     "sha256": "ca332c518579c9600e291095c22ba3549b335a3dbf1881ff2dcf4534396bdf84",
     "url": "https://media.betterframes.dev/component-previews/app-store-listing-reveal.ca332c518579c9600e29.mp4"
   },
+  "/component-previews/approval-button-to-sent-phrase.mp4": {
+    "fps": 24.0,
+    "frames": 99,
+    "sha256": "d725836dcbf0faf96fb371b20bb0eb137b4e27d7c080f165cc6bb8d4aab81b09",
+    "url": "https://media.betterframes.dev/component-previews/approval-button-to-sent-phrase.d725836dcbf0faf96fb3.mp4"
+  },
+  "/component-previews/approval-button-to-sent-phrase.png": {
+    "sha256": "f2e34c43436ae45305248ba3229b1d013a2cab13582856241f83e0818e8fb995",
+    "url": "https://media.betterframes.dev/component-previews/approval-button-to-sent-phrase.f2e34c43436ae4530524.png"
+  },
   "/component-previews/assistant-status-bubble.mp4": {
     "fps": 60,
     "frames": 136,
@@ -3745,6 +3755,16 @@
     "sha256": "005f802d65ef0b1c93becad166dde37c939be0d22bda03f9fda740a5b2177751",
     "url": "https://media.betterframes.dev/component-previews/day-to-night-laptop-desk.005f802d65ef0b1c93be.mp4"
   },
+  "/component-previews/daylight-two-color-haze.mp4": {
+    "fps": 24.0,
+    "frames": 195,
+    "sha256": "c19645709e489476200951c10234710a774a52aa12e4bcce130ee7f1c133b960",
+    "url": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.c19645709e4894762009.mp4"
+  },
+  "/component-previews/daylight-two-color-haze.png": {
+    "sha256": "9388992292b32f421ca6957fc55dc749448fe3c4a337c6952de4c57d4a7378cf",
+    "url": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.9388992292b32f421ca6.png"
+  },
   "/component-previews/deployment-assistant-reply.jpg": {
     "sha256": "2bc1cb12e85be7f2a0aa728a7ab3ce88f5bb5f181d8d157208e7520b208d1349",
     "url": "https://media.betterframes.dev/component-previews/deployment-assistant-reply.2bc1cb12e85be7f2a0aa.jpg"
@@ -3972,6 +3992,16 @@
     "frames": 34,
     "sha256": "62dffc7ebcf514c055cd484a3faf4403d38283faeaba4973b8d1a595b38dbd9b",
     "url": "https://media.betterframes.dev/component-previews/employee-training-panel.62dffc7ebcf514c055cd.mp4"
+  },
+  "/component-previews/enabled-sources-to-briefing-answer.mp4": {
+    "fps": 24.0,
+    "frames": 154,
+    "sha256": "ca9061c2f32a3a57a5cabd035c915a65d227329f5dfa3b6a2eb35e269be4393a",
+    "url": "https://media.betterframes.dev/component-previews/enabled-sources-to-briefing-answer.ca9061c2f32a3a57a5ca.mp4"
+  },
+  "/component-previews/enabled-sources-to-briefing-answer.png": {
+    "sha256": "73989412d2173d2463b711cda3f0553a1bce97e8316613aee278806a2cdec935",
+    "url": "https://media.betterframes.dev/component-previews/enabled-sources-to-briefing-answer.73989412d2173d2463b7.png"
   },
   "/component-previews/expanding-file-tree.mp4": {
     "fps": 25,
@@ -4578,6 +4608,16 @@
     "frames": 99,
     "sha256": "f08dbc3969a72ecc662205ec00e48102c10a70efecccabf6a543d651f5d6f055",
     "url": "https://media.betterframes.dev/component-previews/media-library-navigation.f08dbc3969a72ecc6622.mp4"
+  },
+  "/component-previews/meeting-context-to-executed-task.mp4": {
+    "fps": 24.0,
+    "frames": 166,
+    "sha256": "1fa364bf9b91b0e61d28fc5010dd20ef975ac02bfa7e5d7b5eee43bc1ed3aed7",
+    "url": "https://media.betterframes.dev/component-previews/meeting-context-to-executed-task.1fa364bf9b91b0e61d28.mp4"
+  },
+  "/component-previews/meeting-context-to-executed-task.png": {
+    "sha256": "1d8015a02a1f0e61960d68ae6f5b5b72bbe4d4f6dfc46cfc080767b377815c51",
+    "url": "https://media.betterframes.dev/component-previews/meeting-context-to-executed-task.1d8015a02a1f0e61960d.png"
   },
   "/component-previews/minimal-single-word-title.jpg": {
     "sha256": "31710ef5b0f90c04c18614d5ab856fd0226efb178544d8799a506a2e52a9b134",
@@ -5431,6 +5471,16 @@
     "sha256": "22e4aea279e549f62fdc0933c061d68a5adf4e9cb2b4853b3661fa461ff83ccf",
     "url": "https://media.betterframes.dev/component-previews/split-action-button-reveal.22e4aea279e549f62fdc.png"
   },
+  "/component-previews/split-photo-word-to-pill.mp4": {
+    "fps": 24.0,
+    "frames": 50,
+    "sha256": "4339049078fcbe447f71f78b247b07ad4f3983d950e5723c1925553964322be9",
+    "url": "https://media.betterframes.dev/component-previews/split-photo-word-to-pill.4339049078fcbe447f71.mp4"
+  },
+  "/component-previews/split-photo-word-to-pill.png": {
+    "sha256": "d690221b2f5958fda321a278dea7385ae564198135a58881db0987884de7f707",
+    "url": "https://media.betterframes.dev/component-previews/split-photo-word-to-pill.d690221b2f5958fda321.png"
+  },
   "/component-previews/split-screen-profile-card.jpg": {
     "sha256": "b816bbd274c9912ff6fb7abf3fed7c8f4ea93fdb379ac0b97446f2df05a64a32",
     "url": "https://media.betterframes.dev/component-previews/split-screen-profile-card.b816bbd274c9912ff6fb.jpg"
@@ -5490,6 +5540,16 @@
     "frames": 180,
     "sha256": "a53bf8e72f86d356d77207a439bd2a1ffb0ef0fdb5a4724c8fce163dcb190501",
     "url": "https://media.betterframes.dev/component-previews/step-sequencer-playhead.a53bf8e72f86d356d772.mp4"
+  },
+  "/component-previews/stopped-tracks-to-continuing-line.mp4": {
+    "fps": 24.0,
+    "frames": 95,
+    "sha256": "4f804e6603d7053621fcc2c557acbc91c9b3142a9e26a923a4672f6ac1b9cb85",
+    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.4f804e6603d7053621fc.mp4"
+  },
+  "/component-previews/stopped-tracks-to-continuing-line.png": {
+    "sha256": "bb193d3b44b9c65f0280ea6c8febc2a7fa4e843be58240d9efb02766bca3cb26",
+    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.bb193d3b44b9c65f0280.png"
   },
   "/component-previews/storefront-builder-prompt.jpg": {
     "sha256": "2acf830df5506556d36c3aa59f19d15d2b819cf7131e69134132d3c0c8845d99",
