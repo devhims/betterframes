@@ -1777,5 +1777,88 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "group-invite-to-member-stack": {
+    "props": {
+      "document": "string",
+      "group": "string",
+      "permission": "string",
+      "members": "string[]",
+      "paper": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "research-ledger-to-saved-report": {
+    "props": {
+      "title": "string",
+      "plan": "string",
+      "batches": "{ label: string; count: number; }[]",
+      "summary": "string",
+      "findings": "string[]",
+      "destination": "string",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "role-badges-to-team-title": {
+    "props": {
+      "roles": "string[]",
+      "headline": "string",
+      "landing": "string",
+      "accent": "string",
+      "ink": "string",
+      "paper": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "source-tabs-to-cited-answer": {
+    "props": {
+      "query": "string",
+      "answer": "string",
+      "sources": "{ name: string; links: string[]; }[]",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "transcript-to-reviewed-notes": {
+    "props": {
+      "meeting": "string",
+      "transcript": "string",
+      "checks": "string[]",
+      "summary": "string",
+      "points": "string[]",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

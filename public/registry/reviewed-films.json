@@ -434,6 +434,20 @@
     ]
   },
   {
+    "id": "y-kM5kD2nm0",
+    "title": "Meet the all-in-one Notion AI for work",
+    "company": "Notion",
+    "page": "/films/y-kM5kD2nm0/",
+    "scope": "Source shot review",
+    "components": [
+      "group-invite-to-member-stack",
+      "research-ledger-to-saved-report",
+      "role-badges-to-team-title",
+      "source-tabs-to-cited-answer",
+      "transcript-to-reviewed-notes"
+    ]
+  },
+  {
     "id": "ref-nectar",
     "title": "Nectar Ren",
     "scope": "Film with extracted components",

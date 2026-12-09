@@ -27432,6 +27432,337 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "group-invite-to-member-stack",
+      "name": "Group Invite to Member Stack",
+      "type": "Sharing workflow",
+      "category": "Product UI & Devices",
+      "description": "A report share control opens a group search. Inviting the selected group collapses the panel and resolves its membership into an overlapping row with an overflow count.",
+      "tags": [
+        "group permissions",
+        "team members",
+        "sharing a report",
+        "avatar overflow",
+        "pro"
+      ],
+      "source": {
+        "id": "y-kM5kD2nm0",
+        "film": "Meet the all-in-one Notion AI for work",
+        "creator": "Notion",
+        "page": "/films/y-kM5kD2nm0/",
+        "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+        "startFrame": 1791,
+        "endFrame": 1931,
+        "startSeconds": 59.7,
+        "endSeconds": 64.4,
+        "title": "Meet the all-in-one Notion AI for work",
+        "company": "Notion"
+      },
+      "sources": [
+        {
+          "id": "y-kM5kD2nm0",
+          "film": "Meet the all-in-one Notion AI for work",
+          "creator": "Notion",
+          "page": "/films/y-kM5kD2nm0/",
+          "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+          "startFrame": 1791,
+          "endFrame": 1931,
+          "startSeconds": 59.7,
+          "endSeconds": 64.4,
+          "title": "Meet the all-in-one Notion AI for work",
+          "company": "Notion"
+        }
+      ],
+      "appearance": [
+        "Group invitation",
+        "Member badges"
+      ],
+      "motion": [
+        "Open",
+        "Invite",
+        "Stack"
+      ],
+      "roles": [
+        "Collaboration",
+        "Handoff"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 141,
+      "posterFrame": 136,
+      "poster": "https://media.betterframes.dev/component-previews/group-invite-to-member-stack.6c7d488d9e09c7094083.png",
+      "preview": "/components/group-invite-to-member-stack/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/group-invite-to-member-stack.84cc64e190a709e338bc.mp4",
+      "useCases": [
+        "Invite field reviewers and verify who now has access to the report"
+      ]
+    },
+    {
+      "id": "research-ledger-to-saved-report",
+      "name": "Research Ledger to Saved Report",
+      "type": "Research report",
+      "category": "Agents & Prompts",
+      "description": "A research ledger counts the records in its incoming batches, lists them by collection and resolves into findings. Saving lifts the same report into a document workspace.",
+      "tags": [
+        "research process",
+        "source count",
+        "evidence report",
+        "save as document",
+        "pro"
+      ],
+      "source": {
+        "id": "y-kM5kD2nm0",
+        "film": "Meet the all-in-one Notion AI for work",
+        "creator": "Notion",
+        "page": "/films/y-kM5kD2nm0/",
+        "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+        "startFrame": 1544,
+        "endFrame": 1790,
+        "startSeconds": 51.46666666666667,
+        "endSeconds": 59.7,
+        "title": "Meet the all-in-one Notion AI for work",
+        "company": "Notion"
+      },
+      "sources": [
+        {
+          "id": "y-kM5kD2nm0",
+          "film": "Meet the all-in-one Notion AI for work",
+          "creator": "Notion",
+          "page": "/films/y-kM5kD2nm0/",
+          "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+          "startFrame": 1544,
+          "endFrame": 1790,
+          "startSeconds": 51.46666666666667,
+          "endSeconds": 59.7,
+          "title": "Meet the all-in-one Notion AI for work",
+          "company": "Notion"
+        }
+      ],
+      "appearance": [
+        "Source ledger",
+        "Report"
+      ],
+      "motion": [
+        "Count",
+        "Resolve",
+        "Save"
+      ],
+      "roles": [
+        "Research",
+        "Deliverable"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 247,
+      "posterFrame": 149,
+      "poster": "https://media.betterframes.dev/component-previews/research-ledger-to-saved-report.ef2058f7c7c98acc42e5.png",
+      "preview": "/components/research-ledger-to-saved-report/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/research-ledger-to-saved-report.bb54f0e7e751fea15148.mp4",
+      "useCases": [
+        "Show how the supporting collections add up before a field report gets saved"
+      ]
+    },
+    {
+      "id": "role-badges-to-team-title",
+      "name": "Role Badges to Team Title",
+      "type": "Team introduction",
+      "category": "Logos & Identity",
+      "description": "Role portraits fan outward from the center, lift together, and make room for a two-line team promise with an underline.",
+      "tags": [
+        "illustrated roles",
+        "team roster",
+        "headline",
+        "identity",
+        "pro"
+      ],
+      "source": {
+        "id": "y-kM5kD2nm0",
+        "film": "Meet the all-in-one Notion AI for work",
+        "creator": "Notion",
+        "page": "/films/y-kM5kD2nm0/",
+        "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+        "startFrame": 29,
+        "endFrame": 133,
+        "startSeconds": 0.9666666666666667,
+        "endSeconds": 4.466666666666667,
+        "title": "Meet the all-in-one Notion AI for work",
+        "company": "Notion"
+      },
+      "sources": [
+        {
+          "id": "y-kM5kD2nm0",
+          "film": "Meet the all-in-one Notion AI for work",
+          "creator": "Notion",
+          "page": "/films/y-kM5kD2nm0/",
+          "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+          "startFrame": 29,
+          "endFrame": 133,
+          "startSeconds": 0.9666666666666667,
+          "endSeconds": 4.466666666666667,
+          "title": "Meet the all-in-one Notion AI for work",
+          "company": "Notion"
+        }
+      ],
+      "appearance": [
+        "Character badges",
+        "Team title"
+      ],
+      "motion": [
+        "Fan out",
+        "Lift",
+        "Underline"
+      ],
+      "roles": [
+        "Opening",
+        "Team introduction"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 105,
+      "posterFrame": 83,
+      "poster": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.9ee2b6efa84a742f2916.png",
+      "preview": "/components/role-badges-to-team-title/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.403c29f22f64c5918e2e.mp4",
+      "useCases": [
+        "Introduce a crew of distinct specialists before revealing its promise"
+      ]
+    },
+    {
+      "id": "source-tabs-to-cited-answer",
+      "name": "Source Tabs to Cited Answer",
+      "type": "Source filtering",
+      "category": "Data & Proof",
+      "description": "A search status gives way to a sourced answer. Cycling the repository tabs replaces its evidence links while keeping the original question and written conclusion in place.",
+      "tags": [
+        "federated search",
+        "citations",
+        "filter by source",
+        "provenance",
+        "pro"
+      ],
+      "source": {
+        "id": "y-kM5kD2nm0",
+        "film": "Meet the all-in-one Notion AI for work",
+        "creator": "Notion",
+        "page": "/films/y-kM5kD2nm0/",
+        "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+        "startFrame": 973,
+        "endFrame": 1261,
+        "startSeconds": 32.43333333333333,
+        "endSeconds": 42.06666666666667,
+        "title": "Meet the all-in-one Notion AI for work",
+        "company": "Notion"
+      },
+      "sources": [
+        {
+          "id": "y-kM5kD2nm0",
+          "film": "Meet the all-in-one Notion AI for work",
+          "creator": "Notion",
+          "page": "/films/y-kM5kD2nm0/",
+          "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+          "startFrame": 973,
+          "endFrame": 1261,
+          "startSeconds": 32.43333333333333,
+          "endSeconds": 42.06666666666667,
+          "title": "Meet the all-in-one Notion AI for work",
+          "company": "Notion"
+        }
+      ],
+      "appearance": [
+        "Source tabs",
+        "Citation rows"
+      ],
+      "motion": [
+        "Search",
+        "Populate",
+        "Filter"
+      ],
+      "roles": [
+        "Retrieval",
+        "Data proof"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 289,
+      "posterFrame": 253,
+      "poster": "https://media.betterframes.dev/component-previews/source-tabs-to-cited-answer.ea4b95a6c2600043949d.png",
+      "preview": "/components/source-tabs-to-cited-answer/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/source-tabs-to-cited-answer.f942dab51772fb071fd2.mp4",
+      "useCases": [
+        "Trace a production answer across multiple repositories while keeping the question in view"
+      ]
+    },
+    {
+      "id": "transcript-to-reviewed-notes",
+      "name": "Transcript to Reviewed Notes",
+      "type": "Meeting capture",
+      "category": "Agents & Prompts",
+      "description": "An audio meter shrinks into a live transcript. A tab change runs a visible review of the conversation before the agreed points settle into a note.",
+      "tags": [
+        "transcription",
+        "meeting evidence",
+        "recap",
+        "audio to notes",
+        "pro"
+      ],
+      "source": {
+        "id": "y-kM5kD2nm0",
+        "film": "Meet the all-in-one Notion AI for work",
+        "creator": "Notion",
+        "page": "/films/y-kM5kD2nm0/",
+        "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+        "startFrame": 412,
+        "endFrame": 710,
+        "startSeconds": 13.733333333333333,
+        "endSeconds": 23.7,
+        "title": "Meet the all-in-one Notion AI for work",
+        "company": "Notion"
+      },
+      "sources": [
+        {
+          "id": "y-kM5kD2nm0",
+          "film": "Meet the all-in-one Notion AI for work",
+          "creator": "Notion",
+          "page": "/films/y-kM5kD2nm0/",
+          "video": "https://www.youtube.com/watch?v=y-kM5kD2nm0",
+          "startFrame": 412,
+          "endFrame": 710,
+          "startSeconds": 13.733333333333333,
+          "endSeconds": 23.7,
+          "title": "Meet the all-in-one Notion AI for work",
+          "company": "Notion"
+        }
+      ],
+      "appearance": [
+        "Audio meter",
+        "Meeting notes"
+      ],
+      "motion": [
+        "Record",
+        "Verify",
+        "Summarize"
+      ],
+      "roles": [
+        "Workflow",
+        "Result"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 299,
+      "posterFrame": 264,
+      "poster": "https://media.betterframes.dev/component-previews/transcript-to-reviewed-notes.2068561500c4e99c4185.png",
+      "preview": "/components/transcript-to-reviewed-notes/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/transcript-to-reviewed-notes.c4875a13ea9602bf22d6.mp4",
+      "useCases": [
+        "Show an archive planning call becoming an agreed list of next steps"
+      ]
     }
   ]
 }
