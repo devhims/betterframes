@@ -569,5 +569,154 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "VwxpmC4zhqo": {
+    "fps": 25,
+    "segments": [
+      {
+        "name": "The same rules and logic",
+        "start": 0.0,
+        "end": 4.24,
+        "decision": "Partial reuse",
+        "note": "The type establishes the opening premise. Four equivalent chart phones lose the dense field of individual banking controls.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Meet Converse Mobile",
+        "start": 4.24,
+        "end": 6.16,
+        "decision": "Partial reuse",
+        "note": "The name resolves against moving light. A study monogram substitutes for the distinctive app icon.",
+        "preview": "/components/symbol-turn-end-card/",
+        "pick": false
+      },
+      {
+        "name": "A customizable banking app",
+        "start": 6.16,
+        "end": 9.88,
+        "decision": "Partial reuse",
+        "note": "A phone and two independently editable lines establish the claim. The long line is too small at delivery size and the generic dashboard carries no account-level proof.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Multiple home screens reveal individual choices",
+        "start": 9.88,
+        "end": 13.84,
+        "decision": "Partial reuse",
+        "note": "Four handsets suggest different homes but their chart layout stays the same. The original moves between distinct banking widgets and themes.",
+        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4",
+        "pick": false
+      },
+      {
+        "name": "Configure the home page",
+        "start": 13.84,
+        "end": 15.92,
+        "decision": "Partial reuse",
+        "note": "The title and configuration entry are present. The cut jumps to an open preferences panel before the original tap.",
+        "preview": "/components/language-settings-panel/",
+        "pick": false
+      },
+      {
+        "name": "Reorder sections and save",
+        "start": 15.92,
+        "end": 18.48,
+        "decision": "Coverage gap",
+        "note": "The original lifts Useful materials from third to first and saves. The first-cut checkboxes change independently while the row order stays fixed.",
+        "preview": "/components/language-settings-panel/",
+        "pick": true
+      },
+      {
+        "name": "Dark handset with a personalized home",
+        "start": 18.48,
+        "end": 20.84,
+        "decision": "Partial reuse",
+        "note": "Light travels behind a turning phone. The rectangular background of the handset layer interrupts the ribbon and the handset face stays light.",
+        "preview": "/components/flowing-ribbon-background/",
+        "pick": false
+      },
+      {
+        "name": "Hide an infrequently used section",
+        "start": 20.84,
+        "end": 23.72,
+        "decision": "Partial reuse",
+        "note": "An unchecked section reads as disabled. The original moves the row across the visible and hidden groups while another row becomes visible.",
+        "preview": "/components/language-settings-panel/",
+        "pick": false
+      },
+      {
+        "name": "Personal comfort comes first",
+        "start": 23.72,
+        "end": 26.0,
+        "decision": "Partial reuse",
+        "note": "The central benefit remains legible on the soft field. Two miniature phones provide less personal context than the people and messages in the source.",
+        "preview": "https://media.betterframes.dev/component-previews/defocused-color-pools.2199642e444b67117374.mp4",
+        "pick": false
+      },
+      {
+        "name": "Switch the home screen to dark mode",
+        "start": 26.0,
+        "end": 28.0,
+        "decision": "Reuse",
+        "note": "A visible switch changes the same handset from light to dark. The prototype inspector supplies a distinct setting for the action.",
+        "preview": "https://media.betterframes.dev/component-previews/comment-to-theme-toggle.6f510a353c56b3456676.mp4",
+        "pick": true
+      },
+      {
+        "name": "A closer look at modern banking",
+        "start": 28.0,
+        "end": 30.16,
+        "decision": "Partial reuse",
+        "note": "A titled handset tilts into frame. Its illustrative trend chart cannot demonstrate the original bank card.",
+        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4",
+        "pick": false
+      },
+      {
+        "name": "Intuitive and enjoyable",
+        "start": 30.16,
+        "end": 32.04,
+        "decision": "Partial reuse",
+        "note": "Two adjectives flank a handset. The source changes from products to a transfer form and includes a third adjective.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Converse Bank breaks the standards",
+        "start": 32.04,
+        "end": 34.0,
+        "decision": "Reuse",
+        "note": "The brand statement resolves at the center against moving light. The cut reveals the full sentence together.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Banking adapts to the individual",
+        "start": 34.0,
+        "end": 37.36,
+        "decision": "Coverage gap",
+        "note": "The duplicate dashboards do not demonstrate different personalized arrangements. The original follows people between widgets and layout choices.",
+        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4",
+        "pick": false
+      },
+      {
+        "name": "Download Converse Mobile",
+        "start": 37.36,
+        "end": 40.12,
+        "decision": "Partial reuse",
+        "note": "The listing and Get action read clearly. The first cut carries unrelated rating and rank facts from the component. The corrected export clears them.",
+        "preview": "/components/app-store-listing-reveal/",
+        "pick": true
+      },
+      {
+        "name": "Your bank your rules",
+        "start": 40.12,
+        "end": 44.04,
+        "decision": "Reuse",
+        "note": "The brand and closing line stay readable through the bright final frame. The study uses a separate typographic monogram.",
+        "preview": "/components/symbol-turn-end-card/",
+        "pick": false
+      }
+    ]
   }
 }
