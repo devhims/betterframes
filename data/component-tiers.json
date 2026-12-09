@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "mention-picker-to-send": "pro",
+  "mention-verb-sendoff": "pro",
+  "reaction-to-review-receipt": "pro",
+  "threaded-request-correction": "pro"
 }

@@ -656,6 +656,19 @@
     ]
   },
   {
+    "id": "SaVTePqaPeM",
+    "title": "Tag @PostHog in Slack",
+    "company": "PostHog",
+    "page": "/films/SaVTePqaPeM/",
+    "scope": "Source shot review",
+    "components": [
+      "mention-picker-to-send",
+      "mention-verb-sendoff",
+      "reaction-to-review-receipt",
+      "threaded-request-correction"
+    ]
+  },
+  {
     "id": "003",
     "title": "TasteGraph",
     "scope": "Film with extracted components",

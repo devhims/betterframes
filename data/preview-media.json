@@ -4579,6 +4579,26 @@
     "sha256": "f08dbc3969a72ecc662205ec00e48102c10a70efecccabf6a543d651f5d6f055",
     "url": "https://media.betterframes.dev/component-previews/media-library-navigation.f08dbc3969a72ecc6622.mp4"
   },
+  "/component-previews/mention-picker-to-send.mp4": {
+    "fps": 30.0,
+    "frames": 145,
+    "sha256": "6ac41529489f2063ce9cd9263ee07394e6fc87fddedbd13e473890e6523b9746",
+    "url": "https://media.betterframes.dev/component-previews/mention-picker-to-send.6ac41529489f2063ce9c.mp4"
+  },
+  "/component-previews/mention-picker-to-send.png": {
+    "sha256": "2c97fc2b9c62bb889b9f4bc161e9af48aa1fd7223fb95cea7ba19363f8c1433d",
+    "url": "https://media.betterframes.dev/component-previews/mention-picker-to-send.2c97fc2b9c62bb889b9f.png"
+  },
+  "/component-previews/mention-verb-sendoff.mp4": {
+    "fps": 30.0,
+    "frames": 228,
+    "sha256": "0ecd7131a7f67da6f7a2dcef8b4be45176ce09ba824de55fb11a49c44c8ec0a8",
+    "url": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.0ecd7131a7f67da6f7a2.mp4"
+  },
+  "/component-previews/mention-verb-sendoff.png": {
+    "sha256": "8387932a0f4ea453152952b339a5c4639a4c57da388fae01dd14b2cc32dbd6d1",
+    "url": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.8387932a0f4ea4531529.png"
+  },
   "/component-previews/minimal-single-word-title.jpg": {
     "sha256": "31710ef5b0f90c04c18614d5ab856fd0226efb178544d8799a506a2e52a9b134",
     "url": "https://media.betterframes.dev/component-previews/minimal-single-word-title.31710ef5b0f90c04c186.jpg"
@@ -5119,6 +5139,16 @@
     "sha256": "9c3feafc92ad4bc1ccdfc1dabee51034a06c4e7f08110493bde9dfa7210e0af7",
     "url": "https://media.betterframes.dev/component-previews/raycast-wordmark-reveal.9c3feafc92ad4bc1ccdf.mp4"
   },
+  "/component-previews/reaction-to-review-receipt.mp4": {
+    "fps": 30.0,
+    "frames": 228,
+    "sha256": "b5510a80480584eaf7b21bce9d8d8679eb35164fd1b6781b809b60a95f12211a",
+    "url": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.b5510a80480584eaf7b2.mp4"
+  },
+  "/component-previews/reaction-to-review-receipt.png": {
+    "sha256": "8b5b7137f75ba466eaaa16522479baaa26aedbdbcbce217571e4868a4a6eb2cb",
+    "url": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.8b5b7137f75ba466eaaa.png"
+  },
   "/component-previews/receding-window-stack.mp4": {
     "fps": 29.97002997002997,
     "frames": 52,
@@ -5654,6 +5684,16 @@
     "frames": 177,
     "sha256": "0057fa315d936fccda7f5429f3099d014bf1ac5c11efa86379c4cff1e2c84584",
     "url": "https://media.betterframes.dev/component-previews/terminal-wordmark-intro.0057fa315d936fccda7f.mp4"
+  },
+  "/component-previews/threaded-request-correction.mp4": {
+    "fps": 30.0,
+    "frames": 362,
+    "sha256": "11cb3ee645806f4472570b0b5858c27cd6f0f5372a8a1922b22121192aba5c14",
+    "url": "https://media.betterframes.dev/component-previews/threaded-request-correction.11cb3ee645806f447257.mp4"
+  },
+  "/component-previews/threaded-request-correction.png": {
+    "sha256": "72fb05d7a54410c889fc302eb72d975414aace06779ee5f1bf2bbea64df39bd8",
+    "url": "https://media.betterframes.dev/component-previews/threaded-request-correction.72fb05d7a54410c889fc.png"
   },
   "/component-previews/three-step-travel-workflow.mp4": {
     "fps": 25,

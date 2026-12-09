@@ -27432,6 +27432,271 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "mention-picker-to-send",
+      "name": "Mention Picker to Send",
+      "type": "Messaging walkthrough",
+      "category": "Product UI & Devices",
+      "description": "Typing a mention opens a filtered roster above a floating composer. Selection converts the typed query into a colored token before the request finishes and sends.",
+      "tags": [
+        "mention lookup",
+        "autocomplete",
+        "tag teammate",
+        "send request",
+        "pro"
+      ],
+      "source": {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 0,
+        "endFrame": 144,
+        "startSeconds": 0,
+        "endSeconds": 4.833333333333333,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      },
+      "sources": [
+        {
+          "id": "SaVTePqaPeM",
+          "film": "Tag @PostHog in Slack",
+          "creator": "PostHog",
+          "page": "/films/SaVTePqaPeM/",
+          "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+          "startFrame": 0,
+          "endFrame": 144,
+          "startSeconds": 0,
+          "endSeconds": 4.833333333333333,
+          "title": "Tag @PostHog in Slack",
+          "company": "PostHog"
+        }
+      ],
+      "appearance": [
+        "Composer",
+        "Autocomplete"
+      ],
+      "motion": [
+        "Type",
+        "Filter",
+        "Send"
+      ],
+      "roles": [
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 145,
+      "posterFrame": 62,
+      "poster": "https://media.betterframes.dev/component-previews/mention-picker-to-send.2c97fc2b9c62bb889b9f.png",
+      "preview": "/components/mention-picker-to-send/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/mention-picker-to-send.6ac41529489f2063ce9c.mp4",
+      "useCases": [
+        "Show a project coordinator selecting the right specialist before sending a request"
+      ]
+    },
+    {
+      "id": "mention-verb-sendoff",
+      "name": "Mention Verb Sendoff",
+      "type": "Closing message",
+      "category": "Kinetic Typography",
+      "description": "A typed lead and a colored mention hold still while a short sequence of verbs replaces the last word. A final send clears the composer to reveal the underlying shot.",
+      "tags": [
+        "closing message",
+        "capability roundup",
+        "cycling words",
+        "mention token",
+        "pro"
+      ],
+      "source": {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 1527,
+        "endFrame": 1754,
+        "startSeconds": 50.9,
+        "endSeconds": 58.5,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      },
+      "sources": [
+        {
+          "id": "SaVTePqaPeM",
+          "film": "Tag @PostHog in Slack",
+          "creator": "PostHog",
+          "page": "/films/SaVTePqaPeM/",
+          "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+          "startFrame": 1527,
+          "endFrame": 1754,
+          "startSeconds": 50.9,
+          "endSeconds": 58.5,
+          "title": "Tag @PostHog in Slack",
+          "company": "PostHog"
+        }
+      ],
+      "appearance": [
+        "Inline mention",
+        "Composer"
+      ],
+      "motion": [
+        "Type",
+        "Cycle",
+        "Clear"
+      ],
+      "roles": [
+        "End card",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 228,
+      "posterFrame": 135,
+      "poster": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.8387932a0f4ea4531529.png",
+      "preview": "/components/mention-verb-sendoff/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.0ecd7131a7f67da6f7a2.mp4",
+      "useCases": [
+        "Close a gallery film by cycling through tasks its assistant can perform"
+      ]
+    },
+    {
+      "id": "reaction-to-review-receipt",
+      "name": "Reaction to Review Receipt",
+      "type": "Collaboration walkthrough",
+      "category": "Product UI & Devices",
+      "description": "A reaction increments under a linked update. The referenced review fills the frame, scrolls to a checklist and approval action, then returns to the thread with the reaction intact.",
+      "tags": [
+        "approval receipt",
+        "link preview",
+        "thread context",
+        "social reaction",
+        "pro"
+      ],
+      "source": {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 951,
+        "endFrame": 1178,
+        "startSeconds": 31.7,
+        "endSeconds": 39.3,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      },
+      "sources": [
+        {
+          "id": "SaVTePqaPeM",
+          "film": "Tag @PostHog in Slack",
+          "creator": "PostHog",
+          "page": "/films/SaVTePqaPeM/",
+          "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+          "startFrame": 951,
+          "endFrame": 1178,
+          "startSeconds": 31.7,
+          "endSeconds": 39.3,
+          "title": "Tag @PostHog in Slack",
+          "company": "PostHog"
+        }
+      ],
+      "appearance": [
+        "Thread",
+        "Checklist"
+      ],
+      "motion": [
+        "React",
+        "Zoom",
+        "Return"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Workflow"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 228,
+      "posterFrame": 134,
+      "poster": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.8b5b7137f75ba466eaaa.png",
+      "preview": "/components/reaction-to-review-receipt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.b5510a80480584eaf7b2.mp4",
+      "useCases": [
+        "Take a viewer from a teammate’s reaction to a checked production proof and back to the same conversation"
+      ]
+    },
+    {
+      "id": "threaded-request-correction",
+      "name": "Threaded Request Correction",
+      "type": "Collaboration walkthrough",
+      "category": "Agents & Prompts",
+      "description": "A reply count opens a side thread beside the original request. A second teammate corrects the brief while a task is in progress, and the assistant acknowledges the change before approval.",
+      "tags": [
+        "collaboration",
+        "correct request",
+        "threaded approval",
+        "reply count",
+        "pro"
+      ],
+      "source": {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 287,
+        "endFrame": 648,
+        "startSeconds": 9.566666666666666,
+        "endSeconds": 21.633333333333333,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      },
+      "sources": [
+        {
+          "id": "SaVTePqaPeM",
+          "film": "Tag @PostHog in Slack",
+          "creator": "PostHog",
+          "page": "/films/SaVTePqaPeM/",
+          "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+          "startFrame": 287,
+          "endFrame": 648,
+          "startSeconds": 9.566666666666666,
+          "endSeconds": 21.633333333333333,
+          "title": "Tag @PostHog in Slack",
+          "company": "PostHog"
+        }
+      ],
+      "appearance": [
+        "Thread",
+        "Activity"
+      ],
+      "motion": [
+        "Open",
+        "Type",
+        "Scroll"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Workflow"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 362,
+      "posterFrame": 222,
+      "poster": "https://media.betterframes.dev/component-previews/threaded-request-correction.72fb05d7a54410c889fc.png",
+      "preview": "/components/threaded-request-correction/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/threaded-request-correction.11cb3ee645806f447257.mp4",
+      "useCases": [
+        "Explain how a curator can correct a labeling brief inside an active thread"
+      ]
     }
   ]
 }
