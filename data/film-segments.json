@@ -569,5 +569,135 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "uouNjFuJ3QU": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.6693333333333333,
+        "name": "Adobe brand and title frame",
+        "decision": "Skip",
+        "note": "The opening wordmark clears through a short brand-colored frame."
+      },
+      {
+        "start": 2.6693333333333333,
+        "end": 4.838166666666666,
+        "name": "Product-name reel",
+        "decision": "Reuse",
+        "note": "Rolling Word Slot covers the changing product name between stationary words.",
+        "preview": "/components/rolling-word-slot/"
+      },
+      {
+        "start": 4.838166666666666,
+        "end": 6.965291666666666,
+        "name": "Photo feature title",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal covers the short feature statement.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 6.965291666666666,
+        "end": 10.385375,
+        "name": "Attached photo and request",
+        "decision": "Reuse",
+        "note": "Design Review Prompt already pairs the request with a thumbnail.",
+        "preview": "/components/design-review-prompt/"
+      },
+      {
+        "start": 10.385375,
+        "end": 13.26325,
+        "name": "Photo Choice to Exposure",
+        "decision": "Built",
+        "note": "The selected variant expands before the floating exposure slider changes its pixels.",
+        "preview": "/components/photo-choice-to-exposure/",
+        "pick": true,
+        "editorialUse": "Compare two grades of a portrait and brighten the one selected",
+        "closestMatch": "Live Hue Picker"
+      },
+      {
+        "start": 13.26325,
+        "end": 18.643625,
+        "name": "Choose a comic treatment",
+        "decision": "Reuse",
+        "note": "The same gallery-to-adjustment sequence returns with effect strength in place of exposure. The reference treatment affects a background mask."
+      },
+      {
+        "start": 18.643625,
+        "end": 23.148124999999997,
+        "name": "Design application and title",
+        "decision": "Reuse",
+        "note": "The product-name reel introduces the next feature by changing only the central word."
+      },
+      {
+        "start": 23.148124999999997,
+        "end": 26.735041666666664,
+        "name": "Prompt and template choices",
+        "decision": "Reuse",
+        "note": "Poster Design Prompt covers the posted brief. Template Shelf Extraction covers choosing a design before editing.",
+        "preview": "/components/poster-design-prompt/"
+      },
+      {
+        "start": 26.735041666666664,
+        "end": 35.660624999999996,
+        "name": "Two-Pass Poster Revision",
+        "decision": "Built",
+        "note": "The text and date update first. A separate request changes the image and the camera returns to the whole poster.",
+        "preview": "/components/two-pass-poster-revision/",
+        "pick": true,
+        "editorialUse": "Demonstrate revising the copy and hero image of an event poster independently",
+        "closestMatch": "Poster Design Prompt"
+      },
+      {
+        "start": 35.660624999999996,
+        "end": 39.70633333333333,
+        "name": "Document application and title",
+        "decision": "Reuse",
+        "note": "The same rolling-name lockup leads into the document feature."
+      },
+      {
+        "start": 39.70633333333333,
+        "end": 42.667624999999994,
+        "name": "Combine files request",
+        "decision": "Reuse",
+        "note": "The compact attached-tool composer repeats the request treatment."
+      },
+      {
+        "start": 42.667624999999994,
+        "end": 47.422374999999995,
+        "name": "Document Merge Tray",
+        "decision": "Built",
+        "note": "Filenames arrive inside the drop zone, become separate thumbnails and change order before converging into one packet.",
+        "preview": "/components/document-merge-tray/",
+        "pick": true,
+        "editorialUse": "Gather application pages and move the portfolio ahead of the reference letters",
+        "closestMatch": "Expanding File Tree"
+      },
+      {
+        "start": 47.422374999999995,
+        "end": 53.803749999999994,
+        "name": "Inline Letter Edit",
+        "decision": "Built",
+        "note": "An edit request becomes a formatting palette. The actual recipient changes and the edited first page settles over its packet.",
+        "preview": "/components/inline-letter-edit/",
+        "pick": true,
+        "editorialUse": "Personalize a form letter while retaining its typesetting and surrounding pages",
+        "closestMatch": "Inline Calendar Popover"
+      },
+      {
+        "start": 53.803749999999994,
+        "end": 56.30625,
+        "name": "Three app names return",
+        "decision": "Reuse",
+        "note": "The product-name reel cycles through the tools shown in the film."
+      },
+      {
+        "start": 56.30625,
+        "end": 58.51679166666666,
+        "name": "Try now and partner logos",
+        "decision": "Skip",
+        "note": "The closing CTA and paired marks are specific to the release."
+      }
+    ]
   }
 }
