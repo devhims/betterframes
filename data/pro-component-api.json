@@ -1777,5 +1777,91 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "drifting-pigment-field": {
+    "props": {
+      "cool": "string",
+      "warm": "string",
+      "offset": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "ensemble-preset-to-voice-roster": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "card": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "patches": "{ id: string; name: string; voices: { id: string; name: string; shape: string; color: string; hz: number; gain: number; }[]; }[]",
+      "selected": "string",
+      "heading": "string",
+      "empty": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "horizon-stroke-title": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "card": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "word": "string",
+      "landscape": "string",
+      "images": "{}",
+      "stroke": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "three-voice-sculpture-audition": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "card": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "patches": "{ id: string; name: string; voices: { id: string; name: string; shape: string; color: string; hz: number; gain: number; }[]; }[]",
+      "selected": "string",
+      "landscape": "string",
+      "images": "{}",
+      "empty": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "turning-stone-caption": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "card": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "shape": "string",
+      "stoneColor": "string",
+      "first": "string",
+      "second": "string",
+      "turn": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

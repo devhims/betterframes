@@ -569,5 +569,136 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "rA7jwytz6bs": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 11.04,
+        "name": "Drifting Pigment Field",
+        "decision": "Built",
+        "note": "Broad pools of color drift under a finer moving grain. Thin pigment lines collect at uneven edges. Two inks and a phase control preserve the soft periodic movement.",
+        "preview": "/components/drifting-pigment-field/",
+        "pick": true,
+        "editorialUse": "Move a granulated wash under quiet editorial copy or an instrument demonstration",
+        "closestMatch": "Defocused Color Pools"
+      },
+      {
+        "start": 0.0,
+        "end": 7.24,
+        "name": "Opening statement across pigment",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the opening phrase and its second clause.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 7.24,
+        "end": 11.04,
+        "name": "First ensemble appears over the wash",
+        "decision": "Reuse",
+        "note": "Three Voice Sculpture Audition shows the independent voices. Product Detail Zoom supplies the product reveal.",
+        "preview": "/components/three-voice-sculpture-audition/"
+      },
+      {
+        "start": 11.04,
+        "end": 15.08,
+        "name": "Landscape and release lettering",
+        "decision": "Reuse",
+        "note": "Horizon Stroke Title supplies the line-drawn signature. Use the larger sculpture from Turning Stone Caption behind the title.",
+        "preview": "/components/horizon-stroke-title/"
+      },
+      {
+        "start": 15.08,
+        "end": 22.0,
+        "name": "Turning Stone Caption",
+        "decision": "Built",
+        "note": "An extruded solid approaches and turns around its vertical axis. Its far face and inner opening change on screen while the first caption holds position and gives way to the second.",
+        "preview": "/components/turning-stone-caption/",
+        "pick": true,
+        "editorialUse": "Describe a material while its cutout and side faces turn behind stationary words",
+        "closestMatch": "Product Detail Zoom"
+      },
+      {
+        "start": 22.0,
+        "end": 25.32,
+        "name": "Three Voice Sculpture Audition",
+        "decision": "Built",
+        "note": "The selected patch provides up to three tonal voices. Each has a named sculpture, a repeating accent and a level bar driven by the same envelope as its audio. The sample preview carries an original synthesized phrase.",
+        "preview": "/components/three-voice-sculpture-audition/",
+        "pick": true,
+        "editorialUse": "Audition an editable chord while identifying the tone and intensity of every voice",
+        "closestMatch": "Orbit Timbre Pad"
+      },
+      {
+        "start": 25.32,
+        "end": 27.92,
+        "name": "Layered rhythm and world sounds",
+        "decision": "Reuse",
+        "note": "Turning Stone Caption supports the linked ensemble statement over geometry.",
+        "preview": "/components/turning-stone-caption/"
+      },
+      {
+        "start": 27.92,
+        "end": 29.8,
+        "name": "A second preset on the main instrument",
+        "decision": "Reuse",
+        "note": "Three Voice Sculpture Audition supplies the second ensemble with replacement patch data.",
+        "preview": "/components/three-voice-sculpture-audition/"
+      },
+      {
+        "start": 29.8,
+        "end": 35.08,
+        "name": "Changing instruments and shapes frame the light",
+        "decision": "Reuse",
+        "note": "Turning Stone Caption supports a sequence of authored solids. The separation between two large foreground stones can be staged by layering two transparent instances.",
+        "preview": "/components/turning-stone-caption/"
+      },
+      {
+        "start": 35.08,
+        "end": 37.96,
+        "name": "Instrument returns between floating forms",
+        "decision": "Reuse",
+        "note": "Three Voice Sculpture Audition supplies the instrument, with Turning Stone Caption as a transparent foreground.",
+        "preview": "/components/three-voice-sculpture-audition/"
+      },
+      {
+        "start": 37.96,
+        "end": 39.44,
+        "name": "Full-scene message",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the short message over a warm Drifting Pigment Field.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 39.44,
+        "end": 42.36,
+        "name": "Ensemble Preset to Voice Roster",
+        "decision": "Built",
+        "note": "An ensemble name is selected from a library. Its roster shows the names and individual sculptures from that preset. Selection timing is authored across the source edit between the two browser views.",
+        "preview": "/components/ensemble-preset-to-voice-roster/",
+        "pick": true,
+        "editorialUse": "Expose exactly which voices are in a selected ensemble preset",
+        "closestMatch": "Replace One Instrument Layer"
+      },
+      {
+        "start": 42.36,
+        "end": 48.0,
+        "name": "Horizon Stroke Title",
+        "decision": "Built",
+        "note": "A slow pullback leaves a readable horizon as independent monoline letters trace on and hold. The landscape and title are replaceable separately. The geometric uppercase alphabet is drawn for this component.",
+        "preview": "/components/horizon-stroke-title/",
+        "pick": true,
+        "editorialUse": "Reveal a short maker name a stroke at a time over a landscape plate",
+        "closestMatch": "Looping Stroke Status Mark"
+      },
+      {
+        "start": 48.0,
+        "end": 54.88,
+        "name": "Publisher logo on black",
+        "decision": "Skip",
+        "note": "The official instrument publisher signature holds to the end."
+      }
+    ]
   }
 }

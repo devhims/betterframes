@@ -8767,5 +8767,329 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "drifting-pigment-field",
+    "name": "Drifting Pigment Field",
+    "type": "Motion background",
+    "category": "Backgrounds",
+    "description": "Broad pools of color drift under a finer moving grain. Thin pigment lines collect at uneven edges. Two inks and a phase control preserve the soft periodic movement.",
+    "tags": [
+      "motion background",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "rA7jwytz6bs",
+      "film": "Introducing Odes | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/rA7jwytz6bs/",
+      "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+      "startFrame": 0,
+      "endFrame": 275,
+      "startSeconds": 0,
+      "endSeconds": 11.04,
+      "title": "Introducing Odes | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "rA7jwytz6bs",
+        "film": "Introducing Odes | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/rA7jwytz6bs/",
+        "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+        "startFrame": 0,
+        "endFrame": 275,
+        "startSeconds": 0,
+        "endSeconds": 11.04,
+        "title": "Introducing Odes | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Pigment granulation",
+      "Soft ink boundaries"
+    ],
+    "motion": [
+      "Pool",
+      "Drift",
+      "Loop"
+    ],
+    "roles": [
+      "Motion background"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 276,
+    "posterFrame": 93,
+    "poster": "/component-previews/drifting-pigment-field.png",
+    "preview": "/components/drifting-pigment-field/",
+    "tier": "pro",
+    "clip": "/component-previews/drifting-pigment-field.mp4",
+    "useCases": [
+      "Move a granulated wash under quiet editorial copy or an instrument demonstration"
+    ]
+  },
+  {
+    "id": "ensemble-preset-to-voice-roster",
+    "name": "Ensemble Preset to Voice Roster",
+    "type": "Instrument preset choice",
+    "category": "Product UI & Devices",
+    "description": "An ensemble name is selected from a library. Its roster shows the names and individual sculptures from that preset. Selection timing is authored across the source edit between the two browser views.",
+    "tags": [
+      "instrument preset choice",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "rA7jwytz6bs",
+      "film": "Introducing Odes | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/rA7jwytz6bs/",
+      "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+      "startFrame": 986,
+      "endFrame": 1058,
+      "startSeconds": 39.44,
+      "endSeconds": 42.36,
+      "title": "Introducing Odes | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "rA7jwytz6bs",
+        "film": "Introducing Odes | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/rA7jwytz6bs/",
+        "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+        "startFrame": 986,
+        "endFrame": 1058,
+        "startSeconds": 39.44,
+        "endSeconds": 42.36,
+        "title": "Introducing Odes | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Preset list",
+      "Voice roster"
+    ],
+    "motion": [
+      "Select",
+      "Populate",
+      "Hold"
+    ],
+    "roles": [
+      "Instrument preset choice"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 73,
+    "posterFrame": 53,
+    "poster": "/component-previews/ensemble-preset-to-voice-roster.png",
+    "preview": "/components/ensemble-preset-to-voice-roster/",
+    "tier": "pro",
+    "clip": "/component-previews/ensemble-preset-to-voice-roster.mp4",
+    "useCases": [
+      "Expose exactly which voices are in a selected ensemble preset"
+    ]
+  },
+  {
+    "id": "horizon-stroke-title",
+    "name": "Horizon Stroke Title",
+    "type": "Landscape title reveal",
+    "category": "Kinetic Typography",
+    "description": "A slow pullback leaves a readable horizon as independent monoline letters trace on and hold. The landscape and title are replaceable separately. The geometric uppercase alphabet is drawn for this component.",
+    "tags": [
+      "landscape title reveal",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "rA7jwytz6bs",
+      "film": "Introducing Odes | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/rA7jwytz6bs/",
+      "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+      "startFrame": 1059,
+      "endFrame": 1199,
+      "startSeconds": 42.36,
+      "endSeconds": 48,
+      "title": "Introducing Odes | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "rA7jwytz6bs",
+        "film": "Introducing Odes | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/rA7jwytz6bs/",
+        "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+        "startFrame": 1059,
+        "endFrame": 1199,
+        "startSeconds": 42.36,
+        "endSeconds": 48,
+        "title": "Introducing Odes | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Monoline capitals",
+      "Landscape plate"
+    ],
+    "motion": [
+      "Trace",
+      "Pull back",
+      "Hold"
+    ],
+    "roles": [
+      "Landscape title reveal"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 141,
+    "posterFrame": 104,
+    "poster": "/component-previews/horizon-stroke-title.png",
+    "preview": "/components/horizon-stroke-title/",
+    "tier": "pro",
+    "clip": "/component-previews/horizon-stroke-title.mp4",
+    "useCases": [
+      "Reveal a short maker name a stroke at a time over a landscape plate"
+    ]
+  },
+  {
+    "id": "three-voice-sculpture-audition",
+    "name": "Three Voice Sculpture Audition",
+    "type": "Instrument ensemble",
+    "category": "Product UI & Devices",
+    "description": "The selected patch provides up to three tonal voices. Each has a named sculpture, a repeating accent and a level bar driven by the same envelope as its audio. The sample preview carries an original synthesized phrase.",
+    "tags": [
+      "instrument ensemble",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "rA7jwytz6bs",
+      "film": "Introducing Odes | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/rA7jwytz6bs/",
+      "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+      "startFrame": 550,
+      "endFrame": 632,
+      "startSeconds": 22,
+      "endSeconds": 25.32,
+      "title": "Introducing Odes | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "rA7jwytz6bs",
+        "film": "Introducing Odes | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/rA7jwytz6bs/",
+        "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+        "startFrame": 550,
+        "endFrame": 632,
+        "startSeconds": 22,
+        "endSeconds": 25.32,
+        "title": "Introducing Odes | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Sculptural voices",
+      "Level meters"
+    ],
+    "motion": [
+      "Audition",
+      "Pulse",
+      "Turn"
+    ],
+    "roles": [
+      "Instrument ensemble"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 83,
+    "posterFrame": 48,
+    "poster": "/component-previews/three-voice-sculpture-audition.png",
+    "preview": "/components/three-voice-sculpture-audition/",
+    "tier": "pro",
+    "clip": "/component-previews/three-voice-sculpture-audition.mp4",
+    "useCases": [
+      "Audition an editable chord while identifying the tone and intensity of every voice"
+    ]
+  },
+  {
+    "id": "turning-stone-caption",
+    "name": "Turning Stone Caption",
+    "type": "Sculptural title",
+    "category": "Kinetic Typography",
+    "description": "An extruded solid approaches and turns around its vertical axis. Its far face and inner opening change on screen while the first caption holds position and gives way to the second.",
+    "tags": [
+      "sculptural title",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "rA7jwytz6bs",
+      "film": "Introducing Odes | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/rA7jwytz6bs/",
+      "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+      "startFrame": 377,
+      "endFrame": 549,
+      "startSeconds": 15.08,
+      "endSeconds": 22,
+      "title": "Introducing Odes | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "rA7jwytz6bs",
+        "film": "Introducing Odes | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/rA7jwytz6bs/",
+        "video": "https://www.youtube.com/watch?v=rA7jwytz6bs",
+        "startFrame": 377,
+        "endFrame": 549,
+        "startSeconds": 15.08,
+        "endSeconds": 22,
+        "title": "Introducing Odes | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Extruded solid",
+      "Fixed caption"
+    ],
+    "motion": [
+      "Turn",
+      "Advance",
+      "Replace"
+    ],
+    "roles": [
+      "Sculptural title"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 173,
+    "posterFrame": 53,
+    "poster": "/component-previews/turning-stone-caption.png",
+    "preview": "/components/turning-stone-caption/",
+    "tier": "pro",
+    "clip": "/component-previews/turning-stone-caption.mp4",
+    "useCases": [
+      "Describe a material while its cutout and side faces turn behind stationary words"
+    ]
   }
 ]
