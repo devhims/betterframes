@@ -569,5 +569,124 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "DyDa7QpSf40": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.52,
+        "name": "Opening question in three cuts",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal covers the brief phrases. The cuts change scale to punch the last words."
+      },
+      {
+        "start": 2.52,
+        "end": 8.96,
+        "name": "Portfolio and specimen montage",
+        "decision": "Skip",
+        "note": "The campaign cuts among complete example designs. Individual illustrations, patterns and lettering are campaign artwork."
+      },
+      {
+        "start": 8.96,
+        "end": 10.4,
+        "name": "From your browser",
+        "decision": "Reuse",
+        "note": "The condensed black title continues the opening text treatment."
+      },
+      {
+        "start": 10.4,
+        "end": 15.8,
+        "name": "Design canvas and poster-detail tour",
+        "decision": "Reuse",
+        "note": "Glowing Canvas Edge Reveal covers the canvas entry. The following crops inspect a specific poster and barcode."
+      },
+      {
+        "start": 15.8,
+        "end": 16.96,
+        "name": "Feature intertitle",
+        "decision": "Reuse",
+        "note": "The same stacked type introduces the vector tools."
+      },
+      {
+        "start": 16.96,
+        "end": 19.36,
+        "name": "Bézier Letter Pullback",
+        "decision": "Built",
+        "note": "The two black handle ends control the crown of the O. The camera retreats until the O reads within the whole word.",
+        "preview": "/components/bezier-letter-pullback/",
+        "pick": true,
+        "editorialUse": "Demonstrate a vector tangent adjustment and reveal the larger title it belongs to",
+        "closestMatch": "Perspective Text Warp"
+      },
+      {
+        "start": 19.36,
+        "end": 22.28,
+        "name": "Generate any design",
+        "decision": "Reuse",
+        "note": "Poster Design Prompt covers the creative prompt. Examples of generated work change behind it."
+      },
+      {
+        "start": 22.28,
+        "end": 26.4,
+        "name": "Fonts and type specimens",
+        "decision": "Reuse",
+        "note": "Website Showcase Grid covers the specimen wall behind a title. The individual type treatments are portfolio assets."
+      },
+      {
+        "start": 26.4,
+        "end": 28.96,
+        "name": "Poster texture controls",
+        "decision": "Skip",
+        "note": "Quick cuts move among the editor rails and texture thumbnails without settling on a distinct applied result."
+      },
+      {
+        "start": 28.96,
+        "end": 33.64,
+        "name": "Artboard Word Chase",
+        "decision": "Built",
+        "note": "The camera leaves one readable word for the next across unequal boards. A pointer follows the reading direction.",
+        "preview": "/components/artboard-word-chase/",
+        "pick": true,
+        "editorialUse": "Write a short campaign idea across different-sized brand deliverables",
+        "closestMatch": "Website Showcase Grid"
+      },
+      {
+        "start": 33.4,
+        "end": 37.2,
+        "name": "Collaborator Artwork Review",
+        "decision": "Built",
+        "note": "Several pointers converge on actual art regions, make selections on the next proof and leave a note at the stack.",
+        "preview": "/components/collaborator-artwork-review/",
+        "pick": true,
+        "editorialUse": "Show collaborators marking up a graphic, reviewing its packaging and commenting on the proof",
+        "closestMatch": "Timecoded Review Comment Pins"
+      },
+      {
+        "start": 37.2,
+        "end": 38.64,
+        "name": "Made for designers",
+        "decision": "Reuse",
+        "note": "The black title continues the condensed intertitle style."
+      },
+      {
+        "start": 38.64,
+        "end": 41.48,
+        "name": "Blank Artboard to Template Wall",
+        "decision": "Built",
+        "note": "The selected blank canvas becomes the center of the template wall. The wall darkens and clears beneath a second headline.",
+        "preview": "/components/blank-artboard-to-template-wall/",
+        "pick": true,
+        "editorialUse": "Contrast a blank project with a ready-made library of starting points",
+        "closestMatch": "Website Showcase Grid"
+      },
+      {
+        "start": 41.48,
+        "end": 45.0,
+        "name": "Start for free and Kittl lockup",
+        "decision": "Skip",
+        "note": "The CTA clears to a close-up of the custom K before the complete wordmark holds."
+      }
+    ]
   }
 }

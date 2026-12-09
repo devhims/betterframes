@@ -6,6 +6,7 @@ export const fontCatalog: {name:string; src:string; license:string; role:string;
   {...inter, name:'Inter', role:'Interface text', opticalSize:14, sampleWeight:400},
   {...geist, name:'Geist', role:'Geometric sans', src:'/video2ctx/Geist.woff2', sampleWeight:500},
   {name:'DM Sans', role:'Rounded sans', src:'/fonts/dmsans/variable.woff2', license:'/fonts/dmsans/OFL.txt', weights:[100,1000], sampleWeight:500},
+  {name:'Anton', role:'Condensed display', src:'/fonts/anton/400.woff2', license:'/fonts/anton/OFL.txt', weights:[400,400], sampleWeight:400},
   {name:'Bricolage Grotesque', role:'Expressive display', src:'/fonts/bricolagegrotesque/variable.woff2', license:'/fonts/bricolagegrotesque/OFL.txt', weights:[200,800], sampleWeight:700},
   {name:'Barlow Condensed', role:'Condensed headlines', src:'/fonts/barlowcondensed/600.woff2', license:'/fonts/barlowcondensed/OFL.txt', weights:[600,600], sampleWeight:600},
   {name:'Instrument Serif', role:'Editorial serif', src:'/fonts/instrumentserif/400.woff2', license:'/fonts/instrumentserif/OFL.txt', weights:[400,400], sampleWeight:400},

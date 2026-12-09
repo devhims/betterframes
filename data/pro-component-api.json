@@ -1777,5 +1777,63 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "artboard-word-chase": {
+    "props": {
+      "boards": "({ word: string; label: string; color: string; art?: undefined; ink?: undefined; } | { word: string; label: string; art: string; ink: string; color?: undefined; })[]",
+      "images": "{}",
+      "background": "string",
+      "cursor": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "bezier-letter-pullback": {
+    "props": {
+      "prefix": "string",
+      "suffix": "string",
+      "secondLine": "string",
+      "background": "string",
+      "ink": "string",
+      "controls": "string",
+      "bend": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "blank-artboard-to-template-wall": {
+    "props": {
+      "opening": "string[]",
+      "ending": "string[]",
+      "background": "string",
+      "selection": "string",
+      "images": "{}",
+      "templates": "({ title: string; bg: string; ink: string; art?: undefined; } | { art: string; title?: undefined; bg?: undefined; ink?: undefined; })[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "collaborator-artwork-review": {
+    "props": {
+      "images": "{}",
+      "projects": "string[]",
+      "background": "string",
+      "note": "string",
+      "people": "{ name: string; color: string; x: number; y: number; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

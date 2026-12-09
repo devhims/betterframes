@@ -3063,6 +3063,16 @@
     "sha256": "ca332c518579c9600e291095c22ba3549b335a3dbf1881ff2dcf4534396bdf84",
     "url": "https://media.betterframes.dev/component-previews/app-store-listing-reveal.ca332c518579c9600e29.mp4"
   },
+  "/component-previews/artboard-word-chase.mp4": {
+    "fps": 25.0,
+    "frames": 117,
+    "sha256": "71afb6b06155fc1bb680eeb952212bc55e11d4abcdd2af006888e764682b67e5",
+    "url": "https://media.betterframes.dev/component-previews/artboard-word-chase.71afb6b06155fc1bb680.mp4"
+  },
+  "/component-previews/artboard-word-chase.png": {
+    "sha256": "50f93093d28f7df4aeb2c137c187d5b2ab44b35defec3465487a85c5c8265739",
+    "url": "https://media.betterframes.dev/component-previews/artboard-word-chase.50f93093d28f7df4aeb2.png"
+  },
   "/component-previews/assistant-status-bubble.mp4": {
     "fps": 60,
     "frames": 136,
@@ -3142,6 +3152,26 @@
   "/component-previews/badge-to-search-caret.png": {
     "sha256": "d3258966a2d3833a15f6aa3779c0b4805dffd32f6a5e9dd042f0947f17a1fcc8",
     "url": "https://media.betterframes.dev/component-previews/badge-to-search-caret.d3258966a2d3833a15f6.png"
+  },
+  "/component-previews/bezier-letter-pullback.mp4": {
+    "fps": 25.0,
+    "frames": 64,
+    "sha256": "ddee0351f1ad51b22739eab30e307c00e9dbe620aa80849d7144ee559caeacd1",
+    "url": "https://media.betterframes.dev/component-previews/bezier-letter-pullback.ddee0351f1ad51b22739.mp4"
+  },
+  "/component-previews/bezier-letter-pullback.png": {
+    "sha256": "7081e72f6a5d7d79744964aa9f1bf22f98352e867d75f7c0dad59f3ae0952e3e",
+    "url": "https://media.betterframes.dev/component-previews/bezier-letter-pullback.7081e72f6a5d7d797449.png"
+  },
+  "/component-previews/blank-artboard-to-template-wall.mp4": {
+    "fps": 25.0,
+    "frames": 77,
+    "sha256": "683f039ecb0c57da671e66bcbe9448f5603e8cdc5988e69570980a5061cfa9f8",
+    "url": "https://media.betterframes.dev/component-previews/blank-artboard-to-template-wall.683f039ecb0c57da671e.mp4"
+  },
+  "/component-previews/blank-artboard-to-template-wall.png": {
+    "sha256": "62aa0d11096dbb54ccd093e1e68049c6ddb347b76c5569e2e574e0d01b72803e",
+    "url": "https://media.betterframes.dev/component-previews/blank-artboard-to-template-wall.62aa0d11096dbb54ccd0.png"
   },
   "/component-previews/bolt-closing-wordmark.jpg": {
     "sha256": "0f11c53003625c4a95cc2e4919e078b47c5eb9d1121549917fdcf5431c924c8f",
@@ -3456,6 +3486,16 @@
     "frames": 158,
     "sha256": "a314de61e01630eb570e38fed09d8cb26c67be139e134a1ad3dcd59321525653",
     "url": "https://media.betterframes.dev/component-previews/coding-plan-typewriter-title.a314de61e01630eb570e.mp4"
+  },
+  "/component-previews/collaborator-artwork-review.mp4": {
+    "fps": 25.0,
+    "frames": 100,
+    "sha256": "5c090024aad3b0bc0c72dea6962ddea286819d86155c2af489291bff7edb042d",
+    "url": "https://media.betterframes.dev/component-previews/collaborator-artwork-review.5c090024aad3b0bc0c72.mp4"
+  },
+  "/component-previews/collaborator-artwork-review.png": {
+    "sha256": "5f5cd68f7a2241bf1f7de18269451e50db992533f2a03fdff7c0d24a806911f2",
+    "url": "https://media.betterframes.dev/component-previews/collaborator-artwork-review.5f5cd68f7a2241bf1f7d.png"
   },
   "/component-previews/collaborator-avatar-overflow.mp4": {
     "fps": 30,
