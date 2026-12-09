@@ -3583,6 +3583,16 @@
     "sha256": "2c5ea05d8aa8f247f14709f5d7dca9c6d7e5d29d3334697bad64afc655ca7646",
     "url": "https://media.betterframes.dev/component-previews/context-node-graph.2c5ea05d8aa8f247f147.mp4"
   },
+  "/component-previews/context-to-draft.mp4": {
+    "fps": 30.0,
+    "frames": 316,
+    "sha256": "6d1172cafb006879f9a018aa3e3caab37bb652007026e03d29801f38b9853440",
+    "url": "https://media.betterframes.dev/component-previews/context-to-draft.6d1172cafb006879f9a0.mp4"
+  },
+  "/component-previews/context-to-draft.png": {
+    "sha256": "2239a2150ba0e30461213ef061456432ed7f1e8f792af054fb47527af7619780",
+    "url": "https://media.betterframes.dev/component-previews/context-to-draft.2239a2150ba0e3046121.png"
+  },
   "/component-previews/conversion-funnel-steps--chips.mp4": {
     "fps": 30,
     "frames": 180,
@@ -4246,6 +4256,16 @@
   "/component-previews/greeting-and-briefing-composer.png": {
     "sha256": "eeac5903390a452dbb0c01abbf6b3946572ebb2c53a9535bd13b28533b9d6d89",
     "url": "https://media.betterframes.dev/component-previews/greeting-and-briefing-composer.eeac5903390a452dbb0c.png"
+  },
+  "/component-previews/headline-action-insert.mp4": {
+    "fps": 30.0,
+    "frames": 123,
+    "sha256": "92f19addcd65a86cbb999447637a76bdbf4bf8a47f7e7ceabddf3931dd2e4c67",
+    "url": "https://media.betterframes.dev/component-previews/headline-action-insert.92f19addcd65a86cbb99.mp4"
+  },
+  "/component-previews/headline-action-insert.png": {
+    "sha256": "6d8bb78f61ec5761763c1133e4d38fd70da7521b259c333bde1a5b467823071b",
+    "url": "https://media.betterframes.dev/component-previews/headline-action-insert.6d8bb78f61ec5761763c.png"
   },
   "/component-previews/headline-to-laptop-transition.jpg": {
     "sha256": "4db7b26f631b74e838a5a969ca3246cf0e5021c4d38cd5a204fb4d059108aab6",
@@ -5614,6 +5634,16 @@
   "/component-previews/task-card-conveyor.png": {
     "sha256": "47d1da73a75503d9bd7475c2b4bfe9db81057a0de13da2218fddaaed510d268e",
     "url": "https://media.betterframes.dev/component-previews/task-card-conveyor.47d1da73a75503d9bd74.png"
+  },
+  "/component-previews/task-trail-panel.mp4": {
+    "fps": 30.0,
+    "frames": 129,
+    "sha256": "96fe1e7b000cf288dc42ea4bf8380437bbfa7cd0e3039f2fda66c1f4276ac06b",
+    "url": "https://media.betterframes.dev/component-previews/task-trail-panel.96fe1e7b000cf288dc42.mp4"
+  },
+  "/component-previews/task-trail-panel.png": {
+    "sha256": "6b7fedfc6f99ea7d2fabc5a80ca1a3ae0191e92102b3d276f4550d4500a70eed",
+    "url": "https://media.betterframes.dev/component-previews/task-trail-panel.6b7fedfc6f99ea7d2fab.png"
   },
   "/component-previews/tastegraph-wordmark-outro.jpg": {
     "sha256": "97263115203ce37c7d3ad5ec41292a7a47a16afb160829d5597c5b2dc7472651",
