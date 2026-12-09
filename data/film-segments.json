@@ -569,5 +569,115 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "56b9uHAcHYc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 7.0,
+        "name": "Browser on rails",
+        "decision": "Skip",
+        "note": "The toy train and browser mark establish this film’s recurring visual metaphor."
+      },
+      {
+        "start": 7.0,
+        "end": 10.0,
+        "name": "Browser toolbar to side panel",
+        "decision": "Skip",
+        "note": "The pointer opens a branded browser control before the greeting."
+      },
+      {
+        "start": 10.0,
+        "end": 26.0,
+        "name": "Greeting, prompt and remembered interests",
+        "decision": "Reuse",
+        "note": "Greeting and Briefing Composer covers the greeting, suggested prompts and sent question. The remembered answer is specific to this demo.",
+        "preview": "/components/greeting-and-briefing-composer/",
+        "pick": false
+      },
+      {
+        "start": 26.0,
+        "end": 29.5,
+        "name": "Train and project document",
+        "decision": "Skip",
+        "note": "The carriage returns between demos. The live document supplies the context for the next request."
+      },
+      {
+        "start": 29.5,
+        "end": 40.03333333333333,
+        "name": "Context to Draft",
+        "decision": "Built",
+        "note": "Try a supplier brief. Context tokens stay over the typing field as the camera pulls back. Recipients, subject and body then appear in order. Composer to Sent Message ends with a bubble.",
+        "preview": "/components/context-to-draft/",
+        "pick": true
+      },
+      {
+        "start": 40.03333333333333,
+        "end": 43.666666666666664,
+        "name": "Draft confirmation between two lines",
+        "decision": "Reuse",
+        "note": "The same split headline treatment frames a compact draft receipt. Change the central action for another approval.",
+        "preview": "/components/headline-action-insert/",
+        "pick": false
+      },
+      {
+        "start": 43.666666666666664,
+        "end": 49.666666666666664,
+        "name": "Train and photo booth invitation",
+        "decision": "Skip",
+        "note": "The invitation and shopping example provide content for the next request."
+      },
+      {
+        "start": 49.666666666666664,
+        "end": 53.93333333333333,
+        "name": "Shared invitation request",
+        "decision": "Reuse",
+        "note": "The composer holds a single shared context and sends the instruction. The draft-generation component covers the typing portion.",
+        "preview": "/components/context-to-draft/",
+        "pick": false
+      },
+      {
+        "start": 53.93333333333333,
+        "end": 56.96666666666667,
+        "name": "Task started between headline lines",
+        "decision": "Reuse",
+        "note": "A status strip sits between two lines of type. The action insert provides the two-line framing.",
+        "preview": "/components/headline-action-insert/",
+        "pick": false
+      },
+      {
+        "start": 56.96666666666667,
+        "end": 61.266666666666666,
+        "name": "Task Trail Panel",
+        "decision": "Built",
+        "note": "Try fulfillment checks. The pane rises, its connected markers accumulate and the active step appears as a pill. The task history can stand alone over other footage.",
+        "preview": "/components/task-trail-panel/",
+        "pick": true
+      },
+      {
+        "start": 61.266666666666666,
+        "end": 65.36666666666666,
+        "name": "Headline Action Insert",
+        "decision": "Built",
+        "note": "Try a release approval. Watch the lines settle together and move apart for a button before the pointer arrives.",
+        "preview": "/components/headline-action-insert/",
+        "pick": true
+      },
+      {
+        "start": 65.36666666666666,
+        "end": 70.16666666666667,
+        "name": "Trust message and shield",
+        "decision": "Reuse",
+        "note": "The shield occupies the gap in a related two-line title. The centered framing repeats, with a brand-specific icon in place of the action."
+      },
+      {
+        "start": 70.16666666666667,
+        "end": 74.93333333333334,
+        "name": "Train and closing call to action",
+        "decision": "Skip",
+        "note": "The final line and browser-mark carriage resolve the opening motif. The moving background is the same staged product shot."
+      }
+    ]
   }
 }

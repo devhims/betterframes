@@ -257,6 +257,18 @@
     ]
   },
   {
+    "id": "56b9uHAcHYc",
+    "title": "Gemini in Chrome: Help right where you need it",
+    "company": "Google",
+    "page": "/films/56b9uHAcHYc/",
+    "scope": "Source shot review",
+    "components": [
+      "context-to-draft",
+      "headline-action-insert",
+      "task-trail-panel"
+    ]
+  },
+  {
     "id": "ref-supercomputer",
     "title": "Higgsfield SuperComputer",
     "scope": "Film with extracted components",
