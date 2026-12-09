@@ -1777,5 +1777,89 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "app-strip-to-add": {
+    "props": {
+      "apps": "string[]",
+      "selected": "string",
+      "button": "string",
+      "host": "string",
+      "hostColor": "string",
+      "background": "string",
+      "images": "{}",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "dither-size-scrub": {
+    "props": {
+      "title": "string",
+      "label": "string",
+      "large": "number",
+      "small": "number",
+      "steps": "number",
+      "monochrome": "boolean",
+      "strength": "number",
+      "accent": "string",
+      "background": "string",
+      "images": "{}",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "document-summary-and-status": {
+    "props": {
+      "title": "string",
+      "request": "string",
+      "summary": "string",
+      "author": "string",
+      "fields": "string[][]",
+      "statuses": "string[]",
+      "selected": "number",
+      "accent": "string",
+      "paper": "string",
+      "ink": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "revision-sheet-highlights": {
+    "props": {
+      "title": "string",
+      "revision": "string",
+      "updates": "string[]",
+      "report": "string",
+      "accent": "string",
+      "images": "{}",
+      "changes": "{ text: string; region: number[]; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selected-verb-headline": {
+    "props": {
+      "verbs": "string[]",
+      "tail": "string",
+      "ink": "string",
+      "selection": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

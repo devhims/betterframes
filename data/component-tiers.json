@@ -409,5 +409,10 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "app-strip-to-add": "pro",
+  "dither-size-scrub": "pro",
+  "document-summary-and-status": "pro",
+  "revision-sheet-highlights": "pro",
+  "selected-verb-headline": "pro"
 }

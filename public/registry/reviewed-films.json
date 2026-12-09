@@ -791,6 +791,20 @@
     ]
   },
   {
+    "id": "Gy1jSeSzAhk",
+    "title": "Your apps have moved into Claude",
+    "company": "Anthropic",
+    "page": "/films/Gy1jSeSzAhk/",
+    "scope": "Source shot review",
+    "components": [
+      "app-strip-to-add",
+      "dither-size-scrub",
+      "document-summary-and-status",
+      "revision-sheet-highlights",
+      "selected-verb-headline"
+    ]
+  },
+  {
     "id": "oIcP3BOvyeY",
     "title": "Your ideas, your apps—Base44",
     "company": "Base44",
