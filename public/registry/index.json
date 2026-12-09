@@ -27432,6 +27432,208 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "accelerating-icon-roster",
+      "name": "Accelerating Icon Roster",
+      "type": "Feature list",
+      "category": "Kinetic Typography",
+      "description": "An icon and a label settle at center. Each new pair adds a row and lifts the stack, then the whole list rolls upward and clears the frame.",
+      "tags": [
+        "use cases",
+        "icon list",
+        "roster",
+        "vertical text",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "startFrame": 3270,
+        "endFrame": 3592,
+        "startSeconds": 54.5,
+        "endSeconds": 59.88333333333333,
+        "title": "Introducing workspace agents in ChatGPT",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "startFrame": 3270,
+          "endFrame": 3592,
+          "startSeconds": 54.5,
+          "endSeconds": 59.88333333333333,
+          "title": "Introducing workspace agents in ChatGPT",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Icons"
+      ],
+      "motion": [
+        "Scroll",
+        "Accelerate"
+      ],
+      "roles": [
+        "Feature reveal",
+        "Explainer"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 354,
+      "posterFrame": 198,
+      "poster": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.f5bf07821b6af21f5632.png",
+      "preview": "/components/accelerating-icon-roster/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.5ba7ec6d724ac618565b.mp4",
+      "useCases": [
+        "Introduce a team's service menu before rolling through its full range"
+      ]
+    },
+    {
+      "id": "checklist-result-closeup",
+      "name": "Checklist Result Closeup",
+      "type": "Task completion",
+      "category": "Agents & Prompts",
+      "description": "A list of spinning task indicators resolves from top to bottom. The edit cuts in to the final result, where a large spinner turns into a checked disc.",
+      "tags": [
+        "completion",
+        "result",
+        "checklist",
+        "spinner",
+        "status",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "startFrame": 2280,
+        "endFrame": 2570,
+        "startSeconds": 38,
+        "endSeconds": 42.85,
+        "title": "Introducing workspace agents in ChatGPT",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "startFrame": 2280,
+          "endFrame": 2570,
+          "startSeconds": 38,
+          "endSeconds": 42.85,
+          "title": "Introducing workspace agents in ChatGPT",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Minimal"
+      ],
+      "motion": [
+        "Stagger",
+        "Zoom",
+        "Reveal"
+      ],
+      "roles": [
+        "Workflow step",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 291,
+      "posterFrame": 243,
+      "poster": "https://media.betterframes.dev/component-previews/checklist-result-closeup.00a63151c33e8eb85528.png",
+      "preview": "/components/checklist-result-closeup/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/checklist-result-closeup.a8f810445fe1671a087a.mp4",
+      "useCases": [
+        "Close a release checklist with a large final approval state"
+      ]
+    },
+    {
+      "id": "guided-profile-assembly",
+      "name": "Guided Profile Assembly",
+      "type": "Configuration sequence",
+      "category": "Agents & Prompts",
+      "description": "A request and its configuration checklist share the frame with a live profile. A labelled pointer travels between the description, tool chips and destination as each setting is filled.",
+      "tags": [
+        "agent builder",
+        "profile",
+        "setup",
+        "cursor",
+        "tool selection",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "startFrame": 1037,
+        "endFrame": 1558,
+        "startSeconds": 17.283333333333335,
+        "endSeconds": 25.983333333333334,
+        "title": "Introducing workspace agents in ChatGPT",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "startFrame": 1037,
+          "endFrame": 1558,
+          "startSeconds": 17.283333333333335,
+          "endSeconds": 25.983333333333334,
+          "title": "Introducing workspace agents in ChatGPT",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Light UI",
+        "Cards"
+      ],
+      "motion": [
+        "Stagger",
+        "Slide",
+        "Typewriter"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Workflow step"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 522,
+      "posterFrame": 410,
+      "poster": "https://media.betterframes.dev/component-previews/guided-profile-assembly.5a06489df6573dc1416d.png",
+      "preview": "/components/guided-profile-assembly/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/guided-profile-assembly.2ac973a7912eae35cd00.mp4",
+      "useCases": [
+        "Introduce a report assistant by showing its profile, tools and destination being configured"
+      ]
     }
   ]
 }
