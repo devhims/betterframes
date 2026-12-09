@@ -569,5 +569,109 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "FaoRdcs9HmM": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.877875,
+        "name": "Campaign mosaic as opening proof",
+        "decision": "Reuse",
+        "note": "Website Showcase Grid supplies the overview with replacement packaging images. Masked Text Reveal supplies the opening promise.",
+        "preview": "/components/website-showcase-grid/"
+      },
+      {
+        "start": 2.877875,
+        "end": 6.423083333333333,
+        "name": "Tool chooser and agent capabilities",
+        "decision": "Reuse",
+        "note": "Isolating Feature Tabs supplies the selected tool cue. Masked Text Reveal supplies the two-line announcement.",
+        "preview": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a06728a3d5e2e01df97d.mp4"
+      },
+      {
+        "start": 6.423083333333333,
+        "end": 10.802458333333332,
+        "name": "Find the batch-edit workflow",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out supplies the reusable gallery view and Product Detail Zoom supplies the move into the batch-edit action.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 10.802458333333332,
+        "end": 21.896874999999998,
+        "name": "Product Cutouts to Retouched Batch",
+        "decision": "Built",
+        "note": "Selected products enter a drop target and the editing steps resolve. A shared treatment composites the same transparent product images on the requested background, including the hole through the ring vase. Foreground exposure changes independently.",
+        "preview": "/components/product-cutouts-to-retouched-batch/",
+        "pick": true,
+        "editorialUse": "Carry a set of dropped product images through a shared exposure and background edit",
+        "closestMatch": "Scrubbed Photo Comparison"
+      },
+      {
+        "start": 21.896874999999998,
+        "end": 22.647624999999998,
+        "name": "Brand building chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the section change.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 22.647624999999998,
+        "end": 29.988291666666665,
+        "name": "Campaign Photos to Chosen Brand Direction",
+        "decision": "Built",
+        "note": "Three editable identity cards have distinct marks, ink and paper colors. The specified brand ID stays visible while the other options depart. A changed choice updates the selected ordinal in the reply.",
+        "preview": "/components/campaign-photos-to-chosen-brand-direction/",
+        "pick": true,
+        "editorialUse": "Turn a set of product photos and a brief into distinct brand options, then follow the selected identity",
+        "closestMatch": "Evidence Pair to Variant Wall"
+      },
+      {
+        "start": 29.988291666666665,
+        "end": 30.864166666666666,
+        "name": "Mockup chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the transition over the selected identity.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 30.864166666666666,
+        "end": 36.57820833333333,
+        "name": "Selected Identity to Packaging Mockups",
+        "decision": "Built",
+        "note": "A packaging request carries the selected brand’s mark, colors and name into three distinct physical layouts. Each mockup resolves its product by ID. Renaming the brand or changing the product image propagates to the mockups.",
+        "preview": "/components/selected-identity-to-packaging-mockups/",
+        "pick": true,
+        "editorialUse": "Apply the same selected mark and product photography to a carton, sleeve and swing tag",
+        "closestMatch": "Shared Prompt to Paired Variants"
+      },
+      {
+        "start": 36.57820833333333,
+        "end": 43.25154166666666,
+        "name": "Packaging Mockups to Vertical Reel",
+        "decision": "Built",
+        "note": "The mockups become a playable portrait sequence. The list of package IDs controls the shot order. Each shot pans across its actual packaging artwork. The brand and closing action sit within the portrait frame.",
+        "preview": "/components/packaging-mockups-to-vertical-reel/",
+        "pick": true,
+        "editorialUse": "Create a portrait product reel from the selected mockups and brand lockup",
+        "closestMatch": "Website Showcase Grid"
+      },
+      {
+        "start": 43.25154166666666,
+        "end": 45.33695833333333,
+        "name": "Closing creative-task claim",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the closing message.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 45.33695833333333,
+        "end": 47.5475,
+        "name": "Publisher signature",
+        "decision": "Skip",
+        "note": "The last frames carry the publisher and product marks."
+      }
+    ]
   }
 }

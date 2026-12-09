@@ -1777,5 +1777,97 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "campaign-photos-to-chosen-brand-direction": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "brands": "{ id: string; name: string; mark: string; paper: string; ink: string; }[]",
+      "products": "{ id: string; name: string; art: string; }[]",
+      "selected": "string",
+      "brief": "string",
+      "reply": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "packaging-mockups-to-vertical-reel": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "brands": "{ id: string; name: string; mark: string; paper: string; ink: string; }[]",
+      "products": "{ id: string; name: string; art: string; }[]",
+      "packages": "{ id: string; kind: string; item: string; }[]",
+      "selected": "string",
+      "order": "string[]",
+      "cta": "string",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "product-cutouts-to-retouched-batch": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "products": "{ id: string; name: string; art: string; }[]",
+      "selected": "string[]",
+      "before": "string",
+      "after": "string",
+      "brightness": "number",
+      "request": "string",
+      "stages": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selected-identity-to-packaging-mockups": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "brands": "{ id: string; name: string; mark: string; paper: string; ink: string; }[]",
+      "products": "{ id: string; name: string; art: string; }[]",
+      "packages": "{ id: string; kind: string; item: string; }[]",
+      "selected": "string",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

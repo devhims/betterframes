@@ -461,6 +461,19 @@
     ]
   },
   {
+    "id": "FaoRdcs9HmM",
+    "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+    "company": "Adobe",
+    "page": "/films/FaoRdcs9HmM/",
+    "scope": "Source shot review",
+    "components": [
+      "campaign-photos-to-chosen-brand-direction",
+      "packaging-mockups-to-vertical-reel",
+      "product-cutouts-to-retouched-batch",
+      "selected-identity-to-packaging-mockups"
+    ]
+  },
+  {
     "id": "002",
     "title": "One place to build",
     "scope": "Film with extracted components",
