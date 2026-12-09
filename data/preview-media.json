@@ -5139,6 +5139,16 @@
     "sha256": "c4bfccf8b9ee3695d87c18858a44831f17726ceeafb5f5c5edd6405b3bd8d9ec",
     "url": "https://media.betterframes.dev/component-previews/receipt-scan-animation.c4bfccf8b9ee3695d87c.mp4"
   },
+  "/component-previews/receipts-into-budget-rows.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 218,
+    "sha256": "05bcfee811acbaedb589be5a4235ff937a4d5a466763c67480a3f1d62a0045df",
+    "url": "https://media.betterframes.dev/component-previews/receipts-into-budget-rows.05bcfee811acbaedb589.mp4"
+  },
+  "/component-previews/receipts-into-budget-rows.png": {
+    "sha256": "cb2c04be2dffaa2375f7713aba14a493cca0931bb71a958e903d49cb70720b05",
+    "url": "https://media.betterframes.dev/component-previews/receipts-into-budget-rows.cb2c04be2dffaa2375f7.png"
+  },
   "/component-previews/reflective-version-number-reveal.mp4": {
     "fps": 30,
     "frames": 48,
@@ -5184,6 +5194,16 @@
   "/component-previews/responsive-headline-resize.png": {
     "sha256": "463bb8a8fe345625c7013dd6b05cab7b5f2a54d38472a9500f72b4146afc3a87",
     "url": "https://media.betterframes.dev/component-previews/responsive-headline-resize.463bb8a8fe345625c701.png"
+  },
+  "/component-previews/reviewed-ledger-to-sent-update.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 257,
+    "sha256": "00d3bad76f980a945c7126bcc36e3345880ce720bc25ecfaac45e5e1da63694c",
+    "url": "https://media.betterframes.dev/component-previews/reviewed-ledger-to-sent-update.00d3bad76f980a945c71.mp4"
+  },
+  "/component-previews/reviewed-ledger-to-sent-update.png": {
+    "sha256": "6f0955b9b27a792ff4cd601b5ef0991c411b18e476bd59162038c6848dd92bfd",
+    "url": "https://media.betterframes.dev/component-previews/reviewed-ledger-to-sent-update.6f0955b9b27a792ff4cd.png"
   },
   "/component-previews/ribbon-path-draw.jpg": {
     "sha256": "8bfed22e728d765b84874e4b3248eb51407d33f6ba6c6a9d82ce54328e6eb15b",
@@ -5400,6 +5420,16 @@
     "frames": 96,
     "sha256": "e53610923b069e7840dc2920deebba0fd324df277311a61f8e5df20131ba5d74",
     "url": "https://media.betterframes.dev/component-previews/signup-credits-end-card.e53610923b069e7840dc.mp4"
+  },
+  "/component-previews/site-permission-scope-picker.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 97,
+    "sha256": "c644d65f936cea8cc4c399d436e76c5870a823e57c340f51b2abada04cd18fec",
+    "url": "https://media.betterframes.dev/component-previews/site-permission-scope-picker.c644d65f936cea8cc4c3.mp4"
+  },
+  "/component-previews/site-permission-scope-picker.png": {
+    "sha256": "ddd81a5e74959134dd61e4c8e91302aaf973bd03ca25ce77c8ebd760b7d4902f",
+    "url": "https://media.betterframes.dev/component-previews/site-permission-scope-picker.ddd81a5e74959134dd61.png"
   },
   "/component-previews/sky-headline-sequence.jpg": {
     "sha256": "936162f99b29464a3a4d320b70940c8cf7cd39abce1c6ac1e62e310baa19a3c1",

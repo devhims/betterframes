@@ -1777,5 +1777,83 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "receipts-into-budget-rows": {
+    "props": {
+      "ink": "string",
+      "paper": "string",
+      "card": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "tint": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "budgetCents": "number",
+      "unit": "string",
+      "rows": "({ id: string; label: string; cents: number; } | { id: string; label: string; cents: null; })[]",
+      "receipts": "{ line: string; vendor: string; cents: number; }[]",
+      "sourceLabel": "string",
+      "sheetLabel": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reviewed-ledger-to-sent-update": {
+    "props": {
+      "ink": "string",
+      "paper": "string",
+      "card": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "tint": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "budgetCents": "number",
+      "unit": "string",
+      "rows": "({ id: string; label: string; cents: number; } | { id: string; label: string; cents: null; })[]",
+      "receipts": "{ line: string; vendor: string; cents: number; }[]",
+      "to": "string",
+      "subject": "string",
+      "reviewer": "string",
+      "review": "string",
+      "send": "string",
+      "sent": "string",
+      "approved": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "site-permission-scope-picker": {
+    "props": {
+      "ink": "string",
+      "paper": "string",
+      "card": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "tint": "string",
+      "transparent": "boolean",
+      "host": "string",
+      "site": "string",
+      "action": "string",
+      "current": "string",
+      "choice": "string",
+      "choices": "{ once: string; site: string; decline: string; }",
+      "receipt": "string",
+      "blocked": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
