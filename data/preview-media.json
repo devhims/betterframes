@@ -3873,6 +3873,16 @@
     "sha256": "3a764f7bb7ba4c21f04f411dcfb076acc4c74b5863a3c23d4590792d38225353",
     "url": "https://media.betterframes.dev/component-previews/drafting-grid-sweep.3a764f7bb7ba4c21f04f.png"
   },
+  "/component-previews/drifting-pigment-field.mp4": {
+    "fps": 25.0,
+    "frames": 276,
+    "sha256": "3abaa539a445d5b00ea693beb389a5e3428d5d6239f07cc3bbcaf70f0ccc29d1",
+    "url": "https://media.betterframes.dev/component-previews/drifting-pigment-field.3abaa539a445d5b00ea6.mp4"
+  },
+  "/component-previews/drifting-pigment-field.png": {
+    "sha256": "903d81049f8f9cb0d12a40970d61366915800e4699a83428d97e3205fe8863d4",
+    "url": "https://media.betterframes.dev/component-previews/drifting-pigment-field.903d81049f8f9cb0d12a.png"
+  },
   "/component-previews/editorial-image-collage.jpg": {
     "sha256": "b92f6c10ee250925152b5ebd446d0c9feef2476995608b69f7c213dd6d4502d8",
     "url": "https://media.betterframes.dev/component-previews/editorial-image-collage.b92f6c10ee250925152b.jpg"
@@ -3972,6 +3982,16 @@
     "frames": 34,
     "sha256": "62dffc7ebcf514c055cd484a3faf4403d38283faeaba4973b8d1a595b38dbd9b",
     "url": "https://media.betterframes.dev/component-previews/employee-training-panel.62dffc7ebcf514c055cd.mp4"
+  },
+  "/component-previews/ensemble-preset-to-voice-roster.mp4": {
+    "fps": 25.0,
+    "frames": 73,
+    "sha256": "ad37cd2753439a7f9cd1a73c0ebb5d5a91565b528a4eebac1bedbbd29daa628a",
+    "url": "https://media.betterframes.dev/component-previews/ensemble-preset-to-voice-roster.ad37cd2753439a7f9cd1.mp4"
+  },
+  "/component-previews/ensemble-preset-to-voice-roster.png": {
+    "sha256": "b595fe93978ca7398a0ed726aa83b42615b2a5ac0c1a413dcbbf1689d749ec36",
+    "url": "https://media.betterframes.dev/component-previews/ensemble-preset-to-voice-roster.b595fe93978ca7398a0e.png"
   },
   "/component-previews/expanding-file-tree.mp4": {
     "fps": 25,
@@ -4256,6 +4276,16 @@
     "frames": 64,
     "sha256": "404ea6666fd7397fcf23af0e147a05502d4ea43a0d57a06c7385f334350afee4",
     "url": "https://media.betterframes.dev/component-previews/headline-to-laptop-transition.404ea6666fd7397fcf23.mp4"
+  },
+  "/component-previews/horizon-stroke-title.mp4": {
+    "fps": 25.0,
+    "frames": 141,
+    "sha256": "079c62c950d99135450ee138731a4163a357c6aa124085b6ce77c84c5a749bb3",
+    "url": "https://media.betterframes.dev/component-previews/horizon-stroke-title.079c62c950d99135450e.mp4"
+  },
+  "/component-previews/horizon-stroke-title.png": {
+    "sha256": "ae724c6387b64cdbb08df9a6c525fbf3af5add95a8a3079859226eb089baa7b5",
+    "url": "https://media.betterframes.dev/component-previews/horizon-stroke-title.ae724c6387b64cdbb08d.png"
   },
   "/component-previews/image-gallery-focus.jpg": {
     "sha256": "379e8186f6d6afda423e2a53b1c2e1fb2f3294eb47ecda8bf929aff401d071eb",
@@ -5665,6 +5695,16 @@
     "sha256": "e85aac9bb22b30e95ebd5692ba9d079e4f4648c890347c4b58d0824e7f2bd13c",
     "url": "https://media.betterframes.dev/component-previews/three-step-travel-workflow.e85aac9bb22b30e95ebd.png"
   },
+  "/component-previews/three-voice-sculpture-audition.mp4": {
+    "fps": 25.0,
+    "frames": 83,
+    "sha256": "a64e46e96a7305c9433269055a996383c6863eb668c2eb9f1bdaff13f97a3deb",
+    "url": "https://media.betterframes.dev/component-previews/three-voice-sculpture-audition.a64e46e96a7305c94332.mp4"
+  },
+  "/component-previews/three-voice-sculpture-audition.png": {
+    "sha256": "d7376aa8a94b2a4e471c2efea5cf5389b4e5d19e451075aae29b179ee891cc66",
+    "url": "https://media.betterframes.dev/component-previews/three-voice-sculpture-audition.d7376aa8a94b2a4e471c.png"
+  },
   "/component-previews/thumbnail-to-fullscreen-transition.jpg": {
     "sha256": "25689b8c1274be5aa913e2f0b42dae56a603f63e528ba272c99b17f838c8de5d",
     "url": "https://media.betterframes.dev/component-previews/thumbnail-to-fullscreen-transition.25689b8c1274be5aa913.jpg"
@@ -5754,6 +5794,16 @@
     "frames": 34,
     "sha256": "ce3048718ea0ce928eb8454142e41ba2cb49e23bc05f56472e6fb564f6701d1a",
     "url": "https://media.betterframes.dev/component-previews/transactional-email-toggle.ce3048718ea0ce928eb8.mp4"
+  },
+  "/component-previews/turning-stone-caption.mp4": {
+    "fps": 25.0,
+    "frames": 173,
+    "sha256": "2913129f218726d5fbaa62c25e725d5056738abfd863786e53931ea141c2f04f",
+    "url": "https://media.betterframes.dev/component-previews/turning-stone-caption.2913129f218726d5fbaa.mp4"
+  },
+  "/component-previews/turning-stone-caption.png": {
+    "sha256": "33216a691e418beeb4091cbc8e22cab2e9eeecaf7a628e5e114e2f0c888923ab",
+    "url": "https://media.betterframes.dev/component-previews/turning-stone-caption.33216a691e418beeb409.png"
   },
   "/component-previews/typewriter-text-with-caret.jpg": {
     "sha256": "cf929a422177a7c5f657bcfd42ca315f2687f558511f3c6bc89219a3456480f3",
