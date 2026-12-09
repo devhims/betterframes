@@ -3863,6 +3863,16 @@
     "sha256": "9d5b6d435b55e682bff68c8aa616e82f88bb05112e934d193effa24b6f41d689",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4"
   },
+  "/component-previews/distributed-ripple-backdrop.mp4": {
+    "fps": 24.0,
+    "frames": 96,
+    "sha256": "b72db080738164ad9e99fd3dc2799547c0429c13f663a775155c4a5f178569bb",
+    "url": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.b72db080738164ad9e99.mp4"
+  },
+  "/component-previews/distributed-ripple-backdrop.png": {
+    "sha256": "9ad7d27bcc36aa24acc1126ece2a9e7fb8157bd8d30194df8450e16f1d5b7234",
+    "url": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.9ad7d27bcc36aa24acc1.png"
+  },
   "/component-previews/drafting-grid-sweep.mp4": {
     "fps": 29.97002997002997,
     "frames": 207,
@@ -3972,6 +3982,16 @@
     "frames": 34,
     "sha256": "62dffc7ebcf514c055cd484a3faf4403d38283faeaba4973b8d1a595b38dbd9b",
     "url": "https://media.betterframes.dev/component-previews/employee-training-panel.62dffc7ebcf514c055cd.mp4"
+  },
+  "/component-previews/exercise-picker-to-paced-arcs.mp4": {
+    "fps": 24.0,
+    "frames": 251,
+    "sha256": "8c53e5c69fefac50886b263323fde7b8a74d92181214173d84238427c47394e9",
+    "url": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.8c53e5c69fefac50886b.mp4"
+  },
+  "/component-previews/exercise-picker-to-paced-arcs.png": {
+    "sha256": "2f7732c59fdbc6e47431eb600a8833f283b7433f786f66b0f59bd59a183571d5",
+    "url": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.2f7732c59fdbc6e47431.png"
   },
   "/component-previews/expanding-file-tree.mp4": {
     "fps": 25,
@@ -4136,6 +4156,16 @@
     "frames": 150,
     "sha256": "6b5ec3ebec84b7422145d217c6deed6e39941160f460e5e5832c543c6c551008",
     "url": "https://media.betterframes.dev/component-previews/flowing-ribbon-background.6b5ec3ebec84b7422145.mp4"
+  },
+  "/component-previews/focus-deck-to-mini-player.mp4": {
+    "fps": 24.0,
+    "frames": 123,
+    "sha256": "e1b40213d3dc1e7c21b047e444a8176858914629921508817eb5c50f30bab1c3",
+    "url": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.e1b40213d3dc1e7c21b0.mp4"
+  },
+  "/component-previews/focus-deck-to-mini-player.png": {
+    "sha256": "fb52adb8f4e61c290a97fb63279d0a3471f295791813f0debfb630639f0816fb",
+    "url": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.fb52adb8f4e61c290a97.png"
   },
   "/component-previews/folder-search-results.jpg": {
     "sha256": "b93e04118614fb2eb8155ee7fead6952ae54557b58b2f7bc460315205a33bb1f",
@@ -4452,6 +4482,16 @@
     "frames": 46,
     "sha256": "5a407ff1978681fcdddf5700cdc671e494c09ecfa225916c365b36c9ec267ed2",
     "url": "https://media.betterframes.dev/component-previews/lead-tracking-table.5a407ff1978681fcdddf.mp4"
+  },
+  "/component-previews/lifted-glass-toolbar.mp4": {
+    "fps": 24.0,
+    "frames": 116,
+    "sha256": "95ce70452fb1c14c5de8c1f56aa77adc986b5d92001b2a0f689a5d0daeb31338",
+    "url": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.95ce70452fb1c14c5de8.mp4"
+  },
+  "/component-previews/lifted-glass-toolbar.png": {
+    "sha256": "443bd1a1663e7740785ce86cf06ae4336a4e05af595090d1e40e4f096b846e76",
+    "url": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.443bd1a1663e7740785c.png"
   },
   "/component-previews/liquid-gradient-orb.mp4": {
     "fps": 60,
@@ -4826,6 +4866,16 @@
     "frames": 55,
     "sha256": "3dadd9ac0d7e017a9c111c3ef608670ac6251d2ebc243b9a1cb81df482499552",
     "url": "https://media.betterframes.dev/component-previews/payment-notification-stack.3dadd9ac0d7e017a9c11.mp4"
+  },
+  "/component-previews/pearlescent-focus-field.mp4": {
+    "fps": 24.0,
+    "frames": 240,
+    "sha256": "b4d84853166c8e60fc94f1ce3766f32714652a376d261f8833a58b933921b9e1",
+    "url": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.b4d84853166c8e60fc94.mp4"
+  },
+  "/component-previews/pearlescent-focus-field.png": {
+    "sha256": "feb95951220451c06fa268e422340ceccd284751ef70a646b4685169364d6392",
+    "url": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.feb95951220451c06fa2.png"
   },
   "/component-previews/perspective-device-tilt.jpg": {
     "sha256": "92053a9d7f4038d07265ae14c57b9d6deab98ef6a2be98d7f56303ff428d4cc2",

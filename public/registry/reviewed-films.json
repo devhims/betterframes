@@ -484,6 +484,20 @@
     ]
   },
   {
+    "id": "bmGrygTAjH0",
+    "title": "Opera Air Features - Discover the Mindful Browser.",
+    "company": "Opera",
+    "page": "/films/bmGrygTAjH0/",
+    "scope": "Source shot review",
+    "components": [
+      "distributed-ripple-backdrop",
+      "exercise-picker-to-paced-arcs",
+      "focus-deck-to-mini-player",
+      "lifted-glass-toolbar",
+      "pearlescent-focus-field"
+    ]
+  },
+  {
     "id": "v2-launch",
     "title": "Product launch",
     "scope": "Film with extracted components",

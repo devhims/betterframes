@@ -1777,5 +1777,86 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "distributed-ripple-backdrop": {
+    "props": {
+      "line": "string",
+      "top": "string",
+      "bottom": "string",
+      "transparent": "boolean",
+      "centers": "number[][]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "exercise-picker-to-paced-arcs": {
+    "props": {
+      "choices": "{ name: string; icon: string; }[]",
+      "selected": "number",
+      "first": "string",
+      "second": "string",
+      "ink": "string",
+      "line": "string",
+      "top": "string",
+      "bottom": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "focus-deck-to-mini-player": {
+    "props": {
+      "tracks": "{ name: string; genre: string; art: string; sky: string; ground: string; minutes: number; }[]",
+      "selected": "number",
+      "images": "{}",
+      "top": "string",
+      "bottom": "string",
+      "ink": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "lifted-glass-toolbar": {
+    "props": {
+      "icons": "string[]",
+      "selected": "number",
+      "ink": "string",
+      "glass": "string",
+      "top": "string",
+      "bottom": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "pearlescent-focus-field": {
+    "props": {
+      "top": "string",
+      "bottom": "string",
+      "pearl": "string",
+      "sheen": "string",
+      "size": "number",
+      "centerX": "number",
+      "centerY": "number",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

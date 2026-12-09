@@ -569,5 +569,114 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "bmGrygTAjH0": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.7083333333333335,
+        "name": "Opening bubble and product name",
+        "decision": "Reuse",
+        "note": "The pearlescent field can carry the opening wordmark with a different camera size."
+      },
+      {
+        "start": 2.7083333333333335,
+        "end": 4.791666666666667,
+        "name": "Magnifying-glass closeup",
+        "decision": "Skip",
+        "note": "The lens frames browser chrome as the camera skims the toolbar."
+      },
+      {
+        "start": 4.791666666666667,
+        "end": 9.625,
+        "name": "Lifted Glass Toolbar",
+        "decision": "Built",
+        "note": "The raised tool keeps its symbol and casts a visible side face. The camera moves back to fit the longer rail.",
+        "preview": "/components/lifted-glass-toolbar/",
+        "pick": true,
+        "editorialUse": "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls",
+        "closestMatch": "Perspective Device Tilt"
+      },
+      {
+        "start": 9.625,
+        "end": 9.75,
+        "name": "Color cut",
+        "decision": "Skip",
+        "note": "The blue toolbar cuts to the pink focus field."
+      },
+      {
+        "start": 9.75,
+        "end": 19.375,
+        "name": "Pearlescent Focus Field",
+        "decision": "Built",
+        "note": "A narrow iridescent skin shifts around a pale, mostly transparent interior. The camera and lettering in the source are left to the editor.",
+        "preview": "/components/pearlescent-focus-field/",
+        "pick": true,
+        "editorialUse": "Carry a short conference headline or album panel over a translucent drifting membrane",
+        "closestMatch": "Liquid Gradient Orb"
+      },
+      {
+        "start": 10.541666666666666,
+        "end": 19.25,
+        "name": "Focus and sound captions",
+        "decision": "Reuse",
+        "note": "The words appear over the independent field. A simple text reveal handles each line."
+      },
+      {
+        "start": 19.333333333333332,
+        "end": 24.25,
+        "name": "Focus Deck to Mini Player",
+        "decision": "Built",
+        "note": "The selected card keeps its cover and title when the tilted deck gives way to the sidebar transport.",
+        "preview": "/components/focus-deck-to-mini-player/",
+        "pick": true,
+        "editorialUse": "Turn an audio collection into one compact now-playing control",
+        "closestMatch": "Stacked Panel Reveal"
+      },
+      {
+        "start": 23.416666666666668,
+        "end": 27.416666666666668,
+        "name": "Distributed Ripple Backdrop",
+        "decision": "Built",
+        "note": "Several separate origins emit thin rings at different times. Their placement leaves the center free for a title.",
+        "preview": "/components/distributed-ripple-backdrop/",
+        "pick": true,
+        "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
+        "closestMatch": "Ripple Text Reveal"
+      },
+      {
+        "start": 27.291666666666668,
+        "end": 31.5,
+        "name": "Guided exercise title",
+        "decision": "Reuse",
+        "note": "The same membrane changes to green and holds a short exercise title."
+      },
+      {
+        "start": 31.5,
+        "end": 41.958333333333336,
+        "name": "Exercise Picker to Paced Arcs",
+        "decision": "Built",
+        "note": "The selected chip lifts from the picker. Fine circular highlights expand for the first instruction and recede for the second.",
+        "preview": "/components/exercise-picker-to-paced-arcs/",
+        "pick": true,
+        "editorialUse": "Select a workshop activity and cue the two phases of a timed group exercise",
+        "closestMatch": "Ripple Text Reveal"
+      },
+      {
+        "start": 41.958333333333336,
+        "end": 46.0,
+        "name": "Glass browser returns",
+        "decision": "Reuse",
+        "note": "Perspective Device Tilt covers the returning window. The independent pearl field travels behind it."
+      },
+      {
+        "start": 46.0,
+        "end": 49.0,
+        "name": "Browser wordmark and download link",
+        "decision": "Skip",
+        "note": "The final brand lockup is placed on the original orb."
+      }
+    ]
   }
 }
