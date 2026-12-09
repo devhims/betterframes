@@ -3073,6 +3073,16 @@
     "sha256": "74807689f1d899799aea59b087949f762292549ddd21d497baf3ed7163852d1c",
     "url": "https://media.betterframes.dev/component-previews/assistant-status-bubble.74807689f1d899799aea.png"
   },
+  "/component-previews/attack-and-decay-caption.mp4": {
+    "fps": 60.0,
+    "frames": 241,
+    "sha256": "d2a11aa3727752a36ab976102b9d41b6d1613bcd778950f504da374ffdf3e5c4",
+    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.d2a11aa3727752a36ab9.mp4"
+  },
+  "/component-previews/attack-and-decay-caption.png": {
+    "sha256": "8298b1409a5d489880be4ebc67d9c1f3a7deb99a9ea3984f557b2b495802955c",
+    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.8298b1409a5d489880be.png"
+  },
   "/component-previews/attribution-metrics-dashboard.jpg": {
     "sha256": "edf60eb91cbd7b4aa4d4c36a919532334da749364ccc4bb4167fde13f86131be",
     "url": "https://media.betterframes.dev/component-previews/attribution-metrics-dashboard.edf60eb91cbd7b4aa4d4.jpg"
@@ -3396,6 +3406,16 @@
   "/component-previews/checks-to-timeline.png": {
     "sha256": "465c94425db177167e283127dff3fccab7ddd382c0a44cb7febfd6a48c6e32b6",
     "url": "https://media.betterframes.dev/component-previews/checks-to-timeline.465c94425db177167e28.png"
+  },
+  "/component-previews/chord-scan-piano-roll.mp4": {
+    "fps": 60.0,
+    "frames": 216,
+    "sha256": "2cd97416ce3e5dd478f8ff6bcac02cd963a22c355c3cc5f2b745fd1ef44ef156",
+    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.2cd97416ce3e5dd478f8.mp4"
+  },
+  "/component-previews/chord-scan-piano-roll.png": {
+    "sha256": "45954f895e4065026336f07fa36e70de7821a710825b927a26dc847a091115e4",
+    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.45954f895e4065026336.png"
   },
   "/component-previews/cli-install-end-card.jpg": {
     "sha256": "890bb894b7709e35ee2a9d7d91110f5a0a99154b6edd1604e7de28c0715a64ab",
@@ -4137,6 +4157,16 @@
     "sha256": "6b5ec3ebec84b7422145d217c6deed6e39941160f460e5e5832c543c6c551008",
     "url": "https://media.betterframes.dev/component-previews/flowing-ribbon-background.6b5ec3ebec84b7422145.mp4"
   },
+  "/component-previews/fluted-light-curtain.mp4": {
+    "fps": 60.0,
+    "frames": 344,
+    "sha256": "c1fceb64a61bdc90e19bb71057124203216239c45beb5e65ea3453475b2abf20",
+    "url": "https://media.betterframes.dev/component-previews/fluted-light-curtain.c1fceb64a61bdc90e19b.mp4"
+  },
+  "/component-previews/fluted-light-curtain.png": {
+    "sha256": "432cabaa4a0dfad3a286817b02b4a6633733c039ecb27dcc462cddaa767c8482",
+    "url": "https://media.betterframes.dev/component-previews/fluted-light-curtain.432cabaa4a0dfad3a286.png"
+  },
   "/component-previews/folder-search-results.jpg": {
     "sha256": "b93e04118614fb2eb8155ee7fead6952ae54557b58b2f7bc460315205a33bb1f",
     "url": "https://media.betterframes.dev/component-previews/folder-search-results.b93e04118614fb2eb815.jpg"
@@ -4482,6 +4512,16 @@
   "/component-previews/live-hue-picker.png": {
     "sha256": "bb403593bc9645db0c2bd1c53b6fd997cac778a8b1a62675eb2515468d0c651f",
     "url": "https://media.betterframes.dev/component-previews/live-hue-picker.bb403593bc9645db0c2b.png"
+  },
+  "/component-previews/loop-recipe-to-arrangement.mp4": {
+    "fps": 60.0,
+    "frames": 678,
+    "sha256": "d9c7423885370ebb8b162d6da7a0d7cd3cbf7ed6af09a337a01dafe179e7bc07",
+    "url": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.d9c7423885370ebb8b16.mp4"
+  },
+  "/component-previews/loop-recipe-to-arrangement.png": {
+    "sha256": "8cfa9212a14a93cd1f51b5db666bb7103752bab0e0f8e55139b7edcc0ae2661a",
+    "url": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.8cfa9212a14a93cd1f51.png"
   },
   "/component-previews/looping-ribbon-backdrop.mp4": {
     "fps": 25,
@@ -5149,6 +5189,16 @@
     "sha256": "0400fc81552eb378b8c10103850b016578aa9672b3e1ec4af1ee83b2f49d769d",
     "url": "https://media.betterframes.dev/component-previews/reflective-version-number-reveal.0400fc81552eb378b8c1.png"
   },
+  "/component-previews/remix-to-stem-lanes.mp4": {
+    "fps": 60.0,
+    "frames": 225,
+    "sha256": "bd00fe61b5a860b0ffc3a7a051b08e1c4a2e7b8a3c57994f91779f16e3366454",
+    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.bd00fe61b5a860b0ffc3.mp4"
+  },
+  "/component-previews/remix-to-stem-lanes.png": {
+    "sha256": "bed7183425ff22811953fb396af9497b099d285fe4bea04fe564de8db93b9929",
+    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.bed7183425ff22811953.png"
+  },
   "/component-previews/repeatable-run-replay--builds.mp4": {
     "fps": 60,
     "frames": 230,
@@ -5320,6 +5370,16 @@
     "frames": 130,
     "sha256": "2c048bf1c24334345d4d1e6e31830b5c9d0150cab1acf5c04ea20860e6fb6192",
     "url": "https://media.betterframes.dev/component-previews/sequencer-caption-entrance.2c048bf1c24334345d4d.mp4"
+  },
+  "/component-previews/sequencer-character-tiles.mp4": {
+    "fps": 60.0,
+    "frames": 120,
+    "sha256": "d94f53e4911cc5278a8fa8268f900001efb2fc7d4842651e5908880648e65f78",
+    "url": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.d94f53e4911cc5278a8f.mp4"
+  },
+  "/component-previews/sequencer-character-tiles.png": {
+    "sha256": "1e8454ce15747a723607777bab64b83296ea1185c644004467c8b088f4f4ef84",
+    "url": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.1e8454ce15747a723607.png"
   },
   "/component-previews/sequential-use-case-highlights.mp4": {
     "fps": 25,
@@ -5754,6 +5814,16 @@
     "frames": 34,
     "sha256": "ce3048718ea0ce928eb8454142e41ba2cb49e23bc05f56472e6fb564f6701d1a",
     "url": "https://media.betterframes.dev/component-previews/transactional-email-toggle.ce3048718ea0ce928eb8.mp4"
+  },
+  "/component-previews/transient-envelope-audition.mp4": {
+    "fps": 60.0,
+    "frames": 251,
+    "sha256": "b0323f0596743b6de8a164ea0861a7a44fe6dc953ab827c76926c2d629014639",
+    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.b0323f0596743b6de8a1.mp4"
+  },
+  "/component-previews/transient-envelope-audition.png": {
+    "sha256": "5a35c45680e077397a16cd16383c8ab651c8c5054b80c0ce54f93d45430ecb15",
+    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.5a35c45680e077397a16.png"
   },
   "/component-previews/typewriter-text-with-caret.jpg": {
     "sha256": "cf929a422177a7c5f657bcfd42ca315f2687f558511f3c6bc89219a3456480f3",

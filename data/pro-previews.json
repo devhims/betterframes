@@ -8767,5 +8767,455 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "attack-and-decay-caption",
+    "name": "Attack and Decay Caption",
+    "type": "Expressive caption",
+    "category": "Kinetic Typography",
+    "description": "The first caption draws tall from its leading letter along a fixed baseline. A second line opens up from the trailing letter, then closes to its original spacing.",
+    "tags": [
+      "expressive typography",
+      "letter wave",
+      "attack",
+      "tail",
+      "pro"
+    ],
+    "source": {
+      "id": "SOuwuKzgiko",
+      "film": "FL Studio 2026 is here",
+      "creator": "Image-Line",
+      "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+      "page": "/films/SOuwuKzgiko/",
+      "startFrame": 2473,
+      "endFrame": 2713,
+      "startSeconds": 41.21666666666667,
+      "endSeconds": 45.233333333333334,
+      "title": "FL Studio 2026 is here",
+      "company": "Image-Line"
+    },
+    "sources": [
+      {
+        "id": "SOuwuKzgiko",
+        "film": "FL Studio 2026 is here",
+        "creator": "Image-Line",
+        "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+        "page": "/films/SOuwuKzgiko/",
+        "startFrame": 2473,
+        "endFrame": 2713,
+        "startSeconds": 41.21666666666667,
+        "endSeconds": 45.233333333333334,
+        "title": "FL Studio 2026 is here",
+        "company": "Image-Line"
+      }
+    ],
+    "appearance": [
+      "Bold type",
+      "Variable spacing"
+    ],
+    "motion": [
+      "Stretch",
+      "Track"
+    ],
+    "roles": [
+      "Caption",
+      "Title"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 241,
+    "posterFrame": 82,
+    "poster": "/component-previews/attack-and-decay-caption.png",
+    "preview": "/components/attack-and-decay-caption/",
+    "tier": "pro",
+    "clip": "/component-previews/attack-and-decay-caption.mp4",
+    "useCases": [
+      "Give a percussion lesson two visually distinct captions for onset and release"
+    ]
+  },
+  {
+    "id": "chord-scan-piano-roll",
+    "name": "Chord Scan Piano Roll",
+    "type": "Harmonic analysis",
+    "category": "Data & Proof",
+    "description": "A playhead follows a progression across a piano roll. Active notes light together and a badge identifies the chord they form.",
+    "tags": [
+      "chord recognition",
+      "sequencer",
+      "MIDI",
+      "harmony",
+      "pro"
+    ],
+    "source": {
+      "id": "SOuwuKzgiko",
+      "film": "FL Studio 2026 is here",
+      "creator": "Image-Line",
+      "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+      "page": "/films/SOuwuKzgiko/",
+      "startFrame": 3668,
+      "endFrame": 3883,
+      "startSeconds": 61.13333333333333,
+      "endSeconds": 64.73333333333333,
+      "title": "FL Studio 2026 is here",
+      "company": "Image-Line"
+    },
+    "sources": [
+      {
+        "id": "SOuwuKzgiko",
+        "film": "FL Studio 2026 is here",
+        "creator": "Image-Line",
+        "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+        "page": "/films/SOuwuKzgiko/",
+        "startFrame": 3668,
+        "endFrame": 3883,
+        "startSeconds": 61.13333333333333,
+        "endSeconds": 64.73333333333333,
+        "title": "FL Studio 2026 is here",
+        "company": "Image-Line"
+      }
+    ],
+    "appearance": [
+      "Piano roll",
+      "Chord badge"
+    ],
+    "motion": [
+      "Scan",
+      "Highlight"
+    ],
+    "roles": [
+      "Data",
+      "Feature demonstration"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 216,
+    "posterFrame": 125,
+    "poster": "/component-previews/chord-scan-piano-roll.png",
+    "preview": "/components/chord-scan-piano-roll/",
+    "tier": "pro",
+    "clip": "/component-previews/chord-scan-piano-roll.mp4",
+    "useCases": [
+      "Follow a reharmonized progression and identify each triad from its actual notes"
+    ]
+  },
+  {
+    "id": "fluted-light-curtain",
+    "name": "Fluted Light Curtain",
+    "type": "Animated background",
+    "category": "Backgrounds",
+    "description": "Vertical flutes catch a moving wash of color. Tall triangular shadows travel along the corners while the middle stays open for type.",
+    "tags": [
+      "pleats",
+      "curtain",
+      "ribbed glass",
+      "corner shadows",
+      "pro"
+    ],
+    "source": {
+      "id": "SOuwuKzgiko",
+      "film": "FL Studio 2026 is here",
+      "creator": "Image-Line",
+      "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+      "page": "/films/SOuwuKzgiko/",
+      "startFrame": 108,
+      "endFrame": 451,
+      "startSeconds": 1.8,
+      "endSeconds": 7.533333333333333,
+      "title": "FL Studio 2026 is here",
+      "company": "Image-Line"
+    },
+    "sources": [
+      {
+        "id": "SOuwuKzgiko",
+        "film": "FL Studio 2026 is here",
+        "creator": "Image-Line",
+        "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+        "page": "/films/SOuwuKzgiko/",
+        "startFrame": 108,
+        "endFrame": 451,
+        "startSeconds": 1.8,
+        "endSeconds": 7.533333333333333,
+        "title": "FL Studio 2026 is here",
+        "company": "Image-Line"
+      }
+    ],
+    "appearance": [
+      "Fluted glass",
+      "Colored light"
+    ],
+    "motion": [
+      "Sweep",
+      "Loop"
+    ],
+    "roles": [
+      "Background"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 344,
+    "posterFrame": 63,
+    "poster": "/component-previews/fluted-light-curtain.png",
+    "preview": "/components/fluted-light-curtain/",
+    "tier": "pro",
+    "clip": "/component-previews/fluted-light-curtain.mp4",
+    "useCases": [
+      "Carry a stage lineup across several acts using a single moving background"
+    ]
+  },
+  {
+    "id": "loop-recipe-to-arrangement",
+    "name": "Loop Recipe to Arrangement",
+    "type": "Music workflow",
+    "category": "Product UI & Devices",
+    "description": "A loop button opens a style menu. Choosing a recipe fills the rack with samples, then carries the same sounds into an arrangement.",
+    "tags": [
+      "loop starter",
+      "arrangement",
+      "sample rack",
+      "music production",
+      "pro"
+    ],
+    "source": {
+      "id": "SOuwuKzgiko",
+      "film": "FL Studio 2026 is here",
+      "creator": "Image-Line",
+      "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+      "page": "/films/SOuwuKzgiko/",
+      "startFrame": 1707,
+      "endFrame": 2384,
+      "startSeconds": 28.45,
+      "endSeconds": 39.75,
+      "title": "FL Studio 2026 is here",
+      "company": "Image-Line"
+    },
+    "sources": [
+      {
+        "id": "SOuwuKzgiko",
+        "film": "FL Studio 2026 is here",
+        "creator": "Image-Line",
+        "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+        "page": "/films/SOuwuKzgiko/",
+        "startFrame": 1707,
+        "endFrame": 2384,
+        "startSeconds": 28.45,
+        "endSeconds": 39.75,
+        "title": "FL Studio 2026 is here",
+        "company": "Image-Line"
+      }
+    ],
+    "appearance": [
+      "Sample rack",
+      "Waveforms"
+    ],
+    "motion": [
+      "Select",
+      "Populate",
+      "Reflow"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 678,
+    "posterFrame": 557,
+    "poster": "/component-previews/loop-recipe-to-arrangement.png",
+    "preview": "/components/loop-recipe-to-arrangement/",
+    "tier": "pro",
+    "clip": "/component-previews/loop-recipe-to-arrangement.mp4",
+    "useCases": [
+      "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement"
+    ]
+  },
+  {
+    "id": "remix-to-stem-lanes",
+    "name": "Remix to Stem Lanes",
+    "type": "Audio workflow",
+    "category": "Product UI & Devices",
+    "description": "A source file enters a remix dialog. A short extraction progress bar gives way to aligned, independently editable stem waveforms.",
+    "tags": [
+      "stems",
+      "separate tracks",
+      "remix",
+      "audio editing",
+      "pro"
+    ],
+    "source": {
+      "id": "SOuwuKzgiko",
+      "film": "FL Studio 2026 is here",
+      "creator": "Image-Line",
+      "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+      "page": "/films/SOuwuKzgiko/",
+      "startFrame": 4090,
+      "endFrame": 4314,
+      "startSeconds": 68.16666666666667,
+      "endSeconds": 71.91666666666667,
+      "title": "FL Studio 2026 is here",
+      "company": "Image-Line"
+    },
+    "sources": [
+      {
+        "id": "SOuwuKzgiko",
+        "film": "FL Studio 2026 is here",
+        "creator": "Image-Line",
+        "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+        "page": "/films/SOuwuKzgiko/",
+        "startFrame": 4090,
+        "endFrame": 4314,
+        "startSeconds": 68.16666666666667,
+        "endSeconds": 71.91666666666667,
+        "title": "FL Studio 2026 is here",
+        "company": "Image-Line"
+      }
+    ],
+    "appearance": [
+      "Multitrack timeline",
+      "Modal"
+    ],
+    "motion": [
+      "Extract",
+      "Reveal"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 225,
+    "posterFrame": 188,
+    "poster": "/component-previews/remix-to-stem-lanes.png",
+    "preview": "/components/remix-to-stem-lanes/",
+    "tier": "pro",
+    "clip": "/component-previews/remix-to-stem-lanes.mp4",
+    "useCases": [
+      "Demonstrate offline separation of a field recording into independent tracks"
+    ]
+  },
+  {
+    "id": "sequencer-character-tiles",
+    "name": "Sequencer Character Tiles",
+    "type": "Release title",
+    "category": "Text & Titles",
+    "description": "Two tilted step sequencers settle side by side. Their switches illuminate from the bottom to spell a replaceable release code.",
+    "tags": [
+      "sequencer",
+      "release code",
+      "matrix typography",
+      "pro"
+    ],
+    "source": {
+      "id": "SOuwuKzgiko",
+      "film": "FL Studio 2026 is here",
+      "creator": "Image-Line",
+      "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+      "page": "/films/SOuwuKzgiko/",
+      "startFrame": 0,
+      "endFrame": 107,
+      "startSeconds": 0,
+      "endSeconds": 1.8,
+      "title": "FL Studio 2026 is here",
+      "company": "Image-Line"
+    },
+    "sources": [
+      {
+        "id": "SOuwuKzgiko",
+        "film": "FL Studio 2026 is here",
+        "creator": "Image-Line",
+        "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+        "page": "/films/SOuwuKzgiko/",
+        "startFrame": 0,
+        "endFrame": 107,
+        "startSeconds": 0,
+        "endSeconds": 1.8,
+        "title": "FL Studio 2026 is here",
+        "company": "Image-Line"
+      }
+    ],
+    "appearance": [
+      "Hardware",
+      "Dot matrix"
+    ],
+    "motion": [
+      "Tilt",
+      "Illuminate"
+    ],
+    "roles": [
+      "Title"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 120,
+    "posterFrame": 93,
+    "poster": "/component-previews/sequencer-character-tiles.png",
+    "preview": "/components/sequencer-character-tiles/",
+    "tier": "pro",
+    "clip": "/component-previews/sequencer-character-tiles.mp4",
+    "useCases": [
+      "Introduce a drum-machine firmware revision by lighting the release code on its pads"
+    ]
+  },
+  {
+    "id": "transient-envelope-audition",
+    "name": "Transient Envelope Audition",
+    "type": "Audio processing",
+    "category": "Product UI & Devices",
+    "description": "Repeating impulses advance across a scope as attack and tail controls reshape the same source hits.",
+    "tags": [
+      "transient shaper",
+      "envelope",
+      "attack",
+      "decay",
+      "pro"
+    ],
+    "source": {
+      "id": "SOuwuKzgiko",
+      "film": "FL Studio 2026 is here",
+      "creator": "Image-Line",
+      "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+      "page": "/films/SOuwuKzgiko/",
+      "startFrame": 2471,
+      "endFrame": 2721,
+      "startSeconds": 41.18333333333333,
+      "endSeconds": 45.36666666666667,
+      "title": "FL Studio 2026 is here",
+      "company": "Image-Line"
+    },
+    "sources": [
+      {
+        "id": "SOuwuKzgiko",
+        "film": "FL Studio 2026 is here",
+        "creator": "Image-Line",
+        "video": "https://www.youtube.com/watch?v=SOuwuKzgiko",
+        "page": "/films/SOuwuKzgiko/",
+        "startFrame": 2471,
+        "endFrame": 2721,
+        "startSeconds": 41.18333333333333,
+        "endSeconds": 45.36666666666667,
+        "title": "FL Studio 2026 is here",
+        "company": "Image-Line"
+      }
+    ],
+    "appearance": [
+      "Oscilloscope",
+      "Rotary controls"
+    ],
+    "motion": [
+      "Scan",
+      "Adjust"
+    ],
+    "roles": [
+      "Feature demonstration"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 251,
+    "posterFrame": 177,
+    "poster": "/component-previews/transient-envelope-audition.png",
+    "preview": "/components/transient-envelope-audition/",
+    "tier": "pro",
+    "clip": "/component-previews/transient-envelope-audition.mp4",
+    "useCases": [
+      "Teach the difference between raising the initial snap and lengthening the decay of a drum hit"
+    ]
   }
 ]

@@ -1777,5 +1777,111 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "attack-and-decay-caption": {
+    "props": {
+      "attack": "string",
+      "release": "string",
+      "ink": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "chord-scan-piano-roll": {
+    "props": {
+      "title": "string",
+      "progression": "number[][]",
+      "accent": "string",
+      "active": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "fluted-light-curtain": {
+    "props": {
+      "shadow": "string",
+      "light": "string",
+      "offset": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "loop-recipe-to-arrangement": {
+    "props": {
+      "title": "string",
+      "genres": "string[]",
+      "selected": "number",
+      "tracks": "{ name: string; seed: number; }[]",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "remix-to-stem-lanes": {
+    "props": {
+      "title": "string",
+      "file": "string",
+      "action": "string",
+      "stems": "{ name: string; seed: number; }[]",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "sequencer-character-tiles": {
+    "props": {
+      "code": "string",
+      "legend": "string",
+      "background": "string",
+      "surface": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "transient-envelope-audition": {
+    "props": {
+      "title": "string",
+      "attackLabel": "string",
+      "tailLabel": "string",
+      "hits": "number[]",
+      "attack": "number",
+      "tail": "number",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
