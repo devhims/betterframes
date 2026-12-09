@@ -1777,5 +1777,64 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "overhead-instrument-ring": {
+    "props": {
+      "items": "{ name: string; shape: string; color: string; paper: string; stage: string; octaves: number; }[]",
+      "caption": "string",
+      "ink": "string",
+      "background": "string",
+      "floorLight": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "preset-audition-strip": {
+    "props": {
+      "items": "{ name: string; shape: string; color: string; paper: string; stage: string; octaves: number; }[]",
+      "controls": "{ label: string; value: number; }[]",
+      "changeSeconds": "number[]",
+      "sweepSeconds": "number",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "preset-panel-to-model-turntable": {
+    "props": {
+      "item": "{ name: string; shape: string; color: string; paper: string; stage: string; octaves: number; }",
+      "controls": "{ label: string; value: number; }[]",
+      "collection": "string",
+      "ink": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "stage-to-color-collection-grid": {
+    "props": {
+      "items": "{ name: string; shape: string; color: string; paper: string; stage: string; octaves: number; }[]",
+      "selected": "number",
+      "background": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

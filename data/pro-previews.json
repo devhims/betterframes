@@ -8767,5 +8767,263 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "overhead-instrument-ring",
+    "name": "Overhead Instrument Ring",
+    "type": "Collection reveal",
+    "category": "Galleries & Layouts",
+    "description": "One instrument fills the opening frame. The camera rises to an overhead view and reveals a rotating ring of related models around a replaceable caption.",
+    "tags": [
+      "instrument collection",
+      "overhead ring",
+      "model family",
+      "product camera",
+      "pro"
+    ],
+    "source": {
+      "id": "ud4kM2WH3TU",
+      "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/ud4kM2WH3TU/",
+      "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+      "startFrame": 0,
+      "endFrame": 94,
+      "startSeconds": 0,
+      "endSeconds": 1.9,
+      "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "ud4kM2WH3TU",
+        "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/ud4kM2WH3TU/",
+        "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+        "startFrame": 0,
+        "endFrame": 94,
+        "startSeconds": 0,
+        "endSeconds": 1.9,
+        "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Overhead models",
+      "Radial arrangement"
+    ],
+    "motion": [
+      "Crane",
+      "Rotate"
+    ],
+    "roles": [
+      "Collection opener"
+    ],
+    "format": "canvas",
+    "fps": 50,
+    "frames": 105,
+    "posterFrame": 80,
+    "poster": "/component-previews/overhead-instrument-ring.png",
+    "preview": "/components/overhead-instrument-ring/",
+    "tier": "pro",
+    "clip": "/component-previews/overhead-instrument-ring.mp4",
+    "useCases": [
+      "Introduce a small instrument family by pulling from one playable model to the entire set"
+    ]
+  },
+  {
+    "id": "preset-audition-strip",
+    "name": "Preset Audition Strip",
+    "type": "Preset comparison",
+    "category": "Product UI & Devices",
+    "description": "A strip of instrument panels moves by one preset at a time. The selected model, color field, instrument name and knob settings travel together.",
+    "tags": [
+      "preset carousel",
+      "audition",
+      "synth",
+      "instrument panel",
+      "pro"
+    ],
+    "source": {
+      "id": "ud4kM2WH3TU",
+      "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/ud4kM2WH3TU/",
+      "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+      "startFrame": 3435,
+      "endFrame": 3775,
+      "startSeconds": 68.7,
+      "endSeconds": 75.52,
+      "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "ud4kM2WH3TU",
+        "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/ud4kM2WH3TU/",
+        "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+        "startFrame": 3435,
+        "endFrame": 3775,
+        "startSeconds": 68.7,
+        "endSeconds": 75.52,
+        "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Sliding windows",
+      "Instrument presets"
+    ],
+    "motion": [
+      "Slide",
+      "Hold"
+    ],
+    "roles": [
+      "Comparison"
+    ],
+    "format": "canvas",
+    "fps": 50,
+    "frames": 350,
+    "posterFrame": 139,
+    "poster": "/component-previews/preset-audition-strip.png",
+    "preview": "/components/preset-audition-strip/",
+    "tier": "pro",
+    "clip": "/component-previews/preset-audition-strip.mp4",
+    "useCases": [
+      "Walk through a custom preset pack with consistent framing for each patch"
+    ]
+  },
+  {
+    "id": "preset-panel-to-model-turntable",
+    "name": "Preset Panel to Model Turntable",
+    "type": "Instrument showcase",
+    "category": "Product UI & Devices",
+    "description": "A compact instrument preset opens onto the same model at full scale. The turntable reveals the keys, cabinet and sides from changing angles.",
+    "tags": [
+      "instrument selector",
+      "3D turntable",
+      "plugin interface",
+      "keyboard",
+      "pro"
+    ],
+    "source": {
+      "id": "ud4kM2WH3TU",
+      "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/ud4kM2WH3TU/",
+      "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+      "startFrame": 488,
+      "endFrame": 713,
+      "startSeconds": 9.76,
+      "endSeconds": 14.28,
+      "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "ud4kM2WH3TU",
+        "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/ud4kM2WH3TU/",
+        "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+        "startFrame": 488,
+        "endFrame": 713,
+        "startSeconds": 9.76,
+        "endSeconds": 14.28,
+        "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "3D instrument",
+      "Control panel"
+    ],
+    "motion": [
+      "Expand",
+      "Orbit",
+      "Dolly"
+    ],
+    "roles": [
+      "Product showcase"
+    ],
+    "format": "canvas",
+    "fps": 50,
+    "frames": 226,
+    "posterFrame": 159,
+    "poster": "/component-previews/preset-panel-to-model-turntable.png",
+    "preview": "/components/preset-panel-to-model-turntable/",
+    "tier": "pro",
+    "clip": "/component-previews/preset-panel-to-model-turntable.mp4",
+    "useCases": [
+      "Reveal the modeled shape of a vintage instrument from the same object on its preset card"
+    ]
+  },
+  {
+    "id": "stage-to-color-collection-grid",
+    "name": "Stage to Color Collection Grid",
+    "type": "Product collection",
+    "category": "Galleries & Layouts",
+    "description": "A dark photographic contact sheet turns into a color-coded collection one tile at a time. The camera then moves into a selected tile.",
+    "tags": [
+      "stage portrait",
+      "collection grid",
+      "model lineup",
+      "contact sheet",
+      "pro"
+    ],
+    "source": {
+      "id": "ud4kM2WH3TU",
+      "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/ud4kM2WH3TU/",
+      "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+      "startFrame": 244,
+      "endFrame": 485,
+      "startSeconds": 4.88,
+      "endSeconds": 9.72,
+      "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "ud4kM2WH3TU",
+        "film": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/ud4kM2WH3TU/",
+        "video": "https://www.youtube.com/watch?v=ud4kM2WH3TU",
+        "startFrame": 244,
+        "endFrame": 485,
+        "startSeconds": 4.88,
+        "endSeconds": 9.72,
+        "title": "Introducing Definitive Electric Keys Collection | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Contact sheet",
+      "Color tiles"
+    ],
+    "motion": [
+      "Replace",
+      "Zoom"
+    ],
+    "roles": [
+      "Collection showcase"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 50,
+    "frames": 242,
+    "posterFrame": 177,
+    "poster": "/component-previews/stage-to-color-collection-grid.png",
+    "preview": "/components/stage-to-color-collection-grid/",
+    "tier": "pro",
+    "clip": "/component-previews/stage-to-color-collection-grid.mp4",
+    "useCases": [
+      "Compare archival stage portraits with a new colored product collection"
+    ]
   }
 ]

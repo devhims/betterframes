@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "overhead-instrument-ring": "pro",
+  "preset-audition-strip": "pro",
+  "preset-panel-to-model-turntable": "pro",
+  "stage-to-color-collection-grid": "pro"
 }

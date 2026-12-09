@@ -4781,6 +4781,16 @@
     "sha256": "d7b0866609ba5ff59df375d41e85ead310f041320878a37d672729cbded54aa2",
     "url": "https://media.betterframes.dev/component-previews/outlined-expense-headline.d7b0866609ba5ff59df3.mp4"
   },
+  "/component-previews/overhead-instrument-ring.mp4": {
+    "fps": 50.0,
+    "frames": 105,
+    "sha256": "3065ee76d1ee765c6a84c15d76e7f29a13cef4f2ad11d804f1dfe5be6e81a773",
+    "url": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.3065ee76d1ee765c6a84.mp4"
+  },
+  "/component-previews/overhead-instrument-ring.png": {
+    "sha256": "282b4e8a9ffe78371bd963cf92f0b3736c4a290d156159ca982528c0b3dec11e",
+    "url": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.282b4e8a9ffe78371bd9.png"
+  },
   "/component-previews/oversized-expense-text-sweep.jpg": {
     "sha256": "4ec1d3e118a5c36f87873e02130e5f8941b4f31480cead5492f3341eca47e9c2",
     "url": "https://media.betterframes.dev/component-previews/oversized-expense-text-sweep.4ec1d3e118a5c36f8787.jpg"
@@ -4948,6 +4958,26 @@
     "frames": 77,
     "sha256": "325f9111bb331e8b510d4125678fa55a944013687f1b0c6b3d0f2e691374e496",
     "url": "https://media.betterframes.dev/component-previews/poster-design-prompt.325f9111bb331e8b510d.mp4"
+  },
+  "/component-previews/preset-audition-strip.mp4": {
+    "fps": 50.0,
+    "frames": 350,
+    "sha256": "f23bba2ce3b650be4b30bd1bcc956d4ce36864afaa203c0e4bb7b668c0a20c88",
+    "url": "https://media.betterframes.dev/component-previews/preset-audition-strip.f23bba2ce3b650be4b30.mp4"
+  },
+  "/component-previews/preset-audition-strip.png": {
+    "sha256": "7429f18873ba11fcaa6d346ac44480db69af57fa2768f3c5548d94b66a88dfce",
+    "url": "https://media.betterframes.dev/component-previews/preset-audition-strip.7429f18873ba11fcaa6d.png"
+  },
+  "/component-previews/preset-panel-to-model-turntable.mp4": {
+    "fps": 50.0,
+    "frames": 226,
+    "sha256": "bbb132affbb622d29be4504338f4261db12eeba7190672562304cb6bbabdd01d",
+    "url": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.bbb132affbb622d29be4.mp4"
+  },
+  "/component-previews/preset-panel-to-model-turntable.png": {
+    "sha256": "6ee73f2c17d89a7b61c36e5ed855be2f6d064aa947ad00d41923f695747af919",
+    "url": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.6ee73f2c17d89a7b61c3.png"
   },
   "/component-previews/pricing-chart-arrow-transition.jpg": {
     "sha256": "806a12dc8cdd185e79e5f08de07ddda0ce12a554cb30dcb14d3c3f60600f9c2a",
@@ -5460,6 +5490,16 @@
     "frames": 96,
     "sha256": "64d752c4ea0ae7f425fa45c10ca77efa0a1d09a487749c26a07ad76e93244038",
     "url": "https://media.betterframes.dev/component-previews/stacked-panel-reveal.64d752c4ea0ae7f425fa.mp4"
+  },
+  "/component-previews/stage-to-color-collection-grid.mp4": {
+    "fps": 50.0,
+    "frames": 242,
+    "sha256": "2e92f39221f9e21848d8ceb935fd3bc02a4a8ffae1ac205384bbc88725fef872",
+    "url": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.2e92f39221f9e21848d8.mp4"
+  },
+  "/component-previews/stage-to-color-collection-grid.png": {
+    "sha256": "f5a5e08bc9a273596ee275f221e9a6dcfe85373d656caa0437a72df6cc8a51f9",
+    "url": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.f5a5e08bc9a273596ee2.png"
   },
   "/component-previews/staggered-letter-reveal.jpg": {
     "sha256": "df944b50b6c9c54f0108c02ee57c2b7db843bfd53781848aef5460e10f3d7284",
