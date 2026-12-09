@@ -8837,7 +8837,7 @@
     "id": "exercise-picker-to-paced-arcs",
     "name": "Exercise Picker to Paced Arcs",
     "type": "Guided activity",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "A sidebar control opens a frosted activity picker. A selected card rises, clears the panel and introduces a pair of timed instructions encircled by expanding fine arcs.",
     "tags": [
       "activity picker",
@@ -8904,7 +8904,7 @@
     "id": "focus-deck-to-mini-player",
     "name": "Focus Deck to Mini Player",
     "type": "Media selection",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "A tilted deck of listening sessions glides into view. One cover carries its title into a compact sidebar player with transport controls and a running time display.",
     "tags": [
       "music selection",
@@ -8971,7 +8971,7 @@
     "id": "lifted-glass-toolbar",
     "name": "Lifted Glass Toolbar",
     "type": "Control reveal",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "A glass control strip is seen from an oblique angle. A selected control lifts above the surface, settles back, and the camera pulls away as the remaining tools appear along the strip.",
     "tags": [
       "toolbar",
