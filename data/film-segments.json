@@ -569,5 +569,158 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "TSWIZnsTTUw": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.0,
+        "name": "Globe and rulers open the design canvas",
+        "decision": "Reuse",
+        "note": "Looping Stroke Status Mark supplies the wireframe opening with a supplied vector. The registration guides belong to the source drawing.",
+        "preview": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.657e78bd338942862cf7.mp4"
+      },
+      {
+        "start": 6.0,
+        "end": 10.95,
+        "name": "Single Pointer to Tiled Canvas",
+        "decision": "Built",
+        "note": "One framed cursor divides into a row of differently colored instances. The view tilts and recedes to reveal a tiled field, then the central cursor takes the next shot.",
+        "preview": "/components/single-pointer-to-tiled-canvas/",
+        "pick": true,
+        "editorialUse": "Introduce multiple participants by turning a single workspace pointer into a field of cursors",
+        "closestMatch": "Cursor Tracking Zoom"
+      },
+      {
+        "start": 10.95,
+        "end": 12.716666666666667,
+        "name": "Drag Marquee Across Objects",
+        "decision": "Built",
+        "note": "A pointer drags one corner while the opposite corner stays fixed. Shapes brighten only when completely enclosed. The selection count and corner handles match the drawn bounds.",
+        "preview": "/components/drag-marquee-across-objects/",
+        "pick": true,
+        "editorialUse": "Select only the vector objects enclosed by a dragged rectangle",
+        "closestMatch": "Storyboard Selection List"
+      },
+      {
+        "start": 12.716666666666667,
+        "end": 15.133333333333333,
+        "name": "Hue Wheel to Linked Swatches",
+        "decision": "Built",
+        "note": "The active wheel handle moves around the hue ring. Linked handles keep their angular offsets, and each swatch and hexadecimal label use the hue at its own handle.",
+        "preview": "/components/hue-wheel-to-linked-swatches/",
+        "pick": true,
+        "editorialUse": "Show a color family changing together while its hue offsets stay fixed",
+        "closestMatch": "Live Hue Picker"
+      },
+      {
+        "start": 15.133333333333333,
+        "end": 18.966666666666665,
+        "name": "Collaborator selections gather",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons supplies a gathered set of selections. Supply the original contributor pointers for a literal product demo.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 18.966666666666665,
+        "end": 31.35,
+        "name": "Four Cursors Split a Glass Membrane",
+        "decision": "Built",
+        "note": "Four pointers press into an iridescent membrane. Its circle flattens, stretches diagonally and fills the view with one rim. A pullback reveals it has split into four persistent droplets. The vgpu shader and Canvas fallback share the same contour.",
+        "preview": "/components/four-cursors-split-a-glass-membrane/",
+        "pick": true,
+        "editorialUse": "Turn one shared design surface into four separate outputs as contributors pull apart",
+        "closestMatch": "Liquid Gradient Orb"
+      },
+      {
+        "start": 31.35,
+        "end": 33.166666666666664,
+        "name": "Central manufacturer symbol",
+        "decision": "Reuse",
+        "note": "Looping Stroke Status Mark supplies a supplied mark reveal. Use authorized artwork for the Penpot symbol.",
+        "preview": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.657e78bd338942862cf7.mp4"
+      },
+      {
+        "start": 33.166666666666664,
+        "end": 37.1,
+        "name": "Two Collaborators Form a Symbol",
+        "decision": "Built",
+        "note": "Two named contributors each bring an editable vector layer to the same center. The base rotates into place. The foreground retains its scale, color and stacking order as the pointers withdraw.",
+        "preview": "/components/two-collaborators-form-a-symbol/",
+        "pick": true,
+        "editorialUse": "Combine a designer’s base shape and an illustrator’s foreground into one shared mark",
+        "closestMatch": "Image Gallery Focus"
+      },
+      {
+        "start": 37.1,
+        "end": 41.983333333333334,
+        "name": "Design elements become a graphic tunnel",
+        "decision": "Reuse",
+        "note": "Thumbnail to Fullscreen Transition supplies a push through a selected graphic. The dense illustrated passage uses bespoke artwork.",
+        "preview": "/components/thumbnail-to-fullscreen-transition/"
+      },
+      {
+        "start": 41.983333333333334,
+        "end": 49.166666666666664,
+        "name": "Wireframe to Styled Form and CSS",
+        "decision": "Built",
+        "note": "A wireframe gains its typography, colors and rounded corners. It shifts aside as the CSS appears. Class name, grid gap, padding, corner radius and fills are derived from the same editable form specification.",
+        "preview": "/components/wireframe-to-styled-form-and-css/",
+        "pick": true,
+        "editorialUse": "Trace a form from layout sketch through its styled state into readable implementation values",
+        "closestMatch": "Animated Code Editor"
+      },
+      {
+        "start": 49.166666666666664,
+        "end": 54.333333333333336,
+        "name": "Design token and file collection",
+        "decision": "Reuse",
+        "note": "Stage to Color Collection Grid supplies a grid of custom tokens and Website Showcase Grid supplies the grouped tiles.",
+        "preview": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.2e92f39221f9e21848d8.mp4"
+      },
+      {
+        "start": 54.333333333333336,
+        "end": 62.916666666666664,
+        "name": "Scale and Duplicate a Vector Mark",
+        "decision": "Built",
+        "note": "A pointer selects the vector and the view pushes toward its top corner. After pulling back, copies separate at equal distances with the same outline and selection bounds.",
+        "preview": "/components/scale-and-duplicate-a-vector-mark/",
+        "pick": true,
+        "editorialUse": "Show an editable packaging icon enlarged, then duplicated at the same proportions",
+        "closestMatch": "Product Detail Zoom"
+      },
+      {
+        "start": 62.916666666666664,
+        "end": 66.16666666666667,
+        "name": "Brand resolves behind the glass figures",
+        "decision": "Reuse",
+        "note": "Four Cursors Split a Glass Membrane supplies the glass separation. Use approved brand artwork for the manufacturer name.",
+        "preview": "/components/four-cursors-split-a-glass-membrane/"
+      },
+      {
+        "start": 66.16666666666667,
+        "end": 73.18333333333334,
+        "name": "Open design and ownership statements",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies both centered statements.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 73.18333333333334,
+        "end": 76.16666666666667,
+        "name": "Switch and invitation",
+        "decision": "Reuse",
+        "note": "Code Mode Glow Switch supplies the switch gesture. Replace its copy with the supplied call to action.",
+        "preview": "/components/code-mode-glow-switch/"
+      },
+      {
+        "start": 76.16666666666667,
+        "end": 80.85,
+        "name": "Brand and selected destination",
+        "decision": "Skip",
+        "note": "The official logo and product URL form the closing brand signature."
+      }
+    ]
   }
 }

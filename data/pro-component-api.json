@@ -1777,5 +1777,123 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "drag-marquee-across-objects": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "objects": "{ id: string; shape: string; x: number; y: number; w: number; h: number; color: string; }[]",
+      "area": "{ x: number; y: number; w: number; h: number; }",
+      "label": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "four-cursors-split-a-glass-membrane": {
+    "props": {
+      "paper": "string",
+      "cool": "string",
+      "warm": "string",
+      "detailZoom": "number",
+      "hands": "string[]",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "hue-wheel-to-linked-swatches": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "from": "number",
+      "to": "number",
+      "offsets": "number[]",
+      "saturation": "number",
+      "lightness": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "scale-and-duplicate-a-vector-mark": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "paths": "number[][][]",
+      "count": "number",
+      "gap": "number",
+      "width": "number",
+      "height": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "single-pointer-to-tiled-canvas": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "colors": "string[]",
+      "tilt": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "two-collaborators-form-a-symbol": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "layers": "{ id: string; owner: string; shape: string; color: string; size: number; angle: number; }[]",
+      "order": "string[]",
+      "untitled": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "wireframe-to-styled-form-and-css": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "design": "{ name: string; heading: string; fields: string[]; action: string; background: string; color: string; button: string; radius: number; gap: number; padding: number; }",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

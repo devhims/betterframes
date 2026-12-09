@@ -27432,6 +27432,455 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "drag-marquee-across-objects",
+      "name": "Drag Marquee Across Objects",
+      "type": "Selection gesture",
+      "category": "Product UI & Devices",
+      "description": "A pointer drags one corner while the opposite corner stays fixed. Shapes brighten only when completely enclosed. The selection count and corner handles match the drawn bounds.",
+      "tags": [
+        "selection gesture",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "TSWIZnsTTUw",
+        "film": "This is Penpot, the open-source collaborative design platform",
+        "creator": "Penpot",
+        "page": "/films/TSWIZnsTTUw/",
+        "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+        "startFrame": 657,
+        "endFrame": 762,
+        "startSeconds": 10.95,
+        "endSeconds": 12.716666666666667,
+        "title": "This is Penpot, the open-source collaborative design platform",
+        "company": "Penpot"
+      },
+      "sources": [
+        {
+          "id": "TSWIZnsTTUw",
+          "film": "This is Penpot, the open-source collaborative design platform",
+          "creator": "Penpot",
+          "page": "/films/TSWIZnsTTUw/",
+          "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+          "startFrame": 657,
+          "endFrame": 762,
+          "startSeconds": 10.95,
+          "endSeconds": 12.716666666666667,
+          "title": "This is Penpot, the open-source collaborative design platform",
+          "company": "Penpot"
+        }
+      ],
+      "appearance": [
+        "Vector symbols",
+        "Marquee handles"
+      ],
+      "motion": [
+        "Anchor",
+        "Drag",
+        "Enclose"
+      ],
+      "roles": [
+        "Selection gesture"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 106,
+      "posterFrame": 70,
+      "poster": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.c3fb772ec56fbefd9530.png",
+      "preview": "/components/drag-marquee-across-objects/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.f544d7eb8396f3fa7c16.mp4",
+      "useCases": [
+        "Select only the vector objects enclosed by a dragged rectangle"
+      ]
+    },
+    {
+      "id": "four-cursors-split-a-glass-membrane",
+      "name": "Four Cursors Split a Glass Membrane",
+      "type": "Collaborative material reveal",
+      "category": "Transitions & Effects",
+      "description": "Four pointers press into an iridescent membrane. Its circle flattens, stretches diagonally and fills the view with one rim. A pullback reveals it has split into four persistent droplets. The vgpu shader and Canvas fallback share the same contour.",
+      "tags": [
+        "collaborative material reveal",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "TSWIZnsTTUw",
+        "film": "This is Penpot, the open-source collaborative design platform",
+        "creator": "Penpot",
+        "page": "/films/TSWIZnsTTUw/",
+        "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+        "startFrame": 1138,
+        "endFrame": 1880,
+        "startSeconds": 18.966666666666665,
+        "endSeconds": 31.35,
+        "title": "This is Penpot, the open-source collaborative design platform",
+        "company": "Penpot"
+      },
+      "sources": [
+        {
+          "id": "TSWIZnsTTUw",
+          "film": "This is Penpot, the open-source collaborative design platform",
+          "creator": "Penpot",
+          "page": "/films/TSWIZnsTTUw/",
+          "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+          "startFrame": 1138,
+          "endFrame": 1880,
+          "startSeconds": 18.966666666666665,
+          "endSeconds": 31.35,
+          "title": "This is Penpot, the open-source collaborative design platform",
+          "company": "Penpot"
+        }
+      ],
+      "appearance": [
+        "Glass rim",
+        "Four shared handles"
+      ],
+      "motion": [
+        "Press",
+        "Stretch",
+        "Divide"
+      ],
+      "roles": [
+        "Collaborative material reveal"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 743,
+      "posterFrame": 554,
+      "poster": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.6575e5d7dc2b25817958.png",
+      "preview": "/components/four-cursors-split-a-glass-membrane/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.8f68e896b83ed5648081.mp4",
+      "useCases": [
+        "Turn one shared design surface into four separate outputs as contributors pull apart"
+      ]
+    },
+    {
+      "id": "hue-wheel-to-linked-swatches",
+      "name": "Hue Wheel to Linked Swatches",
+      "type": "Palette relationship",
+      "category": "Product UI & Devices",
+      "description": "The active wheel handle moves around the hue ring. Linked handles keep their angular offsets, and each swatch and hexadecimal label use the hue at its own handle.",
+      "tags": [
+        "palette relationship",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "TSWIZnsTTUw",
+        "film": "This is Penpot, the open-source collaborative design platform",
+        "creator": "Penpot",
+        "page": "/films/TSWIZnsTTUw/",
+        "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+        "startFrame": 763,
+        "endFrame": 907,
+        "startSeconds": 12.716666666666667,
+        "endSeconds": 15.133333333333333,
+        "title": "This is Penpot, the open-source collaborative design platform",
+        "company": "Penpot"
+      },
+      "sources": [
+        {
+          "id": "TSWIZnsTTUw",
+          "film": "This is Penpot, the open-source collaborative design platform",
+          "creator": "Penpot",
+          "page": "/films/TSWIZnsTTUw/",
+          "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+          "startFrame": 763,
+          "endFrame": 907,
+          "startSeconds": 12.716666666666667,
+          "endSeconds": 15.133333333333333,
+          "title": "This is Penpot, the open-source collaborative design platform",
+          "company": "Penpot"
+        }
+      ],
+      "appearance": [
+        "Color wheel",
+        "Linked palette"
+      ],
+      "motion": [
+        "Rotate",
+        "Track",
+        "Recolor"
+      ],
+      "roles": [
+        "Palette relationship"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 145,
+      "posterFrame": 94,
+      "poster": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.71d21679e7d8411ac07c.png",
+      "preview": "/components/hue-wheel-to-linked-swatches/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.aa778d8c6a4b002bd0b9.mp4",
+      "useCases": [
+        "Show a color family changing together while its hue offsets stay fixed"
+      ]
+    },
+    {
+      "id": "scale-and-duplicate-a-vector-mark",
+      "name": "Scale and Duplicate a Vector Mark",
+      "type": "Vector transformation",
+      "category": "Product UI & Devices",
+      "description": "A pointer selects the vector and the view pushes toward its top corner. After pulling back, copies separate at equal distances with the same outline and selection bounds.",
+      "tags": [
+        "vector transformation",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "TSWIZnsTTUw",
+        "film": "This is Penpot, the open-source collaborative design platform",
+        "creator": "Penpot",
+        "page": "/films/TSWIZnsTTUw/",
+        "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+        "startFrame": 3260,
+        "endFrame": 3774,
+        "startSeconds": 54.333333333333336,
+        "endSeconds": 62.916666666666664,
+        "title": "This is Penpot, the open-source collaborative design platform",
+        "company": "Penpot"
+      },
+      "sources": [
+        {
+          "id": "TSWIZnsTTUw",
+          "film": "This is Penpot, the open-source collaborative design platform",
+          "creator": "Penpot",
+          "page": "/films/TSWIZnsTTUw/",
+          "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+          "startFrame": 3260,
+          "endFrame": 3774,
+          "startSeconds": 54.333333333333336,
+          "endSeconds": 62.916666666666664,
+          "title": "This is Penpot, the open-source collaborative design platform",
+          "company": "Penpot"
+        }
+      ],
+      "appearance": [
+        "Editable paths",
+        "Selection bounds"
+      ],
+      "motion": [
+        "Select",
+        "Magnify",
+        "Duplicate"
+      ],
+      "roles": [
+        "Vector transformation"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 515,
+      "posterFrame": 428,
+      "poster": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.2936ac1c484764e482e6.png",
+      "preview": "/components/scale-and-duplicate-a-vector-mark/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.d9aadcd7ae505cfe5bf6.mp4",
+      "useCases": [
+        "Show an editable packaging icon enlarged, then duplicated at the same proportions"
+      ]
+    },
+    {
+      "id": "single-pointer-to-tiled-canvas",
+      "name": "Single Pointer to Tiled Canvas",
+      "type": "Cursor transition",
+      "category": "Transitions & Effects",
+      "description": "One framed cursor divides into a row of differently colored instances. The view tilts and recedes to reveal a tiled field, then the central cursor takes the next shot.",
+      "tags": [
+        "cursor transition",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "TSWIZnsTTUw",
+        "film": "This is Penpot, the open-source collaborative design platform",
+        "creator": "Penpot",
+        "page": "/films/TSWIZnsTTUw/",
+        "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+        "startFrame": 360,
+        "endFrame": 656,
+        "startSeconds": 6,
+        "endSeconds": 10.95,
+        "title": "This is Penpot, the open-source collaborative design platform",
+        "company": "Penpot"
+      },
+      "sources": [
+        {
+          "id": "TSWIZnsTTUw",
+          "film": "This is Penpot, the open-source collaborative design platform",
+          "creator": "Penpot",
+          "page": "/films/TSWIZnsTTUw/",
+          "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+          "startFrame": 360,
+          "endFrame": 656,
+          "startSeconds": 6,
+          "endSeconds": 10.95,
+          "title": "This is Penpot, the open-source collaborative design platform",
+          "company": "Penpot"
+        }
+      ],
+      "appearance": [
+        "Repeated pointers",
+        "Framed cells"
+      ],
+      "motion": [
+        "Divide",
+        "Tilt",
+        "Pull back"
+      ],
+      "roles": [
+        "Cursor transition"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 297,
+      "posterFrame": 214,
+      "poster": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.687d12b1171343c775de.png",
+      "preview": "/components/single-pointer-to-tiled-canvas/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.63b76179b6106d7de6bd.mp4",
+      "useCases": [
+        "Introduce multiple participants by turning a single workspace pointer into a field of cursors"
+      ]
+    },
+    {
+      "id": "two-collaborators-form-a-symbol",
+      "name": "Two Collaborators Form a Symbol",
+      "type": "Layer composition",
+      "category": "Product UI & Devices",
+      "description": "Two named contributors each bring an editable vector layer to the same center. The base rotates into place. The foreground retains its scale, color and stacking order as the pointers withdraw.",
+      "tags": [
+        "layer composition",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "TSWIZnsTTUw",
+        "film": "This is Penpot, the open-source collaborative design platform",
+        "creator": "Penpot",
+        "page": "/films/TSWIZnsTTUw/",
+        "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+        "startFrame": 1990,
+        "endFrame": 2225,
+        "startSeconds": 33.166666666666664,
+        "endSeconds": 37.1,
+        "title": "This is Penpot, the open-source collaborative design platform",
+        "company": "Penpot"
+      },
+      "sources": [
+        {
+          "id": "TSWIZnsTTUw",
+          "film": "This is Penpot, the open-source collaborative design platform",
+          "creator": "Penpot",
+          "page": "/films/TSWIZnsTTUw/",
+          "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+          "startFrame": 1990,
+          "endFrame": 2225,
+          "startSeconds": 33.166666666666664,
+          "endSeconds": 37.1,
+          "title": "This is Penpot, the open-source collaborative design platform",
+          "company": "Penpot"
+        }
+      ],
+      "appearance": [
+        "Named pointers",
+        "Aligned layers"
+      ],
+      "motion": [
+        "Approach",
+        "Rotate",
+        "Register"
+      ],
+      "roles": [
+        "Layer composition"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 236,
+      "posterFrame": 180,
+      "poster": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.05187997e61d0806cfbe.png",
+      "preview": "/components/two-collaborators-form-a-symbol/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.305a03a52cab6b796d5c.mp4",
+      "useCases": [
+        "Combine a designer’s base shape and an illustrator’s foreground into one shared mark"
+      ]
+    },
+    {
+      "id": "wireframe-to-styled-form-and-css",
+      "name": "Wireframe to Styled Form and CSS",
+      "type": "Design handoff",
+      "category": "Product UI & Devices",
+      "description": "A wireframe gains its typography, colors and rounded corners. It shifts aside as the CSS appears. Class name, grid gap, padding, corner radius and fills are derived from the same editable form specification.",
+      "tags": [
+        "design handoff",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "TSWIZnsTTUw",
+        "film": "This is Penpot, the open-source collaborative design platform",
+        "creator": "Penpot",
+        "page": "/films/TSWIZnsTTUw/",
+        "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+        "startFrame": 2519,
+        "endFrame": 2949,
+        "startSeconds": 41.983333333333334,
+        "endSeconds": 49.166666666666664,
+        "title": "This is Penpot, the open-source collaborative design platform",
+        "company": "Penpot"
+      },
+      "sources": [
+        {
+          "id": "TSWIZnsTTUw",
+          "film": "This is Penpot, the open-source collaborative design platform",
+          "creator": "Penpot",
+          "page": "/films/TSWIZnsTTUw/",
+          "video": "https://www.youtube.com/watch?v=TSWIZnsTTUw",
+          "startFrame": 2519,
+          "endFrame": 2949,
+          "startSeconds": 41.983333333333334,
+          "endSeconds": 49.166666666666664,
+          "title": "This is Penpot, the open-source collaborative design platform",
+          "company": "Penpot"
+        }
+      ],
+      "appearance": [
+        "Wireframe",
+        "Styled form",
+        "CSS listing"
+      ],
+      "motion": [
+        "Style",
+        "Shift",
+        "Inspect"
+      ],
+      "roles": [
+        "Design handoff"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 431,
+      "posterFrame": 329,
+      "poster": "https://media.betterframes.dev/component-previews/wireframe-to-styled-form-and-css.f9c2a777d04c132080e9.png",
+      "preview": "/components/wireframe-to-styled-form-and-css/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/wireframe-to-styled-form-and-css.78e25665dee029e1f021.mp4",
+      "useCases": [
+        "Trace a form from layout sketch through its styled state into readable implementation values"
+      ]
     }
   ]
 }
