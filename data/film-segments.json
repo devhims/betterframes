@@ -569,5 +569,217 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "vK-hX1ScTUs": {
+    "fps": 30,
+    "segments": [
+      {
+        "name": "Image samples introduce the API",
+        "start": 0.0,
+        "end": 2.6666666666666665,
+        "decision": "Reuse",
+        "note": "The model name is legible amid independent sample images. Photo Collage Loader introduces the range of material.",
+        "preview": "/components/photo-collage-loader/",
+        "pick": false
+      },
+      {
+        "name": "Three model qualities come into focus",
+        "start": 2.6666666666666665,
+        "end": 6.9,
+        "decision": "Partial reuse",
+        "note": "The three qualities appear around a hub. The graph cannot shift depth of field between foreground and background dots.",
+        "preview": "/components/context-node-graph/",
+        "pick": false
+      },
+      {
+        "name": "Dots assemble a unified model",
+        "start": 6.9,
+        "end": 10.5,
+        "decision": "Partial reuse",
+        "note": "Small rings provide a blue circular silhouette. They stay on one plane while the source particles assemble and turn as a volume.",
+        "preview": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.b72db080738164ad9e99.mp4",
+        "pick": true
+      },
+      {
+        "name": "Power your creative platforms",
+        "start": 10.5,
+        "end": 12.466666666666667,
+        "decision": "Reuse",
+        "note": "The small promise leads into the platform headline on a neutral field.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Set the model in code",
+        "start": 12.466666666666667,
+        "end": 15.466666666666667,
+        "decision": "Reuse",
+        "note": "The component types the actual model argument and holds the quoted identifier.",
+        "preview": "/components/typewriter-text-with-caret/",
+        "pick": false
+      },
+      {
+        "name": "The call expands into an API example",
+        "start": 15.466666666666667,
+        "end": 17.1,
+        "decision": "Partial reuse",
+        "note": "The code expands into a readable call. The model selector in the original arrives before it does in the first cut.",
+        "preview": "/components/typewriter-text-with-caret/",
+        "pick": false
+      },
+      {
+        "name": "Choose model and describe an ad",
+        "start": 17.1,
+        "end": 20.866666666666667,
+        "decision": "Partial reuse",
+        "note": "A campaign request and model-selection step are visible. The component presents a chat checklist instead of the source form and aspect-ratio control.",
+        "preview": "/components/ai-image-generation-workflow/",
+        "pick": false
+      },
+      {
+        "name": "Reasoning and generation progress",
+        "start": 20.866666666666667,
+        "end": 25.966666666666665,
+        "decision": "Partial reuse",
+        "note": "The generation status arrives. Its static point grid understates the source acceleration and gives reasoning little time to register.",
+        "preview": "/components/signal-dot-field-headline/",
+        "pick": false
+      },
+      {
+        "name": "Campaign in English",
+        "start": 25.966666666666665,
+        "end": 28.7,
+        "decision": "Partial reuse",
+        "note": "The amber bottle and editable English copy are visible, but the first headline is much smaller than the claim-defining text in the source.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "name": "Campaign in Japanese",
+        "start": 28.7,
+        "end": 29.366666666666667,
+        "decision": "Partial reuse",
+        "note": "Japanese replaces English on the identical packshot. A one-line fit reduces the headline to the scale of a caption.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "name": "Campaign in Thai",
+        "start": 29.366666666666667,
+        "end": 30.633333333333333,
+        "decision": "Partial reuse",
+        "note": "Thai replaces Japanese while the bottle stays fixed. The revision splits the line at a phrase boundary and restores the title scale.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": true
+      },
+      {
+        "name": "Scale across your pipeline",
+        "start": 30.633333333333333,
+        "end": 33.13333333333333,
+        "decision": "Reuse",
+        "note": "The small cinematic-quality line resolves into the pipeline promise.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Three production references",
+        "start": 33.13333333333333,
+        "end": 35.46666666666667,
+        "decision": "Reuse",
+        "note": "The three independently supplied inputs are visible together as character, costume and environment.",
+        "preview": "/components/image-gallery-focus/",
+        "pick": false
+      },
+      {
+        "name": "References connect to the generation node",
+        "start": 35.46666666666667,
+        "end": 38.833333333333336,
+        "decision": "Partial reuse",
+        "note": "Labeled branches connect the inputs to the model. Their images and the generation settings do not travel into that node.",
+        "preview": "/components/context-node-graph/",
+        "pick": false
+      },
+      {
+        "name": "A shared prompt yields two outputs",
+        "start": 38.833333333333336,
+        "end": 41.36666666666667,
+        "decision": "Partial reuse",
+        "note": "Scene variants appear together, but their connection to the producing prompt disappears across the cut.",
+        "preview": "/components/image-gallery-focus/",
+        "pick": false
+      },
+      {
+        "name": "Direct a change of light",
+        "start": 41.36666666666667,
+        "end": 44.766666666666666,
+        "decision": "Reuse",
+        "note": "An explicit lighting direction changes the image from daylight to moonlight and preserves the traveler and setting as subjects.",
+        "preview": "https://media.betterframes.dev/component-previews/commented-image-replacement.0a651b41a687cc219d81.mp4",
+        "pick": false
+      },
+      {
+        "name": "Inspect the moonlit result",
+        "start": 44.766666666666666,
+        "end": 46.36666666666667,
+        "decision": "Partial reuse",
+        "note": "The cool-lit result fills the frame. The original also moves from a bridge view to a rooftop.",
+        "preview": "/components/product-detail-zoom/",
+        "pick": false
+      },
+      {
+        "name": "The sequence branches into a production board",
+        "start": 46.36666666666667,
+        "end": 50.833333333333336,
+        "decision": "Partial reuse",
+        "note": "The graph and board demonstrate branching output, but the gallery images do not sit on the individual wire endpoints.",
+        "preview": "/components/context-node-graph/",
+        "pick": false
+      },
+      {
+        "name": "Build with full control",
+        "start": 50.833333333333336,
+        "end": 52.833333333333336,
+        "decision": "Reuse",
+        "note": "The chapter resolves from the small aesthetic promise to the full-control headline.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Powered-by lockup",
+        "start": 52.833333333333336,
+        "end": 54.833333333333336,
+        "decision": "Reuse",
+        "note": "The model credit lands on a dark field before the third-party montage.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": false
+      },
+      {
+        "name": "Partner tools and outputs",
+        "start": 54.833333333333336,
+        "end": 57.9,
+        "decision": "Coverage gap",
+        "note": "A gallery of examples does not show separate partner tools using the API, which is the source montage’s central proof.",
+        "preview": "/components/image-gallery-focus/",
+        "pick": true
+      },
+      {
+        "name": "Applications pull back together",
+        "start": 57.9,
+        "end": 59.06666666666667,
+        "decision": "Partial reuse",
+        "note": "The wall pulls back to a larger collection of outputs but does not establish individual application windows.",
+        "preview": "https://media.betterframes.dev/component-previews/blank-artboard-to-template-wall.683f039ecb0c57da671e.mp4",
+        "pick": false
+      },
+      {
+        "name": "Build with UNI-1.1 and API destination",
+        "start": 59.06666666666667,
+        "end": 62.63333333333333,
+        "decision": "Reuse",
+        "note": "The call to action and address hold while the music falls silent. Both source and trial end on one black frame.",
+        "preview": "/components/masked-text-reveal/",
+        "pick": true
+      }
+    ]
   }
 }
