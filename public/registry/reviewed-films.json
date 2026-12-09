@@ -305,6 +305,21 @@
     ]
   },
   {
+    "id": "t_LBECIQQqs",
+    "title": "Introducing Claude Design by Anthropic Labs",
+    "company": "Anthropic",
+    "page": "/films/t_LBECIQQqs/",
+    "scope": "Source shot review",
+    "components": [
+      "city-route-globe",
+      "comment-to-theme-toggle",
+      "commented-bar-to-line-chart",
+      "commented-image-replacement",
+      "export-format-to-handoff",
+      "request-to-prototype-controls"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",
