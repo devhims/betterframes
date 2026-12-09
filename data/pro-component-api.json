@@ -1777,5 +1777,80 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "mention-picker-to-send": {
+    "props": {
+      "prefix": "string",
+      "people": "string[]",
+      "selected": "number",
+      "request": "string",
+      "hint": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "mention-verb-sendoff": {
+    "props": {
+      "lead": "string",
+      "handle": "string",
+      "verbs": "string[]",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reaction-to-review-receipt": {
+    "props": {
+      "agent": "string",
+      "update": "string",
+      "link": "string",
+      "reaction": "string",
+      "count": "number",
+      "title": "string",
+      "checks": "string[]",
+      "action": "string",
+      "reviewer": "string",
+      "reply": "string",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "threaded-request-correction": {
+    "props": {
+      "channel": "string",
+      "requester": "string",
+      "first": "string",
+      "agent": "string",
+      "status": "string",
+      "reviewer": "string",
+      "correction": "string",
+      "answer": "string",
+      "approval": "string",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

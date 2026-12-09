@@ -569,5 +569,89 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "SaVTePqaPeM": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.833333333333333,
+        "name": "Mention Picker to Send",
+        "decision": "Built",
+        "note": "The roster filters against the typed handle. The selected name moves into the message as a highlighted token.",
+        "preview": "/components/mention-picker-to-send/",
+        "pick": true,
+        "editorialUse": "Show a project coordinator selecting the right specialist before sending a request",
+        "closestMatch": "App Launcher Search Results"
+      },
+      {
+        "start": 4.833333333333333,
+        "end": 9.566666666666666,
+        "name": "Posted request and list attachment",
+        "decision": "Reuse",
+        "note": "Codex Chat Submission covers the sent request. The attached sorting example supplies context for the thread."
+      },
+      {
+        "start": 9.566666666666666,
+        "end": 21.633333333333333,
+        "name": "Threaded Request Correction",
+        "decision": "Built",
+        "note": "The reply count brings a working thread in beside the parent. The second participant changes the request before the assistant seeks approval.",
+        "preview": "/components/threaded-request-correction/",
+        "pick": true,
+        "editorialUse": "Explain how a curator can correct a labeling brief inside an active thread",
+        "closestMatch": "Agent Onboarding Chat"
+      },
+      {
+        "start": 21.633333333333333,
+        "end": 31.7,
+        "name": "Follow-up task and results message",
+        "decision": "Reuse",
+        "note": "Morning Agent Reply and the new threaded correction cover the additional task and response."
+      },
+      {
+        "start": 31.7,
+        "end": 39.3,
+        "name": "Reaction to Review Receipt",
+        "decision": "Built",
+        "note": "The reaction count persists across the cutaway to the review, the scroll to its checks, and the return to chat.",
+        "preview": "/components/reaction-to-review-receipt/",
+        "pick": true,
+        "editorialUse": "Take a viewer from a teammate’s reaction to a checked production proof and back to the same conversation",
+        "closestMatch": "Creative Approval Card"
+      },
+      {
+        "start": 39.3,
+        "end": 42.06666666666667,
+        "name": "Workspace recedes and another notification arrives",
+        "decision": "Reuse",
+        "note": "Afternoon Results Notification provides the incoming badge, and the workspace pulls back."
+      },
+      {
+        "start": 42.06666666666667,
+        "end": 50.9,
+        "name": "Further examples in message threads",
+        "decision": "Reuse",
+        "note": "The correction thread and review receipt cover these additional requests with different messages, charts and documents."
+      },
+      {
+        "start": 50.9,
+        "end": 58.5,
+        "name": "Mention Verb Sendoff",
+        "decision": "Built",
+        "note": "The mention stays fixed while the verbs turn over. Send removes the entire field, leaving the background visible.",
+        "preview": "/components/mention-verb-sendoff/",
+        "pick": true,
+        "editorialUse": "Close a gallery film by cycling through tasks its assistant can perform",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 58.0,
+        "end": 58.5,
+        "name": "Garden plate after send",
+        "decision": "Skip",
+        "note": "The garden holds still as the composer clears. Both composer scenes accept replacement artwork."
+      }
+    ]
   }
 }
