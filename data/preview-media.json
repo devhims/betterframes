@@ -2973,6 +2973,16 @@
     "sha256": "41bfa7d0f81538ec1b01aaa6c0c67069177e666e25fd61e22824493de2cb1b5e",
     "url": "https://media.betterframes.dev/component-previews/analytics-dashboard-reveal.41bfa7d0f81538ec1b01.mp4"
   },
+  "/component-previews/anchored-comment-to-figure-revision.mp4": {
+    "fps": 24.0,
+    "frames": 261,
+    "sha256": "c2589dc78e8df342931cda8c478d41cc41a68cbce2de67c528234e45ce8b8a47",
+    "url": "https://media.betterframes.dev/component-previews/anchored-comment-to-figure-revision.c2589dc78e8df342931c.mp4"
+  },
+  "/component-previews/anchored-comment-to-figure-revision.png": {
+    "sha256": "0107ecc09a0b4f40f755fa91baa1cb03379322414b5b3a2e27880652c8fddddc",
+    "url": "https://media.betterframes.dev/component-previews/anchored-comment-to-figure-revision.0107ecc09a0b4f40f755.png"
+  },
   "/component-previews/angled-ai-prompt-composer.jpg": {
     "sha256": "b063ad8396f8d6a5d719c81a9aa54626332bf4f453ab33ae90394a4732957e08",
     "url": "https://media.betterframes.dev/component-previews/angled-ai-prompt-composer.b063ad8396f8d6a5d719.jpg"
@@ -4097,6 +4107,16 @@
     "sha256": "b9c0d8aee29f72a16fe24ffd8af79dca4f2fa7dc201fac2637ed078f35292561",
     "url": "https://media.betterframes.dev/component-previews/feedback-dashboard-reveal.b9c0d8aee29f72a16fe2.png"
   },
+  "/component-previews/figure-to-reproducibility-record.mp4": {
+    "fps": 24.0,
+    "frames": 268,
+    "sha256": "24a8a0e7dab75f3c4e5e13556b44755e551b190cc2cd6a62ca05b53e276fee89",
+    "url": "https://media.betterframes.dev/component-previews/figure-to-reproducibility-record.24a8a0e7dab75f3c4e5e.mp4"
+  },
+  "/component-previews/figure-to-reproducibility-record.png": {
+    "sha256": "76334b75dc237106929864fd9a51d6d3a04ac913def0cdb202303cbd1f1f3897",
+    "url": "https://media.betterframes.dev/component-previews/figure-to-reproducibility-record.76334b75dc2371069298.png"
+  },
   "/component-previews/file-search-inspector.jpg": {
     "sha256": "53c977a0b61e6bddaaaff386e93d90bc5d471066d952c17618797620771c6165",
     "url": "https://media.betterframes.dev/component-previews/file-search-inspector.53c977a0b61e6bddaaaf.jpg"
@@ -5185,6 +5205,16 @@
     "sha256": "463bb8a8fe345625c7013dd6b05cab7b5f2a54d38472a9500f72b4146afc3a87",
     "url": "https://media.betterframes.dev/component-previews/responsive-headline-resize.463bb8a8fe345625c701.png"
   },
+  "/component-previews/reviewer-finding-to-corrected-report.mp4": {
+    "fps": 24.0,
+    "frames": 241,
+    "sha256": "3f63109e7a47c516de0b73ed19c9087c80291e03401d513076cfc139a1318211",
+    "url": "https://media.betterframes.dev/component-previews/reviewer-finding-to-corrected-report.3f63109e7a47c516de0b.mp4"
+  },
+  "/component-previews/reviewer-finding-to-corrected-report.png": {
+    "sha256": "9d359559a116768bedb862434c6b33e3e1bccabd5e52e8d1d0ed97f85b4aef01",
+    "url": "https://media.betterframes.dev/component-previews/reviewer-finding-to-corrected-report.9d359559a116768bedb8.png"
+  },
   "/component-previews/ribbon-path-draw.jpg": {
     "sha256": "8bfed22e728d765b84874e4b3248eb51407d33f6ba6c6a9d82ce54328e6eb15b",
     "url": "https://media.betterframes.dev/component-previews/ribbon-path-draw.8bfed22e728d765b8487.jpg"
@@ -5244,6 +5274,16 @@
     "frames": 66,
     "sha256": "b3a961e66139bc61b847733a0924b283dc80d3447934fc6a1835ca323647edc6",
     "url": "https://media.betterframes.dev/component-previews/save-to-collection-animation.b3a961e66139bc61b847.mp4"
+  },
+  "/component-previews/scoped-approval-to-session-jobs.mp4": {
+    "fps": 24.0,
+    "frames": 311,
+    "sha256": "beb035fc6162fb5c84967cea938392ac7eeda60b9cfa0b137b77ad1588eeef65",
+    "url": "https://media.betterframes.dev/component-previews/scoped-approval-to-session-jobs.beb035fc6162fb5c8496.mp4"
+  },
+  "/component-previews/scoped-approval-to-session-jobs.png": {
+    "sha256": "ac1ecfd4c60ea93434dd3c3b661c7b57e57ef13269a2f299b1282efba1aaba15",
+    "url": "https://media.betterframes.dev/component-previews/scoped-approval-to-session-jobs.ac1ecfd4c60ea93434dd.png"
   },
   "/component-previews/scrolling-data-ruler-extended--full-sequence.mp4": {
     "fps": 29.97002997002997,

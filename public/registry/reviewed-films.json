@@ -305,6 +305,19 @@
     ]
   },
   {
+    "id": "idtMsa_1yNk",
+    "title": "Introducing Claude Science (now in beta)",
+    "company": "Anthropic",
+    "page": "/films/idtMsa_1yNk/",
+    "scope": "Source shot review",
+    "components": [
+      "anchored-comment-to-figure-revision",
+      "figure-to-reproducibility-record",
+      "reviewer-finding-to-corrected-report",
+      "scoped-approval-to-session-jobs"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",
