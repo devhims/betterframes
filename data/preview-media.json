@@ -2811,6 +2811,16 @@
     "sha256": "b8ab855472fde7118a6ce794129371ce93952f65ee23c5729fd5e2a5907b6ac6",
     "url": "https://media.betterframes.dev/component-previews/3d-voxel-logo-assembly.b8ab855472fde7118a6c.mp4"
   },
+  "/component-previews/accelerating-icon-roster.mp4": {
+    "fps": 60.0,
+    "frames": 354,
+    "sha256": "5ba7ec6d724ac618565baf1b092939ce7ca8d59ad73c1694e67fd386e73d3ecf",
+    "url": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.5ba7ec6d724ac618565b.mp4"
+  },
+  "/component-previews/accelerating-icon-roster.png": {
+    "sha256": "f5bf07821b6af21f56325997c456e8aad162674eb5b3afbb7021188048e9024e",
+    "url": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.f5bf07821b6af21f5632.png"
+  },
   "/component-previews/accelerating-phrase-headline--full-sequence.mp4": {
     "fps": 29.97002997002997,
     "frames": 225,
@@ -3354,6 +3364,16 @@
     "frames": 63,
     "sha256": "7f56ea68053c4447d614a83669b3df2f7c46b5e05b0cc775c86023f8516dca5c",
     "url": "https://media.betterframes.dev/component-previews/chatgpt-wordmark-reveal.7f56ea68053c4447d614.mp4"
+  },
+  "/component-previews/checklist-result-closeup.mp4": {
+    "fps": 60.0,
+    "frames": 291,
+    "sha256": "a8f810445fe1671a087af854d54a0aed7df4656b99546868036a736294d1035e",
+    "url": "https://media.betterframes.dev/component-previews/checklist-result-closeup.a8f810445fe1671a087a.mp4"
+  },
+  "/component-previews/checklist-result-closeup.png": {
+    "sha256": "00a63151c33e8eb855284b417a05d9444efd8f6e776393e2904ac4f43ea814d8",
+    "url": "https://media.betterframes.dev/component-previews/checklist-result-closeup.00a63151c33e8eb85528.png"
   },
   "/component-previews/checkout-confirmation-card.jpg": {
     "sha256": "b58bf57903290a362c1e3ff2efec480405a4467b2b30b6b61fa283aa07dfa599",
@@ -4246,6 +4266,16 @@
   "/component-previews/greeting-and-briefing-composer.png": {
     "sha256": "eeac5903390a452dbb0c01abbf6b3946572ebb2c53a9535bd13b28533b9d6d89",
     "url": "https://media.betterframes.dev/component-previews/greeting-and-briefing-composer.eeac5903390a452dbb0c.png"
+  },
+  "/component-previews/guided-profile-assembly.mp4": {
+    "fps": 60.0,
+    "frames": 522,
+    "sha256": "2ac973a7912eae35cd005ae66eb0214e85694bacd6a6cf235a3260187224b7be",
+    "url": "https://media.betterframes.dev/component-previews/guided-profile-assembly.2ac973a7912eae35cd00.mp4"
+  },
+  "/component-previews/guided-profile-assembly.png": {
+    "sha256": "5a06489df6573dc1416da612288ff9c4da6395a3a9ab7c8a2faf05316ad67bf6",
+    "url": "https://media.betterframes.dev/component-previews/guided-profile-assembly.5a06489df6573dc1416d.png"
   },
   "/component-previews/headline-to-laptop-transition.jpg": {
     "sha256": "4db7b26f631b74e838a5a969ca3246cf0e5021c4d38cd5a204fb4d059108aab6",
