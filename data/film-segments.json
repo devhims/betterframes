@@ -604,7 +604,8 @@
         "end": 15.3,
         "name": "Describe an idea in the title",
         "decision": "Reuse",
-        "note": "Headline Action Insert places a replaceable miniature prompt inside a larger statement."
+        "note": "Headline Action Insert places a replaceable miniature prompt inside a larger statement.",
+        "preview": "https://media.betterframes.dev/component-previews/headline-action-insert.92f19addcd65a86cbb99.mp4"
       },
       {
         "start": 15.3,
