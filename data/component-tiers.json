@@ -409,5 +409,8 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "contour-material-stroke": "pro",
+  "expanding-frame-label": "pro",
+  "mirrored-motif-placement": "pro"
 }

@@ -3583,6 +3583,16 @@
     "sha256": "2c5ea05d8aa8f247f14709f5d7dca9c6d7e5d29d3334697bad64afc655ca7646",
     "url": "https://media.betterframes.dev/component-previews/context-node-graph.2c5ea05d8aa8f247f147.mp4"
   },
+  "/component-previews/contour-material-stroke.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 160,
+    "sha256": "b20885db02e306977a16ee3c15aba3fed2e5ad8078b50becbdd3b830270a285d",
+    "url": "https://media.betterframes.dev/component-previews/contour-material-stroke.b20885db02e306977a16.mp4"
+  },
+  "/component-previews/contour-material-stroke.png": {
+    "sha256": "9cc3a15fd644e4d23a345f152339cd5b5ce672cbf2f2ec4544459a8b6e521eee",
+    "url": "https://media.betterframes.dev/component-previews/contour-material-stroke.9cc3a15fd644e4d23a34.png"
+  },
   "/component-previews/conversion-funnel-steps--chips.mp4": {
     "fps": 30,
     "frames": 180,
@@ -3982,6 +3992,16 @@
   "/component-previews/expanding-file-tree.png": {
     "sha256": "d56fcb48fc2425d345ed6fe6ad5c848b5347b32be7e4d8a6b46e1cbe9dd8fc64",
     "url": "https://media.betterframes.dev/component-previews/expanding-file-tree.d56fcb48fc2425d345ed.png"
+  },
+  "/component-previews/expanding-frame-label.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 205,
+    "sha256": "3206805d8b430032c9223bfdf8ff47f081c065023b05d03a71679c016cb51f0b",
+    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label.3206805d8b430032c922.mp4"
+  },
+  "/component-previews/expanding-frame-label.png": {
+    "sha256": "f2d75ac0aff2386bf4a5ec9f3ca6c1ff0d6fe0619eec6f00da2e6528297ba95c",
+    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label.f2d75ac0aff2386bf4a5.png"
   },
   "/component-previews/expense-amount-counters.jpg": {
     "sha256": "1d3e02e5e1f93861c481f82d49dd1ab7a374393a0666e602c980dd56404527cb",
@@ -4588,6 +4608,16 @@
     "frames": 46,
     "sha256": "d168a80b68c87f20bd0d9836609a1b872cd0af6faf616e64b81706717d842062",
     "url": "https://media.betterframes.dev/component-previews/minimal-single-word-title.d168a80b68c87f20bd0d.mp4"
+  },
+  "/component-previews/mirrored-motif-placement.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 175,
+    "sha256": "73c286e552c2d7f0834494874748252912473aa86dd5a026b9f2969af5416d9e",
+    "url": "https://media.betterframes.dev/component-previews/mirrored-motif-placement.73c286e552c2d7f08344.mp4"
+  },
+  "/component-previews/mirrored-motif-placement.png": {
+    "sha256": "2a6ede635e0d76c3d236d133255886b3fcacbd16263863a44c91ac13b695b99f",
+    "url": "https://media.betterframes.dev/component-previews/mirrored-motif-placement.2a6ede635e0d76c3d236.png"
   },
   "/component-previews/mobile-chat-prompt-bar.jpg": {
     "sha256": "7e615f8d36ddb185a92f498388acc5334cd5aa14cdad6baeac59964926c63bae",
