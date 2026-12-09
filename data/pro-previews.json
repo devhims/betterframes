@@ -8767,5 +8767,334 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "assisted-edit-to-layer-stack",
+    "name": "Assisted Edit to Layer Stack",
+    "type": "Image editing workflow",
+    "category": "Product UI & Devices",
+    "description": "An assisted image edit becomes its own layer above the original. Switching to the manual editor adds a separate color adjustment while retaining both image layers.",
+    "tags": [
+      "assisted edit",
+      "adjustment layer",
+      "portrait",
+      "non-destructive editing",
+      "pro"
+    ],
+    "source": {
+      "id": "_NdM9YzpmQc",
+      "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "creator": "Adobe",
+      "page": "/films/_NdM9YzpmQc/",
+      "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+      "startFrame": 927,
+      "endFrame": 1205,
+      "startSeconds": 38.663624999999996,
+      "endSeconds": 50.30025,
+      "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "_NdM9YzpmQc",
+        "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "creator": "Adobe",
+        "page": "/films/_NdM9YzpmQc/",
+        "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+        "startFrame": 927,
+        "endFrame": 1205,
+        "startSeconds": 38.663624999999996,
+        "endSeconds": 50.30025,
+        "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Layer stack",
+      "Photo editor"
+    ],
+    "motion": [
+      "Prompt",
+      "Transform",
+      "Adjust"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 279,
+    "posterFrame": 227,
+    "poster": "/component-previews/assisted-edit-to-layer-stack.png",
+    "preview": "/components/assisted-edit-to-layer-stack/",
+    "tier": "pro",
+    "clip": "/component-previews/assisted-edit-to-layer-stack.mp4",
+    "useCases": [
+      "Show a generated fashion treatment remaining editable under a separate color layer"
+    ]
+  },
+  {
+    "id": "brush-away-related-elements",
+    "name": "Brush Away Related Elements",
+    "type": "Retouching workflow",
+    "category": "Product UI & Devices",
+    "description": "A brush marks removable objects on a still life. The related-elements option includes their reflected images and shadows when the marks clear.",
+    "tags": [
+      "mask",
+      "object removal",
+      "reflection",
+      "retouching",
+      "pro"
+    ],
+    "source": {
+      "id": "_NdM9YzpmQc",
+      "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "creator": "Adobe",
+      "page": "/films/_NdM9YzpmQc/",
+      "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+      "startFrame": 669,
+      "endFrame": 924,
+      "startSeconds": 27.902874999999998,
+      "endSeconds": 38.58020833333333,
+      "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "_NdM9YzpmQc",
+        "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "creator": "Adobe",
+        "page": "/films/_NdM9YzpmQc/",
+        "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+        "startFrame": 669,
+        "endFrame": 924,
+        "startSeconds": 27.902874999999998,
+        "endSeconds": 38.58020833333333,
+        "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Selection mask",
+      "Brush cursor"
+    ],
+    "motion": [
+      "Brush",
+      "Select",
+      "Remove"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 256,
+    "posterFrame": 191,
+    "poster": "/component-previews/brush-away-related-elements.png",
+    "preview": "/components/brush-away-related-elements/",
+    "tier": "pro",
+    "clip": "/component-previews/brush-away-related-elements.mp4",
+    "useCases": [
+      "Clean props and their reflections from a tabletop product shot"
+    ]
+  },
+  {
+    "id": "prompt-to-restyle-strength",
+    "name": "Prompt to Restyle Strength",
+    "type": "Photo treatment",
+    "category": "Product UI & Devices",
+    "description": "A written restyle request yields a named treatment. Dragging its strength blends the supplied source and treatment images continuously.",
+    "tags": [
+      "restyle",
+      "intensity",
+      "color grade",
+      "image editor",
+      "pro"
+    ],
+    "source": {
+      "id": "_NdM9YzpmQc",
+      "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "creator": "Adobe",
+      "page": "/films/_NdM9YzpmQc/",
+      "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+      "startFrame": 474,
+      "endFrame": 666,
+      "startSeconds": 19.76975,
+      "endSeconds": 27.81945833333333,
+      "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "_NdM9YzpmQc",
+        "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "creator": "Adobe",
+        "page": "/films/_NdM9YzpmQc/",
+        "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+        "startFrame": 474,
+        "endFrame": 666,
+        "startSeconds": 19.76975,
+        "endSeconds": 27.81945833333333,
+        "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Photo inspector",
+      "Slider"
+    ],
+    "motion": [
+      "Type",
+      "Generate",
+      "Scrub"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 193,
+    "posterFrame": 156,
+    "poster": "/component-previews/prompt-to-restyle-strength.png",
+    "preview": "/components/prompt-to-restyle-strength/",
+    "tier": "pro",
+    "clip": "/component-previews/prompt-to-restyle-strength.mp4",
+    "useCases": [
+      "Show how strongly a treatment changes a photo used for a destination campaign"
+    ]
+  },
+  {
+    "id": "scrubbed-photo-comparison",
+    "name": "Scrubbed Photo Comparison",
+    "type": "Before and after",
+    "category": "Product UI & Devices",
+    "description": "A comparison handle enters from the edge, travels back and forth over two registered images, then clears the frame to leave the finished work.",
+    "tags": [
+      "before and after",
+      "drag handle",
+      "retouching",
+      "photo comparison",
+      "pro"
+    ],
+    "source": {
+      "id": "_NdM9YzpmQc",
+      "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "creator": "Adobe",
+      "page": "/films/_NdM9YzpmQc/",
+      "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+      "startFrame": 332,
+      "endFrame": 472,
+      "startSeconds": 13.847166666666666,
+      "endSeconds": 19.728041666666666,
+      "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "_NdM9YzpmQc",
+        "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "creator": "Adobe",
+        "page": "/films/_NdM9YzpmQc/",
+        "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+        "startFrame": 332,
+        "endFrame": 472,
+        "startSeconds": 13.847166666666666,
+        "endSeconds": 19.728041666666666,
+        "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Split image",
+      "Divider"
+    ],
+    "motion": [
+      "Scrub",
+      "Reveal"
+    ],
+    "roles": [
+      "Comparison"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 141,
+    "posterFrame": 75,
+    "poster": "/component-previews/scrubbed-photo-comparison.png",
+    "preview": "/components/scrubbed-photo-comparison/",
+    "tier": "pro",
+    "clip": "/component-previews/scrubbed-photo-comparison.mp4",
+    "useCases": [
+      "Compare two editorial looks for a travel guide cover"
+    ]
+  },
+  {
+    "id": "two-pin-photo-relight",
+    "name": "Two Pin Photo Relight",
+    "type": "Image adjustment",
+    "category": "Product UI & Devices",
+    "description": "A colored light pin changes its reach on a photograph before a second independently placed pin lights the opposite side of the subject.",
+    "tags": [
+      "lighting",
+      "photo retouching",
+      "falloff",
+      "color picker",
+      "pro"
+    ],
+    "source": {
+      "id": "_NdM9YzpmQc",
+      "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "creator": "Adobe",
+      "page": "/films/_NdM9YzpmQc/",
+      "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+      "startFrame": 31,
+      "endFrame": 327,
+      "startSeconds": 1.2929583333333332,
+      "endSeconds": 13.680333333333332,
+      "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "_NdM9YzpmQc",
+        "film": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "creator": "Adobe",
+        "page": "/films/_NdM9YzpmQc/",
+        "video": "https://www.youtube.com/watch?v=_NdM9YzpmQc",
+        "startFrame": 31,
+        "endFrame": 327,
+        "startSeconds": 1.2929583333333332,
+        "endSeconds": 13.680333333333332,
+        "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Photo editor",
+      "Light pins"
+    ],
+    "motion": [
+      "Place",
+      "Adjust",
+      "Relight"
+    ],
+    "roles": [
+      "Feature demonstration"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 297,
+    "posterFrame": 230,
+    "poster": "/component-previews/two-pin-photo-relight.png",
+    "preview": "/components/two-pin-photo-relight/",
+    "tier": "pro",
+    "clip": "/component-previews/two-pin-photo-relight.mp4",
+    "useCases": [
+      "Demonstrate warm foreground and cool rim lighting on a landscape"
+    ]
   }
 ]

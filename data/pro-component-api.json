@@ -1777,5 +1777,103 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "assisted-edit-to-layer-stack": {
+    "props": {
+      "original": "string",
+      "edited": "string",
+      "prompt": "string",
+      "assistant": "string",
+      "editor": "string",
+      "originalLayer": "string",
+      "editLayer": "string",
+      "adjustmentLayer": "string",
+      "hue": "number",
+      "saturation": "number",
+      "background": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "brush-away-related-elements": {
+    "props": {
+      "base": "string",
+      "action": "string",
+      "related": "boolean",
+      "scope": "string",
+      "accent": "string",
+      "objects": "{ image: string; x: number; y: number; size: number; }[]",
+      "images": "{}",
+      "transparent": "boolean",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "prompt-to-restyle-strength": {
+    "props": {
+      "original": "string",
+      "treated": "string",
+      "prompt": "string",
+      "treatment": "string",
+      "action": "string",
+      "strength": "number",
+      "images": "{}",
+      "background": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "scrubbed-photo-comparison": {
+    "props": {
+      "original": "string",
+      "edited": "string",
+      "action": "string",
+      "near": "number",
+      "far": "number",
+      "accent": "string",
+      "background": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "two-pin-photo-relight": {
+    "props": {
+      "image": "string",
+      "tool": "string",
+      "addLabel": "string",
+      "distanceLabel": "string",
+      "warm": "string",
+      "cool": "string",
+      "first": "number[]",
+      "second": "number[]",
+      "reach": "number",
+      "images": "{}",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

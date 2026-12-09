@@ -569,5 +569,109 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "_NdM9YzpmQc": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.2929583333333332,
+        "name": "Publisher and product introduction",
+        "decision": "Skip",
+        "note": "The typography identifies the publisher and editor on the first photo."
+      },
+      {
+        "start": 1.2929583333333332,
+        "end": 13.680333333333332,
+        "name": "Two Pin Photo Relight",
+        "decision": "Built",
+        "note": "A color choice, distance scrub and second light pin each change the illumination of the photograph.",
+        "preview": "/components/two-pin-photo-relight/",
+        "pick": true,
+        "editorialUse": "Demonstrate warm foreground and cool rim lighting on a landscape",
+        "closestMatch": "Photo Choice to Exposure"
+      },
+      {
+        "start": 13.680333333333332,
+        "end": 13.847166666666666,
+        "name": "Photo rises into the next demo",
+        "decision": "Reuse",
+        "note": "Stacked Panel Reveal can introduce the next photograph from the lower edge.",
+        "preview": "/components/stacked-panel-reveal/"
+      },
+      {
+        "start": 13.847166666666666,
+        "end": 19.728041666666666,
+        "name": "Scrubbed Photo Comparison",
+        "decision": "Built",
+        "note": "The divider doubles back before clearing completely to the finished image.",
+        "preview": "/components/scrubbed-photo-comparison/",
+        "pick": true,
+        "editorialUse": "Compare two editorial looks for a travel guide cover",
+        "closestMatch": "Image Gallery Focus"
+      },
+      {
+        "start": 19.728041666666666,
+        "end": 19.76975,
+        "name": "Image cut",
+        "decision": "Skip",
+        "note": "A hard cut switches subjects."
+      },
+      {
+        "start": 19.76975,
+        "end": 27.81945833333333,
+        "name": "Prompt to Restyle Strength",
+        "decision": "Built",
+        "note": "A written request becomes a named strength slider that actually blends the before and after images.",
+        "preview": "/components/prompt-to-restyle-strength/",
+        "pick": true,
+        "editorialUse": "Show how strongly a treatment changes a photo used for a destination campaign",
+        "closestMatch": "Image Variation Request"
+      },
+      {
+        "start": 27.81945833333333,
+        "end": 27.902874999999998,
+        "name": "Switch to still life",
+        "decision": "Skip",
+        "note": "The result yields to the next image on the following cut."
+      },
+      {
+        "start": 27.902874999999998,
+        "end": 38.58020833333333,
+        "name": "Brush Away Related Elements",
+        "decision": "Built",
+        "note": "The brush marks the selected objects, then the removal clears their shadows and reflections together. The scope option can preserve the related elements.",
+        "preview": "/components/brush-away-related-elements/",
+        "pick": true,
+        "editorialUse": "Clean props and their reflections from a tabletop product shot",
+        "closestMatch": "Photo Choice to Exposure"
+      },
+      {
+        "start": 38.58020833333333,
+        "end": 38.663624999999996,
+        "name": "Rise into the portrait",
+        "decision": "Reuse",
+        "note": "Stacked Panel Reveal carries the incoming portrait above the outgoing still life.",
+        "preview": "/components/stacked-panel-reveal/"
+      },
+      {
+        "start": 38.663624999999996,
+        "end": 50.30025,
+        "name": "Assisted Edit to Layer Stack",
+        "decision": "Built",
+        "note": "A switch back to manual editing exposes both image layers. A third independent color adjustment appears above them.",
+        "preview": "/components/assisted-edit-to-layer-stack/",
+        "pick": true,
+        "editorialUse": "Show a generated fashion treatment remaining editable under a separate color layer",
+        "closestMatch": "Three Canvas Edit Inspector"
+      },
+      {
+        "start": 50.30025,
+        "end": 53.09470833333333,
+        "name": "Brand signature",
+        "decision": "Skip",
+        "note": "The closing red field and publisher mark finish the film."
+      }
+    ]
   }
 }
