@@ -592,7 +592,8 @@
         "end": 8.0,
         "name": "Agent directory cards",
         "decision": "Reuse",
-        "note": "Profile cards slide horizontally with their names and roles. Team Directory Carousel supplies the directory movement."
+        "note": "Profile cards slide horizontally with their names and roles. Team Directory Carousel supplies the directory movement.",
+        "preview": "/components/team-directory-carousel/"
       },
       {
         "start": 8.0,
