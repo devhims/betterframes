@@ -3315,6 +3315,16 @@
     "sha256": "7cc881b2acd5d64531e7ad83392db7d49709cc70016dcfff80099a35ccad6b50",
     "url": "https://media.betterframes.dev/component-previews/campaign-question-opener.7cc881b2acd5d64531e7.mp4"
   },
+  "/component-previews/canvas-pigment-reveal.mp4": {
+    "fps": 24.0,
+    "frames": 108,
+    "sha256": "3007e827752e08be1de182c589f155f4305bbdf6586c1d413e6ebf5e25fda3d1",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.3007e827752e08be1de1.mp4"
+  },
+  "/component-previews/canvas-pigment-reveal.png": {
+    "sha256": "b339be05914262e1bbc725bf0963f4ca82655f8b70df42c96a99d42c8cf9e5f4",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.b339be05914262e1bbc7.png"
+  },
   "/component-previews/car-rental-app-prompt.jpg": {
     "sha256": "78c1f0c541837b6b276f3f9908ad5d4183af894f3be097c8bd2c2d75fbed9c01",
     "url": "https://media.betterframes.dev/component-previews/car-rental-app-prompt.78c1f0c541837b6b276f.jpg"
@@ -3802,6 +3812,16 @@
     "frames": 33,
     "sha256": "a58bf1c12c7b5d2a90460c3176c85eb8081c718fa4651a53e9d77326ccfd1472",
     "url": "https://media.betterframes.dev/component-previews/design-critique-split-view.a58bf1c12c7b5d2a9046.mp4"
+  },
+  "/component-previews/design-direction-branches.mp4": {
+    "fps": 24.0,
+    "frames": 378,
+    "sha256": "52219cb0c3ecb749d7e816148ff10c27085a62c9bdf59e2b780e650dfbe894a7",
+    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.52219cb0c3ecb749d7e8.mp4"
+  },
+  "/component-previews/design-direction-branches.png": {
+    "sha256": "2cb0b4aeba27d93f8fc0be1e1b0fa81e34cc843edfe3c8adaac6f10b6d3ede23",
+    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.2cb0b4aeba27d93f8fc0.png"
   },
   "/component-previews/design-review-menu.jpg": {
     "sha256": "f77cc68e76c0bcf5014d8a26b47a1fbfe780fb292f958b9dcfd140402ca03c91",
@@ -5634,6 +5654,16 @@
   "/component-previews/team-directory-carousel.png": {
     "sha256": "de53e49b9f1b281e03f829ec261f512d5ea52a28b3758de27fa8714c6d54528a",
     "url": "https://media.betterframes.dev/component-previews/team-directory-carousel.de53e49b9f1b281e03f8.png"
+  },
+  "/component-previews/template-shelf-extraction.mp4": {
+    "fps": 24.0,
+    "frames": 124,
+    "sha256": "a64129e9d77dc041594c00fa00b36ecaafb3577602557481e0f9a529519d2859",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.a64129e9d77dc041594c.mp4"
+  },
+  "/component-previews/template-shelf-extraction.png": {
+    "sha256": "c1bbe7b53908e9fd385781c1b0c2d3b5adbfb056816d03a7889f8b1357b415d0",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.c1bbe7b53908e9fd3857.png"
   },
   "/component-previews/terminal-argument-highlighter.mp4": {
     "fps": 25,

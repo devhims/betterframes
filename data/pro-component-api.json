@@ -1777,5 +1777,54 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "canvas-pigment-reveal": {
+    "props": {
+      "title": "string",
+      "opening": "string",
+      "paper": "string",
+      "ink": "string",
+      "before": "string",
+      "after": "string",
+      "images": "{}",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "design-direction-branches": {
+    "props": {
+      "background": "string",
+      "accent": "string",
+      "images": "{}",
+      "parent": "{ title: string; detail: string; art: string; }",
+      "directions": "{ title: string; detail: string; art: string; }[]",
+      "layouts": "string[]",
+      "actionLabel": "string",
+      "selected": "number",
+      "layout": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "template-shelf-extraction": {
+    "props": {
+      "background": "string",
+      "shelf": "string",
+      "label": "string",
+      "images": "{}",
+      "selected": "number",
+      "templates": "{ title: string; art: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

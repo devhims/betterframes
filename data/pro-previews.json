@@ -8767,5 +8767,207 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "canvas-pigment-reveal",
+    "name": "Canvas Pigment Reveal",
+    "type": "Scene transition",
+    "category": "Transitions & Effects",
+    "description": "A paper title floats over a landscape. Islands of pigment spread through its surface and join as the camera passes into the incoming photograph.",
+    "tags": [
+      "pigment",
+      "canvas",
+      "ink",
+      "painting",
+      "landscape",
+      "pro"
+    ],
+    "source": {
+      "id": "aw_NlbKzVyY",
+      "film": "Introducing Replit Design",
+      "creator": "Replit",
+      "page": "/films/aw_NlbKzVyY/",
+      "video": "https://www.youtube.com/watch?v=aw_NlbKzVyY",
+      "startFrame": 0,
+      "endFrame": 107,
+      "startSeconds": 0,
+      "endSeconds": 4.5,
+      "title": "Introducing Replit Design",
+      "company": "Replit"
+    },
+    "sources": [
+      {
+        "id": "aw_NlbKzVyY",
+        "film": "Introducing Replit Design",
+        "creator": "Replit",
+        "page": "/films/aw_NlbKzVyY/",
+        "video": "https://www.youtube.com/watch?v=aw_NlbKzVyY",
+        "startFrame": 0,
+        "endFrame": 107,
+        "startSeconds": 0,
+        "endSeconds": 4.5,
+        "title": "Introducing Replit Design",
+        "company": "Replit"
+      }
+    ],
+    "appearance": [
+      "Organic",
+      "Paper"
+    ],
+    "motion": [
+      "Dissolve",
+      "Zoom"
+    ],
+    "roles": [
+      "Transition",
+      "Title"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 24,
+    "frames": 108,
+    "posterFrame": 79,
+    "poster": "/component-previews/canvas-pigment-reveal.png",
+    "preview": "/components/canvas-pigment-reveal/",
+    "tier": "pro",
+    "clip": "/component-previews/canvas-pigment-reveal.mp4",
+    "useCases": [
+      "Introduce a collection on paper, then bloom through it into a full-frame field photograph"
+    ]
+  },
+  {
+    "id": "design-direction-branches",
+    "name": "Design Direction Branches",
+    "type": "Design exploration",
+    "category": "Agents & Prompts",
+    "description": "An editorial cover recedes as related art directions unfold beneath it. A chosen direction takes focus, resolves into artwork and sprouts a second column of layout variations.",
+    "tags": [
+      "design exploration",
+      "art direction",
+      "canvas",
+      "variants",
+      "editorial",
+      "pro"
+    ],
+    "source": {
+      "id": "aw_NlbKzVyY",
+      "film": "Introducing Replit Design",
+      "creator": "Replit",
+      "page": "/films/aw_NlbKzVyY/",
+      "video": "https://www.youtube.com/watch?v=aw_NlbKzVyY",
+      "startFrame": 360,
+      "endFrame": 737,
+      "startSeconds": 15,
+      "endSeconds": 30.75,
+      "title": "Introducing Replit Design",
+      "company": "Replit"
+    },
+    "sources": [
+      {
+        "id": "aw_NlbKzVyY",
+        "film": "Introducing Replit Design",
+        "creator": "Replit",
+        "page": "/films/aw_NlbKzVyY/",
+        "video": "https://www.youtube.com/watch?v=aw_NlbKzVyY",
+        "startFrame": 360,
+        "endFrame": 737,
+        "startSeconds": 15,
+        "endSeconds": 30.75,
+        "title": "Introducing Replit Design",
+        "company": "Replit"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Gallery"
+    ],
+    "motion": [
+      "Branch",
+      "Select",
+      "Focus"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 24,
+    "frames": 378,
+    "posterFrame": 207,
+    "poster": "/component-previews/design-direction-branches.png",
+    "preview": "/components/design-direction-branches/",
+    "tier": "pro",
+    "clip": "/component-previews/design-direction-branches.mp4",
+    "useCases": [
+      "Show a client choosing a visual direction, then picking its editorial layout"
+    ]
+  },
+  {
+    "id": "template-shelf-extraction",
+    "name": "Template Shelf Extraction",
+    "type": "Template placement",
+    "category": "Galleries & Layouts",
+    "description": "A scrollable two-column shelf moves past the canvas. The pointer lifts a duplicate of a template from its slot and places it on the canvas before its artwork takes over the frame.",
+    "tags": [
+      "templates",
+      "shelf",
+      "drag and drop",
+      "canvas",
+      "pro"
+    ],
+    "source": {
+      "id": "aw_NlbKzVyY",
+      "film": "Introducing Replit Design",
+      "creator": "Replit",
+      "page": "/films/aw_NlbKzVyY/",
+      "video": "https://www.youtube.com/watch?v=aw_NlbKzVyY",
+      "startFrame": 812,
+      "endFrame": 935,
+      "startSeconds": 33.833333333333336,
+      "endSeconds": 39,
+      "title": "Introducing Replit Design",
+      "company": "Replit"
+    },
+    "sources": [
+      {
+        "id": "aw_NlbKzVyY",
+        "film": "Introducing Replit Design",
+        "creator": "Replit",
+        "page": "/films/aw_NlbKzVyY/",
+        "video": "https://www.youtube.com/watch?v=aw_NlbKzVyY",
+        "startFrame": 812,
+        "endFrame": 935,
+        "startSeconds": 33.833333333333336,
+        "endSeconds": 39,
+        "title": "Introducing Replit Design",
+        "company": "Replit"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Gallery"
+    ],
+    "motion": [
+      "Scroll",
+      "Drag",
+      "Zoom"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Transition"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 24,
+    "frames": 124,
+    "posterFrame": 81,
+    "poster": "/component-previews/template-shelf-extraction.png",
+    "preview": "/components/template-shelf-extraction/",
+    "tier": "pro",
+    "clip": "/component-previews/template-shelf-extraction.mp4",
+    "useCases": [
+      "Demonstrate dragging a reusable cover out of a template library into an empty storyboard"
+    ]
   }
 ]
