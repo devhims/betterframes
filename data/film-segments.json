@@ -585,7 +585,8 @@
         "end": 6.125,
         "name": "Mode switch",
         "decision": "Reuse",
-        "note": "Sliding Tab Indicator handles the two-option mode change."
+        "note": "Sliding Tab Indicator handles the two-option mode change.",
+        "preview": "/components/sliding-tab-indicator/"
       },
       {
         "start": 6.125,
@@ -610,7 +611,8 @@
         "end": 22.625,
         "name": "Assistant acknowledges the input",
         "decision": "Reuse",
-        "note": "Morning Agent Reply supplies a short acknowledgement before the follow-up."
+        "note": "Morning Agent Reply supplies a short acknowledgement before the follow-up.",
+        "preview": "/components/morning-agent-reply/"
       },
       {
         "start": 22.625,
@@ -628,7 +630,8 @@
         "end": 30.625,
         "name": "Building plan status",
         "decision": "Reuse",
-        "note": "Assistant Status Bubble can hold the short loading message and animate its indicator."
+        "note": "Assistant Status Bubble can hold the short loading message and animate its indicator.",
+        "preview": "/components/assistant-status-bubble/"
       },
       {
         "start": 30.625,
@@ -664,7 +667,8 @@
         "end": 62.166666666666664,
         "name": "Reply in the document workspace",
         "decision": "Reuse",
-        "note": "Prompt Submit Confirmation covers the short reply in the existing context."
+        "note": "Prompt Submit Confirmation covers the short reply in the existing context.",
+        "preview": "/components/prompt-submit-confirmation/"
       },
       {
         "start": 62.166666666666664,
