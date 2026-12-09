@@ -27432,6 +27432,257 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "batch-changes-into-clean-copy",
+      "name": "Batch Changes into Clean Copy",
+      "type": "Document revision",
+      "category": "Product UI & Devices",
+      "description": "A review counter moves among proposed changes. Each replacement is tied to its line ID. Accepting clears the highlights and retains the new words. Rejecting restores the earlier text.",
+      "tags": [
+        "editable content",
+        "document revision",
+        "pro"
+      ],
+      "source": {
+        "id": "gaYGhe-4B2w",
+        "film": "Introducing Spark, AI for Product Managers",
+        "creator": "Productboard",
+        "page": "/films/gaYGhe-4B2w/",
+        "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+        "startFrame": 3710,
+        "endFrame": 3975,
+        "startSeconds": 61.833333333333336,
+        "endSeconds": 66.26666666666667,
+        "title": "Introducing Spark, AI for Product Managers",
+        "company": "Productboard"
+      },
+      "sources": [
+        {
+          "id": "gaYGhe-4B2w",
+          "film": "Introducing Spark, AI for Product Managers",
+          "creator": "Productboard",
+          "page": "/films/gaYGhe-4B2w/",
+          "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+          "startFrame": 3710,
+          "endFrame": 3975,
+          "startSeconds": 61.833333333333336,
+          "endSeconds": 66.26666666666667,
+          "title": "Introducing Spark, AI for Product Managers",
+          "company": "Productboard"
+        }
+      ],
+      "appearance": [
+        "Marked passages",
+        "Review toolbar"
+      ],
+      "motion": [
+        "Traverse",
+        "Commit",
+        "Clear"
+      ],
+      "roles": [
+        "Document revision"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 266,
+      "posterFrame": 182,
+      "poster": "https://media.betterframes.dev/component-previews/batch-changes-into-clean-copy.847ef09889e87115f93a.png",
+      "preview": "/components/batch-changes-into-clean-copy/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/batch-changes-into-clean-copy.3da510ad7aa3a67643d9.mp4",
+      "useCases": [
+        "Review proposed wording across a handbook, then accept or reject the batch"
+      ]
+    },
+    {
+      "id": "finding-to-linked-interview-notes",
+      "name": "Finding to Linked Interview Notes",
+      "type": "Research evidence",
+      "category": "Data & Proof",
+      "description": "A citation beside one finding opens a note reader. The author, source and quotation change together as the editor advances through evidence for that finding.",
+      "tags": [
+        "editable content",
+        "research evidence",
+        "pro"
+      ],
+      "source": {
+        "id": "gaYGhe-4B2w",
+        "film": "Introducing Spark, AI for Product Managers",
+        "creator": "Productboard",
+        "page": "/films/gaYGhe-4B2w/",
+        "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+        "startFrame": 969,
+        "endFrame": 1337,
+        "startSeconds": 16.15,
+        "endSeconds": 22.3,
+        "title": "Introducing Spark, AI for Product Managers",
+        "company": "Productboard"
+      },
+      "sources": [
+        {
+          "id": "gaYGhe-4B2w",
+          "film": "Introducing Spark, AI for Product Managers",
+          "creator": "Productboard",
+          "page": "/films/gaYGhe-4B2w/",
+          "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+          "startFrame": 969,
+          "endFrame": 1337,
+          "startSeconds": 16.15,
+          "endSeconds": 22.3,
+          "title": "Introducing Spark, AI for Product Managers",
+          "company": "Productboard"
+        }
+      ],
+      "appearance": [
+        "Research finding",
+        "Attributed quotation"
+      ],
+      "motion": [
+        "Open citation",
+        "Page through notes"
+      ],
+      "roles": [
+        "Research evidence"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 369,
+      "posterFrame": 221,
+      "poster": "https://media.betterframes.dev/component-previews/finding-to-linked-interview-notes.29960af421c0915387bd.png",
+      "preview": "/components/finding-to-linked-interview-notes/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/finding-to-linked-interview-notes.5c9bd6f6186f94fd552c.mp4",
+      "useCases": [
+        "Trace a research conclusion to several attributed interview notes"
+      ]
+    },
+    {
+      "id": "selected-metric-to-margin-comment",
+      "name": "Selected Metric to Margin Comment",
+      "type": "Anchored comment",
+      "category": "Product UI & Devices",
+      "description": "A metric is selected inside the document. A margin note stays attached as the comment is written and posted with its author. The original target stays in place.",
+      "tags": [
+        "editable content",
+        "anchored comment",
+        "pro"
+      ],
+      "source": {
+        "id": "gaYGhe-4B2w",
+        "film": "Introducing Spark, AI for Product Managers",
+        "creator": "Productboard",
+        "page": "/films/gaYGhe-4B2w/",
+        "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+        "startFrame": 4190,
+        "endFrame": 4618,
+        "startSeconds": 69.83333333333333,
+        "endSeconds": 76.98333333333333,
+        "title": "Introducing Spark, AI for Product Managers",
+        "company": "Productboard"
+      },
+      "sources": [
+        {
+          "id": "gaYGhe-4B2w",
+          "film": "Introducing Spark, AI for Product Managers",
+          "creator": "Productboard",
+          "page": "/films/gaYGhe-4B2w/",
+          "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+          "startFrame": 4190,
+          "endFrame": 4618,
+          "startSeconds": 69.83333333333333,
+          "endSeconds": 76.98333333333333,
+          "title": "Introducing Spark, AI for Product Managers",
+          "company": "Productboard"
+        }
+      ],
+      "appearance": [
+        "Selected measure",
+        "Margin thread"
+      ],
+      "motion": [
+        "Select",
+        "Compose",
+        "Post"
+      ],
+      "roles": [
+        "Anchored comment"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 429,
+      "posterFrame": 305,
+      "poster": "https://media.betterframes.dev/component-previews/selected-metric-to-margin-comment.aa37f00c8d7fbc43b613.png",
+      "preview": "/components/selected-metric-to-margin-comment/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/selected-metric-to-margin-comment.56cffb0d31450985bea4.mp4",
+      "useCases": [
+        "Discuss one numerical target while keeping the original metric in the document"
+      ]
+    },
+    {
+      "id": "workflow-stages-to-draft-review",
+      "name": "Workflow Stages to Draft Review",
+      "type": "Workflow approval",
+      "category": "Agents & Prompts",
+      "description": "Stage names advance through the same progress bar. The resulting draft opens alongside the final stage and the reviewer can approve or request changes.",
+      "tags": [
+        "editable content",
+        "workflow approval",
+        "pro"
+      ],
+      "source": {
+        "id": "gaYGhe-4B2w",
+        "film": "Introducing Spark, AI for Product Managers",
+        "creator": "Productboard",
+        "page": "/films/gaYGhe-4B2w/",
+        "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+        "startFrame": 2082,
+        "endFrame": 2741,
+        "startSeconds": 34.7,
+        "endSeconds": 45.7,
+        "title": "Introducing Spark, AI for Product Managers",
+        "company": "Productboard"
+      },
+      "sources": [
+        {
+          "id": "gaYGhe-4B2w",
+          "film": "Introducing Spark, AI for Product Managers",
+          "creator": "Productboard",
+          "page": "/films/gaYGhe-4B2w/",
+          "video": "https://www.youtube.com/watch?v=gaYGhe-4B2w",
+          "startFrame": 2082,
+          "endFrame": 2741,
+          "startSeconds": 34.7,
+          "endSeconds": 45.7,
+          "title": "Introducing Spark, AI for Product Managers",
+          "company": "Productboard"
+        }
+      ],
+      "appearance": [
+        "Progress bar",
+        "Draft spread"
+      ],
+      "motion": [
+        "Advance",
+        "Open draft",
+        "Review"
+      ],
+      "roles": [
+        "Workflow approval"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 660,
+      "posterFrame": 438,
+      "poster": "https://media.betterframes.dev/component-previews/workflow-stages-to-draft-review.d60b1fdb2064094de9d3.png",
+      "preview": "/components/workflow-stages-to-draft-review/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/workflow-stages-to-draft-review.4ac1754c943b540b824e.mp4",
+      "useCases": [
+        "Show a staged planning request that stops at an inspectable artifact for human review"
+      ]
     }
   ]
 }
