@@ -461,6 +461,19 @@
     ]
   },
   {
+    "id": "1IQUY2QXpjg",
+    "title": "Now Available: Replit Agent v2",
+    "company": "Replit",
+    "page": "/films/1IQUY2QXpjg/",
+    "scope": "Source shot review",
+    "components": [
+      "orbital-beacon-handoff",
+      "prompt-to-layered-app",
+      "testimonial-margin-wall",
+      "version-panel-comparison"
+    ]
+  },
+  {
     "id": "002",
     "title": "One place to build",
     "scope": "Film with extracted components",

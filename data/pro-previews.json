@@ -8767,5 +8767,271 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "orbital-beacon-handoff",
+    "name": "Orbital Beacon Handoff",
+    "type": "Emblem transition",
+    "category": "Transitions & Effects",
+    "description": "Feature tags drift beyond the camera as it approaches a luminous orbital track. A scanning beacon swings around the track, catches the lens and lands as the destination mark.",
+    "tags": [
+      "beacon",
+      "radar",
+      "logo handoff",
+      "feature tags",
+      "pro"
+    ],
+    "source": {
+      "id": "1IQUY2QXpjg",
+      "film": "Now Available: Replit Agent v2",
+      "creator": "Replit",
+      "page": "/films/1IQUY2QXpjg/",
+      "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+      "startFrame": 56,
+      "endFrame": 173,
+      "startSeconds": 2.3356666666666666,
+      "endSeconds": 7.257249999999999,
+      "title": "Now Available: Replit Agent v2",
+      "company": "Replit"
+    },
+    "sources": [
+      {
+        "id": "1IQUY2QXpjg",
+        "film": "Now Available: Replit Agent v2",
+        "creator": "Replit",
+        "page": "/films/1IQUY2QXpjg/",
+        "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+        "startFrame": 56,
+        "endFrame": 173,
+        "startSeconds": 2.3356666666666666,
+        "endSeconds": 7.257249999999999,
+        "title": "Now Available: Replit Agent v2",
+        "company": "Replit"
+      }
+    ],
+    "appearance": [
+      "Orbital",
+      "Dark UI"
+    ],
+    "motion": [
+      "Orbit",
+      "Zoom",
+      "Settle"
+    ],
+    "roles": [
+      "Transition",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 118,
+    "posterFrame": 52,
+    "poster": "/component-previews/orbital-beacon-handoff.png",
+    "preview": "/components/orbital-beacon-handoff/",
+    "tier": "pro",
+    "clip": "/component-previews/orbital-beacon-handoff.mp4",
+    "useCases": [
+      "Introduce a data service by converging eight capabilities on its emblem"
+    ]
+  },
+  {
+    "id": "prompt-to-layered-app",
+    "name": "Prompt to Layered App",
+    "type": "Prompt to app reveal",
+    "category": "Agents & Prompts",
+    "description": "A badge opens into a composer. On submit, a phone dashboard replaces the request, draws its charts, then turns and separates into individually colored layers.",
+    "tags": [
+      "composer",
+      "app generation",
+      "exploded view",
+      "phone",
+      "dashboard",
+      "pro"
+    ],
+    "source": {
+      "id": "1IQUY2QXpjg",
+      "film": "Now Available: Replit Agent v2",
+      "creator": "Replit",
+      "page": "/films/1IQUY2QXpjg/",
+      "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+      "startFrame": 728,
+      "endFrame": 940,
+      "startSeconds": 30.363666666666663,
+      "endSeconds": 39.24754166666666,
+      "title": "Now Available: Replit Agent v2",
+      "company": "Replit"
+    },
+    "sources": [
+      {
+        "id": "1IQUY2QXpjg",
+        "film": "Now Available: Replit Agent v2",
+        "creator": "Replit",
+        "page": "/films/1IQUY2QXpjg/",
+        "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+        "startFrame": 728,
+        "endFrame": 940,
+        "startSeconds": 30.363666666666663,
+        "endSeconds": 39.24754166666666,
+        "title": "Now Available: Replit Agent v2",
+        "company": "Replit"
+      }
+    ],
+    "appearance": [
+      "Dashboard",
+      "Layered"
+    ],
+    "motion": [
+      "Type",
+      "Replace",
+      "Tilt",
+      "Separate"
+    ],
+    "roles": [
+      "Feature reveal",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 213,
+    "posterFrame": 176,
+    "poster": "/component-previews/prompt-to-layered-app.png",
+    "preview": "/components/prompt-to-layered-app/",
+    "tier": "pro",
+    "clip": "/component-previews/prompt-to-layered-app.mp4",
+    "useCases": [
+      "Turn a request for a mobility dashboard into its first screen and reveal its underlying layers"
+    ]
+  },
+  {
+    "id": "testimonial-margin-wall",
+    "name": "Testimonial Margin Wall",
+    "type": "Social proof title",
+    "category": "Data & Proof",
+    "description": "Review cards glide in from the margins at different depths. A central claim types through a highlighted figure while the surrounding quotes continue their slower drift.",
+    "tags": [
+      "customer reviews",
+      "testimonials",
+      "metric",
+      "quotes",
+      "pro"
+    ],
+    "source": {
+      "id": "1IQUY2QXpjg",
+      "film": "Now Available: Replit Agent v2",
+      "creator": "Replit",
+      "page": "/films/1IQUY2QXpjg/",
+      "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+      "startFrame": 938,
+      "endFrame": 1037,
+      "startSeconds": 39.122416666666666,
+      "endSeconds": 43.29325,
+      "title": "Now Available: Replit Agent v2",
+      "company": "Replit"
+    },
+    "sources": [
+      {
+        "id": "1IQUY2QXpjg",
+        "film": "Now Available: Replit Agent v2",
+        "creator": "Replit",
+        "page": "/films/1IQUY2QXpjg/",
+        "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+        "startFrame": 938,
+        "endFrame": 1037,
+        "startSeconds": 39.122416666666666,
+        "endSeconds": 43.29325,
+        "title": "Now Available: Replit Agent v2",
+        "company": "Replit"
+      }
+    ],
+    "appearance": [
+      "Cards",
+      "Dark UI"
+    ],
+    "motion": [
+      "Parallax",
+      "Type",
+      "Focus"
+    ],
+    "roles": [
+      "Social proof",
+      "Title"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 100,
+    "posterFrame": 69,
+    "poster": "/component-previews/testimonial-margin-wall.png",
+    "preview": "/components/testimonial-margin-wall/",
+    "tier": "pro",
+    "clip": "/component-previews/testimonial-margin-wall.mp4",
+    "useCases": [
+      "Surround a membership milestone with selected customer quotes"
+    ]
+  },
+  {
+    "id": "version-panel-comparison",
+    "name": "Version Panel Comparison",
+    "type": "Version comparison",
+    "category": "Product UI & Devices",
+    "description": "Two versions respond to one request. A close view of the new panel pulls back to show both answers, then the old version recedes and the pointer commits the richer result.",
+    "tags": [
+      "version comparison",
+      "release",
+      "before and after",
+      "agent",
+      "pro"
+    ],
+    "source": {
+      "id": "1IQUY2QXpjg",
+      "film": "Now Available: Replit Agent v2",
+      "creator": "Replit",
+      "page": "/films/1IQUY2QXpjg/",
+      "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+      "startFrame": 214,
+      "endFrame": 361,
+      "startSeconds": 8.925583333333332,
+      "endSeconds": 15.098416666666665,
+      "title": "Now Available: Replit Agent v2",
+      "company": "Replit"
+    },
+    "sources": [
+      {
+        "id": "1IQUY2QXpjg",
+        "film": "Now Available: Replit Agent v2",
+        "creator": "Replit",
+        "page": "/films/1IQUY2QXpjg/",
+        "video": "https://www.youtube.com/watch?v=1IQUY2QXpjg",
+        "startFrame": 214,
+        "endFrame": 361,
+        "startSeconds": 8.925583333333332,
+        "endSeconds": 15.098416666666665,
+        "title": "Now Available: Replit Agent v2",
+        "company": "Replit"
+      }
+    ],
+    "appearance": [
+      "Dark UI",
+      "Panels"
+    ],
+    "motion": [
+      "Pull back",
+      "Compare",
+      "Select"
+    ],
+    "roles": [
+      "Feature reveal",
+      "Product comparison"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 148,
+    "posterFrame": 59,
+    "poster": "/component-previews/version-panel-comparison.png",
+    "preview": "/components/version-panel-comparison/",
+    "tier": "pro",
+    "clip": "/component-previews/version-panel-comparison.mp4",
+    "useCases": [
+      "Compare how two releases handle the same booking request"
+    ]
   }
 ]
