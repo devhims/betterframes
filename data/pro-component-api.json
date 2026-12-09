@@ -1777,5 +1777,38 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "ascii-orbit-backdrop": {
+    "props": {
+      "characters": "string",
+      "background": "string",
+      "letters": "string",
+      "scan": "string",
+      "opening": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "draft-batch-insertion": {
+    "props": {
+      "previousPrompt": "string",
+      "prompt": "string",
+      "draftOrder": "string[]",
+      "previousOrder": "string[]",
+      "images": "{}",
+      "pendingLabel": "string",
+      "readyLabel": "string",
+      "background": "string",
+      "ink": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

@@ -8767,5 +8767,139 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "ascii-orbit-backdrop",
+    "name": "ASCII Orbit Backdrop",
+    "type": "Animated background",
+    "category": "Backgrounds",
+    "description": "Horizontal scan lines and fragments of monospaced text emerge over a deep field. The characters cluster along elliptical bands around a quiet space for an editor’s title.",
+    "tags": [
+      "ASCII",
+      "terminal",
+      "scan lines",
+      "end card",
+      "orbit",
+      "pro"
+    ],
+    "source": {
+      "id": "79U_ON0fCdc",
+      "film": "Introducing Draft Mode for Midjourney V7",
+      "creator": "Midjourney",
+      "page": "/films/79U_ON0fCdc/",
+      "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+      "startFrame": 1770,
+      "endFrame": 1913,
+      "startSeconds": 59,
+      "endSeconds": 63.8,
+      "title": "Introducing Draft Mode for Midjourney V7",
+      "company": "Midjourney"
+    },
+    "sources": [
+      {
+        "id": "79U_ON0fCdc",
+        "film": "Introducing Draft Mode for Midjourney V7",
+        "creator": "Midjourney",
+        "page": "/films/79U_ON0fCdc/",
+        "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+        "startFrame": 1770,
+        "endFrame": 1913,
+        "startSeconds": 59,
+        "endSeconds": 63.8,
+        "title": "Introducing Draft Mode for Midjourney V7",
+        "company": "Midjourney"
+      }
+    ],
+    "appearance": [
+      "Monospace",
+      "Texture"
+    ],
+    "motion": [
+      "Fade",
+      "Pulse"
+    ],
+    "roles": [
+      "Background",
+      "End card"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 144,
+    "posterFrame": 91,
+    "poster": "/component-previews/ascii-orbit-backdrop.png",
+    "preview": "/components/ascii-orbit-backdrop/",
+    "tier": "pro",
+    "clip": "/component-previews/ascii-orbit-backdrop.mp4",
+    "useCases": [
+      "Carry a short studio or tool wordmark over a shifting typographic field"
+    ]
+  },
+  {
+    "id": "draft-batch-insertion",
+    "name": "Draft Batch Insertion",
+    "type": "Gallery update",
+    "category": "Agents & Prompts",
+    "description": "A new request pushes the last batch down. Four empty slots take on the broad colors of the incoming images, sharpen into distinct results and retain the prompt beside them.",
+    "tags": [
+      "image drafts",
+      "gallery history",
+      "batch",
+      "image generation",
+      "prompt",
+      "pro"
+    ],
+    "source": {
+      "id": "79U_ON0fCdc",
+      "film": "Introducing Draft Mode for Midjourney V7",
+      "creator": "Midjourney",
+      "page": "/films/79U_ON0fCdc/",
+      "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+      "startFrame": 196,
+      "endFrame": 336,
+      "startSeconds": 6.533333333333333,
+      "endSeconds": 11.233333333333333,
+      "title": "Introducing Draft Mode for Midjourney V7",
+      "company": "Midjourney"
+    },
+    "sources": [
+      {
+        "id": "79U_ON0fCdc",
+        "film": "Introducing Draft Mode for Midjourney V7",
+        "creator": "Midjourney",
+        "page": "/films/79U_ON0fCdc/",
+        "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+        "startFrame": 196,
+        "endFrame": 336,
+        "startSeconds": 6.533333333333333,
+        "endSeconds": 11.233333333333333,
+        "title": "Introducing Draft Mode for Midjourney V7",
+        "company": "Midjourney"
+      }
+    ],
+    "appearance": [
+      "Gallery",
+      "Light UI"
+    ],
+    "motion": [
+      "Insert",
+      "Focus",
+      "Slide"
+    ],
+    "roles": [
+      "Feature reveal",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 30,
+    "frames": 141,
+    "posterFrame": 103,
+    "poster": "/component-previews/draft-batch-insertion.png",
+    "preview": "/components/draft-batch-insertion/",
+    "tier": "pro",
+    "clip": "/component-previews/draft-batch-insertion.mp4",
+    "useCases": [
+      "Compare new moodboard directions with an earlier set of product studies"
+    ]
   }
 ]

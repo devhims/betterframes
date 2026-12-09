@@ -569,5 +569,74 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "79U_ON0fCdc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.8666666666666667,
+        "name": "Introducing Draft Mode",
+        "decision": "Reuse",
+        "note": "The teaser line and settled two-line title use a conventional type reveal."
+      },
+      {
+        "start": 3.8666666666666667,
+        "end": 6.533333333333333,
+        "name": "Existing batch and spoken prompt",
+        "decision": "Skip",
+        "note": "The toolbar and example images establish the specific product session."
+      },
+      {
+        "start": 6.533333333333333,
+        "end": 11.233333333333333,
+        "name": "Draft Batch Insertion",
+        "decision": "Built",
+        "note": "The new request pushes the prior batch down. Its four slots fill with coarse color, then resolve in place.",
+        "preview": "/components/draft-batch-insertion/",
+        "pick": true,
+        "editorialUse": "Compare new moodboard directions with an earlier set of product studies",
+        "closestMatch": "Photo Collage Loader"
+      },
+      {
+        "start": 11.233333333333333,
+        "end": 22.666666666666668,
+        "name": "Strawberries and a unicorn",
+        "decision": "Reuse",
+        "note": "Further revisions repeat the batch insertion with a wide two-column layout and new content."
+      },
+      {
+        "start": 22.666666666666668,
+        "end": 38.5,
+        "name": "Winter and moonlit landscapes",
+        "decision": "Reuse",
+        "note": "Multiple square variants progressively resolve above the prior results. The same motion accommodates a different prompt."
+      },
+      {
+        "start": 38.5,
+        "end": 51.8,
+        "name": "Cinematic studies and cats",
+        "decision": "Reuse",
+        "note": "The subject and gallery density change across examples while the result ordering stays the same."
+      },
+      {
+        "start": 51.8,
+        "end": 59.0,
+        "name": "Last character drafts",
+        "decision": "Reuse",
+        "note": "Two wide drafts resolve through the same empty and blurred states."
+      },
+      {
+        "start": 59.0,
+        "end": 63.8,
+        "name": "ASCII Orbit Backdrop",
+        "decision": "Built",
+        "note": "Elliptical clusters of letters remain legible behind the final mark while scan lines persist across the center.",
+        "preview": "/components/ascii-orbit-backdrop/",
+        "pick": true,
+        "editorialUse": "Carry a short studio or tool wordmark over a shifting typographic field",
+        "closestMatch": "Signal Dot Field Headline"
+      }
+    ]
   }
 }
