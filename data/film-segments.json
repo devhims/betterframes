@@ -589,7 +589,8 @@
         "end": 13.708333333333334,
         "name": "Connected document opens",
         "decision": "Reuse",
-        "note": "Thumbnail to Fullscreen Transition covers the selected app tile opening to a two-pane workspace."
+        "note": "Thumbnail to Fullscreen Transition covers the selected app tile opening to a two-pane workspace.",
+        "preview": "/components/thumbnail-to-fullscreen-transition/"
       },
       {
         "start": 13.708333333333334,
@@ -614,7 +615,8 @@
         "end": 28.416666666666668,
         "name": "Photo attachment and tool response",
         "decision": "Reuse",
-        "note": "Design Review Prompt covers the attached image and request. The text response steps into the photo editor."
+        "note": "Design Review Prompt covers the attached image and request. The text response steps into the photo editor.",
+        "preview": "/components/design-review-prompt/"
       },
       {
         "start": 28.416666666666668,
@@ -639,7 +641,8 @@
         "end": 40.833333333333336,
         "name": "Type the review request",
         "decision": "Reuse",
-        "note": "Launch Monitoring Prompt covers the multiline typed request. The request leads into the active document review."
+        "note": "Launch Monitoring Prompt covers the multiline typed request. The request leads into the active document review.",
+        "preview": "/components/launch-monitoring-prompt/"
       },
       {
         "start": 40.833333333333336,
