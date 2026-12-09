@@ -569,5 +569,111 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "3_OfReqFY5c": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.28,
+        "name": "Outline Title Tunnel",
+        "decision": "Built",
+        "note": "Short dashes join into the central outline before increasingly large colored copies appear around it.",
+        "preview": "/components/outline-title-tunnel/",
+        "pick": true,
+        "editorialUse": "Announce a synth release with a bright version number that recedes into outlines",
+        "closestMatch": "Outlined Expense Headline"
+      },
+      {
+        "start": 6.28,
+        "end": 15.04,
+        "name": "Rack and palette headline",
+        "decision": "Reuse",
+        "note": "The expanding outlines continue behind the product and short feature copy. Use the title tunnel as the background for a new card."
+      },
+      {
+        "start": 15.04,
+        "end": 19.12,
+        "name": "Repeating Word Caption",
+        "decision": "Built",
+        "note": "The last word repeats onto a second line, cools to blue and clears. Earlier words keep their settled positions.",
+        "preview": "/components/repeating-word-caption/",
+        "pick": true,
+        "editorialUse": "Give a repeating chorus or a loop control its own rhythmic caption",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 19.12,
+        "end": 23.0,
+        "name": "Repeating headline outline",
+        "decision": "Reuse",
+        "note": "The caption changes, then colored outlines repeat the tunnel motif behind it."
+      },
+      {
+        "start": 23.0,
+        "end": 28.16,
+        "name": "Echo controls closeup",
+        "decision": "Skip",
+        "note": "The close crop illustrates a specific feedback control on this audio plug-in."
+      },
+      {
+        "start": 28.16,
+        "end": 31.88,
+        "name": "Grain controls and caption",
+        "decision": "Reuse",
+        "note": "The familiar flashing caption punctuates a feature-specific dial closeup."
+      },
+      {
+        "start": 31.88,
+        "end": 39.84,
+        "name": "Codec Dropout Field",
+        "decision": "Built",
+        "note": "Short vertical streaks grow into horizontal blocks and full-height static on the flanks. The center stays dark.",
+        "preview": "/components/codec-dropout-field/",
+        "pick": true,
+        "editorialUse": "Stage a before-and-after signal test behind a central meter",
+        "closestMatch": "Signal Arch Backdrop"
+      },
+      {
+        "start": 39.84,
+        "end": 48.0,
+        "name": "Varispeed and added modules",
+        "decision": "Skip",
+        "note": "The moving rack, frequency variables and custom control faces describe specific plug-in modules."
+      },
+      {
+        "start": 48.0,
+        "end": 54.0,
+        "name": "Rapid feature completions",
+        "decision": "Reuse",
+        "note": "A fixed conjunction precedes rapidly changing features. Accelerating Phrase Headline covers the masked changes.",
+        "preview": "/components/accelerating-phrase-headline/"
+      },
+      {
+        "start": 49.0,
+        "end": 57.0,
+        "name": "Spectrum Track Backdrop",
+        "decision": "Built",
+        "note": "Wide foreground lanes converge to a right-hand bend. A small flare precedes the next product shot.",
+        "preview": "/components/spectrum-track-backdrop/",
+        "pick": true,
+        "editorialUse": "Hold a product roadmap title over a fan of colored lanes",
+        "closestMatch": "Looping Ribbon Backdrop"
+      },
+      {
+        "start": 54.0,
+        "end": 58.0,
+        "name": "Movable rack strips",
+        "decision": "Skip",
+        "note": "The screen moves the actual rack modules to demonstrate the new product behavior."
+      },
+      {
+        "start": 58.0,
+        "end": 69.92,
+        "name": "Product and availability card",
+        "decision": "Skip",
+        "note": "This end hold places the finished rack and purchase information above a diagonal version of the spectrum branding."
+      }
+    ]
   }
 }
