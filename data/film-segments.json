@@ -578,7 +578,8 @@
         "end": 4.04,
         "name": "Laptop and workspace pullback",
         "decision": "Reuse",
-        "note": "3D Laptop Product Reveal and Website Gallery Zoom Out cover the opening device and editor array."
+        "note": "3D Laptop Product Reveal and Website Gallery Zoom Out cover the opening device and editor array.",
+        "preview": "/components/3d-laptop-product-reveal/"
       },
       {
         "start": 4.04,
@@ -603,14 +604,16 @@
         "end": 13.12,
         "name": "Free-standing monitor",
         "decision": "Reuse",
-        "note": "3D Laptop Product Reveal provides an editable device framing."
+        "note": "3D Laptop Product Reveal provides an editable device framing.",
+        "preview": "/components/3d-laptop-product-reveal/"
       },
       {
         "start": 13.12,
         "end": 17.28,
         "name": "Light and dark selector and palette",
         "decision": "Reuse",
-        "note": "Code Mode Glow Switch and Live Hue Picker cover the selected mode and its palette."
+        "note": "Code Mode Glow Switch and Live Hue Picker cover the selected mode and its palette.",
+        "preview": "/components/code-mode-glow-switch/"
       },
       {
         "start": 17.28,
@@ -624,14 +627,16 @@
         "end": 28.68,
         "name": "Assistant requests a code correction",
         "decision": "Reuse",
-        "note": "Codex Chat Submission and Animated Code Editor cover the prompt and returning code."
+        "note": "Codex Chat Submission and Animated Code Editor cover the prompt and returning code.",
+        "preview": "/components/codex-chat-submission/"
       },
       {
         "start": 28.68,
         "end": 30.88,
         "name": "Widget overview",
         "decision": "Reuse",
-        "note": "Website Gallery Zoom Out covers the grid of application modules."
+        "note": "Website Gallery Zoom Out covers the grid of application modules.",
+        "preview": "/components/website-gallery-zoom-out/"
       },
       {
         "start": 30.88,
@@ -649,14 +654,16 @@
         "end": 40.88,
         "name": "Meter style variations and theme deck",
         "decision": "Reuse",
-        "note": "The new meter accepts different colors and quantities. Website Gallery Zoom Out handles the theme contact sheet."
+        "note": "The new meter accepts different colors and quantities. Website Gallery Zoom Out handles the theme contact sheet.",
+        "preview": "/components/website-gallery-zoom-out/"
       },
       {
         "start": 40.88,
         "end": 45.8,
         "name": "Booking forms and table montage",
         "decision": "Reuse",
-        "note": "Calendar Booking Blocks Reveal and Feedback Dashboard Reveal cover the scheduling and record examples."
+        "note": "Calendar Booking Blocks Reveal and Feedback Dashboard Reveal cover the scheduling and record examples.",
+        "preview": "/components/calendar-booking-blocks-reveal/"
       },
       {
         "start": 45.8,
@@ -685,14 +692,16 @@
         "end": 55.48,
         "name": "Site preview and analytics panes",
         "decision": "Reuse",
-        "note": "Design Critique Split View and Analytics Dashboard Reveal cover the preview and report pairing."
+        "note": "Design Critique Split View and Analytics Dashboard Reveal cover the preview and report pairing.",
+        "preview": "/components/design-critique-split-view/"
       },
       {
         "start": 55.48,
         "end": 57.52,
         "name": "Customer sites grid",
         "decision": "Reuse",
-        "note": "Website Gallery Zoom Out already holds independently replaceable projects."
+        "note": "Website Gallery Zoom Out already holds independently replaceable projects.",
+        "preview": "/components/website-gallery-zoom-out/"
       },
       {
         "start": 57.52,
