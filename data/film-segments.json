@@ -585,21 +585,24 @@
         "end": 4.838166666666666,
         "name": "Product-name reel",
         "decision": "Reuse",
-        "note": "Rolling Word Slot covers the changing product name between stationary words."
+        "note": "Rolling Word Slot covers the changing product name between stationary words.",
+        "preview": "/components/rolling-word-slot/"
       },
       {
         "start": 4.838166666666666,
         "end": 6.965291666666666,
         "name": "Photo feature title",
         "decision": "Reuse",
-        "note": "Word-by-Word Headline Reveal covers the short feature statement."
+        "note": "Word-by-Word Headline Reveal covers the short feature statement.",
+        "preview": "/components/word-by-word-headline-reveal/"
       },
       {
         "start": 6.965291666666666,
         "end": 10.385375,
         "name": "Attached photo and request",
         "decision": "Reuse",
-        "note": "Design Review Prompt already pairs the request with a thumbnail."
+        "note": "Design Review Prompt already pairs the request with a thumbnail.",
+        "preview": "/components/design-review-prompt/"
       },
       {
         "start": 10.385375,
@@ -631,7 +634,8 @@
         "end": 26.735041666666664,
         "name": "Prompt and template choices",
         "decision": "Reuse",
-        "note": "Poster Design Prompt covers the posted brief. Template Shelf Extraction covers choosing a design before editing."
+        "note": "Poster Design Prompt covers the posted brief. Template Shelf Extraction covers choosing a design before editing.",
+        "preview": "/components/poster-design-prompt/"
       },
       {
         "start": 26.735041666666664,
