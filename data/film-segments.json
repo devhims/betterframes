@@ -569,5 +569,110 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "UAmKyyZ-b9E": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.25,
+        "name": "Research preview line",
+        "decision": "Reuse",
+        "note": "A short text reveal covers the opening availability notice."
+      },
+      {
+        "start": 2.25,
+        "end": 6.125,
+        "name": "Mode switch",
+        "decision": "Reuse",
+        "note": "Sliding Tab Indicator handles the two-option mode change."
+      },
+      {
+        "start": 6.125,
+        "end": 8.583333333333334,
+        "name": "Task introduction and mark",
+        "decision": "Reuse",
+        "note": "The type entrance and symbol lead into the editable task grid."
+      },
+      {
+        "start": 8.583333333333334,
+        "end": 19.916666666666668,
+        "name": "Task Tile to Folder Brief",
+        "decision": "Built",
+        "note": "A task opens the editor, the folder picker interrupts it, and the chosen folder name returns inside the original brief.",
+        "preview": "/components/task-tile-to-folder-brief/",
+        "pick": true,
+        "editorialUse": "Scope a museum labeling task to the curator’s working folder",
+        "closestMatch": "Campaign Attachment Composer"
+      },
+      {
+        "start": 19.916666666666668,
+        "end": 22.625,
+        "name": "Assistant acknowledges the input",
+        "decision": "Reuse",
+        "note": "Morning Agent Reply supplies a short acknowledgement before the follow-up."
+      },
+      {
+        "start": 22.625,
+        "end": 27.916666666666668,
+        "name": "Clarification Row to Choice Card",
+        "decision": "Built",
+        "note": "The question keeps its position inside the expanding sheet. The pointer passes over numbered alternatives before the choice settles.",
+        "preview": "/components/clarification-row-to-choice-card/",
+        "pick": true,
+        "editorialUse": "Ask an editor to choose how much detail a publication should contain",
+        "closestMatch": "Unread Question Inbox Stack"
+      },
+      {
+        "start": 27.916666666666668,
+        "end": 30.625,
+        "name": "Building plan status",
+        "decision": "Reuse",
+        "note": "Assistant Status Bubble can hold the short loading message and animate its indicator."
+      },
+      {
+        "start": 30.625,
+        "end": 45.625,
+        "name": "Amend a Running Checklist",
+        "decision": "Built",
+        "note": "The completed rings survive the interruption. Additional steps insert before the final deliverable and renumber the list.",
+        "preview": "/components/amend-a-running-checklist/",
+        "pick": true,
+        "editorialUse": "Show a translation request extending the existing label-production plan",
+        "closestMatch": "Agent Campaign Plan Checklist"
+      },
+      {
+        "start": 45.625,
+        "end": 47.375,
+        "name": "Calendar tool cutaway",
+        "decision": "Skip",
+        "note": "A brief real calendar window illustrates one requested task."
+      },
+      {
+        "start": 47.375,
+        "end": 57.375,
+        "name": "Source Files to Artifact Shelf",
+        "decision": "Built",
+        "note": "Inputs populate first, outputs follow, and the name of the selected artifact appears in the full workspace.",
+        "preview": "/components/source-files-to-artifact-shelf/",
+        "pick": true,
+        "editorialUse": "Carry a generated gallery booklet from the output shelf into a readable document preview",
+        "closestMatch": "Folder Search Results"
+      },
+      {
+        "start": 57.375,
+        "end": 62.166666666666664,
+        "name": "Reply in the document workspace",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation covers the short reply in the existing context."
+      },
+      {
+        "start": 62.166666666666664,
+        "end": 68.58333333333333,
+        "name": "Research preview invitation and signature",
+        "decision": "Skip",
+        "note": "The closing words and mark finish the product invitation."
+      }
+    ]
   }
 }

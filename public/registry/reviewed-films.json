@@ -323,6 +323,19 @@
     ]
   },
   {
+    "id": "UAmKyyZ-b9E",
+    "title": "Introducing Cowork: Claude Code for the rest of your work",
+    "company": "Anthropic",
+    "page": "/films/UAmKyyZ-b9E/",
+    "scope": "Source shot review",
+    "components": [
+      "amend-a-running-checklist",
+      "clarification-row-to-choice-card",
+      "source-files-to-artifact-shelf",
+      "task-tile-to-folder-brief"
+    ]
+  },
+  {
     "id": "R1cF4T4lgI4",
     "title": "Introducing Notion 3.0: Agents",
     "company": "Notion",

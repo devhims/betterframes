@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "amend-a-running-checklist": "pro",
+  "clarification-row-to-choice-card": "pro",
+  "source-files-to-artifact-shelf": "pro",
+  "task-tile-to-folder-brief": "pro"
 }

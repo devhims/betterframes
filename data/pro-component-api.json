@@ -1777,5 +1777,75 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "amend-a-running-checklist": {
+    "props": {
+      "title": "string",
+      "steps": "string[]",
+      "completed": "number",
+      "messages": "string[]",
+      "answer": "string",
+      "inserted": "string[]",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "clarification-row-to-choice-card": {
+    "props": {
+      "question": "string",
+      "choices": "{ name: string; note: string; }[]",
+      "selected": "number",
+      "other": "string",
+      "paper": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "source-files-to-artifact-shelf": {
+    "props": {
+      "files": "string[]",
+      "artifacts": "string[]",
+      "selected": "number",
+      "cover": "string",
+      "pages": "string[]",
+      "stats": "string[]",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "task-tile-to-folder-brief": {
+    "props": {
+      "tasks": "string[]",
+      "task": "number",
+      "brief": "string",
+      "folders": "string[]",
+      "folder": "number",
+      "action": "string",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
