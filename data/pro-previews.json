@@ -8767,5 +8767,268 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "amend-a-running-checklist",
+    "name": "Amend a Running Checklist",
+    "type": "Agent workflow",
+    "category": "Agents & Prompts",
+    "description": "A progress card marks work complete before an interruption arrives as a stack of messages. The card returns, carrying its completed steps forward while new work inserts ahead of the final step.",
+    "tags": [
+      "scope change",
+      "working plan",
+      "progress",
+      "follow-up tasks",
+      "pro"
+    ],
+    "source": {
+      "id": "UAmKyyZ-b9E",
+      "film": "Introducing Cowork: Claude Code for the rest of your work",
+      "creator": "Anthropic",
+      "page": "/films/UAmKyyZ-b9E/",
+      "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+      "startFrame": 735,
+      "endFrame": 1094,
+      "startSeconds": 30.625,
+      "endSeconds": 45.625,
+      "title": "Introducing Cowork: Claude Code for the rest of your work",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "UAmKyyZ-b9E",
+        "film": "Introducing Cowork: Claude Code for the rest of your work",
+        "creator": "Anthropic",
+        "page": "/films/UAmKyyZ-b9E/",
+        "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+        "startFrame": 735,
+        "endFrame": 1094,
+        "startSeconds": 30.625,
+        "endSeconds": 45.625,
+        "title": "Introducing Cowork: Claude Code for the rest of your work",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Checklist",
+      "Numbered rings"
+    ],
+    "motion": [
+      "Interrupt",
+      "Stack",
+      "Insert"
+    ],
+    "roles": [
+      "Workflow",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 360,
+    "posterFrame": 330,
+    "poster": "/component-previews/amend-a-running-checklist.png",
+    "preview": "/components/amend-a-running-checklist/",
+    "tier": "pro",
+    "clip": "/component-previews/amend-a-running-checklist.mp4",
+    "useCases": [
+      "Show a translation request extending the existing label-production plan"
+    ]
+  },
+  {
+    "id": "clarification-row-to-choice-card",
+    "name": "Clarification Row to Choice Card",
+    "type": "Agent clarification",
+    "category": "Agents & Prompts",
+    "description": "A one-line question types inside a narrow floating row. The row grows into a numbered choice sheet with explanations, and a moving highlight follows the pointer to its answer.",
+    "tags": [
+      "clarifying question",
+      "answer detail",
+      "agent preferences",
+      "selection",
+      "pro"
+    ],
+    "source": {
+      "id": "UAmKyyZ-b9E",
+      "film": "Introducing Cowork: Claude Code for the rest of your work",
+      "creator": "Anthropic",
+      "page": "/films/UAmKyyZ-b9E/",
+      "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+      "startFrame": 543,
+      "endFrame": 669,
+      "startSeconds": 22.625,
+      "endSeconds": 27.916666666666668,
+      "title": "Introducing Cowork: Claude Code for the rest of your work",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "UAmKyyZ-b9E",
+        "film": "Introducing Cowork: Claude Code for the rest of your work",
+        "creator": "Anthropic",
+        "page": "/films/UAmKyyZ-b9E/",
+        "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+        "startFrame": 543,
+        "endFrame": 669,
+        "startSeconds": 22.625,
+        "endSeconds": 27.916666666666668,
+        "title": "Introducing Cowork: Claude Code for the rest of your work",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Floating panel",
+      "Numbered choices"
+    ],
+    "motion": [
+      "Type",
+      "Expand",
+      "Highlight"
+    ],
+    "roles": [
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 127,
+    "posterFrame": 97,
+    "poster": "/component-previews/clarification-row-to-choice-card.png",
+    "preview": "/components/clarification-row-to-choice-card/",
+    "tier": "pro",
+    "clip": "/component-previews/clarification-row-to-choice-card.mp4",
+    "useCases": [
+      "Ask an editor to choose how much detail a publication should contain"
+    ]
+  },
+  {
+    "id": "source-files-to-artifact-shelf",
+    "name": "Source Files to Artifact Shelf",
+    "type": "Artifact walkthrough",
+    "category": "Agents & Prompts",
+    "description": "Source files populate a context panel that gives way to an output shelf. The selected deliverable opens in a document workspace, with its title and page contents carried into the preview.",
+    "tags": [
+      "source files",
+      "artifact shelf",
+      "generated document",
+      "presentation preview",
+      "pro"
+    ],
+    "source": {
+      "id": "UAmKyyZ-b9E",
+      "film": "Introducing Cowork: Claude Code for the rest of your work",
+      "creator": "Anthropic",
+      "page": "/films/UAmKyyZ-b9E/",
+      "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+      "startFrame": 1137,
+      "endFrame": 1376,
+      "startSeconds": 47.375,
+      "endSeconds": 57.375,
+      "title": "Introducing Cowork: Claude Code for the rest of your work",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "UAmKyyZ-b9E",
+        "film": "Introducing Cowork: Claude Code for the rest of your work",
+        "creator": "Anthropic",
+        "page": "/films/UAmKyyZ-b9E/",
+        "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+        "startFrame": 1137,
+        "endFrame": 1376,
+        "startSeconds": 47.375,
+        "endSeconds": 57.375,
+        "title": "Introducing Cowork: Claude Code for the rest of your work",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "File list",
+      "Document preview"
+    ],
+    "motion": [
+      "Populate",
+      "Select",
+      "Open"
+    ],
+    "roles": [
+      "Workflow",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 240,
+    "posterFrame": 191,
+    "poster": "/component-previews/source-files-to-artifact-shelf.png",
+    "preview": "/components/source-files-to-artifact-shelf/",
+    "tier": "pro",
+    "clip": "/component-previews/source-files-to-artifact-shelf.mp4",
+    "useCases": [
+      "Carry a generated gallery booklet from the output shelf into a readable document preview"
+    ]
+  },
+  {
+    "id": "task-tile-to-folder-brief",
+    "name": "Task Tile to Folder Brief",
+    "type": "Agent briefing",
+    "category": "Agents & Prompts",
+    "description": "A task tile expands the composer. A typed brief stays in place while a folder chooser opens, then the selected folder replaces the empty context chip and the brief sends.",
+    "tags": [
+      "folder context",
+      "agent brief",
+      "task chooser",
+      "file picker",
+      "pro"
+    ],
+    "source": {
+      "id": "UAmKyyZ-b9E",
+      "film": "Introducing Cowork: Claude Code for the rest of your work",
+      "creator": "Anthropic",
+      "page": "/films/UAmKyyZ-b9E/",
+      "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+      "startFrame": 206,
+      "endFrame": 477,
+      "startSeconds": 8.583333333333334,
+      "endSeconds": 19.916666666666668,
+      "title": "Introducing Cowork: Claude Code for the rest of your work",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "UAmKyyZ-b9E",
+        "film": "Introducing Cowork: Claude Code for the rest of your work",
+        "creator": "Anthropic",
+        "page": "/films/UAmKyyZ-b9E/",
+        "video": "https://www.youtube.com/watch?v=UAmKyyZ-b9E",
+        "startFrame": 206,
+        "endFrame": 477,
+        "startSeconds": 8.583333333333334,
+        "endSeconds": 19.916666666666668,
+        "title": "Introducing Cowork: Claude Code for the rest of your work",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Task grid",
+      "Folder picker"
+    ],
+    "motion": [
+      "Select",
+      "Attach",
+      "Send"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 272,
+    "posterFrame": 206,
+    "poster": "/component-previews/task-tile-to-folder-brief.png",
+    "preview": "/components/task-tile-to-folder-brief/",
+    "tier": "pro",
+    "clip": "/component-previews/task-tile-to-folder-brief.mp4",
+    "useCases": [
+      "Scope a museum labeling task to the curator’s working folder"
+    ]
   }
 ]

@@ -2963,6 +2963,16 @@
     "sha256": "722a046c6a972b74aaba759701c612276d40cf80b4fe24624d33f8eeeb80b5ba",
     "url": "https://media.betterframes.dev/component-previews/ai-research-mode-comparison.722a046c6a972b74aaba.mp4"
   },
+  "/component-previews/amend-a-running-checklist.mp4": {
+    "fps": 24.0,
+    "frames": 360,
+    "sha256": "d40f9d27795d5a8fdf060b3abe67a358a3c9e84989af0b549e8dcc6f9e8f4972",
+    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.d40f9d27795d5a8fdf06.mp4"
+  },
+  "/component-previews/amend-a-running-checklist.png": {
+    "sha256": "f5d9d85dd5ec4797d318a4cf43f82edd032772276581f69a4a34aa49031821ea",
+    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.f5d9d85dd5ec4797d318.png"
+  },
   "/component-previews/analytics-dashboard-reveal.jpg": {
     "sha256": "0f092bca23c7bfc99270fd7ce7f8e8263c62afd7bfa9d7c15b73cdea2a9f3ad8",
     "url": "https://media.betterframes.dev/component-previews/analytics-dashboard-reveal.0f092bca23c7bfc99270.jpg"
@@ -3396,6 +3406,16 @@
   "/component-previews/checks-to-timeline.png": {
     "sha256": "465c94425db177167e283127dff3fccab7ddd382c0a44cb7febfd6a48c6e32b6",
     "url": "https://media.betterframes.dev/component-previews/checks-to-timeline.465c94425db177167e28.png"
+  },
+  "/component-previews/clarification-row-to-choice-card.mp4": {
+    "fps": 24.0,
+    "frames": 127,
+    "sha256": "f646153e50ed1c5707f23b0d2678c2d523ab930820431361a95b21fa8ecb4682",
+    "url": "https://media.betterframes.dev/component-previews/clarification-row-to-choice-card.f646153e50ed1c5707f2.mp4"
+  },
+  "/component-previews/clarification-row-to-choice-card.png": {
+    "sha256": "0e3d7f593f4fa6aab940c77f976b5a3380d257645ded4d183e992340c4b4d2f6",
+    "url": "https://media.betterframes.dev/component-previews/clarification-row-to-choice-card.0e3d7f593f4fa6aab940.png"
   },
   "/component-previews/cli-install-end-card.jpg": {
     "sha256": "890bb894b7709e35ee2a9d7d91110f5a0a99154b6edd1604e7de28c0715a64ab",
@@ -5421,6 +5441,16 @@
     "sha256": "54d7989f288c4c04ed7408e78f6cb5be11c84e80bd18f3c452748a93d88f812d",
     "url": "https://media.betterframes.dev/component-previews/sliding-tab-indicator.54d7989f288c4c04ed74.mp4"
   },
+  "/component-previews/source-files-to-artifact-shelf.mp4": {
+    "fps": 24.0,
+    "frames": 240,
+    "sha256": "f3c740137606cda4067cc202d1360a5358b76976cf40bdde96f6652e7a0767d9",
+    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.f3c740137606cda4067c.mp4"
+  },
+  "/component-previews/source-files-to-artifact-shelf.png": {
+    "sha256": "599886d752f61fad15dd9e688d174861b08d47907b5944b94496219ec5165895",
+    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.599886d752f61fad15dd.png"
+  },
   "/component-previews/split-action-button-reveal.mp4": {
     "fps": 30,
     "frames": 76,
@@ -5614,6 +5644,16 @@
   "/component-previews/task-card-conveyor.png": {
     "sha256": "47d1da73a75503d9bd7475c2b4bfe9db81057a0de13da2218fddaaed510d268e",
     "url": "https://media.betterframes.dev/component-previews/task-card-conveyor.47d1da73a75503d9bd74.png"
+  },
+  "/component-previews/task-tile-to-folder-brief.mp4": {
+    "fps": 24.0,
+    "frames": 272,
+    "sha256": "1632c77ba7f61b82c7879d9e0fd4c13cde516cc46edc099277b9380bcb94f816",
+    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.1632c77ba7f61b82c787.mp4"
+  },
+  "/component-previews/task-tile-to-folder-brief.png": {
+    "sha256": "6d7aa4ff072b09f4bec95dfd3cec45c0a3535987d4c64ccaa09a177e3552dc0c",
+    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.6d7aa4ff072b09f4bec9.png"
   },
   "/component-previews/tastegraph-wordmark-outro.jpg": {
     "sha256": "97263115203ce37c7d3ad5ec41292a7a47a16afb160829d5597c5b2dc7472651",
