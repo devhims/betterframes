@@ -578,14 +578,16 @@
         "end": 1.92,
         "name": "Opening headline",
         "decision": "Reuse",
-        "note": "Word-by-Word Headline Reveal can present the introductory text."
+        "note": "Word-by-Word Headline Reveal can present the introductory text.",
+        "preview": "/components/word-by-word-headline-reveal/"
       },
       {
         "start": 1.92,
         "end": 3.92,
         "name": "Handset introduction",
         "decision": "Reuse",
-        "note": "Perspective Device Tilt covers the portrait product entrance."
+        "note": "Perspective Device Tilt covers the portrait product entrance.",
+        "preview": "/components/perspective-device-tilt/"
       },
       {
         "start": 3.92,
@@ -646,7 +648,8 @@
         "end": 36.24,
         "name": "News feed and quick-access directory",
         "decision": "Reuse",
-        "note": "Desktop Image Gallery and Tool Directory Icon Grid cover the scrolling article previews and shortcut tiles."
+        "note": "Desktop Image Gallery and Tool Directory Icon Grid cover the scrolling article previews and shortcut tiles.",
+        "preview": "/components/desktop-image-gallery/"
       },
       {
         "start": 36.24,
