@@ -619,13 +619,15 @@
         "pick": false
       },
       {
-        "name": "Reorder sections and save",
         "start": 15.92,
         "end": 18.48,
-        "decision": "Coverage gap",
-        "note": "The original lifts Useful materials from third to first and saves. The first-cut checkboxes change independently while the row order stays fixed.",
-        "preview": "/components/language-settings-panel/",
-        "pick": true
+        "name": "Reorder Sections and Save",
+        "decision": "Built",
+        "note": "The gripped row moves continuously with its accent and label. Its neighbors yield and the pointer commits the new arrangement. The earlier existing-component trial recorded coverage gap. The original lifts Useful materials from third to first and saves. The first-cut checkboxes change independently while the row order stays fixed.",
+        "preview": "/components/reorder-sections-and-save/",
+        "pick": true,
+        "editorialUse": "Move a section of a working dashboard to a new priority and visibly commit that order",
+        "closestMatch": "Local Listing Rank Change"
       },
       {
         "name": "Dark handset with a personalized home",
@@ -637,13 +639,15 @@
         "pick": false
       },
       {
-        "name": "Hide an infrequently used section",
         "start": 20.84,
         "end": 23.72,
-        "decision": "Partial reuse",
-        "note": "An unchecked section reads as disabled. The original moves the row across the visible and hidden groups while another row becomes visible.",
-        "preview": "/components/language-settings-panel/",
-        "pick": false
+        "name": "Exchange Visible and Hidden Sections",
+        "decision": "Built",
+        "note": "The deactivated row travels below the hidden heading. The restored row moves above it, and the divider follows the visible list. The earlier existing-component trial recorded partial reuse. An unchecked section reads as disabled. The original moves the row across the visible and hidden groups while another row becomes visible.",
+        "preview": "/components/exchange-visible-and-hidden-sections/",
+        "pick": true,
+        "editorialUse": "Demonstrate replacing an infrequently used dashboard section with a hidden one",
+        "closestMatch": "Language Settings Panel"
       },
       {
         "name": "Personal comfort comes first",
@@ -691,13 +695,15 @@
         "pick": false
       },
       {
-        "name": "Banking adapts to the individual",
         "start": 34.0,
         "end": 37.36,
-        "decision": "Coverage gap",
-        "note": "The duplicate dashboards do not demonstrate different personalized arrangements. The original follows people between widgets and layout choices.",
-        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4",
-        "pick": false
+        "name": "Independent Home Page Arrangements",
+        "decision": "Built",
+        "note": "Each person has an independent section order. The reference column stays put as two different widgets move with their owners. The earlier existing-component trial recorded coverage gap. The duplicate dashboards do not demonstrate different personalized arrangements. The original follows people between widgets and layout choices.",
+        "preview": "/components/independent-home-page-arrangements/",
+        "pick": true,
+        "editorialUse": "Compare individually arranged dashboards with a common standard view",
+        "closestMatch": "One Message Across Deck Themes"
       },
       {
         "name": "Download Converse Mobile",
