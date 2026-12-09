@@ -4599,6 +4599,16 @@
     "sha256": "f800d0f9f44c9bd7c694c37fb3615ea4efe2145db8132274d77ac35771b1b7a7",
     "url": "https://media.betterframes.dev/component-previews/mobile-chat-prompt-bar.f800d0f9f44c9bd7c694.mp4"
   },
+  "/component-previews/mode-chip-to-workspace.mp4": {
+    "fps": 30.0,
+    "frames": 161,
+    "sha256": "71ac5b5c6b73aceb74dffe16d5b374d0b8dd1ceba0eeb1121b663df02bcb4dd7",
+    "url": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.71ac5b5c6b73aceb74df.mp4"
+  },
+  "/component-previews/mode-chip-to-workspace.png": {
+    "sha256": "0c81f051d09deb6ce23c3ee182e64f033f28e465c8806899f9c04bc22980f852",
+    "url": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.0c81f051d09deb6ce23c.png"
+  },
   "/component-previews/model-pricing-comparison-table.jpg": {
     "sha256": "360375a7ade8d51333e9adeffacfe4444b6c7ae496a523f28b042d36e3ca9afd",
     "url": "https://media.betterframes.dev/component-previews/model-pricing-comparison-table.360375a7ade8d51333e9.jpg"
@@ -4889,6 +4899,16 @@
     "sha256": "d9842290d564dc90b98c6859fee311b0540f8a441a7301c91b052f490ab537bb",
     "url": "https://media.betterframes.dev/component-previews/photo-collage-loader.d9842290d564dc90b98c.png"
   },
+  "/component-previews/phrase-fragments-to-word.mp4": {
+    "fps": 30.0,
+    "frames": 121,
+    "sha256": "0c6eea9d2c5cebf42d93b8f853869c4691597010aa2145f3cb3c24a540de57c0",
+    "url": "https://media.betterframes.dev/component-previews/phrase-fragments-to-word.0c6eea9d2c5cebf42d93.mp4"
+  },
+  "/component-previews/phrase-fragments-to-word.png": {
+    "sha256": "ed0d7a9bf3e7b4eefd0e9e7f3475e62e030add8a11c5a211cad815cb3c9a8dce",
+    "url": "https://media.betterframes.dev/component-previews/phrase-fragments-to-word.ed0d7a9bf3e7b4eefd0e.png"
+  },
   "/component-previews/pixel-wipe-logo-reveal.jpg": {
     "sha256": "8ab838e86813d45aafdd89f4d6e5e7223fad0380c1233813dcdbdc3e654b4cf4",
     "url": "https://media.betterframes.dev/component-previews/pixel-wipe-logo-reveal.8ab838e86813d45aafdd.jpg"
@@ -4948,6 +4968,16 @@
     "frames": 77,
     "sha256": "325f9111bb331e8b510d4125678fa55a944013687f1b0c6b3d0f2e691374e496",
     "url": "https://media.betterframes.dev/component-previews/poster-design-prompt.325f9111bb331e8b510d.mp4"
+  },
+  "/component-previews/preview-toggle-to-catalog-detail.mp4": {
+    "fps": 30.0,
+    "frames": 146,
+    "sha256": "af6371ced9bfa0d672b9ee178840e9b33bd52e4b364532be39410e5405529557",
+    "url": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.af6371ced9bfa0d672b9.mp4"
+  },
+  "/component-previews/preview-toggle-to-catalog-detail.png": {
+    "sha256": "38d7ba6575fa9eddd4e0f3f3c90b608361b9e6e597e383ee47809c23a1e63f52",
+    "url": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.38d7ba6575fa9eddd4e0.png"
   },
   "/component-previews/pricing-chart-arrow-transition.jpg": {
     "sha256": "806a12dc8cdd185e79e5f08de07ddda0ce12a554cb30dcb14d3c3f60600f9c2a",
@@ -5301,6 +5331,16 @@
     "sha256": "56000e3c510d5985be29e336630768c8e2d746d2f971807cc0da523805826f50",
     "url": "https://media.betterframes.dev/component-previews/security-scan-shield-reveal.56000e3c510d5985be29.png"
   },
+  "/component-previews/selection-length-rail.mp4": {
+    "fps": 30.0,
+    "frames": 81,
+    "sha256": "93a5bd4e08b87cd53eaa17641e8d8f70d1d3358adabf14704dce0f18719600cc",
+    "url": "https://media.betterframes.dev/component-previews/selection-length-rail.93a5bd4e08b87cd53eaa.mp4"
+  },
+  "/component-previews/selection-length-rail.png": {
+    "sha256": "08e90e001829c01cfe5b2d637c8463cbfca512a00a375cd21ae0e6557c1e5e4b",
+    "url": "https://media.betterframes.dev/component-previews/selection-length-rail.08e90e001829c01cfe5b.png"
+  },
   "/component-previews/send-button-iris-transition.jpg": {
     "sha256": "5b06dd26472726b17e552ac0577a53a9bb096b68906ece207e89e4391e4f4b74",
     "url": "https://media.betterframes.dev/component-previews/send-button-iris-transition.5b06dd26472726b17e55.jpg"
@@ -5564,6 +5604,16 @@
   "/component-previews/study-agent-orb.jpg": {
     "sha256": "ea5ca6df2f0b93ffdd1121aa4a74a30b2270a897891eddd6aa9f2bbc954b35ae",
     "url": "https://media.betterframes.dev/component-previews/study-agent-orb.ea5ca6df2f0b93ffdd11.jpg"
+  },
+  "/component-previews/suggestion-tool-to-note.mp4": {
+    "fps": 30.0,
+    "frames": 79,
+    "sha256": "0e6e40719fd31e4fe7211617d15b3d51be3c8843cac4453bac6693412da54e31",
+    "url": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.0e6e40719fd31e4fe721.mp4"
+  },
+  "/component-previews/suggestion-tool-to-note.png": {
+    "sha256": "ed842c5883da63f41d37f8b1232ebcb0abb566b6d5301385bad5005c545edf01",
+    "url": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.ed842c5883da63f41d37.png"
   },
   "/component-previews/supercomputer-brand-end-card.jpg": {
     "sha256": "e749356eb561443da67f87576bd607d5dbd315092f9c87409ebee8b3a81ec38a",

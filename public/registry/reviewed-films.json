@@ -305,6 +305,20 @@
     ]
   },
   {
+    "id": "4Leardp_AGc",
+    "title": "Introducing Canvas in Gemini",
+    "company": "Google",
+    "page": "/films/4Leardp_AGc/",
+    "scope": "Source shot review",
+    "components": [
+      "mode-chip-to-workspace",
+      "phrase-fragments-to-word",
+      "preview-toggle-to-catalog-detail",
+      "selection-length-rail",
+      "suggestion-tool-to-note"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",

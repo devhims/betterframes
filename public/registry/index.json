@@ -27432,6 +27432,326 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "mode-chip-to-workspace",
+      "name": "Mode Chip to Workspace",
+      "type": "Surface transition",
+      "category": "Transitions & Effects",
+      "description": "A small mark expands into a benefit chip. The label changes to the selected mode and the chip turns into a full workspace with a personalized greeting.",
+      "tags": [
+        "surface transition",
+        "mode chip",
+        "workspace",
+        "pro"
+      ],
+      "source": {
+        "id": "4Leardp_AGc",
+        "film": "Introducing Canvas in Gemini",
+        "creator": "Google",
+        "page": "/films/4Leardp_AGc/",
+        "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+        "startFrame": 1551,
+        "endFrame": 1711,
+        "startSeconds": 51.7,
+        "endSeconds": 57.06666666666667,
+        "title": "Introducing Canvas in Gemini",
+        "company": "Google"
+      },
+      "sources": [
+        {
+          "id": "4Leardp_AGc",
+          "film": "Introducing Canvas in Gemini",
+          "creator": "Google",
+          "page": "/films/4Leardp_AGc/",
+          "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+          "startFrame": 1551,
+          "endFrame": 1711,
+          "startSeconds": 51.7,
+          "endSeconds": 57.06666666666667,
+          "title": "Introducing Canvas in Gemini",
+          "company": "Google"
+        }
+      ],
+      "appearance": [
+        "Mode chip",
+        "Workspace"
+      ],
+      "motion": [
+        "Expand",
+        "Relabel",
+        "Turn"
+      ],
+      "roles": [
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 161,
+      "posterFrame": 142,
+      "poster": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.0c81f051d09deb6ce23c.png",
+      "preview": "/components/mode-chip-to-workspace/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.71ac5b5c6b73aceb74df.mp4",
+      "useCases": [
+        "Turn a compact editing mode into the full product workspace with the correct greeting"
+      ]
+    },
+    {
+      "id": "phrase-fragments-to-word",
+      "name": "Phrase Fragments to Word",
+      "type": "Kinetic typography",
+      "category": "Kinetic Typography",
+      "description": "A readable phrase separates into syllables. A second set of fragments meets on the baseline to form a new word and pushes toward the viewer.",
+      "tags": [
+        "kinetic typography",
+        "floating fragments",
+        "joined word",
+        "pro"
+      ],
+      "source": {
+        "id": "4Leardp_AGc",
+        "film": "Introducing Canvas in Gemini",
+        "creator": "Google",
+        "page": "/films/4Leardp_AGc/",
+        "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+        "startFrame": 205,
+        "endFrame": 325,
+        "startSeconds": 6.833333333333333,
+        "endSeconds": 10.866666666666667,
+        "title": "Introducing Canvas in Gemini",
+        "company": "Google"
+      },
+      "sources": [
+        {
+          "id": "4Leardp_AGc",
+          "film": "Introducing Canvas in Gemini",
+          "creator": "Google",
+          "page": "/films/4Leardp_AGc/",
+          "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+          "startFrame": 205,
+          "endFrame": 325,
+          "startSeconds": 6.833333333333333,
+          "endSeconds": 10.866666666666667,
+          "title": "Introducing Canvas in Gemini",
+          "company": "Google"
+        }
+      ],
+      "appearance": [
+        "Floating fragments",
+        "Joined word"
+      ],
+      "motion": [
+        "Scatter",
+        "Reassemble",
+        "Push"
+      ],
+      "roles": [
+        "Headline"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 121,
+      "posterFrame": 94,
+      "poster": "https://media.betterframes.dev/component-previews/phrase-fragments-to-word.ed0d7a9bf3e7b4eefd0e.png",
+      "preview": "/components/phrase-fragments-to-word/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/phrase-fragments-to-word.0c6eea9d2c5cebf42d93.mp4",
+      "useCases": [
+        "Break an existing claim into fragments and reveal the principle that ties a new workflow together"
+      ]
+    },
+    {
+      "id": "preview-toggle-to-catalog-detail",
+      "name": "Preview Toggle to Catalog Detail",
+      "type": "Prototype reveal",
+      "category": "Product UI & Devices",
+      "description": "A control switches from source to preview. An entry rises from a catalog grid and opens its corresponding detail card while the grid stays behind it.",
+      "tags": [
+        "prototype reveal",
+        "catalog grid",
+        "entry detail",
+        "pro"
+      ],
+      "source": {
+        "id": "4Leardp_AGc",
+        "film": "Introducing Canvas in Gemini",
+        "creator": "Google",
+        "page": "/films/4Leardp_AGc/",
+        "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+        "startFrame": 1174,
+        "endFrame": 1319,
+        "startSeconds": 39.13333333333333,
+        "endSeconds": 44,
+        "title": "Introducing Canvas in Gemini",
+        "company": "Google"
+      },
+      "sources": [
+        {
+          "id": "4Leardp_AGc",
+          "film": "Introducing Canvas in Gemini",
+          "creator": "Google",
+          "page": "/films/4Leardp_AGc/",
+          "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+          "startFrame": 1174,
+          "endFrame": 1319,
+          "startSeconds": 39.13333333333333,
+          "endSeconds": 44,
+          "title": "Introducing Canvas in Gemini",
+          "company": "Google"
+        }
+      ],
+      "appearance": [
+        "Catalog grid",
+        "Entry detail"
+      ],
+      "motion": [
+        "Switch",
+        "Lift",
+        "Inspect"
+      ],
+      "roles": [
+        "Product proof"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 146,
+      "posterFrame": 127,
+      "poster": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.38d7ba6575fa9eddd4e0.png",
+      "preview": "/components/preview-toggle-to-catalog-detail/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.af6371ced9bfa0d672b9.mp4",
+      "useCases": [
+        "Move from a source view to an inspectable catalog and keep the selected record identifiable"
+      ]
+    },
+    {
+      "id": "selection-length-rail",
+      "name": "Selection Length Rail",
+      "type": "Text adjustment",
+      "category": "Product UI & Devices",
+      "description": "A selection stays highlighted while a toolbar unfolds into a vertical scale. The active stop follows the pointer from shorter to longer treatments.",
+      "tags": [
+        "text adjustment",
+        "highlighted passage",
+        "length stops",
+        "pro"
+      ],
+      "source": {
+        "id": "4Leardp_AGc",
+        "film": "Introducing Canvas in Gemini",
+        "creator": "Google",
+        "page": "/films/4Leardp_AGc/",
+        "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+        "startFrame": 658,
+        "endFrame": 738,
+        "startSeconds": 21.933333333333334,
+        "endSeconds": 24.633333333333333,
+        "title": "Introducing Canvas in Gemini",
+        "company": "Google"
+      },
+      "sources": [
+        {
+          "id": "4Leardp_AGc",
+          "film": "Introducing Canvas in Gemini",
+          "creator": "Google",
+          "page": "/films/4Leardp_AGc/",
+          "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+          "startFrame": 658,
+          "endFrame": 738,
+          "startSeconds": 21.933333333333334,
+          "endSeconds": 24.633333333333333,
+          "title": "Introducing Canvas in Gemini",
+          "company": "Google"
+        }
+      ],
+      "appearance": [
+        "Highlighted passage",
+        "Length stops"
+      ],
+      "motion": [
+        "Unfold",
+        "Hover",
+        "Choose"
+      ],
+      "roles": [
+        "Editing"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 81,
+      "posterFrame": 64,
+      "poster": "https://media.betterframes.dev/component-previews/selection-length-rail.08e90e001829c01cfe5b.png",
+      "preview": "/components/selection-length-rail/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/selection-length-rail.93a5bd4e08b87cd53eaa.mp4",
+      "useCases": [
+        "Demonstrate how a writer adjusts a selected passage while preserving its context"
+      ]
+    },
+    {
+      "id": "suggestion-tool-to-note",
+      "name": "Suggestion Tool to Note",
+      "type": "Feedback",
+      "category": "Product UI & Devices",
+      "description": "A suggestion tool beside a selected passage expands into a feedback card. An editable note appears beside the same passage.",
+      "tags": [
+        "feedback",
+        "selection tool",
+        "feedback note",
+        "pro"
+      ],
+      "source": {
+        "id": "4Leardp_AGc",
+        "film": "Introducing Canvas in Gemini",
+        "creator": "Google",
+        "page": "/films/4Leardp_AGc/",
+        "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+        "startFrame": 797,
+        "endFrame": 875,
+        "startSeconds": 26.566666666666666,
+        "endSeconds": 29.2,
+        "title": "Introducing Canvas in Gemini",
+        "company": "Google"
+      },
+      "sources": [
+        {
+          "id": "4Leardp_AGc",
+          "film": "Introducing Canvas in Gemini",
+          "creator": "Google",
+          "page": "/films/4Leardp_AGc/",
+          "video": "https://www.youtube.com/watch?v=4Leardp_AGc",
+          "startFrame": 797,
+          "endFrame": 875,
+          "startSeconds": 26.566666666666666,
+          "endSeconds": 29.2,
+          "title": "Introducing Canvas in Gemini",
+          "company": "Google"
+        }
+      ],
+      "appearance": [
+        "Selection tool",
+        "Feedback note"
+      ],
+      "motion": [
+        "Select",
+        "Expand",
+        "Write"
+      ],
+      "roles": [
+        "Editing"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 79,
+      "posterFrame": 66,
+      "poster": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.ed842c5883da63f41d37.png",
+      "preview": "/components/suggestion-tool-to-note/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.0e6e40719fd31e4fe721.mp4",
+      "useCases": [
+        "Offer specific editorial feedback beside the selected text without silently changing the draft"
+      ]
     }
   ]
 }

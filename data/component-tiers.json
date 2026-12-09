@@ -409,5 +409,10 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "mode-chip-to-workspace": "pro",
+  "phrase-fragments-to-word": "pro",
+  "preview-toggle-to-catalog-detail": "pro",
+  "selection-length-rail": "pro",
+  "suggestion-tool-to-note": "pro"
 }
