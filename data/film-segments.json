@@ -569,5 +569,161 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "MWImNn5PkV8": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.7110416666666666,
+        "name": "Illustrated campaign shoot",
+        "decision": "Skip",
+        "note": "Live action opens on a designer working on the campaign."
+      },
+      {
+        "start": 2.7110416666666666,
+        "end": 4.629625,
+        "name": "Photo separates the product title",
+        "decision": "Reuse",
+        "note": "Video to Context Title Reveal can place the moving image between the two name groups."
+      },
+      {
+        "start": 4.629625,
+        "end": 6.840166666666666,
+        "name": "Marketing promise",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal provides the short central headline.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 6.840166666666666,
+        "end": 9.092416666666667,
+        "name": "Model list turns through available providers",
+        "decision": "Reuse",
+        "note": "Keyboard Word Carousel can cycle through the available models next to the fixed phrase.",
+        "preview": "/components/keyboard-word-carousel/"
+      },
+      {
+        "start": 9.092416666666667,
+        "end": 13.430083333333332,
+        "name": "Upload the visual direction and enter the brief",
+        "decision": "Reuse",
+        "note": "Campaign Brief Composer provides the attached material and editable request.",
+        "preview": "/components/campaign-brief-composer/"
+      },
+      {
+        "start": 13.430083333333332,
+        "end": 15.014999999999999,
+        "name": "Agent reads the materials",
+        "decision": "Reuse",
+        "note": "Agent Tool Activity Log covers the short thinking status.",
+        "preview": "/components/agent-tool-activity-log/"
+      },
+      {
+        "start": 15.014999999999999,
+        "end": 20.145125,
+        "name": "A working session fills with campaign material",
+        "decision": "Reuse",
+        "note": "Source Files to Artifact Shelf resolves input material into a reviewed artifact set.",
+        "preview": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.f3c740137606cda4067c.mp4"
+      },
+      {
+        "start": 20.145125,
+        "end": 22.981291666666664,
+        "name": "Confirm the brief",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response can carry the follow-up and short confirmation.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 22.981291666666664,
+        "end": 25.442083333333333,
+        "name": "Generate a marketing brief",
+        "decision": "Reuse",
+        "note": "Research Ledger to Saved Report can present the prepared marketing brief from provided context.",
+        "preview": "https://media.betterframes.dev/component-previews/research-ledger-to-saved-report.bb54f0e7e751fea15148.mp4"
+      },
+      {
+        "start": 25.442083333333333,
+        "end": 27.81945833333333,
+        "name": "Approve an ad campaign",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation supplies the brief typed approval.",
+        "preview": "/components/prompt-submit-confirmation/"
+      },
+      {
+        "start": 27.81945833333333,
+        "end": 32.5325,
+        "name": "Campaign Grid to Portrait Strip",
+        "decision": "Built",
+        "note": "Four tiles gather beside the claim, then separate into portrait crops around the selected artwork.",
+        "preview": "/components/campaign-grid-to-portrait-strip/",
+        "pick": true,
+        "editorialUse": "Expand a set of square trail campaign options into a browsable portrait row",
+        "closestMatch": "Image Gallery Focus"
+      },
+      {
+        "start": 32.5325,
+        "end": 34.993291666666664,
+        "name": "Fixed Artwork Locale Swap",
+        "decision": "Built",
+        "note": "The image stays fixed after the slide. Each locale replaces only its measured headline and language label.",
+        "preview": "/components/fixed-artwork-locale-swap/",
+        "pick": true,
+        "editorialUse": "Show a regional poster in several languages with the product locked in position",
+        "closestMatch": "One Message Across Deck Themes"
+      },
+      {
+        "start": 34.993291666666664,
+        "end": 40.582208333333334,
+        "name": "Campaign Formats to Evidence",
+        "decision": "Built",
+        "note": "Portraits and banners reorganize into a consistent board. The chosen tile stays visible as the evidence sheet lifts off.",
+        "preview": "/components/campaign-formats-to-evidence/",
+        "pick": true,
+        "editorialUse": "Trace the selected placement from a multi-format campaign into a review record",
+        "closestMatch": "Image Gallery Focus"
+      },
+      {
+        "start": 40.582208333333334,
+        "end": 44.669624999999996,
+        "name": "Attach the winning design and report to a new request",
+        "decision": "Reuse",
+        "note": "Campaign Brief Composer covers attachment and an editable redesign brief.",
+        "preview": "/components/campaign-brief-composer/"
+      },
+      {
+        "start": 44.669624999999996,
+        "end": 48.5485,
+        "name": "Evidence Pair to Variant Wall",
+        "decision": "Built",
+        "note": "An editable performance table and the reviewed design appear side by side. A shared scroll introduces the next set of variants.",
+        "preview": "/components/evidence-pair-to-variant-wall/",
+        "pick": true,
+        "editorialUse": "Show how a campaign review leads to the next batch of editable creative",
+        "closestMatch": "Campaign Brief Composer"
+      },
+      {
+        "start": 48.5485,
+        "end": 55.180125,
+        "name": "Campaign appears in the city",
+        "decision": "Skip",
+        "note": "Location-specific footage places the campaign on a building and follows the costumed figures."
+      },
+      {
+        "start": 55.180125,
+        "end": 57.72433333333333,
+        "name": "A campaign thumbnail anchors the destination",
+        "decision": "Reuse",
+        "note": "Video to Context Title Reveal can hold a moving campaign thumbnail between the invitation and URL."
+      },
+      {
+        "start": 57.72433333333333,
+        "end": 61.68662499999999,
+        "name": "Publisher signature",
+        "decision": "Skip",
+        "note": "The publisher wordmark holds on black."
+      }
+    ]
   }
 }

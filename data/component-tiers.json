@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "campaign-formats-to-evidence": "pro",
+  "campaign-grid-to-portrait-strip": "pro",
+  "evidence-pair-to-variant-wall": "pro",
+  "fixed-artwork-locale-swap": "pro"
 }
