@@ -569,5 +569,117 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "Jwp2aZDSVss": {
+    "fps": 59.94005994005994,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.6036,
+        "name": "Multiplayer introduction",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the quiet opening claim.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 3.6036,
+        "end": 9.192516666666666,
+        "name": "People and agent groups",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title supplies the group-to-caption transformation played in reverse, with replacement roster badges for the second phrase.",
+        "preview": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.403c29f22f64c5918e2e.mp4"
+      },
+      {
+        "start": 9.192516666666666,
+        "end": 13.997316666666666,
+        "name": "Open a new shared workspace",
+        "decision": "Reuse",
+        "note": "Isolating Feature Tabs supplies the emphasis on the workspace entry and collapses the surrounding navigation.",
+        "preview": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a06728a3d5e2e01df97d.mp4"
+      },
+      {
+        "start": 13.997316666666666,
+        "end": 29.996633333333335,
+        "name": "Members and Sources to Shared Workspace",
+        "decision": "Built",
+        "note": "A name, color and objective precede two distinct pickers. The created room retains its goal, member roles and selected source identities. An unnamed or unapproved room stays a draft.",
+        "preview": "/components/members-and-sources-to-shared-workspace/",
+        "pick": true,
+        "editorialUse": "Create a named room with the same selected people, agent and source material shown in setup",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 29.996633333333335,
+        "end": 31.998633333333334,
+        "name": "Workspace welcome and suggested first draft",
+        "decision": "Reuse",
+        "note": "Context to Draft supplies a source-backed suggested starting point and the transition into an editable deliverable.",
+        "preview": "https://media.betterframes.dev/component-previews/context-to-draft.6d1172cafb006879f9a0.mp4"
+      },
+      {
+        "start": 31.998633333333334,
+        "end": 46.29625,
+        "name": "Coedit a Live Review Deck",
+        "decision": "Built",
+        "note": "Named collaborators edit the cover and a selected chart series. The navigator, value labels and bar lengths read the same revised data. An unknown editor or series leaves the slide in its current state.",
+        "preview": "/components/coedit-a-live-review-deck/",
+        "pick": true,
+        "editorialUse": "Track who changes the cover and who updates a plotted value in the same slide deck",
+        "closestMatch": "Commented Image Replacement"
+      },
+      {
+        "start": 46.29625,
+        "end": 47.79775,
+        "name": "Delegation chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short intertitle.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 47.79775,
+        "end": 55.90585,
+        "name": "Mention Agent to Assigned Comment Review",
+        "decision": "Built",
+        "note": "The named agent locates documents, reviews comments and displays the outstanding count. Assignee and document IDs control the list, and resolved and repeated records are excluded.",
+        "preview": "/components/mention-agent-to-assigned-comment-review/",
+        "pick": true,
+        "editorialUse": "Turn an agent mention into the outstanding comments for one person in the selected documents",
+        "closestMatch": "Mention Picker to Send"
+      },
+      {
+        "start": 55.90585,
+        "end": 57.60755,
+        "name": "Connected in chat chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the brief transition card.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 57.60755,
+        "end": 71.90516666666667,
+        "name": "Approved Deck to Selected Chat",
+        "decision": "Built",
+        "note": "A draft deck is addressed to a named channel. The sent attachment keeps its cover, owner and title. A meeting appears only when the deck and channel match its request.",
+        "preview": "/components/approved-deck-to-selected-chat/",
+        "pick": true,
+        "editorialUse": "Follow a private attachment into the chosen destination and its review appointment",
+        "closestMatch": "Booking Notification Toast"
+      },
+      {
+        "start": 71.90516666666667,
+        "end": 77.39398333333334,
+        "name": "Multiplayer return",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the closing claim with the same timing as the opener.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 77.39398333333334,
+        "end": 80.08,
+        "name": "Publisher and product signature",
+        "decision": "Skip",
+        "note": "The last seconds belong to the product and publisher marks."
+      }
+    ]
   }
 }

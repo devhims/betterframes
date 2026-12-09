@@ -323,6 +323,19 @@
     ]
   },
   {
+    "id": "Jwp2aZDSVss",
+    "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+    "company": "Microsoft",
+    "page": "/films/Jwp2aZDSVss/",
+    "scope": "Source shot review",
+    "components": [
+      "approved-deck-to-selected-chat",
+      "coedit-a-live-review-deck",
+      "members-and-sources-to-shared-workspace",
+      "mention-agent-to-assigned-comment-review"
+    ]
+  },
+  {
     "id": "R1cF4T4lgI4",
     "title": "Introducing Notion 3.0: Agents",
     "company": "Notion",
