@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "approval-route-to-dispatch-receipt": "pro",
+  "four-point-wipe-to-type-accent": "pro",
+  "scanned-invoice-to-reviewable-draft": "pro",
+  "selected-draft-to-payment-terms": "pro"
 }

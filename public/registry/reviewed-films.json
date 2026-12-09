@@ -629,6 +629,19 @@
     ]
   },
   {
+    "id": "wwIt5ZvROrs",
+    "title": "SaaS Demo Video Example for Fintech Companies",
+    "company": "iBanFirst",
+    "page": "/films/wwIt5ZvROrs/",
+    "scope": "Source shot review",
+    "components": [
+      "approval-route-to-dispatch-receipt",
+      "four-point-wipe-to-type-accent",
+      "scanned-invoice-to-reviewable-draft",
+      "selected-draft-to-payment-terms"
+    ]
+  },
+  {
     "id": "007",
     "title": "Shipper",
     "scope": "Film with extracted components",

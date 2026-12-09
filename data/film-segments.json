@@ -569,5 +569,101 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "wwIt5ZvROrs": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.033333333333333,
+        "name": "Manual-entry question among forms",
+        "decision": "Reuse",
+        "note": "Typewriter Text with Caret supplies the question. Receding Window Stack supplies the surrounding form fragments with custom invoice fields. Defocused Color Pools supplies the low glow across the dark shots.",
+        "preview": "/components/typewriter-text-with-caret/"
+      },
+      {
+        "start": 5.033333333333333,
+        "end": 8.033333333333333,
+        "name": "Assistant name and purpose",
+        "decision": "Reuse",
+        "note": "Pulse Tagline End Card supplies the short name and purpose lockup with original branding.",
+        "preview": "/components/pulse-tagline-end-card/"
+      },
+      {
+        "start": 8.033333333333333,
+        "end": 10.366666666666667,
+        "name": "Send one or several invoices",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short explanatory line.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 10.366666666666667,
+        "end": 13.866666666666667,
+        "name": "Compose and attach invoices",
+        "decision": "Reuse",
+        "note": "Campaign Attachment Composer supplies the visible file attachment and typed destination.",
+        "preview": "/components/campaign-attachment-composer/"
+      },
+      {
+        "start": 13.866666666666667,
+        "end": 23.3,
+        "name": "Scanned Invoice to Reviewable Draft",
+        "decision": "Built",
+        "note": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. A subsequent draft receipt repeats its source filename, beneficiary, reference and currency. Incomplete line items withhold the ready state.",
+        "preview": "/components/scanned-invoice-to-reviewable-draft/",
+        "pick": true,
+        "editorialUse": "Show a paper invoice being read, then verify the document and amount in the recipient’s draft",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 23.3,
+        "end": 26.966666666666665,
+        "name": "Four Point Wipe to Type Accent",
+        "decision": "Built",
+        "note": "A pointed lens grows over the outgoing plate, covers the frame at the cut, then contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
+        "preview": "/components/four-point-wipe-to-type-accent/",
+        "pick": true,
+        "editorialUse": "Bridge two plates with a four-point shape that becomes the punctuation beside a new headline",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 26.966666666666665,
+        "end": 34.7,
+        "name": "Selected Draft to Payment Terms",
+        "decision": "Built",
+        "note": "A draft row opens beside the corresponding invoice. Date, speed and fee allocation settle independently, and the chosen bill supplies the currency and total. An unknown invoice or invalid option cannot enter approval.",
+        "preview": "/components/selected-draft-to-payment-terms/",
+        "pick": true,
+        "editorialUse": "Compare one selected bill against its date, transfer speed and fee instructions",
+        "closestMatch": "App Connection Checklist"
+      },
+      {
+        "start": 34.7,
+        "end": 40.43333333333333,
+        "name": "Approval Route to Dispatch Receipt",
+        "decision": "Built",
+        "note": "Reviewers resolve individually for the selected invoice. An approval pill precedes a separate dispatch ring. Missing, declined or unrelated decisions keep the route visible. The final receipt shows the selected beneficiary and amount.",
+        "preview": "/components/approval-route-to-dispatch-receipt/",
+        "pick": true,
+        "editorialUse": "Distinguish an invoice with all required approvals from a payment dispatched afterward",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 40.43333333333333,
+        "end": 44.06666666666667,
+        "name": "Time, accuracy and control lines",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the closing claims. The four-point transition can reprise its accent.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 44.06666666666667,
+        "end": 47.96666666666667,
+        "name": "Publisher mark and site",
+        "decision": "Skip",
+        "note": "The last treatment draws the specific company signature and destination."
+      }
+    ]
   }
 }
