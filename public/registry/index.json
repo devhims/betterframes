@@ -27432,6 +27432,403 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "city-route-globe",
+      "name": "City Route Globe",
+      "type": "Geographic background",
+      "category": "Backgrounds",
+      "description": "A dark geographic globe rotates gently under a network of raised great-circle arcs. Pulses travel between named cities and disappear behind the visible horizon.",
+      "tags": [
+        "geographic routes",
+        "city pairs",
+        "earth",
+        "travel network",
+        "loop",
+        "pro"
+      ],
+      "source": {
+        "id": "t_LBECIQQqs",
+        "film": "Introducing Claude Design by Anthropic Labs",
+        "creator": "Anthropic",
+        "page": "/films/t_LBECIQQqs/",
+        "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+        "startFrame": 119,
+        "endFrame": 332,
+        "startSeconds": 4.958333333333333,
+        "endSeconds": 13.875,
+        "title": "Introducing Claude Design by Anthropic Labs",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "t_LBECIQQqs",
+          "film": "Introducing Claude Design by Anthropic Labs",
+          "creator": "Anthropic",
+          "page": "/films/t_LBECIQQqs/",
+          "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+          "startFrame": 119,
+          "endFrame": 332,
+          "startSeconds": 4.958333333333333,
+          "endSeconds": 13.875,
+          "title": "Introducing Claude Design by Anthropic Labs",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Globe",
+        "Light trails"
+      ],
+      "motion": [
+        "Orbit",
+        "Pulse"
+      ],
+      "roles": [
+        "Background",
+        "Data visualization"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 240,
+      "posterFrame": 147,
+      "poster": "https://media.betterframes.dev/component-previews/city-route-globe.86a35f50651fa1349f81.png",
+      "preview": "/components/city-route-globe/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/city-route-globe.b2ade031e1c252ea8527.mp4",
+      "useCases": [
+        "Map a touring exhibition’s city pairs behind an opening title"
+      ]
+    },
+    {
+      "id": "comment-to-theme-toggle",
+      "name": "Comment to Theme Toggle",
+      "type": "Prototype walkthrough",
+      "category": "Product UI & Devices",
+      "description": "A swatch first recolors a mobile prototype. A comment anchored to the inspector requests a new dark-mode switch, which appears and changes the prototype and inspector together.",
+      "tags": [
+        "dark mode",
+        "theme controls",
+        "design comments",
+        "color scheme",
+        "pro"
+      ],
+      "source": {
+        "id": "t_LBECIQQqs",
+        "film": "Introducing Claude Design by Anthropic Labs",
+        "creator": "Anthropic",
+        "page": "/films/t_LBECIQQqs/",
+        "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+        "startFrame": 906,
+        "endFrame": 1101,
+        "startSeconds": 37.75,
+        "endSeconds": 45.916666666666664,
+        "title": "Introducing Claude Design by Anthropic Labs",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "t_LBECIQQqs",
+          "film": "Introducing Claude Design by Anthropic Labs",
+          "creator": "Anthropic",
+          "page": "/films/t_LBECIQQqs/",
+          "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+          "startFrame": 906,
+          "endFrame": 1101,
+          "startSeconds": 37.75,
+          "endSeconds": 45.916666666666664,
+          "title": "Introducing Claude Design by Anthropic Labs",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Mobile prototype",
+        "Color inspector"
+      ],
+      "motion": [
+        "Select",
+        "Annotate",
+        "Toggle"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 196,
+      "posterFrame": 178,
+      "poster": "https://media.betterframes.dev/component-previews/comment-to-theme-toggle.0ae5177967fde3b310a6.png",
+      "preview": "/components/comment-to-theme-toggle/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/comment-to-theme-toggle.6f510a353c56b3456676.mp4",
+      "useCases": [
+        "Demonstrate a designer requesting an evening setting and then applying it"
+      ]
+    },
+    {
+      "id": "commented-bar-to-line-chart",
+      "name": "Commented Bar to Line Chart",
+      "type": "Chart revision",
+      "category": "Data & Proof",
+      "description": "A comment asks for an existing bar chart to become a trend line. Bars shrink to their data points in reading order, and the connecting line draws through the same values.",
+      "tags": [
+        "chart conversion",
+        "data-preserving morph",
+        "data series",
+        "design edits",
+        "pro"
+      ],
+      "source": {
+        "id": "t_LBECIQQqs",
+        "film": "Introducing Claude Design by Anthropic Labs",
+        "creator": "Anthropic",
+        "page": "/films/t_LBECIQQqs/",
+        "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+        "startFrame": 1416,
+        "endFrame": 1544,
+        "startSeconds": 59,
+        "endSeconds": 64.375,
+        "title": "Introducing Claude Design by Anthropic Labs",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "t_LBECIQQqs",
+          "film": "Introducing Claude Design by Anthropic Labs",
+          "creator": "Anthropic",
+          "page": "/films/t_LBECIQQqs/",
+          "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+          "startFrame": 1416,
+          "endFrame": 1544,
+          "startSeconds": 59,
+          "endSeconds": 64.375,
+          "title": "Introducing Claude Design by Anthropic Labs",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Bar chart",
+        "Line chart"
+      ],
+      "motion": [
+        "Annotate",
+        "Morph",
+        "Trace"
+      ],
+      "roles": [
+        "Data visualization",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 129,
+      "posterFrame": 110,
+      "poster": "https://media.betterframes.dev/component-previews/commented-bar-to-line-chart.b47cdbfd6cde23ab3043.png",
+      "preview": "/components/commented-bar-to-line-chart/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/commented-bar-to-line-chart.4aa92437002f4eaa0c64.mp4",
+      "useCases": [
+        "Change a performance chart into a trend without losing any signed data values"
+      ]
+    },
+    {
+      "id": "commented-image-replacement",
+      "name": "Commented Image Replacement",
+      "type": "Design revision",
+      "category": "Product UI & Devices",
+      "description": "A comment selects one photograph on a layout. A short revision request and a progress strip precede the new image, while the adjacent title and event details stay anchored.",
+      "tags": [
+        "image replacement",
+        "design review",
+        "photo direction",
+        "anchored comment",
+        "pro"
+      ],
+      "source": {
+        "id": "t_LBECIQQqs",
+        "film": "Introducing Claude Design by Anthropic Labs",
+        "creator": "Anthropic",
+        "page": "/films/t_LBECIQQqs/",
+        "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+        "startFrame": 1136,
+        "endFrame": 1269,
+        "startSeconds": 47.333333333333336,
+        "endSeconds": 52.916666666666664,
+        "title": "Introducing Claude Design by Anthropic Labs",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "t_LBECIQQqs",
+          "film": "Introducing Claude Design by Anthropic Labs",
+          "creator": "Anthropic",
+          "page": "/films/t_LBECIQQqs/",
+          "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+          "startFrame": 1136,
+          "endFrame": 1269,
+          "startSeconds": 47.333333333333336,
+          "endSeconds": 52.916666666666664,
+          "title": "Introducing Claude Design by Anthropic Labs",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Photo layout",
+        "Comment"
+      ],
+      "motion": [
+        "Select",
+        "Request",
+        "Replace"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Workflow"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 134,
+      "posterFrame": 102,
+      "poster": "https://media.betterframes.dev/component-previews/commented-image-replacement.464ac9e0a7c206ceefa3.png",
+      "preview": "/components/commented-image-replacement/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/commented-image-replacement.0a651b41a687cc219d81.mp4",
+      "useCases": [
+        "Direct an editor to replace a single photograph on an event invitation"
+      ]
+    },
+    {
+      "id": "export-format-to-handoff",
+      "name": "Export Format to Handoff",
+      "type": "Export workflow",
+      "category": "Product UI & Devices",
+      "description": "An export menu remains anchored as example canvases change with the highlighted destination. The final selection opens a handoff dialog with a selectable snippet.",
+      "tags": [
+        "export formats",
+        "developer handoff",
+        "code snippet",
+        "destination picker",
+        "pro"
+      ],
+      "source": {
+        "id": "t_LBECIQQqs",
+        "film": "Introducing Claude Design by Anthropic Labs",
+        "creator": "Anthropic",
+        "page": "/films/t_LBECIQQqs/",
+        "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+        "startFrame": 1545,
+        "endFrame": 1685,
+        "startSeconds": 64.375,
+        "endSeconds": 70.25,
+        "title": "Introducing Claude Design by Anthropic Labs",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "t_LBECIQQqs",
+          "film": "Introducing Claude Design by Anthropic Labs",
+          "creator": "Anthropic",
+          "page": "/films/t_LBECIQQqs/",
+          "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+          "startFrame": 1545,
+          "endFrame": 1685,
+          "startSeconds": 64.375,
+          "endSeconds": 70.25,
+          "title": "Introducing Claude Design by Anthropic Labs",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Export menu",
+        "Code snippet"
+      ],
+      "motion": [
+        "Cycle",
+        "Select",
+        "Open"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Workflow"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 152,
+      "posterFrame": 116,
+      "poster": "https://media.betterframes.dev/component-previews/export-format-to-handoff.421cec826e40c24ffd4f.png",
+      "preview": "/components/export-format-to-handoff/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/export-format-to-handoff.0041791f5694358f2eaa.mp4",
+      "useCases": [
+        "Explain how a team hands its approved design to a developer"
+      ]
+    },
+    {
+      "id": "request-to-prototype-controls",
+      "name": "Request to Prototype Controls",
+      "type": "Prototype walkthrough",
+      "category": "Product UI & Devices",
+      "description": "An editor requests controls for a live prototype. A task list resolves into a control panel, and adjusting the route density changes the actual visible network.",
+      "tags": [
+        "prototype controls",
+        "parameter adjustment",
+        "editable globe",
+        "route density",
+        "pro"
+      ],
+      "source": {
+        "id": "t_LBECIQQqs",
+        "film": "Introducing Claude Design by Anthropic Labs",
+        "creator": "Anthropic",
+        "page": "/films/t_LBECIQQqs/",
+        "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+        "startFrame": 333,
+        "endFrame": 639,
+        "startSeconds": 13.875,
+        "endSeconds": 26.666666666666668,
+        "title": "Introducing Claude Design by Anthropic Labs",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "t_LBECIQQqs",
+          "film": "Introducing Claude Design by Anthropic Labs",
+          "creator": "Anthropic",
+          "page": "/films/t_LBECIQQqs/",
+          "video": "https://www.youtube.com/watch?v=t_LBECIQQqs",
+          "startFrame": 333,
+          "endFrame": 639,
+          "startSeconds": 13.875,
+          "endSeconds": 26.666666666666668,
+          "title": "Introducing Claude Design by Anthropic Labs",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Prototype canvas",
+        "Sliders"
+      ],
+      "motion": [
+        "Request",
+        "Expand",
+        "Adjust"
+      ],
+      "roles": [
+        "Feature reveal",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 307,
+      "posterFrame": 232,
+      "poster": "https://media.betterframes.dev/component-previews/request-to-prototype-controls.d01f39e8eb03f97e6494.png",
+      "preview": "/components/request-to-prototype-controls/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/request-to-prototype-controls.c721a289e239c023488d.mp4",
+      "useCases": [
+        "Show that adding a route-density control changes the rendered network"
+      ]
     }
   ]
 }

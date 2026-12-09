@@ -569,5 +569,131 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "t_LBECIQQqs": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.958333333333333,
+        "name": "Design mode and composer",
+        "decision": "Reuse",
+        "note": "Image Generation Prompt Input covers opening the composer and typing the initial request.",
+        "preview": "/components/image-generation-prompt-input/"
+      },
+      {
+        "start": 4.958333333333333,
+        "end": 13.875,
+        "name": "City Route Globe",
+        "decision": "Built",
+        "note": "Points and arcs rotate on a projected geographic sphere. Routes on the far side are occluded, and individual pulses move along visible arcs.",
+        "preview": "/components/city-route-globe/",
+        "pick": true,
+        "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 8.791666666666666,
+        "end": 13.875,
+        "name": "Prompt contracts to work status",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation and Assistant Status Bubble cover the foreground over the independent globe.",
+        "preview": "/components/prompt-submit-confirmation/"
+      },
+      {
+        "start": 13.875,
+        "end": 26.666666666666668,
+        "name": "Request to Prototype Controls",
+        "decision": "Built",
+        "note": "A request opens over the canvas. The new control panel changes the fraction of real routes drawn between the supplied nodes.",
+        "preview": "/components/request-to-prototype-controls/",
+        "pick": true,
+        "editorialUse": "Show that adding a route-density control changes the rendered network",
+        "closestMatch": "Live Hue Picker"
+      },
+      {
+        "start": 26.666666666666668,
+        "end": 37.75,
+        "name": "Project wall to meditation prototype",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out covers the camera handoff. Agent Campaign Plan Checklist covers the intermediate implementation progress.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 37.75,
+        "end": 45.916666666666664,
+        "name": "Comment to Theme Toggle",
+        "decision": "Built",
+        "note": "The choice of swatch precedes the anchored edit request. The requested switch appears in the same panel and changes both surfaces.",
+        "preview": "/components/comment-to-theme-toggle/",
+        "pick": true,
+        "editorialUse": "Demonstrate a designer requesting an evening setting and then applying it",
+        "closestMatch": "Code Mode Glow Switch"
+      },
+      {
+        "start": 45.916666666666664,
+        "end": 47.333333333333336,
+        "name": "Project wall and retreat layout",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out provides the project-wall transition into another brief.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 47.333333333333336,
+        "end": 52.916666666666664,
+        "name": "Commented Image Replacement",
+        "decision": "Built",
+        "note": "The outline attaches to the image while the text column stays in place. A short progress strip precedes the replacement.",
+        "preview": "/components/commented-image-replacement/",
+        "pick": true,
+        "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
+        "closestMatch": "Design Annotation Board"
+      },
+      {
+        "start": 52.916666666666664,
+        "end": 59.0,
+        "name": "Local heading controls and text revision",
+        "decision": "Reuse",
+        "note": "Live Hue Picker and Inline Letter Edit cover changing the highlighted heading and editing copy.",
+        "preview": "/components/live-hue-picker/"
+      },
+      {
+        "start": 59.0,
+        "end": 64.375,
+        "name": "Commented Bar to Line Chart",
+        "decision": "Built",
+        "note": "Each bar collapses at its own value, then the line follows the same points. The scale handles a signed replacement dataset.",
+        "preview": "/components/commented-bar-to-line-chart/",
+        "pick": true,
+        "editorialUse": "Change a performance chart into a trend without losing any signed data values",
+        "closestMatch": "Gradient Line Chart Counter"
+      },
+      {
+        "start": 64.375,
+        "end": 70.25,
+        "name": "Export Format to Handoff",
+        "decision": "Built",
+        "note": "The menu stays fixed while the destination examples change. The final choice opens the implementation brief.",
+        "preview": "/components/export-format-to-handoff/",
+        "pick": true,
+        "editorialUse": "Explain how a team hands its approved design to a developer",
+        "closestMatch": "Copy API Request Demo"
+      },
+      {
+        "start": 70.25,
+        "end": 73.33333333333333,
+        "name": "Projects recede into gallery",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out can end with multiple unrelated project canvases.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 73.33333333333333,
+        "end": 81.5,
+        "name": "Design and parent-brand signatures",
+        "decision": "Skip",
+        "note": "The alternating wordmarks serve the product attribution."
+      }
+    ]
   }
 }

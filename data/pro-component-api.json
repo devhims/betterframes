@@ -1777,5 +1777,115 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "city-route-globe": {
+    "props": {
+      "cities": "{ name: string; lon: number; lat: number; }[]",
+      "routes": "number[][]",
+      "longitude": "number",
+      "density": "number",
+      "labels": "boolean",
+      "land": "string",
+      "accent": "string",
+      "paper": "string",
+      "radius": "number",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": false
+  },
+  "comment-to-theme-toggle": {
+    "props": {
+      "swatches": "string[]",
+      "selected": "number",
+      "title": "string",
+      "time": "string",
+      "request": "string",
+      "toggle": "string",
+      "dark": "string",
+      "lightInk": "string",
+      "darkInk": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "commented-bar-to-line-chart": {
+    "props": {
+      "caption": "string",
+      "metric": "string",
+      "values": "number[]",
+      "labels": "string[]",
+      "request": "string",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "commented-image-replacement": {
+    "props": {
+      "before": "string",
+      "after": "string",
+      "images": "{}",
+      "title": "string",
+      "subtitle": "string",
+      "details": "string[]",
+      "request": "string",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "export-format-to-handoff": {
+    "props": {
+      "formats": "{ label: string; title: string; color: string; layout: string; }[]",
+      "dialog": "string",
+      "snippet": "string",
+      "action": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "request-to-prototype-controls": {
+    "props": {
+      "cities": "{ name: string; lon: number; lat: number; }[]",
+      "routes": "number[][]",
+      "longitude": "number",
+      "land": "string",
+      "accent": "string",
+      "density": "number",
+      "labels": "boolean",
+      "request": "string",
+      "tasks": "string[]",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
