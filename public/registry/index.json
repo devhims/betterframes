@@ -27432,6 +27432,269 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "approval-route-to-dispatch-receipt",
+      "name": "Approval Route to Dispatch Receipt",
+      "type": "Approval chain",
+      "category": "Product UI & Devices",
+      "description": "Reviewers resolve individually for the selected invoice. An approval pill precedes a separate dispatch ring. Missing, declined or unrelated decisions keep the route visible. The final receipt shows the selected beneficiary and amount.",
+      "tags": [
+        "approval chain",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 1041,
+        "endFrame": 1212,
+        "startSeconds": 34.7,
+        "endSeconds": 40.43333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 1041,
+          "endFrame": 1212,
+          "startSeconds": 34.7,
+          "endSeconds": 40.43333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Approver roster",
+        "Approval pill",
+        "Dispatch ring"
+      ],
+      "motion": [
+        "Resolve",
+        "Approve",
+        "Dispatch"
+      ],
+      "roles": [
+        "Approval chain"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 172,
+      "posterFrame": 143,
+      "poster": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.adb8765de23a6e9c31b1.png",
+      "preview": "/components/approval-route-to-dispatch-receipt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.43a3035d363f6d2ea535.mp4",
+      "useCases": [
+        "Distinguish an invoice with all required approvals from a payment dispatched afterward"
+      ]
+    },
+    {
+      "id": "four-point-wipe-to-type-accent",
+      "name": "Four Point Wipe to Type Accent",
+      "type": "Sparkle transition",
+      "category": "Transitions & Effects",
+      "description": "A pointed lens grows over the outgoing plate, covers the frame at the cut, then contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
+      "tags": [
+        "sparkle transition",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 699,
+        "endFrame": 808,
+        "startSeconds": 23.3,
+        "endSeconds": 26.966666666666665,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 699,
+          "endFrame": 808,
+          "startSeconds": 23.3,
+          "endSeconds": 26.966666666666665,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Four-point lens",
+        "Traveling accent",
+        "Two plates"
+      ],
+      "motion": [
+        "Cover",
+        "Reveal",
+        "Arc",
+        "Settle"
+      ],
+      "roles": [
+        "Sparkle transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 110,
+      "posterFrame": 73,
+      "poster": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.e6ef0a6b8a28c014dcfa.png",
+      "preview": "/components/four-point-wipe-to-type-accent/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.99a26ee9d662d9e3bef3.mp4",
+      "useCases": [
+        "Bridge two plates with a four-point shape that becomes the punctuation beside a new headline"
+      ]
+    },
+    {
+      "id": "scanned-invoice-to-reviewable-draft",
+      "name": "Scanned Invoice to Reviewable Draft",
+      "type": "Invoice extraction",
+      "category": "Product UI & Devices",
+      "description": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. A subsequent draft receipt repeats its source filename, beneficiary, reference and currency. Incomplete line items withhold the ready state.",
+      "tags": [
+        "invoice extraction",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 416,
+        "endFrame": 698,
+        "startSeconds": 13.866666666666667,
+        "endSeconds": 23.3,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 416,
+          "endFrame": 698,
+          "startSeconds": 13.866666666666667,
+          "endSeconds": 23.3,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Printed bill",
+        "Scan brackets",
+        "Draft receipt"
+      ],
+      "motion": [
+        "Approach",
+        "Scan",
+        "Extract",
+        "Notify"
+      ],
+      "roles": [
+        "Invoice extraction"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 283,
+      "posterFrame": 149,
+      "poster": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.184c759bb9fca18a05e3.png",
+      "preview": "/components/scanned-invoice-to-reviewable-draft/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.24d32e3132d37df8de7d.mp4",
+      "useCases": [
+        "Show a paper invoice being read, then verify the document and amount in the recipient’s draft"
+      ]
+    },
+    {
+      "id": "selected-draft-to-payment-terms",
+      "name": "Selected Draft to Payment Terms",
+      "type": "Draft review",
+      "category": "Product UI & Devices",
+      "description": "A draft row opens beside the corresponding invoice. Date, speed and fee allocation settle independently, and the chosen bill supplies the currency and total. An unknown invoice or invalid option cannot enter approval.",
+      "tags": [
+        "draft review",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 809,
+        "endFrame": 1040,
+        "startSeconds": 26.966666666666665,
+        "endSeconds": 34.7,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 809,
+          "endFrame": 1040,
+          "startSeconds": 26.966666666666665,
+          "endSeconds": 34.7,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Selected draft",
+        "Payment options",
+        "Source invoice"
+      ],
+      "motion": [
+        "Select",
+        "Compare",
+        "Configure",
+        "Submit"
+      ],
+      "roles": [
+        "Draft review"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 232,
+      "posterFrame": 162,
+      "poster": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.322676b47c6012372825.png",
+      "preview": "/components/selected-draft-to-payment-terms/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.c475c29bc6b208071ed1.mp4",
+      "useCases": [
+        "Compare one selected bill against its date, transfer speed and fee instructions"
+      ]
     }
   ]
 }

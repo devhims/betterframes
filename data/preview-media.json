@@ -3063,6 +3063,16 @@
     "sha256": "ca332c518579c9600e291095c22ba3549b335a3dbf1881ff2dcf4534396bdf84",
     "url": "https://media.betterframes.dev/component-previews/app-store-listing-reveal.ca332c518579c9600e29.mp4"
   },
+  "/component-previews/approval-route-to-dispatch-receipt.mp4": {
+    "fps": 30.0,
+    "frames": 172,
+    "sha256": "43a3035d363f6d2ea5350be987da658e5b56caddefc17165e486bfe5a6d89445",
+    "url": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.43a3035d363f6d2ea535.mp4"
+  },
+  "/component-previews/approval-route-to-dispatch-receipt.png": {
+    "sha256": "adb8765de23a6e9c31b1721f75b44b56a02acfae7c57d387c2bafbf4f0edb9fd",
+    "url": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.adb8765de23a6e9c31b1.png"
+  },
   "/component-previews/assistant-status-bubble.mp4": {
     "fps": 60,
     "frames": 136,
@@ -4157,6 +4167,16 @@
     "sha256": "a40c08d8a7d058d4cf920deec988fec9efc1c68eb1133f749eb75b4dd96c61e5",
     "url": "https://media.betterframes.dev/component-previews/four-point-star-flare.a40c08d8a7d058d4cf92.png"
   },
+  "/component-previews/four-point-wipe-to-type-accent.mp4": {
+    "fps": 30.0,
+    "frames": 110,
+    "sha256": "99a26ee9d662d9e3bef3585dd93cb3f7dd450cc608f63f8041832a042cc45315",
+    "url": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.99a26ee9d662d9e3bef3.mp4"
+  },
+  "/component-previews/four-point-wipe-to-type-accent.png": {
+    "sha256": "e6ef0a6b8a28c014dcfa49f97a88231208e3f09febda54950d6d42ded2bab537",
+    "url": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.e6ef0a6b8a28c014dcfa.png"
+  },
   "/component-previews/free-trial-text-highlight.jpg": {
     "sha256": "48443b8eafee7d8b0c9f65d55885c463c48bd68797f3e198199b996df3fdd067",
     "url": "https://media.betterframes.dev/component-previews/free-trial-text-highlight.48443b8eafee7d8b0c9f.jpg"
@@ -5245,6 +5265,16 @@
     "sha256": "b3a961e66139bc61b847733a0924b283dc80d3447934fc6a1835ca323647edc6",
     "url": "https://media.betterframes.dev/component-previews/save-to-collection-animation.b3a961e66139bc61b847.mp4"
   },
+  "/component-previews/scanned-invoice-to-reviewable-draft.mp4": {
+    "fps": 30.0,
+    "frames": 283,
+    "sha256": "24d32e3132d37df8de7dd8ce94f09bae81ea4a179e660c9ee0cfc2d0beb3d119",
+    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.24d32e3132d37df8de7d.mp4"
+  },
+  "/component-previews/scanned-invoice-to-reviewable-draft.png": {
+    "sha256": "184c759bb9fca18a05e3e7ac5a3b2ba3304bc26515f37c26896f3498521acbb3",
+    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.184c759bb9fca18a05e3.png"
+  },
   "/component-previews/scrolling-data-ruler-extended--full-sequence.mp4": {
     "fps": 29.97002997002997,
     "frames": 192,
@@ -5300,6 +5330,16 @@
   "/component-previews/security-scan-shield-reveal.png": {
     "sha256": "56000e3c510d5985be29e336630768c8e2d746d2f971807cc0da523805826f50",
     "url": "https://media.betterframes.dev/component-previews/security-scan-shield-reveal.56000e3c510d5985be29.png"
+  },
+  "/component-previews/selected-draft-to-payment-terms.mp4": {
+    "fps": 30.0,
+    "frames": 232,
+    "sha256": "c475c29bc6b208071ed14bbb9c1382bd8d662c2bfb2ca2b1bd40f9b7a646408b",
+    "url": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.c475c29bc6b208071ed1.mp4"
+  },
+  "/component-previews/selected-draft-to-payment-terms.png": {
+    "sha256": "322676b47c6012372825b4d915e40d4123055c889c8edbd6cf7f2e9b3956ada4",
+    "url": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.322676b47c6012372825.png"
   },
   "/component-previews/send-button-iris-transition.jpg": {
     "sha256": "5b06dd26472726b17e552ac0577a53a9bb096b68906ece207e89e4391e4f4b74",
