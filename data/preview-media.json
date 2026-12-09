@@ -3063,6 +3063,16 @@
     "sha256": "ca332c518579c9600e291095c22ba3549b335a3dbf1881ff2dcf4534396bdf84",
     "url": "https://media.betterframes.dev/component-previews/app-store-listing-reveal.ca332c518579c9600e29.mp4"
   },
+  "/component-previews/ascii-orbit-backdrop.mp4": {
+    "fps": 30.0,
+    "frames": 144,
+    "sha256": "5e122f01d08e3e392ee6fa9a76f6ee9cdfad32d03ebae1e5214aca3ff65c23ee",
+    "url": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.5e122f01d08e3e392ee6.mp4"
+  },
+  "/component-previews/ascii-orbit-backdrop.png": {
+    "sha256": "ff46514f6ddd4556ea789fac7e2ff8d6aacef9ce144bb58eb56cd84509dbaefe",
+    "url": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.ff46514f6ddd4556ea78.png"
+  },
   "/component-previews/assistant-status-bubble.mp4": {
     "fps": 60,
     "frames": 136,
@@ -3862,6 +3872,16 @@
     "frames": 138,
     "sha256": "9d5b6d435b55e682bff68c8aa616e82f88bb05112e934d193effa24b6f41d689",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4"
+  },
+  "/component-previews/draft-batch-insertion.mp4": {
+    "fps": 30.0,
+    "frames": 141,
+    "sha256": "e98ca4c128a78b66f2d4345d90d26c02c82d5f14ff058b07aa9fb5e2f3276b71",
+    "url": "https://media.betterframes.dev/component-previews/draft-batch-insertion.e98ca4c128a78b66f2d4.mp4"
+  },
+  "/component-previews/draft-batch-insertion.png": {
+    "sha256": "42824cce93ecd64ef6d27dc9bd7f5929357e87552ac5be22607ed58941698160",
+    "url": "https://media.betterframes.dev/component-previews/draft-batch-insertion.42824cce93ecd64ef6d2.png"
   },
   "/component-previews/drafting-grid-sweep.mp4": {
     "fps": 29.97002997002997,

@@ -323,6 +323,17 @@
     ]
   },
   {
+    "id": "79U_ON0fCdc",
+    "title": "Introducing Draft Mode for Midjourney V7",
+    "company": "Midjourney",
+    "page": "/films/79U_ON0fCdc/",
+    "scope": "Source shot review",
+    "components": [
+      "ascii-orbit-backdrop",
+      "draft-batch-insertion"
+    ]
+  },
+  {
     "id": "R1cF4T4lgI4",
     "title": "Introducing Notion 3.0: Agents",
     "company": "Notion",
