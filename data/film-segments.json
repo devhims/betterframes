@@ -636,7 +636,8 @@
         "end": 20.766666666666666,
         "name": "Request a first draft from an attachment",
         "decision": "Reuse",
-        "note": "Context to Draft can place the request and attached file beside the resulting document."
+        "note": "Context to Draft can place the request and attached file beside the resulting document.",
+        "preview": "https://media.betterframes.dev/component-previews/context-to-draft.6d1172cafb006879f9a0.mp4"
       },
       {
         "start": 20.766666666666666,
