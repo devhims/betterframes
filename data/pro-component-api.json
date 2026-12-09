@@ -1777,5 +1777,70 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "brainstorm-to-ranked-board": {
+    "props": {
+      "question": "string",
+      "instruction": "string",
+      "groups": "string[]",
+      "notes": "{ text: string; group: number; }[]",
+      "votes": "number[]",
+      "colors": "string[]",
+      "paper": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "call-grid-admits-assistant": {
+    "props": {
+      "people": "({ name: string; image: string; camera?: undefined; } | { name: string; camera: boolean; image?: undefined; })[]",
+      "assistant": "string",
+      "greeting": "string",
+      "accent": "string",
+      "paper": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "looping-stroke-status-mark": {
+    "props": {
+      "status": "string",
+      "accent": "string",
+      "ink": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "meeting-notes-to-workback-plan": {
+    "props": {
+      "title": "string",
+      "recap": "string[]",
+      "plan": "string",
+      "tasks": "({ name: string; owner: string; start: number; end: number; after?: undefined; } | { name: string; owner: string; start: number; end: number; after: number; })[]",
+      "accent": "string",
+      "early": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
