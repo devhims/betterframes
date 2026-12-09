@@ -569,5 +569,169 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "bXG-bS0PpJY": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.9166666666666665,
+        "name": "Membership card opens beside the claim",
+        "decision": "Reuse",
+        "note": "Headline Action Insert supplies a compact feature card with editorial type.",
+        "preview": "https://media.betterframes.dev/component-previews/headline-action-insert.92f19addcd65a86cbb99.mp4"
+      },
+      {
+        "start": 3.9166666666666665,
+        "end": 4.875,
+        "name": "Product detail montage",
+        "decision": "Skip",
+        "note": "The cutaways show the publisher’s own audio software."
+      },
+      {
+        "start": 4.875,
+        "end": 9.25,
+        "name": "Mark the value and present the subscription price",
+        "decision": "Reuse",
+        "note": "Hand-Marked Lesson Headline supplies the circled phrase. Word-by-Word Headline Reveal handles the following price statement.",
+        "preview": "https://media.betterframes.dev/component-previews/hand-marked-lesson-headline.795454ef555442d93b2e.mp4"
+      },
+      {
+        "start": 9.25,
+        "end": 10.791666666666666,
+        "name": "Introduce the included collection",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal handles the introductory line on the dark background.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 10.791666666666666,
+        "end": 13.875,
+        "name": "Product Name Reel and Preview",
+        "decision": "Built",
+        "note": "Names roll through a fixed reading position. The card beside the reel shows the item occupying that position.",
+        "preview": "/components/product-name-reel-and-preview/",
+        "pick": true,
+        "editorialUse": "Browse a collection by name while the active item remains visible",
+        "closestMatch": "Preset Audition Strip"
+      },
+      {
+        "start": 13.875,
+        "end": 16.0,
+        "name": "Pan along the collection boxes",
+        "decision": "Reuse",
+        "note": "Team Directory Carousel covers the horizontal lineup with replacement photography.",
+        "preview": "/components/team-directory-carousel/"
+      },
+      {
+        "start": 16.0,
+        "end": 19.958333333333332,
+        "name": "Release Cards Gather into Cart",
+        "decision": "Built",
+        "note": "Product cards surround successive statements, then converge on the collection icon. The last statement stays in place once the cards disappear.",
+        "preview": "/components/release-cards-gather-into-cart/",
+        "pick": true,
+        "editorialUse": "Announce new items arriving in a shared collection",
+        "closestMatch": "Image Gallery Focus"
+      },
+      {
+        "start": 19.958333333333332,
+        "end": 25.5,
+        "name": "Composite of the entire tool suite",
+        "decision": "Skip",
+        "note": "A mostly stationary arrangement of the publisher’s product panels illustrates the actual bundle."
+      },
+      {
+        "start": 25.5,
+        "end": 30.083333333333332,
+        "name": "Completed Periods to Reward Voucher",
+        "decision": "Built",
+        "note": "Ticks accumulate in a grid, then contract into a voucher whose amount counts up. The tile count, period label, issuer and amount are editable.",
+        "preview": "/components/completed-periods-to-reward-voucher/",
+        "pick": true,
+        "editorialUse": "Explain how a fixed number of qualifying periods earns a specified reward",
+        "closestMatch": "App Connection Checklist"
+      },
+      {
+        "start": 30.083333333333332,
+        "end": 32.083333333333336,
+        "name": "Fixed Voucher over Scrolling Catalog",
+        "decision": "Built",
+        "note": "The catalog travels behind a stationary voucher. The issuer and balance retain their placement as product photographs and names pass behind them.",
+        "preview": "/components/fixed-voucher-over-scrolling-catalog/",
+        "pick": true,
+        "editorialUse": "Show where a benefit applies while its value stays visible",
+        "closestMatch": "Purchase Receipt Stack"
+      },
+      {
+        "start": 32.083333333333336,
+        "end": 34.958333333333336,
+        "name": "Compare floating payment-plan cards",
+        "decision": "Reuse",
+        "note": "Model Pricing Comparison Table covers a comparison of plan amounts and terms. The source arranges offers at multiple depths.",
+        "preview": "/components/model-pricing-comparison-table/"
+      },
+      {
+        "start": 34.958333333333336,
+        "end": 45.5,
+        "name": "Tool Purchase Pause and Credit",
+        "decision": "Built",
+        "note": "The pointer picks a marked item in the rail. Its selected color stays through the pause and the subsequent voucher balances.",
+        "preview": "/components/tool-purchase-pause-and-credit/",
+        "pick": true,
+        "editorialUse": "Carry an individually selected item through a pause and an accumulating benefit",
+        "closestMatch": "Preset Audition Strip"
+      },
+      {
+        "start": 45.5,
+        "end": 48.5,
+        "name": "Scattered letters form audience roles",
+        "decision": "Reuse",
+        "note": "Staggered Letter Reveal supplies an editable letter-by-letter assembly.",
+        "preview": "/components/staggered-letter-reveal/"
+      },
+      {
+        "start": 48.5,
+        "end": 50.291666666666664,
+        "name": "Phrase with Moving Audio Envelope",
+        "decision": "Built",
+        "note": "Words accumulate above a moving two-color amplitude trace. Supply mono samples, their sample rate and an offset to make the trace follow an actual recording.",
+        "preview": "/components/phrase-with-moving-audio-envelope/",
+        "pick": true,
+        "editorialUse": "Give a spoken or musical phrase a waveform driven by replacement audio",
+        "closestMatch": "Call Label to Voice Waveform"
+      },
+      {
+        "start": 50.291666666666664,
+        "end": 54.5,
+        "name": "Subscription name and closing claim",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the signature line and colored text reveal.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 54.5,
+        "end": 61.041666666666664,
+        "name": "Type the website and scroll the catalog",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out covers the product overview. A real project can use its own website capture.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 61.041666666666664,
+        "end": 63.458333333333336,
+        "name": "Return to the membership card",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus supplies the single featured product view.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 63.458333333333336,
+        "end": 65.41666666666667,
+        "name": "Final publisher mark",
+        "decision": "Skip",
+        "note": "The final company identity is specific to the original publisher."
+      }
+    ]
   }
 }
