@@ -569,5 +569,166 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "ud4kM2WH3TU": {
+    "fps": 50,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.9,
+        "name": "Overhead Instrument Ring",
+        "decision": "Built",
+        "note": "The first keyboard stays anchored as the camera rises. The other instruments appear around the central caption and rotate in the overhead composition.",
+        "preview": "/components/overhead-instrument-ring/",
+        "pick": true,
+        "editorialUse": "Introduce a small instrument family by pulling from one playable model to the entire set",
+        "closestMatch": "3D Keyboard Announcement"
+      },
+      {
+        "start": 1.9,
+        "end": 4.88,
+        "name": "Mechanics, cabinet and studio portrait",
+        "decision": "Skip",
+        "note": "The real bass-boost knob, action mechanism and stage reveal are footage of the recorded instruments."
+      },
+      {
+        "start": 4.88,
+        "end": 9.72,
+        "name": "Stage to Color Collection Grid",
+        "decision": "Built",
+        "note": "Each dark studio photo becomes its corresponding model on a color field. The chosen cell fills the final frame.",
+        "preview": "/components/stage-to-color-collection-grid/",
+        "pick": true,
+        "editorialUse": "Compare archival stage portraits with a new colored product collection",
+        "closestMatch": "Website Gallery Zoom Out"
+      },
+      {
+        "start": 9.72,
+        "end": 9.76,
+        "name": "Transition into first instrument",
+        "decision": "Reuse",
+        "note": "The camera move in Stage to Color Collection Grid finishes on the first preset.",
+        "preview": "/components/stage-to-color-collection-grid/"
+      },
+      {
+        "start": 9.76,
+        "end": 14.28,
+        "name": "Preset Panel to Model Turntable",
+        "decision": "Built",
+        "note": "The preset interface gives way to the same model. The changing perspective exposes cabinet depth and moves the keyboard toward the lens.",
+        "preview": "/components/preset-panel-to-model-turntable/",
+        "pick": true,
+        "editorialUse": "Reveal the modeled shape of a vintage instrument from the same object on its preset card",
+        "closestMatch": "Low-Angle Keyboard Flyover"
+      },
+      {
+        "start": 14.28,
+        "end": 19.92,
+        "name": "First stage audition and physical action",
+        "decision": "Skip",
+        "note": "The sampled instrument is played in its original room and the camera cuts to its real keys and mechanism."
+      },
+      {
+        "start": 19.92,
+        "end": 24.4,
+        "name": "Red instrument in the preset and overhead view",
+        "decision": "Reuse",
+        "note": "Preset Panel to Model Turntable covers the second model reveal. Its camera angle is lower than the overhead angle in this passage.",
+        "preview": "/components/preset-panel-to-model-turntable/"
+      },
+      {
+        "start": 24.4,
+        "end": 29.28,
+        "name": "Red instrument onstage and mechanical close-ups",
+        "decision": "Skip",
+        "note": "The recording-room shots show the actual instrument, interior action and material finish."
+      },
+      {
+        "start": 29.28,
+        "end": 33.24,
+        "name": "Cream instrument selected from the six-tile grid",
+        "decision": "Reuse",
+        "note": "Stage to Color Collection Grid and Preset Panel to Model Turntable cover the selection, preset view and orbit.",
+        "preview": "/components/stage-to-color-collection-grid/"
+      },
+      {
+        "start": 33.24,
+        "end": 41.02,
+        "name": "Cream instrument onstage and key travel",
+        "decision": "Skip",
+        "note": "The stage portrait and macro footage document the physical keyboard and its action."
+      },
+      {
+        "start": 41.02,
+        "end": 46.24,
+        "name": "Green instrument from preset to keys",
+        "decision": "Reuse",
+        "note": "Preset Panel to Model Turntable covers the model selection and fly-in.",
+        "preview": "/components/preset-panel-to-model-turntable/"
+      },
+      {
+        "start": 46.24,
+        "end": 50.9,
+        "name": "Green instrument onstage and hammer mechanism",
+        "decision": "Skip",
+        "note": "These shots show the instrument used for the recorded sample and its actual mechanical parts."
+      },
+      {
+        "start": 50.9,
+        "end": 56.22,
+        "name": "Wooden console model",
+        "decision": "Reuse",
+        "note": "Preset Panel to Model Turntable covers the wood-bodied variant and matching color field.",
+        "preview": "/components/preset-panel-to-model-turntable/"
+      },
+      {
+        "start": 56.22,
+        "end": 60.9,
+        "name": "Wooden console stage recording",
+        "decision": "Skip",
+        "note": "The wooden instrument’s finish, keys and physical player are specific to the featured recording."
+      },
+      {
+        "start": 60.9,
+        "end": 66.32,
+        "name": "Rust instrument variant",
+        "decision": "Reuse",
+        "note": "Stage to Color Collection Grid and Preset Panel to Model Turntable cover this final selection and overhead reveal.",
+        "preview": "/components/stage-to-color-collection-grid/"
+      },
+      {
+        "start": 66.32,
+        "end": 68.7,
+        "name": "Clavinet performance macro and stage",
+        "decision": "Skip",
+        "note": "The performance and strings establish the sound of the actual instrument."
+      },
+      {
+        "start": 68.7,
+        "end": 75.52,
+        "name": "Preset Audition Strip",
+        "decision": "Built",
+        "note": "Each panel and its matching background slide as a unit. Replacements can change the model geometry and each dial’s label and value.",
+        "preview": "/components/preset-audition-strip/",
+        "pick": true,
+        "editorialUse": "Walk through a custom preset pack with consistent framing for each patch",
+        "closestMatch": "Team Directory Carousel"
+      },
+      {
+        "start": 75.52,
+        "end": 80.46,
+        "name": "Collection title over the defocused instrument",
+        "decision": "Reuse",
+        "note": "Pulse Tagline End Card covers the collection name and release invitation. A defocused product still supplies the background.",
+        "preview": "/components/pulse-tagline-end-card/"
+      },
+      {
+        "start": 80.46,
+        "end": 89.52,
+        "name": "Publisher signature and end-screen hold",
+        "decision": "Skip",
+        "note": "The publisher mark and blurred end-screen footage close the film."
+      }
+    ]
   }
 }
