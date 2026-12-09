@@ -8767,5 +8767,271 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "business-listing-to-claim-receipt",
+    "name": "Business Listing to Claim Receipt",
+    "type": "Business ownership claim",
+    "category": "Product UI & Devices",
+    "description": "A listing shows the shop banner, site and contact address before the claim. The receipt names the same merchant and provides its management action when the approved claim ID matches.",
+    "tags": [
+      "business ownership claim",
+      "business profile",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 112,
+      "endFrame": 234,
+      "startSeconds": 3.7333333333333334,
+      "endSeconds": 7.833333333333333,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 112,
+        "endFrame": 234,
+        "startSeconds": 3.7333333333333334,
+        "endSeconds": 7.833333333333333,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Profile banner",
+      "Claim receipt"
+    ],
+    "motion": [
+      "Read",
+      "Claim",
+      "Confirm"
+    ],
+    "roles": [
+      "Business ownership claim"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 30,
+    "frames": 123,
+    "posterFrame": 99,
+    "poster": "/component-previews/business-listing-to-claim-receipt.png",
+    "preview": "/components/business-listing-to-claim-receipt/",
+    "tier": "pro",
+    "clip": "/component-previews/business-listing-to-claim-receipt.mp4",
+    "useCases": [
+      "Carry one merchant identity from a public profile into its claim confirmation"
+    ]
+  },
+  {
+    "id": "discovery-topic-to-profile-revision",
+    "name": "Discovery Topic to Profile Revision",
+    "type": "Discovery analytics edit",
+    "category": "Product UI & Devices",
+    "description": "A summary gives way to a proportional topic ring and rows. The selected topic stays highlighted beside the editor. Saving a matching revision changes the profile description while all topic counts stay fixed.",
+    "tags": [
+      "discovery analytics edit",
+      "business profile",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 1036,
+      "endFrame": 1228,
+      "startSeconds": 34.53333333333333,
+      "endSeconds": 40.96666666666667,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1036,
+        "endFrame": 1228,
+        "startSeconds": 34.53333333333333,
+        "endSeconds": 40.96666666666667,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Discovery ring",
+      "Topic share",
+      "Profile editor"
+    ],
+    "motion": [
+      "Count",
+      "Select",
+      "Edit",
+      "Save"
+    ],
+    "roles": [
+      "Discovery analytics edit"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 30,
+    "frames": 193,
+    "posterFrame": 170,
+    "poster": "/component-previews/discovery-topic-to-profile-revision.png",
+    "preview": "/components/discovery-topic-to-profile-revision/",
+    "tier": "pro",
+    "clip": "/component-previews/discovery-topic-to-profile-revision.mp4",
+    "useCases": [
+      "Keep the selected discovery topic visible while the merchant edits its public description"
+    ]
+  },
+  {
+    "id": "product-file-to-published-shelf",
+    "name": "Product File to Published Shelf",
+    "type": "Product feed import",
+    "category": "Product UI & Devices",
+    "description": "A supplied JSON feed is parsed into priced preview rows. A longer list scrolls before confirmation. The last three valid records retain their images, names and currencies in the published shelf. Invalid files stay in the review step.",
+    "tags": [
+      "product feed import",
+      "business profile",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 416,
+      "endFrame": 619,
+      "startSeconds": 13.866666666666667,
+      "endSeconds": 20.666666666666668,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 416,
+        "endFrame": 619,
+        "startSeconds": 13.866666666666667,
+        "endSeconds": 20.666666666666668,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Product file",
+      "Preview rows",
+      "Edition cards"
+    ],
+    "motion": [
+      "Open",
+      "Inspect",
+      "Publish"
+    ],
+    "roles": [
+      "Product feed import"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 30,
+    "frames": 204,
+    "posterFrame": 168,
+    "poster": "/component-previews/product-file-to-published-shelf.png",
+    "preview": "/components/product-file-to-published-shelf/",
+    "tier": "pro",
+    "clip": "/component-previews/product-file-to-published-shelf.mp4",
+    "useCases": [
+      "Preview the product IDs and prices in a file, then publish the same items as storefront cards"
+    ]
+  },
+  {
+    "id": "shop-guidance-to-matched-product",
+    "name": "Shop Guidance to Matched Product",
+    "type": "Grounded shopping response",
+    "category": "Product UI & Devices",
+    "description": "The selected catalog is visible in setup. A customer question supplies a category, currency and strict price ceiling. Only eligible published products appear in the answer, and the opened detail uses that product’s image and price.",
+    "tags": [
+      "grounded shopping response",
+      "business profile",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 683,
+      "endFrame": 958,
+      "startSeconds": 22.766666666666666,
+      "endSeconds": 31.966666666666665,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 683,
+        "endFrame": 958,
+        "startSeconds": 22.766666666666666,
+        "endSeconds": 31.966666666666665,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Guide setup",
+      "Shopper question",
+      "Matching products",
+      "Product detail"
+    ],
+    "motion": [
+      "Publish",
+      "Ask",
+      "Filter",
+      "Open"
+    ],
+    "roles": [
+      "Grounded shopping response"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 30,
+    "frames": 276,
+    "posterFrame": 258,
+    "poster": "/component-previews/shop-guidance-to-matched-product.png",
+    "preview": "/components/shop-guidance-to-matched-product/",
+    "tier": "pro",
+    "clip": "/component-previews/shop-guidance-to-matched-product.mp4",
+    "useCases": [
+      "Show which products a published merchant guide can recommend for the shopper’s stated budget"
+    ]
   }
 ]

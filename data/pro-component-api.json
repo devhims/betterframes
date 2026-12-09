@@ -1777,5 +1777,103 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "business-listing-to-claim-receipt": {
+    "props": {
+      "bg": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "line": "string",
+      "tint": "string",
+      "warm": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "shop": "{ id: string; name: string; category: string; site: string; mail: string; hero: string; }",
+      "claimId": "string",
+      "approved": "boolean",
+      "cta": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "discovery-topic-to-profile-revision": {
+    "props": {
+      "bg": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "line": "string",
+      "tint": "string",
+      "warm": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "shop": "{ id: string; name: string; category: string; site: string; mail: string; hero: string; }",
+      "metrics": "{ label: string; value: number; }[]",
+      "topics": "{ id: string; label: string; count: number; color: string; }[]",
+      "topic": "string",
+      "about": "string",
+      "revision": "{ topic: string; text: string; }",
+      "save": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "product-file-to-published-shelf": {
+    "props": {
+      "bg": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "line": "string",
+      "tint": "string",
+      "warm": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "shop": "{ id: string; name: string; category: string; site: string; mail: string; hero: string; }",
+      "file": "{ name: string; contents: string; }",
+      "confirm": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "shop-guidance-to-matched-product": {
+    "props": {
+      "bg": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "line": "string",
+      "tint": "string",
+      "warm": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "shop": "{ id: string; name: string; category: string; site: string; mail: string; hero: string; }",
+      "inventory": "{ id: string; name: string; price: number; currency: string; tags: string[]; art: string; }[]",
+      "selected": "string[]",
+      "published": "boolean",
+      "tag": "string",
+      "budget": "number",
+      "currency": "string",
+      "openId": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

@@ -305,6 +305,19 @@
     ]
   },
   {
+    "id": "Z9k5oI3Paoc",
+    "title": "Introducing Businesses in ChatGPT in beta",
+    "company": "OpenAI",
+    "page": "/films/Z9k5oI3Paoc/",
+    "scope": "Source shot review",
+    "components": [
+      "business-listing-to-claim-receipt",
+      "discovery-topic-to-profile-revision",
+      "product-file-to-published-shelf",
+      "shop-guidance-to-matched-product"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",
