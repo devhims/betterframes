@@ -569,5 +569,136 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "pAzJPmsWgKU": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.1666666666666665,
+        "name": "Second memory title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the successive centered lines.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 3.1666666666666665,
+        "end": 10.2,
+        "name": "Home note field detaches and fills",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation supplies the short note entry. Scale the field as the phone leaves.",
+        "preview": "/components/prompt-submit-confirmation/"
+      },
+      {
+        "start": 10.2,
+        "end": 13.0,
+        "name": "Three kinds of material",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short copy sequence.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 13.0,
+        "end": 21.8,
+        "name": "Capture Pulse to Saved Poster",
+        "decision": "Built",
+        "note": "A dotted pulse expands into poster art. The artwork contracts into a rounded crop, returns inside a camera card, flashes and remains visible with a saved receipt.",
+        "preview": "/components/capture-pulse-to-saved-poster/",
+        "pick": true,
+        "editorialUse": "Capture a botanical event announcement and retain the same artwork on its saved card",
+        "closestMatch": "Image Gallery Focus"
+      },
+      {
+        "start": 21.8,
+        "end": 23.6,
+        "name": "Capture on-screen content",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the connecting title.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 23.6,
+        "end": 30.133333333333333,
+        "name": "Saved Capture to Named Collection",
+        "decision": "Built",
+        "note": "The capture moves up as the destination is typed. A collection chip and check confirm the ID supplied by the editor.",
+        "preview": "/components/saved-capture-to-named-collection/",
+        "pick": true,
+        "editorialUse": "File a captured poster into a user-selected collection",
+        "closestMatch": "Mention Picker to Send"
+      },
+      {
+        "start": 30.133333333333333,
+        "end": 45.166666666666664,
+        "name": "Hold to Record a Field Memo",
+        "decision": "Built",
+        "note": "A hold control grows, dims the workspace and shows the measured voice envelope and elapsed time. The finished memo stays on the restored workspace. The sample preview includes an original recording.",
+        "preview": "/components/hold-to-record-a-field-memo/",
+        "pick": true,
+        "editorialUse": "Record a named field observation over the current workspace and return the memo there",
+        "closestMatch": "Call Label to Voice Waveform"
+      },
+      {
+        "start": 45.166666666666664,
+        "end": 51.333333333333336,
+        "name": "Capture another image and add a note",
+        "decision": "Reuse",
+        "note": "Saved Capture to Named Collection supplies the note field. Capture Pulse to Saved Poster supplies the photo handoff.",
+        "preview": "/components/saved-capture-to-named-collection/"
+      },
+      {
+        "start": 51.333333333333336,
+        "end": 56.333333333333336,
+        "name": "Double press and return to the saved space",
+        "decision": "Reuse",
+        "note": "Hold to Record a Field Memo supplies the gesture treatment with a shorter pulse. The original device navigation is a separate capture.",
+        "preview": "/components/hold-to-record-a-field-memo/"
+      },
+      {
+        "start": 56.333333333333336,
+        "end": 63.5,
+        "name": "A collection assembles around one summary",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the heading. Image Gallery Focus supplies the collection thumbnail layout.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 63.5,
+        "end": 70.33333333333333,
+        "name": "Saved Poster to Event Checklist",
+        "decision": "Built",
+        "note": "The selected poster travels from the collection to a detail panel. Its title, date, venue, artwork and checklist come from one event record.",
+        "preview": "/components/saved-poster-to-event-checklist/",
+        "pick": true,
+        "editorialUse": "Open an event from a collection and show the tasks that belong to that event",
+        "closestMatch": "Image Gallery Focus"
+      },
+      {
+        "start": 70.33333333333333,
+        "end": 74.7,
+        "name": "Collection image grid opens and scrolls",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus supplies the collection of images. Set the offset to cover the scrolling detail.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 74.7,
+        "end": 79.5,
+        "name": "Completed Reminder to Next Due",
+        "decision": "Built",
+        "note": "The selected reminder receives a check and departs. The rows below move up with their original times. The first remaining reminder receives the due color.",
+        "preview": "/components/completed-reminder-to-next-due/",
+        "pick": true,
+        "editorialUse": "Check a reminder and see the next scheduled item advance into the priority position",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 79.5,
+        "end": 86.33333333333333,
+        "name": "Device availability and manufacturer signature",
+        "decision": "Skip",
+        "note": "The ending identifies specific devices and the publisher."
+      }
+    ]
   }
 }
