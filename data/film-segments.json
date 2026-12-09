@@ -569,5 +569,121 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "IypXvHej9eY": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.75275,
+        "name": "Name the browser extension",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal carries the opening product identification.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 2.75275,
+        "end": 5.046708333333333,
+        "name": "Illustrated window turns into a browser",
+        "decision": "Skip",
+        "note": "The walking window is the publisher’s character animation."
+      },
+      {
+        "start": 5.046708333333333,
+        "end": 9.759749999999999,
+        "name": "Open the assistant beside the document",
+        "decision": "Reuse",
+        "note": "Design Critique Split View accommodates the introduction of a companion panel beside a document.",
+        "preview": "/components/design-critique-split-view/"
+      },
+      {
+        "start": 9.759749999999999,
+        "end": 15.640624999999998,
+        "name": "Enter the renovation brief and read the plan",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response covers the long request and acknowledgment.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 15.640624999999998,
+        "end": 20.02,
+        "name": "Read a document and summarize missing evidence",
+        "decision": "Reuse",
+        "note": "Document Summary and Status covers the visible read and source notes.",
+        "preview": "https://media.betterframes.dev/component-previews/document-summary-and-status.02f2ff86ad76db35c3c7.mp4"
+      },
+      {
+        "start": 20.02,
+        "end": 24.065708333333333,
+        "name": "Site Permission Scope Picker",
+        "decision": "Built",
+        "note": "A site-specific request exposes three distinct scopes. The selected scope remains on the receipt. A declined request keeps the current workspace in view.",
+        "preview": "/components/site-permission-scope-picker/",
+        "pick": true,
+        "editorialUse": "Show which site and duration a reader authorizes before another workspace opens",
+        "closestMatch": "Connection Approval Sequence"
+      },
+      {
+        "start": 24.065708333333333,
+        "end": 34.576208333333334,
+        "name": "Search the inbox and open the matching invoice",
+        "decision": "Reuse",
+        "note": "Unread Question Inbox Stack covers the inbox. The question and query can use AI Prompt and Response.",
+        "preview": "/components/unread-question-inbox-stack/"
+      },
+      {
+        "start": 34.576208333333334,
+        "end": 43.668625,
+        "name": "Receipts into Budget Rows",
+        "decision": "Built",
+        "note": "The vendor receipt appears beside a cost sheet. Incoming amounts match stable row IDs, fill the corresponding cells, and update the balance once the outstanding rows are known.",
+        "preview": "/components/receipts-into-budget-rows/",
+        "pick": true,
+        "editorialUse": "Carry amounts from vendor receipts to the right missing costs and calculate a remaining balance",
+        "closestMatch": "Research Ledger to Saved Report"
+      },
+      {
+        "start": 43.668625,
+        "end": 46.671625,
+        "name": "Return from the cost sheet to draft a summary",
+        "decision": "Reuse",
+        "note": "Context to Draft carries the selected material into the composer.",
+        "preview": "https://media.betterframes.dev/component-previews/context-to-draft.6d1172cafb006879f9a0.mp4"
+      },
+      {
+        "start": 46.671625,
+        "end": 57.39066666666666,
+        "name": "Reviewed Ledger to Sent Update",
+        "decision": "Built",
+        "note": "The recipient and subject arrive before the draft totals. The reviewer chooses Send and a receipt preserves the recipient and subject. Incomplete costs keep the draft open.",
+        "preview": "/components/reviewed-ledger-to-sent-update/",
+        "pick": true,
+        "editorialUse": "Turn a reconciled event budget into a reviewed message for the organizing team",
+        "closestMatch": "Context to Draft"
+      },
+      {
+        "start": 57.39066666666666,
+        "end": 60.518791666666665,
+        "name": "See the returned inbox and completion",
+        "decision": "Reuse",
+        "note": "Document Summary and Status covers the completed activity.",
+        "preview": "https://media.betterframes.dev/component-previews/document-summary-and-status.02f2ff86ad76db35c3c7.mp4"
+      },
+      {
+        "start": 60.518791666666665,
+        "end": 74.074,
+        "name": "Reveal three browser safeguards",
+        "decision": "Reuse",
+        "note": "Tool Directory Icon Grid can progressively introduce the three labeled icons.",
+        "preview": "/components/tool-directory-icon-grid/"
+      },
+      {
+        "start": 74.074,
+        "end": 78.91216666666666,
+        "name": "Publisher signature",
+        "decision": "Skip",
+        "note": "The closing emblem and wordmark are publisher identity artwork."
+      }
+    ]
   }
 }

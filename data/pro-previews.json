@@ -8767,5 +8767,196 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "receipts-into-budget-rows",
+    "name": "Receipts into Budget Rows",
+    "type": "Receipt reconciliation",
+    "category": "Data & Proof",
+    "description": "The vendor receipt appears beside a cost sheet. Incoming amounts match stable row IDs, fill the corresponding cells, and update the balance once the outstanding rows are known.",
+    "tags": [
+      "editable product demo",
+      "receipt reconciliation",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 829,
+      "endFrame": 1046,
+      "startSeconds": 34.576208333333334,
+      "endSeconds": 43.668625,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 829,
+        "endFrame": 1046,
+        "startSeconds": 34.576208333333334,
+        "endSeconds": 43.668625,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Receipt amount",
+      "Missing costs",
+      "Reconciled balance"
+    ],
+    "motion": [
+      "Read",
+      "Fill",
+      "Recalculate"
+    ],
+    "roles": [
+      "Receipt reconciliation"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 218,
+    "posterFrame": 160,
+    "poster": "/component-previews/receipts-into-budget-rows.png",
+    "preview": "/components/receipts-into-budget-rows/",
+    "tier": "pro",
+    "clip": "/component-previews/receipts-into-budget-rows.mp4",
+    "useCases": [
+      "Carry amounts from vendor receipts to the right missing costs and calculate a remaining balance"
+    ]
+  },
+  {
+    "id": "reviewed-ledger-to-sent-update",
+    "name": "Reviewed Ledger to Sent Update",
+    "type": "Reviewed draft",
+    "category": "Agents & Prompts",
+    "description": "The recipient and subject arrive before the draft totals. The reviewer chooses Send and a receipt preserves the recipient and subject. Incomplete costs keep the draft open.",
+    "tags": [
+      "editable product demo",
+      "reviewed draft",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 1119,
+      "endFrame": 1375,
+      "startSeconds": 46.671625,
+      "endSeconds": 57.39066666666666,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 1119,
+        "endFrame": 1375,
+        "startSeconds": 46.671625,
+        "endSeconds": 57.39066666666666,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Draft fields",
+      "Budget totals",
+      "Send receipt"
+    ],
+    "motion": [
+      "Compose",
+      "Review",
+      "Send"
+    ],
+    "roles": [
+      "Reviewed draft"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 257,
+    "posterFrame": 125,
+    "poster": "/component-previews/reviewed-ledger-to-sent-update.png",
+    "preview": "/components/reviewed-ledger-to-sent-update/",
+    "tier": "pro",
+    "clip": "/component-previews/reviewed-ledger-to-sent-update.mp4",
+    "useCases": [
+      "Turn a reconciled event budget into a reviewed message for the organizing team"
+    ]
+  },
+  {
+    "id": "site-permission-scope-picker",
+    "name": "Site Permission Scope Picker",
+    "type": "Permission selection",
+    "category": "Product UI & Devices",
+    "description": "A site-specific request exposes three distinct scopes. The selected scope remains on the receipt. A declined request keeps the current workspace in view.",
+    "tags": [
+      "editable product demo",
+      "permission selection",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 480,
+      "endFrame": 576,
+      "startSeconds": 20.02,
+      "endSeconds": 24.065708333333333,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 480,
+        "endFrame": 576,
+        "startSeconds": 20.02,
+        "endSeconds": 24.065708333333333,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Scope choices",
+      "Site receipt"
+    ],
+    "motion": [
+      "Open",
+      "Select",
+      "Confirm"
+    ],
+    "roles": [
+      "Permission selection"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 97,
+    "posterFrame": 58,
+    "poster": "/component-previews/site-permission-scope-picker.png",
+    "preview": "/components/site-permission-scope-picker/",
+    "tier": "pro",
+    "clip": "/component-previews/site-permission-scope-picker.mp4",
+    "useCases": [
+      "Show which site and duration a reader authorizes before another workspace opens"
+    ]
   }
 ]
