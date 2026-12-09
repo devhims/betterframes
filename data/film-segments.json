@@ -569,5 +569,128 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "aYoWAJz8LFw": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.44,
+        "name": "Opening line forms on black",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal can introduce the short line.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 1.44,
+        "end": 6.52,
+        "name": "Photo Swarm to Falling Slivers",
+        "decision": "Built",
+        "note": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover the destination.",
+        "preview": "/components/photo-swarm-to-falling-slivers/",
+        "pick": true,
+        "editorialUse": "Turn a collection of survey locations into one destination image",
+        "closestMatch": "Photo Collage Loader"
+      },
+      {
+        "start": 6.52,
+        "end": 14.12,
+        "name": "Title and device pullback",
+        "decision": "Reuse",
+        "note": "Product Detail Zoom can reframe supplied approved device art. Masked Text Reveal supplies the release name.",
+        "preview": "/components/product-detail-zoom/"
+      },
+      {
+        "start": 14.12,
+        "end": 22.84,
+        "name": "Instrument Digits to Live Readings",
+        "decision": "Built",
+        "note": "A block-digit clock changes value and ink while the device comes closer. Compact status labels replace the clock in the same face.",
+        "preview": "/components/instrument-digits-to-live-readings/",
+        "pick": true,
+        "editorialUse": "Turn a digital instrument face into several labeled readings",
+        "closestMatch": "Message Color Cycle and Reply"
+      },
+      {
+        "start": 22.84,
+        "end": 30.6,
+        "name": "Widget Layers to Device Face",
+        "decision": "Built",
+        "note": "The device tilts into an oblique view. Readouts and controls lift to different heights over the photo plate, then return to their matching slots as the device faces forward.",
+        "preview": "/components/widget-layers-to-device-face/",
+        "pick": true,
+        "editorialUse": "Separate the image, readouts and controls of a device before showing their assembled arrangement",
+        "closestMatch": "Layered Window Collapse"
+      },
+      {
+        "start": 24.64,
+        "end": 44.0,
+        "name": "Pastel Contour Wash",
+        "decision": "Built",
+        "note": "Bent color contours cross and fold into one another behind the product. Two color inputs control the field, with a closed cycle for longer edits.",
+        "preview": "/components/pastel-contour-wash/",
+        "pick": true,
+        "editorialUse": "Keep an editable flowing color surface behind several device or gallery cuts",
+        "closestMatch": "Defocused Color Pools"
+      },
+      {
+        "start": 30.6,
+        "end": 38.76,
+        "name": "Widgets scatter into a wider field",
+        "decision": "Reuse",
+        "note": "Tool Directory Icon Grid supplies the scattered widget examples. Use supplied captures for each real widget.",
+        "preview": "/components/tool-directory-icon-grid/"
+      },
+      {
+        "start": 38.76,
+        "end": 44.0,
+        "name": "Expand a collection and feature its members",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus supplies zoom and group framing.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 44.0,
+        "end": 50.0,
+        "name": "Create and name a photo collection",
+        "decision": "Reuse",
+        "note": "Campaign Attachment Composer can demonstrate naming an image collection and adding reference images.",
+        "preview": "/components/campaign-attachment-composer/"
+      },
+      {
+        "start": 50.0,
+        "end": 56.08,
+        "name": "Spoken Fragments to Clean Note",
+        "decision": "Built",
+        "note": "Short spoken fragments accumulate over a keyboard. Retained phrases are joined into a single note while explicitly marked hesitations drop out.",
+        "preview": "/components/spoken-fragments-to-clean-note/",
+        "pick": true,
+        "editorialUse": "Show a note taking shape from spoken phrases with hesitations removed",
+        "closestMatch": "Voice Waveform Notes"
+      },
+      {
+        "start": 56.08,
+        "end": 61.56,
+        "name": "A written request previews different mini-apps",
+        "decision": "Reuse",
+        "note": "Prompt to Layered App supplies the request-to-preview handoff. Supply authentic app states for specific functionality.",
+        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4"
+      },
+      {
+        "start": 61.56,
+        "end": 66.8,
+        "name": "Feature inventory and rear-device portrait",
+        "decision": "Skip",
+        "note": "The device back and lengthy feature list are specific to this release."
+      },
+      {
+        "start": 66.8,
+        "end": 75.0,
+        "name": "Release name, publisher and availability",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the final release and availability cards. Use the approved publisher mark.",
+        "preview": "/components/masked-text-reveal/"
+      }
+    ]
   }
 }

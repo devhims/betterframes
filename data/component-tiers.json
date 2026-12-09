@@ -409,5 +409,10 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "instrument-digits-to-live-readings": "pro",
+  "pastel-contour-wash": "pro",
+  "photo-swarm-to-falling-slivers": "pro",
+  "spoken-fragments-to-clean-note": "pro",
+  "widget-layers-to-device-face": "pro"
 }
