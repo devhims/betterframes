@@ -27432,6 +27432,391 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "completed-periods-to-reward-voucher",
+      "name": "Completed Periods to Reward Voucher",
+      "type": "Reward milestone",
+      "category": "Data & Proof",
+      "description": "Ticks accumulate in a grid, then contract into a voucher whose amount counts up. The tile count, period label, issuer and amount are editable.",
+      "tags": [
+        "reward milestone",
+        "subscription",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "bXG-bS0PpJY",
+        "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "creator": "Kilohearts",
+        "page": "/films/bXG-bS0PpJY/",
+        "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+        "startFrame": 612,
+        "endFrame": 721,
+        "startSeconds": 25.5,
+        "endSeconds": 30.083333333333332,
+        "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "company": "Kilohearts"
+      },
+      "sources": [
+        {
+          "id": "bXG-bS0PpJY",
+          "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "creator": "Kilohearts",
+          "page": "/films/bXG-bS0PpJY/",
+          "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+          "startFrame": 612,
+          "endFrame": 721,
+          "startSeconds": 25.5,
+          "endSeconds": 30.083333333333332,
+          "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "company": "Kilohearts"
+        }
+      ],
+      "appearance": [
+        "Check tiles",
+        "Reward voucher"
+      ],
+      "motion": [
+        "Check",
+        "Consolidate",
+        "Count"
+      ],
+      "roles": [
+        "Reward milestone"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 110,
+      "posterFrame": 80,
+      "poster": "https://media.betterframes.dev/component-previews/completed-periods-to-reward-voucher.d2193192a73fda9dacef.png",
+      "preview": "/components/completed-periods-to-reward-voucher/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/completed-periods-to-reward-voucher.a4e684a9165459015254.mp4",
+      "useCases": [
+        "Explain how a fixed number of qualifying periods earns a specified reward"
+      ]
+    },
+    {
+      "id": "fixed-voucher-over-scrolling-catalog",
+      "name": "Fixed Voucher over Scrolling Catalog",
+      "type": "Credit demonstration",
+      "category": "Galleries & Layouts",
+      "description": "The catalog travels behind a stationary voucher. The issuer and balance retain their placement as product photographs and names pass behind them.",
+      "tags": [
+        "credit demonstration",
+        "subscription",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "bXG-bS0PpJY",
+        "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "creator": "Kilohearts",
+        "page": "/films/bXG-bS0PpJY/",
+        "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+        "startFrame": 722,
+        "endFrame": 769,
+        "startSeconds": 30.083333333333332,
+        "endSeconds": 32.083333333333336,
+        "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "company": "Kilohearts"
+      },
+      "sources": [
+        {
+          "id": "bXG-bS0PpJY",
+          "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "creator": "Kilohearts",
+          "page": "/films/bXG-bS0PpJY/",
+          "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+          "startFrame": 722,
+          "endFrame": 769,
+          "startSeconds": 30.083333333333332,
+          "endSeconds": 32.083333333333336,
+          "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "company": "Kilohearts"
+        }
+      ],
+      "appearance": [
+        "Store catalog",
+        "Credit voucher"
+      ],
+      "motion": [
+        "Scroll",
+        "Hold"
+      ],
+      "roles": [
+        "Credit demonstration"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 48,
+      "posterFrame": 23,
+      "poster": "https://media.betterframes.dev/component-previews/fixed-voucher-over-scrolling-catalog.930c3759ed5266570e74.png",
+      "preview": "/components/fixed-voucher-over-scrolling-catalog/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/fixed-voucher-over-scrolling-catalog.4541f64ea90f5090806e.mp4",
+      "useCases": [
+        "Show where a benefit applies while its value stays visible"
+      ]
+    },
+    {
+      "id": "phrase-with-moving-audio-envelope",
+      "name": "Phrase with Moving Audio Envelope",
+      "type": "Audio headline",
+      "category": "Text & Titles",
+      "description": "Words accumulate above a moving two-color amplitude trace. Supply mono samples, their sample rate and an offset to make the trace follow an actual recording.",
+      "tags": [
+        "audio headline",
+        "subscription",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "bXG-bS0PpJY",
+        "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "creator": "Kilohearts",
+        "page": "/films/bXG-bS0PpJY/",
+        "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+        "startFrame": 1164,
+        "endFrame": 1206,
+        "startSeconds": 48.5,
+        "endSeconds": 50.291666666666664,
+        "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "company": "Kilohearts"
+      },
+      "sources": [
+        {
+          "id": "bXG-bS0PpJY",
+          "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "creator": "Kilohearts",
+          "page": "/films/bXG-bS0PpJY/",
+          "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+          "startFrame": 1164,
+          "endFrame": 1206,
+          "startSeconds": 48.5,
+          "endSeconds": 50.291666666666664,
+          "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "company": "Kilohearts"
+        }
+      ],
+      "appearance": [
+        "Phrase headline",
+        "Waveform"
+      ],
+      "motion": [
+        "Reveal",
+        "Trace"
+      ],
+      "roles": [
+        "Audio headline"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 43,
+      "posterFrame": 28,
+      "poster": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.5c5fec80841d6c6086ae.png",
+      "preview": "/components/phrase-with-moving-audio-envelope/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.94ac9fb9618f6164b80d.mp4",
+      "useCases": [
+        "Give a spoken or musical phrase a waveform driven by replacement audio"
+      ]
+    },
+    {
+      "id": "product-name-reel-and-preview",
+      "name": "Product Name Reel and Preview",
+      "type": "Catalog reel",
+      "category": "Galleries & Layouts",
+      "description": "Names roll through a fixed reading position. The card beside the reel shows the item occupying that position.",
+      "tags": [
+        "catalog reel",
+        "subscription",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "bXG-bS0PpJY",
+        "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "creator": "Kilohearts",
+        "page": "/films/bXG-bS0PpJY/",
+        "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+        "startFrame": 259,
+        "endFrame": 332,
+        "startSeconds": 10.791666666666666,
+        "endSeconds": 13.875,
+        "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "company": "Kilohearts"
+      },
+      "sources": [
+        {
+          "id": "bXG-bS0PpJY",
+          "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "creator": "Kilohearts",
+          "page": "/films/bXG-bS0PpJY/",
+          "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+          "startFrame": 259,
+          "endFrame": 332,
+          "startSeconds": 10.791666666666666,
+          "endSeconds": 13.875,
+          "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "company": "Kilohearts"
+        }
+      ],
+      "appearance": [
+        "Scrolling names",
+        "Product portrait"
+      ],
+      "motion": [
+        "Scroll",
+        "Select"
+      ],
+      "roles": [
+        "Catalog reel"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 74,
+      "posterFrame": 53,
+      "poster": "https://media.betterframes.dev/component-previews/product-name-reel-and-preview.fae25ae40572ce31009e.png",
+      "preview": "/components/product-name-reel-and-preview/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/product-name-reel-and-preview.29396cf77d30eb82fe59.mp4",
+      "useCases": [
+        "Browse a collection by name while the active item remains visible"
+      ]
+    },
+    {
+      "id": "release-cards-gather-into-cart",
+      "name": "Release Cards Gather into Cart",
+      "type": "Release collection",
+      "category": "Galleries & Layouts",
+      "description": "Product cards surround successive statements, then converge on the collection icon. The last statement stays in place once the cards disappear.",
+      "tags": [
+        "release collection",
+        "subscription",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "bXG-bS0PpJY",
+        "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "creator": "Kilohearts",
+        "page": "/films/bXG-bS0PpJY/",
+        "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+        "startFrame": 384,
+        "endFrame": 478,
+        "startSeconds": 16,
+        "endSeconds": 19.958333333333332,
+        "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "company": "Kilohearts"
+      },
+      "sources": [
+        {
+          "id": "bXG-bS0PpJY",
+          "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "creator": "Kilohearts",
+          "page": "/films/bXG-bS0PpJY/",
+          "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+          "startFrame": 384,
+          "endFrame": 478,
+          "startSeconds": 16,
+          "endSeconds": 19.958333333333332,
+          "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "company": "Kilohearts"
+        }
+      ],
+      "appearance": [
+        "Release cards",
+        "Collection target"
+      ],
+      "motion": [
+        "Gather",
+        "Collect"
+      ],
+      "roles": [
+        "Release collection"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 95,
+      "posterFrame": 49,
+      "poster": "https://media.betterframes.dev/component-previews/release-cards-gather-into-cart.cd107256f4984e4703c0.png",
+      "preview": "/components/release-cards-gather-into-cart/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/release-cards-gather-into-cart.f2f4de32236f9a1e4109.mp4",
+      "useCases": [
+        "Announce new items arriving in a shared collection"
+      ]
+    },
+    {
+      "id": "tool-purchase-pause-and-credit",
+      "name": "Tool Purchase Pause and Credit",
+      "type": "Purchase sequence",
+      "category": "Product UI & Devices",
+      "description": "The pointer picks a marked item in the rail. Its selected color stays through the pause and the subsequent voucher balances.",
+      "tags": [
+        "purchase sequence",
+        "subscription",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "bXG-bS0PpJY",
+        "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "creator": "Kilohearts",
+        "page": "/films/bXG-bS0PpJY/",
+        "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+        "startFrame": 839,
+        "endFrame": 1091,
+        "startSeconds": 34.958333333333336,
+        "endSeconds": 45.5,
+        "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+        "company": "Kilohearts"
+      },
+      "sources": [
+        {
+          "id": "bXG-bS0PpJY",
+          "film": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "creator": "Kilohearts",
+          "page": "/films/bXG-bS0PpJY/",
+          "video": "https://www.youtube.com/watch?v=bXG-bS0PpJY",
+          "startFrame": 839,
+          "endFrame": 1091,
+          "startSeconds": 34.958333333333336,
+          "endSeconds": 45.5,
+          "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+          "company": "Kilohearts"
+        }
+      ],
+      "appearance": [
+        "Product rail",
+        "Selected purchase",
+        "Stored credit"
+      ],
+      "motion": [
+        "Choose",
+        "Pause",
+        "Accumulate"
+      ],
+      "roles": [
+        "Purchase sequence"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 253,
+      "posterFrame": 99,
+      "poster": "https://media.betterframes.dev/component-previews/tool-purchase-pause-and-credit.15a590fe80fc0a320c86.png",
+      "preview": "/components/tool-purchase-pause-and-credit/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tool-purchase-pause-and-credit.46842e6231cc7e618712.mp4",
+      "useCases": [
+        "Carry an individually selected item through a pause and an accumulating benefit"
+      ]
     }
   ]
 }

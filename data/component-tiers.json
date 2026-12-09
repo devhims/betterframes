@@ -409,5 +409,11 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "completed-periods-to-reward-voucher": "pro",
+  "fixed-voucher-over-scrolling-catalog": "pro",
+  "phrase-with-moving-audio-envelope": "pro",
+  "product-name-reel-and-preview": "pro",
+  "release-cards-gather-into-cart": "pro",
+  "tool-purchase-pause-and-credit": "pro"
 }
