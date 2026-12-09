@@ -409,5 +409,12 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "attack-and-decay-caption": "pro",
+  "chord-scan-piano-roll": "pro",
+  "fluted-light-curtain": "pro",
+  "loop-recipe-to-arrangement": "pro",
+  "remix-to-stem-lanes": "pro",
+  "sequencer-character-tiles": "pro",
+  "transient-envelope-audition": "pro"
 }
