@@ -3735,6 +3735,16 @@
     "sha256": "660211925c79acfa027a7ac41a13737b2a23c38f9c1e04d6c2842e8774cf641f",
     "url": "https://media.betterframes.dev/component-previews/daily-usage-offer-to-logo.660211925c79acfa027a.mp4"
   },
+  "/component-previews/dashboard-to-scrolling-data-story.mp4": {
+    "fps": 24.0,
+    "frames": 180,
+    "sha256": "a285d73f1b9de039ff79ecd3bc90891210f7279341c3d90ae5c755103d119d58",
+    "url": "https://media.betterframes.dev/component-previews/dashboard-to-scrolling-data-story.a285d73f1b9de039ff79.mp4"
+  },
+  "/component-previews/dashboard-to-scrolling-data-story.png": {
+    "sha256": "75eb8facfb29fb528bcc9b6b1c436a00a77168c815ef5616723680a8c7ce4494",
+    "url": "https://media.betterframes.dev/component-previews/dashboard-to-scrolling-data-story.75eb8facfb29fb528bcc.png"
+  },
   "/component-previews/day-to-night-laptop-desk.jpg": {
     "sha256": "4487e903847dc88c7a4ff0910b4d31b67c14e9a6ba6cd3ee07a83b1712bbb074",
     "url": "https://media.betterframes.dev/component-previews/day-to-night-laptop-desk.4487e903847dc88c7a4f.jpg"
@@ -4256,6 +4266,26 @@
     "frames": 64,
     "sha256": "404ea6666fd7397fcf23af0e147a05502d4ea43a0d57a06c7385f334350afee4",
     "url": "https://media.betterframes.dev/component-previews/headline-to-laptop-transition.404ea6666fd7397fcf23.mp4"
+  },
+  "/component-previews/historical-rows-to-forecast-sheet.mp4": {
+    "fps": 24.0,
+    "frames": 126,
+    "sha256": "376d3a64ab050655b1499cb46a511e851ae2f552e09036ab41d4e7e853aee0dc",
+    "url": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.376d3a64ab050655b149.mp4"
+  },
+  "/component-previews/historical-rows-to-forecast-sheet.png": {
+    "sha256": "cbd211a1636edadeccc92301c843889ca5bbeb95f633f4ad688a18528ca08c16",
+    "url": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.cbd211a1636edadeccc9.png"
+  },
+  "/component-previews/illustrated-milestone-path.mp4": {
+    "fps": 24.0,
+    "frames": 181,
+    "sha256": "1dd05b5efd6f5d54cb57088b6cddbf9b9f4a8eba0f5b4b2c8a49f190ecaeb8e3",
+    "url": "https://media.betterframes.dev/component-previews/illustrated-milestone-path.1dd05b5efd6f5d54cb57.mp4"
+  },
+  "/component-previews/illustrated-milestone-path.png": {
+    "sha256": "3bc880b278821fa5a45ae652b955d9f11cf2e43a20bab7aafd22b2f46d4b59dd",
+    "url": "https://media.betterframes.dev/component-previews/illustrated-milestone-path.3bc880b278821fa5a45a.png"
   },
   "/component-previews/image-gallery-focus.jpg": {
     "sha256": "379e8186f6d6afda423e2a53b1c2e1fb2f3294eb47ecda8bf929aff401d071eb",

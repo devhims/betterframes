@@ -409,5 +409,8 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "dashboard-to-scrolling-data-story": "pro",
+  "historical-rows-to-forecast-sheet": "pro",
+  "illustrated-milestone-path": "pro"
 }

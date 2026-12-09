@@ -569,5 +569,130 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "YewAJPawE7I": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.9166666666666665,
+        "name": "Shared cursor introduces the release",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title can bring team labels into a headline.",
+        "preview": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.403c29f22f64c5918e2e.mp4"
+      },
+      {
+        "start": 2.9166666666666665,
+        "end": 5.083333333333333,
+        "name": "Artifact tools appear in sequence",
+        "decision": "Reuse",
+        "note": "Tool Directory Icon Grid supplies editable tools and marks.",
+        "preview": "/components/tool-directory-icon-grid/"
+      },
+      {
+        "start": 5.083333333333333,
+        "end": 10.25,
+        "name": "Participants gather around the whiteboard title",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title can place named contributors beside the heading.",
+        "preview": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.403c29f22f64c5918e2e.mp4"
+      },
+      {
+        "start": 10.25,
+        "end": 14.916666666666666,
+        "name": "Request an illustrated launch timeline",
+        "decision": "Reuse",
+        "note": "Design Review Prompt supplies the attached comment and submission.",
+        "preview": "/components/design-review-prompt/"
+      },
+      {
+        "start": 14.916666666666666,
+        "end": 22.458333333333332,
+        "name": "Illustrated Milestone Path",
+        "decision": "Built",
+        "note": "A pointer extends a winding schedule while illustrated notes attach above and below each milestone. A pullback reveals the full plan.",
+        "preview": "/components/illustrated-milestone-path/",
+        "pick": true,
+        "editorialUse": "Show how a team lays out a field guide from first walk through distribution",
+        "closestMatch": "Multitrack Waveform Timeline"
+      },
+      {
+        "start": 22.458333333333332,
+        "end": 27.291666666666668,
+        "name": "Introduce the worksheet and historical request",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response covers the question and acknowledgment before the worksheet appears.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 27.291666666666668,
+        "end": 32.541666666666664,
+        "name": "Historical Rows to Forecast Sheet",
+        "decision": "Built",
+        "note": "A source request gives way to a sheet. Each highlighted cell receives a value, the forecast uses each row’s own growth rate, and the total sums the rounded projections.",
+        "preview": "/components/historical-rows-to-forecast-sheet/",
+        "pick": true,
+        "editorialUse": "Turn prior issue quantities and row-level growth assumptions into a new print estimate",
+        "closestMatch": "Model Pricing Comparison Table"
+      },
+      {
+        "start": 32.541666666666664,
+        "end": 36.75,
+        "name": "Dashboard draws its period comparison and ranked bars",
+        "decision": "Reuse",
+        "note": "Feedback Dashboard Reveal covers the entrance of metrics and underlying ranked data.",
+        "preview": "/components/feedback-dashboard-reveal/"
+      },
+      {
+        "start": 36.75,
+        "end": 44.25,
+        "name": "Dashboard to Scrolling Data Story",
+        "decision": "Built",
+        "note": "The format picker opens above the live dashboard. A cover gives way to a ranked edition and then to the change between both totals. All three views read the same rows.",
+        "preview": "/components/dashboard-to-scrolling-data-story/",
+        "pick": true,
+        "editorialUse": "Turn a forecast dashboard into a scrollable reader edition with the same figures",
+        "closestMatch": "Feedback Dashboard Reveal"
+      },
+      {
+        "start": 44.25,
+        "end": 46.291666666666664,
+        "name": "Shared editing and publish controls",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title supplies the roster. The adjacent share button is specific to the product.",
+        "preview": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.403c29f22f64c5918e2e.mp4"
+      },
+      {
+        "start": 46.291666666666664,
+        "end": 48.041666666666664,
+        "name": "Integration field passes through the frame",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons supplies replaceable application marks.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 48.041666666666664,
+        "end": 53.166666666666664,
+        "name": "Plan, build and work rotate through the closing claim",
+        "decision": "Reuse",
+        "note": "Selected Verb Headline can replace the opening word against a fixed line.",
+        "preview": "https://media.betterframes.dev/component-previews/selected-verb-headline.846e8756ba1e9ca07306.mp4"
+      },
+      {
+        "start": 53.166666666666664,
+        "end": 55.166666666666664,
+        "name": "Named collaborators return to the shared line",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title handles returning participants.",
+        "preview": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.403c29f22f64c5918e2e.mp4"
+      },
+      {
+        "start": 55.166666666666664,
+        "end": 57.75,
+        "name": "Official publisher end card",
+        "decision": "Skip",
+        "note": "This closing product mark is specific to the publisher."
+      }
+    ]
   }
 }

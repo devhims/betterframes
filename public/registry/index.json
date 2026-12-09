@@ -27432,6 +27432,198 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "dashboard-to-scrolling-data-story",
+      "name": "Dashboard to Scrolling Data Story",
+      "type": "Data storytelling",
+      "category": "Data & Proof",
+      "description": "The format picker opens above the live dashboard. A cover gives way to a ranked edition and then to the change between both totals. All three views read the same rows.",
+      "tags": [
+        "launch film",
+        "editable content",
+        "data storytelling",
+        "pro"
+      ],
+      "source": {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 882,
+        "endFrame": 1061,
+        "startSeconds": 36.75,
+        "endSeconds": 44.25,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YewAJPawE7I",
+          "film": "Introducing Claude Whiteboards, Sheets, and Data",
+          "creator": "Anthropic",
+          "page": "/films/YewAJPawE7I/",
+          "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+          "startFrame": 882,
+          "endFrame": 1061,
+          "startSeconds": 36.75,
+          "endSeconds": 44.25,
+          "title": "Introducing Claude Whiteboards, Sheets, and Data",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Format picker",
+        "Editorial spread"
+      ],
+      "motion": [
+        "Select",
+        "Reformat",
+        "Scroll"
+      ],
+      "roles": [
+        "Data storytelling"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 180,
+      "posterFrame": 120,
+      "poster": "https://media.betterframes.dev/component-previews/dashboard-to-scrolling-data-story.75eb8facfb29fb528bcc.png",
+      "preview": "/components/dashboard-to-scrolling-data-story/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/dashboard-to-scrolling-data-story.a285d73f1b9de039ff79.mp4",
+      "useCases": [
+        "Turn a forecast dashboard into a scrollable reader edition with the same figures"
+      ]
+    },
+    {
+      "id": "historical-rows-to-forecast-sheet",
+      "name": "Historical Rows to Forecast Sheet",
+      "type": "Worksheet generation",
+      "category": "Data & Proof",
+      "description": "A source request gives way to a sheet. Each highlighted cell receives a value, the forecast uses each row’s own growth rate, and the total sums the rounded projections.",
+      "tags": [
+        "launch film",
+        "editable content",
+        "worksheet generation",
+        "pro"
+      ],
+      "source": {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 655,
+        "endFrame": 780,
+        "startSeconds": 27.291666666666668,
+        "endSeconds": 32.541666666666664,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YewAJPawE7I",
+          "film": "Introducing Claude Whiteboards, Sheets, and Data",
+          "creator": "Anthropic",
+          "page": "/films/YewAJPawE7I/",
+          "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+          "startFrame": 655,
+          "endFrame": 780,
+          "startSeconds": 27.291666666666668,
+          "endSeconds": 32.541666666666664,
+          "title": "Introducing Claude Whiteboards, Sheets, and Data",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Source tab",
+        "Forecast columns"
+      ],
+      "motion": [
+        "Widen",
+        "Populate",
+        "Total"
+      ],
+      "roles": [
+        "Worksheet generation"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 126,
+      "posterFrame": 99,
+      "poster": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.cbd211a1636edadeccc9.png",
+      "preview": "/components/historical-rows-to-forecast-sheet/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.376d3a64ab050655b149.mp4",
+      "useCases": [
+        "Turn prior issue quantities and row-level growth assumptions into a new print estimate"
+      ]
+    },
+    {
+      "id": "illustrated-milestone-path",
+      "name": "Illustrated Milestone Path",
+      "type": "Whiteboard timeline",
+      "category": "Galleries & Layouts",
+      "description": "A pointer extends a winding schedule while illustrated notes attach above and below each milestone. A pullback reveals the full plan.",
+      "tags": [
+        "launch film",
+        "editable content",
+        "whiteboard timeline",
+        "pro"
+      ],
+      "source": {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 358,
+        "endFrame": 538,
+        "startSeconds": 14.916666666666666,
+        "endSeconds": 22.458333333333332,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YewAJPawE7I",
+          "film": "Introducing Claude Whiteboards, Sheets, and Data",
+          "creator": "Anthropic",
+          "page": "/films/YewAJPawE7I/",
+          "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+          "startFrame": 358,
+          "endFrame": 538,
+          "startSeconds": 14.916666666666666,
+          "endSeconds": 22.458333333333332,
+          "title": "Introducing Claude Whiteboards, Sheets, and Data",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Illustrated notes",
+        "Dotted paper"
+      ],
+      "motion": [
+        "Extend",
+        "Pin",
+        "Pull back"
+      ],
+      "roles": [
+        "Whiteboard timeline"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 181,
+      "posterFrame": 116,
+      "poster": "https://media.betterframes.dev/component-previews/illustrated-milestone-path.3bc880b278821fa5a45a.png",
+      "preview": "/components/illustrated-milestone-path/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/illustrated-milestone-path.1dd05b5efd6f5d54cb57.mp4",
+      "useCases": [
+        "Show how a team lays out a field guide from first walk through distribution"
+      ]
     }
   ]
 }
