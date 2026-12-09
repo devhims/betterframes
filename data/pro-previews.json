@@ -8772,7 +8772,7 @@
     "id": "canvas-pigment-reveal",
     "name": "Canvas Pigment Reveal",
     "type": "Scene transition",
-    "category": "Transitions",
+    "category": "Transitions & Effects",
     "description": "A paper title floats over a landscape. Islands of pigment spread through its surface and join as the camera passes into the incoming photograph.",
     "tags": [
       "pigment",
@@ -8839,7 +8839,7 @@
     "id": "design-direction-branches",
     "name": "Design Direction Branches",
     "type": "Design exploration",
-    "category": "UI Sequences",
+    "category": "Agents & Prompts",
     "description": "An editorial cover recedes as related art directions unfold beneath it. A chosen direction takes focus, resolves into artwork and sprouts a second column of layout variations.",
     "tags": [
       "design exploration",
@@ -8907,7 +8907,7 @@
     "id": "template-shelf-extraction",
     "name": "Template Shelf Extraction",
     "type": "Template placement",
-    "category": "UI Sequences",
+    "category": "Galleries & Layouts",
     "description": "A scrollable two-column shelf moves past the canvas. The pointer lifts a duplicate of a template from its slot and places it on the canvas before its artwork takes over the frame.",
     "tags": [
       "templates",
