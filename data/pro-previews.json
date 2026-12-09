@@ -8767,5 +8767,327 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "instrument-digits-to-live-readings",
+    "name": "Instrument Digits to Live Readings",
+    "type": "Configurable readout",
+    "category": "Product UI & Devices",
+    "description": "A block-digit clock changes value and ink while the device comes closer. Compact status labels replace the clock in the same face.",
+    "tags": [
+      "configurable readout",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "aYoWAJz8LFw",
+      "film": "Introducing Nothing OS 5.0",
+      "creator": "Nothing",
+      "page": "/films/aYoWAJz8LFw/",
+      "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+      "startFrame": 353,
+      "endFrame": 570,
+      "startSeconds": 14.12,
+      "endSeconds": 22.84,
+      "title": "Introducing Nothing OS 5.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "aYoWAJz8LFw",
+        "film": "Introducing Nothing OS 5.0",
+        "creator": "Nothing",
+        "page": "/films/aYoWAJz8LFw/",
+        "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+        "startFrame": 353,
+        "endFrame": 570,
+        "startSeconds": 14.12,
+        "endSeconds": 22.84,
+        "title": "Introducing Nothing OS 5.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Block clock",
+      "Status chips"
+    ],
+    "motion": [
+      "Approach",
+      "Cycle",
+      "Replace"
+    ],
+    "roles": [
+      "Configurable readout"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 218,
+    "posterFrame": 112,
+    "poster": "/component-previews/instrument-digits-to-live-readings.png",
+    "preview": "/components/instrument-digits-to-live-readings/",
+    "tier": "pro",
+    "clip": "/component-previews/instrument-digits-to-live-readings.mp4",
+    "useCases": [
+      "Turn a digital instrument face into several labeled readings"
+    ]
+  },
+  {
+    "id": "pastel-contour-wash",
+    "name": "Pastel Contour Wash",
+    "type": "Motion background",
+    "category": "Backgrounds",
+    "description": "Bent color contours cross and fold into one another behind the product. Two color inputs control the field, with a closed cycle for longer edits.",
+    "tags": [
+      "motion background",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "aYoWAJz8LFw",
+      "film": "Introducing Nothing OS 5.0",
+      "creator": "Nothing",
+      "page": "/films/aYoWAJz8LFw/",
+      "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+      "startFrame": 616,
+      "endFrame": 1099,
+      "startSeconds": 24.64,
+      "endSeconds": 44,
+      "title": "Introducing Nothing OS 5.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "aYoWAJz8LFw",
+        "film": "Introducing Nothing OS 5.0",
+        "creator": "Nothing",
+        "page": "/films/aYoWAJz8LFw/",
+        "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+        "startFrame": 616,
+        "endFrame": 1099,
+        "startSeconds": 24.64,
+        "endSeconds": 44,
+        "title": "Introducing Nothing OS 5.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Bent color bands",
+      "Soft field"
+    ],
+    "motion": [
+      "Drift",
+      "Fold",
+      "Loop"
+    ],
+    "roles": [
+      "Motion background"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 484,
+    "posterFrame": 224,
+    "poster": "/component-previews/pastel-contour-wash.png",
+    "preview": "/components/pastel-contour-wash/",
+    "tier": "pro",
+    "clip": "/component-previews/pastel-contour-wash.mp4",
+    "useCases": [
+      "Keep an editable flowing color surface behind several device or gallery cuts"
+    ]
+  },
+  {
+    "id": "photo-swarm-to-falling-slivers",
+    "name": "Photo Swarm to Falling Slivers",
+    "type": "Photo transition",
+    "category": "Transitions & Effects",
+    "description": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover the destination.",
+    "tags": [
+      "photo transition",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "aYoWAJz8LFw",
+      "film": "Introducing Nothing OS 5.0",
+      "creator": "Nothing",
+      "page": "/films/aYoWAJz8LFw/",
+      "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+      "startFrame": 36,
+      "endFrame": 162,
+      "startSeconds": 1.44,
+      "endSeconds": 6.52,
+      "title": "Introducing Nothing OS 5.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "aYoWAJz8LFw",
+        "film": "Introducing Nothing OS 5.0",
+        "creator": "Nothing",
+        "page": "/films/aYoWAJz8LFw/",
+        "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+        "startFrame": 36,
+        "endFrame": 162,
+        "startSeconds": 1.44,
+        "endSeconds": 6.52,
+        "title": "Introducing Nothing OS 5.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Dense photo grid",
+      "Vertical slivers"
+    ],
+    "motion": [
+      "Multiply",
+      "Stretch",
+      "Clear"
+    ],
+    "roles": [
+      "Photo transition"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 127,
+    "posterFrame": 65,
+    "poster": "/component-previews/photo-swarm-to-falling-slivers.png",
+    "preview": "/components/photo-swarm-to-falling-slivers/",
+    "tier": "pro",
+    "clip": "/component-previews/photo-swarm-to-falling-slivers.mp4",
+    "useCases": [
+      "Turn a collection of survey locations into one destination image"
+    ]
+  },
+  {
+    "id": "spoken-fragments-to-clean-note",
+    "name": "Spoken Fragments to Clean Note",
+    "type": "Dictation cleanup",
+    "category": "Agents & Prompts",
+    "description": "Short spoken fragments accumulate over a keyboard. Retained phrases are joined into a single note while explicitly marked hesitations drop out.",
+    "tags": [
+      "dictation cleanup",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "aYoWAJz8LFw",
+      "film": "Introducing Nothing OS 5.0",
+      "creator": "Nothing",
+      "page": "/films/aYoWAJz8LFw/",
+      "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+      "startFrame": 1250,
+      "endFrame": 1401,
+      "startSeconds": 50,
+      "endSeconds": 56.08,
+      "title": "Introducing Nothing OS 5.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "aYoWAJz8LFw",
+        "film": "Introducing Nothing OS 5.0",
+        "creator": "Nothing",
+        "page": "/films/aYoWAJz8LFw/",
+        "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+        "startFrame": 1250,
+        "endFrame": 1401,
+        "startSeconds": 50,
+        "endSeconds": 56.08,
+        "title": "Introducing Nothing OS 5.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Spoken fragments",
+      "Saved note"
+    ],
+    "motion": [
+      "Accumulate",
+      "Condense",
+      "Hold"
+    ],
+    "roles": [
+      "Dictation cleanup"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 152,
+    "posterFrame": 117,
+    "poster": "/component-previews/spoken-fragments-to-clean-note.png",
+    "preview": "/components/spoken-fragments-to-clean-note/",
+    "tier": "pro",
+    "clip": "/component-previews/spoken-fragments-to-clean-note.mp4",
+    "useCases": [
+      "Show a note taking shape from spoken phrases with hesitations removed"
+    ]
+  },
+  {
+    "id": "widget-layers-to-device-face",
+    "name": "Widget Layers to Device Face",
+    "type": "Exploded interface",
+    "category": "Product UI & Devices",
+    "description": "The device tilts into an oblique view. Readouts and controls lift to different heights over the photo plate, then return to their matching slots as the device faces forward.",
+    "tags": [
+      "exploded interface",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "aYoWAJz8LFw",
+      "film": "Introducing Nothing OS 5.0",
+      "creator": "Nothing",
+      "page": "/films/aYoWAJz8LFw/",
+      "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+      "startFrame": 571,
+      "endFrame": 764,
+      "startSeconds": 22.84,
+      "endSeconds": 30.6,
+      "title": "Introducing Nothing OS 5.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "aYoWAJz8LFw",
+        "film": "Introducing Nothing OS 5.0",
+        "creator": "Nothing",
+        "page": "/films/aYoWAJz8LFw/",
+        "video": "https://www.youtube.com/watch?v=aYoWAJz8LFw",
+        "startFrame": 571,
+        "endFrame": 764,
+        "startSeconds": 22.84,
+        "endSeconds": 30.6,
+        "title": "Introducing Nothing OS 5.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Floating widgets",
+      "Image plate"
+    ],
+    "motion": [
+      "Tilt",
+      "Separate",
+      "Reassemble"
+    ],
+    "roles": [
+      "Exploded interface"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 194,
+    "posterFrame": 105,
+    "poster": "/component-previews/widget-layers-to-device-face.png",
+    "preview": "/components/widget-layers-to-device-face/",
+    "tier": "pro",
+    "clip": "/component-previews/widget-layers-to-device-face.mp4",
+    "useCases": [
+      "Separate the image, readouts and controls of a device before showing their assembled arrangement"
+    ]
   }
 ]
