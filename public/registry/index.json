@@ -27432,6 +27432,269 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "checkout-recommendation-insert",
+      "name": "Checkout Recommendation Insert",
+      "type": "Commerce walkthrough",
+      "category": "UI Sequences",
+      "description": "An editable code sample types beside a checkout. A shelf opens under the order, placeholders resolve into recommended items, and the checkout scrolls to recover its total.",
+      "tags": [
+        "commerce recommendations",
+        "checkout extension",
+        "skeleton loaders",
+        "product rail",
+        "pro"
+      ],
+      "source": {
+        "id": "KpMiT2cSqUI",
+        "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "creator": "Wix",
+        "page": "/films/KpMiT2cSqUI/",
+        "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+        "startFrame": 1189,
+        "endFrame": 1282,
+        "startSeconds": 47.56,
+        "endSeconds": 51.32,
+        "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "company": "Wix"
+      },
+      "sources": [
+        {
+          "id": "KpMiT2cSqUI",
+          "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "creator": "Wix",
+          "page": "/films/KpMiT2cSqUI/",
+          "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+          "startFrame": 1189,
+          "endFrame": 1282,
+          "startSeconds": 47.56,
+          "endSeconds": 51.32,
+          "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "company": "Wix"
+        }
+      ],
+      "appearance": [
+        "Code",
+        "Shopping cart"
+      ],
+      "motion": [
+        "Type",
+        "Insert",
+        "Scroll"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 94,
+      "posterFrame": 74,
+      "poster": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.254250671a453d70e2c8.png",
+      "preview": "/components/checkout-recommendation-insert/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.71b0d4faa632b13c9d3c.mp4",
+      "useCases": [
+        "Demonstrate cross-selling print editions during checkout"
+      ]
+    },
+    {
+      "id": "inverting-editor-choice",
+      "name": "Inverting Editor Choice",
+      "type": "Developer workflow",
+      "category": "UI Sequences",
+      "description": "An action floats over a full-width editor. A second editor pushes in from the right, the buttons stay centered in their panels, and a click exchanges their color themes.",
+      "tags": [
+        "editor comparison",
+        "dual mode",
+        "button",
+        "theme switch",
+        "pro"
+      ],
+      "source": {
+        "id": "KpMiT2cSqUI",
+        "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "creator": "Wix",
+        "page": "/films/KpMiT2cSqUI/",
+        "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+        "startFrame": 153,
+        "endFrame": 296,
+        "startSeconds": 6.12,
+        "endSeconds": 11.88,
+        "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "company": "Wix"
+      },
+      "sources": [
+        {
+          "id": "KpMiT2cSqUI",
+          "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "creator": "Wix",
+          "page": "/films/KpMiT2cSqUI/",
+          "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+          "startFrame": 153,
+          "endFrame": 296,
+          "startSeconds": 6.12,
+          "endSeconds": 11.88,
+          "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "company": "Wix"
+        }
+      ],
+      "appearance": [
+        "Split screen",
+        "Code"
+      ],
+      "motion": [
+        "Push",
+        "Invert"
+      ],
+      "roles": [
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 144,
+      "posterFrame": 125,
+      "poster": "https://media.betterframes.dev/component-previews/inverting-editor-choice.7da6fc810a6ae8dc70f5.png",
+      "preview": "/components/inverting-editor-choice/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/inverting-editor-choice.bfa66879c08c842edacf.mp4",
+      "useCases": [
+        "Compare a desktop color editor with its browser edition"
+      ]
+    },
+    {
+      "id": "publish-product-to-storefront",
+      "name": "Publish Product to Storefront",
+      "type": "Commerce walkthrough",
+      "category": "UI Sequences",
+      "description": "A publish click places the draft product at the head of the neighboring storefront grid. Existing tiles slide aside to admit the same picture, title and price.",
+      "tags": [
+        "ecommerce",
+        "publish",
+        "product gallery",
+        "storefront preview",
+        "pro"
+      ],
+      "source": {
+        "id": "KpMiT2cSqUI",
+        "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "creator": "Wix",
+        "page": "/films/KpMiT2cSqUI/",
+        "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+        "startFrame": 1145,
+        "endFrame": 1188,
+        "startSeconds": 45.8,
+        "endSeconds": 47.56,
+        "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "company": "Wix"
+      },
+      "sources": [
+        {
+          "id": "KpMiT2cSqUI",
+          "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "creator": "Wix",
+          "page": "/films/KpMiT2cSqUI/",
+          "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+          "startFrame": 1145,
+          "endFrame": 1188,
+          "startSeconds": 45.8,
+          "endSeconds": 47.56,
+          "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "company": "Wix"
+        }
+      ],
+      "appearance": [
+        "Commerce",
+        "Split screen"
+      ],
+      "motion": [
+        "Click",
+        "Insert",
+        "Slide"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 56,
+      "posterFrame": 38,
+      "poster": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.78db2d1c278f6d717148.png",
+      "preview": "/components/publish-product-to-storefront/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.cca42f68cfe77eb61212.mp4",
+      "useCases": [
+        "Show a newly published field guide entering a bookstore collection"
+      ]
+    },
+    {
+      "id": "widget-sketch-to-live-meter",
+      "name": "Widget Sketch to Live Meter",
+      "type": "Widget walkthrough",
+      "category": "UI Sequences",
+      "description": "A compact widget brief opens into a wireframe. An editor overlays the design and the meter lights up as its readout rises to the supplied value.",
+      "tags": [
+        "wireframe to UI",
+        "widget generator",
+        "code overlay",
+        "measurement",
+        "pro"
+      ],
+      "source": {
+        "id": "KpMiT2cSqUI",
+        "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "creator": "Wix",
+        "page": "/films/KpMiT2cSqUI/",
+        "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+        "startFrame": 772,
+        "endFrame": 929,
+        "startSeconds": 30.88,
+        "endSeconds": 37.2,
+        "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+        "company": "Wix"
+      },
+      "sources": [
+        {
+          "id": "KpMiT2cSqUI",
+          "film": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "creator": "Wix",
+          "page": "/films/KpMiT2cSqUI/",
+          "video": "https://www.youtube.com/watch?v=KpMiT2cSqUI",
+          "startFrame": 772,
+          "endFrame": 929,
+          "startSeconds": 30.88,
+          "endSeconds": 37.2,
+          "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+          "company": "Wix"
+        }
+      ],
+      "appearance": [
+        "Wireframe",
+        "Meter"
+      ],
+      "motion": [
+        "Expand",
+        "Count up"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 158,
+      "posterFrame": 140,
+      "poster": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.3bf1117c5ccef6ef56e7.png",
+      "preview": "/components/widget-sketch-to-live-meter/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.596ce0428f3de4700b3f.mp4",
+      "useCases": [
+        "Turn a workshop energy estimate into a live meter"
+      ]
     }
   ]
 }
