@@ -8767,5 +8767,265 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "campaign-formats-to-evidence",
+    "name": "Campaign Formats to Evidence",
+    "type": "Analysis transition",
+    "category": "Product UI & Devices",
+    "description": "A portrait, two square tiles and a wide banner reorganize into a six-tile board. A pointer isolates the selected design and pulls its evidence card forward.",
+    "tags": [
+      "creative review",
+      "channel formats",
+      "campaign analysis",
+      "pro"
+    ],
+    "source": {
+      "id": "MWImNn5PkV8",
+      "film": "Introducing Runway Agent 2.0",
+      "creator": "Runway",
+      "page": "/films/MWImNn5PkV8/",
+      "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+      "startFrame": 839,
+      "endFrame": 972,
+      "startSeconds": 34.993291666666664,
+      "endSeconds": 40.582208333333334,
+      "title": "Introducing Runway Agent 2.0",
+      "company": "Runway"
+    },
+    "sources": [
+      {
+        "id": "MWImNn5PkV8",
+        "film": "Introducing Runway Agent 2.0",
+        "creator": "Runway",
+        "page": "/films/MWImNn5PkV8/",
+        "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+        "startFrame": 839,
+        "endFrame": 972,
+        "startSeconds": 34.993291666666664,
+        "endSeconds": 40.582208333333334,
+        "title": "Introducing Runway Agent 2.0",
+        "company": "Runway"
+      }
+    ],
+    "appearance": [
+      "Multiple formats",
+      "Evidence card"
+    ],
+    "motion": [
+      "Reflow",
+      "Isolate",
+      "Lift"
+    ],
+    "roles": [
+      "Comparison"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 134,
+    "posterFrame": 128,
+    "poster": "/component-previews/campaign-formats-to-evidence.png",
+    "preview": "/components/campaign-formats-to-evidence/",
+    "tier": "pro",
+    "clip": "/component-previews/campaign-formats-to-evidence.mp4",
+    "useCases": [
+      "Trace the selected placement from a multi-format campaign into a review record"
+    ]
+  },
+  {
+    "id": "campaign-grid-to-portrait-strip",
+    "name": "Campaign Grid to Portrait Strip",
+    "type": "Image transition",
+    "category": "Product UI & Devices",
+    "description": "Four campaign thumbnails assemble beside a title. The tiles separate into a full-width row of individually composed portraits as the selected design comes forward.",
+    "tags": [
+      "campaign",
+      "portrait advertising",
+      "creative variants",
+      "pro"
+    ],
+    "source": {
+      "id": "MWImNn5PkV8",
+      "film": "Introducing Runway Agent 2.0",
+      "creator": "Runway",
+      "page": "/films/MWImNn5PkV8/",
+      "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+      "startFrame": 667,
+      "endFrame": 779,
+      "startSeconds": 27.819458333333333,
+      "endSeconds": 32.5325,
+      "title": "Introducing Runway Agent 2.0",
+      "company": "Runway"
+    },
+    "sources": [
+      {
+        "id": "MWImNn5PkV8",
+        "film": "Introducing Runway Agent 2.0",
+        "creator": "Runway",
+        "page": "/films/MWImNn5PkV8/",
+        "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+        "startFrame": 667,
+        "endFrame": 779,
+        "startSeconds": 27.819458333333333,
+        "endSeconds": 32.5325,
+        "title": "Introducing Runway Agent 2.0",
+        "company": "Runway"
+      }
+    ],
+    "appearance": [
+      "Ad variations",
+      "Crop reveals"
+    ],
+    "motion": [
+      "Assemble",
+      "Separate",
+      "Enlarge"
+    ],
+    "roles": [
+      "Grid to gallery"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 113,
+    "posterFrame": 97,
+    "poster": "/component-previews/campaign-grid-to-portrait-strip.png",
+    "preview": "/components/campaign-grid-to-portrait-strip/",
+    "tier": "pro",
+    "clip": "/component-previews/campaign-grid-to-portrait-strip.mp4",
+    "useCases": [
+      "Expand a set of square trail campaign options into a browsable portrait row"
+    ]
+  },
+  {
+    "id": "evidence-pair-to-variant-wall",
+    "name": "Evidence Pair to Variant Wall",
+    "type": "Product workflow",
+    "category": "Product UI & Devices",
+    "description": "A report and a campaign design appear beside an analysis status. The pair scrolls upward as a result statement introduces a new wall of creative variants.",
+    "tags": [
+      "campaign results",
+      "creative iteration",
+      "marketing workflow",
+      "pro"
+    ],
+    "source": {
+      "id": "MWImNn5PkV8",
+      "film": "Introducing Runway Agent 2.0",
+      "creator": "Runway",
+      "page": "/films/MWImNn5PkV8/",
+      "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+      "startFrame": 1071,
+      "endFrame": 1163,
+      "startSeconds": 44.669625,
+      "endSeconds": 48.5485,
+      "title": "Introducing Runway Agent 2.0",
+      "company": "Runway"
+    },
+    "sources": [
+      {
+        "id": "MWImNn5PkV8",
+        "film": "Introducing Runway Agent 2.0",
+        "creator": "Runway",
+        "page": "/films/MWImNn5PkV8/",
+        "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+        "startFrame": 1071,
+        "endFrame": 1163,
+        "startSeconds": 44.669625,
+        "endSeconds": 48.5485,
+        "title": "Introducing Runway Agent 2.0",
+        "company": "Runway"
+      }
+    ],
+    "appearance": [
+      "Evidence pair",
+      "Variation wall"
+    ],
+    "motion": [
+      "Compare",
+      "Scroll",
+      "Reveal"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 93,
+    "posterFrame": 84,
+    "poster": "/component-previews/evidence-pair-to-variant-wall.png",
+    "preview": "/components/evidence-pair-to-variant-wall/",
+    "tier": "pro",
+    "clip": "/component-previews/evidence-pair-to-variant-wall.mp4",
+    "useCases": [
+      "Show how a campaign review leads to the next batch of editable creative"
+    ]
+  },
+  {
+    "id": "fixed-artwork-locale-swap",
+    "name": "Fixed Artwork Locale Swap",
+    "type": "Localization sequence",
+    "category": "Product UI & Devices",
+    "description": "A single poster slides aside for the launch claim. Phrase groups change language within the same text area while the artwork, crop and product position stay fixed.",
+    "tags": [
+      "localization",
+      "ad campaign",
+      "multilingual",
+      "pro"
+    ],
+    "source": {
+      "id": "MWImNn5PkV8",
+      "film": "Introducing Runway Agent 2.0",
+      "creator": "Runway",
+      "page": "/films/MWImNn5PkV8/",
+      "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+      "startFrame": 780,
+      "endFrame": 838,
+      "startSeconds": 32.5325,
+      "endSeconds": 34.993291666666664,
+      "title": "Introducing Runway Agent 2.0",
+      "company": "Runway"
+    },
+    "sources": [
+      {
+        "id": "MWImNn5PkV8",
+        "film": "Introducing Runway Agent 2.0",
+        "creator": "Runway",
+        "page": "/films/MWImNn5PkV8/",
+        "video": "https://www.youtube.com/watch?v=MWImNn5PkV8",
+        "startFrame": 780,
+        "endFrame": 838,
+        "startSeconds": 32.5325,
+        "endSeconds": 34.993291666666664,
+        "title": "Introducing Runway Agent 2.0",
+        "company": "Runway"
+      }
+    ],
+    "appearance": [
+      "Poster headline",
+      "Language change"
+    ],
+    "motion": [
+      "Slide",
+      "Hold",
+      "Replace"
+    ],
+    "roles": [
+      "Localization"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 59,
+    "posterFrame": 47,
+    "poster": "/component-previews/fixed-artwork-locale-swap.png",
+    "preview": "/components/fixed-artwork-locale-swap/",
+    "tier": "pro",
+    "clip": "/component-previews/fixed-artwork-locale-swap.mp4",
+    "useCases": [
+      "Show a regional poster in several languages with the product locked in position"
+    ]
   }
 ]

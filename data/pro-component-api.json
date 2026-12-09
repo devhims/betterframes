@@ -1777,5 +1777,80 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "campaign-formats-to-evidence": {
+    "props": {
+      "art": "string[]",
+      "selected": "number",
+      "headline": "string[]",
+      "reviewLabel": "string",
+      "evidenceTitle": "string",
+      "rows": "{ label: string; value: string; }[]",
+      "paper": "string",
+      "ink": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "campaign-grid-to-portrait-strip": {
+    "props": {
+      "headline": "string[]",
+      "art": "string[]",
+      "selected": "number",
+      "portraits": "{}",
+      "images": "{}",
+      "paper": "string",
+      "ink": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "evidence-pair-to-variant-wall": {
+    "props": {
+      "input": "string",
+      "outputs": "string[]",
+      "status": "string",
+      "report": "string",
+      "measurements": "{ label: string; value: number; }[]",
+      "summary": "string",
+      "paper": "string",
+      "ink": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "fixed-artwork-locale-swap": {
+    "props": {
+      "art": "string",
+      "locales": "{ language: string; lines: string[]; }[]",
+      "headline": "string[]",
+      "paper": "string",
+      "ink": "string",
+      "panel": "string",
+      "letter": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

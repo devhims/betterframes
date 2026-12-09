@@ -3289,6 +3289,26 @@
     "sha256": "98df0ee367de4948344845c089fd60bf4eb7f378ddc3f44fc366c76bcdab0f81",
     "url": "https://media.betterframes.dev/component-previews/campaign-brief-composer.98df0ee367de49483448.mp4"
   },
+  "/component-previews/campaign-formats-to-evidence.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 134,
+    "sha256": "9bb65899544e922efdead8dd6f05099d5717d9e212ca83b964ca222c0d9d136b",
+    "url": "https://media.betterframes.dev/component-previews/campaign-formats-to-evidence.9bb65899544e922efdea.mp4"
+  },
+  "/component-previews/campaign-formats-to-evidence.png": {
+    "sha256": "b153e70c294a4016ec2497f3173c32ff423700c97ac182780693f47b592590ca",
+    "url": "https://media.betterframes.dev/component-previews/campaign-formats-to-evidence.b153e70c294a4016ec24.png"
+  },
+  "/component-previews/campaign-grid-to-portrait-strip.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 113,
+    "sha256": "b1e5caf1500d5eaf301c83c102b21d95924406b18f8fb827effb3d382af5a9cf",
+    "url": "https://media.betterframes.dev/component-previews/campaign-grid-to-portrait-strip.b1e5caf1500d5eaf301c.mp4"
+  },
+  "/component-previews/campaign-grid-to-portrait-strip.png": {
+    "sha256": "839777ad819faead7d8c1608e7a78e4029da6e5cba76621370251aae8df71c3d",
+    "url": "https://media.betterframes.dev/component-previews/campaign-grid-to-portrait-strip.839777ad819faead7d8c.png"
+  },
   "/component-previews/campaign-mood-board--cluster.mp4": {
     "fps": 30,
     "frames": 116,
@@ -3973,6 +3993,16 @@
     "sha256": "62dffc7ebcf514c055cd484a3faf4403d38283faeaba4973b8d1a595b38dbd9b",
     "url": "https://media.betterframes.dev/component-previews/employee-training-panel.62dffc7ebcf514c055cd.mp4"
   },
+  "/component-previews/evidence-pair-to-variant-wall.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 93,
+    "sha256": "5cb566bb56aef21e7563d73c990b553cae1fa00ffceb4bb69b0f018518aba423",
+    "url": "https://media.betterframes.dev/component-previews/evidence-pair-to-variant-wall.5cb566bb56aef21e7563.mp4"
+  },
+  "/component-previews/evidence-pair-to-variant-wall.png": {
+    "sha256": "f9f82a85104f7d3d8814958244aa7322decdc3535a47eb4514056c3af30ab31a",
+    "url": "https://media.betterframes.dev/component-previews/evidence-pair-to-variant-wall.f9f82a85104f7d3d8814.png"
+  },
   "/component-previews/expanding-file-tree.mp4": {
     "fps": 25,
     "frames": 39,
@@ -4116,6 +4146,16 @@
     "frames": 76,
     "sha256": "c0dc9a90c1a0af38b6f0079c8ac5fcf00065629da9e2438d0c43264247cd19c8",
     "url": "https://media.betterframes.dev/component-previews/file-search-title-animation.c0dc9a90c1a0af38b6f0.mp4"
+  },
+  "/component-previews/fixed-artwork-locale-swap.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 59,
+    "sha256": "ad2cc14ed179761d1b3c2f2bcafab938dc16b7930a0f1063a4323f66e4544e05",
+    "url": "https://media.betterframes.dev/component-previews/fixed-artwork-locale-swap.ad2cc14ed179761d1b3c.mp4"
+  },
+  "/component-previews/fixed-artwork-locale-swap.png": {
+    "sha256": "144e4435a9c6364cf435daa878209ea9545091a9f693efaf7bc08c87d4465c96",
+    "url": "https://media.betterframes.dev/component-previews/fixed-artwork-locale-swap.144e4435a9c6364cf435.png"
   },
   "/component-previews/flip-out-poster-fan.jpg": {
     "sha256": "f760e9a357b865a8c74ffa47e72ab9669b624646cdfc223b8cdb6903f53c3a02",
