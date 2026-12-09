@@ -1777,5 +1777,134 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "fracturing-luminous-shell": {
+    "props": {
+      "cool": "string",
+      "warm": "string",
+      "background": "string",
+      "closeup": "number",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "performer-spikes-to-rounded-pulses": {
+    "props": {
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "signal": "string",
+      "alt": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "steps": "number[]",
+      "bpm": "number",
+      "note": "number",
+      "roundness": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "radial-crystal-emblem": {
+    "props": {
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "signal": "string",
+      "alt": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "cool": "string",
+      "warm": "string",
+      "needles": "number",
+      "length": "number",
+      "turn": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "sample-region-to-playable-patch": {
+    "props": {
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "signal": "string",
+      "alt": "string",
+      "transparent": "boolean",
+      "name": "string",
+      "samples": "number[]",
+      "sampleRate": "number",
+      "range": "number[]",
+      "variants": "{ id: string; name: string; drive: number; }[]",
+      "selected": "string",
+      "notes": "number[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "single-trace-to-petal-modulator": {
+    "props": {
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "signal": "string",
+      "alt": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "petals": "number",
+      "cycles": "number",
+      "phase": "number",
+      "radius": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "wavetable-stack-to-audible-slice": {
+    "props": {
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "signal": "string",
+      "alt": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "tables": "{ id: string; name: string; partials: number[]; }[]",
+      "from": "string",
+      "to": "string",
+      "start": "number",
+      "finish": "number",
+      "note": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

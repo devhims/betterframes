@@ -8767,5 +8767,394 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "fracturing-luminous-shell",
+    "name": "Fracturing Luminous Shell",
+    "type": "Reactive material reveal",
+    "category": "Backgrounds",
+    "description": "A narrow rim leads into a rotating shell whose curved facets separate visually along glowing seams. Core and shell colors, framing and transparency are editable. A vgpu shader and a Canvas fallback share the projected sphere and seam field.",
+    "tags": [
+      "reactive material reveal",
+      "audio instrument",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Clok_r58WeA",
+      "film": "Introducing Massive XL | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/Clok_r58WeA/",
+      "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+      "startFrame": 0,
+      "endFrame": 299,
+      "startSeconds": 0,
+      "endSeconds": 10,
+      "title": "Introducing Massive XL | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "Clok_r58WeA",
+        "film": "Introducing Massive XL | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/Clok_r58WeA/",
+        "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+        "startFrame": 0,
+        "endFrame": 299,
+        "startSeconds": 0,
+        "endSeconds": 10,
+        "title": "Introducing Massive XL | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Glossy shell",
+      "Emissive seams"
+    ],
+    "motion": [
+      "Rotate",
+      "Fracture",
+      "Approach"
+    ],
+    "roles": [
+      "Reactive material reveal"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 300,
+    "posterFrame": 175,
+    "poster": "/component-previews/fracturing-luminous-shell.png",
+    "preview": "/components/fracturing-luminous-shell/",
+    "tier": "pro",
+    "clip": "/component-previews/fracturing-luminous-shell.mp4",
+    "useCases": [
+      "Reveal the luminous material beneath a dark rotating shell before the instrument appears"
+    ]
+  },
+  {
+    "id": "performer-spikes-to-rounded-pulses",
+    "name": "Performer Spikes to Rounded Pulses",
+    "type": "Rhythmic envelope morph",
+    "category": "Product UI & Devices",
+    "description": "Thin decay spikes gradually round into pulses on the same grid. Each step retains its level. The moving dot and the amplitude of the original audition use the same phase, tempo and curve.",
+    "tags": [
+      "rhythmic envelope morph",
+      "audio instrument",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Clok_r58WeA",
+      "film": "Introducing Massive XL | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/Clok_r58WeA/",
+      "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+      "startFrame": 1277,
+      "endFrame": 1404,
+      "startSeconds": 42.56666666666667,
+      "endSeconds": 46.833333333333336,
+      "title": "Introducing Massive XL | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "Clok_r58WeA",
+        "film": "Introducing Massive XL | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/Clok_r58WeA/",
+        "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+        "startFrame": 1277,
+        "endFrame": 1404,
+        "startSeconds": 42.56666666666667,
+        "endSeconds": 46.833333333333336,
+        "title": "Introducing Massive XL | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Rhythmic peaks",
+      "Rounded envelopes",
+      "Moving phase"
+    ],
+    "motion": [
+      "Pulse",
+      "Round",
+      "Repeat"
+    ],
+    "roles": [
+      "Rhythmic envelope morph"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 128,
+    "posterFrame": 91,
+    "poster": "/component-previews/performer-spikes-to-rounded-pulses.png",
+    "preview": "/components/performer-spikes-to-rounded-pulses/",
+    "tier": "pro",
+    "clip": "/component-previews/performer-spikes-to-rounded-pulses.mp4",
+    "useCases": [
+      "Change the shape of a repeated rhythm while preserving its accents and tempo"
+    ]
+  },
+  {
+    "id": "radial-crystal-emblem",
+    "name": "Radial Crystal Emblem",
+    "type": "Dimensional title reveal",
+    "category": "Kinetic Typography",
+    "description": "Depth-sorted triangular crystals turn around a common glowing core. Their tips foreshorten as they pass the camera. Needle count, length, palette, rotation and the centered title can all change independently.",
+    "tags": [
+      "dimensional title reveal",
+      "audio instrument",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Clok_r58WeA",
+      "film": "Introducing Massive XL | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/Clok_r58WeA/",
+      "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+      "startFrame": 1662,
+      "endFrame": 1766,
+      "startSeconds": 55.4,
+      "endSeconds": 58.9,
+      "title": "Introducing Massive XL | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "Clok_r58WeA",
+        "film": "Introducing Massive XL | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/Clok_r58WeA/",
+        "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+        "startFrame": 1662,
+        "endFrame": 1766,
+        "startSeconds": 55.4,
+        "endSeconds": 58.9,
+        "title": "Introducing Massive XL | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Crystal needles",
+      "Core",
+      "Centered title"
+    ],
+    "motion": [
+      "Turn",
+      "Recede",
+      "Resolve"
+    ],
+    "roles": [
+      "Dimensional title reveal"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 105,
+    "posterFrame": 65,
+    "poster": "/component-previews/radial-crystal-emblem.png",
+    "preview": "/components/radial-crystal-emblem/",
+    "tier": "pro",
+    "clip": "/component-previews/radial-crystal-emblem.mp4",
+    "useCases": [
+      "Set an original title inside a turning mass of faceted crystal needles"
+    ]
+  },
+  {
+    "id": "sample-region-to-playable-patch",
+    "name": "Sample Region to Playable Patch",
+    "type": "Sample instrument conversion",
+    "category": "Product UI & Devices",
+    "description": "A source waveform becomes a selected region and an editable patch variant. The renderer extracts a cycle between zero crossings where available. The displayed oscillator and original audition use the same extracted cycle, drive and notes.",
+    "tags": [
+      "sample instrument conversion",
+      "audio instrument",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Clok_r58WeA",
+      "film": "Introducing Massive XL | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/Clok_r58WeA/",
+      "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+      "startFrame": 719,
+      "endFrame": 867,
+      "startSeconds": 23.966666666666665,
+      "endSeconds": 28.933333333333334,
+      "title": "Introducing Massive XL | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "Clok_r58WeA",
+        "film": "Introducing Massive XL | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/Clok_r58WeA/",
+        "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+        "startFrame": 719,
+        "endFrame": 867,
+        "startSeconds": 23.966666666666665,
+        "endSeconds": 28.933333333333334,
+        "title": "Introducing Massive XL | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Sample waveform",
+      "Selected region",
+      "New oscillator"
+    ],
+    "motion": [
+      "Select",
+      "Extract",
+      "Audition"
+    ],
+    "roles": [
+      "Sample instrument conversion"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 149,
+    "posterFrame": 82,
+    "poster": "/component-previews/sample-region-to-playable-patch.png",
+    "preview": "/components/sample-region-to-playable-patch/",
+    "tier": "pro",
+    "clip": "/component-previews/sample-region-to-playable-patch.mp4",
+    "useCases": [
+      "Hear the supplied sample, then hear a tuned voice derived from the chosen region"
+    ]
+  },
+  {
+    "id": "single-trace-to-petal-modulator",
+    "name": "Single Trace to Petal Modulator",
+    "type": "Modulation trajectory",
+    "category": "Product UI & Devices",
+    "description": "The moving point and its short trail persist as the waveform becomes a rosette. Editable lobe count, cycles, phase and depth drive both traces and the displayed X and Y values.",
+    "tags": [
+      "modulation trajectory",
+      "audio instrument",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Clok_r58WeA",
+      "film": "Introducing Massive XL | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/Clok_r58WeA/",
+      "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+      "startFrame": 481,
+      "endFrame": 571,
+      "startSeconds": 16.033333333333335,
+      "endSeconds": 19.066666666666666,
+      "title": "Introducing Massive XL | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "Clok_r58WeA",
+        "film": "Introducing Massive XL | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/Clok_r58WeA/",
+        "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+        "startFrame": 481,
+        "endFrame": 571,
+        "startSeconds": 16.033333333333335,
+        "endSeconds": 19.066666666666666,
+        "title": "Introducing Massive XL | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Single trace",
+      "Petal trajectory",
+      "XY coordinates"
+    ],
+    "motion": [
+      "Trace",
+      "Fold",
+      "Orbit"
+    ],
+    "roles": [
+      "Modulation trajectory"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 91,
+    "posterFrame": 73,
+    "poster": "/component-previews/single-trace-to-petal-modulator.png",
+    "preview": "/components/single-trace-to-petal-modulator/",
+    "tier": "pro",
+    "clip": "/component-previews/single-trace-to-petal-modulator.mp4",
+    "useCases": [
+      "Follow one modulation point from a timeline trace onto a two-dimensional petal path"
+    ]
+  },
+  {
+    "id": "wavetable-stack-to-audible-slice",
+    "name": "Wavetable Stack to Audible Slice",
+    "type": "Wavetable interpolation",
+    "category": "Product UI & Devices",
+    "description": "Stacked traces interpolate between two editable harmonic spectra. Position selects one trace and the original audition synthesizes that same slice at the chosen pitch.",
+    "tags": [
+      "wavetable interpolation",
+      "audio instrument",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Clok_r58WeA",
+      "film": "Introducing Massive XL | Native Instruments",
+      "creator": "Native Instruments",
+      "page": "/films/Clok_r58WeA/",
+      "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+      "startFrame": 1008,
+      "endFrame": 1124,
+      "startSeconds": 33.6,
+      "endSeconds": 37.5,
+      "title": "Introducing Massive XL | Native Instruments",
+      "company": "Native Instruments"
+    },
+    "sources": [
+      {
+        "id": "Clok_r58WeA",
+        "film": "Introducing Massive XL | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/Clok_r58WeA/",
+        "video": "https://www.youtube.com/watch?v=Clok_r58WeA",
+        "startFrame": 1008,
+        "endFrame": 1124,
+        "startSeconds": 33.6,
+        "endSeconds": 37.5,
+        "title": "Introducing Massive XL | Native Instruments",
+        "company": "Native Instruments"
+      }
+    ],
+    "appearance": [
+      "Table stack",
+      "Active slice",
+      "Position"
+    ],
+    "motion": [
+      "Sweep",
+      "Morph",
+      "Hold"
+    ],
+    "roles": [
+      "Wavetable interpolation"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 117,
+    "posterFrame": 76,
+    "poster": "/component-previews/wavetable-stack-to-audible-slice.png",
+    "preview": "/components/wavetable-stack-to-audible-slice/",
+    "tier": "pro",
+    "clip": "/component-previews/wavetable-stack-to-audible-slice.mp4",
+    "useCases": [
+      "Follow the highlighted waveform as the oscillator moves between two named tables"
+    ]
   }
 ]

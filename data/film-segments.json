@@ -569,5 +569,131 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "Clok_r58WeA": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 10.0,
+        "name": "Fracturing Luminous Shell",
+        "decision": "Built",
+        "note": "A narrow rim leads into a rotating shell whose curved facets separate visually along glowing seams. Core and shell colors, framing and transparency are editable. A vgpu shader and a Canvas fallback share the projected sphere and seam field.",
+        "preview": "/components/fracturing-luminous-shell/",
+        "pick": true,
+        "editorialUse": "Reveal the luminous material beneath a dark rotating shell before the instrument appears",
+        "closestMatch": "Liquid Gradient Orb"
+      },
+      {
+        "start": 0.0,
+        "end": 10.0,
+        "name": "Opening type over the shell",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies short statements centered over the material. The final instrument wordmark is source-specific.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 10.0,
+        "end": 16.033333333333335,
+        "name": "Instrument introduction and morpher title",
+        "decision": "Reuse",
+        "note": "Product Detail Zoom supplies the push across the controls. Masked Text Reveal supplies the morpher and animator chapter.",
+        "preview": "/components/product-detail-zoom/"
+      },
+      {
+        "start": 16.033333333333335,
+        "end": 19.066666666666666,
+        "name": "Single Trace to Petal Modulator",
+        "decision": "Built",
+        "note": "The moving point and its short trail persist as the waveform becomes a rosette. Editable lobe count, cycles, phase and depth drive both traces and the displayed X and Y values.",
+        "preview": "/components/single-trace-to-petal-modulator/",
+        "pick": true,
+        "editorialUse": "Follow one modulation point from a timeline trace onto a two-dimensional petal path",
+        "closestMatch": "Orbit Timbre Pad"
+      },
+      {
+        "start": 19.066666666666666,
+        "end": 23.966666666666665,
+        "name": "Turn samples into patches",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the chapter, with a cropped crystal surface behind it.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 23.966666666666665,
+        "end": 28.933333333333334,
+        "name": "Sample Region to Playable Patch",
+        "decision": "Built",
+        "note": "A source waveform becomes a selected region and an editable patch variant. The renderer extracts a cycle between zero crossings where available. The displayed oscillator and original audition use the same extracted cycle, drive and notes.",
+        "preview": "/components/sample-region-to-playable-patch/",
+        "pick": true,
+        "editorialUse": "Hear the supplied sample, then hear a tuned voice derived from the chosen region",
+        "closestMatch": "Replace One Instrument Layer"
+      },
+      {
+        "start": 28.933333333333334,
+        "end": 33.6,
+        "name": "Preset and deep editing titles",
+        "decision": "Reuse",
+        "note": "Product Detail Zoom supplies a macro crop of the crystalline needles. Masked Text Reveal supplies the chapter transitions.",
+        "preview": "/components/product-detail-zoom/"
+      },
+      {
+        "start": 33.6,
+        "end": 37.5,
+        "name": "Wavetable Stack to Audible Slice",
+        "decision": "Built",
+        "note": "Stacked traces interpolate between two editable harmonic spectra. Position selects one trace and the original audition synthesizes that same slice at the chosen pitch.",
+        "preview": "/components/wavetable-stack-to-audible-slice/",
+        "pick": true,
+        "editorialUse": "Follow the highlighted waveform as the oscillator moves between two named tables",
+        "closestMatch": "Orbit Timbre Pad"
+      },
+      {
+        "start": 37.5,
+        "end": 42.56666666666667,
+        "name": "Modulator assignments and effects",
+        "decision": "Reuse",
+        "note": "Product Detail Zoom supplies the traversal of labeled knobs and routing tabs. The underlying patch uses original control names.",
+        "preview": "/components/product-detail-zoom/"
+      },
+      {
+        "start": 42.56666666666667,
+        "end": 46.833333333333336,
+        "name": "Performer Spikes to Rounded Pulses",
+        "decision": "Built",
+        "note": "Thin decay spikes gradually round into pulses on the same grid. Each step retains its level. The moving dot and the amplitude of the original audition use the same phase, tempo and curve.",
+        "preview": "/components/performer-spikes-to-rounded-pulses/",
+        "pick": true,
+        "editorialUse": "Change the shape of a repeated rhythm while preserving its accents and tempo",
+        "closestMatch": "Multitrack Waveform Timeline"
+      },
+      {
+        "start": 46.833333333333336,
+        "end": 55.4,
+        "name": "Find a sound and return to the full instrument",
+        "decision": "Reuse",
+        "note": "Product Detail Zoom supplies the return from individual module parameters to the complete instrument. Masked Text Reveal supplies the closing product promise.",
+        "preview": "/components/product-detail-zoom/"
+      },
+      {
+        "start": 55.4,
+        "end": 58.9,
+        "name": "Radial Crystal Emblem",
+        "decision": "Built",
+        "note": "Depth-sorted triangular crystals turn around a common glowing core. Their tips foreshorten as they pass the camera. Needle count, length, palette, rotation and the centered title can all change independently.",
+        "preview": "/components/radial-crystal-emblem/",
+        "pick": true,
+        "editorialUse": "Set an original title inside a turning mass of faceted crystal needles",
+        "closestMatch": "Turning Stone Caption"
+      },
+      {
+        "start": 58.9,
+        "end": 60.733333333333334,
+        "name": "Publisher end signature",
+        "decision": "Skip",
+        "note": "The end mark identifies the publisher."
+      }
+    ]
   }
 }
