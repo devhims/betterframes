@@ -1777,5 +1777,86 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "clay-to-painted-turntable": {
+    "props": {
+      "mesh": "null",
+      "palette": "{ slate: string; stone: string; cream: string; coral: string; glass: string; brass: string; teal: string; }",
+      "clay": "string",
+      "paper": "string",
+      "ink": "string",
+      "labels": "string[][]",
+      "modelScale": "number",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "contact-strip-to-concept-ring": {
+    "props": {
+      "assets": "string[]",
+      "selected": "string",
+      "images": "{}",
+      "lead": "string",
+      "tail": "string",
+      "center": "string",
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "model-pullback-to-world-title": {
+    "props": {
+      "mesh": "null",
+      "setMesh": "null",
+      "palette": "{ slate: string; stone: string; cream: string; coral: string; glass: string; brass: string; teal: string; }",
+      "title": "string[]",
+      "paper": "string",
+      "grid": "string",
+      "backdrop": "string",
+      "titleTint": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "orbiting-asset-cloud-dispersal": {
+    "props": {
+      "assets": "string[]",
+      "images": "{}",
+      "count": "number",
+      "seed": "number",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "stepped-tint-tile-field": {
+    "props": {
+      "dark": "string",
+      "light": "string",
+      "offset": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
   }
 }
