@@ -1777,5 +1777,68 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "exchange-visible-and-hidden-sections": {
+    "props": {
+      "title": "string",
+      "visibleLabel": "string",
+      "hiddenLabel": "string",
+      "sections": "({ id: string; name: string; color: string; hidden?: undefined; } | { id: string; name: string; color: string; hidden: boolean; })[]",
+      "hideId": "string",
+      "restoreId": "string",
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "border": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "independent-home-page-arrangements": {
+    "props": {
+      "sections": "{ id: string; name: string; value: string; color: string; }[]",
+      "pages": "({ name: string; face: string; order: string[]; } | { name: string; order: string[]; face?: undefined; })[]",
+      "images": "{}",
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "border": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reorder-sections-and-save": {
+    "props": {
+      "title": "string",
+      "save": "string",
+      "saved": "string",
+      "sections": "{ id: string; name: string; color: string; }[]",
+      "moveId": "string",
+      "destination": "number",
+      "paper": "string",
+      "panel": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "border": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

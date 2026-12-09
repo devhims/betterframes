@@ -27432,6 +27432,204 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "exchange-visible-and-hidden-sections",
+      "name": "Exchange Visible and Hidden Sections",
+      "type": "Visibility edit",
+      "category": "Product UI & Devices",
+      "description": "Move one section below the hidden heading and restore another. Both rows remain identifiable while the section divider and the rest of the list adjust.",
+      "tags": [
+        "visibility edit",
+        "home screen",
+        "personalization",
+        "list editing",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 521,
+        "endFrame": 592,
+        "startSeconds": 20.84,
+        "endSeconds": 23.72,
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 521,
+          "endFrame": 592,
+          "startSeconds": 20.84,
+          "endSeconds": 23.72,
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editable sections",
+        "Saved arrangement"
+      ],
+      "motion": [
+        "Hide",
+        "Restore",
+        "Settle"
+      ],
+      "roles": [
+        "Product proof",
+        "Personalization"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 72,
+      "posterFrame": 65,
+      "poster": "https://media.betterframes.dev/component-previews/exchange-visible-and-hidden-sections.495a6a82f22a5cc545d5.png",
+      "preview": "/components/exchange-visible-and-hidden-sections/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/exchange-visible-and-hidden-sections.3dd6465704b8420607e0.mp4",
+      "useCases": [
+        "Demonstrate replacing an infrequently used dashboard section with a hidden one"
+      ]
+    },
+    {
+      "id": "independent-home-page-arrangements",
+      "name": "Independent Home Page Arrangements",
+      "type": "Personalization",
+      "category": "Product UI & Devices",
+      "description": "Three page layouts start with the same widgets. Each person rearranges a different widget within their own column. A stationary comparison column keeps the starting arrangement visible.",
+      "tags": [
+        "personalization",
+        "home screen",
+        "list editing",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 850,
+        "endFrame": 933,
+        "startSeconds": 34,
+        "endSeconds": 37.36,
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 850,
+          "endFrame": 933,
+          "startSeconds": 34,
+          "endSeconds": 37.36,
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editable sections",
+        "Saved arrangement"
+      ],
+      "motion": [
+        "Lift",
+        "Swap",
+        "Compare"
+      ],
+      "roles": [
+        "Product proof",
+        "Personalization"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 84,
+      "posterFrame": 71,
+      "poster": "https://media.betterframes.dev/component-previews/independent-home-page-arrangements.1630b84754aba3e5e665.png",
+      "preview": "/components/independent-home-page-arrangements/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/independent-home-page-arrangements.dd9bb05d05618413d596.mp4",
+      "useCases": [
+        "Compare individually arranged dashboards with a common standard view"
+      ]
+    },
+    {
+      "id": "reorder-sections-and-save",
+      "name": "Reorder Sections and Save",
+      "type": "List reorder",
+      "category": "Product UI & Devices",
+      "description": "Drag one row through the neighboring rows, settle it at the new index and save. Section identity, accents and the order of the untouched neighbors survive the move.",
+      "tags": [
+        "list reorder",
+        "home screen",
+        "personalization",
+        "list editing",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 398,
+        "endFrame": 461,
+        "startSeconds": 15.92,
+        "endSeconds": 18.48,
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 398,
+          "endFrame": 461,
+          "startSeconds": 15.92,
+          "endSeconds": 18.48,
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editable sections",
+        "Saved arrangement"
+      ],
+      "motion": [
+        "Lift",
+        "Reorder",
+        "Save"
+      ],
+      "roles": [
+        "Product proof",
+        "Personalization"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 64,
+      "posterFrame": 53,
+      "poster": "https://media.betterframes.dev/component-previews/reorder-sections-and-save.ffa9f4022cbf94238622.png",
+      "preview": "/components/reorder-sections-and-save/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/reorder-sections-and-save.c934eaa795fe25e9c761.mp4",
+      "useCases": [
+        "Move a section of a working dashboard to a new priority and visibly commit that order"
+      ]
     }
   ]
 }

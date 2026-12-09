@@ -409,5 +409,8 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "exchange-visible-and-hidden-sections": "pro",
+  "independent-home-page-arrangements": "pro",
+  "reorder-sections-and-save": "pro"
 }
