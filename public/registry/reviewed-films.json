@@ -323,6 +323,20 @@
     ]
   },
   {
+    "id": "boJG84Jcf-4",
+    "title": "Introducing GPT-5",
+    "company": "OpenAI",
+    "page": "/films/boJG84Jcf-4/",
+    "scope": "Source shot review",
+    "components": [
+      "assumptions-to-scenario-lines",
+      "choice-list-to-unified-mode",
+      "message-color-cycle-and-reply",
+      "selected-sentence-to-follow-up",
+      "traveling-highlight-status-phrases"
+    ]
+  },
+  {
     "id": "R1cF4T4lgI4",
     "title": "Introducing Notion 3.0: Agents",
     "company": "Notion",
