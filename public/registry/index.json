@@ -27432,6 +27432,325 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "clay-to-painted-turntable",
+      "name": "Clay to Painted Turntable",
+      "type": "Material comparison",
+      "category": "Product UI & Devices",
+      "description": "The same polygonal object turns once in neutral clay and once in its assigned surface colors. Matching camera poses reveal the difference without changing the geometry.",
+      "tags": [
+        "material comparison",
+        "creative tools",
+        "clay to painted turntable",
+        "pro"
+      ],
+      "source": {
+        "id": "X8W-S5STszE",
+        "film": "Meshy 3D Agent is Now Live!",
+        "creator": "Meshy",
+        "page": "/films/X8W-S5STszE/",
+        "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+        "startFrame": 782,
+        "endFrame": 906,
+        "startSeconds": 26.066666666666666,
+        "endSeconds": 30.233333333333334,
+        "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+        "company": "Meshy"
+      },
+      "sources": [
+        {
+          "id": "X8W-S5STszE",
+          "film": "Meshy 3D Agent is Now Live!",
+          "creator": "Meshy",
+          "page": "/films/X8W-S5STszE/",
+          "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+          "startFrame": 782,
+          "endFrame": 906,
+          "startSeconds": 26.066666666666666,
+          "endSeconds": 30.233333333333334,
+          "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+          "company": "Meshy"
+        }
+      ],
+      "appearance": [
+        "Model turntable",
+        "Painted faces"
+      ],
+      "motion": [
+        "Rotate",
+        "Change material"
+      ],
+      "roles": [
+        "Material comparison"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 125,
+      "posterFrame": 97,
+      "poster": "https://media.betterframes.dev/component-previews/clay-to-painted-turntable.b27ea7cdf49c819bb3c3.png",
+      "preview": "/components/clay-to-painted-turntable/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/clay-to-painted-turntable.d83ffe5b6981ce2af1ec.mp4",
+      "useCases": [
+        "Compare surface treatments at the same camera positions"
+      ]
+    },
+    {
+      "id": "contact-strip-to-concept-ring",
+      "name": "Contact Strip to Concept Ring",
+      "type": "Gallery reveal",
+      "category": "Galleries & Layouts",
+      "description": "A line of concept cards grows around a headline. The cards travel into an upright rotating ring and a selected concept expands into the final view.",
+      "tags": [
+        "gallery reveal",
+        "creative tools",
+        "contact strip to concept ring",
+        "pro"
+      ],
+      "source": {
+        "id": "X8W-S5STszE",
+        "film": "Meshy 3D Agent is Now Live!",
+        "creator": "Meshy",
+        "page": "/films/X8W-S5STszE/",
+        "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+        "startFrame": 459,
+        "endFrame": 641,
+        "startSeconds": 15.3,
+        "endSeconds": 21.4,
+        "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+        "company": "Meshy"
+      },
+      "sources": [
+        {
+          "id": "X8W-S5STszE",
+          "film": "Meshy 3D Agent is Now Live!",
+          "creator": "Meshy",
+          "page": "/films/X8W-S5STszE/",
+          "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+          "startFrame": 459,
+          "endFrame": 641,
+          "startSeconds": 15.3,
+          "endSeconds": 21.4,
+          "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+          "company": "Meshy"
+        }
+      ],
+      "appearance": [
+        "Concept sheet",
+        "Card ring"
+      ],
+      "motion": [
+        "Unfold",
+        "Orbit",
+        "Focus"
+      ],
+      "roles": [
+        "Gallery reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 183,
+      "posterFrame": 106,
+      "poster": "https://media.betterframes.dev/component-previews/contact-strip-to-concept-ring.3bf2a224b2e3e7d71f6a.png",
+      "preview": "/components/contact-strip-to-concept-ring/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/contact-strip-to-concept-ring.99fee6a993e1e83fa38a.mp4",
+      "useCases": [
+        "Explore a contact sheet and select one concept for development"
+      ]
+    },
+    {
+      "id": "model-pullback-to-world-title",
+      "name": "Model Pullback to World Title",
+      "type": "Scene transition",
+      "category": "Transitions & Effects",
+      "description": "The camera retreats from a single model to reveal a surrounding built environment on a ground grid. The full scene then appears inside a replaceable title.",
+      "tags": [
+        "scene transition",
+        "creative tools",
+        "model pullback to world title",
+        "pro"
+      ],
+      "source": {
+        "id": "X8W-S5STszE",
+        "film": "Meshy 3D Agent is Now Live!",
+        "creator": "Meshy",
+        "page": "/films/X8W-S5STszE/",
+        "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+        "startFrame": 1675,
+        "endFrame": 1884,
+        "startSeconds": 55.833333333333336,
+        "endSeconds": 62.833333333333336,
+        "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+        "company": "Meshy"
+      },
+      "sources": [
+        {
+          "id": "X8W-S5STszE",
+          "film": "Meshy 3D Agent is Now Live!",
+          "creator": "Meshy",
+          "page": "/films/X8W-S5STszE/",
+          "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+          "startFrame": 1675,
+          "endFrame": 1884,
+          "startSeconds": 55.833333333333336,
+          "endSeconds": 62.833333333333336,
+          "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+          "company": "Meshy"
+        }
+      ],
+      "appearance": [
+        "World grid",
+        "Moving title fill"
+      ],
+      "motion": [
+        "Pull back",
+        "Reveal",
+        "Mask"
+      ],
+      "roles": [
+        "Scene transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 210,
+      "posterFrame": 143,
+      "poster": "https://media.betterframes.dev/component-previews/model-pullback-to-world-title.4aad18416986bce9e53b.png",
+      "preview": "/components/model-pullback-to-world-title/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/model-pullback-to-world-title.90843a2cacd39e60a174.mp4",
+      "useCases": [
+        "Reveal how a single model fits into a larger scene and carry the result into a title"
+      ]
+    },
+    {
+      "id": "orbiting-asset-cloud-dispersal",
+      "name": "Orbiting Asset Cloud Dispersal",
+      "type": "Asset reveal",
+      "category": "Galleries & Layouts",
+      "description": "Individual asset cutouts revolve on a compact sphere. They travel out from the center at different depths, opening space between near and distant objects.",
+      "tags": [
+        "asset reveal",
+        "creative tools",
+        "orbiting asset cloud dispersal",
+        "pro"
+      ],
+      "source": {
+        "id": "X8W-S5STszE",
+        "film": "Meshy 3D Agent is Now Live!",
+        "creator": "Meshy",
+        "page": "/films/X8W-S5STszE/",
+        "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+        "startFrame": 174,
+        "endFrame": 268,
+        "startSeconds": 5.8,
+        "endSeconds": 8.966666666666667,
+        "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+        "company": "Meshy"
+      },
+      "sources": [
+        {
+          "id": "X8W-S5STszE",
+          "film": "Meshy 3D Agent is Now Live!",
+          "creator": "Meshy",
+          "page": "/films/X8W-S5STszE/",
+          "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+          "startFrame": 174,
+          "endFrame": 268,
+          "startSeconds": 5.8,
+          "endSeconds": 8.966666666666667,
+          "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+          "company": "Meshy"
+        }
+      ],
+      "appearance": [
+        "Asset cutouts",
+        "Sphere"
+      ],
+      "motion": [
+        "Orbit",
+        "Disperse"
+      ],
+      "roles": [
+        "Asset reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 95,
+      "posterFrame": 54,
+      "poster": "https://media.betterframes.dev/component-previews/orbiting-asset-cloud-dispersal.b9cb0e17080c0e402df0.png",
+      "preview": "/components/orbiting-asset-cloud-dispersal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/orbiting-asset-cloud-dispersal.0dbc1403a9880d5b3e32.mp4",
+      "useCases": [
+        "Expand a library of related objects into a deep field of individual examples"
+      ]
+    },
+    {
+      "id": "stepped-tint-tile-field",
+      "name": "Stepped Tint Tile Field",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "A field of rectangular gradient tiles shifts tone in neighboring cells while the stepped grid stays fixed. The palette and phase are editable independently of the artwork.",
+      "tags": [
+        "animated background",
+        "creative tools",
+        "stepped tint tile field",
+        "pro"
+      ],
+      "source": {
+        "id": "X8W-S5STszE",
+        "film": "Meshy 3D Agent is Now Live!",
+        "creator": "Meshy",
+        "page": "/films/X8W-S5STszE/",
+        "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+        "startFrame": 782,
+        "endFrame": 906,
+        "startSeconds": 26.066666666666666,
+        "endSeconds": 30.233333333333334,
+        "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+        "company": "Meshy"
+      },
+      "sources": [
+        {
+          "id": "X8W-S5STszE",
+          "film": "Meshy 3D Agent is Now Live!",
+          "creator": "Meshy",
+          "page": "/films/X8W-S5STszE/",
+          "video": "https://www.youtube.com/watch?v=X8W-S5STszE",
+          "startFrame": 782,
+          "endFrame": 906,
+          "startSeconds": 26.066666666666666,
+          "endSeconds": 30.233333333333334,
+          "title": "Meshy 3D Agent is Now Live! (Available to All Users 🎉)",
+          "company": "Meshy"
+        }
+      ],
+      "appearance": [
+        "Tonal tiles",
+        "Stepped gradients"
+      ],
+      "motion": [
+        "Shift",
+        "Loop"
+      ],
+      "roles": [
+        "Animated background"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 125,
+      "posterFrame": 60,
+      "poster": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.e121dba59d5e83f7055d.png",
+      "preview": "/components/stepped-tint-tile-field/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.ef69eaac15cd3708fedc.mp4",
+      "useCases": [
+        "Provide a looping block-gradient field behind a product demonstration"
+      ]
     }
   ]
 }

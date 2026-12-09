@@ -3397,6 +3397,16 @@
     "sha256": "465c94425db177167e283127dff3fccab7ddd382c0a44cb7febfd6a48c6e32b6",
     "url": "https://media.betterframes.dev/component-previews/checks-to-timeline.465c94425db177167e28.png"
   },
+  "/component-previews/clay-to-painted-turntable.mp4": {
+    "fps": 30.0,
+    "frames": 125,
+    "sha256": "d83ffe5b6981ce2af1ecd7bfcd114a4cd4f3368c0036030ec884389a2ac3c674",
+    "url": "https://media.betterframes.dev/component-previews/clay-to-painted-turntable.d83ffe5b6981ce2af1ec.mp4"
+  },
+  "/component-previews/clay-to-painted-turntable.png": {
+    "sha256": "b27ea7cdf49c819bb3c3726bc396589c1e90cc7c79de5bf4223aad4504f60ba8",
+    "url": "https://media.betterframes.dev/component-previews/clay-to-painted-turntable.b27ea7cdf49c819bb3c3.png"
+  },
   "/component-previews/cli-install-end-card.jpg": {
     "sha256": "890bb894b7709e35ee2a9d7d91110f5a0a99154b6edd1604e7de28c0715a64ab",
     "url": "https://media.betterframes.dev/component-previews/cli-install-end-card.890bb894b7709e35ee2a.jpg"
@@ -3542,6 +3552,16 @@
     "frames": 180,
     "sha256": "329d7b82120556136d94ff5aef16e3fe5659acd96840109764bc686d73c2f69f",
     "url": "https://media.betterframes.dev/component-previews/contact-journey-timeline.329d7b82120556136d94.mp4"
+  },
+  "/component-previews/contact-strip-to-concept-ring.mp4": {
+    "fps": 30.0,
+    "frames": 183,
+    "sha256": "99fee6a993e1e83fa38a21ac7fd18735da9184a4032a3f4bdbd8e13232201c11",
+    "url": "https://media.betterframes.dev/component-previews/contact-strip-to-concept-ring.99fee6a993e1e83fa38a.mp4"
+  },
+  "/component-previews/contact-strip-to-concept-ring.png": {
+    "sha256": "3bf2a224b2e3e7d71f6a52f6bf0f090264a97a5cdc1ab91555027d994283a151",
+    "url": "https://media.betterframes.dev/component-previews/contact-strip-to-concept-ring.3bf2a224b2e3e7d71f6a.png"
   },
   "/component-previews/content-agency-question-card.jpg": {
     "sha256": "ee39aa7f470c29f663eac715cd3e128673520fc0e2c0423fdf1a39fc7fe2244f",
@@ -4609,6 +4629,16 @@
     "sha256": "9f9f796665ed039852bec27b116a175fe2162b0ea7d19a8664767c33d93cddde",
     "url": "https://media.betterframes.dev/component-previews/model-pricing-comparison-table.9f9f796665ed039852be.mp4"
   },
+  "/component-previews/model-pullback-to-world-title.mp4": {
+    "fps": 30.0,
+    "frames": 210,
+    "sha256": "90843a2cacd39e60a1743229d999e9b1cbfc36d86133bf260cd624dcd2d67d4f",
+    "url": "https://media.betterframes.dev/component-previews/model-pullback-to-world-title.90843a2cacd39e60a174.mp4"
+  },
+  "/component-previews/model-pullback-to-world-title.png": {
+    "sha256": "4aad18416986bce9e53be2cab0c422542dfb02839d1e267641bc11ae7a725464",
+    "url": "https://media.betterframes.dev/component-previews/model-pullback-to-world-title.4aad18416986bce9e53b.png"
+  },
   "/component-previews/modular-wordmark-headline.jpg": {
     "sha256": "b7d1442ba3dfc6eaf21c9c34b93f5915fd59af26455e4304eaa69d6ffd06b953",
     "url": "https://media.betterframes.dev/component-previews/modular-wordmark-headline.b7d1442ba3dfc6eaf21c.jpg"
@@ -4744,6 +4774,16 @@
     "frames": 48,
     "sha256": "36dbc0bebc6291e3d3b48a4cebe05790551bcc411c1e90ae710b1a286f25e2f4",
     "url": "https://media.betterframes.dev/component-previews/operations-task-cards.36dbc0bebc6291e3d3b4.mp4"
+  },
+  "/component-previews/orbiting-asset-cloud-dispersal.mp4": {
+    "fps": 30.0,
+    "frames": 95,
+    "sha256": "0dbc1403a9880d5b3e32994ec40e6ee28a5b1256f4a6366d75412793be7ee9cb",
+    "url": "https://media.betterframes.dev/component-previews/orbiting-asset-cloud-dispersal.0dbc1403a9880d5b3e32.mp4"
+  },
+  "/component-previews/orbiting-asset-cloud-dispersal.png": {
+    "sha256": "b9cb0e17080c0e402df0e60066227e868ef4cbdeb42f3cb142614799099d7540",
+    "url": "https://media.betterframes.dev/component-previews/orbiting-asset-cloud-dispersal.b9cb0e17080c0e402df0.png"
   },
   "/component-previews/orbiting-integration-icons.mp4": {
     "fps": 25,
@@ -5490,6 +5530,16 @@
     "frames": 180,
     "sha256": "a53bf8e72f86d356d77207a439bd2a1ffb0ef0fdb5a4724c8fce163dcb190501",
     "url": "https://media.betterframes.dev/component-previews/step-sequencer-playhead.a53bf8e72f86d356d772.mp4"
+  },
+  "/component-previews/stepped-tint-tile-field.mp4": {
+    "fps": 30.0,
+    "frames": 125,
+    "sha256": "ef69eaac15cd3708fedca8bd37b1450d6a204f858eece8e524eb1f0776856bd8",
+    "url": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.ef69eaac15cd3708fedc.mp4"
+  },
+  "/component-previews/stepped-tint-tile-field.png": {
+    "sha256": "e121dba59d5e83f7055d6351ad1f4dce2811551a0f9b88d4662bbfcce7582999",
+    "url": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.e121dba59d5e83f7055d.png"
   },
   "/component-previews/storefront-builder-prompt.jpg": {
     "sha256": "2acf830df5506556d36c3aa59f19d15d2b819cf7131e69134132d3c0c8845d99",
