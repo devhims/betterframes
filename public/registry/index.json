@@ -27432,6 +27432,396 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "hand-marked-lesson-headline",
+      "name": "Hand-Marked Lesson Headline",
+      "type": "Annotated title",
+      "category": "Text & Titles",
+      "description": "A short chapter title types into a fixed line. A hand-drawn underline, check or ellipse marks the chosen phrase once it is readable.",
+      "tags": [
+        "lesson chapters",
+        "underline",
+        "check mark",
+        "circle",
+        "pro"
+      ],
+      "source": {
+        "id": "XDYilxy1dn8",
+        "film": "Introducing ChatGPT Study Mode",
+        "creator": "OpenAI",
+        "page": "/films/XDYilxy1dn8/",
+        "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+        "startFrame": 153,
+        "endFrame": 212,
+        "startSeconds": 5.1,
+        "endSeconds": 7.1,
+        "title": "Introducing ChatGPT Study Mode",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "XDYilxy1dn8",
+          "film": "Introducing ChatGPT Study Mode",
+          "creator": "OpenAI",
+          "page": "/films/XDYilxy1dn8/",
+          "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+          "startFrame": 153,
+          "endFrame": 212,
+          "startSeconds": 5.1,
+          "endSeconds": 7.1,
+          "title": "Introducing ChatGPT Study Mode",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Hand-drawn mark",
+        "Type"
+      ],
+      "motion": [
+        "Type",
+        "Draw"
+      ],
+      "roles": [
+        "Chapter title"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 60,
+      "posterFrame": 48,
+      "poster": "https://media.betterframes.dev/component-previews/hand-marked-lesson-headline.df8d99889829f5ebf7b4.png",
+      "preview": "/components/hand-marked-lesson-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/hand-marked-lesson-headline.795454ef555442d93b2e.mp4",
+      "useCases": [
+        "Mark a workshop chapter’s operative word with a deliberate hand annotation"
+      ]
+    },
+    {
+      "id": "prismatic-study-margins",
+      "name": "Prismatic Study Margins",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Soft spectral shapes drift in the corners of a bright field. A wide clear center leaves room for chapter type and tall lesson windows.",
+      "tags": [
+        "prismatic border",
+        "study background",
+        "corner gradients",
+        "rainbow margins",
+        "pro"
+      ],
+      "source": {
+        "id": "XDYilxy1dn8",
+        "film": "Introducing ChatGPT Study Mode",
+        "creator": "OpenAI",
+        "page": "/films/XDYilxy1dn8/",
+        "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+        "startFrame": 154,
+        "endFrame": 942,
+        "startSeconds": 5.133333333333334,
+        "endSeconds": 31.433333333333334,
+        "title": "Introducing ChatGPT Study Mode",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "XDYilxy1dn8",
+          "film": "Introducing ChatGPT Study Mode",
+          "creator": "OpenAI",
+          "page": "/films/XDYilxy1dn8/",
+          "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+          "startFrame": 154,
+          "endFrame": 942,
+          "startSeconds": 5.133333333333334,
+          "endSeconds": 31.433333333333334,
+          "title": "Introducing ChatGPT Study Mode",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Prismatic fringes",
+        "Open center"
+      ],
+      "motion": [
+        "Drift",
+        "Loop"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 180,
+      "posterFrame": 67,
+      "poster": "https://media.betterframes.dev/component-previews/prismatic-study-margins.5bf890114b5c20ec4820.png",
+      "preview": "/components/prismatic-study-margins/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/prismatic-study-margins.961c1c4d8a754ebb7ea2.mp4",
+      "useCases": [
+        "Carry a lesson title and a high-density worked example against a consistent animated field"
+      ]
+    },
+    {
+      "id": "quiz-answer-to-teach-back",
+      "name": "Quiz Answer to Teach-Back",
+      "type": "Learning exchange",
+      "category": "Agents & Prompts",
+      "description": "A quiz request yields a multiple-choice question. The learner selects an answer and then explains the reasoning in their own words.",
+      "tags": [
+        "quiz",
+        "teach back",
+        "practice",
+        "explain reasoning",
+        "pro"
+      ],
+      "source": {
+        "id": "XDYilxy1dn8",
+        "film": "Introducing ChatGPT Study Mode",
+        "creator": "OpenAI",
+        "page": "/films/XDYilxy1dn8/",
+        "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+        "startFrame": 1003,
+        "endFrame": 1331,
+        "startSeconds": 33.43333333333333,
+        "endSeconds": 44.4,
+        "title": "Introducing ChatGPT Study Mode",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "XDYilxy1dn8",
+          "film": "Introducing ChatGPT Study Mode",
+          "creator": "OpenAI",
+          "page": "/films/XDYilxy1dn8/",
+          "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+          "startFrame": 1003,
+          "endFrame": 1331,
+          "startSeconds": 33.43333333333333,
+          "endSeconds": 44.4,
+          "title": "Introducing ChatGPT Study Mode",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Quiz options",
+        "Conversation"
+      ],
+      "motion": [
+        "Choose",
+        "Respond",
+        "Follow up"
+      ],
+      "roles": [
+        "Learning",
+        "Workflow"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 329,
+      "posterFrame": 246,
+      "poster": "https://media.betterframes.dev/component-previews/quiz-answer-to-teach-back.8406fbb9dc55d3f01759.png",
+      "preview": "/components/quiz-answer-to-teach-back/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/quiz-answer-to-teach-back.eecc95c43033b2f7f71c.mp4",
+      "useCases": [
+        "Turn a practice quiz into a check that the learner understands the reasoning"
+      ]
+    },
+    {
+      "id": "tool-choice-to-opening-book",
+      "name": "Tool Choice to Opening Book",
+      "type": "Mode activation",
+      "category": "Product UI & Devices",
+      "description": "A tool row activates, the menu clears, and its icon opens from a closed spine into a book with a turning inner page.",
+      "tags": [
+        "learning mode",
+        "book",
+        "tool picker",
+        "page turn",
+        "pro"
+      ],
+      "source": {
+        "id": "XDYilxy1dn8",
+        "film": "Introducing ChatGPT Study Mode",
+        "creator": "OpenAI",
+        "page": "/films/XDYilxy1dn8/",
+        "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+        "startFrame": 54,
+        "endFrame": 152,
+        "startSeconds": 1.8,
+        "endSeconds": 5.1,
+        "title": "Introducing ChatGPT Study Mode",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "XDYilxy1dn8",
+          "film": "Introducing ChatGPT Study Mode",
+          "creator": "OpenAI",
+          "page": "/films/XDYilxy1dn8/",
+          "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+          "startFrame": 54,
+          "endFrame": 152,
+          "startSeconds": 1.8,
+          "endSeconds": 5.1,
+          "title": "Introducing ChatGPT Study Mode",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Tool menu",
+        "Line icon"
+      ],
+      "motion": [
+        "Select",
+        "Open",
+        "Hold"
+      ],
+      "roles": [
+        "Mode reveal"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 99,
+      "posterFrame": 84,
+      "poster": "https://media.betterframes.dev/component-previews/tool-choice-to-opening-book.4a3d251659a393a39ebf.png",
+      "preview": "/components/tool-choice-to-opening-book/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tool-choice-to-opening-book.32b2aba0a75bf55510e2.mp4",
+      "useCases": [
+        "Introduce a reading or training mode as its menu choice opens into a book"
+      ]
+    },
+    {
+      "id": "topic-to-personal-example",
+      "name": "Topic to Personal Example",
+      "type": "Contextual tutoring",
+      "category": "Agents & Prompts",
+      "description": "A general explanation gives way to an invitation to supply context. The learner’s own situation then becomes a worked example and a new check for understanding.",
+      "tags": [
+        "contextual learning",
+        "personal example",
+        "follow-up",
+        "study",
+        "pro"
+      ],
+      "source": {
+        "id": "XDYilxy1dn8",
+        "film": "Introducing ChatGPT Study Mode",
+        "creator": "OpenAI",
+        "page": "/films/XDYilxy1dn8/",
+        "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+        "startFrame": 1392,
+        "endFrame": 1781,
+        "startSeconds": 46.4,
+        "endSeconds": 59.4,
+        "title": "Introducing ChatGPT Study Mode",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "XDYilxy1dn8",
+          "film": "Introducing ChatGPT Study Mode",
+          "creator": "OpenAI",
+          "page": "/films/XDYilxy1dn8/",
+          "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+          "startFrame": 1392,
+          "endFrame": 1781,
+          "startSeconds": 46.4,
+          "endSeconds": 59.4,
+          "title": "Introducing ChatGPT Study Mode",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Lesson notes",
+        "Conversation"
+      ],
+      "motion": [
+        "Scroll",
+        "Ask",
+        "Adapt"
+      ],
+      "roles": [
+        "Personalization"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 390,
+      "posterFrame": 327,
+      "poster": "https://media.betterframes.dev/component-previews/topic-to-personal-example.b064981561a1bf9b3c02.png",
+      "preview": "/components/topic-to-personal-example/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/topic-to-personal-example.b7018c24de7f7377ea80.mp4",
+      "useCases": [
+        "Explain map scale through the learner’s own trip rather than a generic example"
+      ]
+    },
+    {
+      "id": "worksheet-to-guided-calculation",
+      "name": "Worksheet to Guided Calculation",
+      "type": "Guided tutoring",
+      "category": "Agents & Prompts",
+      "description": "A worksheet question becomes a list of known quantities and a fraction. A learner asks to work through it and submits the result of the chosen calculation.",
+      "tags": [
+        "guided example",
+        "calculation",
+        "lesson",
+        "worksheet",
+        "pro"
+      ],
+      "source": {
+        "id": "XDYilxy1dn8",
+        "film": "Introducing ChatGPT Study Mode",
+        "creator": "OpenAI",
+        "page": "/films/XDYilxy1dn8/",
+        "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+        "startFrame": 333,
+        "endFrame": 942,
+        "startSeconds": 11.1,
+        "endSeconds": 31.433333333333334,
+        "title": "Introducing ChatGPT Study Mode",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "XDYilxy1dn8",
+          "film": "Introducing ChatGPT Study Mode",
+          "creator": "OpenAI",
+          "page": "/films/XDYilxy1dn8/",
+          "video": "https://www.youtube.com/watch?v=XDYilxy1dn8",
+          "startFrame": 333,
+          "endFrame": 942,
+          "startSeconds": 11.1,
+          "endSeconds": 31.433333333333334,
+          "title": "Introducing ChatGPT Study Mode",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Worksheet",
+        "Fraction"
+      ],
+      "motion": [
+        "Read",
+        "Explain",
+        "Calculate"
+      ],
+      "roles": [
+        "Teaching",
+        "Workflow"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 610,
+      "posterFrame": 520,
+      "poster": "https://media.betterframes.dev/component-previews/worksheet-to-guided-calculation.ba9b5637a6abf780e9b4.png",
+      "preview": "/components/worksheet-to-guided-calculation/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/worksheet-to-guided-calculation.0b04c3ebd523d785d22a.mp4",
+      "useCases": [
+        "Demonstrate a learner moving from a route worksheet to a checked average speed"
+      ]
     }
   ]
 }

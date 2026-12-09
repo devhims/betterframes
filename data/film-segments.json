@@ -569,5 +569,115 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "XDYilxy1dn8": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.8,
+        "name": "Typed introduction",
+        "decision": "Reuse",
+        "note": "Typewriter Text with Caret covers the short introduction on a clear white canvas.",
+        "preview": "/components/typewriter-text-with-caret/"
+      },
+      {
+        "start": 1.8,
+        "end": 5.1,
+        "name": "Tool Choice to Opening Book",
+        "decision": "Built",
+        "note": "The selected row clears. A closed spine opens into a book with a turning inner page.",
+        "preview": "/components/tool-choice-to-opening-book/",
+        "pick": true,
+        "editorialUse": "Introduce a reading or training mode as its menu choice opens into a book",
+        "closestMatch": "Searchable Command Palette"
+      },
+      {
+        "start": 5.1,
+        "end": 7.1,
+        "name": "Hand-Marked Lesson Headline",
+        "decision": "Built",
+        "note": "The focus word becomes readable and the drawn mark lands on that word. The check and circle are variants for later chapters.",
+        "preview": "/components/hand-marked-lesson-headline/",
+        "pick": true,
+        "editorialUse": "Mark a workshop chapter’s operative word with a deliberate hand annotation",
+        "closestMatch": "Typewriter Text with Caret"
+      },
+      {
+        "start": 5.133333333333334,
+        "end": 31.433333333333334,
+        "name": "Prismatic Study Margins",
+        "decision": "Built",
+        "note": "Bands of spectral color curve in from the edges while the center remains available for text.",
+        "preview": "/components/prismatic-study-margins/",
+        "pick": true,
+        "editorialUse": "Carry a lesson title and a high-density worked example against a consistent animated field",
+        "closestMatch": "Defocused Color Pools"
+      },
+      {
+        "start": 7.1,
+        "end": 11.1,
+        "name": "Attach a worksheet and send the question",
+        "decision": "Reuse",
+        "note": "Campaign Attachment Composer covers attaching the worksheet before the question is sent.",
+        "preview": "/components/campaign-attachment-composer/"
+      },
+      {
+        "start": 11.1,
+        "end": 31.433333333333334,
+        "name": "Worksheet to Guided Calculation",
+        "decision": "Built",
+        "note": "Facts become a formula. The learner asks for guidance, reads the fraction, and submits the calculated result.",
+        "preview": "/components/worksheet-to-guided-calculation/",
+        "pick": true,
+        "editorialUse": "Demonstrate a learner moving from a route worksheet to a checked average speed",
+        "closestMatch": "Morning Agent Reply"
+      },
+      {
+        "start": 31.433333333333334,
+        "end": 33.43333333333333,
+        "name": "Test prep chapter",
+        "decision": "Reuse",
+        "note": "Hand-Marked Lesson Headline recurs with a check beside the chapter label.",
+        "preview": "/components/hand-marked-lesson-headline/"
+      },
+      {
+        "start": 33.43333333333333,
+        "end": 44.4,
+        "name": "Quiz Answer to Teach-Back",
+        "decision": "Built",
+        "note": "The learner’s answer is checked. A second question asks for a teach-back before feedback arrives.",
+        "preview": "/components/quiz-answer-to-teach-back/",
+        "pick": true,
+        "editorialUse": "Turn a practice quiz into a check that the learner understands the reasoning",
+        "closestMatch": "Clarification Row to Choice Card"
+      },
+      {
+        "start": 44.4,
+        "end": 46.4,
+        "name": "Deeper study chapter",
+        "decision": "Reuse",
+        "note": "Hand-Marked Lesson Headline circles the chapter’s final word.",
+        "preview": "/components/hand-marked-lesson-headline/"
+      },
+      {
+        "start": 46.4,
+        "end": 59.4,
+        "name": "Topic to Personal Example",
+        "decision": "Built",
+        "note": "A broad explanation yields to the learner’s own context. The next message turns that context into a worked example and a new question.",
+        "preview": "/components/topic-to-personal-example/",
+        "pick": true,
+        "editorialUse": "Explain map scale through the learner’s own trip rather than a generic example",
+        "closestMatch": "Quiz Answer to Teach-Back"
+      },
+      {
+        "start": 59.4,
+        "end": 63.93333333333333,
+        "name": "Closing name and symbol",
+        "decision": "Skip",
+        "note": "The type and wordmark close on the publisher signature."
+      }
+    ]
   }
 }

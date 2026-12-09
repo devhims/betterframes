@@ -1777,5 +1777,117 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "hand-marked-lesson-headline": {
+    "props": {
+      "lead": "string",
+      "focus": "string",
+      "mark": "string",
+      "ink": "string",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "prismatic-study-margins": {
+    "props": {
+      "base": "string",
+      "fringe": "string",
+      "offset": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "quiz-answer-to-teach-back": {
+    "props": {
+      "title": "string",
+      "request": "string",
+      "question": "string",
+      "choices": "string[]",
+      "answer": "number",
+      "correct": "number",
+      "challenge": "string",
+      "reason": "string",
+      "feedback": "string",
+      "retry": "string",
+      "bubble": "string",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "tool-choice-to-opening-book": {
+    "props": {
+      "tools": "string[]",
+      "selected": "number",
+      "label": "string",
+      "ink": "string",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "topic-to-personal-example": {
+    "props": {
+      "title": "string",
+      "question": "string",
+      "ideas": "string[]",
+      "ask": "string",
+      "situation": "string",
+      "example": "string",
+      "check": "string",
+      "bubble": "string",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "worksheet-to-guided-calculation": {
+    "props": {
+      "title": "string",
+      "question": "string",
+      "context": "string",
+      "facts": "string[]",
+      "formula": "string",
+      "followup": "string",
+      "hint": "string",
+      "challenge": "string",
+      "numerator": "number",
+      "denominator": "number",
+      "precision": "number",
+      "unit": "string",
+      "bubble": "string",
+      "accent": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

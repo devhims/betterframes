@@ -305,6 +305,21 @@
     ]
   },
   {
+    "id": "XDYilxy1dn8",
+    "title": "Introducing ChatGPT Study Mode",
+    "company": "OpenAI",
+    "page": "/films/XDYilxy1dn8/",
+    "scope": "Source shot review",
+    "components": [
+      "hand-marked-lesson-headline",
+      "prismatic-study-margins",
+      "quiz-answer-to-teach-back",
+      "tool-choice-to-opening-book",
+      "topic-to-personal-example",
+      "worksheet-to-guided-calculation"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",

@@ -409,5 +409,11 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "hand-marked-lesson-headline": "pro",
+  "prismatic-study-margins": "pro",
+  "quiz-answer-to-teach-back": "pro",
+  "tool-choice-to-opening-book": "pro",
+  "topic-to-personal-example": "pro",
+  "worksheet-to-guided-calculation": "pro"
 }
