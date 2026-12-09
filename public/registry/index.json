@@ -27432,6 +27432,330 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "capture-pulse-to-saved-poster",
+      "name": "Capture Pulse to Saved Poster",
+      "type": "Photo capture",
+      "category": "Product UI & Devices",
+      "description": "A dotted pulse expands into poster art. The artwork contracts into a rounded crop, returns inside a camera card, flashes and remains visible with a saved receipt.",
+      "tags": [
+        "photo capture",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "pAzJPmsWgKU",
+        "film": "Essential Space: Your Second Memory",
+        "creator": "Nothing",
+        "page": "/films/pAzJPmsWgKU/",
+        "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+        "startFrame": 390,
+        "endFrame": 653,
+        "startSeconds": 13,
+        "endSeconds": 21.8,
+        "title": "Essential Space: Your Second Memory",
+        "company": "Nothing"
+      },
+      "sources": [
+        {
+          "id": "pAzJPmsWgKU",
+          "film": "Essential Space: Your Second Memory",
+          "creator": "Nothing",
+          "page": "/films/pAzJPmsWgKU/",
+          "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+          "startFrame": 390,
+          "endFrame": 653,
+          "startSeconds": 13,
+          "endSeconds": 21.8,
+          "title": "Essential Space: Your Second Memory",
+          "company": "Nothing"
+        }
+      ],
+      "appearance": [
+        "Paper illustration",
+        "Round capture aperture"
+      ],
+      "motion": [
+        "Expand",
+        "Crop",
+        "Flash",
+        "Save"
+      ],
+      "roles": [
+        "Photo capture"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 264,
+      "posterFrame": 180,
+      "poster": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.c84fdb4efad89c129524.png",
+      "preview": "/components/capture-pulse-to-saved-poster/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.7211482029855892eb7b.mp4",
+      "useCases": [
+        "Capture a botanical event announcement and retain the same artwork on its saved card"
+      ]
+    },
+    {
+      "id": "completed-reminder-to-next-due",
+      "name": "Completed Reminder to Next Due",
+      "type": "Reminder completion",
+      "category": "Product UI & Devices",
+      "description": "The selected reminder receives a check and departs. The rows below move up with their original times. The first remaining reminder receives the due color.",
+      "tags": [
+        "reminder completion",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "pAzJPmsWgKU",
+        "film": "Essential Space: Your Second Memory",
+        "creator": "Nothing",
+        "page": "/films/pAzJPmsWgKU/",
+        "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+        "startFrame": 2241,
+        "endFrame": 2384,
+        "startSeconds": 74.7,
+        "endSeconds": 79.5,
+        "title": "Essential Space: Your Second Memory",
+        "company": "Nothing"
+      },
+      "sources": [
+        {
+          "id": "pAzJPmsWgKU",
+          "film": "Essential Space: Your Second Memory",
+          "creator": "Nothing",
+          "page": "/films/pAzJPmsWgKU/",
+          "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+          "startFrame": 2241,
+          "endFrame": 2384,
+          "startSeconds": 74.7,
+          "endSeconds": 79.5,
+          "title": "Essential Space: Your Second Memory",
+          "company": "Nothing"
+        }
+      ],
+      "appearance": [
+        "Priority time",
+        "Reminder list"
+      ],
+      "motion": [
+        "Check",
+        "Remove",
+        "Promote"
+      ],
+      "roles": [
+        "Reminder completion"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 144,
+      "posterFrame": 76,
+      "poster": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.8753da2e28ddf1a37665.png",
+      "preview": "/components/completed-reminder-to-next-due/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.0bca5d9027208349d8f7.mp4",
+      "useCases": [
+        "Check a reminder and see the next scheduled item advance into the priority position"
+      ]
+    },
+    {
+      "id": "hold-to-record-a-field-memo",
+      "name": "Hold to Record a Field Memo",
+      "type": "Audio note capture",
+      "category": "Product UI & Devices",
+      "description": "A hold control grows, dims the workspace and shows the measured voice envelope and elapsed time. The finished memo stays on the restored workspace. The sample preview includes an original recording.",
+      "tags": [
+        "audio note capture",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "pAzJPmsWgKU",
+        "film": "Essential Space: Your Second Memory",
+        "creator": "Nothing",
+        "page": "/films/pAzJPmsWgKU/",
+        "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+        "startFrame": 904,
+        "endFrame": 1354,
+        "startSeconds": 30.133333333333333,
+        "endSeconds": 45.166666666666664,
+        "title": "Essential Space: Your Second Memory",
+        "company": "Nothing"
+      },
+      "sources": [
+        {
+          "id": "pAzJPmsWgKU",
+          "film": "Essential Space: Your Second Memory",
+          "creator": "Nothing",
+          "page": "/films/pAzJPmsWgKU/",
+          "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+          "startFrame": 904,
+          "endFrame": 1354,
+          "startSeconds": 30.133333333333333,
+          "endSeconds": 45.166666666666664,
+          "title": "Essential Space: Your Second Memory",
+          "company": "Nothing"
+        }
+      ],
+      "appearance": [
+        "Floating recorder",
+        "Measured waveform"
+      ],
+      "motion": [
+        "Hold",
+        "Record",
+        "Attach"
+      ],
+      "roles": [
+        "Audio note capture"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 451,
+      "posterFrame": 263,
+      "poster": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.4b1d5460c3e2372de155.png",
+      "preview": "/components/hold-to-record-a-field-memo/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.42572fcaf14945299a99.mp4",
+      "useCases": [
+        "Record a named field observation over the current workspace and return the memo there"
+      ]
+    },
+    {
+      "id": "saved-capture-to-named-collection",
+      "name": "Saved Capture to Named Collection",
+      "type": "Collection filing",
+      "category": "Product UI & Devices",
+      "description": "The capture moves up as the destination is typed. A collection chip and check confirm the ID supplied by the editor.",
+      "tags": [
+        "collection filing",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "pAzJPmsWgKU",
+        "film": "Essential Space: Your Second Memory",
+        "creator": "Nothing",
+        "page": "/films/pAzJPmsWgKU/",
+        "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+        "startFrame": 708,
+        "endFrame": 903,
+        "startSeconds": 23.6,
+        "endSeconds": 30.133333333333333,
+        "title": "Essential Space: Your Second Memory",
+        "company": "Nothing"
+      },
+      "sources": [
+        {
+          "id": "pAzJPmsWgKU",
+          "film": "Essential Space: Your Second Memory",
+          "creator": "Nothing",
+          "page": "/films/pAzJPmsWgKU/",
+          "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+          "startFrame": 708,
+          "endFrame": 903,
+          "startSeconds": 23.6,
+          "endSeconds": 30.133333333333333,
+          "title": "Essential Space: Your Second Memory",
+          "company": "Nothing"
+        }
+      ],
+      "appearance": [
+        "Document thumbnail",
+        "Destination chip"
+      ],
+      "motion": [
+        "Lift",
+        "Type",
+        "Confirm"
+      ],
+      "roles": [
+        "Collection filing"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 196,
+      "posterFrame": 106,
+      "poster": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.42d89347eabe86ee0e9a.png",
+      "preview": "/components/saved-capture-to-named-collection/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.a6dc1d84662411dfd298.mp4",
+      "useCases": [
+        "File a captured poster into a user-selected collection"
+      ]
+    },
+    {
+      "id": "saved-poster-to-event-checklist",
+      "name": "Saved Poster to Event Checklist",
+      "type": "Connected event detail",
+      "category": "Product UI & Devices",
+      "description": "The selected poster travels from the collection to a detail panel. Its title, date, venue, artwork and checklist come from one event record.",
+      "tags": [
+        "connected event detail",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "pAzJPmsWgKU",
+        "film": "Essential Space: Your Second Memory",
+        "creator": "Nothing",
+        "page": "/films/pAzJPmsWgKU/",
+        "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+        "startFrame": 1905,
+        "endFrame": 2109,
+        "startSeconds": 63.5,
+        "endSeconds": 70.33333333333333,
+        "title": "Essential Space: Your Second Memory",
+        "company": "Nothing"
+      },
+      "sources": [
+        {
+          "id": "pAzJPmsWgKU",
+          "film": "Essential Space: Your Second Memory",
+          "creator": "Nothing",
+          "page": "/films/pAzJPmsWgKU/",
+          "video": "https://www.youtube.com/watch?v=pAzJPmsWgKU",
+          "startFrame": 1905,
+          "endFrame": 2109,
+          "startSeconds": 63.5,
+          "endSeconds": 70.33333333333333,
+          "title": "Essential Space: Your Second Memory",
+          "company": "Nothing"
+        }
+      ],
+      "appearance": [
+        "Paired poster cards",
+        "Task rows"
+      ],
+      "motion": [
+        "Select",
+        "Travel",
+        "Reveal"
+      ],
+      "roles": [
+        "Connected event detail"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 205,
+      "posterFrame": 126,
+      "poster": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.78844dfcc63b185ad744.png",
+      "preview": "/components/saved-poster-to-event-checklist/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.a7a9be63f4560511aad1.mp4",
+      "useCases": [
+        "Open an event from a collection and show the tasks that belong to that event"
+      ]
     }
   ]
 }

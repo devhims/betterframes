@@ -1777,5 +1777,110 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "capture-pulse-to-saved-poster": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "event": "{ id: string; title: string; date: string; place: string; photo: string; tasks: { id: string; label: string; }[]; }",
+      "images": "{}",
+      "action": "string",
+      "saved": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "completed-reminder-to-next-due": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "heading": "string",
+      "due": "string",
+      "complete": "string",
+      "items": "{ id: string; label: string; time: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "hold-to-record-a-field-memo": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "hold": "string",
+      "memo": "string",
+      "context": "string",
+      "duration": "number",
+      "levels": "number[]",
+      "items": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "saved-capture-to-named-collection": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "event": "{ id: string; title: string; date: string; place: string; photo: string; tasks: { id: string; label: string; }[]; }",
+      "images": "{}",
+      "collections": "{ id: string; name: string; }[]",
+      "target": "string",
+      "prompt": "string",
+      "saved": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "saved-poster-to-event-checklist": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "events": "{ id: string; title: string; date: string; place: string; photo: string; tasks: { id: string; label: string; }[]; }[]",
+      "selected": "string",
+      "heading": "string",
+      "checklist": "string",
+      "images": "{}",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

@@ -3315,6 +3315,16 @@
     "sha256": "7cc881b2acd5d64531e7ad83392db7d49709cc70016dcfff80099a35ccad6b50",
     "url": "https://media.betterframes.dev/component-previews/campaign-question-opener.7cc881b2acd5d64531e7.mp4"
   },
+  "/component-previews/capture-pulse-to-saved-poster.mp4": {
+    "fps": 30.0,
+    "frames": 264,
+    "sha256": "7211482029855892eb7be0af2f4834de72b8f78e77144056d439aaa637b40116",
+    "url": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.7211482029855892eb7b.mp4"
+  },
+  "/component-previews/capture-pulse-to-saved-poster.png": {
+    "sha256": "c84fdb4efad89c1295241f26d2779408ba697e87e1e63de81b5c97d991d08e4c",
+    "url": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.c84fdb4efad89c129524.png"
+  },
   "/component-previews/car-rental-app-prompt.jpg": {
     "sha256": "78c1f0c541837b6b276f3f9908ad5d4183af894f3be097c8bd2c2d75fbed9c01",
     "url": "https://media.betterframes.dev/component-previews/car-rental-app-prompt.78c1f0c541837b6b276f.jpg"
@@ -3476,6 +3486,16 @@
     "frames": 122,
     "sha256": "d302295a57ecf4bf35b59c0fd983ccbb0faece008e243e5b2bc21685d667fbbf",
     "url": "https://media.betterframes.dev/component-previews/command-launcher-intro.d302295a57ecf4bf35b5.mp4"
+  },
+  "/component-previews/completed-reminder-to-next-due.mp4": {
+    "fps": 30.0,
+    "frames": 144,
+    "sha256": "0bca5d9027208349d8f7f81a9c50a743edbb1bce3f8be587d10860eaa30d9e7c",
+    "url": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.0bca5d9027208349d8f7.mp4"
+  },
+  "/component-previews/completed-reminder-to-next-due.png": {
+    "sha256": "8753da2e28ddf1a37665fa3131e3dcd0170fb4225c0b95ccdcbe0b3f3331e92d",
+    "url": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.8753da2e28ddf1a37665.png"
   },
   "/component-previews/composer-to-sent-message--travel.mp4": {
     "fps": 25,
@@ -4256,6 +4276,16 @@
     "frames": 64,
     "sha256": "404ea6666fd7397fcf23af0e147a05502d4ea43a0d57a06c7385f334350afee4",
     "url": "https://media.betterframes.dev/component-previews/headline-to-laptop-transition.404ea6666fd7397fcf23.mp4"
+  },
+  "/component-previews/hold-to-record-a-field-memo.mp4": {
+    "fps": 30.0,
+    "frames": 451,
+    "sha256": "42572fcaf14945299a993dccb4136277f0b8ab862f9b0605c2a84239b9e41240",
+    "url": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.42572fcaf14945299a99.mp4"
+  },
+  "/component-previews/hold-to-record-a-field-memo.png": {
+    "sha256": "4b1d5460c3e2372de1559e26a42604e7fb3f3d27a2ba8c20dad9e482b5ac5ef4",
+    "url": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.4b1d5460c3e2372de155.png"
   },
   "/component-previews/image-gallery-focus.jpg": {
     "sha256": "379e8186f6d6afda423e2a53b1c2e1fb2f3294eb47ecda8bf929aff401d071eb",
@@ -5244,6 +5274,26 @@
     "frames": 66,
     "sha256": "b3a961e66139bc61b847733a0924b283dc80d3447934fc6a1835ca323647edc6",
     "url": "https://media.betterframes.dev/component-previews/save-to-collection-animation.b3a961e66139bc61b847.mp4"
+  },
+  "/component-previews/saved-capture-to-named-collection.mp4": {
+    "fps": 30.0,
+    "frames": 196,
+    "sha256": "a6dc1d84662411dfd2981875a6a71e4503f901dad5b3fd766d339239c4820eeb",
+    "url": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.a6dc1d84662411dfd298.mp4"
+  },
+  "/component-previews/saved-capture-to-named-collection.png": {
+    "sha256": "42d89347eabe86ee0e9aade282f3bc7c11c6ec340f15104e7d133fe267cb01b7",
+    "url": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.42d89347eabe86ee0e9a.png"
+  },
+  "/component-previews/saved-poster-to-event-checklist.mp4": {
+    "fps": 30.0,
+    "frames": 205,
+    "sha256": "a7a9be63f4560511aad1d8b618acd5f6a15d9bbcfd3e368e8bcd8302d9e444b5",
+    "url": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.a7a9be63f4560511aad1.mp4"
+  },
+  "/component-previews/saved-poster-to-event-checklist.png": {
+    "sha256": "78844dfcc63b185ad74439e1db4d2a6b28812c792975fddf82e851e94f3142fa",
+    "url": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.78844dfcc63b185ad744.png"
   },
   "/component-previews/scrolling-data-ruler-extended--full-sequence.mp4": {
     "fps": 29.97002997002997,
