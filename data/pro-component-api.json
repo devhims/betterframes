@@ -1777,5 +1777,82 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "document-merge-tray": {
+    "props": {
+      "documents": "{ title: string; label: string; }[]",
+      "from": "number",
+      "to": "number",
+      "dropLabel": "string",
+      "accent": "string",
+      "endColor": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "inline-letter-edit": {
+    "props": {
+      "title": "string",
+      "label": "string",
+      "original": "string",
+      "recipient": "string",
+      "subject": "string",
+      "prompt": "string",
+      "tool": "string",
+      "accent": "string",
+      "endColor": "string",
+      "background": "string",
+      "pageCount": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "photo-choice-to-exposure": {
+    "props": {
+      "image": "string",
+      "images": "{}",
+      "options": "string[]",
+      "selected": "number",
+      "label": "string",
+      "exposure": "number",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "two-pass-poster-revision": {
+    "props": {
+      "tool": "string",
+      "originalTitle": "string",
+      "title": "string",
+      "originalDate": "string",
+      "date": "string",
+      "originalTime": "string",
+      "time": "string",
+      "copyRequest": "string",
+      "artRequest": "string",
+      "description": "string",
+      "before": "string",
+      "after": "string",
+      "images": "{}",
+      "accent": "string",
+      "paper": "string",
+      "confirmation": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

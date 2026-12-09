@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "document-merge-tray": "pro",
+  "inline-letter-edit": "pro",
+  "photo-choice-to-exposure": "pro",
+  "two-pass-poster-revision": "pro"
 }

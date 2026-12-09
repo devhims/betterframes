@@ -3863,6 +3863,16 @@
     "sha256": "9d5b6d435b55e682bff68c8aa616e82f88bb05112e934d193effa24b6f41d689",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4"
   },
+  "/component-previews/document-merge-tray.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 119,
+    "sha256": "7a08855bf4df6c9ca12c8482a673cc3e1e270f0d4ad1ba21b39ab83cc6a050c6",
+    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.7a08855bf4df6c9ca12c.mp4"
+  },
+  "/component-previews/document-merge-tray.png": {
+    "sha256": "cecc4d1be76a2301fc7f563d06ed2e093c1fa952227d0c815d897c8c9341a693",
+    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.cecc4d1be76a2301fc7f.png"
+  },
   "/component-previews/drafting-grid-sweep.mp4": {
     "fps": 29.97002997002997,
     "frames": 207,
@@ -4326,6 +4336,16 @@
     "frames": 80,
     "sha256": "8eec3fb92be0fadc1877eab53db2ee866f829451e942277d0230bf39ef428aba",
     "url": "https://media.betterframes.dev/component-previews/inline-lead-counter.8eec3fb92be0fadc1877.mp4"
+  },
+  "/component-previews/inline-letter-edit.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 153,
+    "sha256": "ce3745c738d9e5f644d0d41002f7865cbd92716ed06c1c38e0687d0443d51a06",
+    "url": "https://media.betterframes.dev/component-previews/inline-letter-edit.ce3745c738d9e5f644d0.mp4"
+  },
+  "/component-previews/inline-letter-edit.png": {
+    "sha256": "ca3282f466a93186c97129370a3ad0f0f3230f626de6f7e56cfa8799a7bcb0e6",
+    "url": "https://media.betterframes.dev/component-previews/inline-letter-edit.ca3282f466a93186c971.png"
   },
   "/component-previews/integration-command-input.mp4": {
     "fps": 60,
@@ -4878,6 +4898,16 @@
     "frames": 150,
     "sha256": "e891df6fc0b084b3431177bc68ec41ed1cdc7a61f4b331265aede4628ee372a4",
     "url": "https://media.betterframes.dev/component-previews/photo-and-role-labels.e891df6fc0b084b34311.mp4"
+  },
+  "/component-previews/photo-choice-to-exposure.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 78,
+    "sha256": "af9d5957ce901b6e11451532bcb4200c58c269a5d2357efe060f0b7cddd4ef12",
+    "url": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.af9d5957ce901b6e1145.mp4"
+  },
+  "/component-previews/photo-choice-to-exposure.png": {
+    "sha256": "1fdfae027756d887cc8201c995eefcb04c965baf3ccecd288e1762728cad098c",
+    "url": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.1fdfae027756d887cc82.png"
   },
   "/component-previews/photo-collage-loader.mp4": {
     "fps": 60,
@@ -5754,6 +5784,16 @@
     "frames": 34,
     "sha256": "ce3048718ea0ce928eb8454142e41ba2cb49e23bc05f56472e6fb564f6701d1a",
     "url": "https://media.betterframes.dev/component-previews/transactional-email-toggle.ce3048718ea0ce928eb8.mp4"
+  },
+  "/component-previews/two-pass-poster-revision.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 214,
+    "sha256": "438fb20517af3e38fdf26a5ad2c7d285f0f758dc2ca129238b7f34c5836fe2f7",
+    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.438fb20517af3e38fdf2.mp4"
+  },
+  "/component-previews/two-pass-poster-revision.png": {
+    "sha256": "47910ba7a06cdafc52d4003ed33e7e56752d25da714878df8145506f620ac810",
+    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.47910ba7a06cdafc52d4.png"
   },
   "/component-previews/typewriter-text-with-caret.jpg": {
     "sha256": "cf929a422177a7c5f657bcfd42ca315f2687f558511f3c6bc89219a3456480f3",

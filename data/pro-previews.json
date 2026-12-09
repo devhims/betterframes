@@ -8767,5 +8767,274 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "document-merge-tray",
+    "name": "Document Merge Tray",
+    "type": "File organization",
+    "category": "UI Sequences",
+    "description": "A bundle of files drops into a tray and resolves into individual pages. One page lifts, moves to its new position and settles before the ordered packet comes forward.",
+    "tags": [
+      "file merge",
+      "PDF",
+      "page ordering",
+      "drag and drop",
+      "attachment",
+      "pro"
+    ],
+    "source": {
+      "id": "uouNjFuJ3QU",
+      "film": "Adobe x ChatGPT | Adobe",
+      "creator": "Adobe",
+      "page": "/films/uouNjFuJ3QU/",
+      "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+      "startFrame": 1023,
+      "endFrame": 1136,
+      "startSeconds": 42.667624999999994,
+      "endSeconds": 47.422374999999995,
+      "title": "Adobe x ChatGPT | Adobe",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "uouNjFuJ3QU",
+        "film": "Adobe x ChatGPT | Adobe",
+        "creator": "Adobe",
+        "page": "/films/uouNjFuJ3QU/",
+        "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+        "startFrame": 1023,
+        "endFrame": 1136,
+        "startSeconds": 42.667624999999994,
+        "endSeconds": 47.422374999999995,
+        "title": "Adobe x ChatGPT | Adobe",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Documents",
+      "Light UI"
+    ],
+    "motion": [
+      "Drop",
+      "Reorder",
+      "Merge"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 119,
+    "posterFrame": 78,
+    "poster": "/component-previews/document-merge-tray.png",
+    "preview": "/components/document-merge-tray/",
+    "tier": "pro",
+    "clip": "/component-previews/document-merge-tray.mp4",
+    "useCases": [
+      "Gather application pages and move the portfolio ahead of the reference letters"
+    ]
+  },
+  {
+    "id": "inline-letter-edit",
+    "name": "Inline Letter Edit",
+    "type": "Document edit",
+    "category": "UI Sequences",
+    "description": "An edit request opens a floating type toolbar over a letter. Its recipient is selected and rewritten in place before the camera pulls back to show the revised packet.",
+    "tags": [
+      "PDF editing",
+      "inline text",
+      "text selection",
+      "formatting",
+      "document packet",
+      "pro"
+    ],
+    "source": {
+      "id": "uouNjFuJ3QU",
+      "film": "Adobe x ChatGPT | Adobe",
+      "creator": "Adobe",
+      "page": "/films/uouNjFuJ3QU/",
+      "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+      "startFrame": 1137,
+      "endFrame": 1289,
+      "startSeconds": 47.422374999999995,
+      "endSeconds": 53.803749999999994,
+      "title": "Adobe x ChatGPT | Adobe",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "uouNjFuJ3QU",
+        "film": "Adobe x ChatGPT | Adobe",
+        "creator": "Adobe",
+        "page": "/films/uouNjFuJ3QU/",
+        "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+        "startFrame": 1137,
+        "endFrame": 1289,
+        "startSeconds": 47.422374999999995,
+        "endSeconds": 53.803749999999994,
+        "title": "Adobe x ChatGPT | Adobe",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Documents",
+      "Light UI"
+    ],
+    "motion": [
+      "Select",
+      "Type",
+      "Pull back"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 153,
+    "posterFrame": 99,
+    "poster": "/component-previews/inline-letter-edit.png",
+    "preview": "/components/inline-letter-edit/",
+    "tier": "pro",
+    "clip": "/component-previews/inline-letter-edit.mp4",
+    "useCases": [
+      "Personalize a form letter while retaining its typesetting and surrounding pages"
+    ]
+  },
+  {
+    "id": "photo-choice-to-exposure",
+    "name": "Photo Choice to Exposure",
+    "type": "Image edit",
+    "category": "UI Sequences",
+    "description": "Two treatments of the same photograph appear side by side. The chosen one expands, its exposure control opens and the pointer brightens the image before the result settles.",
+    "tags": [
+      "exposure",
+      "photo treatment",
+      "slider",
+      "image comparison",
+      "pro"
+    ],
+    "source": {
+      "id": "uouNjFuJ3QU",
+      "film": "Adobe x ChatGPT | Adobe",
+      "creator": "Adobe",
+      "page": "/films/uouNjFuJ3QU/",
+      "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+      "startFrame": 249,
+      "endFrame": 317,
+      "startSeconds": 10.385375,
+      "endSeconds": 13.26325,
+      "title": "Adobe x ChatGPT | Adobe",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "uouNjFuJ3QU",
+        "film": "Adobe x ChatGPT | Adobe",
+        "creator": "Adobe",
+        "page": "/films/uouNjFuJ3QU/",
+        "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+        "startFrame": 249,
+        "endFrame": 317,
+        "startSeconds": 10.385375,
+        "endSeconds": 13.26325,
+        "title": "Adobe x ChatGPT | Adobe",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Photography"
+    ],
+    "motion": [
+      "Select",
+      "Expand",
+      "Adjust"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 78,
+    "posterFrame": 50,
+    "poster": "/component-previews/photo-choice-to-exposure.png",
+    "preview": "/components/photo-choice-to-exposure/",
+    "tier": "pro",
+    "clip": "/component-previews/photo-choice-to-exposure.mp4",
+    "useCases": [
+      "Compare two grades of a portrait and brighten the one selected"
+    ]
+  },
+  {
+    "id": "two-pass-poster-revision",
+    "name": "Two-Pass Poster Revision",
+    "type": "Poster edit",
+    "category": "Agents & Prompts",
+    "description": "A prompt changes the title and event details in a poster. The camera moves to its picture, a second prompt swaps the photograph and the full revised poster returns.",
+    "tags": [
+      "poster revision",
+      "art direction",
+      "prompt",
+      "typesetting",
+      "image replacement",
+      "pro"
+    ],
+    "source": {
+      "id": "uouNjFuJ3QU",
+      "film": "Adobe x ChatGPT | Adobe",
+      "creator": "Adobe",
+      "page": "/films/uouNjFuJ3QU/",
+      "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+      "startFrame": 641,
+      "endFrame": 854,
+      "startSeconds": 26.735041666666664,
+      "endSeconds": 35.660624999999996,
+      "title": "Adobe x ChatGPT | Adobe",
+      "company": "Adobe"
+    },
+    "sources": [
+      {
+        "id": "uouNjFuJ3QU",
+        "film": "Adobe x ChatGPT | Adobe",
+        "creator": "Adobe",
+        "page": "/films/uouNjFuJ3QU/",
+        "video": "https://www.youtube.com/watch?v=uouNjFuJ3QU",
+        "startFrame": 641,
+        "endFrame": 854,
+        "startSeconds": 26.735041666666664,
+        "endSeconds": 35.660624999999996,
+        "title": "Adobe x ChatGPT | Adobe",
+        "company": "Adobe"
+      }
+    ],
+    "appearance": [
+      "Poster",
+      "Photography"
+    ],
+    "motion": [
+      "Replace",
+      "Push in",
+      "Pull back"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 23.976023976023978,
+    "frames": 214,
+    "posterFrame": 177,
+    "poster": "/component-previews/two-pass-poster-revision.png",
+    "preview": "/components/two-pass-poster-revision/",
+    "tier": "pro",
+    "clip": "/component-previews/two-pass-poster-revision.mp4",
+    "useCases": [
+      "Demonstrate revising the copy and hero image of an event poster independently"
+    ]
   }
 ]
