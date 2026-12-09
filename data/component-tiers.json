@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "batch-changes-into-clean-copy": "pro",
+  "finding-to-linked-interview-notes": "pro",
+  "selected-metric-to-margin-comment": "pro",
+  "workflow-stages-to-draft-review": "pro"
 }

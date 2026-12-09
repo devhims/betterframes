@@ -1777,5 +1777,97 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "batch-changes-into-clean-copy": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "tint": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "oldLabel": "string",
+      "lines": "{ id: string; text: string; }[]",
+      "changes": "{ id: string; replacement: string; }[]",
+      "decision": "string",
+      "accept": "string",
+      "reject": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "finding-to-linked-interview-notes": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "tint": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "focus": "string",
+      "themes": "{ id: string; name: string; summary: string; }[]",
+      "notes": "{ theme: string; author: string; site: string; quote: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selected-metric-to-margin-comment": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "tint": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "lines": "{ id: string; prefix: string; value: string; suffix: string; }[]",
+      "target": "string",
+      "author": "string",
+      "comment": "string",
+      "action": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "workflow-stages-to-draft-review": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "accent": "string",
+      "tint": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "brief": "string",
+      "request": "string",
+      "stages": "string[]",
+      "sections": "{ heading: string; body: string; }[]",
+      "approval": "string",
+      "alternative": "string",
+      "decision": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
