@@ -8767,5 +8767,389 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "analysis-budget-to-activity-badge",
+    "name": "Analysis Budget to Activity Badge",
+    "type": "Usage disclosure",
+    "category": "Product UI & Devices",
+    "description": "The selected job shows its cost and available balance. Starting it leaves a badge on the workspace. Expanding the badge names the same service and app and gives the remaining time.",
+    "tags": [
+      "usage disclosure",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "XpSw0s3Kr3A",
+      "film": "Introducing Nothing OS 4.0",
+      "creator": "Nothing",
+      "page": "/films/XpSw0s3Kr3A/",
+      "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+      "startFrame": 1551,
+      "endFrame": 1763,
+      "startSeconds": 51.7,
+      "endSeconds": 58.8,
+      "title": "Introducing Nothing OS 4.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "XpSw0s3Kr3A",
+        "film": "Introducing Nothing OS 4.0",
+        "creator": "Nothing",
+        "page": "/films/XpSw0s3Kr3A/",
+        "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+        "startFrame": 1551,
+        "endFrame": 1763,
+        "startSeconds": 51.7,
+        "endSeconds": 58.8,
+        "title": "Introducing Nothing OS 4.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Analysis receipt",
+      "Activity badge"
+    ],
+    "motion": [
+      "Start",
+      "Return",
+      "Inspect"
+    ],
+    "roles": [
+      "Usage disclosure"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 213,
+    "posterFrame": 158,
+    "poster": "/component-previews/analysis-budget-to-activity-badge.png",
+    "preview": "/components/analysis-budget-to-activity-badge/",
+    "tier": "pro",
+    "clip": "/component-previews/analysis-budget-to-activity-badge.mp4",
+    "useCases": [
+      "Disclose how many minutes an analysis consumes and identify the service running it"
+    ]
+  },
+  {
+    "id": "night-surface-to-deeper-black",
+    "name": "Night Surface to Deeper Black",
+    "type": "Appearance setting",
+    "category": "Product UI & Devices",
+    "description": "The main night control stays on while a second switch deepens the working surface. With the main setting off, the secondary switch stays inactive.",
+    "tags": [
+      "appearance setting",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "XpSw0s3Kr3A",
+      "film": "Introducing Nothing OS 4.0",
+      "creator": "Nothing",
+      "page": "/films/XpSw0s3Kr3A/",
+      "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+      "startFrame": 1047,
+      "endFrame": 1175,
+      "startSeconds": 34.9,
+      "endSeconds": 39.2,
+      "title": "Introducing Nothing OS 4.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "XpSw0s3Kr3A",
+        "film": "Introducing Nothing OS 4.0",
+        "creator": "Nothing",
+        "page": "/films/XpSw0s3Kr3A/",
+        "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+        "startFrame": 1047,
+        "endFrame": 1175,
+        "startSeconds": 34.9,
+        "endSeconds": 39.2,
+        "title": "Introducing Nothing OS 4.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Two switches",
+      "Live surface"
+    ],
+    "motion": [
+      "Select",
+      "Darken",
+      "Hold"
+    ],
+    "roles": [
+      "Appearance setting"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 129,
+    "posterFrame": 77,
+    "poster": "/component-previews/night-surface-to-deeper-black.png",
+    "preview": "/components/night-surface-to-deeper-black/",
+    "tier": "pro",
+    "clip": "/component-previews/night-surface-to-deeper-black.mp4",
+    "useCases": [
+      "Demonstrate a second darkness setting on an already dark instrument"
+    ]
+  },
+  {
+    "id": "resize-controls-into-quick-panel",
+    "name": "Resize Controls into Quick Panel",
+    "type": "Control layout",
+    "category": "Product UI & Devices",
+    "description": "Compact controls expand together, then take individually assigned sizes. Their glyphs, values and IDs travel into the selected slots as the surrounding panel appears.",
+    "tags": [
+      "control layout",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "XpSw0s3Kr3A",
+      "film": "Introducing Nothing OS 4.0",
+      "creator": "Nothing",
+      "page": "/films/XpSw0s3Kr3A/",
+      "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+      "startFrame": 833,
+      "endFrame": 1046,
+      "startSeconds": 27.766666666666666,
+      "endSeconds": 34.9,
+      "title": "Introducing Nothing OS 4.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "XpSw0s3Kr3A",
+        "film": "Introducing Nothing OS 4.0",
+        "creator": "Nothing",
+        "page": "/films/XpSw0s3Kr3A/",
+        "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+        "startFrame": 833,
+        "endFrame": 1046,
+        "startSeconds": 27.766666666666666,
+        "endSeconds": 34.9,
+        "title": "Introducing Nothing OS 4.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Control tiles",
+      "Compact panel"
+    ],
+    "motion": [
+      "Expand",
+      "Resize",
+      "Dock"
+    ],
+    "roles": [
+      "Control layout"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 214,
+    "posterFrame": 164,
+    "poster": "/component-previews/resize-controls-into-quick-panel.png",
+    "preview": "/components/resize-controls-into-quick-panel/",
+    "tier": "pro",
+    "clip": "/component-previews/resize-controls-into-quick-panel.mp4",
+    "useCases": [
+      "Stage three instrument controls separately and carry their values into a compact panel"
+    ]
+  },
+  {
+    "id": "selected-swatch-to-tonal-scale",
+    "name": "Selected Swatch to Tonal Scale",
+    "type": "Palette expansion",
+    "category": "Product UI & Devices",
+    "description": "A chosen swatch expands from its place in the palette. Equal steps interpolate from light through that ink to dark. The middle then loses its hue as the neutral scale takes over.",
+    "tags": [
+      "palette expansion",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "XpSw0s3Kr3A",
+      "film": "Introducing Nothing OS 4.0",
+      "creator": "Nothing",
+      "page": "/films/XpSw0s3Kr3A/",
+      "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+      "startFrame": 406,
+      "endFrame": 542,
+      "startSeconds": 13.533333333333333,
+      "endSeconds": 18.1,
+      "title": "Introducing Nothing OS 4.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "XpSw0s3Kr3A",
+        "film": "Introducing Nothing OS 4.0",
+        "creator": "Nothing",
+        "page": "/films/XpSw0s3Kr3A/",
+        "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+        "startFrame": 406,
+        "endFrame": 542,
+        "startSeconds": 13.533333333333333,
+        "endSeconds": 18.1,
+        "title": "Introducing Nothing OS 4.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Color chips",
+      "Tonal ramp"
+    ],
+    "motion": [
+      "Select",
+      "Fan",
+      "Desaturate"
+    ],
+    "roles": [
+      "Palette expansion"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 137,
+    "posterFrame": 81,
+    "poster": "/component-previews/selected-swatch-to-tonal-scale.png",
+    "preview": "/components/selected-swatch-to-tonal-scale/",
+    "tier": "pro",
+    "clip": "/component-previews/selected-swatch-to-tonal-scale.mp4",
+    "useCases": [
+      "Show how one chosen ink becomes a series of print tones and an equivalent neutral scale"
+    ]
+  },
+  {
+    "id": "usage-line-to-share-steps",
+    "name": "Usage Line to Share Steps",
+    "type": "Data reveal",
+    "category": "Data & Diagrams",
+    "description": "A single mark spreads into adjoining equal-width segments. Each height follows its share of total usage. Matching legend colors and percentages explain the resulting steps before they dock into a report.",
+    "tags": [
+      "data reveal",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "XpSw0s3Kr3A",
+      "film": "Introducing Nothing OS 4.0",
+      "creator": "Nothing",
+      "page": "/films/XpSw0s3Kr3A/",
+      "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+      "startFrame": 1764,
+      "endFrame": 1871,
+      "startSeconds": 58.8,
+      "endSeconds": 62.4,
+      "title": "Introducing Nothing OS 4.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "XpSw0s3Kr3A",
+        "film": "Introducing Nothing OS 4.0",
+        "creator": "Nothing",
+        "page": "/films/XpSw0s3Kr3A/",
+        "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+        "startFrame": 1764,
+        "endFrame": 1871,
+        "startSeconds": 58.8,
+        "endSeconds": 62.4,
+        "title": "Introducing Nothing OS 4.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Stepped chart",
+      "Share legend"
+    ],
+    "motion": [
+      "Extend",
+      "Separate",
+      "Settle"
+    ],
+    "roles": [
+      "Data reveal"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 108,
+    "posterFrame": 70,
+    "poster": "/component-previews/usage-line-to-share-steps.png",
+    "preview": "/components/usage-line-to-share-steps/",
+    "tier": "pro",
+    "clip": "/component-previews/usage-line-to-share-steps.mp4",
+    "useCases": [
+      "Turn one usage line into a breakdown of how much processing each service used"
+    ]
+  },
+  {
+    "id": "wire-digits-to-docked-readout",
+    "name": "Wire Digits to Docked Readout",
+    "type": "Numeral transition",
+    "category": "Kinetic Typography",
+    "description": "Two oversized single-stroke numerals roll. The group widens as more positions appear, gains stroke weight and docks on a small instrument with the supplied digits in the original order.",
+    "tags": [
+      "numeral transition",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "XpSw0s3Kr3A",
+      "film": "Introducing Nothing OS 4.0",
+      "creator": "Nothing",
+      "page": "/films/XpSw0s3Kr3A/",
+      "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+      "startFrame": 77,
+      "endFrame": 310,
+      "startSeconds": 2.566666666666667,
+      "endSeconds": 10.366666666666667,
+      "title": "Introducing Nothing OS 4.0",
+      "company": "Nothing"
+    },
+    "sources": [
+      {
+        "id": "XpSw0s3Kr3A",
+        "film": "Introducing Nothing OS 4.0",
+        "creator": "Nothing",
+        "page": "/films/XpSw0s3Kr3A/",
+        "video": "https://www.youtube.com/watch?v=XpSw0s3Kr3A",
+        "startFrame": 77,
+        "endFrame": 310,
+        "startSeconds": 2.566666666666667,
+        "endSeconds": 10.366666666666667,
+        "title": "Introducing Nothing OS 4.0",
+        "company": "Nothing"
+      }
+    ],
+    "appearance": [
+      "Wire numerals",
+      "Readout face"
+    ],
+    "motion": [
+      "Roll",
+      "Thicken",
+      "Dock"
+    ],
+    "roles": [
+      "Numeral transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 234,
+    "posterFrame": 102,
+    "poster": "/component-previews/wire-digits-to-docked-readout.png",
+    "preview": "/components/wire-digits-to-docked-readout/",
+    "tier": "pro",
+    "clip": "/component-previews/wire-digits-to-docked-readout.mp4",
+    "useCases": [
+      "Roll large wire numerals into a steady four-digit instrument reading"
+    ]
   }
 ]

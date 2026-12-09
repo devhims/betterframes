@@ -1777,5 +1777,128 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "analysis-budget-to-activity-badge": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "jobs": "{ id: string; app: string; engine: string; cost: number; }[]",
+      "selected": "string",
+      "balance": "number",
+      "unit": "string",
+      "start": "string",
+      "unavailable": "string",
+      "insufficient": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "night-surface-to-deeper-black": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "baseLabel": "string",
+      "deepLabel": "string",
+      "marker": "string",
+      "night": "string",
+      "deep": "string",
+      "nightEnabled": "boolean",
+      "extraEnabled": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "resize-controls-into-quick-panel": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "controls": "{ id: string; name: string; icon: string; state: string; }[]",
+      "slots": "{ id: string; size: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selected-swatch-to-tonal-scale": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "colors": "{ id: string; hex: string; }[]",
+      "selected": "string",
+      "light": "string",
+      "dark": "string",
+      "neutral": "string",
+      "steps": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "usage-line-to-share-steps": {
+    "props": {
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "period": "string",
+      "empty": "string",
+      "usage": "{ name: string; amount: number; color: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "wire-digits-to-docked-readout": {
+    "props": {
+      "value": "string",
+      "label": "string",
+      "paper": "string",
+      "ink": "string",
+      "caseColor": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
