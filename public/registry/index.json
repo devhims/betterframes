@@ -27432,6 +27432,269 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "floating-answer-to-itinerary",
+      "name": "Floating Answer to Itinerary",
+      "type": "Assistant conversation",
+      "category": "Agents & Prompts",
+      "description": "A search field lifts off a small phone. The typed question compacts above a floating answer, then a follow-up moves to the top as a structured list takes its place.",
+      "tags": [
+        "search assistant",
+        "answer card",
+        "follow-up",
+        "itinerary",
+        "pro"
+      ],
+      "source": {
+        "id": "XZzaZE_ameI",
+        "film": "Opera for Android, Redesigned",
+        "creator": "Opera",
+        "page": "/films/XZzaZE_ameI/",
+        "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+        "startFrame": 425,
+        "endFrame": 710,
+        "startSeconds": 17,
+        "endSeconds": 28.44,
+        "title": "Opera for Android, Redesigned",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "XZzaZE_ameI",
+          "film": "Opera for Android, Redesigned",
+          "creator": "Opera",
+          "page": "/films/XZzaZE_ameI/",
+          "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+          "startFrame": 425,
+          "endFrame": 710,
+          "startSeconds": 17,
+          "endSeconds": 28.44,
+          "title": "Opera for Android, Redesigned",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Floating cards",
+        "Mobile device"
+      ],
+      "motion": [
+        "Lift",
+        "Stack",
+        "Replace"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 286,
+      "posterFrame": 185,
+      "poster": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.f3d5f861a1f69f37c62e.png",
+      "preview": "/components/floating-answer-to-itinerary/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.ee3d4f3e472aee98ca35.mp4",
+      "useCases": [
+        "Turn a reader’s general question into an ordered visit schedule"
+      ]
+    },
+    {
+      "id": "tab-list-grid-and-history",
+      "name": "Tab List, Grid and History",
+      "type": "Mobile tab manager",
+      "category": "Product UI & Devices",
+      "description": "A stack of open tabs expands into two columns of miniature pages. The toolbar opens a recent-history sheet above the same grid, preserving the identity and order of each tab.",
+      "tags": [
+        "tab switcher",
+        "list to grid",
+        "recent pages",
+        "mobile navigation",
+        "pro"
+      ],
+      "source": {
+        "id": "XZzaZE_ameI",
+        "film": "Opera for Android, Redesigned",
+        "creator": "Opera",
+        "page": "/films/XZzaZE_ameI/",
+        "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+        "startFrame": 933,
+        "endFrame": 1048,
+        "startSeconds": 37.32,
+        "endSeconds": 41.96,
+        "title": "Opera for Android, Redesigned",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "XZzaZE_ameI",
+          "film": "Opera for Android, Redesigned",
+          "creator": "Opera",
+          "page": "/films/XZzaZE_ameI/",
+          "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+          "startFrame": 933,
+          "endFrame": 1048,
+          "startSeconds": 37.32,
+          "endSeconds": 41.96,
+          "title": "Opera for Android, Redesigned",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Mobile device",
+        "Tab thumbnails"
+      ],
+      "motion": [
+        "Reflow",
+        "Expand",
+        "Open sheet"
+      ],
+      "roles": [
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 116,
+      "posterFrame": 68,
+      "poster": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.cd8c10f971ae9812842c.png",
+      "preview": "/components/tab-list-grid-and-history/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.8d0b55630d269197c51a.mp4",
+      "useCases": [
+        "Show how a mobile reference library switches from titles to previews and recovers recent pages"
+      ]
+    },
+    {
+      "id": "wallpaper-rail-through-phone",
+      "name": "Wallpaper Rail Through Phone",
+      "type": "Theme selection",
+      "category": "Product UI & Devices",
+      "description": "Portrait wallpaper cards slide behind a stationary handset frame. Each card becomes the live home screen when centered, and the wider background takes on its colors.",
+      "tags": [
+        "theme picker",
+        "phone wallpaper",
+        "horizontal rail",
+        "personalization",
+        "pro"
+      ],
+      "source": {
+        "id": "XZzaZE_ameI",
+        "film": "Opera for Android, Redesigned",
+        "creator": "Opera",
+        "page": "/films/XZzaZE_ameI/",
+        "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+        "startFrame": 143,
+        "endFrame": 269,
+        "startSeconds": 5.72,
+        "endSeconds": 10.8,
+        "title": "Opera for Android, Redesigned",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "XZzaZE_ameI",
+          "film": "Opera for Android, Redesigned",
+          "creator": "Opera",
+          "page": "/films/XZzaZE_ameI/",
+          "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+          "startFrame": 143,
+          "endFrame": 269,
+          "startSeconds": 5.72,
+          "endSeconds": 10.8,
+          "title": "Opera for Android, Redesigned",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Wallpapers",
+        "Mobile device"
+      ],
+      "motion": [
+        "Slide",
+        "Preview",
+        "Apply"
+      ],
+      "roles": [
+        "Feature reveal",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 127,
+      "posterFrame": 64,
+      "poster": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.e391319080e4d60b9dae.png",
+      "preview": "/components/wallpaper-rail-through-phone/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.54bf39258e7014cbcdce.mp4",
+      "useCases": [
+        "Preview three trail guide themes without losing the live home-screen controls"
+      ]
+    },
+    {
+      "id": "weather-chip-to-forecast",
+      "name": "Weather Chip to Forecast",
+      "type": "Mobile widget",
+      "category": "Product UI & Devices",
+      "description": "A compact weather chip opens into a full-height forecast with falling rain, local conditions and a warning. The camera tilts the expanded handset while the weather stays in motion.",
+      "tags": [
+        "weather widget",
+        "forecast",
+        "rain",
+        "mobile alert",
+        "pro"
+      ],
+      "source": {
+        "id": "XZzaZE_ameI",
+        "film": "Opera for Android, Redesigned",
+        "creator": "Opera",
+        "page": "/films/XZzaZE_ameI/",
+        "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+        "startFrame": 272,
+        "endFrame": 376,
+        "startSeconds": 10.88,
+        "endSeconds": 15.08,
+        "title": "Opera for Android, Redesigned",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "XZzaZE_ameI",
+          "film": "Opera for Android, Redesigned",
+          "creator": "Opera",
+          "page": "/films/XZzaZE_ameI/",
+          "video": "https://www.youtube.com/watch?v=XZzaZE_ameI",
+          "startFrame": 272,
+          "endFrame": 376,
+          "startSeconds": 10.88,
+          "endSeconds": 15.08,
+          "title": "Opera for Android, Redesigned",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Weather",
+        "Phone"
+      ],
+      "motion": [
+        "Tap",
+        "Expand",
+        "Tilt"
+      ],
+      "roles": [
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 105,
+      "posterFrame": 75,
+      "poster": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.d6c7ad6237461efb3ac1.png",
+      "preview": "/components/weather-chip-to-forecast/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.69afb684b8360a04cce3.mp4",
+      "useCases": [
+        "Explain how a trail forecast expands from an unobtrusive weather chip"
+      ]
     }
   ]
 }

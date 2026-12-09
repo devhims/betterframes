@@ -569,5 +569,127 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "XZzaZE_ameI": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.92,
+        "name": "Opening headline",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal can present the introductory text.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 1.92,
+        "end": 3.92,
+        "name": "Handset introduction",
+        "decision": "Reuse",
+        "note": "Perspective Device Tilt covers the portrait product entrance.",
+        "preview": "/components/perspective-device-tilt/"
+      },
+      {
+        "start": 3.92,
+        "end": 5.72,
+        "name": "Simple by default title",
+        "decision": "Reuse",
+        "note": "The static title shares the opening typography."
+      },
+      {
+        "start": 5.72,
+        "end": 10.8,
+        "name": "Wallpaper Rail Through Phone",
+        "decision": "Built",
+        "note": "The frame stays centered while the rail moves behind it. The selected skin also supplies the blurred surrounding color.",
+        "preview": "/components/wallpaper-rail-through-phone/",
+        "pick": true,
+        "editorialUse": "Preview three trail guide themes without losing the live home-screen controls",
+        "closestMatch": "Avatar Accessory Carousel"
+      },
+      {
+        "start": 10.8,
+        "end": 10.88,
+        "name": "Live home screen",
+        "decision": "Skip",
+        "note": "The chosen theme holds briefly before the weather chip is tapped."
+      },
+      {
+        "start": 10.88,
+        "end": 15.08,
+        "name": "Weather Chip to Forecast",
+        "decision": "Built",
+        "note": "The small chip opens into the forecast. Diagonal rain continues inside the expanded handset as it tilts.",
+        "preview": "/components/weather-chip-to-forecast/",
+        "pick": true,
+        "editorialUse": "Explain how a trail forecast expands from an unobtrusive weather chip",
+        "closestMatch": "Inline Calendar Popover"
+      },
+      {
+        "start": 15.08,
+        "end": 17.0,
+        "name": "Search title",
+        "decision": "Reuse",
+        "note": "The centered two-line title uses the opening headline treatment."
+      },
+      {
+        "start": 17.0,
+        "end": 28.44,
+        "name": "Floating Answer to Itinerary",
+        "decision": "Built",
+        "note": "The first question moves above its answer. The follow-up takes the top position when the structured list arrives.",
+        "preview": "/components/floating-answer-to-itinerary/",
+        "pick": true,
+        "editorialUse": "Turn a reader’s general question into an ordered visit schedule",
+        "closestMatch": "AI Prompt and Response"
+      },
+      {
+        "start": 28.44,
+        "end": 36.24,
+        "name": "News feed and quick-access directory",
+        "decision": "Reuse",
+        "note": "Desktop Image Gallery and Tool Directory Icon Grid cover the scrolling article previews and shortcut tiles.",
+        "preview": "/components/desktop-image-gallery/"
+      },
+      {
+        "start": 36.24,
+        "end": 37.32,
+        "name": "Tab manager introduction",
+        "decision": "Reuse",
+        "note": "The two-line headline returns before the tab control is pressed."
+      },
+      {
+        "start": 37.32,
+        "end": 41.96,
+        "name": "Tab List, Grid and History",
+        "decision": "Built",
+        "note": "The same colored tab labels move from one list into two thumbnail columns. History opens over the visible grid.",
+        "preview": "/components/tab-list-grid-and-history/",
+        "pick": true,
+        "editorialUse": "Show how a mobile reference library switches from titles to previews and recovers recent pages",
+        "closestMatch": "Desktop Image Gallery"
+      },
+      {
+        "start": 41.96,
+        "end": 44.0,
+        "name": "Closing invitation",
+        "decision": "Reuse",
+        "note": "The same centered typography carries the closing copy."
+      },
+      {
+        "start": 44.0,
+        "end": 46.52,
+        "name": "Final phone presentation",
+        "decision": "Reuse",
+        "note": "The wallpaper rail can hold the chosen theme inside its frame."
+      },
+      {
+        "start": 46.52,
+        "end": 49.16,
+        "name": "Download and wordmark",
+        "decision": "Skip",
+        "note": "The closing card uses an Opera-specific lockup and marketplace badge."
+      }
+    ]
   }
 }

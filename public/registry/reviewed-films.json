@@ -484,6 +484,19 @@
     ]
   },
   {
+    "id": "XZzaZE_ameI",
+    "title": "Opera for Android, Redesigned",
+    "company": "Opera",
+    "page": "/films/XZzaZE_ameI/",
+    "scope": "Source shot review",
+    "components": [
+      "floating-answer-to-itinerary",
+      "tab-list-grid-and-history",
+      "wallpaper-rail-through-phone",
+      "weather-chip-to-forecast"
+    ]
+  },
+  {
     "id": "v2-launch",
     "title": "Product launch",
     "scope": "Film with extracted components",

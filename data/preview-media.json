@@ -4127,6 +4127,16 @@
     "sha256": "9b1a6bda5f6c07a6610204b4c804fe8414133a4f33f809903f448d9f048eba22",
     "url": "https://media.betterframes.dev/component-previews/flip-out-poster-fan.9b1a6bda5f6c07a66102.mp4"
   },
+  "/component-previews/floating-answer-to-itinerary.mp4": {
+    "fps": 25.0,
+    "frames": 286,
+    "sha256": "ee3d4f3e472aee98ca35fb3b6212bff346a5230f502b18a5909bddb1cbaf6f31",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.ee3d4f3e472aee98ca35.mp4"
+  },
+  "/component-previews/floating-answer-to-itinerary.png": {
+    "sha256": "f3d5f861a1f69f37c62e843f08c2374b960ecfa68c02e91290e7b0a06fd71e71",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.f3d5f861a1f69f37c62e.png"
+  },
   "/component-previews/flowing-ribbon-background.jpg": {
     "sha256": "34d66ba9c2e0c0802d2df33698d29854eb9b0d194159e6fd2b816322b3a88410",
     "url": "https://media.betterframes.dev/component-previews/flowing-ribbon-background.34d66ba9c2e0c0802d2d.jpg"
@@ -5605,6 +5615,16 @@
     "sha256": "8ed640ea9e7cf3f18dd4f5700b587b3b77cee9ba538e554b0bc0b8f679fd28f7",
     "url": "https://media.betterframes.dev/component-previews/symbol-turn-end-card.8ed640ea9e7cf3f18dd4.png"
   },
+  "/component-previews/tab-list-grid-and-history.mp4": {
+    "fps": 25.0,
+    "frames": 116,
+    "sha256": "8d0b55630d269197c51a45d778f83d681522e4e11df5aee4a3f0bec84af882e3",
+    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.8d0b55630d269197c51a.mp4"
+  },
+  "/component-previews/tab-list-grid-and-history.png": {
+    "sha256": "cd8c10f971ae9812842cf65ca22e41859b372240fd3f4ee8d809601cbaf0e30c",
+    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.cd8c10f971ae9812842c.png"
+  },
   "/component-previews/task-card-conveyor.mp4": {
     "fps": 30,
     "frames": 231,
@@ -5937,6 +5957,16 @@
     "sha256": "b83ac2a2a402c419a4bae9bda6084830cb62bf0c85867ccacacafc6e2789625c",
     "url": "https://media.betterframes.dev/component-previews/virtual-clock-jump.b83ac2a2a402c419a4ba.png"
   },
+  "/component-previews/wallpaper-rail-through-phone.mp4": {
+    "fps": 25.0,
+    "frames": 127,
+    "sha256": "54bf39258e7014cbcdcef0f0e804b6546ad1f81e968c7a01afa672096fe7be8b",
+    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.54bf39258e7014cbcdce.mp4"
+  },
+  "/component-previews/wallpaper-rail-through-phone.png": {
+    "sha256": "e391319080e4d60b9daeeba0ee2b92943ebf5cb29a7695cfab1deecedd07193b",
+    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.e391319080e4d60b9dae.png"
+  },
   "/component-previews/warm-replica-routing-panel.jpg": {
     "sha256": "5b167c70268469e7e99b47e8fc0535680480a9186d6306d3416ffb2718595714",
     "url": "https://media.betterframes.dev/component-previews/warm-replica-routing-panel.5b167c70268469e7e99b.jpg"
@@ -5946,6 +5976,16 @@
     "frames": 80,
     "sha256": "ca1aac7b8b5ec1f7b6ec23f1345076f0dd4c81490b21eb99b893ec6efa4a2e54",
     "url": "https://media.betterframes.dev/component-previews/warm-replica-routing-panel.ca1aac7b8b5ec1f7b6ec.mp4"
+  },
+  "/component-previews/weather-chip-to-forecast.mp4": {
+    "fps": 25.0,
+    "frames": 105,
+    "sha256": "69afb684b8360a04cce3e9ec7eff5a73a75d6dc3dfa56800d873952d67bcb647",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.69afb684b8360a04cce3.mp4"
+  },
+  "/component-previews/weather-chip-to-forecast.png": {
+    "sha256": "d6c7ad6237461efb3ac1a7d426953e8c62972ff7fa763de56549e12bc0e5d5d5",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.d6c7ad6237461efb3ac1.png"
   },
   "/component-previews/website-gallery-zoom-out.mp4": {
     "fps": 25,

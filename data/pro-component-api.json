@@ -1777,5 +1777,74 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "floating-answer-to-itinerary": {
+    "props": {
+      "question": "string",
+      "answer": "string",
+      "followup": "string",
+      "items": "string[]",
+      "left": "string",
+      "right": "string",
+      "sheen": "string",
+      "outline": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "tab-list-grid-and-history": {
+    "props": {
+      "tabs": "string[]",
+      "history": "string[]",
+      "palette": "string[]",
+      "left": "string",
+      "right": "string",
+      "sheen": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "wallpaper-rail-through-phone": {
+    "props": {
+      "themes": "({ image: string; mono?: undefined; } | { image: string; mono: boolean; })[]",
+      "start": "number",
+      "title": "string",
+      "shortcuts": "string[]",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "weather-chip-to-forecast": {
+    "props": {
+      "place": "string",
+      "temperature": "string",
+      "condition": "string",
+      "range": "string",
+      "advisory": "string",
+      "rain": "boolean",
+      "sky": "string",
+      "left": "string",
+      "right": "string",
+      "sheen": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
