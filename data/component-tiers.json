@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "business-listing-to-claim-receipt": "pro",
+  "discovery-topic-to-profile-revision": "pro",
+  "product-file-to-published-shelf": "pro",
+  "shop-guidance-to-matched-product": "pro"
 }

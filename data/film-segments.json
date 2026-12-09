@@ -569,5 +569,109 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "Z9k5oI3Paoc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.7333333333333334,
+        "name": "Business names roll into the opening claim",
+        "decision": "Reuse",
+        "note": "Rolling Word Slot supplies the changing merchant names between two fixed lines. Orbiting Integration Icons supplies surrounding objects on their own layer.",
+        "preview": "/components/rolling-word-slot/"
+      },
+      {
+        "start": 3.7333333333333334,
+        "end": 7.833333333333333,
+        "name": "Business Listing to Claim Receipt",
+        "decision": "Built",
+        "note": "A listing shows the shop banner, site and contact address before the claim. The receipt names the same merchant and provides its management action when the approved claim ID matches.",
+        "preview": "/components/business-listing-to-claim-receipt/",
+        "pick": true,
+        "editorialUse": "Carry one merchant identity from a public profile into its claim confirmation",
+        "closestMatch": "App Connection Checklist"
+      },
+      {
+        "start": 7.833333333333333,
+        "end": 9.866666666666667,
+        "name": "Keep information current",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the intertitle.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 9.866666666666667,
+        "end": 13.866666666666667,
+        "name": "Move through shop information",
+        "decision": "Reuse",
+        "note": "Stacked Panel Reveal supplies the succession of about, contact and opening-hours panels with editable field values.",
+        "preview": "/components/stacked-panel-reveal/"
+      },
+      {
+        "start": 13.866666666666667,
+        "end": 20.666666666666668,
+        "name": "Product File to Published Shelf",
+        "decision": "Built",
+        "note": "A supplied JSON feed is parsed into priced preview rows. A longer list scrolls before confirmation. The last three valid records retain their images, names and currencies in the published shelf. Invalid files stay in the review step.",
+        "preview": "/components/product-file-to-published-shelf/",
+        "pick": true,
+        "editorialUse": "Preview the product IDs and prices in a file, then publish the same items as storefront cards",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 20.666666666666668,
+        "end": 22.766666666666666,
+        "name": "Answer from supplied information",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the feature promise.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 22.766666666666666,
+        "end": 31.966666666666665,
+        "name": "Shop Guidance to Matched Product",
+        "decision": "Built",
+        "note": "The selected catalog is visible in setup. A customer question supplies a category, currency and strict price ceiling. Only eligible published products appear in the answer, and the opened detail uses that product’s image and price.",
+        "preview": "/components/shop-guidance-to-matched-product/",
+        "pick": true,
+        "editorialUse": "Show which products a published merchant guide can recommend for the shopper’s stated budget",
+        "closestMatch": "Context to Draft"
+      },
+      {
+        "start": 31.966666666666665,
+        "end": 34.53333333333333,
+        "name": "Discovery analytics introduction",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the two-line topic transition.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 34.53333333333333,
+        "end": 40.96666666666667,
+        "name": "Discovery Topic to Profile Revision",
+        "decision": "Built",
+        "note": "A summary gives way to a proportional topic ring and rows. The selected topic stays highlighted beside the editor. Saving a matching revision changes the profile description while all topic counts stay fixed.",
+        "preview": "/components/discovery-topic-to-profile-revision/",
+        "pick": true,
+        "editorialUse": "Keep the selected discovery topic visible while the merchant edits its public description",
+        "closestMatch": "Analytics Dashboard Reveal"
+      },
+      {
+        "start": 40.96666666666667,
+        "end": 46.1,
+        "name": "Claim your business and badge",
+        "decision": "Reuse",
+        "note": "Pulse Tagline End Card supplies the final claim. Orbiting Integration Icons supplies the surrounding product objects before the closing badge.",
+        "preview": "/components/pulse-tagline-end-card/"
+      },
+      {
+        "start": 46.1,
+        "end": 48.6,
+        "name": "Publisher signature",
+        "decision": "Skip",
+        "note": "The animated publisher mark identifies the source release."
+      }
+    ]
   }
 }
