@@ -409,5 +409,10 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "assisted-edit-to-layer-stack": "pro",
+  "brush-away-related-elements": "pro",
+  "prompt-to-restyle-strength": "pro",
+  "scrubbed-photo-comparison": "pro",
+  "two-pin-photo-relight": "pro"
 }
