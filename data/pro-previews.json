@@ -8767,5 +8767,337 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "app-strip-to-add",
+    "name": "App Strip to Add",
+    "type": "Integration reveal",
+    "category": "Product UI & Devices",
+    "description": "A scrolling strip of integrations bends around an Add control. The icons collapse, a click scatters small colored marks and the selected app tile takes their place.",
+    "tags": [
+      "app integrations",
+      "add button",
+      "icon strip",
+      "particle click",
+      "pro"
+    ],
+    "source": {
+      "id": "Gy1jSeSzAhk",
+      "film": "Your apps have moved into Claude",
+      "creator": "Anthropic",
+      "page": "/films/Gy1jSeSzAhk/",
+      "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+      "startFrame": 0,
+      "endFrame": 269,
+      "startSeconds": 0,
+      "endSeconds": 11.25,
+      "title": "Your apps have moved into Claude",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 0,
+        "endFrame": 269,
+        "startSeconds": 0,
+        "endSeconds": 11.25,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "App icons"
+    ],
+    "motion": [
+      "Scroll",
+      "Orbit",
+      "Collapse"
+    ],
+    "roles": [
+      "Feature reveal",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 270,
+    "posterFrame": 169,
+    "poster": "/component-previews/app-strip-to-add.png",
+    "preview": "/components/app-strip-to-add/",
+    "tier": "pro",
+    "clip": "/component-previews/app-strip-to-add.mp4",
+    "useCases": [
+      "Demonstrate connecting one tool from a collection of available integrations"
+    ]
+  },
+  {
+    "id": "dither-size-scrub",
+    "name": "Dither Size Scrub",
+    "type": "Image adjustment",
+    "category": "Product UI & Devices",
+    "description": "A large print pattern covers a photograph as its controls open. A pointer drags the dot-size handle and the image resolves from coarse color clusters into a fine ordered print.",
+    "tags": [
+      "ordered dithering",
+      "slider",
+      "photo editor",
+      "halftone",
+      "print",
+      "pro"
+    ],
+    "source": {
+      "id": "Gy1jSeSzAhk",
+      "film": "Your apps have moved into Claude",
+      "creator": "Anthropic",
+      "page": "/films/Gy1jSeSzAhk/",
+      "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+      "startFrame": 682,
+      "endFrame": 803,
+      "startSeconds": 28.416666666666668,
+      "endSeconds": 33.5,
+      "title": "Your apps have moved into Claude",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 682,
+        "endFrame": 803,
+        "startSeconds": 28.416666666666668,
+        "endSeconds": 33.5,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Dither"
+    ],
+    "motion": [
+      "Scrub",
+      "Resolve"
+    ],
+    "roles": [
+      "Feature reveal",
+      "Image treatment"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 24,
+    "frames": 122,
+    "posterFrame": 60,
+    "poster": "/component-previews/dither-size-scrub.png",
+    "preview": "/components/dither-size-scrub/",
+    "tier": "pro",
+    "clip": "/component-previews/dither-size-scrub.mp4",
+    "useCases": [
+      "Show how dot spacing changes the finish of a portrait or print proof"
+    ]
+  },
+  {
+    "id": "document-summary-and-status",
+    "name": "Document Summary and Status",
+    "type": "Document update",
+    "category": "Agents & Prompts",
+    "description": "A request in the composer transfers into a live document. A colored author caret writes a summary above existing fields, then a reviewer picks the document’s next status.",
+    "tags": [
+      "connected document",
+      "summary",
+      "collaborative editing",
+      "review status",
+      "pro"
+    ],
+    "source": {
+      "id": "Gy1jSeSzAhk",
+      "film": "Your apps have moved into Claude",
+      "creator": "Anthropic",
+      "page": "/films/Gy1jSeSzAhk/",
+      "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+      "startFrame": 329,
+      "endFrame": 542,
+      "startSeconds": 13.708333333333334,
+      "endSeconds": 22.625,
+      "title": "Your apps have moved into Claude",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 329,
+        "endFrame": 542,
+        "startSeconds": 13.708333333333334,
+        "endSeconds": 22.625,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Document",
+      "Light UI"
+    ],
+    "motion": [
+      "Type",
+      "Insert",
+      "Select"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 214,
+    "posterFrame": 139,
+    "poster": "/component-previews/document-summary-and-status.png",
+    "preview": "/components/document-summary-and-status/",
+    "tier": "pro",
+    "clip": "/component-previews/document-summary-and-status.mp4",
+    "useCases": [
+      "Show an assistant inserting a project summary before a reviewer changes the document status"
+    ]
+  },
+  {
+    "id": "revision-sheet-highlights",
+    "name": "Revision Sheet Highlights",
+    "type": "Document review",
+    "category": "Product UI & Devices",
+    "description": "A series of short review updates gives way to a revised drawing and an accompanying change list. Marked locations stay registered to the document as the split view settles.",
+    "tags": [
+      "document review",
+      "revision",
+      "annotations",
+      "report",
+      "drawing",
+      "pro"
+    ],
+    "source": {
+      "id": "Gy1jSeSzAhk",
+      "film": "Your apps have moved into Claude",
+      "creator": "Anthropic",
+      "page": "/films/Gy1jSeSzAhk/",
+      "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+      "startFrame": 980,
+      "endFrame": 1167,
+      "startSeconds": 40.833333333333336,
+      "endSeconds": 48.666666666666664,
+      "title": "Your apps have moved into Claude",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 980,
+        "endFrame": 1167,
+        "startSeconds": 40.833333333333336,
+        "endSeconds": 48.666666666666664,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Document",
+      "Diagram"
+    ],
+    "motion": [
+      "Replace",
+      "Highlight",
+      "Report"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 188,
+    "posterFrame": 108,
+    "poster": "/component-previews/revision-sheet-highlights.png",
+    "preview": "/components/revision-sheet-highlights/",
+    "tier": "pro",
+    "clip": "/component-previews/revision-sheet-highlights.mp4",
+    "useCases": [
+      "Present a board proof with the revised regions and a corresponding list of changes"
+    ]
+  },
+  {
+    "id": "selected-verb-headline",
+    "name": "Selected Verb Headline",
+    "type": "Text replacement",
+    "category": "Kinetic Typography",
+    "description": "A cursor lands beneath a highlighted leading verb. Several short alternatives replace it on the same baseline, the last selection clears, and the sentence erases in reading order.",
+    "tags": [
+      "verb",
+      "headline",
+      "text selection",
+      "cursor",
+      "type",
+      "pro"
+    ],
+    "source": {
+      "id": "Gy1jSeSzAhk",
+      "film": "Your apps have moved into Claude",
+      "creator": "Anthropic",
+      "page": "/films/Gy1jSeSzAhk/",
+      "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+      "startFrame": 1253,
+      "endFrame": 1356,
+      "startSeconds": 52.208333333333336,
+      "endSeconds": 56.541666666666664,
+      "title": "Your apps have moved into Claude",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 1253,
+        "endFrame": 1356,
+        "startSeconds": 52.208333333333336,
+        "endSeconds": 56.541666666666664,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Serif",
+      "Selection highlight"
+    ],
+    "motion": [
+      "Replace",
+      "Erase"
+    ],
+    "roles": [
+      "Title",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 104,
+    "posterFrame": 52,
+    "poster": "/component-previews/selected-verb-headline.png",
+    "preview": "/components/selected-verb-headline/",
+    "tier": "pro",
+    "clip": "/component-previews/selected-verb-headline.mp4",
+    "useCases": [
+      "Cycle through audience actions while keeping the rest of a campaign headline readable"
+    ]
   }
 ]
