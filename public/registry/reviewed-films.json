@@ -247,6 +247,19 @@
     ]
   },
   {
+    "id": "XM7bvYF7Kyk",
+    "title": "Fireflies AI Talk Launch Video",
+    "company": "Fireflies AI",
+    "page": "/films/XM7bvYF7Kyk/",
+    "scope": "Source shot review",
+    "components": [
+      "dictated-fragments-to-reply-draft",
+      "pressed-key-to-listening-capsule",
+      "spoken-correction-to-chat-draft",
+      "spoken-ordinals-to-agenda-bullets"
+    ]
+  },
+  {
     "id": "6aioEoCdBJw",
     "title": "Framer 3.0 with Agents, Branching, and a new Community",
     "company": "Framer",

@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "dictated-fragments-to-reply-draft": "pro",
+  "pressed-key-to-listening-capsule": "pro",
+  "spoken-correction-to-chat-draft": "pro",
+  "spoken-ordinals-to-agenda-bullets": "pro"
 }

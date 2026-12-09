@@ -1777,5 +1777,97 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "dictated-fragments-to-reply-draft": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "quiet": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "subject": "string",
+      "incoming": "string",
+      "from": "string",
+      "author": "string",
+      "fragments": "{ text: string; start: number; end: number; filler: boolean; }[]",
+      "salutation": "string",
+      "draft": "string",
+      "levels": "number[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "pressed-key-to-listening-capsule": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "quiet": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "key": "string",
+      "idle": "string",
+      "listening": "string",
+      "neighbor": "string",
+      "levels": "number[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "spoken-correction-to-chat-draft": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "quiet": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "room": "string",
+      "question": "string",
+      "compose": "string",
+      "lead": "string",
+      "first": "string",
+      "revised": "string",
+      "correction": "string",
+      "timing": "{ start: number; end: number; }[]",
+      "levels": "number[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "spoken-ordinals-to-agenda-bullets": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "quiet": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "heading": "string",
+      "intro": "string",
+      "introTiming": "{ start: number; end: number; }",
+      "items": "{ text: string; start: number; end: number; label: string; }[]",
+      "levels": "number[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

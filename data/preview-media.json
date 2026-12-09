@@ -3863,6 +3863,16 @@
     "sha256": "9d5b6d435b55e682bff68c8aa616e82f88bb05112e934d193effa24b6f41d689",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4"
   },
+  "/component-previews/dictated-fragments-to-reply-draft.mp4": {
+    "fps": 30.0,
+    "frames": 183,
+    "sha256": "5d1be5c04b2489b57f6238605ebdbb42d3b0f40d80bd9e08dc259ceced7d78e0",
+    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.5d1be5c04b2489b57f62.mp4"
+  },
+  "/component-previews/dictated-fragments-to-reply-draft.png": {
+    "sha256": "1e55a81354df1f47dcc75d9276e41aa64d281889440f4a1cd9ca015ae38131d2",
+    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.1e55a81354df1f47dcc7.png"
+  },
   "/component-previews/drafting-grid-sweep.mp4": {
     "fps": 29.97002997002997,
     "frames": 207,
@@ -4949,6 +4959,16 @@
     "sha256": "325f9111bb331e8b510d4125678fa55a944013687f1b0c6b3d0f2e691374e496",
     "url": "https://media.betterframes.dev/component-previews/poster-design-prompt.325f9111bb331e8b510d.mp4"
   },
+  "/component-previews/pressed-key-to-listening-capsule.mp4": {
+    "fps": 30.0,
+    "frames": 96,
+    "sha256": "ea21f8b2a08359c970bbc7b78f85ee558b8da5623319bf0e8a2316b8296ad9be",
+    "url": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.ea21f8b2a08359c970bb.mp4"
+  },
+  "/component-previews/pressed-key-to-listening-capsule.png": {
+    "sha256": "44b9ffcd53cea87f1fb3b7abb5b69813751167a2d1b5dd8e593dfbca93415a40",
+    "url": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.44b9ffcd53cea87f1fb3.png"
+  },
   "/component-previews/pricing-chart-arrow-transition.jpg": {
     "sha256": "806a12dc8cdd185e79e5f08de07ddda0ce12a554cb30dcb14d3c3f60600f9c2a",
     "url": "https://media.betterframes.dev/component-previews/pricing-chart-arrow-transition.806a12dc8cdd185e79e5.jpg"
@@ -5440,6 +5460,26 @@
     "frames": 37,
     "sha256": "7e70bd15338b82cbbdd24f2e976023dcee8614bc97cb2b820e96830751d992c7",
     "url": "https://media.betterframes.dev/component-previews/split-screen-profile-card.7e70bd15338b82cbbdd2.mp4"
+  },
+  "/component-previews/spoken-correction-to-chat-draft.mp4": {
+    "fps": 30.0,
+    "frames": 183,
+    "sha256": "65d4f50e1a9052ff72d5acbeba4d411cc28ff9785594f039cf36007deb5b1c32",
+    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.65d4f50e1a9052ff72d5.mp4"
+  },
+  "/component-previews/spoken-correction-to-chat-draft.png": {
+    "sha256": "aada7efcb0287a89bf9feb06431fca45a5fc54fb7b9a6c3d6ea1e7e19211b08a",
+    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.aada7efcb0287a89bf9f.png"
+  },
+  "/component-previews/spoken-ordinals-to-agenda-bullets.mp4": {
+    "fps": 30.0,
+    "frames": 324,
+    "sha256": "71077f9f9b7cc1009767e6503583390615cfca4f42eefb8f4013b306daf43a2b",
+    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.71077f9f9b7cc1009767.mp4"
+  },
+  "/component-previews/spoken-ordinals-to-agenda-bullets.png": {
+    "sha256": "4741beb0b687fa83e4f7fc0e0e10a56f47a2787c15e0862817fd2afcb5506a07",
+    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.4741beb0b687fa83e4f7.png"
   },
   "/component-previews/stacked-feature-headlines.jpg": {
     "sha256": "c26db7c558bc8febb9dcf2c0d954015610f603af091fbcb4e572f8845e2d48f2",
