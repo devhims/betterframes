@@ -682,6 +682,22 @@
     ]
   },
   {
+    "id": "TSWIZnsTTUw",
+    "title": "This is Penpot, the open-source collaborative design platform",
+    "company": "Penpot",
+    "page": "/films/TSWIZnsTTUw/",
+    "scope": "Source shot review",
+    "components": [
+      "drag-marquee-across-objects",
+      "four-cursors-split-a-glass-membrane",
+      "hue-wheel-to-linked-swatches",
+      "scale-and-duplicate-a-vector-mark",
+      "single-pointer-to-tiled-canvas",
+      "two-collaborators-form-a-symbol",
+      "wireframe-to-styled-form-and-css"
+    ]
+  },
+  {
     "id": "QoI7QEvAljo",
     "title": "Transform Robotic Text Into Natural Writing With Grammarly’s Humanizer",
     "company": "Grammarly",
