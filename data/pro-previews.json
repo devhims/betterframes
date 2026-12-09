@@ -8836,7 +8836,7 @@
     "id": "isolating-feature-tabs",
     "name": "Isolating Feature Tabs",
     "type": "Feature introduction",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "A new feature tab unfolds between neighboring labels. The row tracks to center the dark tab, enlarges it, and dissolves the surrounding options.",
     "tags": [
       "selected tab",
@@ -8900,7 +8900,7 @@
     "id": "proof-strip-to-revision",
     "name": "Proof Strip to Revision",
     "type": "Creative workflow",
-    "category": "UI Sequences",
+    "category": "Agents & Prompts",
     "description": "An attached product brief scrolls into a row of campaign directions. A follow-up chip generates one more proof beneath the same conversation.",
     "tags": [
       "image variants",
@@ -8967,7 +8967,7 @@
     "id": "three-canvas-edit-inspector",
     "name": "Three Canvas Edit Inspector",
     "type": "Creative editor",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "Three portrait canvases move into view with separate briefs and proofs. The center canvas grows to expose a color inspector that recolors its proof while the outer views stay visible.",
     "tags": [
       "multi-canvas editor",
