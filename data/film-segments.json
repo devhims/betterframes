@@ -643,10 +643,10 @@
       },
       {
         "start": 33.833333333333336,
-        "end": 33.875,
-        "name": "Cut to the closing title",
+        "end": 40.916666666666664,
+        "name": "Invitation and signature",
         "decision": "Skip",
-        "note": "A one-frame cut takes the editor away."
+        "note": "The editor slides away as the first words appear. The invitation resolves into the brand signature."
       },
       {
         "start": 33.875,
@@ -658,13 +658,6 @@
         "pick": true,
         "editorialUse": "Carry a festival date or sponsor card over slow, changing light",
         "closestMatch": "Fabric Studio Background"
-      },
-      {
-        "start": 33.875,
-        "end": 40.916666666666664,
-        "name": "Invitation and signature",
-        "decision": "Skip",
-        "note": "The placed signoff depends on the product invitation and brand mark."
       },
       {
         "start": 41.625,
