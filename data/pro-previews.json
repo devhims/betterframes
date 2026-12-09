@@ -8772,7 +8772,7 @@
     "id": "artboard-word-chase",
     "name": "Artboard Word Chase",
     "type": "Typography sequence",
-    "category": "Typography",
+    "category": "Kinetic Typography",
     "description": "A camera and cursor dart around a design workspace. Each stop reads one piece of a sentence, printed on a different artboard, with neighboring designs still visible at the edges.",
     "tags": [
       "workspace",
@@ -8839,7 +8839,7 @@
     "id": "bezier-letter-pullback",
     "name": "Bézier Letter Pullback",
     "type": "Vector edit reveal",
-    "category": "Typography",
+    "category": "Product UI & Devices",
     "description": "A cursor lifts the tangent of a letterform and adjusts its opposite handle. The edited outline becomes a letter in a two-line title as the camera pulls away.",
     "tags": [
       "Bézier",
@@ -8905,7 +8905,7 @@
     "id": "blank-artboard-to-template-wall",
     "name": "Blank Artboard to Template Wall",
     "type": "Template reveal",
-    "category": "Transitions",
+    "category": "Transitions & Effects",
     "description": "A selected blank sheet loses its title and shrinks into an array of colorful designs. As the templates arrive, a second line settles over them and holds while the wall fades away.",
     "tags": [
       "blank canvas",
@@ -8972,7 +8972,7 @@
     "id": "collaborator-artwork-review",
     "name": "Collaborator Artwork Review",
     "type": "Multiplayer review",
-    "category": "UI Sequences",
+    "category": "Product UI & Devices",
     "description": "Colored collaborators converge on a sticker design, select regions on a package proof and leave a note on the front of a stacked presentation.",
     "tags": [
       "collaboration",
