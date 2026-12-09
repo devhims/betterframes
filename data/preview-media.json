@@ -4247,6 +4247,16 @@
     "sha256": "eeac5903390a452dbb0c01abbf6b3946572ebb2c53a9535bd13b28533b9d6d89",
     "url": "https://media.betterframes.dev/component-previews/greeting-and-briefing-composer.eeac5903390a452dbb0c.png"
   },
+  "/component-previews/hand-marked-lesson-headline.mp4": {
+    "fps": 30.0,
+    "frames": 60,
+    "sha256": "795454ef555442d93b2ee24c035928bcadded8b96de02f7086b4f2765fcdb9b7",
+    "url": "https://media.betterframes.dev/component-previews/hand-marked-lesson-headline.795454ef555442d93b2e.mp4"
+  },
+  "/component-previews/hand-marked-lesson-headline.png": {
+    "sha256": "df8d99889829f5ebf7b425d229cb6d330f468985c137151364ffdcf1e088c49c",
+    "url": "https://media.betterframes.dev/component-previews/hand-marked-lesson-headline.df8d99889829f5ebf7b4.png"
+  },
   "/component-previews/headline-to-laptop-transition.jpg": {
     "sha256": "4db7b26f631b74e838a5a969ca3246cf0e5021c4d38cd5a204fb4d059108aab6",
     "url": "https://media.betterframes.dev/component-previews/headline-to-laptop-transition.4db7b26f631b74e838a5.jpg"
@@ -4979,6 +4989,16 @@
     "sha256": "4b46d37eca06af98bdc9e9ad3ff693fe9f839b06342469ca869fc9299213bb1d",
     "url": "https://media.betterframes.dev/component-previews/pricing-tier-comparison.4b46d37eca06af98bdc9.mp4"
   },
+  "/component-previews/prismatic-study-margins.mp4": {
+    "fps": 30.0,
+    "frames": 180,
+    "sha256": "961c1c4d8a754ebb7ea2ed9d7705dd1f39374b0a45eb8e31203855091469bcb0",
+    "url": "https://media.betterframes.dev/component-previews/prismatic-study-margins.961c1c4d8a754ebb7ea2.mp4"
+  },
+  "/component-previews/prismatic-study-margins.png": {
+    "sha256": "5bf890114b5c20ec482073b9b3becb7bb68f3201cf69eee5ca7fedd4742b4acc",
+    "url": "https://media.betterframes.dev/component-previews/prismatic-study-margins.5bf890114b5c20ec4820.png"
+  },
   "/component-previews/private-ai-headline.jpg": {
     "sha256": "e5d2fabe27ffb8ff0370cc7e7b4f3d2ff9d28f266a3fed7ed3654d9209d8f366",
     "url": "https://media.betterframes.dev/component-previews/private-ai-headline.e5d2fabe27ffb8ff0370.jpg"
@@ -5088,6 +5108,16 @@
   "/component-previews/question-and-wordmark-end-card.png": {
     "sha256": "878eaaa012967f90cdc8713efb6b08857ab205cacf74ed7740027442b2024f4a",
     "url": "https://media.betterframes.dev/component-previews/question-and-wordmark-end-card.878eaaa012967f90cdc8.png"
+  },
+  "/component-previews/quiz-answer-to-teach-back.mp4": {
+    "fps": 30.0,
+    "frames": 329,
+    "sha256": "eecc95c43033b2f7f71cf1812651bfe8ca6d4039543a7f572d48514636aa5071",
+    "url": "https://media.betterframes.dev/component-previews/quiz-answer-to-teach-back.eecc95c43033b2f7f71c.mp4"
+  },
+  "/component-previews/quiz-answer-to-teach-back.png": {
+    "sha256": "8406fbb9dc55d3f01759c9300525cd3011084b85672e1dff546408fb20865074",
+    "url": "https://media.betterframes.dev/component-previews/quiz-answer-to-teach-back.8406fbb9dc55d3f01759.png"
   },
   "/component-previews/radial-poster-fan.jpg": {
     "sha256": "a2a88564297e29df50c8be166f1c6ff4995c705d6930dd94808ec048e3f22233",
@@ -5705,6 +5735,16 @@
     "sha256": "513cebc98f798cd6a52afdeddebce5f7fa17fab06c1a4c3446c9ff29c8330faf",
     "url": "https://media.betterframes.dev/component-previews/timestamp-citation-viewer.513cebc98f798cd6a52a.mp4"
   },
+  "/component-previews/tool-choice-to-opening-book.mp4": {
+    "fps": 30.0,
+    "frames": 99,
+    "sha256": "32b2aba0a75bf55510e248f389e55e81b60ec4671de60659ad6c65b5e3c16ec4",
+    "url": "https://media.betterframes.dev/component-previews/tool-choice-to-opening-book.32b2aba0a75bf55510e2.mp4"
+  },
+  "/component-previews/tool-choice-to-opening-book.png": {
+    "sha256": "4a3d251659a393a39ebf2367443366ad9bc7578d2deece008aec469206b8edbc",
+    "url": "https://media.betterframes.dev/component-previews/tool-choice-to-opening-book.4a3d251659a393a39ebf.png"
+  },
   "/component-previews/tool-directory-icon-grid.jpg": {
     "sha256": "68a65d0fb28b5cd8c1aeb3b0cfd9cde8d264c99309990e830b992ffe64ca76a5",
     "url": "https://media.betterframes.dev/component-previews/tool-directory-icon-grid.68a65d0fb28b5cd8c1ae.jpg"
@@ -5724,6 +5764,16 @@
     "frames": 84,
     "sha256": "6829ff28c2dd10909dde67fae0cd8fec927dd09d3797858dcc70661df4b11474",
     "url": "https://media.betterframes.dev/component-previews/top-performing-content-table.6829ff28c2dd10909dde.mp4"
+  },
+  "/component-previews/topic-to-personal-example.mp4": {
+    "fps": 30.0,
+    "frames": 390,
+    "sha256": "b7018c24de7f7377ea8028a6fc55dba4046d0dc766bed3b4b8438a449468b4f8",
+    "url": "https://media.betterframes.dev/component-previews/topic-to-personal-example.b7018c24de7f7377ea80.mp4"
+  },
+  "/component-previews/topic-to-personal-example.png": {
+    "sha256": "b064981561a1bf9b3c027d893bf3f30b447575c4f0fbe295774f483d85abe36f",
+    "url": "https://media.betterframes.dev/component-previews/topic-to-personal-example.b064981561a1bf9b3c02.png"
   },
   "/component-previews/training-cost-counter.jpg": {
     "sha256": "f8a38b4ac719dd495cf3f67bf4c0195a3db69fe20060adcdf940d765dbf1bd41",
@@ -5992,6 +6042,16 @@
     "frames": 48,
     "sha256": "05cc7bc502ca57086fa7aa81b34a228dbfa4e4c7b38eb81b619c6f66e2f4e6bb",
     "url": "https://media.betterframes.dev/component-previews/workplace-photo-brand-reveal.05cc7bc502ca57086fa7.mp4"
+  },
+  "/component-previews/worksheet-to-guided-calculation.mp4": {
+    "fps": 30.0,
+    "frames": 610,
+    "sha256": "0b04c3ebd523d785d22a75a1e86d91886164901e1240b35cd9652c8508c2daf7",
+    "url": "https://media.betterframes.dev/component-previews/worksheet-to-guided-calculation.0b04c3ebd523d785d22a.mp4"
+  },
+  "/component-previews/worksheet-to-guided-calculation.png": {
+    "sha256": "ba9b5637a6abf780e9b47fdd762fcb3dd7a1fb0be3b5c67990897f736fd17e50",
+    "url": "https://media.betterframes.dev/component-previews/worksheet-to-guided-calculation.ba9b5637a6abf780e9b4.png"
   },
   "/component-previews/workspace-creation-dialog--dashboard.mp4": {
     "fps": 30,
