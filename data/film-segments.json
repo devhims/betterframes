@@ -585,11 +585,13 @@
       {
         "start": 11.333333333333334,
         "end": 18.566666666666666,
-        "name": "Amphitheater reconstruction",
-        "decision": "Partial reuse",
-        "note": "The expanding aperture introduces a sharp amphitheater. A flat camera push cannot expose its far wall as the reference orbit does.",
-        "preview": "/components/product-detail-zoom/",
-        "pick": true
+        "name": "World Anchored Survey Reveal",
+        "decision": "Built",
+        "note": "A ground-space ring exposes an editable model from its center out. The camera continues past actual openings in the outer wall, changing the view into the stands. The earlier existing-component trial recorded partial reuse. The expanding aperture introduces a sharp amphitheater. A flat camera push cannot expose its far wall as the reference orbit does.",
+        "preview": "/components/world-anchored-survey-reveal/",
+        "pick": true,
+        "editorialUse": "Resolve an architectural model at a selected location while the observer circles it",
+        "closestMatch": "Status Dot Iris"
       },
       {
         "start": 18.566666666666666,
@@ -621,20 +623,24 @@
       {
         "start": 39.78333333333333,
         "end": 40.833333333333336,
-        "name": "Approach the estate",
-        "decision": "Coverage gap",
-        "note": "The source begins on a city-wide satellite view. A close view of the estate leaves the geographic approach unexplained.",
-        "preview": "/components/product-detail-zoom/",
-        "pick": true
+        "name": "District to Survey Site",
+        "decision": "Built",
+        "note": "A wide field of blocks gives way to one courtyard, with its surrounding roads still visible. The camera lands at the starting pose of the lower pass. The earlier existing-component trial recorded coverage gap. The source begins on a city-wide satellite view. A close view of the estate leaves the geographic approach unexplained.",
+        "preview": "/components/district-to-survey-site/",
+        "pick": true,
+        "editorialUse": "Establish where a local survey belongs in the neighboring district",
+        "closestMatch": "Product Detail Zoom"
       },
       {
         "start": 40.833333333333336,
         "end": 43.916666666666664,
-        "name": "Estate fly-in",
-        "decision": "Partial reuse",
-        "note": "The estate grows while the camera approaches. The source changes altitude sharply enough to reveal a different side of the tower.",
-        "preview": "/components/product-detail-zoom/",
-        "pick": false
+        "name": "Descending Courtyard Pass",
+        "decision": "Built",
+        "note": "The camera begins at the district approach landing, descends and swings around the tower. The courtyard walls separate from the buildings behind them. The earlier existing-component trial recorded partial reuse. The estate grows while the camera approaches. The source changes altitude sharply enough to reveal a different side of the tower.",
+        "preview": "/components/descending-courtyard-pass/",
+        "pick": true,
+        "editorialUse": "Carry a regional survey into an oblique inspection of the same courtyard",
+        "closestMatch": "Product Detail Zoom"
       },
       {
         "start": 43.916666666666664,
@@ -684,11 +690,13 @@
       {
         "start": 64.98333333333333,
         "end": 68.61666666666666,
-        "name": "Antenna detail",
-        "decision": "Partial reuse",
-        "note": "The antenna hardware is readable. A single still magnifies existing dishes and cannot uncover new ones as the source camera descends.",
-        "preview": "/components/product-detail-zoom/",
-        "pick": false
+        "name": "Descending Mast Detail",
+        "decision": "Built",
+        "note": "A gliding camera descends past dishes at different heights and azimuths. The nearer braces cross the mast and expose the fittings on the far side. The earlier existing-component trial recorded partial reuse. The antenna hardware is readable. A single still magnifies existing dishes and cannot uncover new ones as the source camera descends.",
+        "preview": "/components/descending-mast-detail/",
+        "pick": true,
+        "editorialUse": "Show fittings attached to different sides and heights of a communications mast",
+        "closestMatch": "Product Detail Zoom"
       },
       {
         "start": 68.61666666666666,

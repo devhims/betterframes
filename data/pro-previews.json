@@ -8767,5 +8767,257 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "descending-courtyard-pass",
+    "name": "Descending Courtyard Pass",
+    "type": "Site inspection",
+    "category": "Product UI & Devices",
+    "description": "The camera begins at the district approach landing, descends and swings around the tower. The courtyard walls separate from the buildings behind them.",
+    "tags": [
+      "3D camera",
+      "spatial model",
+      "editable geometry",
+      "pro"
+    ],
+    "source": {
+      "id": "Yb538H1YWWk",
+      "film": "MapTiler GeoSplats",
+      "creator": "MapTiler",
+      "page": "/films/Yb538H1YWWk/",
+      "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+      "startFrame": 2450,
+      "endFrame": 2634,
+      "startSeconds": 40.833333333333336,
+      "endSeconds": 43.916666666666664,
+      "title": "MapTiler GeoSplats",
+      "company": "MapTiler"
+    },
+    "sources": [
+      {
+        "id": "Yb538H1YWWk",
+        "film": "MapTiler GeoSplats",
+        "creator": "MapTiler",
+        "page": "/films/Yb538H1YWWk/",
+        "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+        "startFrame": 2450,
+        "endFrame": 2634,
+        "startSeconds": 40.833333333333336,
+        "endSeconds": 43.916666666666664,
+        "title": "MapTiler GeoSplats",
+        "company": "MapTiler"
+      }
+    ],
+    "appearance": [
+      "Courtyard walls",
+      "Tower"
+    ],
+    "motion": [
+      "Descend",
+      "Arc"
+    ],
+    "roles": [
+      "Site inspection"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 185,
+    "posterFrame": 136,
+    "poster": "/component-previews/descending-courtyard-pass.png",
+    "preview": "/components/descending-courtyard-pass/",
+    "tier": "pro",
+    "clip": "/component-previews/descending-courtyard-pass.mp4",
+    "useCases": [
+      "Carry a regional survey into an oblique inspection of the same courtyard"
+    ]
+  },
+  {
+    "id": "descending-mast-detail",
+    "name": "Descending Mast Detail",
+    "type": "Vertical detail inspection",
+    "category": "Product UI & Devices",
+    "description": "A gliding camera descends past dishes at different heights and azimuths. The nearer braces cross the mast and expose the fittings on the far side.",
+    "tags": [
+      "3D camera",
+      "spatial model",
+      "editable geometry",
+      "pro"
+    ],
+    "source": {
+      "id": "Yb538H1YWWk",
+      "film": "MapTiler GeoSplats",
+      "creator": "MapTiler",
+      "page": "/films/Yb538H1YWWk/",
+      "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+      "startFrame": 3899,
+      "endFrame": 4116,
+      "startSeconds": 64.98333333333333,
+      "endSeconds": 68.61666666666666,
+      "title": "MapTiler GeoSplats",
+      "company": "MapTiler"
+    },
+    "sources": [
+      {
+        "id": "Yb538H1YWWk",
+        "film": "MapTiler GeoSplats",
+        "creator": "MapTiler",
+        "page": "/films/Yb538H1YWWk/",
+        "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+        "startFrame": 3899,
+        "endFrame": 4116,
+        "startSeconds": 64.98333333333333,
+        "endSeconds": 68.61666666666666,
+        "title": "MapTiler GeoSplats",
+        "company": "MapTiler"
+      }
+    ],
+    "appearance": [
+      "Lattice mast",
+      "Antenna dishes"
+    ],
+    "motion": [
+      "Descend",
+      "Circle"
+    ],
+    "roles": [
+      "Vertical detail inspection"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 218,
+    "posterFrame": 136,
+    "poster": "/component-previews/descending-mast-detail.png",
+    "preview": "/components/descending-mast-detail/",
+    "tier": "pro",
+    "clip": "/component-previews/descending-mast-detail.mp4",
+    "useCases": [
+      "Show fittings attached to different sides and heights of a communications mast"
+    ]
+  },
+  {
+    "id": "district-to-survey-site",
+    "name": "District to Survey Site",
+    "type": "District approach",
+    "category": "Product UI & Devices",
+    "description": "A wide field of blocks gives way to one courtyard, with its surrounding roads still visible. The camera lands at the starting pose of the lower pass.",
+    "tags": [
+      "3D camera",
+      "spatial model",
+      "editable geometry",
+      "pro"
+    ],
+    "source": {
+      "id": "Yb538H1YWWk",
+      "film": "MapTiler GeoSplats",
+      "creator": "MapTiler",
+      "page": "/films/Yb538H1YWWk/",
+      "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+      "startFrame": 2387,
+      "endFrame": 2449,
+      "startSeconds": 39.78333333333333,
+      "endSeconds": 40.833333333333336,
+      "title": "MapTiler GeoSplats",
+      "company": "MapTiler"
+    },
+    "sources": [
+      {
+        "id": "Yb538H1YWWk",
+        "film": "MapTiler GeoSplats",
+        "creator": "MapTiler",
+        "page": "/films/Yb538H1YWWk/",
+        "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+        "startFrame": 2387,
+        "endFrame": 2449,
+        "startSeconds": 39.78333333333333,
+        "endSeconds": 40.833333333333336,
+        "title": "MapTiler GeoSplats",
+        "company": "MapTiler"
+      }
+    ],
+    "appearance": [
+      "District grid",
+      "Courtyard"
+    ],
+    "motion": [
+      "Locate",
+      "Approach"
+    ],
+    "roles": [
+      "District approach"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 63,
+    "posterFrame": 45,
+    "poster": "/component-previews/district-to-survey-site.png",
+    "preview": "/components/district-to-survey-site/",
+    "tier": "pro",
+    "clip": "/component-previews/district-to-survey-site.mp4",
+    "useCases": [
+      "Establish where a local survey belongs in the neighboring district"
+    ]
+  },
+  {
+    "id": "world-anchored-survey-reveal",
+    "name": "World Anchored Survey Reveal",
+    "type": "Spatial reveal",
+    "category": "Product UI & Devices",
+    "description": "A ground-space ring exposes an editable model from its center out. The camera continues past actual openings in the outer wall, changing the view into the stands.",
+    "tags": [
+      "3D camera",
+      "spatial model",
+      "editable geometry",
+      "pro"
+    ],
+    "source": {
+      "id": "Yb538H1YWWk",
+      "film": "MapTiler GeoSplats",
+      "creator": "MapTiler",
+      "page": "/films/Yb538H1YWWk/",
+      "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+      "startFrame": 680,
+      "endFrame": 1113,
+      "startSeconds": 11.333333333333334,
+      "endSeconds": 18.566666666666666,
+      "title": "MapTiler GeoSplats",
+      "company": "MapTiler"
+    },
+    "sources": [
+      {
+        "id": "Yb538H1YWWk",
+        "film": "MapTiler GeoSplats",
+        "creator": "MapTiler",
+        "page": "/films/Yb538H1YWWk/",
+        "video": "https://www.youtube.com/watch?v=Yb538H1YWWk",
+        "startFrame": 680,
+        "endFrame": 1113,
+        "startSeconds": 11.333333333333334,
+        "endSeconds": 18.566666666666666,
+        "title": "MapTiler GeoSplats",
+        "company": "MapTiler"
+      }
+    ],
+    "appearance": [
+      "Stone terraces",
+      "Ground-space ring"
+    ],
+    "motion": [
+      "Resolve",
+      "Orbit"
+    ],
+    "roles": [
+      "Spatial reveal"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 434,
+    "posterFrame": 189,
+    "poster": "/component-previews/world-anchored-survey-reveal.png",
+    "preview": "/components/world-anchored-survey-reveal/",
+    "tier": "pro",
+    "clip": "/component-previews/world-anchored-survey-reveal.mp4",
+    "useCases": [
+      "Resolve an architectural model at a selected location while the observer circles it"
+    ]
   }
 ]
