@@ -27437,7 +27437,7 @@
       "id": "orbital-beacon-handoff",
       "name": "Orbital Beacon Handoff",
       "type": "Emblem transition",
-      "category": "Transitions",
+      "category": "Transitions & Effects",
       "description": "Feature tags drift beyond the camera as it approaches a luminous orbital track. A scanning beacon swings around the track, catches the lens and lands as the destination mark.",
       "tags": [
         "beacon",
@@ -27637,7 +27637,7 @@
       "id": "version-panel-comparison",
       "name": "Version Panel Comparison",
       "type": "Version comparison",
-      "category": "UI Sequences",
+      "category": "Product UI & Devices",
       "description": "Two versions respond to one request. A close view of the new panel pulls back to show both answers, then the old version recedes and the pointer commits the richer result.",
       "tags": [
         "version comparison",
