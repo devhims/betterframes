@@ -37,7 +37,15 @@ export async function prepareFreeModules(free: {module?:string}[]) {
       if (!response.ok) throw Error('Free release unavailable: ' + source + ' (HTTP ' + response.status + ')');
       return Buffer.from(await response.arrayBuffer());
     }
-    const bytes = await download(path);
+    let bytes = await download(path);
+    // A PR may update a Free module before the production site serves the new
+    // bytes. Resolve that revision by digest while the old release stays live.
+    if (!process.env.BETTERFRAMES_FREE_REGISTRY_DIR && (!bytes || digest(bytes) !== checksum)) {
+      const url = new URL('/free-modules/' + checksum + '.mjs', 'https://media.betterframes.dev');
+      const response = await fetch(url, {headers: {'User-Agent': 'BetterFrames-RegistryBuilder/1.0'}, signal: AbortSignal.timeout(30000)});
+      if (response.ok) bytes = Buffer.from(await response.arrayBuffer());
+      else if (response.status !== 404) throw Error('Free revision unavailable: ' + path + ' (HTTP ' + response.status + ')');
+    }
     if (!bytes) throw Error('Free release unavailable: ' + path + ' (HTTP 404)');
     if (digest(bytes) !== checksum) throw Error('Free release checksum mismatch: ' + path);
     await mkdir(dirname(target), {recursive:true});

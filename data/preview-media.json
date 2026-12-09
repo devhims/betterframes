@@ -1480,12 +1480,12 @@
     "url": "https://media.betterframes.dev/component-posters/mcp-provider-network.640.e0d4e8b74a4962c790ca.webp"
   },
   "/component-posters/media-collection-browser.384.webp": {
-    "sha256": "9a7ee8afb008958366e63c6d396acb7af80ab0e639d6ace9d934a3df6dbc085c",
-    "url": "https://media.betterframes.dev/component-posters/media-collection-browser.384.9a7ee8afb008958366e6.webp"
+    "sha256": "114d6044ebf59e9bcbeb64b6f25c29d0631c105cff71489e87e2541124d1b1fe",
+    "url": "https://media.betterframes.dev/component-posters/media-collection-browser.384.114d6044ebf59e9bcbeb.webp"
   },
   "/component-posters/media-collection-browser.640.webp": {
-    "sha256": "270f327fd4914971b4104188680477f9e09f53d4252ae1676065ee283001855c",
-    "url": "https://media.betterframes.dev/component-posters/media-collection-browser.640.270f327fd4914971b410.webp"
+    "sha256": "ec1a933473185f3a6a954177fcc5bd06d60a38970a6c5a49dcb326a13bfd1e00",
+    "url": "https://media.betterframes.dev/component-posters/media-collection-browser.640.ec1a933473185f3a6a95.webp"
   },
   "/component-posters/media-library-inspector.384.webp": {
     "sha256": "3d7ccbb3c3db2f12046060aa813d158de66dc9f3ada82124cec9cb3c2236df00",
@@ -4550,14 +4550,14 @@
     "url": "https://media.betterframes.dev/component-previews/mcp-provider-network.86306dc3e13094284759.mp4"
   },
   "/component-previews/media-collection-browser.jpg": {
-    "sha256": "198a945a7c0ad7f044c9b42668452e08a23c8abb9902214c82c09213ce07fd95",
-    "url": "https://media.betterframes.dev/component-previews/media-collection-browser.198a945a7c0ad7f044c9.jpg"
+    "sha256": "61cdf46f3d638e80bdad1ea13a90644a421b533f3f35a3aea4c518be23787bf3",
+    "url": "https://media.betterframes.dev/component-previews/media-collection-browser.61cdf46f3d638e80bdad.jpg"
   },
   "/component-previews/media-collection-browser.mp4": {
-    "fps": 30,
+    "fps": 30.0,
     "frames": 83,
-    "sha256": "4c8f2597ad939264025558d44fab025339ddb608ef6ffbebaa81d212bfb71c4d",
-    "url": "https://media.betterframes.dev/component-previews/media-collection-browser.4c8f2597ad9392640255.mp4"
+    "sha256": "40bfc6b8ad5313a88dfc89a8120a6d69463fb31e5c98b002b441a338a88f1019",
+    "url": "https://media.betterframes.dev/component-previews/media-collection-browser.40bfc6b8ad5313a88dfc.mp4"
   },
   "/component-previews/media-library-inspector.jpg": {
     "sha256": "3dcc7310f4cc19be21541f56182418c2c65e9939bf748d1670891f9362a6f020",

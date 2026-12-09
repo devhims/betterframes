@@ -1401,6 +1401,9 @@
       "content": "{}",
       "images": "{}",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "collections": "string[]",
+      "entities": "string[]",
+      "caption": "string",
       "frame": "number",
       "fps": "number"
     },
