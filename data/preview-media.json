@@ -184,12 +184,12 @@
     "url": "https://media.betterframes.dev/component-posters/angled-ai-prompt-composer.480.246ce1a22c1d041b6a2c.webp"
   },
   "/component-posters/animated-code-editor.384.webp": {
-    "sha256": "e4f82f81663d40adb8ca251621d74ab53506f3539c2e4afc8b7232245e1e48da",
-    "url": "https://media.betterframes.dev/component-posters/animated-code-editor.384.e4f82f81663d40adb8ca.webp"
+    "sha256": "9c613ad898699f55edd491800772b8c350b3bf0938b71bfc9944cc638907f0c5",
+    "url": "https://media.betterframes.dev/component-posters/animated-code-editor.384.9c613ad898699f55edd4.webp"
   },
   "/component-posters/animated-code-editor.640.webp": {
-    "sha256": "2842b2d2870b1049f62d5e2e4419f89a0de8740f9bb5fd589e02a9c48e871600",
-    "url": "https://media.betterframes.dev/component-posters/animated-code-editor.640.2842b2d2870b1049f62d.webp"
+    "sha256": "3d14ebb97ff5722aebcf42fb7af3c3ffc0f1cd17655e40eaed68529f2f951dd9",
+    "url": "https://media.betterframes.dev/component-posters/animated-code-editor.640.3d14ebb97ff5722aebcf.webp"
   },
   "/component-posters/animated-pixel-grid.384.webp": {
     "sha256": "7fc93c7ff6d945fa27f951ef894ce4f9640bd4668732fb771aec9b56af213c4e",
@@ -360,12 +360,12 @@
     "url": "https://media.betterframes.dev/component-posters/bookkeeping-integration-title.640.468ddedc4401d57dbc2d.webp"
   },
   "/component-posters/branching-context-tree.384.webp": {
-    "sha256": "3303a09a3ab6801b9475fd0315d25eac8d03c61bdb37d9db14d114adcb9bd6b9",
-    "url": "https://media.betterframes.dev/component-posters/branching-context-tree.384.3303a09a3ab6801b9475.webp"
+    "sha256": "0b8e0a90eb63ad9ee9c4046b37c1adbd15d684eafa89baa8738926f69f6c27ab",
+    "url": "https://media.betterframes.dev/component-posters/branching-context-tree.384.0b8e0a90eb63ad9ee9c4.webp"
   },
   "/component-posters/branching-context-tree.640.webp": {
-    "sha256": "7fbdab46a372406a78cc81148c41ea05813efdab143815d90f3dee52267eafbb",
-    "url": "https://media.betterframes.dev/component-posters/branching-context-tree.640.7fbdab46a372406a78cc.webp"
+    "sha256": "61b1544fedb3c40431dd054d3ff0de3ce1485590106a0480a1259978f6c3e772",
+    "url": "https://media.betterframes.dev/component-posters/branching-context-tree.640.61b1544fedb3c40431dd.webp"
   },
   "/component-posters/branching-signal-paths.384.webp": {
     "sha256": "41532eb9097d463bd36430ff94a647fefbfa4a73fbd14ecbf8fadd5350233ee0",
@@ -2984,14 +2984,14 @@
     "url": "https://media.betterframes.dev/component-previews/angled-ai-prompt-composer.0f8378958f6988d83076.mp4"
   },
   "/component-previews/animated-code-editor.jpg": {
-    "sha256": "464c92143dd31a79e9177f38f323a4a874477ae7292bb484027be608fd1b7438",
-    "url": "https://media.betterframes.dev/component-previews/animated-code-editor.464c92143dd31a79e917.jpg"
+    "sha256": "d2017a0dedc783cea274a0b5641440be7f91bd7e68c6767ed7bc27b809d382d1",
+    "url": "https://media.betterframes.dev/component-previews/animated-code-editor.d2017a0dedc783cea274.jpg"
   },
   "/component-previews/animated-code-editor.mp4": {
-    "fps": 30,
+    "fps": 30.0,
     "frames": 162,
-    "sha256": "3c8bfcf1311331a5c1896f5a7231bafe2ba3e66e5b188c7310404bcd2e45e1f8",
-    "url": "https://media.betterframes.dev/component-previews/animated-code-editor.3c8bfcf1311331a5c189.mp4"
+    "sha256": "4647f6395042e3785ed50f8d3c58be3ca623f66592e74a1f728e91be4c208c0e",
+    "url": "https://media.betterframes.dev/component-previews/animated-code-editor.4647f6395042e3785ed5.mp4"
   },
   "/component-previews/animated-pixel-grid.jpg": {
     "sha256": "96c36e12fdfc0830f4156615081d5081f19e16ab9fd5d8cf55d93a04dbc116c1",
@@ -3174,14 +3174,14 @@
     "url": "https://media.betterframes.dev/component-previews/bookkeeping-integration-title.b9c77f56d229662b2193.mp4"
   },
   "/component-previews/branching-context-tree.jpg": {
-    "sha256": "91c6b872eda863fe6bcbd12698dd20a8c067e246942b271d65f7b9785ede2af8",
-    "url": "https://media.betterframes.dev/component-previews/branching-context-tree.91c6b872eda863fe6bcb.jpg"
+    "sha256": "28bd94778930fba727d8af678f95fa02c7a45287b4e18dd1e330ebfa552e0f85",
+    "url": "https://media.betterframes.dev/component-previews/branching-context-tree.28bd94778930fba727d8.jpg"
   },
   "/component-previews/branching-context-tree.mp4": {
-    "fps": 30,
+    "fps": 30.0,
     "frames": 165,
-    "sha256": "4844b5faee3f2c6958285e5d76682071653564c7c99ab392f52545de80468fc0",
-    "url": "https://media.betterframes.dev/component-previews/branching-context-tree.4844b5faee3f2c695828.mp4"
+    "sha256": "6c48e0ba2735fc70d9dec08d4988a3a69291540a14d3a9b74e6a2d6a2ae5e1ec",
+    "url": "https://media.betterframes.dev/component-previews/branching-context-tree.6c48e0ba2735fc70d9de.mp4"
   },
   "/component-previews/branching-signal-paths.jpg": {
     "sha256": "6e106593928d0d95b79751518a87d1b75cb777dc6f8e185625aa526e4db4ac8f",
