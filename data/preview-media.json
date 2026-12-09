@@ -3305,6 +3305,16 @@
     "sha256": "1ddeb6cf8643801640a4ffb72e5e2fcb9a41ed8d704d96465458c673b9d813b3",
     "url": "https://media.betterframes.dev/component-previews/campaign-mood-board.1ddeb6cf8643801640a4.mp4"
   },
+  "/component-previews/campaign-photos-to-chosen-brand-direction.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 176,
+    "sha256": "86d744e03a24a6e9eed08bc8f1bdc00527b82e1d11912e0b97be2678a8b1e866",
+    "url": "https://media.betterframes.dev/component-previews/campaign-photos-to-chosen-brand-direction.86d744e03a24a6e9eed0.mp4"
+  },
+  "/component-previews/campaign-photos-to-chosen-brand-direction.png": {
+    "sha256": "3ace86d6582cef29e8467ba940168e91ecfab56bfff7bd31e018dcf37c784839",
+    "url": "https://media.betterframes.dev/component-previews/campaign-photos-to-chosen-brand-direction.3ace86d6582cef29e846.png"
+  },
   "/component-previews/campaign-question-opener.jpg": {
     "sha256": "2ede04a87c6d8e9cf80501d7eed67f13cdbac15e439c67e7348fbc6e70bf141e",
     "url": "https://media.betterframes.dev/component-previews/campaign-question-opener.2ede04a87c6d8e9cf805.jpg"
@@ -4791,6 +4801,16 @@
     "sha256": "7c80ca3cf5080691b4a7fdb3a19ef95e9bc167776720ef81632f316f8ccfd6df",
     "url": "https://media.betterframes.dev/component-previews/oversized-expense-text-sweep.7c80ca3cf5080691b4a7.mp4"
   },
+  "/component-previews/packaging-mockups-to-vertical-reel.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 160,
+    "sha256": "e134cfc02ba3700a0cffb39e3330d871ee2a96a9cb610adc7e99ae7606d77e89",
+    "url": "https://media.betterframes.dev/component-previews/packaging-mockups-to-vertical-reel.e134cfc02ba3700a0cff.mp4"
+  },
+  "/component-previews/packaging-mockups-to-vertical-reel.png": {
+    "sha256": "50c298a594baf2451b40ae88875c34e34add3c5a7190e6c005c8667b4e33a281",
+    "url": "https://media.betterframes.dev/component-previews/packaging-mockups-to-vertical-reel.50c298a594baf2451b40.png"
+  },
   "/component-previews/parallel-agent-task-board--branches.mp4": {
     "fps": 30,
     "frames": 180,
@@ -5008,6 +5028,16 @@
     "frames": 76,
     "sha256": "7081fe6d78c391703f751fb26fd8c99cb1750a93e7df07d8c6e19a80d1b5ffdb",
     "url": "https://media.betterframes.dev/component-previews/product-collection-card-grid.7081fe6d78c391703f75.mp4"
+  },
+  "/component-previews/product-cutouts-to-retouched-batch.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 266,
+    "sha256": "e2a93551d96036302fab484a7450fd1a92fea4ecc9614c563373ca56c80f1d02",
+    "url": "https://media.betterframes.dev/component-previews/product-cutouts-to-retouched-batch.e2a93551d96036302fab.mp4"
+  },
+  "/component-previews/product-cutouts-to-retouched-batch.png": {
+    "sha256": "348b9791bdadf26d002c094b7e8ca168479541eb3bcf37a55d9c86a9e7102854",
+    "url": "https://media.betterframes.dev/component-previews/product-cutouts-to-retouched-batch.348b9791bdadf26d002c.png"
   },
   "/component-previews/product-detail-zoom.jpg": {
     "sha256": "d368f1854c3ed4ce261805f45ab11ab87f429b81215bb066dc5cd4963616ee2d",
@@ -5300,6 +5330,16 @@
   "/component-previews/security-scan-shield-reveal.png": {
     "sha256": "56000e3c510d5985be29e336630768c8e2d746d2f971807cc0da523805826f50",
     "url": "https://media.betterframes.dev/component-previews/security-scan-shield-reveal.56000e3c510d5985be29.png"
+  },
+  "/component-previews/selected-identity-to-packaging-mockups.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 137,
+    "sha256": "95712ad88e86ad273e6f87d167c2c59059d33a91bee3fdcd3ed4aa79f8c4d3f1",
+    "url": "https://media.betterframes.dev/component-previews/selected-identity-to-packaging-mockups.95712ad88e86ad273e6f.mp4"
+  },
+  "/component-previews/selected-identity-to-packaging-mockups.png": {
+    "sha256": "c1aa78167cb39ad40cb74f670250dfd4cc68988344ee7bf7ebc2c5b0a6e79165",
+    "url": "https://media.betterframes.dev/component-previews/selected-identity-to-packaging-mockups.c1aa78167cb39ad40cb7.png"
   },
   "/component-previews/send-button-iris-transition.jpg": {
     "sha256": "5b06dd26472726b17e552ac0577a53a9bb096b68906ece207e89e4391e4f4b74",

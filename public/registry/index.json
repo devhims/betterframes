@@ -27432,6 +27432,272 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "campaign-photos-to-chosen-brand-direction",
+      "name": "Campaign Photos to Chosen Brand Direction",
+      "type": "Brand selection",
+      "category": "Product UI & Devices",
+      "description": "Three editable identity cards have distinct marks, ink and paper colors. The specified brand ID stays visible while the other options depart. A changed choice updates the selected ordinal in the reply.",
+      "tags": [
+        "brand selection",
+        "brand production",
+        "creative workflow",
+        "pro"
+      ],
+      "source": {
+        "id": "FaoRdcs9HmM",
+        "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "creator": "Adobe",
+        "page": "/films/FaoRdcs9HmM/",
+        "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+        "startFrame": 543,
+        "endFrame": 718,
+        "startSeconds": 22.647624999999998,
+        "endSeconds": 29.988291666666665,
+        "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "company": "Adobe"
+      },
+      "sources": [
+        {
+          "id": "FaoRdcs9HmM",
+          "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "creator": "Adobe",
+          "page": "/films/FaoRdcs9HmM/",
+          "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+          "startFrame": 543,
+          "endFrame": 718,
+          "startSeconds": 22.647624999999998,
+          "endSeconds": 29.988291666666665,
+          "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "company": "Adobe"
+        }
+      ],
+      "appearance": [
+        "Creative brief",
+        "Identity cards",
+        "Chosen mark"
+      ],
+      "motion": [
+        "Brief",
+        "Compare",
+        "Choose"
+      ],
+      "roles": [
+        "Brand selection"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 23.976023976023978,
+      "frames": 176,
+      "posterFrame": 163,
+      "poster": "https://media.betterframes.dev/component-previews/campaign-photos-to-chosen-brand-direction.3ace86d6582cef29e846.png",
+      "preview": "/components/campaign-photos-to-chosen-brand-direction/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/campaign-photos-to-chosen-brand-direction.86d744e03a24a6e9eed0.mp4",
+      "useCases": [
+        "Turn a set of product photos and a brief into distinct brand options, then follow the selected identity"
+      ]
+    },
+    {
+      "id": "packaging-mockups-to-vertical-reel",
+      "name": "Packaging Mockups to Vertical Reel",
+      "type": "Campaign delivery",
+      "category": "Product UI & Devices",
+      "description": "The mockups become a playable portrait sequence. The list of package IDs controls the shot order. Each shot pans across its actual packaging artwork. The brand and closing action sit within the portrait frame.",
+      "tags": [
+        "campaign delivery",
+        "brand production",
+        "creative workflow",
+        "pro"
+      ],
+      "source": {
+        "id": "FaoRdcs9HmM",
+        "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "creator": "Adobe",
+        "page": "/films/FaoRdcs9HmM/",
+        "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+        "startFrame": 877,
+        "endFrame": 1036,
+        "startSeconds": 36.57820833333333,
+        "endSeconds": 43.25154166666666,
+        "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "company": "Adobe"
+      },
+      "sources": [
+        {
+          "id": "FaoRdcs9HmM",
+          "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "creator": "Adobe",
+          "page": "/films/FaoRdcs9HmM/",
+          "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+          "startFrame": 877,
+          "endFrame": 1036,
+          "startSeconds": 36.57820833333333,
+          "endSeconds": 43.25154166666666,
+          "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "company": "Adobe"
+        }
+      ],
+      "appearance": [
+        "Mockup board",
+        "Portrait stage",
+        "Brand lockup"
+      ],
+      "motion": [
+        "Order",
+        "Cut",
+        "Pan",
+        "Hold"
+      ],
+      "roles": [
+        "Campaign delivery"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 23.976023976023978,
+      "frames": 160,
+      "posterFrame": 124,
+      "poster": "https://media.betterframes.dev/component-previews/packaging-mockups-to-vertical-reel.50c298a594baf2451b40.png",
+      "preview": "/components/packaging-mockups-to-vertical-reel/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/packaging-mockups-to-vertical-reel.e134cfc02ba3700a0cff.mp4",
+      "useCases": [
+        "Create a portrait product reel from the selected mockups and brand lockup"
+      ]
+    },
+    {
+      "id": "product-cutouts-to-retouched-batch",
+      "name": "Product Cutouts to Retouched Batch",
+      "type": "Batch product photography",
+      "category": "Product UI & Devices",
+      "description": "Selected products enter a drop target and the editing steps resolve. A shared treatment composites the same transparent product images on the requested background, including the hole through the ring vase. Foreground exposure changes independently.",
+      "tags": [
+        "batch product photography",
+        "brand production",
+        "creative workflow",
+        "pro"
+      ],
+      "source": {
+        "id": "FaoRdcs9HmM",
+        "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "creator": "Adobe",
+        "page": "/films/FaoRdcs9HmM/",
+        "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+        "startFrame": 259,
+        "endFrame": 524,
+        "startSeconds": 10.802458333333332,
+        "endSeconds": 21.896874999999998,
+        "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "company": "Adobe"
+      },
+      "sources": [
+        {
+          "id": "FaoRdcs9HmM",
+          "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "creator": "Adobe",
+          "page": "/films/FaoRdcs9HmM/",
+          "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+          "startFrame": 259,
+          "endFrame": 524,
+          "startSeconds": 10.802458333333332,
+          "endSeconds": 21.896874999999998,
+          "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "company": "Adobe"
+        }
+      ],
+      "appearance": [
+        "Drop zone",
+        "Treatment request",
+        "Photo grid"
+      ],
+      "motion": [
+        "Drop",
+        "Process",
+        "Composite"
+      ],
+      "roles": [
+        "Batch product photography"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 23.976023976023978,
+      "frames": 266,
+      "posterFrame": 216,
+      "poster": "https://media.betterframes.dev/component-previews/product-cutouts-to-retouched-batch.348b9791bdadf26d002c.png",
+      "preview": "/components/product-cutouts-to-retouched-batch/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/product-cutouts-to-retouched-batch.e2a93551d96036302fab.mp4",
+      "useCases": [
+        "Carry a set of dropped product images through a shared exposure and background edit"
+      ]
+    },
+    {
+      "id": "selected-identity-to-packaging-mockups",
+      "name": "Selected Identity to Packaging Mockups",
+      "type": "Packaging application",
+      "category": "Product UI & Devices",
+      "description": "A packaging request carries the selected brand’s mark, colors and name into three distinct physical layouts. Each mockup resolves its product by ID. Renaming the brand or changing the product image propagates to the mockups.",
+      "tags": [
+        "packaging application",
+        "brand production",
+        "creative workflow",
+        "pro"
+      ],
+      "source": {
+        "id": "FaoRdcs9HmM",
+        "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "creator": "Adobe",
+        "page": "/films/FaoRdcs9HmM/",
+        "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+        "startFrame": 740,
+        "endFrame": 876,
+        "startSeconds": 30.864166666666666,
+        "endSeconds": 36.57820833333333,
+        "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+        "company": "Adobe"
+      },
+      "sources": [
+        {
+          "id": "FaoRdcs9HmM",
+          "film": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "creator": "Adobe",
+          "page": "/films/FaoRdcs9HmM/",
+          "video": "https://www.youtube.com/watch?v=FaoRdcs9HmM",
+          "startFrame": 740,
+          "endFrame": 876,
+          "startSeconds": 30.864166666666666,
+          "endSeconds": 36.57820833333333,
+          "title": "New Capabilities in Firefly AI Assistant (beta) | Adobe Firefly",
+          "company": "Adobe"
+        }
+      ],
+      "appearance": [
+        "Selected logo",
+        "Carton",
+        "Sleeve",
+        "Tag"
+      ],
+      "motion": [
+        "Request",
+        "Apply",
+        "Reveal"
+      ],
+      "roles": [
+        "Packaging application"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 23.976023976023978,
+      "frames": 137,
+      "posterFrame": 105,
+      "poster": "https://media.betterframes.dev/component-previews/selected-identity-to-packaging-mockups.c1aa78167cb39ad40cb7.png",
+      "preview": "/components/selected-identity-to-packaging-mockups/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/selected-identity-to-packaging-mockups.95712ad88e86ad273e6f.mp4",
+      "useCases": [
+        "Apply the same selected mark and product photography to a carton, sleeve and swing tag"
+      ]
     }
   ]
 }
