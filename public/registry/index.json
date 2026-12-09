@@ -27432,6 +27432,268 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "defocused-color-pools",
+      "name": "Defocused Color Pools",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Two large soft-edged pools of light drift across a dark field, approach one another and separate in a continuous loop.",
+      "tags": [
+        "soft pools",
+        "blurred lights",
+        "continuous background",
+        "duotone gradient",
+        "pro"
+      ],
+      "source": {
+        "id": "Ak7Ow-NSqZQ",
+        "film": "Every Creative Should Be Using This New Tool",
+        "creator": "Kittl",
+        "page": "/films/Ak7Ow-NSqZQ/",
+        "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+        "startFrame": 813,
+        "endFrame": 998,
+        "startSeconds": 33.875,
+        "endSeconds": 41.625,
+        "title": "Every Creative Should Be Using This New Tool",
+        "company": "Kittl"
+      },
+      "sources": [
+        {
+          "id": "Ak7Ow-NSqZQ",
+          "film": "Every Creative Should Be Using This New Tool",
+          "creator": "Kittl",
+          "page": "/films/Ak7Ow-NSqZQ/",
+          "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+          "startFrame": 813,
+          "endFrame": 998,
+          "startSeconds": 33.875,
+          "endSeconds": 41.625,
+          "title": "Every Creative Should Be Using This New Tool",
+          "company": "Kittl"
+        }
+      ],
+      "appearance": [
+        "Soft focus",
+        "Duotone"
+      ],
+      "motion": [
+        "Drift",
+        "Loop"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 192,
+      "posterFrame": 74,
+      "poster": "https://media.betterframes.dev/component-previews/defocused-color-pools.220181061dcd05501ebe.png",
+      "preview": "/components/defocused-color-pools/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/defocused-color-pools.2199642e444b67117374.mp4",
+      "useCases": [
+        "Carry a festival date or sponsor card over slow, changing light"
+      ]
+    },
+    {
+      "id": "isolating-feature-tabs",
+      "name": "Isolating Feature Tabs",
+      "type": "Feature introduction",
+      "category": "UI Sequences",
+      "description": "A new feature tab unfolds between neighboring labels. The row tracks to center the dark tab, enlarges it, and dissolves the surrounding options.",
+      "tags": [
+        "selected tab",
+        "feature navigation",
+        "highlight",
+        "pro"
+      ],
+      "source": {
+        "id": "Ak7Ow-NSqZQ",
+        "film": "Every Creative Should Be Using This New Tool",
+        "creator": "Kittl",
+        "page": "/films/Ak7Ow-NSqZQ/",
+        "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+        "startFrame": 24,
+        "endFrame": 71,
+        "startSeconds": 1,
+        "endSeconds": 3,
+        "title": "Every Creative Should Be Using This New Tool",
+        "company": "Kittl"
+      },
+      "sources": [
+        {
+          "id": "Ak7Ow-NSqZQ",
+          "film": "Every Creative Should Be Using This New Tool",
+          "creator": "Kittl",
+          "page": "/films/Ak7Ow-NSqZQ/",
+          "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+          "startFrame": 24,
+          "endFrame": 71,
+          "startSeconds": 1,
+          "endSeconds": 3,
+          "title": "Every Creative Should Be Using This New Tool",
+          "company": "Kittl"
+        }
+      ],
+      "appearance": [
+        "Pills",
+        "Glow"
+      ],
+      "motion": [
+        "Insert",
+        "Center",
+        "Isolate"
+      ],
+      "roles": [
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 56,
+      "posterFrame": 35,
+      "poster": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a3e22ea1b276df952fdc.png",
+      "preview": "/components/isolating-feature-tabs/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a06728a3d5e2e01df97d.mp4",
+      "useCases": [
+        "Introduce a new broadcast option within an existing publishing menu"
+      ]
+    },
+    {
+      "id": "proof-strip-to-revision",
+      "name": "Proof Strip to Revision",
+      "type": "Creative workflow",
+      "category": "UI Sequences",
+      "description": "An attached product brief scrolls into a row of campaign directions. A follow-up chip generates one more proof beneath the same conversation.",
+      "tags": [
+        "image variants",
+        "follow-up prompt",
+        "campaign artwork",
+        "art direction",
+        "pro"
+      ],
+      "source": {
+        "id": "Ak7Ow-NSqZQ",
+        "film": "Every Creative Should Be Using This New Tool",
+        "creator": "Kittl",
+        "page": "/films/Ak7Ow-NSqZQ/",
+        "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+        "startFrame": 332,
+        "endFrame": 509,
+        "startSeconds": 13.833333333333334,
+        "endSeconds": 21.25,
+        "title": "Every Creative Should Be Using This New Tool",
+        "company": "Kittl"
+      },
+      "sources": [
+        {
+          "id": "Ak7Ow-NSqZQ",
+          "film": "Every Creative Should Be Using This New Tool",
+          "creator": "Kittl",
+          "page": "/films/Ak7Ow-NSqZQ/",
+          "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+          "startFrame": 332,
+          "endFrame": 509,
+          "startSeconds": 13.833333333333334,
+          "endSeconds": 21.25,
+          "title": "Every Creative Should Be Using This New Tool",
+          "company": "Kittl"
+        }
+      ],
+      "appearance": [
+        "Conversation",
+        "Campaign proofs"
+      ],
+      "motion": [
+        "Scroll",
+        "Generate",
+        "Select"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 178,
+      "posterFrame": 124,
+      "poster": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.170e256ebae3b7c92fa9.png",
+      "preview": "/components/proof-strip-to-revision/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.69117998d3259878c078.mp4",
+      "useCases": [
+        "Walk an art director from a brief through three guide covers and one requested revision"
+      ]
+    },
+    {
+      "id": "three-canvas-edit-inspector",
+      "name": "Three Canvas Edit Inspector",
+      "type": "Creative editor",
+      "category": "UI Sequences",
+      "description": "Three portrait canvases move into view with separate briefs and proofs. The center canvas grows to expose a color inspector that recolors its proof while the outer views stay visible.",
+      "tags": [
+        "multi-canvas editor",
+        "design proofs",
+        "color inspector",
+        "parallel workflow",
+        "pro"
+      ],
+      "source": {
+        "id": "Ak7Ow-NSqZQ",
+        "film": "Every Creative Should Be Using This New Tool",
+        "creator": "Kittl",
+        "page": "/films/Ak7Ow-NSqZQ/",
+        "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+        "startFrame": 668,
+        "endFrame": 811,
+        "startSeconds": 27.833333333333332,
+        "endSeconds": 33.833333333333336,
+        "title": "Every Creative Should Be Using This New Tool",
+        "company": "Kittl"
+      },
+      "sources": [
+        {
+          "id": "Ak7Ow-NSqZQ",
+          "film": "Every Creative Should Be Using This New Tool",
+          "creator": "Kittl",
+          "page": "/films/Ak7Ow-NSqZQ/",
+          "video": "https://www.youtube.com/watch?v=Ak7Ow-NSqZQ",
+          "startFrame": 668,
+          "endFrame": 811,
+          "startSeconds": 27.833333333333332,
+          "endSeconds": 33.833333333333336,
+          "title": "Every Creative Should Be Using This New Tool",
+          "company": "Kittl"
+        }
+      ],
+      "appearance": [
+        "Triptych",
+        "Artboards"
+      ],
+      "motion": [
+        "Pan",
+        "Enlarge",
+        "Recolor"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 144,
+      "posterFrame": 125,
+      "poster": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.ac74f80b7c37f854ae60.png",
+      "preview": "/components/three-canvas-edit-inspector/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.c411703bae68a189568d.mp4",
+      "useCases": [
+        "Explain how a designer adjusts a cover palette while two neighboring treatments stay in view"
+      ]
     }
   ]
 }

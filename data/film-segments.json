@@ -569,5 +569,110 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "Ak7Ow-NSqZQ": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "name": "Opening title on soft light",
+        "decision": "Reuse",
+        "note": "The new Defocused Color Pools backdrop supports the opening line."
+      },
+      {
+        "start": 1.0,
+        "end": 3.0,
+        "name": "Isolating Feature Tabs",
+        "decision": "Built",
+        "note": "The selected tab expands between its neighbors. The row shifts the selection to center, grows, and sheds the other labels.",
+        "preview": "/components/isolating-feature-tabs/",
+        "pick": true,
+        "editorialUse": "Introduce a new broadcast option within an existing publishing menu",
+        "closestMatch": "Keyboard Word Carousel"
+      },
+      {
+        "start": 3.0,
+        "end": 4.875,
+        "name": "Model icons orbit into position",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons already organizes replaceable applications along a depth-sorted orbit."
+      },
+      {
+        "start": 4.875,
+        "end": 7.333333333333333,
+        "name": "Brand mark and surrounding work",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus can center a mark among the campaign images."
+      },
+      {
+        "start": 7.333333333333333,
+        "end": 13.833333333333334,
+        "name": "Composer to first single illustration",
+        "decision": "Reuse",
+        "note": "Image Generation Prompt Input and AI Image Generation Workflow cover typing the initial brief and revealing a single proof."
+      },
+      {
+        "start": 13.833333333333334,
+        "end": 21.25,
+        "name": "Proof Strip to Revision",
+        "decision": "Built",
+        "note": "The attached image precedes the proof strip. A selected follow-up action opens one new proof beneath it.",
+        "preview": "/components/proof-strip-to-revision/",
+        "pick": true,
+        "editorialUse": "Walk an art director from a brief through three guide covers and one requested revision",
+        "closestMatch": "AI Image Generation Workflow"
+      },
+      {
+        "start": 21.25,
+        "end": 27.833333333333332,
+        "name": "Successive four-image briefs",
+        "decision": "Reuse",
+        "note": "The proof-strip sequence supports the additional campaigns with other source images and headlines."
+      },
+      {
+        "start": 27.833333333333332,
+        "end": 33.833333333333336,
+        "name": "Three Canvas Edit Inspector",
+        "decision": "Built",
+        "note": "The three portrait windows present different proofs. The middle window enlarges, opens a picker and changes the color of its image.",
+        "preview": "/components/three-canvas-edit-inspector/",
+        "pick": true,
+        "editorialUse": "Explain how a designer adjusts a cover palette while two neighboring treatments stay in view",
+        "closestMatch": "Design Critique Split View"
+      },
+      {
+        "start": 33.833333333333336,
+        "end": 33.875,
+        "name": "Cut to the closing title",
+        "decision": "Skip",
+        "note": "A one-frame cut takes the editor away."
+      },
+      {
+        "start": 33.875,
+        "end": 41.625,
+        "name": "Defocused Color Pools",
+        "decision": "Built",
+        "note": "Two broad pools trade places along the edges. The center alternately darkens and fills with light.",
+        "preview": "/components/defocused-color-pools/",
+        "pick": true,
+        "editorialUse": "Carry a festival date or sponsor card over slow, changing light",
+        "closestMatch": "Fabric Studio Background"
+      },
+      {
+        "start": 33.875,
+        "end": 40.916666666666664,
+        "name": "Invitation and signature",
+        "decision": "Skip",
+        "note": "The placed signoff depends on the product invitation and brand mark."
+      },
+      {
+        "start": 41.625,
+        "end": 45.0,
+        "name": "Black tail",
+        "decision": "Skip",
+        "note": "The footage holds on black after the moving field."
+      }
+    ]
   }
 }

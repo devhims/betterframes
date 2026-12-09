@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "defocused-color-pools": "pro",
+  "isolating-feature-tabs": "pro",
+  "proof-strip-to-revision": "pro",
+  "three-canvas-edit-inspector": "pro"
 }
