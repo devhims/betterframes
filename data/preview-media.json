@@ -1092,12 +1092,12 @@
     "url": "https://media.betterframes.dev/component-posters/feedback-dashboard-reveal.768.541cbf15b8cf054c3beb.webp"
   },
   "/component-posters/file-search-inspector.384.webp": {
-    "sha256": "089ef1fc1692f43a3d08258f143318986e3c06b2b0cc55968a7c67dea4e6464f",
-    "url": "https://media.betterframes.dev/component-posters/file-search-inspector.384.089ef1fc1692f43a3d08.webp"
+    "sha256": "16953dec16367f0b1878a249545b306e3c9ca26b9daf22d017ad48088dccf939",
+    "url": "https://media.betterframes.dev/component-posters/file-search-inspector.384.16953dec16367f0b1878.webp"
   },
   "/component-posters/file-search-inspector.640.webp": {
-    "sha256": "c1483100ecc8392c25b1290c4a5b4c01e88ddb3699f6764751450004bc25afbf",
-    "url": "https://media.betterframes.dev/component-posters/file-search-inspector.640.c1483100ecc8392c25b1.webp"
+    "sha256": "0981209e8dce2f8ce691bfc5e4bf967020ce38642ec61555cc55198b8f3d78b0",
+    "url": "https://media.betterframes.dev/component-posters/file-search-inspector.640.0981209e8dce2f8ce691.webp"
   },
   "/component-posters/file-search-title-animation.384.webp": {
     "sha256": "4f915fb5386f25759d3ad44627f5201da3ea65b96841db7b972def4f5054daf2",
@@ -2696,12 +2696,12 @@
     "url": "https://media.betterframes.dev/component-posters/website-gallery-zoom-out.704.b4fb9b30d15d5b04381e.webp"
   },
   "/component-posters/website-showcase-grid.384.webp": {
-    "sha256": "de3b8d7fef99bfc5ae93b0855cdb88735abaf11229837d5ac055b520d3366754",
-    "url": "https://media.betterframes.dev/component-posters/website-showcase-grid.384.de3b8d7fef99bfc5ae93.webp"
+    "sha256": "14d588ed594d57added97019df7d915d1d81e07422d7ad8fef46b9e83cf45f99",
+    "url": "https://media.betterframes.dev/component-posters/website-showcase-grid.384.14d588ed594d57added9.webp"
   },
   "/component-posters/website-showcase-grid.640.webp": {
-    "sha256": "776a51ac0adcf2299855a61f5c2ebf73e4ecba6c9c5e9a372ea557eab35f7c2e",
-    "url": "https://media.betterframes.dev/component-posters/website-showcase-grid.640.776a51ac0adcf2299855.webp"
+    "sha256": "dd77422f7b281f4cac757d5ebc5e4ab61c2c69f63fa12c821ff200452a85932e",
+    "url": "https://media.betterframes.dev/component-posters/website-showcase-grid.640.dd77422f7b281f4cac75.webp"
   },
   "/component-posters/word-by-word-headline-reveal.384.webp": {
     "sha256": "1fb36c7765a071aef20d645865131083ad7adb58cb54ee8399cad294a75970a5",
@@ -4098,14 +4098,14 @@
     "url": "https://media.betterframes.dev/component-previews/feedback-dashboard-reveal.b9c0d8aee29f72a16fe2.png"
   },
   "/component-previews/file-search-inspector.jpg": {
-    "sha256": "53c977a0b61e6bddaaaff386e93d90bc5d471066d952c17618797620771c6165",
-    "url": "https://media.betterframes.dev/component-previews/file-search-inspector.53c977a0b61e6bddaaaf.jpg"
+    "sha256": "e7cb4d735433deef1039e9fc7c30d3c3b0562c7a4588e1317423590bf6bacf2f",
+    "url": "https://media.betterframes.dev/component-previews/file-search-inspector.e7cb4d735433deef1039.jpg"
   },
   "/component-previews/file-search-inspector.mp4": {
-    "fps": 30,
+    "fps": 30.0,
     "frames": 150,
-    "sha256": "45fe9625ff064acfe4370c90aaa270e42a64a1de1869aa4170a2cb7d5ede0be1",
-    "url": "https://media.betterframes.dev/component-previews/file-search-inspector.45fe9625ff064acfe437.mp4"
+    "sha256": "7cbadde1bf7e164f69f65a1d051210733feebeefa277b6799645b970ef03a495",
+    "url": "https://media.betterframes.dev/component-previews/file-search-inspector.7cbadde1bf7e164f69f6.mp4"
   },
   "/component-previews/file-search-title-animation.jpg": {
     "sha256": "0147bf5121084a141580767f69b4c116cc021897a340dd51d1b2aeb6033bd2f7",
@@ -5958,14 +5958,14 @@
     "url": "https://media.betterframes.dev/component-previews/website-gallery-zoom-out.c83695df8b5e40978d91.png"
   },
   "/component-previews/website-showcase-grid.jpg": {
-    "sha256": "f41ae66a102d51bed07bf7ba9448c619f36d1762f4cd9cf8d4dee4345b0e8d8f",
-    "url": "https://media.betterframes.dev/component-previews/website-showcase-grid.f41ae66a102d51bed07b.jpg"
+    "sha256": "56238a646f08d2658fad6a4cfbb6cac2f43cc75ae538a8d886007a6943fa8c6a",
+    "url": "https://media.betterframes.dev/component-previews/website-showcase-grid.56238a646f08d2658fad.jpg"
   },
   "/component-previews/website-showcase-grid.mp4": {
-    "fps": 60,
+    "fps": 60.0,
     "frames": 108,
-    "sha256": "be7855f4f9b75b5812b3505c8f16cf1bc99f07a6059d8cd50ba7dc1f1ea82eb4",
-    "url": "https://media.betterframes.dev/component-previews/website-showcase-grid.be7855f4f9b75b5812b3.mp4"
+    "sha256": "25f577a88dec7009860aa1516db8374884ebfd7e19b09ee2159746b2b02f0a80",
+    "url": "https://media.betterframes.dev/component-previews/website-showcase-grid.25f577a88dec7009860a.mp4"
   },
   "/component-previews/word-by-word-headline-reveal--editorial.mp4": {
     "fps": 30,
