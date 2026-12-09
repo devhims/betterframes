@@ -27437,7 +27437,7 @@
       "id": "app-strip-to-add",
       "name": "App Strip to Add",
       "type": "Integration reveal",
-      "category": "UI Sequences",
+      "category": "Product UI & Devices",
       "description": "A scrolling strip of integrations bends around an Add control. The icons collapse, a click scatters small colored marks and the selected app tile takes their place.",
       "tags": [
         "app integrations",
@@ -27503,7 +27503,7 @@
       "id": "dither-size-scrub",
       "name": "Dither Size Scrub",
       "type": "Image adjustment",
-      "category": "UI Sequences",
+      "category": "Product UI & Devices",
       "description": "A large print pattern covers a photograph as its controls open. A pointer drags the dot-size handle and the image resolves from coarse color clusters into a fine ordered print.",
       "tags": [
         "ordered dithering",
@@ -27636,7 +27636,7 @@
       "id": "revision-sheet-highlights",
       "name": "Revision Sheet Highlights",
       "type": "Document review",
-      "category": "UI Sequences",
+      "category": "Product UI & Devices",
       "description": "A series of short review updates gives way to a revised drawing and an accompanying change list. Marked locations stay registered to the document as the split view settles.",
       "tags": [
         "document review",
@@ -27703,7 +27703,7 @@
       "id": "selected-verb-headline",
       "name": "Selected Verb Headline",
       "type": "Text replacement",
-      "category": "Typography",
+      "category": "Kinetic Typography",
       "description": "A cursor lands beneath a highlighted leading verb. Several short alternatives replace it on the same baseline, the last selection clears, and the sentence erases in reading order.",
       "tags": [
         "verb",
