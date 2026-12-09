@@ -569,5 +569,183 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "y-kM5kD2nm0": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.9666666666666667,
+        "name": "Publisher mark and pointer",
+        "decision": "Skip",
+        "note": "The pointer activates the publisher logo before the role introduction."
+      },
+      {
+        "start": 0.9666666666666667,
+        "end": 4.466666666666667,
+        "name": "Role Badges to Team Title",
+        "decision": "Built",
+        "note": "The badges separate from a center point, rise together and leave room for the underlined promise.",
+        "preview": "/components/role-badges-to-team-title/",
+        "pick": true,
+        "editorialUse": "Introduce a crew of distinct specialists before revealing its promise",
+        "closestMatch": "Employee Role Photo Reveal"
+      },
+      {
+        "start": 4.466666666666667,
+        "end": 8.8,
+        "name": "Feature agenda passes the emphasis",
+        "decision": "Reuse",
+        "note": "Stacked Feature Headlines can stage the repeated chapter names in a column beside the mascot.",
+        "preview": "/components/stacked-feature-headlines/"
+      },
+      {
+        "start": 8.8,
+        "end": 10.633333333333333,
+        "name": "Meeting chapter badge",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title can use a single illustrated badge above the chapter.",
+        "preview": "/components/role-badges-to-team-title/"
+      },
+      {
+        "start": 10.633333333333333,
+        "end": 13.733333333333333,
+        "name": "Meeting assistant notification",
+        "decision": "Reuse",
+        "note": "Booking Notification Toast provides the arriving notification above the working document.",
+        "preview": "/components/booking-notification-toast/"
+      },
+      {
+        "start": 13.733333333333333,
+        "end": 23.7,
+        "name": "Transcript to Reviewed Notes",
+        "decision": "Built",
+        "note": "A wave docks beside the transcript, the review tab checks the material, and agreed notes replace the checklist.",
+        "preview": "/components/transcript-to-reviewed-notes/",
+        "pick": true,
+        "editorialUse": "Show an archive planning call becoming an agreed list of next steps",
+        "closestMatch": "Video Transcript Inspector"
+      },
+      {
+        "start": 23.7,
+        "end": 25.366666666666667,
+        "name": "Connected app emblems form a ring",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons covers the connected service marks gathering around an empty center.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 25.366666666666667,
+        "end": 27.4,
+        "name": "Search chapter",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title can introduce another chapter with a single role badge.",
+        "preview": "/components/role-badges-to-team-title/"
+      },
+      {
+        "start": 27.4,
+        "end": 32.43333333333333,
+        "name": "Zoom through the search field",
+        "decision": "Reuse",
+        "note": "Custom Order Prompt Close-Up covers the close typing pass and return to the full request.",
+        "preview": "/components/custom-order-prompt-close-up/"
+      },
+      {
+        "start": 32.43333333333333,
+        "end": 42.06666666666667,
+        "name": "Source Tabs to Cited Answer",
+        "decision": "Built",
+        "note": "The answer stays in place while source tabs change the evidence rows.",
+        "preview": "/components/source-tabs-to-cited-answer/",
+        "pick": true,
+        "editorialUse": "Trace a production answer across multiple repositories while keeping the question in view",
+        "closestMatch": "File Search Inspector"
+      },
+      {
+        "start": 42.06666666666667,
+        "end": 44.1,
+        "name": "Research chapter",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title repeats with the research role.",
+        "preview": "/components/role-badges-to-team-title/"
+      },
+      {
+        "start": 44.1,
+        "end": 46.766666666666666,
+        "name": "Select research mode",
+        "decision": "Reuse",
+        "note": "Isolating Feature Tabs covers isolating and selecting a research mode in a compact control.",
+        "preview": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a06728a3d5e2e01df97d.mp4"
+      },
+      {
+        "start": 46.766666666666666,
+        "end": 48.833333333333336,
+        "name": "Research promise",
+        "decision": "Reuse",
+        "note": "Stacked Feature Headlines can carry the short two-line research promise.",
+        "preview": "/components/stacked-feature-headlines/"
+      },
+      {
+        "start": 48.833333333333336,
+        "end": 51.46666666666667,
+        "name": "Enter the report brief",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response covers entry and submission of the report request.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 51.46666666666667,
+        "end": 59.7,
+        "name": "Research Ledger to Saved Report",
+        "decision": "Built",
+        "note": "Counts accumulate from editable evidence batches. The findings settle into the same titled report after Save.",
+        "preview": "/components/research-ledger-to-saved-report/",
+        "pick": true,
+        "editorialUse": "Show how the supporting collections add up before a field report gets saved",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 59.7,
+        "end": 64.4,
+        "name": "Group Invite to Member Stack",
+        "decision": "Built",
+        "note": "The invitation resolves into initials and an overflow count derived from the supplied group.",
+        "preview": "/components/group-invite-to-member-stack/",
+        "pick": true,
+        "editorialUse": "Invite field reviewers and verify who now has access to the report",
+        "closestMatch": "Collaborator Avatar Overflow"
+      },
+      {
+        "start": 64.4,
+        "end": 67.73333333333333,
+        "name": "Closing model promise",
+        "decision": "Reuse",
+        "note": "Hand-Marked Lesson Headline covers the emphasized word in the two-line title.",
+        "preview": "https://media.betterframes.dev/component-previews/hand-marked-lesson-headline.795454ef555442d93b2e.mp4"
+      },
+      {
+        "start": 67.73333333333333,
+        "end": 71.73333333333333,
+        "name": "Choose a chat model",
+        "decision": "Reuse",
+        "note": "Writing Persona Picker covers the pointer moving through alternative named providers and selecting a row.",
+        "preview": "/components/writing-persona-picker/"
+      },
+      {
+        "start": 71.73333333333333,
+        "end": 74.46666666666667,
+        "name": "Team returns for the closing line",
+        "decision": "Reuse",
+        "note": "Role Badges to Team Title repeats the team row and underlined landing.",
+        "preview": "/components/role-badges-to-team-title/"
+      },
+      {
+        "start": 74.46666666666667,
+        "end": 80.06666666666666,
+        "name": "Closing address and signature",
+        "decision": "Skip",
+        "note": "A static destination and the publisher wordmark close the film."
+      }
+    ]
   }
 }

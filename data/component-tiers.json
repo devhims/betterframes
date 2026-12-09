@@ -409,5 +409,10 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "group-invite-to-member-stack": "pro",
+  "research-ledger-to-saved-report": "pro",
+  "role-badges-to-team-title": "pro",
+  "source-tabs-to-cited-answer": "pro",
+  "transcript-to-reviewed-notes": "pro"
 }
