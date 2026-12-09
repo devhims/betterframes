@@ -1777,5 +1777,98 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "anchored-comment-to-figure-revision": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "figure": "{ id: string; title: string; file: string; run: string; points: { id: string; label: string; x: number; y: number; }[]; pair: string[]; }",
+      "target": "string",
+      "comment": "string",
+      "processing": "string",
+      "before": "string",
+      "after": "string",
+      "unit": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "figure-to-reproducibility-record": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "figure": "{ id: string; title: string; file: string; run: string; points: { id: string; label: string; x: number; y: number; }[]; pair: string[]; }",
+      "menu": "string",
+      "coords": "string",
+      "method": "string",
+      "record": "string",
+      "unit": "string",
+      "empty": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reviewer-finding-to-corrected-report": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "finding": "string",
+      "records": "{ id: string; method: string; source: string; }[]",
+      "sources": "{ id: string; title: string; year: string; }[]",
+      "change": "{ row: string; previous: string; replacement: string; }",
+      "accept": "boolean",
+      "outTitle": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "scoped-approval-to-session-jobs": {
+    "props": {
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "session": "string",
+      "scope": "string",
+      "approve": "boolean",
+      "requested": "string[]",
+      "jobs": "{ id: string; name: string; session: string; resource: string; state: string; }[]",
+      "scopes": "{ id: string; name: string; }[]",
+      "empty": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

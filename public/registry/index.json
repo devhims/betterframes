@@ -27432,6 +27432,263 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "anchored-comment-to-figure-revision",
+      "name": "Anchored Comment to Figure Revision",
+      "type": "Figure annotation",
+      "category": "Product UI & Devices",
+      "description": "A comment opens at one selected point. After the revision status, the same label moves onto a high-contrast badge connected by a leader. The point and measured distance stay fixed.",
+      "tags": [
+        "figure annotation",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "idtMsa_1yNk",
+        "film": "Introducing Claude Science (now in beta)",
+        "creator": "Anthropic",
+        "page": "/films/idtMsa_1yNk/",
+        "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+        "startFrame": 603,
+        "endFrame": 863,
+        "startSeconds": 25.125,
+        "endSeconds": 36,
+        "title": "Introducing Claude Science (now in beta)",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "idtMsa_1yNk",
+          "film": "Introducing Claude Science (now in beta)",
+          "creator": "Anthropic",
+          "page": "/films/idtMsa_1yNk/",
+          "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+          "startFrame": 603,
+          "endFrame": 863,
+          "startSeconds": 25.125,
+          "endSeconds": 36,
+          "title": "Introducing Claude Science (now in beta)",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Pinned comment",
+        "Measurement label"
+      ],
+      "motion": [
+        "Annotate",
+        "Revise",
+        "Compare"
+      ],
+      "roles": [
+        "Figure annotation"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 261,
+      "posterFrame": 203,
+      "poster": "https://media.betterframes.dev/component-previews/anchored-comment-to-figure-revision.0107ecc09a0b4f40f755.png",
+      "preview": "/components/anchored-comment-to-figure-revision/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/anchored-comment-to-figure-revision.c2589dc78e8df342931c.mp4",
+      "useCases": [
+        "Move an obscured label on one observation while preserving the underlying measured pair"
+      ]
+    },
+    {
+      "id": "figure-to-reproducibility-record",
+      "name": "Figure to Reproducibility Record",
+      "type": "Scientific artifact inspection",
+      "category": "Product UI & Devices",
+      "description": "A figure opens an inspection menu. Its plot remains visible alongside coordinates, measurement and run tabs. The separation in detector pixels is computed from the same two observations everywhere.",
+      "tags": [
+        "scientific artifact inspection",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "idtMsa_1yNk",
+        "film": "Introducing Claude Science (now in beta)",
+        "creator": "Anthropic",
+        "page": "/films/idtMsa_1yNk/",
+        "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+        "startFrame": 335,
+        "endFrame": 602,
+        "startSeconds": 13.958333333333334,
+        "endSeconds": 25.125,
+        "title": "Introducing Claude Science (now in beta)",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "idtMsa_1yNk",
+          "film": "Introducing Claude Science (now in beta)",
+          "creator": "Anthropic",
+          "page": "/films/idtMsa_1yNk/",
+          "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+          "startFrame": 335,
+          "endFrame": 602,
+          "startSeconds": 13.958333333333334,
+          "endSeconds": 25.125,
+          "title": "Introducing Claude Science (now in beta)",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Annotated field",
+        "Source records"
+      ],
+      "motion": [
+        "Inspect",
+        "Compare",
+        "Trace"
+      ],
+      "roles": [
+        "Scientific artifact inspection"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 268,
+      "posterFrame": 195,
+      "poster": "https://media.betterframes.dev/component-previews/figure-to-reproducibility-record.76334b75dc2371069298.png",
+      "preview": "/components/figure-to-reproducibility-record/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/figure-to-reproducibility-record.24a8a0e7dab75f3c4e5e.mp4",
+      "useCases": [
+        "Open the underlying observations and run record for a quantitative figure"
+      ]
+    },
+    {
+      "id": "reviewer-finding-to-corrected-report",
+      "name": "Reviewer Finding to Corrected Report",
+      "type": "Reference correction",
+      "category": "Product UI & Devices",
+      "description": "A reviewer flags one record. The before and after references are matched by ID, then the table and the paper use the same corrected source. Other methods keep their references.",
+      "tags": [
+        "reference correction",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "idtMsa_1yNk",
+        "film": "Introducing Claude Science (now in beta)",
+        "creator": "Anthropic",
+        "page": "/films/idtMsa_1yNk/",
+        "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+        "startFrame": 1420,
+        "endFrame": 1660,
+        "startSeconds": 59.166666666666664,
+        "endSeconds": 69.20833333333333,
+        "title": "Introducing Claude Science (now in beta)",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "idtMsa_1yNk",
+          "film": "Introducing Claude Science (now in beta)",
+          "creator": "Anthropic",
+          "page": "/films/idtMsa_1yNk/",
+          "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+          "startFrame": 1420,
+          "endFrame": 1660,
+          "startSeconds": 59.166666666666664,
+          "endSeconds": 69.20833333333333,
+          "title": "Introducing Claude Science (now in beta)",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Reviewer finding",
+        "Methods table",
+        "Paper"
+      ],
+      "motion": [
+        "Inspect",
+        "Correct",
+        "Propagate"
+      ],
+      "roles": [
+        "Reference correction"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 241,
+      "posterFrame": 183,
+      "poster": "https://media.betterframes.dev/component-previews/reviewer-finding-to-corrected-report.9d359559a116768bedb8.png",
+      "preview": "/components/reviewer-finding-to-corrected-report/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/reviewer-finding-to-corrected-report.3f63109e7a47c516de0b.mp4",
+      "useCases": [
+        "Trace one corrected bibliography entry into both a methods table and its report"
+      ]
+    },
+    {
+      "id": "scoped-approval-to-session-jobs",
+      "name": "Scoped Approval to Session Jobs",
+      "type": "Compute job disclosure",
+      "category": "Product UI & Devices",
+      "description": "The request shows resources and permission scope before dispatch. The queue includes only requested jobs from the active session and keeps each job’s resource label and status. Declined or unresolved requests stay out of the queue.",
+      "tags": [
+        "compute job disclosure",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "idtMsa_1yNk",
+        "film": "Introducing Claude Science (now in beta)",
+        "creator": "Anthropic",
+        "page": "/films/idtMsa_1yNk/",
+        "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+        "startFrame": 937,
+        "endFrame": 1247,
+        "startSeconds": 39.041666666666664,
+        "endSeconds": 52,
+        "title": "Introducing Claude Science (now in beta)",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "idtMsa_1yNk",
+          "film": "Introducing Claude Science (now in beta)",
+          "creator": "Anthropic",
+          "page": "/films/idtMsa_1yNk/",
+          "video": "https://www.youtube.com/watch?v=idtMsa_1yNk",
+          "startFrame": 937,
+          "endFrame": 1247,
+          "startSeconds": 39.041666666666664,
+          "endSeconds": 52,
+          "title": "Introducing Claude Science (now in beta)",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Scope choice",
+        "Session queue"
+      ],
+      "motion": [
+        "Approve",
+        "Dispatch",
+        "Inspect"
+      ],
+      "roles": [
+        "Compute job disclosure"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 311,
+      "posterFrame": 220,
+      "poster": "https://media.betterframes.dev/component-previews/scoped-approval-to-session-jobs.ac1ecfd4c60ea93434dd.png",
+      "preview": "/components/scoped-approval-to-session-jobs/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/scoped-approval-to-session-jobs.beb035fc6162fb5c8496.mp4",
+      "useCases": [
+        "Show which tasks in a requested session actually appear after approval"
+      ]
     }
   ]
 }

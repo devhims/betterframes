@@ -569,5 +569,130 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "idtMsa_1yNk": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.833333333333333,
+        "name": "Cinematic researcher and publisher lockup",
+        "decision": "Skip",
+        "note": "The opening depends on the photographed researcher and publisher signature."
+      },
+      {
+        "start": 4.833333333333333,
+        "end": 8.125,
+        "name": "Release name and role",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short centered captions.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 8.125,
+        "end": 12.25,
+        "name": "Researcher seen through an instrument",
+        "decision": "Skip",
+        "note": "The live-action footage establishes the human subject of this release."
+      },
+      {
+        "start": 12.25,
+        "end": 13.958333333333334,
+        "name": "Reproducible artifacts heading",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the two-line claim.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 13.958333333333334,
+        "end": 25.125,
+        "name": "Figure to Reproducibility Record",
+        "decision": "Built",
+        "note": "A figure opens an inspection menu. Its plot remains visible alongside coordinates, measurement and run tabs. The separation in detector pixels is computed from the same two observations everywhere.",
+        "preview": "/components/figure-to-reproducibility-record/",
+        "pick": true,
+        "editorialUse": "Open the underlying observations and run record for a quantitative figure",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 25.125,
+        "end": 36.0,
+        "name": "Anchored Comment to Figure Revision",
+        "decision": "Built",
+        "note": "A comment opens at one selected point. After the revision status, the same label moves onto a high-contrast badge connected by a leader. The point and measured distance stay fixed.",
+        "preview": "/components/anchored-comment-to-figure-revision/",
+        "pick": true,
+        "editorialUse": "Move an obscured label on one observation while preserving the underlying measured pair",
+        "closestMatch": "Commented Image Replacement"
+      },
+      {
+        "start": 36.0,
+        "end": 39.041666666666664,
+        "name": "Compute-management chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short chapter heading.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 39.041666666666664,
+        "end": 52.0,
+        "name": "Scoped Approval to Session Jobs",
+        "decision": "Built",
+        "note": "The request shows resources and permission scope before dispatch. The queue includes only requested jobs from the active session and keeps each job’s resource label and status. Declined or unresolved requests stay out of the queue.",
+        "preview": "/components/scoped-approval-to-session-jobs/",
+        "pick": true,
+        "editorialUse": "Show which tasks in a requested session actually appear after approval",
+        "closestMatch": "App Connection Checklist"
+      },
+      {
+        "start": 52.0,
+        "end": 59.166666666666664,
+        "name": "Literature request and parallel research stages",
+        "decision": "Reuse",
+        "note": "Campaign Brief Composer supplies the request. Agent Campaign Plan Checklist supplies staged progress with replacement research tasks.",
+        "preview": "/components/campaign-brief-composer/"
+      },
+      {
+        "start": 59.166666666666664,
+        "end": 69.20833333333333,
+        "name": "Reviewer Finding to Corrected Report",
+        "decision": "Built",
+        "note": "A reviewer flags one record. The before and after references are matched by ID, then the table and the paper use the same corrected source. Other methods keep their references.",
+        "preview": "/components/reviewer-finding-to-corrected-report/",
+        "pick": true,
+        "editorialUse": "Trace one corrected bibliography entry into both a methods table and its report",
+        "closestMatch": "Research Ledger to Saved Report"
+      },
+      {
+        "start": 69.20833333333333,
+        "end": 74.25,
+        "name": "Less time on repeated tasks",
+        "decision": "Reuse",
+        "note": "Accelerating Phrase Headline supplies the fixed lead and changing completion, with slower pacing.",
+        "preview": "/components/accelerating-phrase-headline/"
+      },
+      {
+        "start": 74.25,
+        "end": 78.41666666666667,
+        "name": "Research team returns",
+        "decision": "Skip",
+        "note": "The closing live-action shots return to the film’s researchers."
+      },
+      {
+        "start": 78.41666666666667,
+        "end": 82.5,
+        "name": "Availability line",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the release wording.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 82.5,
+        "end": 86.0,
+        "name": "Publisher end mark",
+        "decision": "Skip",
+        "note": "The final signature is publisher-specific."
+      }
+    ]
   }
 }
