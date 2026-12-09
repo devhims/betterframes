@@ -1777,5 +1777,60 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "codec-dropout-field": {
+    "props": {
+      "primary": "string",
+      "secondary": "string",
+      "background": "string",
+      "strength": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "outline-title-tunnel": {
+    "props": {
+      "title": "string",
+      "background": "string",
+      "stroke": "string",
+      "light": "string",
+      "echoColors": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "repeating-word-caption": {
+    "props": {
+      "lead": "string",
+      "word": "string",
+      "count": "number",
+      "ink": "string",
+      "afterglow": "string",
+      "halo": "string",
+      "maxWidth": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "spectrum-track-backdrop": {
+    "props": {
+      "colors": "string[]",
+      "sky": "string",
+      "horizon": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
   }
 }

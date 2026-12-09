@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "codec-dropout-field": "pro",
+  "outline-title-tunnel": "pro",
+  "repeating-word-caption": "pro",
+  "spectrum-track-backdrop": "pro"
 }
