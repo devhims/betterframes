@@ -668,7 +668,8 @@
         "end": 46.0,
         "name": "Glass browser returns",
         "decision": "Reuse",
-        "note": "Perspective Device Tilt covers the returning window. The independent pearl field travels behind it."
+        "note": "Perspective Device Tilt covers the returning window. The independent pearl field travels behind it.",
+        "preview": "/components/perspective-device-tilt/"
       },
       {
         "start": 46.0,
