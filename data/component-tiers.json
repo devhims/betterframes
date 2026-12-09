@@ -409,5 +409,11 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "account-brief-to-personalized-deck": "pro",
+  "brand-swatch-coordinate-grid": "pro",
+  "brief-to-branded-slide-rail": "pro",
+  "feature-chapter-tile-boards": "pro",
+  "one-message-across-deck-themes": "pro",
+  "selection-to-bold-toolbar": "pro"
 }

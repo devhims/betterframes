@@ -484,6 +484,21 @@
     ]
   },
   {
+    "id": "sFP0JFVk6vs",
+    "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+    "company": "Pitch",
+    "page": "/films/sFP0JFVk6vs/",
+    "scope": "Source shot review",
+    "components": [
+      "account-brief-to-personalized-deck",
+      "brand-swatch-coordinate-grid",
+      "brief-to-branded-slide-rail",
+      "feature-chapter-tile-boards",
+      "one-message-across-deck-themes",
+      "selection-to-bold-toolbar"
+    ]
+  },
+  {
     "id": "v2-launch",
     "title": "Product launch",
     "scope": "Film with extracted components",

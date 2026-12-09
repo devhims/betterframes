@@ -1777,5 +1777,107 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "account-brief-to-personalized-deck": {
+    "props": {
+      "account": "string",
+      "person": "string",
+      "files": "string[]",
+      "checks": "string[]",
+      "slides": "({ title: string; detail: string; image: string; layout: string; ink: string; kicker?: undefined; } | { title: string; detail: string; layout: string; image: string; ink?: undefined; kicker?: undefined; } | { title: string; kicker: string; detail: string; layout: string; image: string; ink?: undefined; })[]",
+      "accent": "string",
+      "background": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "brand-swatch-coordinate-grid": {
+    "props": {
+      "title": "string",
+      "colors": "{ col: number; row: number; color: string; }[]",
+      "line": "string",
+      "ink": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "brief-to-branded-slide-rail": {
+    "props": {
+      "files": "string[]",
+      "prompt": "string",
+      "steps": "string[]",
+      "slides": "({ title: string; kicker: string; detail: string; paper: string; layout?: undefined; lines?: undefined; ink?: undefined; image?: undefined; } | { title: string; layout: string; lines: string[]; paper: string; ink: string; kicker?: undefined; detail?: undefined; image?: undefined; } | { title: string; layout: string; kicker: string; detail: string; image: string; paper: string; lines?: undefined; ink?: undefined; })[]",
+      "accent": "string",
+      "background": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "feature-chapter-tile-boards": {
+    "props": {
+      "chapters": "string[]",
+      "media": "string",
+      "portrait": "string",
+      "text": "string",
+      "people": "string[]",
+      "metric": "number",
+      "metricLabel": "string",
+      "accent": "string",
+      "background": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "one-message-across-deck-themes": {
+    "props": {
+      "prompt": "string",
+      "headline": "string",
+      "detail": "string",
+      "themes": "({ paper: string; ink: string; image: string; layout: string; } | { paper: string; ink: string; layout: string; image?: undefined; })[]",
+      "neighbors": "string[]",
+      "background": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selection-to-bold-toolbar": {
+    "props": {
+      "before": "string",
+      "selection": "string",
+      "after": "string",
+      "paper": "string",
+      "ink": "string",
+      "highlight": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
