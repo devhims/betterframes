@@ -6891,7 +6891,7 @@
       },
       "module": "/registry/modules/file-search-inspector.mjs",
       "preview": "/components/file-search-inspector/",
-      "poster": "https://media.betterframes.dev/component-previews/file-search-inspector.53c977a0b61e6bddaaaf.jpg",
+      "poster": "https://media.betterframes.dev/component-previews/file-search-inspector.e7cb4d735433deef1039.jpg",
       "edition": "Source-themed primitive",
       "motion": [
         "Highlight",
@@ -6905,7 +6905,7 @@
         "UI walkthrough"
       ],
       "tier": "free",
-      "clip": "https://media.betterframes.dev/component-previews/file-search-inspector.45fe9625ff064acfe437.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/file-search-inspector.7cbadde1bf7e164f69f6.mp4",
       "useCases": [
         "Find a file and inspect its contents"
       ],
@@ -17219,10 +17219,10 @@
       "fps": 60,
       "frames": 108,
       "posterFrame": 58,
-      "poster": "https://media.betterframes.dev/component-previews/website-showcase-grid.f41ae66a102d51bed07b.jpg",
+      "poster": "https://media.betterframes.dev/component-previews/website-showcase-grid.56238a646f08d2658fad.jpg",
       "preview": "/components/website-showcase-grid/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/website-showcase-grid.be7855f4f9b75b5812b3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/website-showcase-grid.25f577a88dec7009860a.mp4",
       "placeholderImages": true,
       "useCases": [
         "Show several websites built with the product"
