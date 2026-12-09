@@ -8767,5 +8767,396 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "account-brief-to-personalized-deck",
+    "name": "Account Brief to Personalized Deck",
+    "type": "Account personalization",
+    "category": "Agents & Prompts",
+    "description": "Account records enter a request. A checklist resolves into a personalized cover, then leaves through a deck of client-specific slides, each carrying the supplied account name.",
+    "tags": [
+      "personalization",
+      "sales deck",
+      "account brief",
+      "CRM",
+      "pro"
+    ],
+    "source": {
+      "id": "sFP0JFVk6vs",
+      "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "creator": "Pitch",
+      "page": "/films/sFP0JFVk6vs/",
+      "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+      "startFrame": 702,
+      "endFrame": 917,
+      "startSeconds": 28.08,
+      "endSeconds": 36.72,
+      "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "company": "Pitch"
+    },
+    "sources": [
+      {
+        "id": "sFP0JFVk6vs",
+        "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "creator": "Pitch",
+        "page": "/films/sFP0JFVk6vs/",
+        "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+        "startFrame": 702,
+        "endFrame": 917,
+        "startSeconds": 28.08,
+        "endSeconds": 36.72,
+        "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "company": "Pitch"
+      }
+    ],
+    "appearance": [
+      "Source chips",
+      "Presentation stack"
+    ],
+    "motion": [
+      "Attach",
+      "Check",
+      "Page"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 216,
+    "posterFrame": 198,
+    "poster": "/component-previews/account-brief-to-personalized-deck.png",
+    "preview": "/components/account-brief-to-personalized-deck/",
+    "tier": "pro",
+    "clip": "/component-previews/account-brief-to-personalized-deck.mp4",
+    "useCases": [
+      "Adapt one sales story to the current account and contact"
+    ]
+  },
+  {
+    "id": "brand-swatch-coordinate-grid",
+    "name": "Brand Swatch Coordinate Grid",
+    "type": "Palette reveal",
+    "category": "Galleries & Layouts",
+    "description": "A fine grid draws over the canvas. Selected cells fill with identity colors and reveal their color values, building a palette across two dimensions.",
+    "tags": [
+      "brand palette",
+      "swatches",
+      "coordinates",
+      "hex color",
+      "pro"
+    ],
+    "source": {
+      "id": "sFP0JFVk6vs",
+      "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "creator": "Pitch",
+      "page": "/films/sFP0JFVk6vs/",
+      "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+      "startFrame": 176,
+      "endFrame": 257,
+      "startSeconds": 7.04,
+      "endSeconds": 10.32,
+      "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "company": "Pitch"
+    },
+    "sources": [
+      {
+        "id": "sFP0JFVk6vs",
+        "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "creator": "Pitch",
+        "page": "/films/sFP0JFVk6vs/",
+        "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+        "startFrame": 176,
+        "endFrame": 257,
+        "startSeconds": 7.04,
+        "endSeconds": 10.32,
+        "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "company": "Pitch"
+      }
+    ],
+    "appearance": [
+      "Grid",
+      "Color swatches"
+    ],
+    "motion": [
+      "Draw",
+      "Fill"
+    ],
+    "roles": [
+      "Brand palette"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 86,
+    "posterFrame": 69,
+    "poster": "/component-previews/brand-swatch-coordinate-grid.png",
+    "preview": "/components/brand-swatch-coordinate-grid/",
+    "tier": "pro",
+    "clip": "/component-previews/brand-swatch-coordinate-grid.mp4",
+    "useCases": [
+      "Reveal a fashion label’s palette at selected positions on a transparent grid"
+    ]
+  },
+  {
+    "id": "brief-to-branded-slide-rail",
+    "name": "Brief to Branded Slide Rail",
+    "type": "Presentation workflow",
+    "category": "Agents & Prompts",
+    "description": "An attached brief and a typed request become a progress list. The finished deck populates a thumbnail rail, then opens on its cover, agenda and first example.",
+    "tags": [
+      "slide generation",
+      "brand template",
+      "presentation",
+      "agent",
+      "pro"
+    ],
+    "source": {
+      "id": "sFP0JFVk6vs",
+      "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "creator": "Pitch",
+      "page": "/films/sFP0JFVk6vs/",
+      "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+      "startFrame": 378,
+      "endFrame": 590,
+      "startSeconds": 15.12,
+      "endSeconds": 23.64,
+      "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "company": "Pitch"
+    },
+    "sources": [
+      {
+        "id": "sFP0JFVk6vs",
+        "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "creator": "Pitch",
+        "page": "/films/sFP0JFVk6vs/",
+        "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+        "startFrame": 378,
+        "endFrame": 590,
+        "startSeconds": 15.12,
+        "endSeconds": 23.64,
+        "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "company": "Pitch"
+      }
+    ],
+    "appearance": [
+      "Slide editor",
+      "Thumbnail rail"
+    ],
+    "motion": [
+      "Type",
+      "Populate",
+      "Present"
+    ],
+    "roles": [
+      "Workflow"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 213,
+    "posterFrame": 167,
+    "poster": "/component-previews/brief-to-branded-slide-rail.png",
+    "preview": "/components/brief-to-branded-slide-rail/",
+    "tier": "pro",
+    "clip": "/component-previews/brief-to-branded-slide-rail.mp4",
+    "useCases": [
+      "Turn a field-equipment brief into an identifiable branded slide deck"
+    ]
+  },
+  {
+    "id": "feature-chapter-tile-boards",
+    "name": "Feature Chapter Tile Boards",
+    "type": "Feature sequence",
+    "category": "Galleries & Layouts",
+    "description": "Large chapter labels give way to full boards of related controls. A media editor, shared text selection and delivery metric each animate inside their own tile layout.",
+    "tags": [
+      "feature wall",
+      "collaboration",
+      "delivery analytics",
+      "editor",
+      "pro"
+    ],
+    "source": {
+      "id": "sFP0JFVk6vs",
+      "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "creator": "Pitch",
+      "page": "/films/sFP0JFVk6vs/",
+      "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+      "startFrame": 1060,
+      "endFrame": 1296,
+      "startSeconds": 42.4,
+      "endSeconds": 51.88,
+      "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "company": "Pitch"
+    },
+    "sources": [
+      {
+        "id": "sFP0JFVk6vs",
+        "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "creator": "Pitch",
+        "page": "/films/sFP0JFVk6vs/",
+        "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+        "startFrame": 1060,
+        "endFrame": 1296,
+        "startSeconds": 42.4,
+        "endSeconds": 51.88,
+        "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "company": "Pitch"
+      }
+    ],
+    "appearance": [
+      "Bento grid",
+      "Tool panels"
+    ],
+    "motion": [
+      "Reframe",
+      "Type",
+      "Count"
+    ],
+    "roles": [
+      "Feature roundup"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 237,
+    "posterFrame": 132,
+    "poster": "/component-previews/feature-chapter-tile-boards.png",
+    "preview": "/components/feature-chapter-tile-boards/",
+    "tier": "pro",
+    "clip": "/component-previews/feature-chapter-tile-boards.mp4",
+    "useCases": [
+      "Introduce editing, collaboration and performance analytics as separate product chapters"
+    ]
+  },
+  {
+    "id": "one-message-across-deck-themes",
+    "name": "One Message Across Deck Themes",
+    "type": "Template showcase",
+    "category": "Galleries & Layouts",
+    "description": "A typed prompt becomes a single cover. The camera pulls back to a wall of slides and the covers change themes together while the center message holds.",
+    "tags": [
+      "deck styles",
+      "template wall",
+      "same message",
+      "presentation design",
+      "pro"
+    ],
+    "source": {
+      "id": "sFP0JFVk6vs",
+      "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "creator": "Pitch",
+      "page": "/films/sFP0JFVk6vs/",
+      "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+      "startFrame": 1297,
+      "endFrame": 1457,
+      "startSeconds": 51.88,
+      "endSeconds": 58.32,
+      "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "company": "Pitch"
+    },
+    "sources": [
+      {
+        "id": "sFP0JFVk6vs",
+        "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "creator": "Pitch",
+        "page": "/films/sFP0JFVk6vs/",
+        "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+        "startFrame": 1297,
+        "endFrame": 1457,
+        "startSeconds": 51.88,
+        "endSeconds": 58.32,
+        "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "company": "Pitch"
+      }
+    ],
+    "appearance": [
+      "Slide mosaic",
+      "Presentation covers"
+    ],
+    "motion": [
+      "Pull back",
+      "Restyle"
+    ],
+    "roles": [
+      "Template showcase"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 166,
+    "posterFrame": 136,
+    "poster": "/component-previews/one-message-across-deck-themes.png",
+    "preview": "/components/one-message-across-deck-themes/",
+    "tier": "pro",
+    "clip": "/component-previews/one-message-across-deck-themes.mp4",
+    "useCases": [
+      "Present a single event pitch in multiple visual identities"
+    ]
+  },
+  {
+    "id": "selection-to-bold-toolbar",
+    "name": "Selection to Bold Toolbar",
+    "type": "Typography edit",
+    "category": "Product UI & Devices",
+    "description": "A range highlight travels across a sentence. A floating toolbar receives the click and thickens the selected letters without shifting their baseline.",
+    "tags": [
+      "inline typography",
+      "rich text",
+      "font weight",
+      "selection",
+      "pro"
+    ],
+    "source": {
+      "id": "sFP0JFVk6vs",
+      "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "creator": "Pitch",
+      "page": "/films/sFP0JFVk6vs/",
+      "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+      "startFrame": 104,
+      "endFrame": 175,
+      "startSeconds": 4.16,
+      "endSeconds": 7.04,
+      "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+      "company": "Pitch"
+    },
+    "sources": [
+      {
+        "id": "sFP0JFVk6vs",
+        "film": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "creator": "Pitch",
+        "page": "/films/sFP0JFVk6vs/",
+        "video": "https://www.youtube.com/watch?v=sFP0JFVk6vs",
+        "startFrame": 104,
+        "endFrame": 175,
+        "startSeconds": 4.16,
+        "endSeconds": 7.04,
+        "title": "Pitch Agent: On-brand AI presentations, made for professionals",
+        "company": "Pitch"
+      }
+    ],
+    "appearance": [
+      "Serif paragraph",
+      "Range selection"
+    ],
+    "motion": [
+      "Select",
+      "Embolden"
+    ],
+    "roles": [
+      "Text editing"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 76,
+    "posterFrame": 53,
+    "poster": "/component-previews/selection-to-bold-toolbar.png",
+    "preview": "/components/selection-to-bold-toolbar/",
+    "tier": "pro",
+    "clip": "/component-previews/selection-to-bold-toolbar.mp4",
+    "useCases": [
+      "Demonstrate changing a quote’s weight while preserving its selection and baseline"
+    ]
   }
 ]
