@@ -569,5 +569,147 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "EOxxULOG8SI": {
+    "fps": 29.97002997002997,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.037366666666666,
+        "name": "Chromatic Edge Wave",
+        "decision": "Built",
+        "note": "Two traveling edge bands replace the isolated bright-field shapes. The independent loop accepts both light colors.",
+        "preview": "/components/chromatic-edge-wave/",
+        "pick": true,
+        "editorialUse": "Frame an editorial title with shifting bands of colored light and an unobstructed dark center",
+        "closestMatch": "Prismatic Study Margins"
+      },
+      {
+        "start": 4.037366666666666,
+        "end": 5.839166666666666,
+        "name": "Open the app from the dock",
+        "decision": "Reuse",
+        "note": "iOS App Icon Spotlight provides the color icon focus and pointer approach.",
+        "preview": "/components/ios-app-icon-spotlight/"
+      },
+      {
+        "start": 5.839166666666666,
+        "end": 10.076733333333333,
+        "name": "Trading Day Dashboard Assembly",
+        "decision": "Built",
+        "note": "The receipt, total, photo, location and chart surround the loading state before arriving at their final dashboard positions.",
+        "preview": "/components/trading-day-dashboard-assembly/",
+        "pick": true,
+        "editorialUse": "Gather a shop’s sales, product and location into one daily report",
+        "closestMatch": "Attribution Metrics Dashboard"
+      },
+      {
+        "start": 10.076733333333333,
+        "end": 15.181833333333334,
+        "name": "Ask for an advertising campaign",
+        "decision": "Reuse",
+        "note": "Campaign Brief Composer handles entry and submission of the marketing brief.",
+        "preview": "/components/campaign-brief-composer/"
+      },
+      {
+        "start": 15.181833333333334,
+        "end": 22.455766666666666,
+        "name": "Connect two advertising partners",
+        "decision": "Reuse",
+        "note": "App Connection Checklist covers two successive partner connections and completion.",
+        "preview": "/components/app-connection-checklist/"
+      },
+      {
+        "start": 22.455766666666666,
+        "end": 24.257566666666666,
+        "name": "Launch your ads chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the short central action title over the reusable edge background.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 24.257566666666666,
+        "end": 27.193833333333334,
+        "name": "Rotating Channel Placements",
+        "decision": "Built",
+        "note": "The placement and its channel rotate together. The same business name and address follow the active card.",
+        "preview": "/components/rotating-channel-placements/",
+        "pick": true,
+        "editorialUse": "Compare a shop’s single offer across video, map and search placements",
+        "closestMatch": "Team Directory Carousel"
+      },
+      {
+        "start": 27.193833333333334,
+        "end": 32.49913333333333,
+        "name": "Local Listing Rank Change",
+        "decision": "Built",
+        "note": "The selected business moves with its photo, address and identity. The overtaken result shifts down and the remaining neighbors keep their order.",
+        "preview": "/components/local-listing-rank-change/",
+        "pick": true,
+        "editorialUse": "Show which nearby result rises to first place while the other listings stay identifiable",
+        "closestMatch": "Searchable Command Palette"
+      },
+      {
+        "start": 32.49913333333333,
+        "end": 34.367666666666665,
+        "name": "Action your insights chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the white type over an independent dark field.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 34.367666666666665,
+        "end": 36.903533333333336,
+        "name": "Same Hour Across Two Days",
+        "decision": "Built",
+        "note": "The day changes while the selected hour holds. Tooltip and bar derive from the same input series and common scale.",
+        "preview": "/components/same-hour-across-two-days/",
+        "pick": true,
+        "editorialUse": "Compare collection traffic on two days at the same time of day",
+        "closestMatch": "Commented Bar to Line Chart"
+      },
+      {
+        "start": 36.903533333333336,
+        "end": 39.839800000000004,
+        "name": "Explain the recommended campaign",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response can present the two observations and next action in sequence.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 39.839800000000004,
+        "end": 43.443400000000004,
+        "name": "Story Ads to Handset Trio",
+        "decision": "Built",
+        "note": "Three loaded story proofs enter matching phones. The middle stays in front as the side devices spread and reactions rise.",
+        "preview": "/components/story-ads-to-handset-trio/",
+        "pick": true,
+        "editorialUse": "Turn three approved ad proofs into a social story presentation",
+        "closestMatch": "Wallpaper Rail Through Phone"
+      },
+      {
+        "start": 43.443400000000004,
+        "end": 45.612233333333336,
+        "name": "Run ads that know your business",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the successive type claims.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 45.612233333333336,
+        "end": 47.08036666666667,
+        "name": "Channel marks orbit the product",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons covers the related service marks around a hub.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 47.08036666666667,
+        "end": 50.78406666666667,
+        "name": "Final publisher signature",
+        "decision": "Skip",
+        "note": "The final brand mark holds on black."
+      }
+    ]
   }
 }

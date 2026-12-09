@@ -1777,5 +1777,112 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "chromatic-edge-wave": {
+    "props": {
+      "halo": "string",
+      "core": "string",
+      "offset": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "local-listing-rank-change": {
+    "props": {
+      "query": "string",
+      "places": "{ id: string; name: string; detail: string; art: string; }[]",
+      "featuredId": "string",
+      "paper": "string",
+      "ink": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "rotating-channel-placements": {
+    "props": {
+      "shop": "string",
+      "address": "string",
+      "channels": "{ label: string; style: string; art: string; }[]",
+      "paper": "string",
+      "ink": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "same-hour-across-two-days": {
+    "props": {
+      "days": "{ label: string; values: number[]; baseline: number[]; }[]",
+      "hours": "string[]",
+      "selected": "number",
+      "unit": "string",
+      "paper": "string",
+      "ink": "string",
+      "first": "string",
+      "second": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "story-ads-to-handset-trio": {
+    "props": {
+      "heading": "string",
+      "stories": "string[]",
+      "reaction": "string",
+      "paper": "string",
+      "ink": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "trading-day-dashboard-assembly": {
+    "props": {
+      "shop": "string",
+      "loading": "string",
+      "report": "string",
+      "product": "string",
+      "place": "string",
+      "locationArt": "string",
+      "productArt": "string",
+      "currency": "string",
+      "receiptLabel": "string",
+      "totalLabel": "string",
+      "chartLabel": "string",
+      "sales": "number[]",
+      "paper": "string",
+      "ink": "string",
+      "accent": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
