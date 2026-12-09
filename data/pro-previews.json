@@ -8767,5 +8767,389 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "approval-button-to-sent-phrase",
+    "name": "Approval Button to Sent Phrase",
+    "type": "Action confirmation",
+    "category": "Agents & Prompts",
+    "description": "A prepared message gives way to the action subject and an approval button. After the pointer presses it, the same subject becomes a completed phrase.",
+    "tags": [
+      "action confirmation",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "bkC265GDMKw",
+      "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "creator": "Zoom",
+      "page": "/films/bkC265GDMKw/",
+      "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+      "startFrame": 313,
+      "endFrame": 411,
+      "startSeconds": 13.041666666666666,
+      "endSeconds": 17.166666666666668,
+      "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "company": "Zoom"
+    },
+    "sources": [
+      {
+        "id": "bkC265GDMKw",
+        "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "creator": "Zoom",
+        "page": "/films/bkC265GDMKw/",
+        "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+        "startFrame": 313,
+        "endFrame": 411,
+        "startSeconds": 13.041666666666666,
+        "endSeconds": 17.166666666666668,
+        "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "company": "Zoom"
+      }
+    ],
+    "appearance": [
+      "Approval control",
+      "Action receipt"
+    ],
+    "motion": [
+      "Approve",
+      "Resolve"
+    ],
+    "roles": [
+      "Action confirmation"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 99,
+    "posterFrame": 61,
+    "poster": "/component-previews/approval-button-to-sent-phrase.png",
+    "preview": "/components/approval-button-to-sent-phrase/",
+    "tier": "pro",
+    "clip": "/component-previews/approval-button-to-sent-phrase.mp4",
+    "useCases": [
+      "Turn a proposed action into a confirmed outcome after explicit approval"
+    ]
+  },
+  {
+    "id": "daylight-two-color-haze",
+    "name": "Daylight Two Color Haze",
+    "type": "Ambient field",
+    "category": "Backgrounds",
+    "description": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap.",
+    "tags": [
+      "ambient field",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "bkC265GDMKw",
+      "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "creator": "Zoom",
+      "page": "/films/bkC265GDMKw/",
+      "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+      "startFrame": 97,
+      "endFrame": 291,
+      "startSeconds": 4.041666666666667,
+      "endSeconds": 12.166666666666666,
+      "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "company": "Zoom"
+    },
+    "sources": [
+      {
+        "id": "bkC265GDMKw",
+        "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "creator": "Zoom",
+        "page": "/films/bkC265GDMKw/",
+        "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+        "startFrame": 97,
+        "endFrame": 291,
+        "startSeconds": 4.041666666666667,
+        "endSeconds": 12.166666666666666,
+        "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "company": "Zoom"
+      }
+    ],
+    "appearance": [
+      "Bright margins",
+      "Soft color pools"
+    ],
+    "motion": [
+      "Drift",
+      "Loop"
+    ],
+    "roles": [
+      "Ambient field"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 195,
+    "posterFrame": 105,
+    "poster": "/component-previews/daylight-two-color-haze.png",
+    "preview": "/components/daylight-two-color-haze/",
+    "tier": "pro",
+    "clip": "/component-previews/daylight-two-color-haze.mp4",
+    "useCases": [
+      "Carry several titles and product controls across a bright, colored field"
+    ]
+  },
+  {
+    "id": "enabled-sources-to-briefing-answer",
+    "name": "Enabled Sources to Briefing Answer",
+    "type": "Grounded response",
+    "category": "Agents & Prompts",
+    "description": "Connectors are checked in order. After the request, the reply names the materials belonging to the enabled sources.",
+    "tags": [
+      "grounded response",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "bkC265GDMKw",
+      "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "creator": "Zoom",
+      "page": "/films/bkC265GDMKw/",
+      "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+      "startFrame": 578,
+      "endFrame": 731,
+      "startSeconds": 24.083333333333332,
+      "endSeconds": 30.5,
+      "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "company": "Zoom"
+    },
+    "sources": [
+      {
+        "id": "bkC265GDMKw",
+        "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "creator": "Zoom",
+        "page": "/films/bkC265GDMKw/",
+        "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+        "startFrame": 578,
+        "endFrame": 731,
+        "startSeconds": 24.083333333333332,
+        "endSeconds": 30.5,
+        "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "company": "Zoom"
+      }
+    ],
+    "appearance": [
+      "Source list",
+      "Briefing response"
+    ],
+    "motion": [
+      "Connect",
+      "Request",
+      "Respond"
+    ],
+    "roles": [
+      "Grounded response"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 154,
+    "posterFrame": 133,
+    "poster": "/component-previews/enabled-sources-to-briefing-answer.png",
+    "preview": "/components/enabled-sources-to-briefing-answer/",
+    "tier": "pro",
+    "clip": "/component-previews/enabled-sources-to-briefing-answer.mp4",
+    "useCases": [
+      "Demonstrate which enabled inputs support a requested briefing"
+    ]
+  },
+  {
+    "id": "meeting-context-to-executed-task",
+    "name": "Meeting Context to Executed Task",
+    "type": "Task execution",
+    "category": "Agents & Prompts",
+    "description": "A typed request receives a meeting context chip. The proposed task appears, gains a check, and is created only after the execution control is pressed.",
+    "tags": [
+      "task execution",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "bkC265GDMKw",
+      "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "creator": "Zoom",
+      "page": "/films/bkC265GDMKw/",
+      "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+      "startFrame": 412,
+      "endFrame": 577,
+      "startSeconds": 17.166666666666668,
+      "endSeconds": 24.083333333333332,
+      "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "company": "Zoom"
+    },
+    "sources": [
+      {
+        "id": "bkC265GDMKw",
+        "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "creator": "Zoom",
+        "page": "/films/bkC265GDMKw/",
+        "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+        "startFrame": 412,
+        "endFrame": 577,
+        "startSeconds": 17.166666666666668,
+        "endSeconds": 24.083333333333332,
+        "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "company": "Zoom"
+      }
+    ],
+    "appearance": [
+      "Meeting chip",
+      "Task checkbox"
+    ],
+    "motion": [
+      "Type",
+      "Attach",
+      "Verify",
+      "Execute"
+    ],
+    "roles": [
+      "Task execution"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 166,
+    "posterFrame": 78,
+    "poster": "/component-previews/meeting-context-to-executed-task.png",
+    "preview": "/components/meeting-context-to-executed-task/",
+    "tier": "pro",
+    "clip": "/component-previews/meeting-context-to-executed-task.mp4",
+    "useCases": [
+      "Show how an action from a specific meeting becomes a checked task and a confirmed creation"
+    ]
+  },
+  {
+    "id": "split-photo-word-to-pill",
+    "name": "Split Photo Word to Pill",
+    "type": "Word transition",
+    "category": "Text & Titles",
+    "description": "Two pieces of a name flank the photograph as the window pulls back. The picture contracts into a pill and the pieces converge into one readable name.",
+    "tags": [
+      "word transition",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "bkC265GDMKw",
+      "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "creator": "Zoom",
+      "page": "/films/bkC265GDMKw/",
+      "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+      "startFrame": 147,
+      "endFrame": 196,
+      "startSeconds": 6.125,
+      "endSeconds": 8.208333333333334,
+      "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "company": "Zoom"
+    },
+    "sources": [
+      {
+        "id": "bkC265GDMKw",
+        "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "creator": "Zoom",
+        "page": "/films/bkC265GDMKw/",
+        "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+        "startFrame": 147,
+        "endFrame": 196,
+        "startSeconds": 6.125,
+        "endSeconds": 8.208333333333334,
+        "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "company": "Zoom"
+      }
+    ],
+    "appearance": [
+      "Photo window",
+      "Split word"
+    ],
+    "motion": [
+      "Pull back",
+      "Close",
+      "Join"
+    ],
+    "roles": [
+      "Word transition"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 24,
+    "frames": 50,
+    "posterFrame": 20,
+    "poster": "/component-previews/split-photo-word-to-pill.png",
+    "preview": "/components/split-photo-word-to-pill/",
+    "tier": "pro",
+    "clip": "/component-previews/split-photo-word-to-pill.mp4",
+    "useCases": [
+      "Introduce a compound name around a hero image and finish on the joined name"
+    ]
+  },
+  {
+    "id": "stopped-tracks-to-continuing-line",
+    "name": "Stopped Tracks to Continuing Line",
+    "type": "Comparison transition",
+    "category": "Transitions & Effects",
+    "description": "Several tracks stop at individual red end marks. The highlighted line travels past their ends as the view follows it into the final claim.",
+    "tags": [
+      "comparison transition",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "bkC265GDMKw",
+      "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "creator": "Zoom",
+      "page": "/films/bkC265GDMKw/",
+      "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+      "startFrame": 197,
+      "endFrame": 291,
+      "startSeconds": 8.208333333333334,
+      "endSeconds": 12.166666666666666,
+      "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+      "company": "Zoom"
+    },
+    "sources": [
+      {
+        "id": "bkC265GDMKw",
+        "film": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "creator": "Zoom",
+        "page": "/films/bkC265GDMKw/",
+        "video": "https://www.youtube.com/watch?v=bkC265GDMKw",
+        "startFrame": 197,
+        "endFrame": 291,
+        "startSeconds": 8.208333333333334,
+        "endSeconds": 12.166666666666666,
+        "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+        "company": "Zoom"
+      }
+    ],
+    "appearance": [
+      "Stopped tracks",
+      "Continuing line"
+    ],
+    "motion": [
+      "Stop",
+      "Overtake",
+      "Pan"
+    ],
+    "roles": [
+      "Comparison transition"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 95,
+    "posterFrame": 56,
+    "poster": "/component-previews/stopped-tracks-to-continuing-line.png",
+    "preview": "/components/stopped-tracks-to-continuing-line/",
+    "tier": "pro",
+    "clip": "/component-previews/stopped-tracks-to-continuing-line.mp4",
+    "useCases": [
+      "Show where several processes stop while one continues"
+    ]
   }
 ]

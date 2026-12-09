@@ -1777,5 +1777,121 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "approval-button-to-sent-phrase": {
+    "props": {
+      "message": "string",
+      "subject": "string",
+      "action": "string",
+      "result": "string",
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "accent": "string",
+      "buttonInk": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "daylight-two-color-haze": {
+    "props": {
+      "cool": "string",
+      "warm": "string",
+      "offset": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "enabled-sources-to-briefing-answer": {
+    "props": {
+      "sources": "{ id: string; name: string; material: string; }[]",
+      "enabled": "string[]",
+      "request": "string",
+      "heading": "string",
+      "lead": "string",
+      "empty": "string",
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "buttonInk": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "meeting-context-to-executed-task": {
+    "props": {
+      "request": "string",
+      "meeting": "string",
+      "task": "string",
+      "taskLead": "string",
+      "subject": "string",
+      "action": "string",
+      "result": "string",
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "buttonInk": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "split-photo-word-to-pill": {
+    "props": {
+      "left": "string",
+      "right": "string",
+      "joiner": "string",
+      "photo": "string",
+      "images": "{}",
+      "paper": "string",
+      "from": "string",
+      "to": "string",
+      "ink": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "stopped-tracks-to-continuing-line": {
+    "props": {
+      "intro": "string",
+      "halt": "string",
+      "finish": "string",
+      "ends": "number[]",
+      "paper": "string",
+      "line": "string",
+      "colors": "string[]",
+      "stop": "string",
+      "active": "string",
+      "tip": "string",
+      "ink": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

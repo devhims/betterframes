@@ -818,5 +818,20 @@
       "diagram-evidence-split-view",
       "cli-install-end-card"
     ]
+  },
+  {
+    "id": "bkC265GDMKw",
+    "title": "ZoomMate: Your AI Teammate That Turns Work Into Action",
+    "company": "Zoom",
+    "page": "/films/bkC265GDMKw/",
+    "scope": "Source shot review",
+    "components": [
+      "approval-button-to-sent-phrase",
+      "daylight-two-color-haze",
+      "enabled-sources-to-briefing-answer",
+      "meeting-context-to-executed-task",
+      "split-photo-word-to-pill",
+      "stopped-tracks-to-continuing-line"
+    ]
   }
 ]
