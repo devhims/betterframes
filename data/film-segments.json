@@ -569,5 +569,125 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "9DmebWQcBv0": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 15.833333333333334,
+        "name": "Radial Filament Tunnel",
+        "decision": "Built",
+        "note": "Soft filaments travel around a dark opening. Short inner streaks and longer bent outer ridges share the same center. Two editable colors and a phase offset control the loop.",
+        "preview": "/components/radial-filament-tunnel/",
+        "pick": true,
+        "editorialUse": "Give a suspense cue or nocturnal exhibit one continuous field under several title changes",
+        "closestMatch": "Pearlescent Focus Field"
+      },
+      {
+        "start": 0.0,
+        "end": 5.066666666666666,
+        "name": "Flickering Letters into Spaced Credit",
+        "decision": "Built",
+        "note": "Individual letters briefly flicker in different positions, then settle into one tracked line. The center and the final reading position stay fixed with replacement copy.",
+        "preview": "/components/flickering-letters-into-spaced-credit/",
+        "pick": true,
+        "editorialUse": "Introduce an instrument maker or composer in a dark opening",
+        "closestMatch": "Masked Text Reveal"
+      },
+      {
+        "start": 5.066666666666666,
+        "end": 15.833333333333334,
+        "name": "Name and introductory score description",
+        "decision": "Reuse",
+        "note": "Flickering Letters into Spaced Credit supplies the repeated entrance. The dark radial field continues underneath.",
+        "preview": "/components/flickering-letters-into-spaced-credit/"
+      },
+      {
+        "start": 15.833333333333334,
+        "end": 17.5,
+        "name": "First pad demonstration",
+        "decision": "Reuse",
+        "note": "Orbit Timbre Pad contains the longer second demonstration. Use a shorter path here.",
+        "preview": "/components/orbit-timbre-pad/"
+      },
+      {
+        "start": 17.5,
+        "end": 20.466666666666665,
+        "name": "String chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal carries the centered sound-family name.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 20.466666666666665,
+        "end": 24.4,
+        "name": "Replace One Instrument Layer",
+        "decision": "Built",
+        "note": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names.",
+        "preview": "/components/replace-one-instrument-layer/",
+        "pick": true,
+        "editorialUse": "Audition a replacement voice while a second instrument layer retains its preset",
+        "closestMatch": "Writing Persona Picker"
+      },
+      {
+        "start": 24.4,
+        "end": 26.733333333333334,
+        "name": "Vocal chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the vocal chapter heading over the existing radial field.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 26.733333333333334,
+        "end": 31.066666666666666,
+        "name": "Orbit Timbre Pad",
+        "decision": "Built",
+        "note": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function.",
+        "preview": "/components/orbit-timbre-pad/",
+        "pick": true,
+        "editorialUse": "Demonstrate the blend and harmonic brightness of two supplied synthetic voices",
+        "closestMatch": "Live Hue Picker"
+      },
+      {
+        "start": 31.066666666666666,
+        "end": 34.2,
+        "name": "Synth chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal carries the third sound family.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 34.2,
+        "end": 38.43333333333333,
+        "name": "Two-source instrument returns on a bright field",
+        "decision": "Reuse",
+        "note": "Replace One Instrument Layer supplies the paired voices. Use an approved capture for the full original instrument.",
+        "preview": "/components/replace-one-instrument-layer/"
+      },
+      {
+        "start": 38.43333333333333,
+        "end": 40.93333333333333,
+        "name": "Introductory price",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies a short offer. Supply a verified price for a new cut.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 40.93333333333333,
+        "end": 44.13333333333333,
+        "name": "Release title returns",
+        "decision": "Reuse",
+        "note": "Flickering Letters into Spaced Credit covers the brief return to the title.",
+        "preview": "/components/flickering-letters-into-spaced-credit/"
+      },
+      {
+        "start": 44.13333333333333,
+        "end": 48.13333333333333,
+        "name": "Official publisher signature",
+        "decision": "Skip",
+        "note": "The final mark belongs to the instrument publisher."
+      }
+    ]
   }
 }

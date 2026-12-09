@@ -27432,6 +27432,262 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "flickering-letters-into-spaced-credit",
+      "name": "Flickering Letters into Spaced Credit",
+      "type": "Credit reveal",
+      "category": "Kinetic Typography",
+      "description": "Individual letters briefly flicker in different positions, then settle into one tracked line. The center and the final reading position stay fixed with replacement copy.",
+      "tags": [
+        "credit reveal",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "9DmebWQcBv0",
+        "film": "Introducing Scene: Nightshade | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/9DmebWQcBv0/",
+        "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+        "startFrame": 0,
+        "endFrame": 151,
+        "startSeconds": 0,
+        "endSeconds": 5.066666666666666,
+        "title": "Introducing Scene: Nightshade | Native Instruments",
+        "company": "Native Instruments"
+      },
+      "sources": [
+        {
+          "id": "9DmebWQcBv0",
+          "film": "Introducing Scene: Nightshade | Native Instruments",
+          "creator": "Native Instruments",
+          "page": "/films/9DmebWQcBv0/",
+          "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+          "startFrame": 0,
+          "endFrame": 151,
+          "startSeconds": 0,
+          "endSeconds": 5.066666666666666,
+          "title": "Introducing Scene: Nightshade | Native Instruments",
+          "company": "Native Instruments"
+        }
+      ],
+      "appearance": [
+        "Spaced capitals",
+        "Scattered glyphs"
+      ],
+      "motion": [
+        "Flicker",
+        "Resolve",
+        "Hold"
+      ],
+      "roles": [
+        "Credit reveal"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 152,
+      "posterFrame": 57,
+      "poster": "https://media.betterframes.dev/component-previews/flickering-letters-into-spaced-credit.5f94072fbdf1fcfae97f.png",
+      "preview": "/components/flickering-letters-into-spaced-credit/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/flickering-letters-into-spaced-credit.98f4d0ecfc776928fdc4.mp4",
+      "useCases": [
+        "Introduce an instrument maker or composer in a dark opening"
+      ]
+    },
+    {
+      "id": "orbit-timbre-pad",
+      "name": "Orbit Timbre Pad",
+      "type": "Two-axis sound control",
+      "category": "Product UI & Devices",
+      "description": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function.",
+      "tags": [
+        "two-axis sound control",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "9DmebWQcBv0",
+        "film": "Introducing Scene: Nightshade | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/9DmebWQcBv0/",
+        "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+        "startFrame": 802,
+        "endFrame": 931,
+        "startSeconds": 26.733333333333334,
+        "endSeconds": 31.066666666666666,
+        "title": "Introducing Scene: Nightshade | Native Instruments",
+        "company": "Native Instruments"
+      },
+      "sources": [
+        {
+          "id": "9DmebWQcBv0",
+          "film": "Introducing Scene: Nightshade | Native Instruments",
+          "creator": "Native Instruments",
+          "page": "/films/9DmebWQcBv0/",
+          "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+          "startFrame": 802,
+          "endFrame": 931,
+          "startSeconds": 26.733333333333334,
+          "endSeconds": 31.066666666666666,
+          "title": "Introducing Scene: Nightshade | Native Instruments",
+          "company": "Native Instruments"
+        }
+      ],
+      "appearance": [
+        "XY surface",
+        "Oscilloscope"
+      ],
+      "motion": [
+        "Trace",
+        "Blend",
+        "Modulate"
+      ],
+      "roles": [
+        "Two-axis sound control"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 130,
+      "posterFrame": 69,
+      "poster": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.9081a38ffe9b6dcaaefb.png",
+      "preview": "/components/orbit-timbre-pad/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.15d5b5fc926fbab7b7ec.mp4",
+      "useCases": [
+        "Demonstrate the blend and harmonic brightness of two supplied synthetic voices"
+      ]
+    },
+    {
+      "id": "radial-filament-tunnel",
+      "name": "Radial Filament Tunnel",
+      "type": "Motion background",
+      "category": "Backgrounds",
+      "description": "Soft filaments travel around a dark opening. Short inner streaks and longer bent outer ridges share the same center. Two editable colors and a phase offset control the loop.",
+      "tags": [
+        "motion background",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "9DmebWQcBv0",
+        "film": "Introducing Scene: Nightshade | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/9DmebWQcBv0/",
+        "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+        "startFrame": 0,
+        "endFrame": 474,
+        "startSeconds": 0,
+        "endSeconds": 15.833333333333334,
+        "title": "Introducing Scene: Nightshade | Native Instruments",
+        "company": "Native Instruments"
+      },
+      "sources": [
+        {
+          "id": "9DmebWQcBv0",
+          "film": "Introducing Scene: Nightshade | Native Instruments",
+          "creator": "Native Instruments",
+          "page": "/films/9DmebWQcBv0/",
+          "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+          "startFrame": 0,
+          "endFrame": 474,
+          "startSeconds": 0,
+          "endSeconds": 15.833333333333334,
+          "title": "Introducing Scene: Nightshade | Native Instruments",
+          "company": "Native Instruments"
+        }
+      ],
+      "appearance": [
+        "Radiating ridges",
+        "Dark core"
+      ],
+      "motion": [
+        "Twist",
+        "Drift",
+        "Loop"
+      ],
+      "roles": [
+        "Motion background"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 475,
+      "posterFrame": 297,
+      "poster": "https://media.betterframes.dev/component-previews/radial-filament-tunnel.f12638464a401c9fe325.png",
+      "preview": "/components/radial-filament-tunnel/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/radial-filament-tunnel.eabcda17fc6c2e5eca24.mp4",
+      "useCases": [
+        "Give a suspense cue or nocturnal exhibit one continuous field under several title changes"
+      ]
+    },
+    {
+      "id": "replace-one-instrument-layer",
+      "name": "Replace One Instrument Layer",
+      "type": "Layered preset choice",
+      "category": "Product UI & Devices",
+      "description": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names.",
+      "tags": [
+        "layered preset choice",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "9DmebWQcBv0",
+        "film": "Introducing Scene: Nightshade | Native Instruments",
+        "creator": "Native Instruments",
+        "page": "/films/9DmebWQcBv0/",
+        "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+        "startFrame": 614,
+        "endFrame": 731,
+        "startSeconds": 20.466666666666665,
+        "endSeconds": 24.4,
+        "title": "Introducing Scene: Nightshade | Native Instruments",
+        "company": "Native Instruments"
+      },
+      "sources": [
+        {
+          "id": "9DmebWQcBv0",
+          "film": "Introducing Scene: Nightshade | Native Instruments",
+          "creator": "Native Instruments",
+          "page": "/films/9DmebWQcBv0/",
+          "video": "https://www.youtube.com/watch?v=9DmebWQcBv0",
+          "startFrame": 614,
+          "endFrame": 731,
+          "startSeconds": 20.466666666666665,
+          "endSeconds": 24.4,
+          "title": "Introducing Scene: Nightshade | Native Instruments",
+          "company": "Native Instruments"
+        }
+      ],
+      "appearance": [
+        "Paired voices",
+        "Preset grid"
+      ],
+      "motion": [
+        "Open library",
+        "Select",
+        "Retain"
+      ],
+      "roles": [
+        "Layered preset choice"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 118,
+      "posterFrame": 55,
+      "poster": "https://media.betterframes.dev/component-previews/replace-one-instrument-layer.cff24be1122288818c2d.png",
+      "preview": "/components/replace-one-instrument-layer/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/replace-one-instrument-layer.8e3ea11bab6ab3c3c87f.mp4",
+      "useCases": [
+        "Audition a replacement voice while a second instrument layer retains its preset"
+      ]
     }
   ]
 }
