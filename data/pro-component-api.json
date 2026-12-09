@@ -1777,5 +1777,66 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "orbital-beacon-handoff": {
+    "props": {
+      "labels": "string[]",
+      "mark": "string",
+      "accent": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "prompt-to-layered-app": {
+    "props": {
+      "prompt": "string",
+      "mark": "string",
+      "title": "string",
+      "metric": "string",
+      "values": "number[]",
+      "layers": "string[]",
+      "capabilities": "string[]",
+      "accent": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "testimonial-margin-wall": {
+    "props": {
+      "lead": "string",
+      "highlight": "string",
+      "tail": "string",
+      "accent": "string",
+      "background": "string",
+      "reviews": "{ name: string; quote: string; stars: number; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "version-panel-comparison": {
+    "props": {
+      "prompt": "string",
+      "previous": "{ title: string; summary: string; items: string[]; }",
+      "current": "{ title: string; summary: string; description: string; items: string[]; }",
+      "action": "string",
+      "accent": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

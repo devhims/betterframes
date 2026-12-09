@@ -569,5 +569,103 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "1IQUY2QXpjg": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.3356666666666666,
+        "name": "Opening promise and globe",
+        "decision": "Reuse",
+        "note": "Mascot Card Orbit covers labels travelling around a central subject. The brief globe and campaign line belong to the introduction."
+      },
+      {
+        "start": 2.3356666666666666,
+        "end": 7.257249999999999,
+        "name": "Orbital Beacon Handoff",
+        "decision": "Built",
+        "note": "Tags move out of view as a beacon travels around the track, reaches the camera and holds as a mark.",
+        "preview": "/components/orbital-beacon-handoff/",
+        "pick": true,
+        "editorialUse": "Introduce a data service by converging eight capabilities on its emblem",
+        "closestMatch": "Connection Ring Reveal"
+      },
+      {
+        "start": 7.257249999999999,
+        "end": 8.925583333333332,
+        "name": "Agent version wordmark",
+        "decision": "Skip",
+        "note": "Settled release lockup after the moving mark arrives."
+      },
+      {
+        "start": 8.925583333333332,
+        "end": 15.098416666666665,
+        "name": "Version Panel Comparison",
+        "decision": "Built",
+        "note": "The new response pulls back beside the previous version before the camera returns to its actionable result.",
+        "preview": "/components/version-panel-comparison/",
+        "pick": true,
+        "editorialUse": "Compare how two releases handle the same booking request",
+        "closestMatch": "Stacked Panel Reveal"
+      },
+      {
+        "start": 15.098416666666665,
+        "end": 19.93658333333333,
+        "name": "Agent completes grouped tasks",
+        "decision": "Reuse",
+        "note": "Phased Task Checklist covers the checked and upcoming groups. The sweep behind the conversation repeats the orbital beacon motif."
+      },
+      {
+        "start": 19.93658333333333,
+        "end": 21.93858333333333,
+        "name": "Progress analytics prompt",
+        "decision": "Reuse",
+        "note": "Design Review Prompt covers the compact composer and submission."
+      },
+      {
+        "start": 21.93858333333333,
+        "end": 26.067708333333332,
+        "name": "Analytics dashboard and detail crops",
+        "decision": "Reuse",
+        "note": "Platform Revenue Charts covers the dashboard overview. The closeups are specific to the generated example."
+      },
+      {
+        "start": 26.067708333333332,
+        "end": 30.363666666666663,
+        "name": "Workspace and phone chat",
+        "decision": "Skip",
+        "note": "The editor, project and mobile conversation show a particular app in use."
+      },
+      {
+        "start": 30.363666666666663,
+        "end": 39.24754166666666,
+        "name": "Prompt to Layered App",
+        "decision": "Built",
+        "note": "The composer grows from the badge. Submitting replaces it with a working chart view that tilts and separates into planes.",
+        "preview": "/components/prompt-to-layered-app/",
+        "pick": true,
+        "editorialUse": "Turn a request for a mobility dashboard into its first screen and reveal its underlying layers",
+        "closestMatch": "Perspective Device Tilt"
+      },
+      {
+        "start": 39.122416666666666,
+        "end": 43.29325,
+        "name": "Testimonial Margin Wall",
+        "decision": "Built",
+        "note": "Review cards arrive at different depths around a clear central line. The figure takes the accent as the headline types.",
+        "preview": "/components/testimonial-margin-wall/",
+        "pick": true,
+        "editorialUse": "Surround a membership milestone with selected customer quotes",
+        "closestMatch": "Scrolling Social Comment Feed"
+      },
+      {
+        "start": 43.29325,
+        "end": 49.21583333333333,
+        "name": "Replit end card",
+        "decision": "Skip",
+        "note": "The closing button and site name sit below the brand wordmark."
+      }
+    ]
   }
 }
