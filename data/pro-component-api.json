@@ -1777,5 +1777,92 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "approved-deck-to-selected-chat": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "deck": "{ id: string; title: string; subtitle: string; owner: string; color: string; bars: { id: string; label: string; value: number; }[]; }",
+      "channels": "{ id: string; name: string; }[]",
+      "recipient": "string",
+      "approved": "boolean",
+      "meeting": "{ deckId: string; channelId: string; title: string; when: string; zone: string; host: string; }",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "coedit-a-live-review-deck": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "deck": "{ id: string; title: string; subtitle: string; owner: string; color: string; bars: { id: string; label: string; value: number; }[]; }",
+      "editors": "{ id: string; name: string; kind: string; color: string; }[]",
+      "edits": "({ by: string; field: string; value: string; id?: undefined; } | { by: string; field: string; id: string; value: number; })[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "members-and-sources-to-shared-workspace": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "room": "{ name: string; goal: string; color: string; memberIds: string[]; sourceIds: string[]; }",
+      "directory": "{ id: string; name: string; kind: string; color: string; }[]",
+      "artifacts": "{ id: string; title: string; kind: string; }[]",
+      "create": "boolean",
+      "bridge": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "mention-agent-to-assigned-comment-review": {
+    "props": {
+      "ground": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "agents": "{ id: string; name: string; kind: string; color: string; }[]",
+      "agent": "string",
+      "assignee": "string",
+      "documents": "string[]",
+      "request": "string",
+      "comments": "{ id: string; document: string; assignee: string; text: string; resolved: boolean; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "approved-deck-to-selected-chat": "pro",
+  "coedit-a-live-review-deck": "pro",
+  "members-and-sources-to-shared-workspace": "pro",
+  "mention-agent-to-assigned-comment-review": "pro"
 }

@@ -3063,6 +3063,16 @@
     "sha256": "ca332c518579c9600e291095c22ba3549b335a3dbf1881ff2dcf4534396bdf84",
     "url": "https://media.betterframes.dev/component-previews/app-store-listing-reveal.ca332c518579c9600e29.mp4"
   },
+  "/component-previews/approved-deck-to-selected-chat.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 857,
+    "sha256": "bec4bbd5a641dc4c6dfb5cd86e1790b418904ece107693cddc709554ffb66752",
+    "url": "https://media.betterframes.dev/component-previews/approved-deck-to-selected-chat.bec4bbd5a641dc4c6dfb.mp4"
+  },
+  "/component-previews/approved-deck-to-selected-chat.png": {
+    "sha256": "38874202d4392fa094bf8925e746aa61739536a80462be97b8b0ddc96e68ca1f",
+    "url": "https://media.betterframes.dev/component-previews/approved-deck-to-selected-chat.38874202d4392fa094bf.png"
+  },
   "/component-previews/assistant-status-bubble.mp4": {
     "fps": 60,
     "frames": 136,
@@ -3456,6 +3466,16 @@
     "frames": 158,
     "sha256": "a314de61e01630eb570e38fed09d8cb26c67be139e134a1ad3dcd59321525653",
     "url": "https://media.betterframes.dev/component-previews/coding-plan-typewriter-title.a314de61e01630eb570e.mp4"
+  },
+  "/component-previews/coedit-a-live-review-deck.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 857,
+    "sha256": "7689ebb9437ff793801bdad75c3141407107197478070a9a6b20763eac128974",
+    "url": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.7689ebb9437ff793801b.mp4"
+  },
+  "/component-previews/coedit-a-live-review-deck.png": {
+    "sha256": "00de1ba5db05ee1eb4705a8c7d3c8f9e6f6e37a8e9de59d4541f879c6cdfd3b8",
+    "url": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.00de1ba5db05ee1eb470.png"
   },
   "/component-previews/collaborator-avatar-overflow.mp4": {
     "fps": 30,
@@ -4578,6 +4598,26 @@
     "frames": 99,
     "sha256": "f08dbc3969a72ecc662205ec00e48102c10a70efecccabf6a543d651f5d6f055",
     "url": "https://media.betterframes.dev/component-previews/media-library-navigation.f08dbc3969a72ecc6622.mp4"
+  },
+  "/component-previews/members-and-sources-to-shared-workspace.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 959,
+    "sha256": "595b974e5172a25a9d24f76a2f61a4614eebf8e60b86ebb1de1ebb3e439390f1",
+    "url": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.595b974e5172a25a9d24.mp4"
+  },
+  "/component-previews/members-and-sources-to-shared-workspace.png": {
+    "sha256": "0d60f50e75ede534b11f2a4e2b1e7a0dcb78701be127a59b80b8fae4b739debf",
+    "url": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.0d60f50e75ede534b11f.png"
+  },
+  "/component-previews/mention-agent-to-assigned-comment-review.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 486,
+    "sha256": "7709cdc0c47e53b84db42655a783887a65594a2babd552f25af5a1f8b68f8062",
+    "url": "https://media.betterframes.dev/component-previews/mention-agent-to-assigned-comment-review.7709cdc0c47e53b84db4.mp4"
+  },
+  "/component-previews/mention-agent-to-assigned-comment-review.png": {
+    "sha256": "beda780179c48a816f7a7293755867445d8d7730440303c7fafcc3751c58a093",
+    "url": "https://media.betterframes.dev/component-previews/mention-agent-to-assigned-comment-review.beda780179c48a816f7a.png"
   },
   "/component-previews/minimal-single-word-title.jpg": {
     "sha256": "31710ef5b0f90c04c18614d5ab856fd0226efb178544d8799a506a2e52a9b134",

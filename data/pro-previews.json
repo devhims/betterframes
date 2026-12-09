@@ -8767,5 +8767,266 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "approved-deck-to-selected-chat",
+    "name": "Approved Deck to Selected Chat",
+    "type": "Channel handoff and scheduling",
+    "category": "Product UI & Devices",
+    "description": "A draft deck is addressed to a named channel. The sent attachment keeps its cover, owner and title. A meeting appears only when the deck and channel match its request.",
+    "tags": [
+      "channel handoff and scheduling",
+      "collaboration",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Jwp2aZDSVss",
+      "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "creator": "Microsoft",
+      "page": "/films/Jwp2aZDSVss/",
+      "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+      "startFrame": 3453,
+      "endFrame": 4309,
+      "startSeconds": 57.60755,
+      "endSeconds": 71.90516666666667,
+      "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "company": "Microsoft"
+    },
+    "sources": [
+      {
+        "id": "Jwp2aZDSVss",
+        "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "creator": "Microsoft",
+        "page": "/films/Jwp2aZDSVss/",
+        "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+        "startFrame": 3453,
+        "endFrame": 4309,
+        "startSeconds": 57.60755,
+        "endSeconds": 71.90516666666667,
+        "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "company": "Microsoft"
+      }
+    ],
+    "appearance": [
+      "Private attachment",
+      "Channel picker",
+      "Meeting receipt"
+    ],
+    "motion": [
+      "Choose",
+      "Share",
+      "Schedule"
+    ],
+    "roles": [
+      "Channel handoff and scheduling"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 857,
+    "posterFrame": 737,
+    "poster": "/component-previews/approved-deck-to-selected-chat.png",
+    "preview": "/components/approved-deck-to-selected-chat/",
+    "tier": "pro",
+    "clip": "/component-previews/approved-deck-to-selected-chat.mp4",
+    "useCases": [
+      "Follow a private attachment into the chosen destination and its review appointment"
+    ]
+  },
+  {
+    "id": "coedit-a-live-review-deck",
+    "name": "Coedit a Live Review Deck",
+    "type": "Collaborative slide editing",
+    "category": "Product UI & Devices",
+    "description": "Named collaborators edit the cover and a selected chart series. The navigator, value labels and bar lengths read the same revised data. An unknown editor or series leaves the slide in its current state.",
+    "tags": [
+      "collaborative slide editing",
+      "collaboration",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Jwp2aZDSVss",
+      "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "creator": "Microsoft",
+      "page": "/films/Jwp2aZDSVss/",
+      "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+      "startFrame": 1918,
+      "endFrame": 2774,
+      "startSeconds": 31.998633333333334,
+      "endSeconds": 46.29625,
+      "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "company": "Microsoft"
+    },
+    "sources": [
+      {
+        "id": "Jwp2aZDSVss",
+        "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "creator": "Microsoft",
+        "page": "/films/Jwp2aZDSVss/",
+        "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+        "startFrame": 1918,
+        "endFrame": 2774,
+        "startSeconds": 31.998633333333334,
+        "endSeconds": 46.29625,
+        "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "company": "Microsoft"
+      }
+    ],
+    "appearance": [
+      "Presentation canvas",
+      "Named cursors",
+      "Live chart"
+    ],
+    "motion": [
+      "Rename",
+      "Focus",
+      "Revise"
+    ],
+    "roles": [
+      "Collaborative slide editing"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 857,
+    "posterFrame": 581,
+    "poster": "/component-previews/coedit-a-live-review-deck.png",
+    "preview": "/components/coedit-a-live-review-deck/",
+    "tier": "pro",
+    "clip": "/component-previews/coedit-a-live-review-deck.mp4",
+    "useCases": [
+      "Track who changes the cover and who updates a plotted value in the same slide deck"
+    ]
+  },
+  {
+    "id": "members-and-sources-to-shared-workspace",
+    "name": "Members and Sources to Shared Workspace",
+    "type": "Workspace setup",
+    "category": "Product UI & Devices",
+    "description": "A name, color and objective precede two distinct pickers. The created room retains its goal, member roles and selected source identities. An unnamed or unapproved room stays a draft.",
+    "tags": [
+      "workspace setup",
+      "collaboration",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Jwp2aZDSVss",
+      "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "creator": "Microsoft",
+      "page": "/films/Jwp2aZDSVss/",
+      "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+      "startFrame": 839,
+      "endFrame": 1797,
+      "startSeconds": 13.997316666666666,
+      "endSeconds": 29.996633333333335,
+      "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "company": "Microsoft"
+    },
+    "sources": [
+      {
+        "id": "Jwp2aZDSVss",
+        "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "creator": "Microsoft",
+        "page": "/films/Jwp2aZDSVss/",
+        "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+        "startFrame": 839,
+        "endFrame": 1797,
+        "startSeconds": 13.997316666666666,
+        "endSeconds": 29.996633333333335,
+        "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "company": "Microsoft"
+      }
+    ],
+    "appearance": [
+      "Room setup",
+      "Member directory",
+      "Source picker"
+    ],
+    "motion": [
+      "Name",
+      "Invite",
+      "Attach",
+      "Create"
+    ],
+    "roles": [
+      "Workspace setup"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 959,
+    "posterFrame": 905,
+    "poster": "/component-previews/members-and-sources-to-shared-workspace.png",
+    "preview": "/components/members-and-sources-to-shared-workspace/",
+    "tier": "pro",
+    "clip": "/component-previews/members-and-sources-to-shared-workspace.mp4",
+    "useCases": [
+      "Create a named room with the same selected people, agent and source material shown in setup"
+    ]
+  },
+  {
+    "id": "mention-agent-to-assigned-comment-review",
+    "name": "Mention Agent to Assigned Comment Review",
+    "type": "Delegated comment review",
+    "category": "Product UI & Devices",
+    "description": "The named agent locates documents, reviews comments and displays the outstanding count. Assignee and document IDs control the list, and resolved and repeated records are excluded.",
+    "tags": [
+      "delegated comment review",
+      "collaboration",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "Jwp2aZDSVss",
+      "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "creator": "Microsoft",
+      "page": "/films/Jwp2aZDSVss/",
+      "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+      "startFrame": 2865,
+      "endFrame": 3350,
+      "startSeconds": 47.79775,
+      "endSeconds": 55.90585,
+      "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "company": "Microsoft"
+    },
+    "sources": [
+      {
+        "id": "Jwp2aZDSVss",
+        "film": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "creator": "Microsoft",
+        "page": "/films/Jwp2aZDSVss/",
+        "video": "https://www.youtube.com/watch?v=Jwp2aZDSVss",
+        "startFrame": 2865,
+        "endFrame": 3350,
+        "startSeconds": 47.79775,
+        "endSeconds": 55.90585,
+        "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+        "company": "Microsoft"
+      }
+    ],
+    "appearance": [
+      "Agent mention",
+      "Document scan",
+      "Review count"
+    ],
+    "motion": [
+      "Request",
+      "Locate",
+      "Filter"
+    ],
+    "roles": [
+      "Delegated comment review"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 486,
+    "posterFrame": 399,
+    "poster": "/component-previews/mention-agent-to-assigned-comment-review.png",
+    "preview": "/components/mention-agent-to-assigned-comment-review/",
+    "tier": "pro",
+    "clip": "/component-previews/mention-agent-to-assigned-comment-review.mp4",
+    "useCases": [
+      "Turn an agent mention into the outstanding comments for one person in the selected documents"
+    ]
   }
 ]
