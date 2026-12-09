@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "brainstorm-to-ranked-board": "pro",
+  "call-grid-admits-assistant": "pro",
+  "looping-stroke-status-mark": "pro",
+  "meeting-notes-to-workback-plan": "pro"
 }

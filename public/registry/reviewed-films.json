@@ -305,6 +305,19 @@
     ]
   },
   {
+    "id": "YUYeHMsqbmY",
+    "title": "Introducing Claude Meetings",
+    "company": "Anthropic",
+    "page": "/films/YUYeHMsqbmY/",
+    "scope": "Source shot review",
+    "components": [
+      "brainstorm-to-ranked-board",
+      "call-grid-admits-assistant",
+      "looping-stroke-status-mark",
+      "meeting-notes-to-workback-plan"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",

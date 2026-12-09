@@ -569,5 +569,101 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "YUYeHMsqbmY": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.416666666666666,
+        "name": "Call Grid Admits Assistant",
+        "decision": "Built",
+        "note": "Live-camera and avatar tiles change positions as the call grows. The newest tile becomes a close-up greeting.",
+        "preview": "/components/call-grid-admits-assistant/",
+        "pick": true,
+        "editorialUse": "Introduce a travel assistant into an existing planning call",
+        "closestMatch": "Team Directory Carousel"
+      },
+      {
+        "start": 9.416666666666666,
+        "end": 14.791666666666666,
+        "name": "Meeting title and request cards",
+        "decision": "Reuse",
+        "note": "Unread Question Inbox Stack can carry the floating request and response.",
+        "preview": "/components/unread-question-inbox-stack/"
+      },
+      {
+        "start": 14.791666666666666,
+        "end": 17.333333333333332,
+        "name": "Looping Stroke Status Mark",
+        "decision": "Built",
+        "note": "A two-loop stroke traces across the colored dot and holds above a replaceable status.",
+        "preview": "/components/looping-stroke-status-mark/",
+        "pick": true,
+        "editorialUse": "Show a workshop tool preparing a board before its contents appear",
+        "closestMatch": "Call Label to Voice Waveform"
+      },
+      {
+        "start": 17.333333333333332,
+        "end": 18.416666666666668,
+        "name": "Mark to board transition",
+        "decision": "Reuse",
+        "note": "The status mark resolves into the board origin. Pixel Wipe Logo Reveal supplies an adjustable block wipe.",
+        "preview": "/components/pixel-wipe-logo-reveal/"
+      },
+      {
+        "start": 18.416666666666668,
+        "end": 39.25,
+        "name": "Brainstorm to Ranked Board",
+        "decision": "Built",
+        "note": "The notes retain their text and color as they enter ranked categories. Votes then collect on individual ideas.",
+        "preview": "/components/brainstorm-to-ranked-board/",
+        "pick": true,
+        "editorialUse": "Turn workshop ideas into ranked columns while preserving the identity of individual notes",
+        "closestMatch": "Automated Kanban Triage"
+      },
+      {
+        "start": 29.541666666666668,
+        "end": 31.541666666666668,
+        "name": "Sorting status close-up",
+        "decision": "Reuse",
+        "note": "Looping Stroke Status Mark repeats behind the separate organizing caption.",
+        "preview": "/components/looping-stroke-status-mark/"
+      },
+      {
+        "start": 39.25,
+        "end": 47.375,
+        "name": "Meeting chat and decision",
+        "decision": "Reuse",
+        "note": "Scrolling Social Comment Feed covers successive short replies on the dark background.",
+        "preview": "/components/scrolling-social-comment-feed/"
+      },
+      {
+        "start": 47.375,
+        "end": 52.041666666666664,
+        "name": "Meeting Notes to Workback Plan",
+        "decision": "Built",
+        "note": "The schedule arrives under the document’s next steps. Task lengths, start dates, owners and dependency elbows come from the replacement data.",
+        "preview": "/components/meeting-notes-to-workback-plan/",
+        "pick": true,
+        "editorialUse": "Translate a survey meeting recap into an owner-by-owner two-week field schedule",
+        "closestMatch": "Checks to Timeline"
+      },
+      {
+        "start": 52.041666666666664,
+        "end": 59.083333333333336,
+        "name": "Selected verb closing headline",
+        "decision": "Reuse",
+        "note": "Selected Verb Headline reproduces the same leading-word selection, replacements and erasure.",
+        "preview": "https://media.betterframes.dev/component-previews/selected-verb-headline.846e8756ba1e9ca07306.mp4"
+      },
+      {
+        "start": 59.083333333333336,
+        "end": 62.541666666666664,
+        "name": "Brand signature",
+        "decision": "Skip",
+        "note": "The final mark and word are the product lockup."
+      }
+    ]
   }
 }

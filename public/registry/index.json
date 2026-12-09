@@ -27432,6 +27432,272 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "brainstorm-to-ranked-board",
+      "name": "Brainstorm to Ranked Board",
+      "type": "Whiteboard workflow",
+      "category": "Product UI & Devices",
+      "description": "Team ideas arrive as scattered colored notes. A sorting request moves the same notes into labeled columns, after which collaborators vote directly on the organized board.",
+      "tags": [
+        "brainstorm",
+        "sticky-note sorting",
+        "facilitated workshop",
+        "ranked board",
+        "team votes",
+        "pro"
+      ],
+      "source": {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 442,
+        "endFrame": 941,
+        "startSeconds": 18.416666666666668,
+        "endSeconds": 39.25,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YUYeHMsqbmY",
+          "film": "Introducing Claude Meetings",
+          "creator": "Anthropic",
+          "page": "/films/YUYeHMsqbmY/",
+          "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+          "startFrame": 442,
+          "endFrame": 941,
+          "startSeconds": 18.416666666666668,
+          "endSeconds": 39.25,
+          "title": "Introducing Claude Meetings",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Sticky notes",
+        "Whiteboard"
+      ],
+      "motion": [
+        "Scatter",
+        "Sort",
+        "React"
+      ],
+      "roles": [
+        "Workflow",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 500,
+      "posterFrame": 425,
+      "poster": "https://media.betterframes.dev/component-previews/brainstorm-to-ranked-board.01fd84bc32cba021dc62.png",
+      "preview": "/components/brainstorm-to-ranked-board/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/brainstorm-to-ranked-board.d37be291f0f5b0f60a57.mp4",
+      "useCases": [
+        "Turn workshop ideas into ranked columns while preserving the identity of individual notes"
+      ]
+    },
+    {
+      "id": "call-grid-admits-assistant",
+      "name": "Call Grid Admits Assistant",
+      "type": "Meeting introduction",
+      "category": "Product UI & Devices",
+      "description": "Camera and avatar tiles reflow as people arrive. The last tile belongs to an assistant, and the camera moves into that tile as its speaking mark and greeting appear.",
+      "tags": [
+        "video call",
+        "meeting assistant",
+        "participant grid",
+        "speaker introduction",
+        "pro"
+      ],
+      "source": {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 0,
+        "endFrame": 225,
+        "startSeconds": 0,
+        "endSeconds": 9.416666666666666,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YUYeHMsqbmY",
+          "film": "Introducing Claude Meetings",
+          "creator": "Anthropic",
+          "page": "/films/YUYeHMsqbmY/",
+          "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+          "startFrame": 0,
+          "endFrame": 225,
+          "startSeconds": 0,
+          "endSeconds": 9.416666666666666,
+          "title": "Introducing Claude Meetings",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Meeting grid",
+        "Video tiles"
+      ],
+      "motion": [
+        "Join",
+        "Reflow",
+        "Zoom"
+      ],
+      "roles": [
+        "Feature reveal",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 226,
+      "posterFrame": 125,
+      "poster": "https://media.betterframes.dev/component-previews/call-grid-admits-assistant.d0bd7f6785e719319a26.png",
+      "preview": "/components/call-grid-admits-assistant/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/call-grid-admits-assistant.14430ffff861cf7d465a.mp4",
+      "useCases": [
+        "Introduce a travel assistant into an existing planning call"
+      ]
+    },
+    {
+      "id": "looping-stroke-status-mark",
+      "name": "Looping Stroke Status Mark",
+      "type": "Work status",
+      "category": "Transitions & Effects",
+      "description": "A warm status dot gains a hand-drawn double loop while a short work label appears beneath it. The finished stroke holds as a complete mark.",
+      "tags": [
+        "agent status",
+        "draw-on stroke",
+        "work indicator",
+        "whiteboard",
+        "pro"
+      ],
+      "source": {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 355,
+        "endFrame": 415,
+        "startSeconds": 14.791666666666666,
+        "endSeconds": 17.333333333333332,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YUYeHMsqbmY",
+          "film": "Introducing Claude Meetings",
+          "creator": "Anthropic",
+          "page": "/films/YUYeHMsqbmY/",
+          "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+          "startFrame": 355,
+          "endFrame": 415,
+          "startSeconds": 14.791666666666666,
+          "endSeconds": 17.333333333333332,
+          "title": "Introducing Claude Meetings",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Hand-drawn line",
+        "Disc"
+      ],
+      "motion": [
+        "Draw",
+        "Hold"
+      ],
+      "roles": [
+        "Status",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 70,
+      "posterFrame": 47,
+      "poster": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.fc928cfeb864cdf73a1b.png",
+      "preview": "/components/looping-stroke-status-mark/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.657e78bd338942862cf7.mp4",
+      "useCases": [
+        "Show a workshop tool preparing a board before its contents appear"
+      ]
+    },
+    {
+      "id": "meeting-notes-to-workback-plan",
+      "name": "Meeting Notes to Workback Plan",
+      "type": "Meeting artifact",
+      "category": "Data & Proof",
+      "description": "The camera moves down a meeting recap to its next-steps section. A schedule resolves inside the document, mapping each task and owner to a day range and linking dependent tasks.",
+      "tags": [
+        "meeting notes",
+        "workback schedule",
+        "project dependencies",
+        "Gantt",
+        "next steps",
+        "pro"
+      ],
+      "source": {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 1137,
+        "endFrame": 1248,
+        "startSeconds": 47.375,
+        "endSeconds": 52.041666666666664,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YUYeHMsqbmY",
+          "film": "Introducing Claude Meetings",
+          "creator": "Anthropic",
+          "page": "/films/YUYeHMsqbmY/",
+          "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+          "startFrame": 1137,
+          "endFrame": 1248,
+          "startSeconds": 47.375,
+          "endSeconds": 52.041666666666664,
+          "title": "Introducing Claude Meetings",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Document",
+        "Gantt chart"
+      ],
+      "motion": [
+        "Scroll",
+        "Populate",
+        "Connect"
+      ],
+      "roles": [
+        "Workflow",
+        "Data visualization"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 122,
+      "posterFrame": 94,
+      "poster": "https://media.betterframes.dev/component-previews/meeting-notes-to-workback-plan.68cb7efd58d1dc47660a.png",
+      "preview": "/components/meeting-notes-to-workback-plan/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/meeting-notes-to-workback-plan.65dff0eea75409476485.mp4",
+      "useCases": [
+        "Translate a survey meeting recap into an owner-by-owner two-week field schedule"
+      ]
     }
   ]
 }

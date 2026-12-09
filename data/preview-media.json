@@ -3173,6 +3173,16 @@
     "sha256": "b9c77f56d229662b219397c5eb223b968457d597cee436f1d1cd83142cfdf864",
     "url": "https://media.betterframes.dev/component-previews/bookkeeping-integration-title.b9c77f56d229662b2193.mp4"
   },
+  "/component-previews/brainstorm-to-ranked-board.mp4": {
+    "fps": 24.0,
+    "frames": 500,
+    "sha256": "d37be291f0f5b0f60a570df1143d2809f285907959aff5e1a1436a6bba3f4d67",
+    "url": "https://media.betterframes.dev/component-previews/brainstorm-to-ranked-board.d37be291f0f5b0f60a57.mp4"
+  },
+  "/component-previews/brainstorm-to-ranked-board.png": {
+    "sha256": "01fd84bc32cba021dc62f1111e53780f5ca311201a05350cd8ef331e41e6c380",
+    "url": "https://media.betterframes.dev/component-previews/brainstorm-to-ranked-board.01fd84bc32cba021dc62.png"
+  },
   "/component-previews/branching-context-tree.jpg": {
     "sha256": "91c6b872eda863fe6bcbd12698dd20a8c067e246942b271d65f7b9785ede2af8",
     "url": "https://media.betterframes.dev/component-previews/branching-context-tree.91c6b872eda863fe6bcb.jpg"
@@ -3252,6 +3262,16 @@
     "frames": 64,
     "sha256": "c30ed7b2dc9adbe95344dd73b87cc6e3f29077a442a1ae0fb2a97bb5d59a8a33",
     "url": "https://media.betterframes.dev/component-previews/call-booking-dashboard-toast.c30ed7b2dc9adbe95344.mp4"
+  },
+  "/component-previews/call-grid-admits-assistant.mp4": {
+    "fps": 24.0,
+    "frames": 226,
+    "sha256": "14430ffff861cf7d465a866c9bba9cf4854110bf3095b0d3c9295bc28854475e",
+    "url": "https://media.betterframes.dev/component-previews/call-grid-admits-assistant.14430ffff861cf7d465a.mp4"
+  },
+  "/component-previews/call-grid-admits-assistant.png": {
+    "sha256": "d0bd7f6785e719319a26536557314e255478ee9bc3be0e06166e4aae9387a053",
+    "url": "https://media.betterframes.dev/component-previews/call-grid-admits-assistant.d0bd7f6785e719319a26.png"
   },
   "/component-previews/call-label-to-voice-waveform--full-sequence.mp4": {
     "fps": 29.97002997002997,
@@ -4493,6 +4513,16 @@
     "sha256": "3b068117bcca6d4803e6c24ebf5cefab5d589da917e82aa1b9f5adb45a5ce92c",
     "url": "https://media.betterframes.dev/component-previews/looping-ribbon-backdrop.3b068117bcca6d4803e6.png"
   },
+  "/component-previews/looping-stroke-status-mark.mp4": {
+    "fps": 24.0,
+    "frames": 70,
+    "sha256": "657e78bd338942862cf76f282733e9727a4cc965fda00549fb8fdc1cb5359e11",
+    "url": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.657e78bd338942862cf7.mp4"
+  },
+  "/component-previews/looping-stroke-status-mark.png": {
+    "sha256": "fc928cfeb864cdf73a1b1005ddc778e0455dc54bcbcedf37b36cd0de48d2f324",
+    "url": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.fc928cfeb864cdf73a1b.png"
+  },
   "/component-previews/low-angle-keyboard-flyover.jpg": {
     "sha256": "34c16b8f626ce461b9f8ccf966ba2153c41e687efadf4de0ed5797c4d47cb090",
     "url": "https://media.betterframes.dev/component-previews/low-angle-keyboard-flyover.34c16b8f626ce461b9f8.jpg"
@@ -4578,6 +4608,16 @@
     "frames": 99,
     "sha256": "f08dbc3969a72ecc662205ec00e48102c10a70efecccabf6a543d651f5d6f055",
     "url": "https://media.betterframes.dev/component-previews/media-library-navigation.f08dbc3969a72ecc6622.mp4"
+  },
+  "/component-previews/meeting-notes-to-workback-plan.mp4": {
+    "fps": 24.0,
+    "frames": 122,
+    "sha256": "65dff0eea75409476485d0e43949bc0e5d33f290f8c9543589fdd5302c35f3b4",
+    "url": "https://media.betterframes.dev/component-previews/meeting-notes-to-workback-plan.65dff0eea75409476485.mp4"
+  },
+  "/component-previews/meeting-notes-to-workback-plan.png": {
+    "sha256": "68cb7efd58d1dc47660a38418e8ba32ab63f2cbdbb370b78b2c3bb0ad32e1c2a",
+    "url": "https://media.betterframes.dev/component-previews/meeting-notes-to-workback-plan.68cb7efd58d1dc47660a.png"
   },
   "/component-previews/minimal-single-word-title.jpg": {
     "sha256": "31710ef5b0f90c04c18614d5ab856fd0226efb178544d8799a506a2e52a9b134",
