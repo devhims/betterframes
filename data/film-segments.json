@@ -569,5 +569,86 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "XM7bvYF7Kyk": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.1,
+        "name": "Typing the first chat request",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation supplies the typed message and the stationary composer. The source keeps the user in the active app.",
+        "preview": "/components/prompt-submit-confirmation/"
+      },
+      {
+        "start": 5.1,
+        "end": 10.066666666666666,
+        "name": "Manual replies across several apps",
+        "decision": "Reuse",
+        "note": "Context to Draft supplies the response field. Use an authorized capture for each actual host when the claim names a service.",
+        "preview": "https://media.betterframes.dev/component-previews/context-to-draft.6d1172cafb006879f9a0.mp4"
+      },
+      {
+        "start": 10.066666666666666,
+        "end": 12.733333333333333,
+        "name": "Incomplete email and a question",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the centered interruption while Context to Draft supplies the unfinished reply.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 12.733333333333333,
+        "end": 15.933333333333334,
+        "name": "Pressed Key to Listening Capsule",
+        "decision": "Built",
+        "note": "A beveled key travels into its base. The adjacent capsule opens a signal trace on the downstroke, then settles as the key returns. The illustration has its own editable labels.",
+        "preview": "/components/pressed-key-to-listening-capsule/",
+        "pick": true,
+        "editorialUse": "Show a single physical shortcut arming a separate listening indicator",
+        "closestMatch": "Hold to Record a Field Memo"
+      },
+      {
+        "start": 15.933333333333334,
+        "end": 22.033333333333335,
+        "name": "Dictated Fragments to Reply Draft",
+        "decision": "Built",
+        "note": "The spoken fragments accumulate beneath a thread. Once the speaker finishes, the draft keeps the content-bearing fragments, omits explicitly marked hesitations and uses the active sender and author for the greeting and signature.",
+        "preview": "/components/dictated-fragments-to-reply-draft/",
+        "pick": true,
+        "editorialUse": "Turn a spoken observation into a signed reply to the existing sender",
+        "closestMatch": "Hold to Record a Field Memo"
+      },
+      {
+        "start": 22.033333333333335,
+        "end": 28.133333333333333,
+        "name": "Spoken Correction to Chat Draft",
+        "decision": "Built",
+        "note": "Both proposed values remain visible in the spoken transcript. The draft appears after the correction and places only the last value after the original sentence lead.",
+        "preview": "/components/spoken-correction-to-chat-draft/",
+        "pick": true,
+        "editorialUse": "Correct a proposed meeting time without letting the discarded value reach the draft",
+        "closestMatch": "Inline Letter Edit"
+      },
+      {
+        "start": 28.133333333333333,
+        "end": 38.93333333333333,
+        "name": "Spoken Ordinals to Agenda Bullets",
+        "decision": "Built",
+        "note": "The document waits while the speaker enumerates the topics. The resulting bullets preserve their spoken order and drop the ordinal instructions. Long lists scroll into view.",
+        "preview": "/components/spoken-ordinals-to-agenda-bullets/",
+        "pick": true,
+        "editorialUse": "Convert spoken agenda items into an ordered set of document bullets",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 38.93333333333333,
+        "end": 46.5,
+        "name": "Listening capsule to product name and end line",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the closing words. Pressed Key to Listening Capsule supplies the compact listening mark. Retain approved brand art for the final signature.",
+        "preview": "/components/masked-text-reveal/"
+      }
+    ]
   }
 }
