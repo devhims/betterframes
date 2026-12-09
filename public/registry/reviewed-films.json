@@ -169,6 +169,19 @@
     ]
   },
   {
+    "id": "KpMiT2cSqUI",
+    "title": "Develop on Wix Studio | Where control meets out-of-the-box solutions",
+    "company": "Wix",
+    "page": "/films/KpMiT2cSqUI/",
+    "scope": "Source shot review",
+    "components": [
+      "checkout-recommendation-insert",
+      "inverting-editor-choice",
+      "publish-product-to-storefront",
+      "widget-sketch-to-live-meter"
+    ]
+  },
+  {
     "id": "cspJ0VzQwFw",
     "title": "Dropbox Dash: Search videos, images, and create content fast",
     "company": "Dropbox",

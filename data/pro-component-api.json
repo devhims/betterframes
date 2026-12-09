@@ -1777,5 +1777,73 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "checkout-recommendation-insert": {
+    "props": {
+      "title": "string",
+      "shelf": "string",
+      "order": "{ name: string; image: string; price: string; }[]",
+      "products": "{ name: string; image: string; price: string; }[]",
+      "total": "string",
+      "images": "{}",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "lines": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "inverting-editor-choice": {
+    "props": {
+      "first": "string",
+      "second": "string",
+      "lines": "string[]",
+      "sky": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "publish-product-to-storefront": {
+    "props": {
+      "store": "string",
+      "action": "string",
+      "draft": "{ name: string; image: string; price: string; }",
+      "products": "{ name: string; image: string; price: string; }[]",
+      "images": "{}",
+      "accent": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "widget-sketch-to-live-meter": {
+    "props": {
+      "title": "string",
+      "brief": "string",
+      "fields": "string[]",
+      "target": "number",
+      "unit": "string",
+      "accent": "string",
+      "panel": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "lines": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

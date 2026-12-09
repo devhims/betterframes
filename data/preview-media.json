@@ -3365,6 +3365,16 @@
     "sha256": "a9de7a902d6578ba55c0f4dc196cff59c0a29adeea83def02717ab4f39c52351",
     "url": "https://media.betterframes.dev/component-previews/checkout-confirmation-card.a9de7a902d6578ba55c0.mp4"
   },
+  "/component-previews/checkout-recommendation-insert.mp4": {
+    "fps": 25.0,
+    "frames": 94,
+    "sha256": "71b0d4faa632b13c9d3c5a129ca1580ff4553e2ada132d493c5ea831e9e3005d",
+    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.71b0d4faa632b13c9d3c.mp4"
+  },
+  "/component-previews/checkout-recommendation-insert.png": {
+    "sha256": "254250671a453d70e2c8be1b72bf9ab9ca3a2b55f9fa09c636823fc26799b371",
+    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.254250671a453d70e2c8.png"
+  },
   "/component-previews/checkpoint-branches--shipping.mp4": {
     "fps": 60,
     "frames": 350,
@@ -4337,6 +4347,16 @@
     "sha256": "cca01ec409c76f481f50945413219baf8bd847c09ea404b014ab7a82c7e62c65",
     "url": "https://media.betterframes.dev/component-previews/integration-command-input.cca01ec409c76f481f50.png"
   },
+  "/component-previews/inverting-editor-choice.mp4": {
+    "fps": 25.0,
+    "frames": 144,
+    "sha256": "bfa66879c08c842edacf5e63be0c2f28f46e45f811cffeb92f774f13e4aa0cf3",
+    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.bfa66879c08c842edacf.mp4"
+  },
+  "/component-previews/inverting-editor-choice.png": {
+    "sha256": "7da6fc810a6ae8dc70f54126240828dc0a5d9a7f926c493afce4afa5b756dac0",
+    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.7da6fc810a6ae8dc70f5.png"
+  },
   "/component-previews/ios-app-icon-spotlight.jpg": {
     "sha256": "c9da8c46ab764024838f7300db8f603422ed5afcb27e191702e55f76bfa27d9d",
     "url": "https://media.betterframes.dev/component-previews/ios-app-icon-spotlight.c9da8c46ab764024838f.jpg"
@@ -5048,6 +5068,16 @@
     "frames": 69,
     "sha256": "c23655841b009d2f08ce968ba535f4708f871729dc047c2aeb3dbb4fa5f2d945",
     "url": "https://media.betterframes.dev/component-previews/prospect-detail-drawer.c23655841b009d2f08ce.mp4"
+  },
+  "/component-previews/publish-product-to-storefront.mp4": {
+    "fps": 25.0,
+    "frames": 56,
+    "sha256": "cca42f68cfe77eb612127561396a86db350b258ca6c92f6fb99ba7fce1dd605e",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.cca42f68cfe77eb61212.mp4"
+  },
+  "/component-previews/publish-product-to-storefront.png": {
+    "sha256": "78db2d1c278f6d71714838e26bdf5dd955f2782b2ffc2dd13e7d352bd32f0a4a",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.78db2d1c278f6d717148.png"
   },
   "/component-previews/pulse-logo-intro.jpg": {
     "sha256": "131fe7184c35af5070f2083d6f3fded52b3c3ac1115b050e60a747e9ffc4e422",
@@ -5966,6 +5996,16 @@
     "frames": 108,
     "sha256": "be7855f4f9b75b5812b3505c8f16cf1bc99f07a6059d8cd50ba7dc1f1ea82eb4",
     "url": "https://media.betterframes.dev/component-previews/website-showcase-grid.be7855f4f9b75b5812b3.mp4"
+  },
+  "/component-previews/widget-sketch-to-live-meter.mp4": {
+    "fps": 25.0,
+    "frames": 158,
+    "sha256": "596ce0428f3de4700b3fe956f14e7315a96ebaad13e48c31017aa4a475a612d4",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.596ce0428f3de4700b3f.mp4"
+  },
+  "/component-previews/widget-sketch-to-live-meter.png": {
+    "sha256": "3bf1117c5ccef6ef56e7d8fb6818c528fe24d5acd21cfc977e2cbdc291f7f60f",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.3bf1117c5ccef6ef56e7.png"
   },
   "/component-previews/word-by-word-headline-reveal--editorial.mp4": {
     "fps": 30,
