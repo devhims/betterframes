@@ -27432,6 +27432,393 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "chromatic-edge-wave",
+      "name": "Chromatic Edge Wave",
+      "type": "Ambient field",
+      "category": "Backgrounds",
+      "description": "Two soft bands of colored light bend along the upper and lower edges of a dark field. The bands drift past a clear center and loop.",
+      "tags": [
+        "ambient field",
+        "dark center",
+        "colored margins",
+        "pro"
+      ],
+      "source": {
+        "id": "EOxxULOG8SI",
+        "film": "Announcing Lovable Growth Tools!",
+        "creator": "Lovable",
+        "page": "/films/EOxxULOG8SI/",
+        "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+        "startFrame": 0,
+        "endFrame": 120,
+        "startSeconds": 0,
+        "endSeconds": 4.037366666666666,
+        "title": "Announcing Lovable Growth Tools!",
+        "company": "Lovable"
+      },
+      "sources": [
+        {
+          "id": "EOxxULOG8SI",
+          "film": "Announcing Lovable Growth Tools!",
+          "creator": "Lovable",
+          "page": "/films/EOxxULOG8SI/",
+          "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+          "startFrame": 0,
+          "endFrame": 120,
+          "startSeconds": 0,
+          "endSeconds": 4.037366666666666,
+          "title": "Announcing Lovable Growth Tools!",
+          "company": "Lovable"
+        }
+      ],
+      "appearance": [
+        "Dark center",
+        "Colored margins"
+      ],
+      "motion": [
+        "Bend",
+        "Loop"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 29.97002997002997,
+      "frames": 121,
+      "posterFrame": 49,
+      "poster": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.b2ece99fc9422b22d7a7.png",
+      "preview": "/components/chromatic-edge-wave/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.dec43c7615d1d1208bf8.mp4",
+      "useCases": [
+        "Frame an editorial title with shifting bands of colored light and an unobstructed dark center"
+      ]
+    },
+    {
+      "id": "local-listing-rank-change",
+      "name": "Local Listing Rank Change",
+      "type": "Search ranking",
+      "category": "Product UI & Devices",
+      "description": "A local query opens a map and nearby results. One listing lifts over its neighbor and settles into first place with its photo, details and map pin intact.",
+      "tags": [
+        "search ranking",
+        "result list",
+        "map pin",
+        "pro"
+      ],
+      "source": {
+        "id": "EOxxULOG8SI",
+        "film": "Announcing Lovable Growth Tools!",
+        "creator": "Lovable",
+        "page": "/films/EOxxULOG8SI/",
+        "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+        "startFrame": 815,
+        "endFrame": 973,
+        "startSeconds": 27.193833333333334,
+        "endSeconds": 32.49913333333333,
+        "title": "Announcing Lovable Growth Tools!",
+        "company": "Lovable"
+      },
+      "sources": [
+        {
+          "id": "EOxxULOG8SI",
+          "film": "Announcing Lovable Growth Tools!",
+          "creator": "Lovable",
+          "page": "/films/EOxxULOG8SI/",
+          "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+          "startFrame": 815,
+          "endFrame": 973,
+          "startSeconds": 27.193833333333334,
+          "endSeconds": 32.49913333333333,
+          "title": "Announcing Lovable Growth Tools!",
+          "company": "Lovable"
+        }
+      ],
+      "appearance": [
+        "Result list",
+        "Map pin"
+      ],
+      "motion": [
+        "Search",
+        "Lift",
+        "Reorder"
+      ],
+      "roles": [
+        "Product proof"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 29.97002997002997,
+      "frames": 159,
+      "posterFrame": 135,
+      "poster": "https://media.betterframes.dev/component-previews/local-listing-rank-change.83b7e58148fec2b8af2d.png",
+      "preview": "/components/local-listing-rank-change/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/local-listing-rank-change.5cc06cc215a3a381f67b.mp4",
+      "useCases": [
+        "Show which nearby result rises to first place while the other listings stay identifiable"
+      ]
+    },
+    {
+      "id": "rotating-channel-placements",
+      "name": "Rotating Channel Placements",
+      "type": "Placement preview",
+      "category": "Product UI & Devices",
+      "description": "A single shop moves between a moving-image placement, map listing and search listing. The cards rotate through the foreground with each channel label following its card.",
+      "tags": [
+        "placement preview",
+        "ad placements",
+        "channel labels",
+        "pro"
+      ],
+      "source": {
+        "id": "EOxxULOG8SI",
+        "film": "Announcing Lovable Growth Tools!",
+        "creator": "Lovable",
+        "page": "/films/EOxxULOG8SI/",
+        "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+        "startFrame": 727,
+        "endFrame": 814,
+        "startSeconds": 24.257566666666666,
+        "endSeconds": 27.193833333333334,
+        "title": "Announcing Lovable Growth Tools!",
+        "company": "Lovable"
+      },
+      "sources": [
+        {
+          "id": "EOxxULOG8SI",
+          "film": "Announcing Lovable Growth Tools!",
+          "creator": "Lovable",
+          "page": "/films/EOxxULOG8SI/",
+          "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+          "startFrame": 727,
+          "endFrame": 814,
+          "startSeconds": 24.257566666666666,
+          "endSeconds": 27.193833333333334,
+          "title": "Announcing Lovable Growth Tools!",
+          "company": "Lovable"
+        }
+      ],
+      "appearance": [
+        "Ad placements",
+        "Channel labels"
+      ],
+      "motion": [
+        "Rotate",
+        "Focus"
+      ],
+      "roles": [
+        "Comparison"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 29.97002997002997,
+      "frames": 88,
+      "posterFrame": 84,
+      "poster": "https://media.betterframes.dev/component-previews/rotating-channel-placements.a21ca29124379d82e9d3.png",
+      "preview": "/components/rotating-channel-placements/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/rotating-channel-placements.6a3febda0de58e435010.mp4",
+      "useCases": [
+        "Compare a shop’s single offer across video, map and search placements"
+      ]
+    },
+    {
+      "id": "same-hour-across-two-days",
+      "name": "Same Hour Across Two Days",
+      "type": "Data comparison",
+      "category": "Data & Proof",
+      "description": "A daily activity plot focuses on one time slot, then compares a second day at that same hour. The bar, tooltip and change label read from the same arrays.",
+      "tags": [
+        "data comparison",
+        "daily activity",
+        "value tooltip",
+        "pro"
+      ],
+      "source": {
+        "id": "EOxxULOG8SI",
+        "film": "Announcing Lovable Growth Tools!",
+        "creator": "Lovable",
+        "page": "/films/EOxxULOG8SI/",
+        "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+        "startFrame": 1030,
+        "endFrame": 1105,
+        "startSeconds": 34.367666666666665,
+        "endSeconds": 36.903533333333336,
+        "title": "Announcing Lovable Growth Tools!",
+        "company": "Lovable"
+      },
+      "sources": [
+        {
+          "id": "EOxxULOG8SI",
+          "film": "Announcing Lovable Growth Tools!",
+          "creator": "Lovable",
+          "page": "/films/EOxxULOG8SI/",
+          "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+          "startFrame": 1030,
+          "endFrame": 1105,
+          "startSeconds": 34.367666666666665,
+          "endSeconds": 36.903533333333336,
+          "title": "Announcing Lovable Growth Tools!",
+          "company": "Lovable"
+        }
+      ],
+      "appearance": [
+        "Daily activity",
+        "Value tooltip"
+      ],
+      "motion": [
+        "Focus",
+        "Compare"
+      ],
+      "roles": [
+        "Comparison"
+      ],
+      "format": "canvas",
+      "fps": 29.97002997002997,
+      "frames": 76,
+      "posterFrame": 64,
+      "poster": "https://media.betterframes.dev/component-previews/same-hour-across-two-days.564646891ac04909fb21.png",
+      "preview": "/components/same-hour-across-two-days/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/same-hour-across-two-days.34a45c3a37c0b7eef47c.mp4",
+      "useCases": [
+        "Compare collection traffic on two days at the same time of day"
+      ]
+    },
+    {
+      "id": "story-ads-to-handset-trio",
+      "name": "Story Ads to Handset Trio",
+      "type": "Ad preview",
+      "category": "Product UI & Devices",
+      "description": "Three portrait proofs resolve from loading placeholders. The middle proof takes the lead as matching handsets fan out around it and small reactions float upward.",
+      "tags": [
+        "ad preview",
+        "ad proofs",
+        "handset trio",
+        "pro"
+      ],
+      "source": {
+        "id": "EOxxULOG8SI",
+        "film": "Announcing Lovable Growth Tools!",
+        "creator": "Lovable",
+        "page": "/films/EOxxULOG8SI/",
+        "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+        "startFrame": 1194,
+        "endFrame": 1301,
+        "startSeconds": 39.8398,
+        "endSeconds": 43.4434,
+        "title": "Announcing Lovable Growth Tools!",
+        "company": "Lovable"
+      },
+      "sources": [
+        {
+          "id": "EOxxULOG8SI",
+          "film": "Announcing Lovable Growth Tools!",
+          "creator": "Lovable",
+          "page": "/films/EOxxULOG8SI/",
+          "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+          "startFrame": 1194,
+          "endFrame": 1301,
+          "startSeconds": 39.8398,
+          "endSeconds": 43.4434,
+          "title": "Announcing Lovable Growth Tools!",
+          "company": "Lovable"
+        }
+      ],
+      "appearance": [
+        "Ad proofs",
+        "Handset trio"
+      ],
+      "motion": [
+        "Resolve",
+        "Fan out",
+        "React"
+      ],
+      "roles": [
+        "Product reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 29.97002997002997,
+      "frames": 108,
+      "posterFrame": 91,
+      "poster": "https://media.betterframes.dev/component-previews/story-ads-to-handset-trio.418d7d2954e9b951cf69.png",
+      "preview": "/components/story-ads-to-handset-trio/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/story-ads-to-handset-trio.40a66c373a194899813d.mp4",
+      "useCases": [
+        "Turn three approved ad proofs into a social story presentation"
+      ]
+    },
+    {
+      "id": "trading-day-dashboard-assembly",
+      "name": "Trading Day Dashboard Assembly",
+      "type": "Data reveal",
+      "category": "Product UI & Devices",
+      "description": "A sales receipt, product photograph, total, order bars and location arrive independently around a loading label. They settle into one daily trading report.",
+      "tags": [
+        "data reveal",
+        "receipt",
+        "location photo",
+        "daily total",
+        "pro"
+      ],
+      "source": {
+        "id": "EOxxULOG8SI",
+        "film": "Announcing Lovable Growth Tools!",
+        "creator": "Lovable",
+        "page": "/films/EOxxULOG8SI/",
+        "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+        "startFrame": 175,
+        "endFrame": 301,
+        "startSeconds": 5.839166666666666,
+        "endSeconds": 10.076733333333333,
+        "title": "Announcing Lovable Growth Tools!",
+        "company": "Lovable"
+      },
+      "sources": [
+        {
+          "id": "EOxxULOG8SI",
+          "film": "Announcing Lovable Growth Tools!",
+          "creator": "Lovable",
+          "page": "/films/EOxxULOG8SI/",
+          "video": "https://www.youtube.com/watch?v=EOxxULOG8SI",
+          "startFrame": 175,
+          "endFrame": 301,
+          "startSeconds": 5.839166666666666,
+          "endSeconds": 10.076733333333333,
+          "title": "Announcing Lovable Growth Tools!",
+          "company": "Lovable"
+        }
+      ],
+      "appearance": [
+        "Receipt",
+        "Location photo",
+        "Daily total"
+      ],
+      "motion": [
+        "Gather",
+        "Count",
+        "Settle"
+      ],
+      "roles": [
+        "Dashboard"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 29.97002997002997,
+      "frames": 127,
+      "posterFrame": 117,
+      "poster": "https://media.betterframes.dev/component-previews/trading-day-dashboard-assembly.8c24cd299c5e1296acdf.png",
+      "preview": "/components/trading-day-dashboard-assembly/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/trading-day-dashboard-assembly.82777153ebcc91574cd3.mp4",
+      "useCases": [
+        "Gather a shop’s sales, product and location into one daily report"
+      ]
     }
   ]
 }

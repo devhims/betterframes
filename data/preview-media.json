@@ -3397,6 +3397,16 @@
     "sha256": "465c94425db177167e283127dff3fccab7ddd382c0a44cb7febfd6a48c6e32b6",
     "url": "https://media.betterframes.dev/component-previews/checks-to-timeline.465c94425db177167e28.png"
   },
+  "/component-previews/chromatic-edge-wave.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 121,
+    "sha256": "dec43c7615d1d1208bf83205547b9475625593e8e2270f7c1d33db0b14f61e1f",
+    "url": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.dec43c7615d1d1208bf8.mp4"
+  },
+  "/component-previews/chromatic-edge-wave.png": {
+    "sha256": "b2ece99fc9422b22d7a77d271728bf1c8d7a023076bdcd6ed53dc8d003d44e39",
+    "url": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.b2ece99fc9422b22d7a7.png"
+  },
   "/component-previews/cli-install-end-card.jpg": {
     "sha256": "890bb894b7709e35ee2a9d7d91110f5a0a99154b6edd1604e7de28c0715a64ab",
     "url": "https://media.betterframes.dev/component-previews/cli-install-end-card.890bb894b7709e35ee2a.jpg"
@@ -4483,6 +4493,16 @@
     "sha256": "bb403593bc9645db0c2bd1c53b6fd997cac778a8b1a62675eb2515468d0c651f",
     "url": "https://media.betterframes.dev/component-previews/live-hue-picker.bb403593bc9645db0c2b.png"
   },
+  "/component-previews/local-listing-rank-change.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 159,
+    "sha256": "5cc06cc215a3a381f67b3b71556a92f1380e530cb7e6d06cd683e98ae887226c",
+    "url": "https://media.betterframes.dev/component-previews/local-listing-rank-change.5cc06cc215a3a381f67b.mp4"
+  },
+  "/component-previews/local-listing-rank-change.png": {
+    "sha256": "83b7e58148fec2b8af2df5364190890d25536687a7eeed86c1782be8658adc33",
+    "url": "https://media.betterframes.dev/component-previews/local-listing-rank-change.83b7e58148fec2b8af2d.png"
+  },
   "/component-previews/looping-ribbon-backdrop.mp4": {
     "fps": 25,
     "frames": 715,
@@ -5235,6 +5255,26 @@
     "sha256": "2d4a309d509629d03d6a2ca32286dc09d8ed02cc0c29f9aa3e5008fa425886c8",
     "url": "https://media.betterframes.dev/component-previews/rolling-word-slot.2d4a309d509629d03d6a.mp4"
   },
+  "/component-previews/rotating-channel-placements.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 88,
+    "sha256": "6a3febda0de58e4350104600017003c03916db2bd18d5dff51390a5b148552b9",
+    "url": "https://media.betterframes.dev/component-previews/rotating-channel-placements.6a3febda0de58e435010.mp4"
+  },
+  "/component-previews/rotating-channel-placements.png": {
+    "sha256": "a21ca29124379d82e9d3fe8126cd228ddfa51d2956d945fb8f2207b914648822",
+    "url": "https://media.betterframes.dev/component-previews/rotating-channel-placements.a21ca29124379d82e9d3.png"
+  },
+  "/component-previews/same-hour-across-two-days.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 76,
+    "sha256": "34a45c3a37c0b7eef47cdff6d2c7a5c50164a8349ef8b45ad253620407fd0aae",
+    "url": "https://media.betterframes.dev/component-previews/same-hour-across-two-days.34a45c3a37c0b7eef47c.mp4"
+  },
+  "/component-previews/same-hour-across-two-days.png": {
+    "sha256": "564646891ac04909fb21f00aec3ea8ce41f494f85dc9f10969bcc4b50b84e1bc",
+    "url": "https://media.betterframes.dev/component-previews/same-hour-across-two-days.564646891ac04909fb21.png"
+  },
   "/component-previews/save-to-collection-animation.jpg": {
     "sha256": "7db21f4784eacb7cc6b05c267b4d8e2c8b434781069256d158f4d075d3b18521",
     "url": "https://media.betterframes.dev/component-previews/save-to-collection-animation.7db21f4784eacb7cc6b0.jpg"
@@ -5541,6 +5581,16 @@
     "sha256": "29d0f6192e15633a2ab5eaafb27eccc616921b2752c9f4f4c8abb9f750a162af",
     "url": "https://media.betterframes.dev/component-previews/storefront-hero-preview.29d0f6192e15633a2ab5.mp4"
   },
+  "/component-previews/story-ads-to-handset-trio.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 108,
+    "sha256": "40a66c373a194899813dd19901935ca7c767bcbcfe4e2f48ebda380e187b8e18",
+    "url": "https://media.betterframes.dev/component-previews/story-ads-to-handset-trio.40a66c373a194899813d.mp4"
+  },
+  "/component-previews/story-ads-to-handset-trio.png": {
+    "sha256": "418d7d2954e9b951cf69edacf1550b82bee3d78adf48acc057e5e189c7c897f2",
+    "url": "https://media.betterframes.dev/component-previews/story-ads-to-handset-trio.418d7d2954e9b951cf69.png"
+  },
   "/component-previews/storyboard-selection-list.jpg": {
     "sha256": "cb355af4e3d834c5ca74515a6c309235d0b1fc8a1bb600a0a87b5eef623c1583",
     "url": "https://media.betterframes.dev/component-previews/storyboard-selection-list.cb355af4e3d834c5ca74.jpg"
@@ -5724,6 +5774,16 @@
     "frames": 84,
     "sha256": "6829ff28c2dd10909dde67fae0cd8fec927dd09d3797858dcc70661df4b11474",
     "url": "https://media.betterframes.dev/component-previews/top-performing-content-table.6829ff28c2dd10909dde.mp4"
+  },
+  "/component-previews/trading-day-dashboard-assembly.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 127,
+    "sha256": "82777153ebcc91574cd3498511c4740cf70b2cf42d99bf37692967e1c5732f6a",
+    "url": "https://media.betterframes.dev/component-previews/trading-day-dashboard-assembly.82777153ebcc91574cd3.mp4"
+  },
+  "/component-previews/trading-day-dashboard-assembly.png": {
+    "sha256": "8c24cd299c5e1296acdf4639f715c709970e290aa0b99612642e81c28c1b7dd4",
+    "url": "https://media.betterframes.dev/component-previews/trading-day-dashboard-assembly.8c24cd299c5e1296acdf.png"
   },
   "/component-previews/training-cost-counter.jpg": {
     "sha256": "f8a38b4ac719dd495cf3f67bf4c0195a3db69fe20060adcdf940d765dbf1bd41",
