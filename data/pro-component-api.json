@@ -1777,5 +1777,101 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "mode-chip-to-workspace": {
+    "props": {
+      "mark": "string",
+      "benefit": "string",
+      "mode": "string",
+      "greeting": "string",
+      "prompt": "string",
+      "paper": "string",
+      "surface": "string",
+      "edge": "string",
+      "ink": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "phrase-fragments-to-word": {
+    "props": {
+      "opening": "string[]",
+      "closing": "string[]",
+      "paper": "string",
+      "ink": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "preview-toggle-to-catalog-detail": {
+    "props": {
+      "sourceLabel": "string",
+      "previewLabel": "string",
+      "entries": "({ key: string; name: string; detail: string; color: string; diagram?: undefined; } | { key: string; name: string; diagram: number[][]; detail: string; color: string; })[]",
+      "selected": "number",
+      "paper": "string",
+      "surface": "string",
+      "edge": "string",
+      "ink": "string",
+      "muted": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selection-length-rail": {
+    "props": {
+      "document": "string",
+      "excerpt": "string",
+      "following": "string",
+      "tool": "string",
+      "levels": "string[]",
+      "selected": "number",
+      "ink": "string",
+      "muted": "string",
+      "paper": "string",
+      "surface": "string",
+      "selection": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "suggestion-tool-to-note": {
+    "props": {
+      "document": "string",
+      "excerpt": "string",
+      "following": "string",
+      "tool": "string",
+      "note": "string",
+      "paper": "string",
+      "surface": "string",
+      "edge": "string",
+      "selection": "string",
+      "ink": "string",
+      "muted": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
