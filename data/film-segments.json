@@ -592,13 +592,15 @@
         "pick": false
       },
       {
-        "name": "Dots assemble a unified model",
         "start": 6.9,
         "end": 10.5,
-        "decision": "Partial reuse",
-        "note": "Small rings provide a blue circular silhouette. They stay on one plane while the source particles assemble and turn as a volume.",
-        "preview": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.b72db080738164ad9e99.mp4",
-        "pick": true
+        "name": "Gathered Particle Shell",
+        "decision": "Built",
+        "note": "Scattered dots assemble on a camera-projected sphere. Their apparent sizes, overlap and colors change as they rotate, then the shape holds beside the headline. The earlier existing-component trial recorded partial reuse. Small rings provide a blue circular silhouette. They stay on one plane while the source particles assemble and turn as a volume.",
+        "preview": "/components/gathered-particle-shell/",
+        "pick": true,
+        "editorialUse": "Form a rotating volumetric mark from scattered points",
+        "closestMatch": "Distributed Ripple Backdrop"
       },
       {
         "name": "Power your creative platforms",
@@ -691,22 +693,26 @@
         "pick": false
       },
       {
-        "name": "References connect to the generation node",
         "start": 35.46666666666667,
         "end": 38.833333333333336,
-        "decision": "Partial reuse",
-        "note": "Labeled branches connect the inputs to the model. Their images and the generation settings do not travel into that node.",
-        "preview": "/components/context-node-graph/",
-        "pick": false
+        "name": "Reference Cards into Generation Node",
+        "decision": "Built",
+        "note": "Each named image keeps its card. Only references included by ID connect to the node and appear in its input summary. The earlier existing-component trial recorded partial reuse. Labeled branches connect the inputs to the model. Their images and the generation settings do not travel into that node.",
+        "preview": "/components/reference-cards-into-generation-node/",
+        "pick": true,
+        "editorialUse": "Identify which source assets enter a particular generation step",
+        "closestMatch": "Context Node Graph"
       },
       {
-        "name": "A shared prompt yields two outputs",
         "start": 38.833333333333336,
         "end": 41.36666666666667,
-        "decision": "Partial reuse",
-        "note": "Scene variants appear together, but their connection to the producing prompt disappears across the cut.",
-        "preview": "/components/image-gallery-focus/",
-        "pick": false
+        "name": "Shared Prompt to Paired Variants",
+        "decision": "Built",
+        "note": "The labeled generation node sends branches to its own result cards. Outputs from a different node are filtered out. The earlier existing-component trial recorded partial reuse. Scene variants appear together, but their connection to the producing prompt disappears across the cut.",
+        "preview": "/components/shared-prompt-to-paired-variants/",
+        "pick": true,
+        "editorialUse": "Show which two alternatives came from the same brief",
+        "closestMatch": "Image Variation Request"
       },
       {
         "name": "Direct a change of light",
@@ -727,13 +733,15 @@
         "pick": false
       },
       {
-        "name": "The sequence branches into a production board",
         "start": 46.36666666666667,
         "end": 50.833333333333336,
-        "decision": "Partial reuse",
-        "note": "The graph and board demonstrate branching output, but the gallery images do not sit on the individual wire endpoints.",
-        "preview": "/components/context-node-graph/",
-        "pick": false
+        "name": "Branching Storyboard Pullback",
+        "decision": "Built",
+        "note": "The original shot gets smaller as its children and grandchildren resolve around it. Image nodes are positioned and connected by parent ID. The earlier existing-component trial recorded partial reuse. The graph and board demonstrate branching output, but the gallery images do not sit on the individual wire endpoints.",
+        "preview": "/components/branching-storyboard-pullback/",
+        "pick": true,
+        "editorialUse": "Show how one shot becomes a family of related production variants",
+        "closestMatch": "Website Gallery Zoom Out"
       },
       {
         "name": "Build with full control",
@@ -754,22 +762,26 @@
         "pick": false
       },
       {
-        "name": "Partner tools and outputs",
         "start": 54.833333333333336,
         "end": 57.9,
-        "decision": "Coverage gap",
-        "note": "A gallery of examples does not show separate partner tools using the API, which is the source montage’s central proof.",
-        "preview": "/components/image-gallery-focus/",
-        "pick": true
+        "name": "Shared Effect across Client Workspaces",
+        "decision": "Built",
+        "note": "Each client retains its own workspace, source image and result. Three distinct sample layouts call the same local two-ink transform. Time-indexed authorized captures can instead show a real integration. The earlier existing-component trial recorded coverage gap. A gallery of examples does not show separate partner tools using the API, which is the source montage’s central proof.",
+        "preview": "/components/shared-effect-across-client-workspaces/",
+        "pick": true,
+        "editorialUse": "Prove that a single operation is available in several applications",
+        "closestMatch": "Desktop Image Gallery"
       },
       {
-        "name": "Applications pull back together",
         "start": 57.9,
         "end": 59.06666666666667,
-        "decision": "Partial reuse",
-        "note": "The wall pulls back to a larger collection of outputs but does not establish individual application windows.",
-        "preview": "https://media.betterframes.dev/component-previews/blank-artboard-to-template-wall.683f039ecb0c57da671e.mp4",
-        "pick": false
+        "name": "Client Workspaces to Mosaic",
+        "decision": "Built",
+        "note": "One completed workspace pulls back into a mosaic of intact app windows. Each keeps its own tools, source, result and shared engine label. The earlier existing-component trial recorded partial reuse. The wall pulls back to a larger collection of outputs but does not establish individual application windows.",
+        "preview": "/components/client-workspaces-to-mosaic/",
+        "pick": true,
+        "editorialUse": "Move from one active integration into a view of every participating application",
+        "closestMatch": "Website Gallery Zoom Out"
       },
       {
         "name": "Build with UNI-1.1 and API destination",

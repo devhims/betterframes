@@ -409,5 +409,11 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "branching-storyboard-pullback": "pro",
+  "client-workspaces-to-mosaic": "pro",
+  "gathered-particle-shell": "pro",
+  "reference-cards-into-generation-node": "pro",
+  "shared-effect-across-client-workspaces": "pro",
+  "shared-prompt-to-paired-variants": "pro"
 }

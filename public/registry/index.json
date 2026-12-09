@@ -27432,6 +27432,390 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "branching-storyboard-pullback",
+      "name": "Branching Storyboard Pullback",
+      "type": "Storyboard reveal",
+      "category": "Galleries & Layouts",
+      "description": "The original shot gets smaller as its children and grandchildren resolve around it. Image nodes are positioned and connected by parent ID.",
+      "tags": [
+        "storyboard reveal",
+        "creative tools",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "vK-hX1ScTUs",
+        "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "creator": "Luma",
+        "page": "/films/vK-hX1ScTUs/",
+        "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+        "startFrame": 1391,
+        "endFrame": 1524,
+        "startSeconds": 46.36666666666667,
+        "endSeconds": 50.833333333333336,
+        "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "company": "Luma"
+      },
+      "sources": [
+        {
+          "id": "vK-hX1ScTUs",
+          "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "creator": "Luma",
+          "page": "/films/vK-hX1ScTUs/",
+          "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+          "startFrame": 1391,
+          "endFrame": 1524,
+          "startSeconds": 46.36666666666667,
+          "endSeconds": 50.833333333333336,
+          "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "company": "Luma"
+        }
+      ],
+      "appearance": [
+        "Branching board",
+        "Persistent root"
+      ],
+      "motion": [
+        "Pull back",
+        "Branch"
+      ],
+      "roles": [
+        "Storyboard reveal"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 134,
+      "posterFrame": 100,
+      "poster": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.676d751feaa7cf52c5ba.png",
+      "preview": "/components/branching-storyboard-pullback/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.7b7c8966b7b340f617a8.mp4",
+      "useCases": [
+        "Show how one shot becomes a family of related production variants"
+      ]
+    },
+    {
+      "id": "client-workspaces-to-mosaic",
+      "name": "Client Workspaces to Mosaic",
+      "type": "Integration recap",
+      "category": "Galleries & Layouts",
+      "description": "One completed workspace pulls back into a mosaic of intact app windows. Each keeps its own tools, source, result and shared engine label.",
+      "tags": [
+        "integration recap",
+        "creative tools",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "vK-hX1ScTUs",
+        "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "creator": "Luma",
+        "page": "/films/vK-hX1ScTUs/",
+        "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+        "startFrame": 1737,
+        "endFrame": 1771,
+        "startSeconds": 57.9,
+        "endSeconds": 59.06666666666667,
+        "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "company": "Luma"
+      },
+      "sources": [
+        {
+          "id": "vK-hX1ScTUs",
+          "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "creator": "Luma",
+          "page": "/films/vK-hX1ScTUs/",
+          "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+          "startFrame": 1737,
+          "endFrame": 1771,
+          "startSeconds": 57.9,
+          "endSeconds": 59.06666666666667,
+          "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "company": "Luma"
+        }
+      ],
+      "appearance": [
+        "Host application",
+        "Window mosaic"
+      ],
+      "motion": [
+        "Pull back",
+        "Assemble"
+      ],
+      "roles": [
+        "Integration recap"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 35,
+      "posterFrame": 28,
+      "poster": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.b5eda258268be66a4c80.png",
+      "preview": "/components/client-workspaces-to-mosaic/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.beac19c76b69ac0f0534.mp4",
+      "useCases": [
+        "Move from one active integration into a view of every participating application"
+      ]
+    },
+    {
+      "id": "gathered-particle-shell",
+      "name": "Gathered Particle Shell",
+      "type": "Particle reveal",
+      "category": "Logos & Identity",
+      "description": "Scattered dots assemble on a camera-projected sphere. Their apparent sizes, overlap and colors change as they rotate, then the shape holds beside the headline.",
+      "tags": [
+        "particle reveal",
+        "creative tools",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "vK-hX1ScTUs",
+        "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "creator": "Luma",
+        "page": "/films/vK-hX1ScTUs/",
+        "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+        "startFrame": 207,
+        "endFrame": 314,
+        "startSeconds": 6.9,
+        "endSeconds": 10.5,
+        "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "company": "Luma"
+      },
+      "sources": [
+        {
+          "id": "vK-hX1ScTUs",
+          "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "creator": "Luma",
+          "page": "/films/vK-hX1ScTUs/",
+          "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+          "startFrame": 207,
+          "endFrame": 314,
+          "startSeconds": 6.9,
+          "endSeconds": 10.5,
+          "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "company": "Luma"
+        }
+      ],
+      "appearance": [
+        "Particle volume",
+        "Depth"
+      ],
+      "motion": [
+        "Converge",
+        "Rotate"
+      ],
+      "roles": [
+        "Particle reveal"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 108,
+      "posterFrame": 69,
+      "poster": "https://media.betterframes.dev/component-previews/gathered-particle-shell.0cad189fc16de7d49df0.png",
+      "preview": "/components/gathered-particle-shell/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/gathered-particle-shell.5a51068f062d2d6ee131.mp4",
+      "useCases": [
+        "Form a rotating volumetric mark from scattered points"
+      ]
+    },
+    {
+      "id": "reference-cards-into-generation-node",
+      "name": "Reference Cards into Generation Node",
+      "type": "Reference routing",
+      "category": "Agents & Prompts",
+      "description": "Each named image keeps its card. Only references included by ID connect to the node and appear in its input summary.",
+      "tags": [
+        "reference routing",
+        "creative tools",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "vK-hX1ScTUs",
+        "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "creator": "Luma",
+        "page": "/films/vK-hX1ScTUs/",
+        "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+        "startFrame": 1064,
+        "endFrame": 1164,
+        "startSeconds": 35.46666666666667,
+        "endSeconds": 38.833333333333336,
+        "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "company": "Luma"
+      },
+      "sources": [
+        {
+          "id": "vK-hX1ScTUs",
+          "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "creator": "Luma",
+          "page": "/films/vK-hX1ScTUs/",
+          "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+          "startFrame": 1064,
+          "endFrame": 1164,
+          "startSeconds": 35.46666666666667,
+          "endSeconds": 38.833333333333336,
+          "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "company": "Luma"
+        }
+      ],
+      "appearance": [
+        "Reference portraits",
+        "Generation node"
+      ],
+      "motion": [
+        "Connect",
+        "Reveal"
+      ],
+      "roles": [
+        "Reference routing"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 101,
+      "posterFrame": 69,
+      "poster": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.b24405950829cd09d14f.png",
+      "preview": "/components/reference-cards-into-generation-node/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.2e3a323c43c20e5ab800.mp4",
+      "useCases": [
+        "Identify which source assets enter a particular generation step"
+      ]
+    },
+    {
+      "id": "shared-effect-across-client-workspaces",
+      "name": "Shared Effect across Client Workspaces",
+      "type": "Integration demonstration",
+      "category": "Product UI & Devices",
+      "description": "Each client retains its own workspace, source image and result. Three distinct sample layouts call the same local two-ink transform. Time-indexed authorized captures can instead show a real integration.",
+      "tags": [
+        "integration demonstration",
+        "creative tools",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "vK-hX1ScTUs",
+        "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "creator": "Luma",
+        "page": "/films/vK-hX1ScTUs/",
+        "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+        "startFrame": 1645,
+        "endFrame": 1736,
+        "startSeconds": 54.833333333333336,
+        "endSeconds": 57.9,
+        "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "company": "Luma"
+      },
+      "sources": [
+        {
+          "id": "vK-hX1ScTUs",
+          "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "creator": "Luma",
+          "page": "/films/vK-hX1ScTUs/",
+          "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+          "startFrame": 1645,
+          "endFrame": 1736,
+          "startSeconds": 54.833333333333336,
+          "endSeconds": 57.9,
+          "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "company": "Luma"
+        }
+      ],
+      "appearance": [
+        "Host application",
+        "Shared operation"
+      ],
+      "motion": [
+        "Run",
+        "Compare",
+        "Cut"
+      ],
+      "roles": [
+        "Integration demonstration"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 92,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.8658b03608adaf0a3397.png",
+      "preview": "/components/shared-effect-across-client-workspaces/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.d942b14979eb84dfbcce.mp4",
+      "useCases": [
+        "Prove that a single operation is available in several applications"
+      ]
+    },
+    {
+      "id": "shared-prompt-to-paired-variants",
+      "name": "Shared Prompt to Paired Variants",
+      "type": "Variant comparison",
+      "category": "Galleries & Layouts",
+      "description": "The labeled generation node sends branches to its own result cards. Outputs from a different node are filtered out.",
+      "tags": [
+        "variant comparison",
+        "creative tools",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "vK-hX1ScTUs",
+        "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "creator": "Luma",
+        "page": "/films/vK-hX1ScTUs/",
+        "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+        "startFrame": 1165,
+        "endFrame": 1240,
+        "startSeconds": 38.833333333333336,
+        "endSeconds": 41.36666666666667,
+        "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+        "company": "Luma"
+      },
+      "sources": [
+        {
+          "id": "vK-hX1ScTUs",
+          "film": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "creator": "Luma",
+          "page": "/films/vK-hX1ScTUs/",
+          "video": "https://www.youtube.com/watch?v=vK-hX1ScTUs",
+          "startFrame": 1165,
+          "endFrame": 1240,
+          "startSeconds": 38.833333333333336,
+          "endSeconds": 41.36666666666667,
+          "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+          "company": "Luma"
+        }
+      ],
+      "appearance": [
+        "Shared prompt",
+        "Related outputs"
+      ],
+      "motion": [
+        "Branch",
+        "Resolve"
+      ],
+      "roles": [
+        "Variant comparison"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 76,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.6eb677992d44aaeab754.png",
+      "preview": "/components/shared-prompt-to-paired-variants/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.a2a4ae0ca367fe772b04.mp4",
+      "useCases": [
+        "Show which two alternatives came from the same brief"
+      ]
     }
   ]
 }
