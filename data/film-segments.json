@@ -578,7 +578,8 @@
         "end": 2.52,
         "name": "Opening question in three cuts",
         "decision": "Reuse",
-        "note": "Word-by-Word Headline Reveal covers the brief phrases. The cuts change scale to punch the last words."
+        "note": "Word-by-Word Headline Reveal covers the brief phrases. The cuts change scale to punch the last words.",
+        "preview": "/components/word-by-word-headline-reveal/"
       },
       {
         "start": 2.52,
@@ -599,7 +600,8 @@
         "end": 15.8,
         "name": "Design canvas and poster-detail tour",
         "decision": "Reuse",
-        "note": "Glowing Canvas Edge Reveal covers the canvas entry. The following crops inspect a specific poster and barcode."
+        "note": "Glowing Canvas Edge Reveal covers the canvas entry. The following crops inspect a specific poster and barcode.",
+        "preview": "/components/glowing-canvas-edge-reveal/"
       },
       {
         "start": 15.8,
@@ -624,14 +626,16 @@
         "end": 22.28,
         "name": "Generate any design",
         "decision": "Reuse",
-        "note": "Poster Design Prompt covers the creative prompt. Examples of generated work change behind it."
+        "note": "Poster Design Prompt covers the creative prompt. Examples of generated work change behind it.",
+        "preview": "/components/poster-design-prompt/"
       },
       {
         "start": 22.28,
         "end": 26.4,
         "name": "Fonts and type specimens",
         "decision": "Reuse",
-        "note": "Website Showcase Grid covers the specimen wall behind a title. The individual type treatments are portfolio assets."
+        "note": "Website Showcase Grid covers the specimen wall behind a title. The individual type treatments are portfolio assets.",
+        "preview": "/components/website-showcase-grid/"
       },
       {
         "start": 26.4,
