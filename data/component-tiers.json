@@ -409,5 +409,11 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "analysis-budget-to-activity-badge": "pro",
+  "night-surface-to-deeper-black": "pro",
+  "resize-controls-into-quick-panel": "pro",
+  "selected-swatch-to-tonal-scale": "pro",
+  "usage-line-to-share-steps": "pro",
+  "wire-digits-to-docked-readout": "pro"
 }

@@ -569,5 +569,155 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "XpSw0s3Kr3A": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.566666666666667,
+        "name": "Release name",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short centered opening.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 2.566666666666667,
+        "end": 10.366666666666667,
+        "name": "Wire Digits to Docked Readout",
+        "decision": "Built",
+        "note": "Two oversized single-stroke numerals roll. The group widens as more positions appear, gains stroke weight and docks on a small instrument with the supplied digits in the original order.",
+        "preview": "/components/wire-digits-to-docked-readout/",
+        "pick": true,
+        "editorialUse": "Roll large wire numerals into a steady four-digit instrument reading",
+        "closestMatch": "Rolling Word Slot"
+      },
+      {
+        "start": 10.366666666666667,
+        "end": 13.533333333333333,
+        "name": "Minimal control language",
+        "decision": "Reuse",
+        "note": "Typewriter Text with Caret supplies the statement building word by word.",
+        "preview": "/components/typewriter-text-with-caret/"
+      },
+      {
+        "start": 13.533333333333333,
+        "end": 18.1,
+        "name": "Selected Swatch to Tonal Scale",
+        "decision": "Built",
+        "note": "A chosen swatch expands from its place in the palette. Equal steps interpolate from light through that ink to dark. The middle then loses its hue as the neutral scale takes over.",
+        "preview": "/components/selected-swatch-to-tonal-scale/",
+        "pick": true,
+        "editorialUse": "Show how one chosen ink becomes a series of print tones and an equivalent neutral scale",
+        "closestMatch": "Live Hue Picker"
+      },
+      {
+        "start": 18.1,
+        "end": 21.233333333333334,
+        "name": "Controls form a ring before the selected image",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons supplies the circular arrangement with supplied control artwork. Image Gallery Focus provides the image landing.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 21.233333333333334,
+        "end": 24.133333333333333,
+        "name": "Recording surface and expanding view",
+        "decision": "Reuse",
+        "note": "Hold to Record a Field Memo supplies the recording control and signal trace. Product Detail Zoom can pull back to a device.",
+        "preview": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.42572fcaf14945299a99.mp4"
+      },
+      {
+        "start": 24.133333333333333,
+        "end": 27.766666666666666,
+        "name": "Everyday controls heading",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the chapter entrance.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 27.766666666666666,
+        "end": 34.9,
+        "name": "Resize Controls into Quick Panel",
+        "decision": "Built",
+        "note": "Compact controls expand together, then take individually assigned sizes. Their glyphs, values and IDs travel into the selected slots as the surrounding panel appears.",
+        "preview": "/components/resize-controls-into-quick-panel/",
+        "pick": true,
+        "editorialUse": "Stage three instrument controls separately and carry their values into a compact panel",
+        "closestMatch": "Isolating Feature Tabs"
+      },
+      {
+        "start": 34.9,
+        "end": 39.2,
+        "name": "Night Surface to Deeper Black",
+        "decision": "Built",
+        "note": "The main night control stays on while a second switch deepens the working surface. With the main setting off, the secondary switch stays inactive.",
+        "preview": "/components/night-surface-to-deeper-black/",
+        "pick": true,
+        "editorialUse": "Demonstrate a second darkness setting on an already dark instrument",
+        "closestMatch": "Code Mode Glow Switch"
+      },
+      {
+        "start": 39.2,
+        "end": 43.1,
+        "name": "Home screens and quick actions",
+        "decision": "Reuse",
+        "note": "Product Detail Zoom supplies the device push. Use supplied screenshots for the actual home layouts.",
+        "preview": "/components/product-detail-zoom/"
+      },
+      {
+        "start": 43.1,
+        "end": 47.8,
+        "name": "Shortcut symbols over environment imagery",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus supplies the image sequence and Orbiting Integration Icons supplies the final icon row when laid out horizontally. The photographed locations are source-specific.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 47.8,
+        "end": 51.7,
+        "name": "Explain the analysis feature",
+        "decision": "Reuse",
+        "note": "Typewriter Text with Caret supplies the short narrative heading.",
+        "preview": "/components/typewriter-text-with-caret/"
+      },
+      {
+        "start": 51.7,
+        "end": 58.8,
+        "name": "Analysis Budget to Activity Badge",
+        "decision": "Built",
+        "note": "The selected job shows its cost and available balance. Starting it leaves a badge on the workspace. Expanding the badge names the same service and app and gives the remaining time.",
+        "preview": "/components/analysis-budget-to-activity-badge/",
+        "pick": true,
+        "editorialUse": "Disclose how many minutes an analysis consumes and identify the service running it",
+        "closestMatch": "Assistant Status Bubble"
+      },
+      {
+        "start": 58.8,
+        "end": 62.4,
+        "name": "Usage Line to Share Steps",
+        "decision": "Built",
+        "note": "A single mark spreads into adjoining equal-width segments. Each height follows its share of total usage. Matching legend colors and percentages explain the resulting steps before they dock into a report.",
+        "preview": "/components/usage-line-to-share-steps/",
+        "pick": true,
+        "editorialUse": "Turn one usage line into a breakdown of how much processing each service used",
+        "closestMatch": "Platform Revenue Charts"
+      },
+      {
+        "start": 62.4,
+        "end": 64.8,
+        "name": "Clock returns with orbiting tools",
+        "decision": "Reuse",
+        "note": "Wire Digits to Docked Readout supplies the returned number. Orbiting Integration Icons supplies the surrounding ring of shortcuts.",
+        "preview": "/components/wire-digits-to-docked-readout/"
+      },
+      {
+        "start": 64.8,
+        "end": 67.7,
+        "name": "Beta availability and publisher signature",
+        "decision": "Skip",
+        "note": "The closing availability wording and publisher mark are specific to the release."
+      }
+    ]
   }
 }
