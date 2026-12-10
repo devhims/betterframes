@@ -409,5 +409,9 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "folded-sphere-category-reel": "pro",
+  "map-request-to-walkable-stops": "pro",
+  "spoken-request-to-video-chapter": "pro",
+  "thread-host-replies-to-topic-digest": "pro"
 }

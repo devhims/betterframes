@@ -569,5 +569,108 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "YeldJ4UezDQ": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.68,
+        "name": "Publisher line mark",
+        "decision": "Skip",
+        "note": "The opening line art identifies the source publisher."
+      },
+      {
+        "start": 2.68,
+        "end": 8.44,
+        "name": "Personal browser proposition",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the two centered serif statements with a pause between them.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 8.44,
+        "end": 14.16,
+        "name": "Folded Sphere Category Reel",
+        "decision": "Built",
+        "note": "Labels roll past a fixed baseline. The sphere turns on each change, taking the palette of the active category. Prior and upcoming terms recede in opacity. The list, colors and timing are editable.",
+        "preview": "/components/folded-sphere-category-reel/",
+        "pick": true,
+        "editorialUse": "Link each settled word in a scrolling list to its own folded-color token",
+        "closestMatch": "Rolling Word Slot"
+      },
+      {
+        "start": 14.16,
+        "end": 15.24,
+        "name": "Ask more heading",
+        "decision": "Reuse",
+        "note": "Typewriter Text with Caret supplies the short intertitle.",
+        "preview": "/components/typewriter-text-with-caret/"
+      },
+      {
+        "start": 15.24,
+        "end": 25.6,
+        "name": "Map Request to Walkable Stops",
+        "decision": "Built",
+        "note": "The request starts at an identified landmark. An ordered stop list is connected over the supplied street graph. Markers and leg durations appear as each leg is drawn, and the total comes from those same streets. Disconnected destinations leave the route incomplete.",
+        "preview": "/components/map-request-to-walkable-stops/",
+        "pick": true,
+        "editorialUse": "Turn a map-context request into a route whose stop list, geometry and walking time agree",
+        "closestMatch": "Context to Draft"
+      },
+      {
+        "start": 25.6,
+        "end": 27.4,
+        "name": "Understand more heading",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the second chapter and its brief hold.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 27.4,
+        "end": 37.8,
+        "name": "Thread Host Replies to Topic Digest",
+        "decision": "Built",
+        "note": "The focused thread stays beside the assistant. Matching host replies are grouped under their topics. Foreign threads, other speakers and duplicate IDs are excluded. Each visible excerpt comes from the supplied discussion.",
+        "preview": "/components/thread-host-replies-to-topic-digest/",
+        "pick": true,
+        "editorialUse": "Keep the photographed host and source thread visible beside a summary of that host’s replies",
+        "closestMatch": "Document Summary and Status"
+      },
+      {
+        "start": 37.8,
+        "end": 39.68,
+        "name": "Do more heading",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the chapter transition into voice mode.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 39.68,
+        "end": 61.08,
+        "name": "Spoken Request to Video Chapter",
+        "decision": "Built",
+        "note": "A listening sphere responds to the supplied voice envelope. Speaker and topic identify a chapter in the clip library. The player opens at that chapter, advances its own clock and shows its changing frames. The sample has an original spoken request, reply and print-registration demonstration.",
+        "preview": "/components/spoken-request-to-video-chapter/",
+        "pick": true,
+        "editorialUse": "Open the video at the moment named in a spoken request and show playback advancing from that timestamp",
+        "closestMatch": "Pressed Key to Listening Capsule"
+      },
+      {
+        "start": 61.08,
+        "end": 65.88,
+        "name": "Ask anywhere and speed claim",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the closing lines over the light-to-dark change.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 65.88,
+        "end": 72.32,
+        "name": "Cosmic signature and close",
+        "decision": "Skip",
+        "note": "The constellation resolves into the source browser mark. The precise image and signature belong to that release."
+      }
+    ]
   }
 }

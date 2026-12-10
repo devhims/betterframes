@@ -8767,5 +8767,269 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "folded-sphere-category-reel",
+    "name": "Folded Sphere Category Reel",
+    "type": "Category carousel",
+    "category": "Kinetic Typography",
+    "description": "Labels roll past a fixed baseline. The sphere turns on each change, taking the palette of the active category. Prior and upcoming terms recede in opacity. The list, colors and timing are editable.",
+    "tags": [
+      "category carousel",
+      "browser interaction",
+      "launch film",
+      "serif",
+      "pro"
+    ],
+    "source": {
+      "id": "YeldJ4UezDQ",
+      "film": "Introducing Comet: Browse at the Speed of Thought",
+      "creator": "Perplexity",
+      "page": "/films/YeldJ4UezDQ/",
+      "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+      "startFrame": 211,
+      "endFrame": 353,
+      "startSeconds": 8.44,
+      "endSeconds": 14.16,
+      "title": "Introducing Comet: Browse at the Speed of Thought",
+      "company": "Perplexity"
+    },
+    "sources": [
+      {
+        "id": "YeldJ4UezDQ",
+        "film": "Introducing Comet: Browse at the Speed of Thought",
+        "creator": "Perplexity",
+        "page": "/films/YeldJ4UezDQ/",
+        "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+        "startFrame": 211,
+        "endFrame": 353,
+        "startSeconds": 8.44,
+        "endSeconds": 14.16,
+        "title": "Introducing Comet: Browse at the Speed of Thought",
+        "company": "Perplexity"
+      }
+    ],
+    "appearance": [
+      "Folded color token",
+      "Serif word reel"
+    ],
+    "motion": [
+      "Turn",
+      "Scroll",
+      "Settle"
+    ],
+    "roles": [
+      "Category carousel"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 143,
+    "posterFrame": 81,
+    "poster": "/component-previews/folded-sphere-category-reel.png",
+    "preview": "/components/folded-sphere-category-reel/",
+    "tier": "pro",
+    "clip": "/component-previews/folded-sphere-category-reel.mp4",
+    "useCases": [
+      "Link each settled word in a scrolling list to its own folded-color token"
+    ]
+  },
+  {
+    "id": "map-request-to-walkable-stops",
+    "name": "Map Request to Walkable Stops",
+    "type": "Route planning",
+    "category": "Product UI & Devices",
+    "description": "The request starts at an identified landmark. An ordered stop list is connected over the supplied street graph. Markers and leg durations appear as each leg is drawn, and the total comes from those same streets. Disconnected destinations leave the route incomplete.",
+    "tags": [
+      "route planning",
+      "browser interaction",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "YeldJ4UezDQ",
+      "film": "Introducing Comet: Browse at the Speed of Thought",
+      "creator": "Perplexity",
+      "page": "/films/YeldJ4UezDQ/",
+      "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+      "startFrame": 381,
+      "endFrame": 639,
+      "startSeconds": 15.24,
+      "endSeconds": 25.6,
+      "title": "Introducing Comet: Browse at the Speed of Thought",
+      "company": "Perplexity"
+    },
+    "sources": [
+      {
+        "id": "YeldJ4UezDQ",
+        "film": "Introducing Comet: Browse at the Speed of Thought",
+        "creator": "Perplexity",
+        "page": "/films/YeldJ4UezDQ/",
+        "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+        "startFrame": 381,
+        "endFrame": 639,
+        "startSeconds": 15.24,
+        "endSeconds": 25.6,
+        "title": "Introducing Comet: Browse at the Speed of Thought",
+        "company": "Perplexity"
+      }
+    ],
+    "appearance": [
+      "Annotated map",
+      "Route path",
+      "Stop summary"
+    ],
+    "motion": [
+      "Request",
+      "Connect",
+      "Trace",
+      "Total"
+    ],
+    "roles": [
+      "Route planning"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 259,
+    "posterFrame": 218,
+    "poster": "/component-previews/map-request-to-walkable-stops.png",
+    "preview": "/components/map-request-to-walkable-stops/",
+    "tier": "pro",
+    "clip": "/component-previews/map-request-to-walkable-stops.mp4",
+    "useCases": [
+      "Turn a map-context request into a route whose stop list, geometry and walking time agree"
+    ]
+  },
+  {
+    "id": "spoken-request-to-video-chapter",
+    "name": "Spoken Request to Video Chapter",
+    "type": "Spoken media retrieval",
+    "category": "Product UI & Devices",
+    "description": "A listening sphere responds to the supplied voice envelope. Speaker and topic identify a chapter in the clip library. The player opens at that chapter, advances its own clock and shows its changing frames. The sample has an original spoken request, reply and print-registration demonstration.",
+    "tags": [
+      "spoken media retrieval",
+      "browser interaction",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "YeldJ4UezDQ",
+      "film": "Introducing Comet: Browse at the Speed of Thought",
+      "creator": "Perplexity",
+      "page": "/films/YeldJ4UezDQ/",
+      "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+      "startFrame": 992,
+      "endFrame": 1526,
+      "startSeconds": 39.68,
+      "endSeconds": 61.08,
+      "title": "Introducing Comet: Browse at the Speed of Thought",
+      "company": "Perplexity"
+    },
+    "sources": [
+      {
+        "id": "YeldJ4UezDQ",
+        "film": "Introducing Comet: Browse at the Speed of Thought",
+        "creator": "Perplexity",
+        "page": "/films/YeldJ4UezDQ/",
+        "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+        "startFrame": 992,
+        "endFrame": 1526,
+        "startSeconds": 39.68,
+        "endSeconds": 61.08,
+        "title": "Introducing Comet: Browse at the Speed of Thought",
+        "company": "Perplexity"
+      }
+    ],
+    "appearance": [
+      "Listening particles",
+      "Matched chapter",
+      "Timestamped player"
+    ],
+    "motion": [
+      "Listen",
+      "Locate",
+      "Seek",
+      "Play"
+    ],
+    "roles": [
+      "Spoken media retrieval"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 535,
+    "posterFrame": 426,
+    "poster": "/component-previews/spoken-request-to-video-chapter.png",
+    "preview": "/components/spoken-request-to-video-chapter/",
+    "tier": "pro",
+    "clip": "/component-previews/spoken-request-to-video-chapter.mp4",
+    "useCases": [
+      "Open the video at the moment named in a spoken request and show playback advancing from that timestamp"
+    ]
+  },
+  {
+    "id": "thread-host-replies-to-topic-digest",
+    "name": "Thread Host Replies to Topic Digest",
+    "type": "Thread summary",
+    "category": "Product UI & Devices",
+    "description": "The focused thread stays beside the assistant. Matching host replies are grouped under their topics. Foreign threads, other speakers and duplicate IDs are excluded. Each visible excerpt comes from the supplied discussion.",
+    "tags": [
+      "thread summary",
+      "browser interaction",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "YeldJ4UezDQ",
+      "film": "Introducing Comet: Browse at the Speed of Thought",
+      "creator": "Perplexity",
+      "page": "/films/YeldJ4UezDQ/",
+      "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+      "startFrame": 685,
+      "endFrame": 944,
+      "startSeconds": 27.4,
+      "endSeconds": 37.8,
+      "title": "Introducing Comet: Browse at the Speed of Thought",
+      "company": "Perplexity"
+    },
+    "sources": [
+      {
+        "id": "YeldJ4UezDQ",
+        "film": "Introducing Comet: Browse at the Speed of Thought",
+        "creator": "Perplexity",
+        "page": "/films/YeldJ4UezDQ/",
+        "video": "https://www.youtube.com/watch?v=YeldJ4UezDQ",
+        "startFrame": 685,
+        "endFrame": 944,
+        "startSeconds": 27.4,
+        "endSeconds": 37.8,
+        "title": "Introducing Comet: Browse at the Speed of Thought",
+        "company": "Perplexity"
+      }
+    ],
+    "appearance": [
+      "Thread portrait",
+      "Host identity",
+      "Topic digest"
+    ],
+    "motion": [
+      "Ask",
+      "Filter",
+      "Group",
+      "Read"
+    ],
+    "roles": [
+      "Thread summary"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 25,
+    "frames": 260,
+    "posterFrame": 191,
+    "poster": "/component-previews/thread-host-replies-to-topic-digest.png",
+    "preview": "/components/thread-host-replies-to-topic-digest/",
+    "tier": "pro",
+    "clip": "/component-previews/thread-host-replies-to-topic-digest.mp4",
+    "useCases": [
+      "Keep the photographed host and source thread visible beside a summary of that host’s replies"
+    ]
   }
 ]

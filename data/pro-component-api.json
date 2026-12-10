@@ -1777,5 +1777,91 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "folded-sphere-category-reel": {
+    "props": {
+      "page": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "hot": "string",
+      "transparent": "boolean",
+      "items": "{ label: string; colors: string[]; }[]",
+      "duration": "number",
+      "anchor": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "map-request-to-walkable-stops": {
+    "props": {
+      "page": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "hot": "string",
+      "transparent": "boolean",
+      "title": "string",
+      "places": "{ id: string; name: string; x: number; y: number; }[]",
+      "streets": "(string | number)[][]",
+      "start": "string",
+      "stops": "string[]",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "spoken-request-to-video-chapter": {
+    "props": {
+      "page": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "hot": "string",
+      "transparent": "boolean",
+      "query": "{ speaker: string; topic: string; text: string; }",
+      "clips": "{ id: string; title: string; speaker: string; by: string; duration: number; chapters: { topic: string; label: string; at: number; scene: string; }[]; }[]",
+      "voice": "{ cues: { start: number; end: number; text: string; }[]; envelope: number[]; }",
+      "openAt": "number",
+      "drawVideoFrame": "null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "thread-host-replies-to-topic-digest": {
+    "props": {
+      "page": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "hot": "string",
+      "transparent": "boolean",
+      "images": "{}",
+      "thread": "{ id: string; title: string; host: string; name: string; photo: string; }",
+      "request": "string",
+      "posts": "{ id: string; thread: string; author: string; topic: string; text: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
