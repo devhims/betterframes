@@ -3470,12 +3470,12 @@
   "/component-previews/collection-record-to-bound-page.mp4": {
     "fps": 24.0,
     "frames": 305,
-    "sha256": "d6fc151776c922e40741f788629592584250b9b83dd33b2855b2ee89ce6ed72f",
-    "url": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.d6fc151776c922e40741.mp4"
+    "sha256": "c1616e344028116e42585096f0ce19d28a63f5049ad300027370508c5bd4020e",
+    "url": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.c1616e344028116e4258.mp4"
   },
   "/component-previews/collection-record-to-bound-page.png": {
-    "sha256": "e456b017c7ebbc6852e8e49c02c4c16d4a89a9f5d5f49449bfbb7d0690346a5d",
-    "url": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.e456b017c7ebbc6852e8.png"
+    "sha256": "77248b4ef161ede6efd5154745a04ff13bf60bde0b53ab7ffe0319d66254c898",
+    "url": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.77248b4ef161ede6efd5.png"
   },
   "/component-previews/command-launcher-intro.jpg": {
     "sha256": "e45023b4a1a0203990afea545cb197df00e09cc2b9a393b01af5bb61f9cee063",
@@ -3806,12 +3806,12 @@
   "/component-previews/design-board-to-built-page.mp4": {
     "fps": 24.0,
     "frames": 342,
-    "sha256": "f8e96e674e0b078822a4e6db0592a917f6298ad18438db2b7ec8b6aaa29018ca",
-    "url": "https://media.betterframes.dev/component-previews/design-board-to-built-page.f8e96e674e0b078822a4.mp4"
+    "sha256": "de6ffbc476a933472f66973a13087179d7860f458eecea313a4a081f4d29b296",
+    "url": "https://media.betterframes.dev/component-previews/design-board-to-built-page.de6ffbc476a933472f66.mp4"
   },
   "/component-previews/design-board-to-built-page.png": {
-    "sha256": "997ba84b01092e28e0ce877171429fa9acabb1fe42e34f24a1c247ecf9fef25e",
-    "url": "https://media.betterframes.dev/component-previews/design-board-to-built-page.997ba84b01092e28e0ce.png"
+    "sha256": "02b6136b64c25700b9f55e4f5d6871aff9830c0237015f92ad772e77fa93e625",
+    "url": "https://media.betterframes.dev/component-previews/design-board-to-built-page.02b6136b64c25700b9f5.png"
   },
   "/component-previews/design-critique-split-view.jpg": {
     "sha256": "95273358cc2c506147513a50d7a51d7bb2d3032fb5e0115429d67494c3ed2a26",
@@ -4814,32 +4814,32 @@
   "/component-previews/page-comment-digest-to-team-room.mp4": {
     "fps": 24.0,
     "frames": 237,
-    "sha256": "d7805a66e720d5589f8a3f0a426e3ce5cf02ab1e77304b7551936820c34c1dc2",
-    "url": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.d7805a66e720d5589f8a.mp4"
+    "sha256": "f34c673b1d20f24bb1b44e4e3a249e8d8a71c793e14022d1e2618ecb2768f15d",
+    "url": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.f34c673b1d20f24bb1b4.mp4"
   },
   "/component-previews/page-comment-digest-to-team-room.png": {
-    "sha256": "cbd9aa3ed9c7fb93dfbe973956f43984d023350ed2ed3aded352b42778266444",
-    "url": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.cbd9aa3ed9c7fb93dfbe.png"
+    "sha256": "f18c8e94cfeb5bf61e4e6451b5eb8a4564b5abedcc6cd1d7f81d2f52a18998fe",
+    "url": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.f18c8e94cfeb5bf61e4e.png"
   },
   "/component-previews/page-metadata-to-search-snippet.mp4": {
     "fps": 24.0,
     "frames": 168,
-    "sha256": "70a04ea6b3968c576017c9f45c240162a92b1a249e160bd6cd17f443d86c39cc",
-    "url": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.70a04ea6b3968c576017.mp4"
+    "sha256": "903efdbb298be616a640232632ea0eef6e623790f5ef4b50ca4ee5edb2564654",
+    "url": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.903efdbb298be616a640.mp4"
   },
   "/component-previews/page-metadata-to-search-snippet.png": {
-    "sha256": "eeb6159140ffba96c3a0c9f618c35c06245d9a48d574dd606dc3b0f5f935a32f",
-    "url": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.eeb6159140ffba96c3a0.png"
+    "sha256": "8755f568ecd7d01a729d32262d9f1bb15da61dcfe457f697331d528cecbb2a41",
+    "url": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.8755f568ecd7d01a729d.png"
   },
   "/component-previews/page-revision-digest-by-date.mp4": {
     "fps": 24.0,
     "frames": 199,
-    "sha256": "8be54dc800edecac0fcd62ef591d72ea1885c469e8c4ce36252a1ad8dbe6fb62",
-    "url": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.8be54dc800edecac0fcd.mp4"
+    "sha256": "60b69da11342fbd688b973b1287aeb2fb8a3582657a928cc4ec896f33236725b",
+    "url": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.60b69da11342fbd688b9.mp4"
   },
   "/component-previews/page-revision-digest-by-date.png": {
-    "sha256": "a17c2f4193db6dbb85df217c1d037f38f4619e0188056a79781311c5802109a5",
-    "url": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.a17c2f4193db6dbb85df.png"
+    "sha256": "2bb4c3558ad3315ed23254a6fdf5c06a4361f65a7358db5c4b2712f9e4fd8f9d",
+    "url": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.2bb4c3558ad3315ed232.png"
   },
   "/component-previews/parallel-agent-task-board--branches.mp4": {
     "fps": 30,
@@ -4880,12 +4880,12 @@
   "/component-previews/period-chart-to-performance-answer.mp4": {
     "fps": 24.0,
     "frames": 269,
-    "sha256": "986093f6a20d92188d526a2e2e8610cacff9413eb20dca9ff8db312bf405f1da",
-    "url": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.986093f6a20d92188d52.mp4"
+    "sha256": "e794dac69fc59cf36536e9648733c535324a9f48c8fdba57cb1639dbf10ff8cf",
+    "url": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.e794dac69fc59cf36536.mp4"
   },
   "/component-previews/period-chart-to-performance-answer.png": {
-    "sha256": "83652178ec9491faab58c54d1daab7862b2739b5feda4a2dc132c6c1fb3bf6c2",
-    "url": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.83652178ec9491faab58.png"
+    "sha256": "c867b3ef8a46e4214fe1dc3700ea93b2d50031877b42e11baa7b81e6f4bc5e15",
+    "url": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.c867b3ef8a46e4214fe1.png"
   },
   "/component-previews/perspective-device-tilt.jpg": {
     "sha256": "92053a9d7f4038d07265ae14c57b9d6deab98ef6a2be98d7f56303ff428d4cc2",
@@ -5818,12 +5818,12 @@
   "/component-previews/two-line-title-in-selection-bounds.mp4": {
     "fps": 24.0,
     "frames": 50,
-    "sha256": "e6d31bd54d950c8fc7923995c834d64dd543e9320ed43a6203e096d9298b9fa1",
-    "url": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.e6d31bd54d950c8fc792.mp4"
+    "sha256": "3a463a70b259cb94a802ac9b59b127137d56812228c55ad17aabd7a2ecfeb80c",
+    "url": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.3a463a70b259cb94a802.mp4"
   },
   "/component-previews/two-line-title-in-selection-bounds.png": {
-    "sha256": "3296a33d55a5a5525ebdfdc4ece00083a03a88a7d40e20d1ff34ac9889870ff1",
-    "url": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.3296a33d55a5a5525ebd.png"
+    "sha256": "4f863d5778dc54e27fa0373e179b6a0e3249e9fe215fa6a03b7a74f41d1dc33c",
+    "url": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.4f863d5778dc54e27fa0.png"
   },
   "/component-previews/typewriter-text-with-caret.jpg": {
     "sha256": "cf929a422177a7c5f657bcfd42ca315f2687f558511f3c6bc89219a3456480f3",

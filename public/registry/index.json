@@ -4246,6 +4246,7 @@
         "Feature demo"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source-motion reconstruction",
       "runtime": "SVG",
       "fps": 30,
@@ -4255,7 +4256,6 @@
       "preview": "/components/cursor-tracking-zoom/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/cursor-tracking-zoom.9a224f5c6d0ceb13570a.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Guide attention to the button a user clicks"
       ]
@@ -4330,6 +4330,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source-themed primitive",
       "runtime": "SVG",
       "fps": 30,
@@ -4339,7 +4340,6 @@
       "preview": "/components/diagonal-media-gallery/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/diagonal-media-gallery.f49229850a09ce87efd3.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show a stream of design inspiration"
       ]
@@ -4659,6 +4659,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source-themed primitive",
       "runtime": "SVG",
       "fps": 30,
@@ -4668,7 +4669,6 @@
       "preview": "/components/flip-out-poster-fan/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/flip-out-poster-fan.9b1a6bda5f6c07a66102.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Open one cover to reveal a series of posters"
       ]
@@ -5467,6 +5467,7 @@
         "Developer workflow"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "DOM and canvas",
       "fps": 30,
@@ -5476,7 +5477,6 @@
       "preview": "/components/video-evidence-inspector/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/video-evidence-inspector.43522dfabef7c49a817f.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show how an agent verifies a claim against video evidence"
       ]
@@ -5540,6 +5540,7 @@
         "Developer workflow"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "DOM and canvas",
       "fps": 30,
@@ -5549,7 +5550,6 @@
       "preview": "/components/multi-video-research-demo/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/multi-video-research-demo.fedba29a1daa43abfc2e.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Research a question across several videos"
       ]
@@ -6154,6 +6154,7 @@
         "Proof point"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "DOM and canvas",
       "fps": 30,
@@ -6163,7 +6164,6 @@
       "preview": "/components/video-frame-extraction-demo/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/video-frame-extraction-demo.f82111f07b15deefae34.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Extract still frames from a video"
       ]
@@ -7629,6 +7629,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source-themed primitive",
       "runtime": "SVG",
       "fps": 30,
@@ -7638,7 +7639,6 @@
       "preview": "/components/media-library-inspector/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/media-library-inspector.25edc195bb6348fd8919.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Browse media and inspect a selected asset"
       ]
@@ -8931,6 +8931,7 @@
         "Scene transition"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Preset family",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -8954,7 +8955,6 @@
           "clip": "https://media.betterframes.dev/component-previews/mosaic-pixel-transition--tiles.4b7636d3a557446ea757.mp4"
         }
       ],
-      "placeholderImages": true,
       "useCases": [
         "Switch between images through a pixel wipe"
       ]
@@ -9386,6 +9386,7 @@
         "Product reveal"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Preset family",
       "runtime": "SVG",
       "fps": 30,
@@ -9409,7 +9410,6 @@
           "clip": "https://media.betterframes.dev/component-previews/mascot-card-orbit--push-fade.3b5d5c0c028c09876d60.mp4"
         }
       ],
-      "placeholderImages": true,
       "useCases": [
         "Introduce a mascot alongside its reference materials"
       ]
@@ -9477,6 +9477,7 @@
         "UI walkthrough"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source-themed primitive",
       "runtime": "SVG",
       "fps": 30,
@@ -9486,7 +9487,6 @@
       "preview": "/components/ai-evidence-gallery/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/ai-evidence-gallery.b2a4133ae334f1e60c59.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show the posts an agent used as evidence"
       ]
@@ -9554,6 +9554,7 @@
         "Product showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source-themed primitive",
       "runtime": "SVG",
       "fps": 30,
@@ -9563,7 +9564,6 @@
       "preview": "/components/day-to-night-laptop-desk/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/day-to-night-laptop-desk.005f802d65ef0b1c93be.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show an assistant working throughout the day"
       ]
@@ -9638,6 +9638,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Preset family",
       "runtime": "SVG",
       "fps": 30,
@@ -9661,7 +9662,6 @@
           "clip": "https://media.betterframes.dev/component-previews/campaign-mood-board--cluster.5822f0a0d9ffb3505dac.mp4"
         }
       ],
-      "placeholderImages": true,
       "useCases": [
         "Frame a campaign question with reference photos"
       ]
@@ -9730,6 +9730,7 @@
         "Workflow step"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Preset family",
       "runtime": "SVG",
       "fps": 30,
@@ -9753,7 +9754,6 @@
           "clip": "https://media.betterframes.dev/component-previews/creative-approval-card--ripple.ae601967810dc07de530.mp4"
         }
       ],
-      "placeholderImages": true,
       "useCases": [
         "Show a human approving creative work"
       ]
@@ -9999,6 +9999,7 @@
         "Explainer"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 60,
@@ -10008,7 +10009,6 @@
       "preview": "/components/backlit-keyboard-shortcut/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/backlit-keyboard-shortcut.c73de146cc171d512905.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show how a keyboard shortcut saves steps"
       ]
@@ -10247,6 +10247,7 @@
         "UI walkthrough"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 60,
@@ -10256,7 +10257,6 @@
       "preview": "/components/folder-search-results/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/folder-search-results.03856175d58d38902353.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Locate a folder and preview the search result"
       ]
@@ -10315,6 +10315,7 @@
         "UI walkthrough"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "Canvas2D",
       "fps": 60,
@@ -10324,7 +10325,6 @@
       "preview": "/components/app-launcher-search-results/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/app-launcher-search-results.4876814d8a32098b8fd1.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Find an app or destination in a launcher"
       ]
@@ -10651,6 +10651,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "Canvas2D",
       "fps": 24,
@@ -10660,7 +10661,6 @@
       "preview": "/components/car-rental-storefront-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/car-rental-storefront-grid.0d2415cc3fbee3374ef9.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show a catalog of cars available to rent"
       ]
@@ -13364,6 +13364,7 @@
         "Problem statement"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -13373,7 +13374,6 @@
       "preview": "/components/outlined-expense-headline/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/outlined-expense-headline.d7b0866609ba5ff59df3.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Introduce a topic about expenses"
       ]
@@ -13525,6 +13525,7 @@
         "Explainer"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -13534,7 +13535,6 @@
       "preview": "/components/expense-workflow-diagram/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/expense-workflow-diagram.1f6aba497b11f0ae222e.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Explain the steps in an expense workflow"
       ]
@@ -13844,6 +13844,7 @@
         "Section title"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -13853,7 +13854,6 @@
       "preview": "/components/code-bracket-text-reveal/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/code-bracket-text-reveal.477474541d6825f924f7.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Introduce a statement with a developer motif"
       ]
@@ -15374,6 +15374,7 @@
         "Explainer"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -15383,7 +15384,6 @@
       "preview": "/components/content-source-connection-graph/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/content-source-connection-graph.ff1298750bbb67e1dd72.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show which social channels feed an analytics workspace"
       ]
@@ -15634,6 +15634,7 @@
         "Comparison"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -15643,7 +15644,6 @@
       "preview": "/components/platform-revenue-charts/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/platform-revenue-charts.d231be955c1db43b840d.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Compare revenue across social channels"
       ]
@@ -15704,6 +15704,7 @@
         "Feature demo"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -15713,7 +15714,6 @@
       "preview": "/components/lead-tracking-table/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/lead-tracking-table.5a407ff1978681fcdddf.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Find the acquisition source of a lead"
       ]
@@ -16245,6 +16245,7 @@
         "End card"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -16254,7 +16255,6 @@
       "preview": "/components/pulse-tagline-end-card/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/pulse-tagline-end-card.7f90086611c2cbf41418.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Close with a lead tracking promise"
       ]
@@ -16734,6 +16734,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "Canvas2D",
       "fps": 60,
@@ -16743,7 +16744,6 @@
       "preview": "/components/storefront-concept-gallery/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-concept-gallery.8f12a07ca4997b4f0b1f.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Compare design directions for the same storefront"
       ]
@@ -16811,6 +16811,7 @@
         "Product showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 60,
@@ -16820,7 +16821,6 @@
       "preview": "/components/storefront-design-preview/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-design-preview.eb506f562ff0ec3a2820.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Preview a generated store design"
       ]
@@ -17198,6 +17198,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 60,
@@ -17207,7 +17208,6 @@
       "preview": "/components/website-showcase-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/website-showcase-grid.be7855f4f9b75b5812b3.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show several websites built with the product"
       ]
@@ -17352,6 +17352,7 @@
         "End card"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 60,
@@ -17361,7 +17362,6 @@
       "preview": "/components/bolt-closing-wordmark/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/bolt-closing-wordmark.f8f478a36ddb74f694a2.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Close a website builder demo with its logo"
       ]
@@ -18971,6 +18971,7 @@
         "End card"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 29.97002997002997,
@@ -18980,7 +18981,6 @@
       "preview": "/components/gradient-closing-headline/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/gradient-closing-headline.d38fb9f9ab7518a03309.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Close with a promise of no waiting"
       ]
@@ -19044,6 +19044,7 @@
         "Workflow step"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -19053,7 +19054,6 @@
       "preview": "/components/build-status-chat-prompt/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/build-status-chat-prompt.2f0a25d811df09917797.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Ask whether a software build is ready"
       ]
@@ -19400,6 +19400,7 @@
         "Explainer"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -19409,7 +19410,6 @@
       "preview": "/components/branching-signal-paths/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/branching-signal-paths.66fe00a8cf654517ac4d.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show incoming signals branching across a network"
       ]
@@ -19657,6 +19657,7 @@
         "Developer workflow"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -19666,7 +19667,6 @@
       "preview": "/components/animated-code-editor/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/animated-code-editor.3c8bfcf1311331a5c189.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show code turning into visual output"
       ]
@@ -19730,6 +19730,7 @@
         "Explainer"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 30,
@@ -19739,7 +19740,6 @@
       "preview": "/components/branching-context-tree/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/branching-context-tree.4844b5faee3f2c695828.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Explain how pieces of context branch from one idea"
       ]
@@ -19995,6 +19995,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 15,
@@ -20004,7 +20005,6 @@
       "preview": "/components/editorial-image-collage/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/editorial-image-collage.f84d5730e498a4e99d58.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Collect visual references for a design direction"
       ]
@@ -20164,6 +20164,7 @@
         "UI walkthrough"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 15,
@@ -20173,7 +20174,6 @@
       "preview": "/components/design-annotation-board/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/design-annotation-board.1c9424e40d09179f371b.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Point out a detail on a reference poster"
       ]
@@ -20415,6 +20415,7 @@
         "Proof point"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "Canvas2D",
       "fps": 15,
@@ -20424,7 +20425,6 @@
       "preview": "/components/design-critique-split-view/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/design-critique-split-view.a58bf1c12c7b5d2a9046.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Compare written feedback with the design it describes"
       ]
@@ -20489,6 +20489,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "Canvas2D",
       "fps": 15,
@@ -20498,7 +20499,6 @@
       "preview": "/components/storyboard-selection-list/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storyboard-selection-list.93143db9af48fc7703fe.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Select a storyboard and preview it"
       ]
@@ -20558,6 +20558,7 @@
         "Explainer"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "Canvas2D",
       "fps": 15,
@@ -20567,7 +20568,6 @@
       "preview": "/components/profile-silhouette-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/profile-silhouette-grid.88acf2e5efc14d27771e.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show a range of visual identities through silhouettes"
       ]
@@ -22598,6 +22598,7 @@
         "Product reveal"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 30,
@@ -22607,7 +22608,6 @@
       "preview": "/components/ai-mascot-introduction/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/ai-mascot-introduction.020ee6f4dc8728cca6a2.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Introduce an AI assistant as a character"
       ]
@@ -22665,6 +22665,7 @@
         "Workflow step"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "SVG",
       "fps": 30,
@@ -22674,7 +22675,6 @@
       "preview": "/components/launch-monitoring-prompt/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/launch-monitoring-prompt.29affaf9ae7a41cf29a4.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Ask an agent to monitor a product launch"
       ]
@@ -22742,6 +22742,7 @@
         "Scene transition"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Standalone adaptation",
       "runtime": "SVG",
       "fps": 30,
@@ -22751,7 +22752,6 @@
       "preview": "/components/headline-to-laptop-transition/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/headline-to-laptop-transition.404ea6666fd7397fcf23.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Move from a headline into a laptop demo"
       ]
@@ -22818,6 +22818,7 @@
         "Status feedback"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 30,
@@ -22827,7 +22828,6 @@
       "preview": "/components/morning-agent-reply/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/morning-agent-reply.a5767cd24af19f746b54.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show an assistant replying in the morning"
       ]
@@ -22886,6 +22886,7 @@
         "Feature demo"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 30,
@@ -22895,7 +22896,6 @@
       "preview": "/components/creator-post-action-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/creator-post-action-grid.136d1f6e2cff1af13c8d.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show actions available for selected creator posts"
       ]
@@ -22954,6 +22954,7 @@
         "UI walkthrough"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 30,
@@ -22963,7 +22964,6 @@
       "preview": "/components/scrolling-social-comment-feed/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/scrolling-social-comment-feed.c0120f4cb101879a0631.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Show audience reactions arriving in a comment feed"
       ]
@@ -23273,6 +23273,7 @@
         "Status feedback"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 30,
@@ -23282,7 +23283,6 @@
       "preview": "/components/afternoon-results-notification/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/afternoon-results-notification.9a431f5105a3709e47cb.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Notify the viewer of an afternoon result"
       ]
@@ -23349,6 +23349,7 @@
         "Metric highlight"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 30,
@@ -23358,7 +23359,6 @@
       "preview": "/components/nighttime-agent-metrics/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/nighttime-agent-metrics.43c957535767339d910c.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Report an agent's progress at the end of the day"
       ]
@@ -23996,6 +23996,7 @@
         "Workflow step"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 60,
@@ -24005,7 +24006,6 @@
       "preview": "/components/campaign-attachment-composer/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/campaign-attachment-composer.4424a3c02c4fa06440d1.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Attach reference photos to a landing page request"
       ]
@@ -24064,6 +24064,7 @@
         "Product showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 60,
@@ -24073,7 +24074,6 @@
       "preview": "/components/storefront-hero-preview/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-hero-preview.29d0f6192e15633a2ab5.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Preview the hero of a fashion storefront"
       ]
@@ -24132,6 +24132,7 @@
         "Gallery showcase"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 60,
@@ -24141,7 +24142,6 @@
       "preview": "/components/product-collection-card-grid/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/product-collection-card-grid.7081fe6d78c391703f75.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Browse products and prices in a collection"
       ]
@@ -24319,6 +24319,7 @@
         "Scene transition"
       ],
       "format": "react",
+      "placeholderImages": true,
       "edition": "Source styling",
       "runtime": "SVG",
       "fps": 60,
@@ -24328,7 +24329,6 @@
       "preview": "/components/storefront-card-transition/",
       "tier": "pro",
       "clip": "https://media.betterframes.dev/component-previews/storefront-card-transition.53679bd34d01436aaf25.mp4",
-      "placeholderImages": true,
       "useCases": [
         "Move from a full storefront into a floating preview"
       ]
@@ -24875,6 +24875,69 @@
       ]
     },
     {
+      "id": "automated-kanban-triage",
+      "name": "Automated Kanban Triage",
+      "type": "Kanban board",
+      "category": "Agents & Prompts",
+      "description": "A checkmark agent moves down a task board, exposing assignments and priority labels as it processes the queue.",
+      "tags": [
+        "kanban",
+        "task",
+        "triage",
+        "pro"
+      ],
+      "source": {
+        "id": "yrEic418kjg",
+        "film": "Meet Custom Agents",
+        "creator": "Notion",
+        "page": "/films/yrEic418kjg/",
+        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+        "startFrame": 839,
+        "endFrame": 959,
+        "startSeconds": 27.966666666666665,
+        "endSeconds": 32,
+        "title": "Meet Custom Agents: Your 24/7 AI Team",
+        "company": "Notion"
+      },
+      "sources": [
+        {
+          "id": "yrEic418kjg",
+          "film": "Meet Custom Agents",
+          "creator": "Notion",
+          "page": "/films/yrEic418kjg/",
+          "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+          "startFrame": 839,
+          "endFrame": 959,
+          "startSeconds": 27.966666666666665,
+          "endSeconds": 32,
+          "title": "Meet Custom Agents: Your 24/7 AI Team",
+          "company": "Notion"
+        }
+      ],
+      "appearance": [
+        "Light UI",
+        "Cards"
+      ],
+      "motion": [
+        "Cursor movement",
+        "Slide"
+      ],
+      "roles": [
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 141,
+      "posterFrame": 120,
+      "poster": "https://media.betterframes.dev/component-previews/automated-kanban-triage.4dbf03c78949ca4da0cc.png",
+      "preview": "/components/automated-kanban-triage/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/automated-kanban-triage.11624b8b996997b725c3.mp4",
+      "useCases": [
+        "Show an agent prioritizing work on a kanban board"
+      ]
+    },
+    {
       "id": "badge-to-search-caret",
       "name": "Badge to Search Caret",
       "type": "Text transition",
@@ -25254,15 +25317,16 @@
       ]
     },
     {
-      "id": "gradient-brace-headline",
-      "name": "Gradient Brace Headline",
-      "type": "Headline reveal",
-      "category": "Kinetic Typography",
-      "description": "A blinking caret pulls back as a line types on. Two oversized gradient braces enclose the completed statement.",
+      "id": "code-mode-glow-switch",
+      "name": "Code Mode Glow Switch",
+      "type": "Toggle switch",
+      "category": "Product UI & Devices",
+      "description": "A hand presses a dark code toggle. Its thumb slides across a luminous two-color track as the camera moves closer.",
       "tags": [
-        "code",
-        "brace",
-        "headline",
+        "toggle",
+        "code mode",
+        "developer",
+        "activation",
         "pro"
       ],
       "source": {
@@ -25271,10 +25335,10 @@
         "creator": "Lovable",
         "page": "/films/xDwR1_vrIg8/",
         "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-        "startFrame": 83,
-        "endFrame": 142,
-        "startSeconds": 2.7666666666666666,
-        "endSeconds": 4.766666666666667,
+        "startFrame": 1948,
+        "endFrame": 1985,
+        "startSeconds": 64.93333333333334,
+        "endSeconds": 66.2,
         "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
         "company": "Lovable"
       },
@@ -25285,35 +25349,35 @@
           "creator": "Lovable",
           "page": "/films/xDwR1_vrIg8/",
           "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-          "startFrame": 83,
-          "endFrame": 142,
-          "startSeconds": 2.7666666666666666,
-          "endSeconds": 4.766666666666667,
+          "startFrame": 1948,
+          "endFrame": 1985,
+          "startSeconds": 64.93333333333334,
+          "endSeconds": 66.2,
           "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
           "company": "Lovable"
         }
       ],
       "appearance": [
-        "Typography",
+        "Dark UI",
         "Gradient"
       ],
       "motion": [
-        "Typewriter",
-        "Scale"
+        "Cursor movement",
+        "Slide"
       ],
       "roles": [
-        "Feature reveal"
+        "UI walkthrough"
       ],
       "format": "canvas",
       "fps": 30,
-      "frames": 80,
-      "posterFrame": 59,
-      "poster": "https://media.betterframes.dev/component-previews/gradient-brace-headline.28f5128311fceaaae08a.png",
-      "preview": "/components/gradient-brace-headline/",
+      "frames": 68,
+      "posterFrame": 34,
+      "poster": "https://media.betterframes.dev/component-previews/code-mode-glow-switch.ad7ba0c112b3a738c9ce.png",
+      "preview": "/components/code-mode-glow-switch/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/gradient-brace-headline.33f68b8066d90ebf8196.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/code-mode-glow-switch.2a1848496e697185233e.mp4",
       "useCases": [
-        "Type a short capability statement and frame it like code"
+        "Switch from preview mode to code editing"
       ]
     },
     {
@@ -25379,68 +25443,77 @@
       ]
     },
     {
-      "id": "terminal-argument-highlighter",
-      "name": "Terminal Argument Highlighter",
-      "type": "Command input",
+      "id": "collection-record-to-bound-page",
+      "name": "Collection Record to Bound Page",
+      "type": "CMS binding",
       "category": "Product UI & Devices",
-      "description": "A terminal types a command in steps, pulls back to fit its arguments and moves the selection from the remote to the branch.",
+      "description": "A prompt composer lands over a ghosted \"Build on brand\" title, types its request and attaches a PDF. The film cuts to a tilted builder template with dashed heading, paragraph and image slots, then flies into a dense CMS item editor where the bound fields type in and image fields arrive with blue focus outlines. It pulls back into the builder and lands on the finished page, where the bindings decide which record fields fill the heading, subline, button and hero light.",
       "tags": [
-        "terminal",
-        "git",
-        "command line",
-        "argument",
-        "selection",
+        "cms binding",
+        "collection",
+        "item editor",
+        "launch film",
+        "editable content",
         "pro"
       ],
       "source": {
-        "id": "FXLmWojBELE",
-        "film": "Build it your way with Base44",
-        "creator": "Base44",
-        "page": "/films/FXLmWojBELE/",
-        "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
-        "startFrame": 583,
-        "endFrame": 624,
-        "startSeconds": 23.32,
-        "endSeconds": 25,
-        "title": "Build it your way with Base44.",
-        "company": "Base44"
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 543,
+        "endFrame": 847,
+        "startSeconds": 22.625,
+        "endSeconds": 35.333333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
       },
       "sources": [
         {
-          "id": "FXLmWojBELE",
-          "film": "Build it your way with Base44",
-          "creator": "Base44",
-          "page": "/films/FXLmWojBELE/",
-          "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
-          "startFrame": 583,
-          "endFrame": 624,
-          "startSeconds": 23.32,
-          "endSeconds": 25,
-          "title": "Build it your way with Base44.",
-          "company": "Base44"
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 543,
+          "endFrame": 847,
+          "startSeconds": 22.625,
+          "endSeconds": 35.333333333333336,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
         }
       ],
       "appearance": [
-        "Dark UI",
-        "Typography"
+        "Prompt composer",
+        "Ghosted chapter title",
+        "3D builder tilt",
+        "CMS item editor",
+        "Bound landing page"
       ],
       "motion": [
+        "Composer land",
         "Typing",
-        "Camera zoom"
+        "Perspective push",
+        "Fly-in",
+        "Field fill",
+        "Pull back",
+        "Settle"
       ],
       "roles": [
-        "UI walkthrough"
+        "CMS binding",
+        "Prompt to page"
       ],
       "format": "canvas",
-      "fps": 25,
-      "frames": 65,
-      "posterFrame": 40,
-      "poster": "https://media.betterframes.dev/component-previews/terminal-argument-highlighter.b11cdfdfe459456c4459.png",
-      "preview": "/components/terminal-argument-highlighter/",
+      "fps": 24,
+      "frames": 305,
+      "posterFrame": 290,
+      "poster": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.77248b4ef161ede6efd5.png",
+      "preview": "/components/collection-record-to-bound-page/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/terminal-argument-highlighter.1f346a3fcbd989ec7205.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.c1616e344028116e4258.mp4",
       "useCases": [
-        "Show which remote and branch a deployment command targets"
+        "Show how a selected content record supplies the fields of a designed page"
       ]
     },
     {
@@ -25607,6 +25680,140 @@
       ]
     },
     {
+      "id": "custom-domain-publish-card",
+      "name": "Custom Domain Publish Card",
+      "type": "Publishing panel",
+      "category": "Product UI & Devices",
+      "description": "A floating publish panel turns toward the viewer while the site address resolves and a hand lands on Publish.",
+      "tags": [
+        "publish",
+        "domain",
+        "card",
+        "pro"
+      ],
+      "source": {
+        "id": "xDwR1_vrIg8",
+        "film": "Lovable 2.0",
+        "creator": "Lovable",
+        "page": "/films/xDwR1_vrIg8/",
+        "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
+        "startFrame": 1737,
+        "endFrame": 1802,
+        "startSeconds": 57.9,
+        "endSeconds": 60.1,
+        "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
+        "company": "Lovable"
+      },
+      "sources": [
+        {
+          "id": "xDwR1_vrIg8",
+          "film": "Lovable 2.0",
+          "creator": "Lovable",
+          "page": "/films/xDwR1_vrIg8/",
+          "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
+          "startFrame": 1737,
+          "endFrame": 1802,
+          "startSeconds": 57.9,
+          "endSeconds": 60.1,
+          "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
+          "company": "Lovable"
+        }
+      ],
+      "appearance": [
+        "Light UI",
+        "Gradient"
+      ],
+      "motion": [
+        "Cursor movement",
+        "Camera zoom"
+      ],
+      "roles": [
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 86,
+      "posterFrame": 65,
+      "poster": "https://media.betterframes.dev/component-previews/custom-domain-publish-card.ce4325e6ceddecca387a.png",
+      "preview": "/components/custom-domain-publish-card/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/custom-domain-publish-card.5c533f76ecf2f48f159d.mp4",
+      "useCases": [
+        "Demonstrate publishing a site to its own domain"
+      ]
+    },
+    {
+      "id": "design-board-to-built-page",
+      "name": "Design Board to Built Page",
+      "type": "Design import",
+      "category": "Product UI & Devices",
+      "description": "A tilted design board rises over a ghosted chapter title and a prompt composer lands on it and types the request. The shot cuts to a dark site builder, pushes into the canvas on a turning 3D camera while the nav, a typed heading, a paragraph and a signup form are built under element chips, pulls back to the whole page as a credit card turns into place, then pushes in until the finished landing page fills the frame.",
+      "tags": [
+        "design import",
+        "site builder",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 157,
+        "endFrame": 498,
+        "startSeconds": 6.541666666666667,
+        "endSeconds": 20.791666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 157,
+          "endFrame": 498,
+          "startSeconds": 6.541666666666667,
+          "endSeconds": 20.791666666666668,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "3D design board",
+        "Prompt composer",
+        "Site builder",
+        "Element chips",
+        "Dark landing page"
+      ],
+      "motion": [
+        "Rise and focus",
+        "Typing",
+        "Turning camera push",
+        "Pull back",
+        "Settle"
+      ],
+      "roles": [
+        "Design import",
+        "Product walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 342,
+      "posterFrame": 318,
+      "poster": "https://media.betterframes.dev/component-previews/design-board-to-built-page.02b6136b64c25700b9f5.png",
+      "preview": "/components/design-board-to-built-page/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/design-board-to-built-page.de6ffbc476a933472f66.mp4",
+      "useCases": [
+        "Carry a selected page design through a request into the staged site canvas"
+      ]
+    },
+    {
       "id": "drafting-grid-sweep",
       "name": "Drafting Grid Sweep",
       "type": "Grid reveal",
@@ -25664,90 +25871,6 @@
       "clip": "https://media.betterframes.dev/component-previews/drafting-grid-sweep.6fab852cd3e2295fc382.mp4",
       "useCases": [
         "Carry a technical headline through a change in scale"
-      ]
-    },
-    {
-      "id": "scrolling-data-ruler-extended",
-      "name": "Scrolling Data Ruler · Extended",
-      "type": "Scrolling labels",
-      "category": "Data & Proof",
-      "description": "Record names and tick marks accelerate past a fixed reading point on a horizontal scale.",
-      "tags": [
-        "records",
-        "ruler",
-        "scroll",
-        "labels",
-        "pro"
-      ],
-      "source": {
-        "id": "HSVVMgExV9U",
-        "film": "Ask Attio",
-        "creator": "Attio",
-        "page": "/films/HSVVMgExV9U/",
-        "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
-        "startFrame": 714,
-        "endFrame": 849,
-        "startSeconds": 23.823800000000002,
-        "endSeconds": 28.361666666666668,
-        "title": "Introducing Ask Attio",
-        "company": "Attio"
-      },
-      "sources": [
-        {
-          "id": "HSVVMgExV9U",
-          "film": "Ask Attio",
-          "creator": "Attio",
-          "page": "/films/HSVVMgExV9U/",
-          "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
-          "startFrame": 714,
-          "endFrame": 849,
-          "startSeconds": 23.823800000000002,
-          "endSeconds": 28.361666666666668,
-          "title": "Introducing Ask Attio",
-          "company": "Attio"
-        }
-      ],
-      "appearance": [
-        "Minimal",
-        "Monochrome"
-      ],
-      "motion": [
-        "Slide"
-      ],
-      "roles": [
-        "Explainer"
-      ],
-      "format": "canvas",
-      "fps": 29.97002997002997,
-      "frames": 136,
-      "posterFrame": 88,
-      "poster": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended.808fbc40c351f7e1fcd9.png",
-      "preview": "/components/scrolling-data-ruler-extended/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended.b32576f27ea68d3d336e.mp4",
-      "useCases": [
-        "Introduce record labels one by one before accelerating through the list"
-      ],
-      "presets": [
-        {
-          "id": "core",
-          "name": "Scrolling records",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended.b32576f27ea68d3d336e.mp4"
-        },
-        {
-          "id": "full-sequence",
-          "name": "Full film sequence",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended--full-sequence.41e9fdb703d9a8d29e4c.mp4",
-          "frames": 192,
-          "source": {
-            "startFrame": 666,
-            "endFrame": 857,
-            "startSeconds": 22.2222,
-            "endSeconds": 28.6286
-          }
-        }
       ]
     },
     {
@@ -25823,16 +25946,15 @@
       ]
     },
     {
-      "id": "code-mode-glow-switch",
-      "name": "Code Mode Glow Switch",
-      "type": "Toggle switch",
-      "category": "Product UI & Devices",
-      "description": "A hand presses a dark code toggle. Its thumb slides across a luminous two-color track as the camera moves closer.",
+      "id": "gradient-brace-headline",
+      "name": "Gradient Brace Headline",
+      "type": "Headline reveal",
+      "category": "Kinetic Typography",
+      "description": "A blinking caret pulls back as a line types on. Two oversized gradient braces enclose the completed statement.",
       "tags": [
-        "toggle",
-        "code mode",
-        "developer",
-        "activation",
+        "code",
+        "brace",
+        "headline",
         "pro"
       ],
       "source": {
@@ -25841,10 +25963,10 @@
         "creator": "Lovable",
         "page": "/films/xDwR1_vrIg8/",
         "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-        "startFrame": 1948,
-        "endFrame": 1985,
-        "startSeconds": 64.93333333333334,
-        "endSeconds": 66.2,
+        "startFrame": 83,
+        "endFrame": 142,
+        "startSeconds": 2.7666666666666666,
+        "endSeconds": 4.766666666666667,
         "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
         "company": "Lovable"
       },
@@ -25855,35 +25977,35 @@
           "creator": "Lovable",
           "page": "/films/xDwR1_vrIg8/",
           "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-          "startFrame": 1948,
-          "endFrame": 1985,
-          "startSeconds": 64.93333333333334,
-          "endSeconds": 66.2,
+          "startFrame": 83,
+          "endFrame": 142,
+          "startSeconds": 2.7666666666666666,
+          "endSeconds": 4.766666666666667,
           "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
           "company": "Lovable"
         }
       ],
       "appearance": [
-        "Dark UI",
+        "Typography",
         "Gradient"
       ],
       "motion": [
-        "Cursor movement",
-        "Slide"
+        "Typewriter",
+        "Scale"
       ],
       "roles": [
-        "UI walkthrough"
+        "Feature reveal"
       ],
       "format": "canvas",
       "fps": 30,
-      "frames": 68,
-      "posterFrame": 34,
-      "poster": "https://media.betterframes.dev/component-previews/code-mode-glow-switch.ad7ba0c112b3a738c9ce.png",
-      "preview": "/components/code-mode-glow-switch/",
+      "frames": 80,
+      "posterFrame": 59,
+      "poster": "https://media.betterframes.dev/component-previews/gradient-brace-headline.28f5128311fceaaae08a.png",
+      "preview": "/components/gradient-brace-headline/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/code-mode-glow-switch.2a1848496e697185233e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/gradient-brace-headline.33f68b8066d90ebf8196.mp4",
       "useCases": [
-        "Switch from preview mode to code editing"
+        "Type a short capability statement and frame it like code"
       ]
     },
     {
@@ -25953,70 +26075,6 @@
       ]
     },
     {
-      "id": "unread-question-inbox-stack",
-      "name": "Unread Question Inbox Stack",
-      "type": "Notification stack",
-      "category": "Agents & Prompts",
-      "description": "Three incoming questions stack under an unread badge while a reply marker sweeps across the first message.",
-      "tags": [
-        "unread count",
-        "support queue",
-        "messages",
-        "inbox",
-        "pro"
-      ],
-      "source": {
-        "id": "yrEic418kjg",
-        "film": "Meet Custom Agents",
-        "creator": "Notion",
-        "page": "/films/yrEic418kjg/",
-        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-        "startFrame": 1050,
-        "endFrame": 1091,
-        "startSeconds": 35,
-        "endSeconds": 36.4,
-        "title": "Meet Custom Agents: Your 24/7 AI Team",
-        "company": "Notion"
-      },
-      "sources": [
-        {
-          "id": "yrEic418kjg",
-          "film": "Meet Custom Agents",
-          "creator": "Notion",
-          "page": "/films/yrEic418kjg/",
-          "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-          "startFrame": 1050,
-          "endFrame": 1091,
-          "startSeconds": 35,
-          "endSeconds": 36.4,
-          "title": "Meet Custom Agents: Your 24/7 AI Team",
-          "company": "Notion"
-        }
-      ],
-      "appearance": [
-        "Light UI",
-        "Cards"
-      ],
-      "motion": [
-        "Stack",
-        "Slide"
-      ],
-      "roles": [
-        "Status feedback"
-      ],
-      "format": "canvas",
-      "fps": 30,
-      "frames": 72,
-      "posterFrame": 44,
-      "poster": "https://media.betterframes.dev/component-previews/unread-question-inbox-stack.de6e68db9eebce6b9208.png",
-      "preview": "/components/unread-question-inbox-stack/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/unread-question-inbox-stack.cbdb92bdfaa3a3a2a46a.mp4",
-      "useCases": [
-        "Show customer questions arriving in a shared inbox"
-      ]
-    },
-    {
       "id": "inline-badge-reel",
       "name": "Inline Badge Reel",
       "type": "Icon sequence",
@@ -26074,69 +26132,6 @@
       "clip": "https://media.betterframes.dev/component-previews/inline-badge-reel.9dd9246c236be1b7d3b1.mp4",
       "useCases": [
         "Cycle tools or teams inside a short headline"
-      ]
-    },
-    {
-      "id": "automated-kanban-triage",
-      "name": "Automated Kanban Triage",
-      "type": "Kanban board",
-      "category": "Agents & Prompts",
-      "description": "A checkmark agent moves down a task board, exposing assignments and priority labels as it processes the queue.",
-      "tags": [
-        "kanban",
-        "task",
-        "triage",
-        "pro"
-      ],
-      "source": {
-        "id": "yrEic418kjg",
-        "film": "Meet Custom Agents",
-        "creator": "Notion",
-        "page": "/films/yrEic418kjg/",
-        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-        "startFrame": 839,
-        "endFrame": 959,
-        "startSeconds": 27.966666666666665,
-        "endSeconds": 32,
-        "title": "Meet Custom Agents: Your 24/7 AI Team",
-        "company": "Notion"
-      },
-      "sources": [
-        {
-          "id": "yrEic418kjg",
-          "film": "Meet Custom Agents",
-          "creator": "Notion",
-          "page": "/films/yrEic418kjg/",
-          "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-          "startFrame": 839,
-          "endFrame": 959,
-          "startSeconds": 27.966666666666665,
-          "endSeconds": 32,
-          "title": "Meet Custom Agents: Your 24/7 AI Team",
-          "company": "Notion"
-        }
-      ],
-      "appearance": [
-        "Light UI",
-        "Cards"
-      ],
-      "motion": [
-        "Cursor movement",
-        "Slide"
-      ],
-      "roles": [
-        "UI walkthrough"
-      ],
-      "format": "canvas",
-      "fps": 30,
-      "frames": 141,
-      "posterFrame": 120,
-      "poster": "https://media.betterframes.dev/component-previews/automated-kanban-triage.4dbf03c78949ca4da0cc.png",
-      "preview": "/components/automated-kanban-triage/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/automated-kanban-triage.11624b8b996997b725c3.mp4",
-      "useCases": [
-        "Show an agent prioritizing work on a kanban board"
       ]
     },
     {
@@ -26364,66 +26359,305 @@
       ]
     },
     {
-      "id": "custom-domain-publish-card",
-      "name": "Custom Domain Publish Card",
-      "type": "Publishing panel",
+      "id": "page-comment-digest-to-team-room",
+      "name": "Page Comment Digest to Team Room",
+      "type": "Comment handoff",
       "category": "Product UI & Devices",
-      "description": "A floating publish panel turns toward the viewer while the site address resolves and a hand lands on Publish.",
+      "description": "A chat-app composer lands over the ghosted chapter title and types a request for the page comments. The editor behind falls into a heavy blur while the matching comments rise one by one above a reply box, each with avatar, author, time and wrapped text, and the agent signs off.",
       "tags": [
-        "publish",
-        "domain",
-        "card",
+        "comment handoff",
+        "chat thread",
+        "focus pull",
+        "launch film",
+        "editable content",
         "pro"
       ],
       "source": {
-        "id": "xDwR1_vrIg8",
-        "film": "Lovable 2.0",
-        "creator": "Lovable",
-        "page": "/films/xDwR1_vrIg8/",
-        "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-        "startFrame": 1737,
-        "endFrame": 1802,
-        "startSeconds": 57.9,
-        "endSeconds": 60.1,
-        "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
-        "company": "Lovable"
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1356,
+        "endFrame": 1592,
+        "startSeconds": 56.5,
+        "endSeconds": 66.375,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
       },
       "sources": [
         {
-          "id": "xDwR1_vrIg8",
-          "film": "Lovable 2.0",
-          "creator": "Lovable",
-          "page": "/films/xDwR1_vrIg8/",
-          "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-          "startFrame": 1737,
-          "endFrame": 1802,
-          "startSeconds": 57.9,
-          "endSeconds": 60.1,
-          "title": "Lovable 2.0 is here. Multiplayer vibe coding. Smarter & more secure.",
-          "company": "Lovable"
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1356,
+          "endFrame": 1592,
+          "startSeconds": 56.5,
+          "endSeconds": 66.375,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
         }
       ],
       "appearance": [
-        "Light UI",
-        "Gradient"
+        "Chat composer",
+        "Ghosted chapter title",
+        "Blurred editor",
+        "Message rows",
+        "Reply box"
       ],
       "motion": [
-        "Cursor movement",
-        "Camera zoom"
+        "Composer landing",
+        "Typing",
+        "Pull back",
+        "Focus pull",
+        "Rising messages",
+        "Zoom out"
       ],
       "roles": [
-        "UI walkthrough"
+        "Comment handoff",
+        "Chat thread"
       ],
       "format": "canvas",
-      "fps": 30,
-      "frames": 86,
-      "posterFrame": 65,
-      "poster": "https://media.betterframes.dev/component-previews/custom-domain-publish-card.ce4325e6ceddecca387a.png",
-      "preview": "/components/custom-domain-publish-card/",
+      "fps": 24,
+      "frames": 237,
+      "posterFrame": 200,
+      "poster": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.f18c8e94cfeb5bf61e4e.png",
+      "preview": "/components/page-comment-digest-to-team-room/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/custom-domain-publish-card.5c533f76ecf2f48f159d.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.f34c673b1d20f24bb1b4.mp4",
       "useCases": [
-        "Demonstrate publishing a site to its own domain"
+        "Send only the matching page comments into a named team room"
+      ]
+    },
+    {
+      "id": "page-metadata-to-search-snippet",
+      "name": "Page Metadata to Search Snippet",
+      "type": "Search preview",
+      "category": "Product UI & Devices",
+      "description": "The prompt composer lands over a ghosted chapter title and types a request, the ground lifts to a cold moonlit grey, then the camera pulls back over a 2 × 2 grid of dark site pages. A shadowed SEO Settings panel slides in front of a deck of offset copies, and its title tag and meta description are retyped while the white search preview updates with them. The URL comes from the selected page and the title and description from its matched metadata.",
+      "tags": [
+        "search preview",
+        "seo",
+        "meta description",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1150,
+        "endFrame": 1317,
+        "startSeconds": 47.916666666666664,
+        "endSeconds": 54.916666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1150,
+          "endFrame": 1317,
+          "startSeconds": 47.916666666666664,
+          "endSeconds": 54.916666666666664,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Ghosted title in selection boxes",
+        "Floating prompt composer",
+        "Dark site page grid",
+        "Stacked settings panel",
+        "Search result preview"
+      ],
+      "motion": [
+        "Scale in",
+        "Typing",
+        "Light lift",
+        "Pull back",
+        "Slide over deck",
+        "Focus pull",
+        "Live retype"
+      ],
+      "roles": [
+        "Search preview",
+        "Chapter opening",
+        "Prompt composer"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 168,
+      "posterFrame": 162,
+      "poster": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.8755f568ecd7d01a729d.png",
+      "preview": "/components/page-metadata-to-search-snippet/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.903efdbb298be616a640.mp4",
+      "useCases": [
+        "Resolve the requested page and show how its metadata appears in a search result"
+      ]
+    },
+    {
+      "id": "page-revision-digest-by-date",
+      "name": "Page Revision Digest by Date",
+      "type": "Scoped revision history",
+      "category": "Product UI & Devices",
+      "description": "A prompt composer lands over a ghosted chapter title and types a question about one page. A full-width pricing page tilts up into view, settles, then slips into a soft focus blur while the composer stays sharp. Answer lines rise above the composer, one per change made to that page inside a half-open date window, each with a check icon and a bold author name, and the page marks each changed element as its line arrives. Older lines ghost as new ones arrive and a closing line ends the stack.",
+      "tags": [
+        "scoped revision history",
+        "change log",
+        "agent answer",
+        "pricing page",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 904,
+        "endFrame": 1102,
+        "startSeconds": 37.666666666666664,
+        "endSeconds": 45.958333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 904,
+          "endFrame": 1102,
+          "startSeconds": 37.666666666666664,
+          "endSeconds": 45.958333333333336,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Prompt composer",
+        "Ghosted chapter title",
+        "Perspective pricing page",
+        "Focus blur",
+        "Check-circle answer lines",
+        "Element highlights"
+      ],
+      "motion": [
+        "Scale in",
+        "Typing",
+        "Perspective tilt",
+        "Settle",
+        "Focus pull",
+        "Rising stack",
+        "Ghosting"
+      ],
+      "roles": [
+        "Scoped revision history",
+        "Agent answer",
+        "Chapter opening"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 199,
+      "posterFrame": 182,
+      "poster": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.2bb4c3558ad3315ed232.png",
+      "preview": "/components/page-revision-digest-by-date/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.60b69da11342fbd688b9.mp4",
+      "useCases": [
+        "Summarize the edits to one page inside an explicit time window"
+      ]
+    },
+    {
+      "id": "period-chart-to-performance-answer",
+      "name": "Period Chart to Performance Answer",
+      "type": "Analytics comparison",
+      "category": "Product UI & Devices",
+      "description": "A prompt composer lands over a ghosted chapter title and types a performance question. A dark analytics dashboard swings up behind it in perspective: totals count up, a blue gradient area chart and a dashed previous-period line draw in on a scale fitted to the data, and side cards for time on page and top events slide in. The camera settles, pushes in and pulls focus as white answer bubbles rise, the first stating the period-over-period change worked out from the data.",
+      "tags": [
+        "analytics comparison",
+        "dashboard",
+        "area chart",
+        "chat answer",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1641,
+        "endFrame": 1909,
+        "startSeconds": 68.375,
+        "endSeconds": 79.58333333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1641,
+          "endFrame": 1909,
+          "startSeconds": 68.375,
+          "endSeconds": 79.58333333333333,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Ghosted chapter title",
+        "Prompt composer",
+        "Perspective dashboard",
+        "Gradient area chart",
+        "Focus pull",
+        "Answer bubble"
+      ],
+      "motion": [
+        "Type",
+        "Swing up",
+        "Chart draw-in",
+        "Count up",
+        "Settle",
+        "Push in",
+        "Focus pull",
+        "Rise"
+      ],
+      "roles": [
+        "Analytics comparison",
+        "Chat answer"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 269,
+      "posterFrame": 136,
+      "poster": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.c867b3ef8a46e4214fe1.png",
+      "preview": "/components/period-chart-to-performance-answer/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.e794dac69fc59cf36536.mp4",
+      "useCases": [
+        "Answer a performance question from the exact two series shown in the plot"
       ]
     },
     {
@@ -26710,6 +26944,90 @@
           "name": "Reproducible builds",
           "tier": "pro",
           "clip": "https://media.betterframes.dev/component-previews/repeatable-run-replay--builds.d682939e9ff344a15209.mp4"
+        }
+      ]
+    },
+    {
+      "id": "scrolling-data-ruler-extended",
+      "name": "Scrolling Data Ruler · Extended",
+      "type": "Scrolling labels",
+      "category": "Data & Proof",
+      "description": "Record names and tick marks accelerate past a fixed reading point on a horizontal scale.",
+      "tags": [
+        "records",
+        "ruler",
+        "scroll",
+        "labels",
+        "pro"
+      ],
+      "source": {
+        "id": "HSVVMgExV9U",
+        "film": "Ask Attio",
+        "creator": "Attio",
+        "page": "/films/HSVVMgExV9U/",
+        "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
+        "startFrame": 714,
+        "endFrame": 849,
+        "startSeconds": 23.823800000000002,
+        "endSeconds": 28.361666666666668,
+        "title": "Introducing Ask Attio",
+        "company": "Attio"
+      },
+      "sources": [
+        {
+          "id": "HSVVMgExV9U",
+          "film": "Ask Attio",
+          "creator": "Attio",
+          "page": "/films/HSVVMgExV9U/",
+          "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
+          "startFrame": 714,
+          "endFrame": 849,
+          "startSeconds": 23.823800000000002,
+          "endSeconds": 28.361666666666668,
+          "title": "Introducing Ask Attio",
+          "company": "Attio"
+        }
+      ],
+      "appearance": [
+        "Minimal",
+        "Monochrome"
+      ],
+      "motion": [
+        "Slide"
+      ],
+      "roles": [
+        "Explainer"
+      ],
+      "format": "canvas",
+      "fps": 29.97002997002997,
+      "frames": 136,
+      "posterFrame": 88,
+      "poster": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended.808fbc40c351f7e1fcd9.png",
+      "preview": "/components/scrolling-data-ruler-extended/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended.b32576f27ea68d3d336e.mp4",
+      "useCases": [
+        "Introduce record labels one by one before accelerating through the list"
+      ],
+      "presets": [
+        {
+          "id": "core",
+          "name": "Scrolling records",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended.b32576f27ea68d3d336e.mp4"
+        },
+        {
+          "id": "full-sequence",
+          "name": "Full film sequence",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/scrolling-data-ruler-extended--full-sequence.41e9fdb703d9a8d29e4c.mp4",
+          "frames": 192,
+          "source": {
+            "startFrame": 666,
+            "endFrame": 857,
+            "startSeconds": 22.2222,
+            "endSeconds": 28.6286
+          }
         }
       ]
     },
@@ -27153,6 +27471,71 @@
       ]
     },
     {
+      "id": "terminal-argument-highlighter",
+      "name": "Terminal Argument Highlighter",
+      "type": "Command input",
+      "category": "Product UI & Devices",
+      "description": "A terminal types a command in steps, pulls back to fit its arguments and moves the selection from the remote to the branch.",
+      "tags": [
+        "terminal",
+        "git",
+        "command line",
+        "argument",
+        "selection",
+        "pro"
+      ],
+      "source": {
+        "id": "FXLmWojBELE",
+        "film": "Build it your way with Base44",
+        "creator": "Base44",
+        "page": "/films/FXLmWojBELE/",
+        "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
+        "startFrame": 583,
+        "endFrame": 624,
+        "startSeconds": 23.32,
+        "endSeconds": 25,
+        "title": "Build it your way with Base44.",
+        "company": "Base44"
+      },
+      "sources": [
+        {
+          "id": "FXLmWojBELE",
+          "film": "Build it your way with Base44",
+          "creator": "Base44",
+          "page": "/films/FXLmWojBELE/",
+          "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
+          "startFrame": 583,
+          "endFrame": 624,
+          "startSeconds": 23.32,
+          "endSeconds": 25,
+          "title": "Build it your way with Base44.",
+          "company": "Base44"
+        }
+      ],
+      "appearance": [
+        "Dark UI",
+        "Typography"
+      ],
+      "motion": [
+        "Typing",
+        "Camera zoom"
+      ],
+      "roles": [
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 65,
+      "posterFrame": 40,
+      "poster": "https://media.betterframes.dev/component-previews/terminal-argument-highlighter.b11cdfdfe459456c4459.png",
+      "preview": "/components/terminal-argument-highlighter/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/terminal-argument-highlighter.1f346a3fcbd989ec7205.mp4",
+      "useCases": [
+        "Show which remote and branch a deployment command targets"
+      ]
+    },
+    {
       "id": "three-step-travel-workflow",
       "name": "Three-step Travel Workflow",
       "type": "Workflow diagram",
@@ -27284,6 +27667,140 @@
       "clip": "https://media.betterframes.dev/component-previews/timecoded-review-comment-pins.8fd5a83d13b1d465f45c.mp4",
       "useCases": [
         "Show reviewers leaving feedback at specific moments in a cut"
+      ]
+    },
+    {
+      "id": "two-line-title-in-selection-bounds",
+      "name": "Two Line Title in Selection Bounds",
+      "type": "Title entrance",
+      "category": "Kinetic Typography",
+      "description": "A word sharpens out of a blur inside a selection box, then shrinks as a second line arrives in a frosted box that softens the line above. A blue element chip and an emphasis glow light the second line while the caption builds word by word.",
+      "tags": [
+        "title entrance",
+        "chapter title",
+        "blur reveal",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 107,
+        "endFrame": 156,
+        "startSeconds": 4.458333333333333,
+        "endSeconds": 6.541666666666667,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 107,
+          "endFrame": 156,
+          "startSeconds": 4.458333333333333,
+          "endSeconds": 6.541666666666667,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Selection bounds",
+        "Frosted overlap",
+        "Element chip",
+        "Emphasis glow"
+      ],
+      "motion": [
+        "Blur to focus",
+        "Settle",
+        "Glow",
+        "Word build"
+      ],
+      "roles": [
+        "Title entrance",
+        "Chapter title"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 50,
+      "posterFrame": 40,
+      "poster": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.4f863d5778dc54e27fa0.png",
+      "preview": "/components/two-line-title-in-selection-bounds/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.3a463a70b259cb94a802.mp4",
+      "useCases": [
+        "Set a two-line chapter title in separate measure boxes as a color sweep underlines the second line"
+      ]
+    },
+    {
+      "id": "unread-question-inbox-stack",
+      "name": "Unread Question Inbox Stack",
+      "type": "Notification stack",
+      "category": "Agents & Prompts",
+      "description": "Three incoming questions stack under an unread badge while a reply marker sweeps across the first message.",
+      "tags": [
+        "unread count",
+        "support queue",
+        "messages",
+        "inbox",
+        "pro"
+      ],
+      "source": {
+        "id": "yrEic418kjg",
+        "film": "Meet Custom Agents",
+        "creator": "Notion",
+        "page": "/films/yrEic418kjg/",
+        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+        "startFrame": 1050,
+        "endFrame": 1091,
+        "startSeconds": 35,
+        "endSeconds": 36.4,
+        "title": "Meet Custom Agents: Your 24/7 AI Team",
+        "company": "Notion"
+      },
+      "sources": [
+        {
+          "id": "yrEic418kjg",
+          "film": "Meet Custom Agents",
+          "creator": "Notion",
+          "page": "/films/yrEic418kjg/",
+          "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+          "startFrame": 1050,
+          "endFrame": 1091,
+          "startSeconds": 35,
+          "endSeconds": 36.4,
+          "title": "Meet Custom Agents: Your 24/7 AI Team",
+          "company": "Notion"
+        }
+      ],
+      "appearance": [
+        "Light UI",
+        "Cards"
+      ],
+      "motion": [
+        "Stack",
+        "Slide"
+      ],
+      "roles": [
+        "Status feedback"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 72,
+      "posterFrame": 44,
+      "poster": "https://media.betterframes.dev/component-previews/unread-question-inbox-stack.de6e68db9eebce6b9208.png",
+      "preview": "/components/unread-question-inbox-stack/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/unread-question-inbox-stack.cbdb92bdfaa3a3a2a46a.mp4",
+      "useCases": [
+        "Show customer questions arriving in a shared inbox"
       ]
     },
     {
@@ -27431,454 +27948,6 @@
           "tier": "pro",
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
-      ]
-    },
-    {
-      "id": "collection-record-to-bound-page",
-      "name": "Collection Record to Bound Page",
-      "type": "CMS binding",
-      "category": "Product UI & Devices",
-      "description": "The selected record exposes the actual mapped fields before its title, body, plate and CTA appear on the styled page. Field names and the record are editable.",
-      "tags": [
-        "cms binding",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 543,
-        "endFrame": 847,
-        "startSeconds": 22.625,
-        "endSeconds": 35.333333333333336,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 543,
-          "endFrame": 847,
-          "startSeconds": 22.625,
-          "endSeconds": 35.333333333333336,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Editable site",
-        "Context panel"
-      ],
-      "motion": [
-        "Request",
-        "Bind",
-        "Preview"
-      ],
-      "roles": [
-        "CMS binding"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 305,
-      "posterFrame": 235,
-      "poster": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.e456b017c7ebbc6852e8.png",
-      "preview": "/components/collection-record-to-bound-page/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.d6fc151776c922e40741.mp4",
-      "useCases": [
-        "Show how a selected content record supplies the fields of a designed page"
-      ]
-    },
-    {
-      "id": "design-board-to-built-page",
-      "name": "Design Board to Built Page",
-      "type": "Design import",
-      "category": "Product UI & Devices",
-      "description": "A tilted source board and the finished page share the same artwork, headline and CTA. The site camera moves across the element bounds and settles on the assembled design.",
-      "tags": [
-        "design import",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 157,
-        "endFrame": 498,
-        "startSeconds": 6.541666666666667,
-        "endSeconds": 20.791666666666668,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 157,
-          "endFrame": 498,
-          "startSeconds": 6.541666666666667,
-          "endSeconds": 20.791666666666668,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Editable site",
-        "Context panel"
-      ],
-      "motion": [
-        "Attach",
-        "Inspect",
-        "Assemble"
-      ],
-      "roles": [
-        "Design import"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 342,
-      "posterFrame": 280,
-      "poster": "https://media.betterframes.dev/component-previews/design-board-to-built-page.997ba84b01092e28e0ce.png",
-      "preview": "/components/design-board-to-built-page/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/design-board-to-built-page.f8e96e674e0b078822a4.mp4",
-      "useCases": [
-        "Carry a selected page design through a request into the staged site canvas"
-      ]
-    },
-    {
-      "id": "page-comment-digest-to-team-room",
-      "name": "Page Comment Digest to Team Room",
-      "type": "Comment handoff",
-      "category": "Product UI & Devices",
-      "description": "A request highlights comments from the chosen page and status. The destination room receives that same set, retaining author and comment text.",
-      "tags": [
-        "comment handoff",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 1356,
-        "endFrame": 1592,
-        "startSeconds": 56.5,
-        "endSeconds": 66.375,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 1356,
-          "endFrame": 1592,
-          "startSeconds": 56.5,
-          "endSeconds": 66.375,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Editable site",
-        "Context panel"
-      ],
-      "motion": [
-        "Request",
-        "Collect",
-        "Post"
-      ],
-      "roles": [
-        "Comment handoff"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 237,
-      "posterFrame": 215,
-      "poster": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.cbd9aa3ed9c7fb93dfbe.png",
-      "preview": "/components/page-comment-digest-to-team-room/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.d7805a66e720d5589f8a.mp4",
-      "useCases": [
-        "Send only the matching page comments into a named team room"
-      ]
-    },
-    {
-      "id": "page-metadata-to-search-snippet",
-      "name": "Page Metadata to Search Snippet",
-      "type": "Search preview",
-      "category": "Product UI & Devices",
-      "description": "The selected page supplies the URL path while its matched metadata record supplies the title and description. The search result lands over the site pages.",
-      "tags": [
-        "search preview",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 1150,
-        "endFrame": 1317,
-        "startSeconds": 47.916666666666664,
-        "endSeconds": 54.916666666666664,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 1150,
-          "endFrame": 1317,
-          "startSeconds": 47.916666666666664,
-          "endSeconds": 54.916666666666664,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Editable site",
-        "Context panel"
-      ],
-      "motion": [
-        "Scope",
-        "Select",
-        "Preview"
-      ],
-      "roles": [
-        "Search preview"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 168,
-      "posterFrame": 163,
-      "poster": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.eeb6159140ffba96c3a0.png",
-      "preview": "/components/page-metadata-to-search-snippet/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.70a04ea6b3968c576017.mp4",
-      "useCases": [
-        "Resolve the requested page and show how its metadata appears in a search result"
-      ]
-    },
-    {
-      "id": "page-revision-digest-by-date",
-      "name": "Page Revision Digest by Date",
-      "type": "Scoped revision history",
-      "category": "Product UI & Devices",
-      "description": "Author, date, changed field and old and new values remain attached to their page. Events on a different page or outside the half-open date interval stay out of the response.",
-      "tags": [
-        "scoped revision history",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 904,
-        "endFrame": 1102,
-        "startSeconds": 37.666666666666664,
-        "endSeconds": 45.958333333333336,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 904,
-          "endFrame": 1102,
-          "startSeconds": 37.666666666666664,
-          "endSeconds": 45.958333333333336,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Editable site",
-        "Context panel"
-      ],
-      "motion": [
-        "Scope",
-        "Read",
-        "Attribute"
-      ],
-      "roles": [
-        "Scoped revision history"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 199,
-      "posterFrame": 143,
-      "poster": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.a17c2f4193db6dbb85df.png",
-      "preview": "/components/page-revision-digest-by-date/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.8be54dc800edecac0fcd.mp4",
-      "useCases": [
-        "Summarize the edits to one page inside an explicit time window"
-      ]
-    },
-    {
-      "id": "period-chart-to-performance-answer",
-      "name": "Period Chart to Performance Answer",
-      "type": "Analytics comparison",
-      "category": "Product UI & Devices",
-      "description": "The plotted periods share a scale. Their totals drive a readable period-over-period change, with separate responses for zero baselines and unequal sample counts.",
-      "tags": [
-        "analytics comparison",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 1641,
-        "endFrame": 1909,
-        "startSeconds": 68.375,
-        "endSeconds": 79.58333333333333,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 1641,
-          "endFrame": 1909,
-          "startSeconds": 68.375,
-          "endSeconds": 79.58333333333333,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Editable site",
-        "Context panel"
-      ],
-      "motion": [
-        "Ask",
-        "Compare",
-        "Answer"
-      ],
-      "roles": [
-        "Analytics comparison"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 269,
-      "posterFrame": 196,
-      "poster": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.83652178ec9491faab58.png",
-      "preview": "/components/period-chart-to-performance-answer/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.986093f6a20d92188d52.mp4",
-      "useCases": [
-        "Answer a performance question from the exact two series shown in the plot"
-      ]
-    },
-    {
-      "id": "two-line-title-in-selection-bounds",
-      "name": "Two Line Title in Selection Bounds",
-      "type": "Title entrance",
-      "category": "Kinetic Typography",
-      "description": "Two lines rise inside their own measured bounds. A moving highlight traverses the second line and clears. Both lines share a type size adapted to the longer replacement.",
-      "tags": [
-        "title entrance",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 107,
-        "endFrame": 156,
-        "startSeconds": 4.458333333333333,
-        "endSeconds": 6.541666666666667,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 107,
-          "endFrame": 156,
-          "startSeconds": 4.458333333333333,
-          "endSeconds": 6.541666666666667,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Measured bounds",
-        "Color sweep"
-      ],
-      "motion": [
-        "Rise",
-        "Sweep",
-        "Hold"
-      ],
-      "roles": [
-        "Title entrance"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 50,
-      "posterFrame": 30,
-      "poster": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.3296a33d55a5a5525ebd.png",
-      "preview": "/components/two-line-title-in-selection-bounds/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.e6d31bd54d950c8fc792.mp4",
-      "useCases": [
-        "Set a two-line chapter title in separate measure boxes as a color sweep underlines the second line"
       ]
     }
   ]

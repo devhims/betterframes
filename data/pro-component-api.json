@@ -1262,6 +1262,18 @@
     "fileCount": 3,
     "prepare": false
   },
+  "automated-kanban-triage": {
+    "props": {
+      "tasks": "string[]",
+      "priorities": "string[]",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
   "badge-to-search-caret": {
     "props": {
       "lead": "string",
@@ -1328,11 +1340,11 @@
     "fileCount": 4,
     "prepare": true
   },
-  "gradient-brace-headline": {
+  "code-mode-glow-switch": {
     "props": {
-      "headline": "string",
+      "symbol": "string",
+      "light": "string",
       "accent": "string",
-      "base": "string",
       "frame": "number",
       "className": "string"
     },
@@ -1352,19 +1364,43 @@
     "fileCount": 3,
     "prepare": false
   },
-  "terminal-argument-highlighter": {
+  "collection-record-to-bound-page": {
     "props": {
-      "command": "string",
-      "remote": "string",
-      "branch": "string",
-      "signature": "string",
+      "ground": "string",
+      "glow": "string",
+      "ink": "string",
+      "dim": "string",
+      "faint": "string",
       "accent": "string",
+      "send": "string",
+      "model": "string",
+      "card": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "first": "string",
+      "second": "string",
+      "chip": "string",
+      "caption": "string",
+      "badges": "({ label: string; color: string; at?: undefined; } | { label: string; color: string; at: number; })[]",
+      "placeholder": "string",
+      "request": "string",
+      "attachment": "string",
+      "collection": "string",
+      "records": "{ id: string; name: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; category: string; date: string; tags: string[]; }[]",
+      "selected": "string",
+      "bindings": "{ heading: string; subtitle: string; cta: string; color: string; }",
+      "brand": "string",
+      "nav": "string[]",
+      "domain": "string",
+      "imageFields": "string[]",
+      "status": "string",
+      "save": "string",
       "frame": "number",
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
-    "prepare": false
+    "fileCount": 4,
+    "prepare": true
   },
   "composer-to-sent-message": {
     "props": {
@@ -1394,6 +1430,56 @@
     "fileCount": 3,
     "prepare": false
   },
+  "custom-domain-publish-card": {
+    "props": {
+      "domains": "string[]",
+      "heading": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "design-board-to-built-page": {
+    "props": {
+      "ground": "string",
+      "glow": "string",
+      "ink": "string",
+      "dim": "string",
+      "faint": "string",
+      "accent": "string",
+      "send": "string",
+      "model": "string",
+      "card": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "symbol": "string",
+      "designs": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; holder: string; color: string; seed: number; }[]",
+      "selected": "string",
+      "request": "string",
+      "first": "string",
+      "second": "string",
+      "caption": "string",
+      "titleChip": "string",
+      "badges": "{ label: string; color: string; at: number; }[]",
+      "placeholder": "string",
+      "edited": "string",
+      "holder": "string",
+      "nav": "string[]",
+      "email": "string",
+      "chips": "{ heading: string; paragraph: string; form: string; card: string; navbar: string; }",
+      "panelTitle": "string",
+      "crumbs": "string[]",
+      "people": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
   "drafting-grid-sweep": {
     "props": {
       "spacing": "number",
@@ -1405,19 +1491,6 @@
     "dependencies": [],
     "fileCount": 3,
     "prepare": false
-  },
-  "scrolling-data-ruler-extended": {
-    "props": {
-      "preset": "string",
-      "prefix": "string",
-      "records": "string[]",
-      "ink": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
   },
   "feedback-dashboard-reveal": {
     "props": {
@@ -1446,11 +1519,11 @@
     "fileCount": 3,
     "prepare": false
   },
-  "code-mode-glow-switch": {
+  "gradient-brace-headline": {
     "props": {
-      "symbol": "string",
-      "light": "string",
+      "headline": "string",
       "accent": "string",
+      "base": "string",
       "frame": "number",
       "className": "string"
     },
@@ -1477,18 +1550,6 @@
     "fileCount": 4,
     "prepare": true
   },
-  "unread-question-inbox-stack": {
-    "props": {
-      "senders": "string[]",
-      "questions": "string[]",
-      "accent": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 3,
-    "prepare": false
-  },
   "inline-badge-reel": {
     "props": {
       "lead": "string",
@@ -1502,18 +1563,6 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
-  },
-  "automated-kanban-triage": {
-    "props": {
-      "tasks": "string[]",
-      "priorities": "string[]",
-      "accent": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 3,
-    "prepare": false
   },
   "looping-ribbon-backdrop": {
     "props": {
@@ -1566,17 +1615,154 @@
     "fileCount": 4,
     "prepare": true
   },
-  "custom-domain-publish-card": {
+  "page-comment-digest-to-team-room": {
     "props": {
-      "domains": "string[]",
-      "heading": "string",
+      "ground": "string",
+      "glow": "string",
+      "ink": "string",
+      "dim": "string",
+      "faint": "string",
       "accent": "string",
+      "send": "string",
+      "model": "string",
+      "card": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "site": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }",
+      "state": "string",
+      "room": "string",
+      "request": "string",
+      "threads": "{ page: string; state: string; author: string; time: string; text: string; }[]",
+      "title": "string[]",
+      "chip": "string",
+      "caption": "string",
+      "badges": "{ label: string; color: string; at: number; }[]",
+      "bot": "string",
+      "botTime": "string",
+      "reply": "string",
+      "empty": "string",
+      "followUp": "string",
+      "sendColor": "string",
       "frame": "number",
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
-    "prepare": false
+    "fileCount": 4,
+    "prepare": true
+  },
+  "page-metadata-to-search-snippet": {
+    "props": {
+      "ground": "string",
+      "glow": "string",
+      "ink": "string",
+      "dim": "string",
+      "faint": "string",
+      "accent": "string",
+      "send": "string",
+      "model": "string",
+      "card": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "pages": "({ id: string; label: string; layout: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; slug: string; field: string; badge?: undefined; plans?: undefined; tags?: undefined; cardTitle?: undefined; items?: undefined; fields?: undefined; } | { id: string; label: string; layout: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; slug: string; badge: string; plans: { name: string; note: string; price: string; period: string; billing: string; items: string[]; }[]; field?: undefined; tags?: undefined; cardTitle?: undefined; items?: undefined; fields?: undefined; } | { id: string; label: string; layout: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; slug: string; tags: string[]; cardTitle: string; items: { title: string; text: string; }[]; field?: undefined; badge?: undefined; plans?: undefined; fields?: undefined; } | { id: string; label: string; layout: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; slug: string; fields: string[]; field?: undefined; badge?: undefined; plans?: undefined; tags?: undefined; cardTitle?: undefined; items?: undefined; })[]",
+      "nav": "string[]",
+      "navCta": "string",
+      "selected": "string",
+      "origin": "string",
+      "metadata": "{ page: string; title: string; description: string; }[]",
+      "request": "string",
+      "titleLines": "string[]",
+      "chip": "string",
+      "caption": "string",
+      "placeholder": "string",
+      "badges": "{ label: string; color: string; at: number; }[]",
+      "panelTitle": "string",
+      "panelNote": "string",
+      "previewLabel": "string",
+      "previewHint": "string",
+      "titleLabel": "string",
+      "descriptionLabel": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "page-revision-digest-by-date": {
+    "props": {
+      "ground": "string",
+      "glow": "string",
+      "ink": "string",
+      "dim": "string",
+      "faint": "string",
+      "accent": "string",
+      "send": "string",
+      "model": "string",
+      "card": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "first": "string",
+      "second": "string",
+      "chip": "string",
+      "caption": "string",
+      "badges": "({ label: string; at: number; color?: undefined; } | { label: string; color: string; at: number; })[]",
+      "request": "string",
+      "site": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; nav: string[]; join: string; plans: { name: string; blurb: string; price: string; period: string; billed: string; features: string[]; }[]; }",
+      "from": "string",
+      "until": "string",
+      "events": "({ page: string; date: string; author: string; field: string; before: string; after: string; note?: undefined; } | { page: string; date: string; author: string; field: string; before: string; after: string; note: string; })[]",
+      "closing": "string",
+      "closingNote": "string",
+      "empty": "string",
+      "emptyNote": "string",
+      "marks": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "period-chart-to-performance-answer": {
+    "props": {
+      "ground": "string",
+      "glow": "string",
+      "ink": "string",
+      "dim": "string",
+      "faint": "string",
+      "accent": "string",
+      "send": "string",
+      "model": "string",
+      "card": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "badges": "{ label: string; color: string; at: number; }[]",
+      "titleLines": "string[]",
+      "chip": "string",
+      "caption": "string",
+      "placeholder": "string",
+      "request": "string",
+      "metric": "string",
+      "current": "number[]",
+      "previous": "number[]",
+      "currentLabel": "string",
+      "previousLabel": "string",
+      "dates": "string[]",
+      "timeLabel": "string",
+      "timeOnPage": "string",
+      "spark": "number[]",
+      "eventsLabel": "string",
+      "events": "{ label: string; value: number; icon: string; }[]",
+      "moreLabel": "string",
+      "toolNote": "string",
+      "detail": "string",
+      "offer": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   },
   "question-and-wordmark-end-card": {
     "props": {
@@ -1626,6 +1812,19 @@
       "verdict": "string",
       "accent": "string",
       "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "scrolling-data-ruler-extended": {
+    "props": {
+      "preset": "string",
+      "prefix": "string",
+      "records": "string[]",
+      "ink": "string",
       "frame": "number",
       "className": "string"
     },
@@ -1722,6 +1921,20 @@
     "fileCount": 4,
     "prepare": true
   },
+  "terminal-argument-highlighter": {
+    "props": {
+      "command": "string",
+      "remote": "string",
+      "branch": "string",
+      "signature": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
   "three-step-travel-workflow": {
     "props": {
       "actions": "string[]",
@@ -1741,6 +1954,43 @@
       "reviewers": "string[]",
       "comments": "string[]",
       "colors": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "two-line-title-in-selection-bounds": {
+    "props": {
+      "ground": "string",
+      "glow": "string",
+      "ink": "string",
+      "dim": "string",
+      "faint": "string",
+      "accent": "string",
+      "send": "string",
+      "model": "string",
+      "card": "string",
+      "line": "string",
+      "transparent": "boolean",
+      "first": "string",
+      "second": "string",
+      "caption": "string",
+      "chip": "string",
+      "badges": "{ label: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "unread-question-inbox-stack": {
+    "props": {
+      "senders": "string[]",
+      "questions": "string[]",
+      "accent": "string",
       "frame": "number",
       "className": "string"
     },
@@ -1771,156 +2021,6 @@
       "jumps": "{ delay: number; label: string; action: string; }[]",
       "accent": "string",
       "background": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "collection-record-to-bound-page": {
-    "props": {
-      "ground": "string",
-      "panel": "string",
-      "paper": "string",
-      "muted": "string",
-      "accent": "string",
-      "ink": "string",
-      "edge": "string",
-      "transparent": "boolean",
-      "collection": "string",
-      "records": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }[]",
-      "selected": "string",
-      "bindings": "{ heading: string; subtitle: string; cta: string; color: string; }",
-      "brand": "string",
-      "request": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "design-board-to-built-page": {
-    "props": {
-      "ground": "string",
-      "panel": "string",
-      "paper": "string",
-      "muted": "string",
-      "accent": "string",
-      "ink": "string",
-      "edge": "string",
-      "transparent": "boolean",
-      "designs": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }[]",
-      "selected": "string",
-      "request": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "page-comment-digest-to-team-room": {
-    "props": {
-      "ground": "string",
-      "panel": "string",
-      "paper": "string",
-      "muted": "string",
-      "accent": "string",
-      "ink": "string",
-      "edge": "string",
-      "transparent": "boolean",
-      "site": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }",
-      "state": "string",
-      "request": "string",
-      "room": "string",
-      "threads": "{ page: string; state: string; author: string; text: string; }[]",
-      "sent": "boolean",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "page-metadata-to-search-snippet": {
-    "props": {
-      "ground": "string",
-      "panel": "string",
-      "paper": "string",
-      "muted": "string",
-      "accent": "string",
-      "ink": "string",
-      "edge": "string",
-      "transparent": "boolean",
-      "pages": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; slug: string; }[]",
-      "selected": "string",
-      "origin": "string",
-      "metadata": "{ page: string; title: string; description: string; }[]",
-      "request": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "page-revision-digest-by-date": {
-    "props": {
-      "ground": "string",
-      "panel": "string",
-      "paper": "string",
-      "muted": "string",
-      "accent": "string",
-      "ink": "string",
-      "edge": "string",
-      "transparent": "boolean",
-      "site": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }",
-      "from": "string",
-      "until": "string",
-      "request": "string",
-      "events": "{ page: string; date: string; author: string; field: string; before: string; after: string; }[]",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "period-chart-to-performance-answer": {
-    "props": {
-      "ground": "string",
-      "panel": "string",
-      "paper": "string",
-      "muted": "string",
-      "accent": "string",
-      "ink": "string",
-      "edge": "string",
-      "transparent": "boolean",
-      "metric": "string",
-      "current": "number[]",
-      "previous": "number[]",
-      "request": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "two-line-title-in-selection-bounds": {
-    "props": {
-      "ground": "string",
-      "panel": "string",
-      "paper": "string",
-      "muted": "string",
-      "accent": "string",
-      "ink": "string",
-      "edge": "string",
-      "transparent": "boolean",
-      "first": "string",
-      "second": "string",
       "frame": "number",
       "className": "string"
     },
