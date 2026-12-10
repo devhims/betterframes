@@ -24811,7 +24811,7 @@
       "name": "Analytics Dashboard Swing In",
       "type": "Analytics dashboard",
       "category": "Product UI & Devices",
-      "description": "A dark analytics dashboard swings up tilted back in perspective. Its totals count up, and the blue gradient area and the dashed previous-period line morph into the data on a scale fitted to it. The camera then pulls back to the full layout as the time-on-page and top-events cards slide in, and the dashboard settles sharp, on the pose where the answer bubbles take over.",
+      "description": "A dark analytics dashboard swings up tilted back in perspective. Its totals count up, and the blue gradient area and the dashed previous-period line morph into the data on a scale fitted to it. The camera then pulls back to the full layout as the time-on-page and top-events cards slide in, and the dashboard settles sharp, on the pose where the answer bubbles take over. With the bars chart, the same data draws as labelled previous and current bars per category, the largest rise lit with its percentage.",
       "tags": [
         "analytics",
         "dashboard",
@@ -24853,6 +24853,7 @@
       "appearance": [
         "Perspective dashboard",
         "Gradient area chart",
+        "Grouped bar chart",
         "Dashed comparison line",
         "Sparkline card",
         "Bar list card"
@@ -24886,7 +24887,7 @@
       "name": "Answer Bubbles Over Focus Pull",
       "type": "Chat answer",
       "category": "Agents & Prompts",
-      "description": "Three answer bubbles rise one after another as dark frosted glass and clear to white, each handing over to the next. The first states the period-over-period change worked out from the data, the second an engagement note, the third a follow-up offer. By default the analytics dashboard sits behind them and pulls out of focus as the first answer lands.",
+      "description": "Three answer bubbles rise one after another as dark frosted glass and clear to white, each handing over to the next. The first states the period-over-period change worked out from the data, in your unit and comparison wording, the second an engagement note, the third a follow-up offer. By default the analytics dashboard sits behind them and pulls out of focus as the first answer lands.",
       "tags": [
         "chat answer",
         "agent reply",
