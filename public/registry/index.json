@@ -25209,7 +25209,8 @@
       "roles": [
         "CMS binding",
         "Page reveal",
-        "Builder scene"
+        "Scene",
+        "Site builder"
       ],
       "format": "canvas",
       "fps": 24,
@@ -25816,7 +25817,8 @@
       "roles": [
         "CMS editor",
         "Field fill",
-        "Builder scene"
+        "Scene",
+        "Site builder"
       ],
       "format": "canvas",
       "fps": 24,
@@ -27703,7 +27705,8 @@
       ],
       "roles": [
         "Page grid reveal",
-        "Site overview"
+        "Site overview",
+        "Scene"
       ],
       "format": "canvas",
       "fps": 24,
@@ -28033,7 +28036,8 @@
       ],
       "roles": [
         "Template binding",
-        "Builder scene"
+        "Scene",
+        "Site builder"
       ],
       "format": "canvas",
       "fps": 24,
@@ -28374,7 +28378,8 @@
       ],
       "roles": [
         "Title entrance",
-        "Chapter title"
+        "Chapter title",
+        "Scene"
       ],
       "format": "canvas",
       "fps": 24,
