@@ -965,6 +965,7 @@
       "Feature demo"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source-motion reconstruction",
     "runtime": "SVG",
     "fps": 30,
@@ -974,8 +975,7 @@
     "preview": "/components/cursor-tracking-zoom/",
     "catalogPosition": 47,
     "tier": "pro",
-    "clip": "/component-previews/cursor-tracking-zoom.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/cursor-tracking-zoom.mp4"
   },
   {
     "id": "diagonal-media-gallery",
@@ -1047,6 +1047,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
@@ -1056,8 +1057,7 @@
     "preview": "/components/diagonal-media-gallery/",
     "catalogPosition": 48,
     "tier": "pro",
-    "clip": "/component-previews/diagonal-media-gallery.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/diagonal-media-gallery.mp4"
   },
   {
     "id": "flip-out-poster-fan",
@@ -1123,6 +1123,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
@@ -1132,8 +1133,7 @@
     "preview": "/components/flip-out-poster-fan/",
     "catalogPosition": 51,
     "tier": "pro",
-    "clip": "/component-previews/flip-out-poster-fan.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/flip-out-poster-fan.mp4"
   },
   {
     "id": "video-agent-workflow-demo",
@@ -1325,6 +1325,7 @@
       "Developer workflow"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "DOM and canvas",
     "fps": 30,
@@ -1334,8 +1335,7 @@
     "preview": "/components/video-evidence-inspector/",
     "catalogPosition": 60,
     "tier": "pro",
-    "clip": "/component-previews/video-evidence-inspector.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/video-evidence-inspector.mp4"
   },
   {
     "id": "multi-video-research-demo",
@@ -1396,6 +1396,7 @@
       "Developer workflow"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "DOM and canvas",
     "fps": 30,
@@ -1405,8 +1406,7 @@
     "preview": "/components/multi-video-research-demo/",
     "catalogPosition": 61,
     "tier": "pro",
-    "clip": "/component-previews/multi-video-research-demo.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/multi-video-research-demo.mp4"
   },
   {
     "id": "video-frame-extraction-demo",
@@ -1469,6 +1469,7 @@
       "Proof point"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "DOM and canvas",
     "fps": 30,
@@ -1478,8 +1479,7 @@
     "preview": "/components/video-frame-extraction-demo/",
     "catalogPosition": 68,
     "tier": "pro",
-    "clip": "/component-previews/video-frame-extraction-demo.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/video-frame-extraction-demo.mp4"
   },
   {
     "id": "media-library-inspector",
@@ -1542,6 +1542,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
@@ -1551,8 +1552,7 @@
     "preview": "/components/media-library-inspector/",
     "catalogPosition": 82,
     "tier": "pro",
-    "clip": "/component-previews/media-library-inspector.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/media-library-inspector.mp4"
   },
   {
     "id": "3d-sequencer-key-grid",
@@ -1691,6 +1691,7 @@
       "Scene transition"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Preset family",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -1717,8 +1718,7 @@
         "tier": "pro",
         "clip": "/component-previews/mosaic-pixel-transition--tiles.mp4"
       }
-    ],
-    "placeholderImages": true
+    ]
   },
   {
     "id": "mascot-card-orbit",
@@ -1784,6 +1784,7 @@
       "Product reveal"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Preset family",
     "runtime": "SVG",
     "fps": 30,
@@ -1810,8 +1811,7 @@
         "tier": "pro",
         "clip": "/component-previews/mascot-card-orbit--push-fade.mp4"
       }
-    ],
-    "placeholderImages": true
+    ]
   },
   {
     "id": "ai-evidence-gallery",
@@ -1876,6 +1876,7 @@
       "UI walkthrough"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
@@ -1885,8 +1886,7 @@
     "preview": "/components/ai-evidence-gallery/",
     "catalogPosition": 101,
     "tier": "pro",
-    "clip": "/component-previews/ai-evidence-gallery.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/ai-evidence-gallery.mp4"
   },
   {
     "id": "day-to-night-laptop-desk",
@@ -1951,6 +1951,7 @@
       "Product showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source-themed primitive",
     "runtime": "SVG",
     "fps": 30,
@@ -1960,8 +1961,7 @@
     "preview": "/components/day-to-night-laptop-desk/",
     "catalogPosition": 102,
     "tier": "pro",
-    "clip": "/component-previews/day-to-night-laptop-desk.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/day-to-night-laptop-desk.mp4"
   },
   {
     "id": "campaign-mood-board",
@@ -2033,6 +2033,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Preset family",
     "runtime": "SVG",
     "fps": 30,
@@ -2059,8 +2060,7 @@
         "tier": "pro",
         "clip": "/component-previews/campaign-mood-board--cluster.mp4"
       }
-    ],
-    "placeholderImages": true
+    ]
   },
   {
     "id": "creative-approval-card",
@@ -2126,6 +2126,7 @@
       "Workflow step"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Preset family",
     "runtime": "SVG",
     "fps": 30,
@@ -2152,8 +2153,7 @@
         "tier": "pro",
         "clip": "/component-previews/creative-approval-card--ripple.mp4"
       }
-    ],
-    "placeholderImages": true
+    ]
   },
   {
     "id": "backlit-keyboard-shortcut",
@@ -2216,6 +2216,7 @@
       "Explainer"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
@@ -2225,8 +2226,7 @@
     "preview": "/components/backlit-keyboard-shortcut/",
     "catalogPosition": 107,
     "tier": "pro",
-    "clip": "/component-previews/backlit-keyboard-shortcut.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/backlit-keyboard-shortcut.mp4"
   },
   {
     "id": "folder-search-results",
@@ -2283,6 +2283,7 @@
       "UI walkthrough"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
@@ -2292,8 +2293,7 @@
     "preview": "/components/folder-search-results/",
     "catalogPosition": 110,
     "tier": "pro",
-    "clip": "/component-previews/folder-search-results.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/folder-search-results.mp4"
   },
   {
     "id": "app-launcher-search-results",
@@ -2349,6 +2349,7 @@
       "UI walkthrough"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 60,
@@ -2358,8 +2359,7 @@
     "preview": "/components/app-launcher-search-results/",
     "catalogPosition": 111,
     "tier": "pro",
-    "clip": "/component-previews/app-launcher-search-results.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/app-launcher-search-results.mp4"
   },
   {
     "id": "car-rental-storefront-grid",
@@ -2415,6 +2415,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 24,
@@ -2424,8 +2425,7 @@
     "preview": "/components/car-rental-storefront-grid/",
     "catalogPosition": 115,
     "tier": "pro",
-    "clip": "/component-previews/car-rental-storefront-grid.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/car-rental-storefront-grid.mp4"
   },
   {
     "id": "3d-keyboard-announcement",
@@ -3139,6 +3139,7 @@
       "Problem statement"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -3148,8 +3149,7 @@
     "preview": "/components/outlined-expense-headline/",
     "catalogPosition": 146,
     "tier": "pro",
-    "clip": "/component-previews/outlined-expense-headline.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/outlined-expense-headline.mp4"
   },
   {
     "id": "expense-workflow-diagram",
@@ -3211,6 +3211,7 @@
       "Explainer"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -3220,8 +3221,7 @@
     "preview": "/components/expense-workflow-diagram/",
     "catalogPosition": 148,
     "tier": "pro",
-    "clip": "/component-previews/expense-workflow-diagram.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/expense-workflow-diagram.mp4"
   },
   {
     "id": "code-bracket-text-reveal",
@@ -3281,6 +3281,7 @@
       "Section title"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -3290,8 +3291,7 @@
     "preview": "/components/code-bracket-text-reveal/",
     "catalogPosition": 151,
     "tier": "pro",
-    "clip": "/component-previews/code-bracket-text-reveal.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/code-bracket-text-reveal.mp4"
   },
   {
     "id": "content-source-connection-graph",
@@ -3352,6 +3352,7 @@
       "Explainer"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -3361,8 +3362,7 @@
     "preview": "/components/content-source-connection-graph/",
     "catalogPosition": 166,
     "tier": "pro",
-    "clip": "/component-previews/content-source-connection-graph.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/content-source-connection-graph.mp4"
   },
   {
     "id": "platform-revenue-charts",
@@ -3424,6 +3424,7 @@
       "Comparison"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -3433,8 +3434,7 @@
     "preview": "/components/platform-revenue-charts/",
     "catalogPosition": 169,
     "tier": "pro",
-    "clip": "/component-previews/platform-revenue-charts.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/platform-revenue-charts.mp4"
   },
   {
     "id": "lead-tracking-table",
@@ -3492,6 +3492,7 @@
       "Feature demo"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -3501,8 +3502,7 @@
     "preview": "/components/lead-tracking-table/",
     "catalogPosition": 170,
     "tier": "pro",
-    "clip": "/component-previews/lead-tracking-table.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/lead-tracking-table.mp4"
   },
   {
     "id": "pulse-tagline-end-card",
@@ -3568,6 +3568,7 @@
       "End card"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -3577,8 +3578,7 @@
     "preview": "/components/pulse-tagline-end-card/",
     "catalogPosition": 176,
     "tier": "pro",
-    "clip": "/component-previews/pulse-tagline-end-card.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/pulse-tagline-end-card.mp4"
   },
   {
     "id": "storefront-concept-gallery",
@@ -3643,6 +3643,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 60,
@@ -3652,8 +3653,7 @@
     "preview": "/components/storefront-concept-gallery/",
     "catalogPosition": 181,
     "tier": "pro",
-    "clip": "/component-previews/storefront-concept-gallery.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/storefront-concept-gallery.mp4"
   },
   {
     "id": "storefront-design-preview",
@@ -3718,6 +3718,7 @@
       "Product showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
@@ -3727,8 +3728,7 @@
     "preview": "/components/storefront-design-preview/",
     "catalogPosition": 182,
     "tier": "pro",
-    "clip": "/component-previews/storefront-design-preview.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/storefront-design-preview.mp4"
   },
   {
     "id": "website-showcase-grid",
@@ -3792,6 +3792,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
@@ -3801,8 +3802,7 @@
     "preview": "/components/website-showcase-grid/",
     "catalogPosition": 186,
     "tier": "pro",
-    "clip": "/component-previews/website-showcase-grid.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/website-showcase-grid.mp4"
   },
   {
     "id": "pro-plan-offer-reveal",
@@ -3942,6 +3942,7 @@
       "End card"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 60,
@@ -3951,8 +3952,7 @@
     "preview": "/components/bolt-closing-wordmark/",
     "catalogPosition": 188,
     "tier": "pro",
-    "clip": "/component-previews/bolt-closing-wordmark.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/bolt-closing-wordmark.mp4"
   },
   {
     "id": "gradient-closing-headline",
@@ -4015,6 +4015,7 @@
       "End card"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 29.97002997002997,
@@ -4024,8 +4025,7 @@
     "preview": "/components/gradient-closing-headline/",
     "catalogPosition": 203,
     "tier": "pro",
-    "clip": "/component-previews/gradient-closing-headline.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/gradient-closing-headline.mp4"
   },
   {
     "id": "build-status-chat-prompt",
@@ -4086,6 +4086,7 @@
       "Workflow step"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -4095,8 +4096,7 @@
     "preview": "/components/build-status-chat-prompt/",
     "catalogPosition": 204,
     "tier": "pro",
-    "clip": "/component-previews/build-status-chat-prompt.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/build-status-chat-prompt.mp4"
   },
   {
     "id": "branching-signal-paths",
@@ -4157,6 +4157,7 @@
       "Explainer"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -4166,8 +4167,7 @@
     "preview": "/components/branching-signal-paths/",
     "catalogPosition": 208,
     "tier": "pro",
-    "clip": "/component-previews/branching-signal-paths.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/branching-signal-paths.mp4"
   },
   {
     "id": "animated-code-editor",
@@ -4225,6 +4225,7 @@
       "Developer workflow"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -4234,8 +4235,7 @@
     "preview": "/components/animated-code-editor/",
     "catalogPosition": 211,
     "tier": "pro",
-    "clip": "/component-previews/animated-code-editor.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/animated-code-editor.mp4"
   },
   {
     "id": "branching-context-tree",
@@ -4296,6 +4296,7 @@
       "Explainer"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 30,
@@ -4305,8 +4306,7 @@
     "preview": "/components/branching-context-tree/",
     "catalogPosition": 212,
     "tier": "pro",
-    "clip": "/component-previews/branching-context-tree.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/branching-context-tree.mp4"
   },
   {
     "id": "editorial-image-collage",
@@ -4368,6 +4368,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 15,
@@ -4377,8 +4378,7 @@
     "preview": "/components/editorial-image-collage/",
     "catalogPosition": 215,
     "tier": "pro",
-    "clip": "/component-previews/editorial-image-collage.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/editorial-image-collage.mp4"
   },
   {
     "id": "design-annotation-board",
@@ -4441,6 +4441,7 @@
       "UI walkthrough"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 15,
@@ -4450,8 +4451,7 @@
     "preview": "/components/design-annotation-board/",
     "catalogPosition": 217,
     "tier": "pro",
-    "clip": "/component-previews/design-annotation-board.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/design-annotation-board.mp4"
   },
   {
     "id": "design-critique-split-view",
@@ -4507,6 +4507,7 @@
       "Proof point"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 15,
@@ -4516,8 +4517,7 @@
     "preview": "/components/design-critique-split-view/",
     "catalogPosition": 220,
     "tier": "pro",
-    "clip": "/component-previews/design-critique-split-view.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/design-critique-split-view.mp4"
   },
   {
     "id": "storyboard-selection-list",
@@ -4579,6 +4579,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "Canvas2D",
     "fps": 15,
@@ -4588,8 +4589,7 @@
     "preview": "/components/storyboard-selection-list/",
     "catalogPosition": 221,
     "tier": "pro",
-    "clip": "/component-previews/storyboard-selection-list.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/storyboard-selection-list.mp4"
   },
   {
     "id": "profile-silhouette-grid",
@@ -4646,6 +4646,7 @@
       "Explainer"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "Canvas2D",
     "fps": 15,
@@ -4655,8 +4656,7 @@
     "preview": "/components/profile-silhouette-grid/",
     "catalogPosition": 222,
     "tier": "pro",
-    "clip": "/component-previews/profile-silhouette-grid.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/profile-silhouette-grid.mp4"
   },
   {
     "id": "agent-context-history",
@@ -5130,6 +5130,7 @@
       "Product reveal"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
@@ -5139,8 +5140,7 @@
     "preview": "/components/ai-mascot-introduction/",
     "catalogPosition": 245,
     "tier": "pro",
-    "clip": "/component-previews/ai-mascot-introduction.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/ai-mascot-introduction.mp4"
   },
   {
     "id": "launch-monitoring-prompt",
@@ -5195,6 +5195,7 @@
       "Workflow step"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 30,
@@ -5204,8 +5205,7 @@
     "preview": "/components/launch-monitoring-prompt/",
     "catalogPosition": 246,
     "tier": "pro",
-    "clip": "/component-previews/launch-monitoring-prompt.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/launch-monitoring-prompt.mp4"
   },
   {
     "id": "headline-to-laptop-transition",
@@ -5270,6 +5270,7 @@
       "Scene transition"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Standalone adaptation",
     "runtime": "SVG",
     "fps": 30,
@@ -5279,8 +5280,7 @@
     "preview": "/components/headline-to-laptop-transition/",
     "catalogPosition": 247,
     "tier": "pro",
-    "clip": "/component-previews/headline-to-laptop-transition.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/headline-to-laptop-transition.mp4"
   },
   {
     "id": "morning-agent-reply",
@@ -5344,6 +5344,7 @@
       "Status feedback"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
@@ -5353,8 +5354,7 @@
     "preview": "/components/morning-agent-reply/",
     "catalogPosition": 248,
     "tier": "pro",
-    "clip": "/component-previews/morning-agent-reply.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/morning-agent-reply.mp4"
   },
   {
     "id": "creator-post-action-grid",
@@ -5410,6 +5410,7 @@
       "Feature demo"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
@@ -5419,8 +5420,7 @@
     "preview": "/components/creator-post-action-grid/",
     "catalogPosition": 249,
     "tier": "pro",
-    "clip": "/component-previews/creator-post-action-grid.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/creator-post-action-grid.mp4"
   },
   {
     "id": "scrolling-social-comment-feed",
@@ -5476,6 +5476,7 @@
       "UI walkthrough"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
@@ -5485,8 +5486,7 @@
     "preview": "/components/scrolling-social-comment-feed/",
     "catalogPosition": 250,
     "tier": "pro",
-    "clip": "/component-previews/scrolling-social-comment-feed.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/scrolling-social-comment-feed.mp4"
   },
   {
     "id": "afternoon-results-notification",
@@ -5550,6 +5550,7 @@
       "Status feedback"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
@@ -5559,8 +5560,7 @@
     "preview": "/components/afternoon-results-notification/",
     "catalogPosition": 253,
     "tier": "pro",
-    "clip": "/component-previews/afternoon-results-notification.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/afternoon-results-notification.mp4"
   },
   {
     "id": "nighttime-agent-metrics",
@@ -5624,6 +5624,7 @@
       "Metric highlight"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 30,
@@ -5633,8 +5634,7 @@
     "preview": "/components/nighttime-agent-metrics/",
     "catalogPosition": 254,
     "tier": "pro",
-    "clip": "/component-previews/nighttime-agent-metrics.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/nighttime-agent-metrics.mp4"
   },
   {
     "id": "campaign-attachment-composer",
@@ -5690,6 +5690,7 @@
       "Workflow step"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
@@ -5699,8 +5700,7 @@
     "preview": "/components/campaign-attachment-composer/",
     "catalogPosition": 260,
     "tier": "pro",
-    "clip": "/component-previews/campaign-attachment-composer.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/campaign-attachment-composer.mp4"
   },
   {
     "id": "storefront-hero-preview",
@@ -5756,6 +5756,7 @@
       "Product showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
@@ -5765,8 +5766,7 @@
     "preview": "/components/storefront-hero-preview/",
     "catalogPosition": 261,
     "tier": "pro",
-    "clip": "/component-previews/storefront-hero-preview.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/storefront-hero-preview.mp4"
   },
   {
     "id": "product-collection-card-grid",
@@ -5822,6 +5822,7 @@
       "Gallery showcase"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
@@ -5831,8 +5832,7 @@
     "preview": "/components/product-collection-card-grid/",
     "catalogPosition": 262,
     "tier": "pro",
-    "clip": "/component-previews/product-collection-card-grid.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/product-collection-card-grid.mp4"
   },
   {
     "id": "storefront-card-transition",
@@ -5887,6 +5887,7 @@
       "Scene transition"
     ],
     "format": "react",
+    "placeholderImages": true,
     "edition": "Source styling",
     "runtime": "SVG",
     "fps": 60,
@@ -5896,8 +5897,7 @@
     "preview": "/components/storefront-card-transition/",
     "catalogPosition": 264,
     "tier": "pro",
-    "clip": "/component-previews/storefront-card-transition.mp4",
-    "placeholderImages": true
+    "clip": "/component-previews/storefront-card-transition.mp4"
   },
   {
     "id": "sliding-tab-indicator",
@@ -6142,6 +6142,154 @@
     ]
   },
   {
+    "id": "analytics-dashboard-swing-in",
+    "name": "Analytics Dashboard Swing In",
+    "type": "Analytics dashboard",
+    "category": "Product UI & Devices",
+    "description": "A dark analytics dashboard swings up tilted back in perspective. Its totals count up, and the blue gradient area and the dashed previous-period line morph into the data on a scale fitted to it. The camera then pulls back to the full layout as the time-on-page and top-events cards slide in, and the dashboard settles sharp, on the pose where the answer bubbles take over. With the bars chart, the same data draws as labelled previous and current bars per category, the largest rise lit with its percentage.",
+    "tags": [
+      "analytics",
+      "dashboard",
+      "area chart",
+      "count up",
+      "perspective",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1716,
+      "endFrame": 1792,
+      "startSeconds": 71.5,
+      "endSeconds": 74.66666666666667,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1716,
+        "endFrame": 1792,
+        "startSeconds": 71.5,
+        "endSeconds": 74.66666666666667,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Perspective dashboard",
+      "Gradient area chart",
+      "Grouped bar chart",
+      "Dashed comparison line",
+      "Sparkline card",
+      "Bar list card"
+    ],
+    "motion": [
+      "Swing up",
+      "Count up",
+      "Chart morph",
+      "Pull back",
+      "Slide in",
+      "Settle"
+    ],
+    "roles": [
+      "Analytics dashboard",
+      "Scene"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 88,
+    "posterFrame": 67,
+    "poster": "/component-previews/analytics-dashboard-swing-in.png",
+    "preview": "/components/analytics-dashboard-swing-in/",
+    "tier": "pro",
+    "clip": "/component-previews/analytics-dashboard-swing-in.mp4",
+    "useCases": [
+      "Swing an analytics dashboard into view as totals count up and the period chart draws"
+    ]
+  },
+  {
+    "id": "answer-bubbles-over-focus-pull",
+    "name": "Answer Bubbles Over Focus Pull",
+    "type": "Chat answer",
+    "category": "Agents & Prompts",
+    "description": "Three answer bubbles rise one after another as dark frosted glass and clear to white, each handing over to the next. The first states the period-over-period change worked out from the data, in your unit and comparison wording, the second an engagement note, the third a follow-up offer. By default the analytics dashboard sits behind them and pulls out of focus as the first answer lands.",
+    "tags": [
+      "chat answer",
+      "agent reply",
+      "period over period",
+      "analytics",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1777,
+      "endFrame": 1910,
+      "startSeconds": 74.04166666666667,
+      "endSeconds": 79.58333333333333,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1777,
+        "endFrame": 1910,
+        "startSeconds": 74.04166666666667,
+        "endSeconds": 79.58333333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Answer bubble",
+      "Frosted glass",
+      "Copy and retry icons",
+      "Blurred dashboard backdrop"
+    ],
+    "motion": [
+      "Rise",
+      "Frost to white",
+      "Staggered lines",
+      "Hand over",
+      "Focus pull"
+    ],
+    "roles": [
+      "Chat answer",
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 145,
+    "posterFrame": 36,
+    "poster": "/component-previews/answer-bubbles-over-focus-pull.png",
+    "preview": "/components/answer-bubbles-over-focus-pull/",
+    "tier": "pro",
+    "clip": "/component-previews/answer-bubbles-over-focus-pull.mp4",
+    "useCases": [
+      "Answer a performance question in bubbles over a blurred dashboard, with the change worked out from the data"
+    ]
+  },
+  {
     "id": "audio-editor-tool-panel-transition",
     "name": "Audio Editor Tool Panel Transition",
     "type": "Audio editor",
@@ -6210,6 +6358,69 @@
     ]
   },
   {
+    "id": "automated-kanban-triage",
+    "name": "Automated Kanban Triage",
+    "type": "Kanban board",
+    "category": "Agents & Prompts",
+    "description": "A checkmark agent moves down a task board, exposing assignments and priority labels as it processes the queue.",
+    "tags": [
+      "kanban",
+      "task",
+      "triage",
+      "pro"
+    ],
+    "source": {
+      "id": "yrEic418kjg",
+      "film": "Meet Custom Agents",
+      "creator": "Notion",
+      "page": "/films/yrEic418kjg/",
+      "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+      "startFrame": 839,
+      "endFrame": 959,
+      "startSeconds": 27.966666666666665,
+      "endSeconds": 32,
+      "title": "Meet Custom Agents",
+      "company": "Notion"
+    },
+    "sources": [
+      {
+        "id": "yrEic418kjg",
+        "film": "Meet Custom Agents",
+        "creator": "Notion",
+        "page": "/films/yrEic418kjg/",
+        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+        "startFrame": 839,
+        "endFrame": 959,
+        "startSeconds": 27.966666666666665,
+        "endSeconds": 32,
+        "title": "Meet Custom Agents",
+        "company": "Notion"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Cards"
+    ],
+    "motion": [
+      "Cursor movement",
+      "Slide"
+    ],
+    "roles": [
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 141,
+    "posterFrame": 120,
+    "poster": "/component-previews/automated-kanban-triage.png",
+    "preview": "/components/automated-kanban-triage/",
+    "tier": "pro",
+    "clip": "/component-previews/automated-kanban-triage.mp4",
+    "useCases": [
+      "Show an agent prioritizing work on a kanban board"
+    ]
+  },
+  {
     "id": "badge-to-search-caret",
     "name": "Badge to Search Caret",
     "type": "Text transition",
@@ -6272,6 +6483,227 @@
     "clip": "/component-previews/badge-to-search-caret.mp4",
     "useCases": [
       "Turn a labeled badge into a typed search"
+    ]
+  },
+  {
+    "id": "bound-page-reveal",
+    "name": "Bound Page Reveal",
+    "type": "CMS binding",
+    "category": "Product UI & Devices",
+    "description": "The builder preview flashes to the bound page as the outgoing editor ghosts away. A light two-line heading, a grey subline and breadcrumb chips rise over a phone standing on a moonlit boulder, and the camera settles on the full-bleed page. The bindings decide which record fields fill the heading, subline, button and hero light.",
+    "tags": [
+      "cms binding",
+      "landing page",
+      "collection",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 786,
+      "endFrame": 848,
+      "startSeconds": 32.75,
+      "endSeconds": 35.333333333333336,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 786,
+        "endFrame": 848,
+        "startSeconds": 32.75,
+        "endSeconds": 35.333333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Bound landing page",
+      "Phone mock",
+      "Boulder stand-in",
+      "Element chip",
+      "Builder window"
+    ],
+    "motion": [
+      "Preview flash",
+      "Ghost out",
+      "Rise",
+      "Push in",
+      "Settle",
+      "Hold"
+    ],
+    "roles": [
+      "CMS binding",
+      "Page reveal",
+      "Scene",
+      "Site builder"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 77,
+    "posterFrame": 66,
+    "poster": "/component-previews/bound-page-reveal.png",
+    "preview": "/components/bound-page-reveal/",
+    "tier": "pro",
+    "clip": "/component-previews/bound-page-reveal.mp4",
+    "useCases": [
+      "Reveal a page whose heading, copy and button come from the bound record"
+    ]
+  },
+  {
+    "id": "builder-opens-and-builds-nav",
+    "name": "Builder Opens and Builds the Nav",
+    "type": "Product walkthrough",
+    "category": "Product UI & Devices",
+    "description": "A hard cut opens on a dark site builder under a grey wash: left toolbar, top bar with avatars and a dense Style panel. The camera eases out, the hero artwork lands on the canvas, then a decelerating 3D push-in reaches the Style panel as the navbar is selected. The nav builds item by item, then a turning whip pan swings onto the new logo and unwinds to rest as the selection clears.",
+    "tags": [
+      "site builder",
+      "navbar",
+      "style panel",
+      "camera move",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 291,
+      "endFrame": 370,
+      "startSeconds": 12.125,
+      "endSeconds": 15.416666666666666,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 291,
+        "endFrame": 370,
+        "startSeconds": 12.125,
+        "endSeconds": 15.416666666666666,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Site builder",
+      "Style panel",
+      "Element selection",
+      "Moonlit hero stand-in"
+    ],
+    "motion": [
+      "Hard cut in",
+      "Pull out",
+      "Turning camera push",
+      "Build in sequence",
+      "Whip pan",
+      "Settle"
+    ],
+    "roles": [
+      "Scene",
+      "Site builder"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 94,
+    "posterFrame": 50,
+    "poster": "/component-previews/builder-opens-and-builds-nav.png",
+    "preview": "/components/builder-opens-and-builds-nav/",
+    "tier": "pro",
+    "clip": "/component-previews/builder-opens-and-builds-nav.mp4",
+    "useCases": [
+      "Cut into a site builder and push in while the navigation builds under its selection"
+    ]
+  },
+  {
+    "id": "builder-pulls-back-to-finished-page",
+    "name": "Builder Pulls Back to the Finished Page",
+    "type": "Product walkthrough",
+    "category": "Product UI & Devices",
+    "description": "The camera pulls back from a close-up of a built page to the whole dark site builder as a credit card turns into place under a \"Credit Card\" selection. Then the canvas pushes in, the builder chrome slides away, and the finished landing page settles full frame: nav, a two-line heading, moonlit artwork, the tilted card and an email signup.",
+    "tags": [
+      "site builder",
+      "landing page",
+      "reveal",
+      "camera move",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 430,
+      "endFrame": 499,
+      "startSeconds": 17.916666666666668,
+      "endSeconds": 20.791666666666668,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 430,
+        "endFrame": 499,
+        "startSeconds": 17.916666666666668,
+        "endSeconds": 20.791666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Site builder",
+      "Dark landing page",
+      "3D credit card",
+      "Moonlit hero stand-in"
+    ],
+    "motion": [
+      "Pull back",
+      "3D card turn",
+      "Push in",
+      "Chrome slides off",
+      "Settle"
+    ],
+    "roles": [
+      "Scene",
+      "Site builder",
+      "Landing page"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 82,
+    "posterFrame": 76,
+    "poster": "/component-previews/builder-pulls-back-to-finished-page.png",
+    "preview": "/components/builder-pulls-back-to-finished-page/",
+    "tier": "pro",
+    "clip": "/component-previews/builder-pulls-back-to-finished-page.mp4",
+    "useCases": [
+      "Pull back from the builder and settle on the finished landing page"
     ]
   },
   {
@@ -6419,6 +6851,79 @@
         },
         "clip": "/component-previews/call-label-to-voice-waveform--full-sequence.mp4"
       }
+    ]
+  },
+  {
+    "id": "change-digest-above-prompt",
+    "name": "Change Digest Rises Above the Prompt",
+    "type": "Agent answer",
+    "category": "Agents & Prompts",
+    "description": "Below a docked prompt box that holds a question about one page, answer lines rise one at a time: one per change made to that page inside a half-open date window, each with a check-circle icon and a bold author name. The stack settles just above the prompt, older lines ghost as new ones arrive, and an indented closing line ends it.",
+    "tags": [
+      "change log",
+      "revision history",
+      "agent answer",
+      "date window",
+      "overlay",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1016,
+      "endFrame": 1103,
+      "startSeconds": 42.333333333333336,
+      "endSeconds": 45.958333333333336,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1016,
+        "endFrame": 1103,
+        "startSeconds": 42.333333333333336,
+        "endSeconds": 45.958333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Docked prompt composer",
+      "Check-circle answer lines",
+      "Bold author names",
+      "Ghosted earlier lines"
+    ],
+    "motion": [
+      "Rising stack",
+      "Blur to focus",
+      "Ghosting",
+      "Settle"
+    ],
+    "roles": [
+      "Agent answer",
+      "Overlay",
+      "Scoped revision history"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 99,
+    "posterFrame": 86,
+    "poster": "/component-previews/change-digest-above-prompt.png",
+    "preview": "/components/change-digest-above-prompt/",
+    "tier": "pro",
+    "clip": "/component-previews/change-digest-above-prompt.mp4",
+    "useCases": [
+      "Stack the changes made to a page in a date window above the prompt that asked for them"
     ]
   },
   {
@@ -6589,15 +7094,91 @@
     ]
   },
   {
-    "id": "gradient-brace-headline",
-    "name": "Gradient Brace Headline",
-    "type": "Headline reveal",
-    "category": "Kinetic Typography",
-    "description": "A blinking caret pulls back as a line types on. Two oversized gradient braces enclose the completed statement.",
+    "id": "cms-item-editor-fills-fields",
+    "name": "CMS Item Editor Fills Its Fields",
+    "type": "CMS editor",
+    "category": "Product UI & Devices",
+    "description": "A CMS item editor fades in on the tilted template, detaches and grows forward while the builder recedes. The bound heading and subtitle type in with blue focus outlines, image fields slide in with thumbnails, file sizes and Replace and Delete, then the editor shrinks back into the builder and holds.",
     "tags": [
-      "code",
-      "brace",
-      "headline",
+      "cms",
+      "item editor",
+      "collection",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 684,
+      "endFrame": 786,
+      "startSeconds": 28.5,
+      "endSeconds": 32.75,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 684,
+        "endFrame": 786,
+        "startSeconds": 28.5,
+        "endSeconds": 32.75,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Item editor",
+      "Focus outline",
+      "Image fields",
+      "Builder window",
+      "3D tilt"
+    ],
+    "motion": [
+      "Fade in",
+      "Fly forward",
+      "Typing",
+      "Field insert",
+      "Pull back",
+      "Hold"
+    ],
+    "roles": [
+      "CMS editor",
+      "Field fill",
+      "Scene",
+      "Site builder"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 117,
+    "posterFrame": 92,
+    "poster": "/component-previews/cms-item-editor-fills-fields.png",
+    "preview": "/components/cms-item-editor-fills-fields/",
+    "tier": "pro",
+    "clip": "/component-previews/cms-item-editor-fills-fields.mp4",
+    "useCases": [
+      "Fill a collection item's fields and images in a floating CMS editor"
+    ]
+  },
+  {
+    "id": "code-mode-glow-switch",
+    "name": "Code Mode Glow Switch",
+    "type": "Toggle switch",
+    "category": "Product UI & Devices",
+    "description": "A hand presses a dark code toggle. Its thumb slides across a luminous two-color track as the camera moves closer.",
+    "tags": [
+      "toggle",
+      "code mode",
+      "developer",
+      "activation",
       "pro"
     ],
     "source": {
@@ -6606,10 +7187,10 @@
       "creator": "Lovable",
       "page": "/films/xDwR1_vrIg8/",
       "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-      "startFrame": 83,
-      "endFrame": 142,
-      "startSeconds": 2.7666666666666666,
-      "endSeconds": 4.766666666666667,
+      "startFrame": 1948,
+      "endFrame": 1985,
+      "startSeconds": 64.93333333333334,
+      "endSeconds": 66.2,
       "title": "Lovable 2.0",
       "company": "Lovable"
     },
@@ -6620,35 +7201,35 @@
         "creator": "Lovable",
         "page": "/films/xDwR1_vrIg8/",
         "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-        "startFrame": 83,
-        "endFrame": 142,
-        "startSeconds": 2.7666666666666666,
-        "endSeconds": 4.766666666666667,
+        "startFrame": 1948,
+        "endFrame": 1985,
+        "startSeconds": 64.93333333333334,
+        "endSeconds": 66.2,
         "title": "Lovable 2.0",
         "company": "Lovable"
       }
     ],
     "appearance": [
-      "Typography",
+      "Dark UI",
       "Gradient"
     ],
     "motion": [
-      "Typewriter",
-      "Scale"
+      "Cursor movement",
+      "Slide"
     ],
     "roles": [
-      "Feature reveal"
+      "UI walkthrough"
     ],
     "format": "canvas",
     "fps": 30,
-    "frames": 80,
-    "posterFrame": 59,
-    "poster": "/component-previews/gradient-brace-headline.png",
-    "preview": "/components/gradient-brace-headline/",
+    "frames": 68,
+    "posterFrame": 34,
+    "poster": "/component-previews/code-mode-glow-switch.png",
+    "preview": "/components/code-mode-glow-switch/",
     "tier": "pro",
-    "clip": "/component-previews/gradient-brace-headline.mp4",
+    "clip": "/component-previews/code-mode-glow-switch.mp4",
     "useCases": [
-      "Type a short capability statement and frame it like code"
+      "Switch from preview mode to code editing"
     ]
   },
   {
@@ -6711,71 +7292,6 @@
     "clip": "/component-previews/collaborator-avatar-overflow.mp4",
     "useCases": [
       "Show collaborators joining a shared report"
-    ]
-  },
-  {
-    "id": "terminal-argument-highlighter",
-    "name": "Terminal Argument Highlighter",
-    "type": "Command input",
-    "category": "Product UI & Devices",
-    "description": "A terminal types a command in steps, pulls back to fit its arguments and moves the selection from the remote to the branch.",
-    "tags": [
-      "terminal",
-      "git",
-      "command line",
-      "argument",
-      "selection",
-      "pro"
-    ],
-    "source": {
-      "id": "FXLmWojBELE",
-      "film": "Build it your way with Base44",
-      "creator": "Base44",
-      "page": "/films/FXLmWojBELE/",
-      "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
-      "startFrame": 583,
-      "endFrame": 624,
-      "startSeconds": 23.32,
-      "endSeconds": 25,
-      "title": "Build it your way with Base44",
-      "company": "Base44"
-    },
-    "sources": [
-      {
-        "id": "FXLmWojBELE",
-        "film": "Build it your way with Base44",
-        "creator": "Base44",
-        "page": "/films/FXLmWojBELE/",
-        "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
-        "startFrame": 583,
-        "endFrame": 624,
-        "startSeconds": 23.32,
-        "endSeconds": 25,
-        "title": "Build it your way with Base44",
-        "company": "Base44"
-      }
-    ],
-    "appearance": [
-      "Dark UI",
-      "Typography"
-    ],
-    "motion": [
-      "Typing",
-      "Camera zoom"
-    ],
-    "roles": [
-      "UI walkthrough"
-    ],
-    "format": "canvas",
-    "fps": 25,
-    "frames": 65,
-    "posterFrame": 40,
-    "poster": "/component-previews/terminal-argument-highlighter.png",
-    "preview": "/components/terminal-argument-highlighter/",
-    "tier": "pro",
-    "clip": "/component-previews/terminal-argument-highlighter.mp4",
-    "useCases": [
-      "Show which remote and branch a deployment command targets"
     ]
   },
   {
@@ -6942,6 +7458,69 @@
     ]
   },
   {
+    "id": "custom-domain-publish-card",
+    "name": "Custom Domain Publish Card",
+    "type": "Publishing panel",
+    "category": "Product UI & Devices",
+    "description": "A floating publish panel turns toward the viewer while the site address resolves and a hand lands on Publish.",
+    "tags": [
+      "publish",
+      "domain",
+      "card",
+      "pro"
+    ],
+    "source": {
+      "id": "xDwR1_vrIg8",
+      "film": "Lovable 2.0",
+      "creator": "Lovable",
+      "page": "/films/xDwR1_vrIg8/",
+      "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
+      "startFrame": 1737,
+      "endFrame": 1802,
+      "startSeconds": 57.9,
+      "endSeconds": 60.1,
+      "title": "Lovable 2.0",
+      "company": "Lovable"
+    },
+    "sources": [
+      {
+        "id": "xDwR1_vrIg8",
+        "film": "Lovable 2.0",
+        "creator": "Lovable",
+        "page": "/films/xDwR1_vrIg8/",
+        "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
+        "startFrame": 1737,
+        "endFrame": 1802,
+        "startSeconds": 57.9,
+        "endSeconds": 60.1,
+        "title": "Lovable 2.0",
+        "company": "Lovable"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Gradient"
+    ],
+    "motion": [
+      "Cursor movement",
+      "Camera zoom"
+    ],
+    "roles": [
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 86,
+    "posterFrame": 65,
+    "poster": "/component-previews/custom-domain-publish-card.png",
+    "preview": "/components/custom-domain-publish-card/",
+    "tier": "pro",
+    "clip": "/component-previews/custom-domain-publish-card.mp4",
+    "useCases": [
+      "Demonstrate publishing a site to its own domain"
+    ]
+  },
+  {
     "id": "drafting-grid-sweep",
     "name": "Drafting Grid Sweep",
     "type": "Grid reveal",
@@ -6999,90 +7578,6 @@
     "clip": "/component-previews/drafting-grid-sweep.mp4",
     "useCases": [
       "Carry a technical headline through a change in scale"
-    ]
-  },
-  {
-    "id": "scrolling-data-ruler-extended",
-    "name": "Scrolling Data Ruler · Extended",
-    "type": "Scrolling labels",
-    "category": "Data & Proof",
-    "description": "Record names and tick marks accelerate past a fixed reading point on a horizontal scale.",
-    "tags": [
-      "records",
-      "ruler",
-      "scroll",
-      "labels",
-      "pro"
-    ],
-    "source": {
-      "id": "HSVVMgExV9U",
-      "film": "Ask Attio",
-      "creator": "Attio",
-      "page": "/films/HSVVMgExV9U/",
-      "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
-      "startFrame": 714,
-      "endFrame": 849,
-      "startSeconds": 23.823800000000002,
-      "endSeconds": 28.361666666666668,
-      "title": "Ask Attio",
-      "company": "Attio"
-    },
-    "sources": [
-      {
-        "id": "HSVVMgExV9U",
-        "film": "Ask Attio",
-        "creator": "Attio",
-        "page": "/films/HSVVMgExV9U/",
-        "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
-        "startFrame": 714,
-        "endFrame": 849,
-        "startSeconds": 23.823800000000002,
-        "endSeconds": 28.361666666666668,
-        "title": "Ask Attio",
-        "company": "Attio"
-      }
-    ],
-    "appearance": [
-      "Minimal",
-      "Monochrome"
-    ],
-    "motion": [
-      "Slide"
-    ],
-    "roles": [
-      "Explainer"
-    ],
-    "format": "canvas",
-    "fps": 29.97002997002997,
-    "frames": 136,
-    "posterFrame": 88,
-    "poster": "/component-previews/scrolling-data-ruler-extended.png",
-    "preview": "/components/scrolling-data-ruler-extended/",
-    "tier": "pro",
-    "clip": "/component-previews/scrolling-data-ruler-extended.mp4",
-    "useCases": [
-      "Introduce record labels one by one before accelerating through the list"
-    ],
-    "presets": [
-      {
-        "id": "core",
-        "name": "Scrolling records",
-        "tier": "pro",
-        "clip": "/component-previews/scrolling-data-ruler-extended.mp4"
-      },
-      {
-        "id": "full-sequence",
-        "name": "Full film sequence",
-        "tier": "pro",
-        "frames": 192,
-        "source": {
-          "startFrame": 666,
-          "endFrame": 857,
-          "startSeconds": 22.2222,
-          "endSeconds": 28.6286
-        },
-        "clip": "/component-previews/scrolling-data-ruler-extended--full-sequence.mp4"
-      }
     ]
   },
   {
@@ -7158,16 +7653,15 @@
     ]
   },
   {
-    "id": "code-mode-glow-switch",
-    "name": "Code Mode Glow Switch",
-    "type": "Toggle switch",
-    "category": "Product UI & Devices",
-    "description": "A hand presses a dark code toggle. Its thumb slides across a luminous two-color track as the camera moves closer.",
+    "id": "gradient-brace-headline",
+    "name": "Gradient Brace Headline",
+    "type": "Headline reveal",
+    "category": "Kinetic Typography",
+    "description": "A blinking caret pulls back as a line types on. Two oversized gradient braces enclose the completed statement.",
     "tags": [
-      "toggle",
-      "code mode",
-      "developer",
-      "activation",
+      "code",
+      "brace",
+      "headline",
       "pro"
     ],
     "source": {
@@ -7176,10 +7670,10 @@
       "creator": "Lovable",
       "page": "/films/xDwR1_vrIg8/",
       "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-      "startFrame": 1948,
-      "endFrame": 1985,
-      "startSeconds": 64.93333333333334,
-      "endSeconds": 66.2,
+      "startFrame": 83,
+      "endFrame": 142,
+      "startSeconds": 2.7666666666666666,
+      "endSeconds": 4.766666666666667,
       "title": "Lovable 2.0",
       "company": "Lovable"
     },
@@ -7190,35 +7684,35 @@
         "creator": "Lovable",
         "page": "/films/xDwR1_vrIg8/",
         "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-        "startFrame": 1948,
-        "endFrame": 1985,
-        "startSeconds": 64.93333333333334,
-        "endSeconds": 66.2,
+        "startFrame": 83,
+        "endFrame": 142,
+        "startSeconds": 2.7666666666666666,
+        "endSeconds": 4.766666666666667,
         "title": "Lovable 2.0",
         "company": "Lovable"
       }
     ],
     "appearance": [
-      "Dark UI",
+      "Typography",
       "Gradient"
     ],
     "motion": [
-      "Cursor movement",
-      "Slide"
+      "Typewriter",
+      "Scale"
     ],
     "roles": [
-      "UI walkthrough"
+      "Feature reveal"
     ],
     "format": "canvas",
     "fps": 30,
-    "frames": 68,
-    "posterFrame": 34,
-    "poster": "/component-previews/code-mode-glow-switch.png",
-    "preview": "/components/code-mode-glow-switch/",
+    "frames": 80,
+    "posterFrame": 59,
+    "poster": "/component-previews/gradient-brace-headline.png",
+    "preview": "/components/gradient-brace-headline/",
     "tier": "pro",
-    "clip": "/component-previews/code-mode-glow-switch.mp4",
+    "clip": "/component-previews/gradient-brace-headline.mp4",
     "useCases": [
-      "Switch from preview mode to code editing"
+      "Type a short capability statement and frame it like code"
     ]
   },
   {
@@ -7288,67 +7782,77 @@
     ]
   },
   {
-    "id": "unread-question-inbox-stack",
-    "name": "Unread Question Inbox Stack",
-    "type": "Notification stack",
-    "category": "Agents & Prompts",
-    "description": "Three incoming questions stack under an unread badge while a reply marker sweeps across the first message.",
+    "id": "heading-types-in-element-selection",
+    "name": "Heading Types in an Element Selection",
+    "type": "Product walkthrough",
+    "category": "Product UI & Devices",
+    "description": "Inside a dark site builder, a blue \"H1 Heading\" chip and selection box land on the page and the heading types itself with a caret. The camera glides down the page as a \"Paragraph\" selection types the subtitle, then a green \"Signup Form\" box appears and its email field and call to action rise into place.",
     "tags": [
-      "unread count",
-      "support queue",
-      "messages",
-      "inbox",
+      "site builder",
+      "heading",
+      "typing",
+      "element selection",
+      "launch film",
+      "editable content",
       "pro"
     ],
     "source": {
-      "id": "yrEic418kjg",
-      "film": "Meet Custom Agents",
-      "creator": "Notion",
-      "page": "/films/yrEic418kjg/",
-      "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-      "startFrame": 1050,
-      "endFrame": 1091,
-      "startSeconds": 35,
-      "endSeconds": 36.4,
-      "title": "Meet Custom Agents",
-      "company": "Notion"
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 370,
+      "endFrame": 430,
+      "startSeconds": 15.416666666666666,
+      "endSeconds": 17.916666666666668,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
     },
     "sources": [
       {
-        "id": "yrEic418kjg",
-        "film": "Meet Custom Agents",
-        "creator": "Notion",
-        "page": "/films/yrEic418kjg/",
-        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-        "startFrame": 1050,
-        "endFrame": 1091,
-        "startSeconds": 35,
-        "endSeconds": 36.4,
-        "title": "Meet Custom Agents",
-        "company": "Notion"
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 370,
+        "endFrame": 430,
+        "startSeconds": 15.416666666666666,
+        "endSeconds": 17.916666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
       }
     ],
     "appearance": [
-      "Light UI",
-      "Cards"
+      "Site builder",
+      "Element chips",
+      "Selection boxes",
+      "Typed heading",
+      "Signup form",
+      "Moonlit hero stand-in"
     ],
     "motion": [
-      "Stack",
-      "Slide"
+      "Chip arrival",
+      "Typing",
+      "Camera glide",
+      "Rise in",
+      "Settle"
     ],
     "roles": [
-      "Status feedback"
+      "Scene",
+      "Site builder"
     ],
     "format": "canvas",
-    "fps": 30,
-    "frames": 72,
-    "posterFrame": 44,
-    "poster": "/component-previews/unread-question-inbox-stack.png",
-    "preview": "/components/unread-question-inbox-stack/",
+    "fps": 24,
+    "frames": 75,
+    "posterFrame": 22,
+    "poster": "/component-previews/heading-types-in-element-selection.png",
+    "preview": "/components/heading-types-in-element-selection/",
     "tier": "pro",
-    "clip": "/component-previews/unread-question-inbox-stack.mp4",
+    "clip": "/component-previews/heading-types-in-element-selection.mp4",
     "useCases": [
-      "Show customer questions arriving in a shared inbox"
+      "Type a heading, paragraph and form into place under element selection chips"
     ]
   },
   {
@@ -7409,69 +7913,6 @@
     "clip": "/component-previews/inline-badge-reel.mp4",
     "useCases": [
       "Cycle tools or teams inside a short headline"
-    ]
-  },
-  {
-    "id": "automated-kanban-triage",
-    "name": "Automated Kanban Triage",
-    "type": "Kanban board",
-    "category": "Agents & Prompts",
-    "description": "A checkmark agent moves down a task board, exposing assignments and priority labels as it processes the queue.",
-    "tags": [
-      "kanban",
-      "task",
-      "triage",
-      "pro"
-    ],
-    "source": {
-      "id": "yrEic418kjg",
-      "film": "Meet Custom Agents",
-      "creator": "Notion",
-      "page": "/films/yrEic418kjg/",
-      "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-      "startFrame": 839,
-      "endFrame": 959,
-      "startSeconds": 27.966666666666665,
-      "endSeconds": 32,
-      "title": "Meet Custom Agents",
-      "company": "Notion"
-    },
-    "sources": [
-      {
-        "id": "yrEic418kjg",
-        "film": "Meet Custom Agents",
-        "creator": "Notion",
-        "page": "/films/yrEic418kjg/",
-        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
-        "startFrame": 839,
-        "endFrame": 959,
-        "startSeconds": 27.966666666666665,
-        "endSeconds": 32,
-        "title": "Meet Custom Agents",
-        "company": "Notion"
-      }
-    ],
-    "appearance": [
-      "Light UI",
-      "Cards"
-    ],
-    "motion": [
-      "Cursor movement",
-      "Slide"
-    ],
-    "roles": [
-      "UI walkthrough"
-    ],
-    "format": "canvas",
-    "fps": 30,
-    "frames": 141,
-    "posterFrame": 120,
-    "poster": "/component-previews/automated-kanban-triage.png",
-    "preview": "/components/automated-kanban-triage/",
-    "tier": "pro",
-    "clip": "/component-previews/automated-kanban-triage.mp4",
-    "useCases": [
-      "Show an agent prioritizing work on a kanban board"
     ]
   },
   {
@@ -7699,66 +8140,153 @@
     ]
   },
   {
-    "id": "custom-domain-publish-card",
-    "name": "Custom Domain Publish Card",
-    "type": "Publishing panel",
+    "id": "pricing-page-swing-in",
+    "name": "Pricing Page Swings In and Settles",
+    "type": "Page reveal",
     "category": "Product UI & Devices",
-    "description": "A floating publish panel turns toward the viewer while the site address resolves and a hand lands on Publish.",
+    "description": "A full-width pricing page reaches full opacity within a few frames, then swings in rolled and pitched in strong perspective while scaling down, its two plan cards rising into place. It decelerates flat, the nav comes in with a gentle zoom-out, and a focus pull softens the page so an overlay can sit on it. Optional highlights mark changed elements on the page.",
     "tags": [
-      "publish",
-      "domain",
-      "card",
+      "pricing page",
+      "page reveal",
+      "perspective",
+      "3d tilt",
+      "focus pull",
+      "launch film",
+      "editable content",
       "pro"
     ],
     "source": {
-      "id": "xDwR1_vrIg8",
-      "film": "Lovable 2.0",
-      "creator": "Lovable",
-      "page": "/films/xDwR1_vrIg8/",
-      "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-      "startFrame": 1737,
-      "endFrame": 1802,
-      "startSeconds": 57.9,
-      "endSeconds": 60.1,
-      "title": "Lovable 2.0",
-      "company": "Lovable"
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 984,
+      "endFrame": 1016,
+      "startSeconds": 41,
+      "endSeconds": 42.333333333333336,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
     },
     "sources": [
       {
-        "id": "xDwR1_vrIg8",
-        "film": "Lovable 2.0",
-        "creator": "Lovable",
-        "page": "/films/xDwR1_vrIg8/",
-        "video": "https://www.youtube.com/watch?v=xDwR1_vrIg8",
-        "startFrame": 1737,
-        "endFrame": 1802,
-        "startSeconds": 57.9,
-        "endSeconds": 60.1,
-        "title": "Lovable 2.0",
-        "company": "Lovable"
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 984,
+        "endFrame": 1016,
+        "startSeconds": 41,
+        "endSeconds": 42.333333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
       }
     ],
     "appearance": [
-      "Light UI",
-      "Gradient"
+      "Perspective pricing page",
+      "Plan cards",
+      "Dark cold gradient",
+      "Focus blur",
+      "Element highlights"
     ],
     "motion": [
-      "Cursor movement",
-      "Camera zoom"
+      "Perspective swing",
+      "Roll settle",
+      "Scale down",
+      "Rise",
+      "Zoom out",
+      "Focus pull"
     ],
     "roles": [
-      "UI walkthrough"
+      "Page reveal",
+      "Scene",
+      "Pricing page"
     ],
     "format": "canvas",
-    "fps": 30,
-    "frames": 86,
-    "posterFrame": 65,
-    "poster": "/component-previews/custom-domain-publish-card.png",
-    "preview": "/components/custom-domain-publish-card/",
+    "fps": 24,
+    "frames": 48,
+    "posterFrame": 18,
+    "poster": "/component-previews/pricing-page-swing-in.png",
+    "preview": "/components/pricing-page-swing-in/",
     "tier": "pro",
-    "clip": "/component-previews/custom-domain-publish-card.mp4",
+    "clip": "/component-previews/pricing-page-swing-in.mp4",
     "useCases": [
-      "Demonstrate publishing a site to its own domain"
+      "Swing a pricing page into view in perspective and settle it behind an answer"
+    ]
+  },
+  {
+    "id": "prompt-composer-lands-and-types",
+    "name": "Prompt Composer Lands and Types",
+    "type": "Prompt entry",
+    "category": "Agents & Prompts",
+    "description": "A white prompt composer scales in over a ghosted chapter title and types the request while its send button warms from a waveform to the arrow. It can attach a file, take a chat-app toolbar, and leave by lifting away in a blur or by gliding down to dock below where an answer will rise.",
+    "tags": [
+      "prompt",
+      "composer",
+      "typing",
+      "ai agent",
+      "chat input",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1641,
+      "endFrame": 1733,
+      "startSeconds": 68.375,
+      "endSeconds": 72.20833333333333,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1641,
+        "endFrame": 1733,
+        "startSeconds": 68.375,
+        "endSeconds": 72.20833333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Floating composer",
+      "Ghosted title",
+      "Word-by-word caption",
+      "Brand badges"
+    ],
+    "motion": [
+      "Scale-in with overshoot",
+      "Typing",
+      "Send warm-up",
+      "Lift away",
+      "Dock"
+    ],
+    "roles": [
+      "Prompt entry",
+      "Overlay",
+      "Chapter opening"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 108,
+    "posterFrame": 60,
+    "poster": "/component-previews/prompt-composer-lands-and-types.png",
+    "preview": "/components/prompt-composer-lands-and-types/",
+    "tier": "pro",
+    "clip": "/component-previews/prompt-composer-lands-and-types.mp4",
+    "useCases": [
+      "Land a prompt over a dimmed chapter title and type the request before the product answers"
     ]
   },
   {
@@ -8049,6 +8577,90 @@
     ]
   },
   {
+    "id": "scrolling-data-ruler-extended",
+    "name": "Scrolling Data Ruler · Extended",
+    "type": "Scrolling labels",
+    "category": "Data & Proof",
+    "description": "Record names and tick marks accelerate past a fixed reading point on a horizontal scale.",
+    "tags": [
+      "records",
+      "ruler",
+      "scroll",
+      "labels",
+      "pro"
+    ],
+    "source": {
+      "id": "HSVVMgExV9U",
+      "film": "Ask Attio",
+      "creator": "Attio",
+      "page": "/films/HSVVMgExV9U/",
+      "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
+      "startFrame": 714,
+      "endFrame": 849,
+      "startSeconds": 23.823800000000002,
+      "endSeconds": 28.361666666666668,
+      "title": "Ask Attio",
+      "company": "Attio"
+    },
+    "sources": [
+      {
+        "id": "HSVVMgExV9U",
+        "film": "Ask Attio",
+        "creator": "Attio",
+        "page": "/films/HSVVMgExV9U/",
+        "video": "https://www.youtube.com/watch?v=HSVVMgExV9U",
+        "startFrame": 714,
+        "endFrame": 849,
+        "startSeconds": 23.823800000000002,
+        "endSeconds": 28.361666666666668,
+        "title": "Ask Attio",
+        "company": "Attio"
+      }
+    ],
+    "appearance": [
+      "Minimal",
+      "Monochrome"
+    ],
+    "motion": [
+      "Slide"
+    ],
+    "roles": [
+      "Explainer"
+    ],
+    "format": "canvas",
+    "fps": 29.97002997002997,
+    "frames": 136,
+    "posterFrame": 88,
+    "poster": "/component-previews/scrolling-data-ruler-extended.png",
+    "preview": "/components/scrolling-data-ruler-extended/",
+    "tier": "pro",
+    "clip": "/component-previews/scrolling-data-ruler-extended.mp4",
+    "useCases": [
+      "Introduce record labels one by one before accelerating through the list"
+    ],
+    "presets": [
+      {
+        "id": "core",
+        "name": "Scrolling records",
+        "tier": "pro",
+        "clip": "/component-previews/scrolling-data-ruler-extended.mp4"
+      },
+      {
+        "id": "full-sequence",
+        "name": "Full film sequence",
+        "tier": "pro",
+        "frames": 192,
+        "source": {
+          "startFrame": 666,
+          "endFrame": 857,
+          "startSeconds": 22.2222,
+          "endSeconds": 28.6286
+        },
+        "clip": "/component-previews/scrolling-data-ruler-extended--full-sequence.mp4"
+      }
+    ]
+  },
+  {
     "id": "security-scan-shield-reveal",
     "name": "Security Scan Shield Reveal",
     "type": "Security indicator",
@@ -8109,6 +8721,77 @@
     "clip": "/component-previews/security-scan-shield-reveal.mp4",
     "useCases": [
       "Show a security scan finishing with a protected state"
+    ]
+  },
+  {
+    "id": "seo-panel-search-preview",
+    "name": "SEO Panel Updates Its Search Preview",
+    "type": "Search preview",
+    "category": "Product UI & Devices",
+    "description": "A shadowed SEO Settings panel slides in over the site's pages in front of a fanned deck of offset copies. Its title tag and meta description are then erased and retyped, and the white search result preview updates with them. The URL comes from the selected page and the title and description from that page's matched metadata.",
+    "tags": [
+      "search preview",
+      "seo",
+      "meta description",
+      "title tag",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1279,
+      "endFrame": 1318,
+      "startSeconds": 53.291666666666664,
+      "endSeconds": 54.916666666666664,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1279,
+        "endFrame": 1318,
+        "startSeconds": 53.291666666666664,
+        "endSeconds": 54.916666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Stacked settings panel",
+      "Search result preview",
+      "Form fields",
+      "Dimmed page grid backdrop"
+    ],
+    "motion": [
+      "Slide over deck",
+      "Focus pull",
+      "Live retype"
+    ],
+    "roles": [
+      "Search preview",
+      "Settings panel",
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 54,
+    "posterFrame": 50,
+    "poster": "/component-previews/seo-panel-search-preview.png",
+    "preview": "/components/seo-panel-search-preview/",
+    "tier": "pro",
+    "clip": "/component-previews/seo-panel-search-preview.mp4",
+    "useCases": [
+      "Retype a page's title tag and meta description while its search result preview updates"
     ]
   },
   {
@@ -8304,6 +8987,76 @@
     ]
   },
   {
+    "id": "site-page-grid-pull-back",
+    "name": "Pull Back Over a Grid of Site Pages",
+    "type": "Page grid reveal",
+    "category": "Product UI & Devices",
+    "description": "A 2 × 2 grid of dark, readable site pages, each under a title tab, arrives from a soft blur close up at about 1.8× while the camera pulls back with a long deceleration and settles on the whole set.",
+    "tags": [
+      "site pages",
+      "page grid",
+      "pull back",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1252,
+      "endFrame": 1279,
+      "startSeconds": 52.166666666666664,
+      "endSeconds": 53.291666666666664,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1252,
+        "endFrame": 1279,
+        "startSeconds": 52.166666666666664,
+        "endSeconds": 53.291666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Dark site pages",
+      "Title tabs",
+      "2 × 2 grid",
+      "Soft shadows"
+    ],
+    "motion": [
+      "Blur to focus",
+      "Pull back",
+      "Settle"
+    ],
+    "roles": [
+      "Page grid reveal",
+      "Site overview",
+      "Scene"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 60,
+    "posterFrame": 56,
+    "poster": "/component-previews/site-page-grid-pull-back.png",
+    "preview": "/components/site-page-grid-pull-back/",
+    "tier": "pro",
+    "clip": "/component-previews/site-page-grid-pull-back.mp4",
+    "useCases": [
+      "Pull back over a grid of a site's pages to show the whole site at once"
+    ]
+  },
+  {
     "id": "split-action-button-reveal",
     "name": "Split Action Button Reveal",
     "type": "Button reveal",
@@ -8488,6 +9241,218 @@
     ]
   },
   {
+    "id": "team-thread-above-reply-box",
+    "name": "Team Thread Rises Above a Reply Box",
+    "type": "Chat thread",
+    "category": "Agents & Prompts",
+    "description": "A frosted reply box settles at the bottom of a chat thread while the editor behind falls into a heavy blur. The page comments that match the chosen page and status rise one by one above it, each with avatar, author, time and wrapped text, the agent signs off, and a follow-up types into the reply box.",
+    "tags": [
+      "chat thread",
+      "comments",
+      "reply box",
+      "focus pull",
+      "overlay",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1440,
+      "endFrame": 1593,
+      "startSeconds": 60,
+      "endSeconds": 66.375,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1440,
+        "endFrame": 1593,
+        "startSeconds": 60,
+        "endSeconds": 66.375,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Reply box",
+      "Message rows",
+      "Avatars",
+      "Blurred editor backdrop"
+    ],
+    "motion": [
+      "Frosted arrival",
+      "Dock",
+      "Rising messages",
+      "Focus pull",
+      "Zoom out",
+      "Typing"
+    ],
+    "roles": [
+      "Chat thread",
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 165,
+    "posterFrame": 132,
+    "poster": "/component-previews/team-thread-above-reply-box.png",
+    "preview": "/components/team-thread-above-reply-box/",
+    "tier": "pro",
+    "clip": "/component-previews/team-thread-above-reply-box.mp4",
+    "useCases": [
+      "Bring a page's matching comments into a team chat thread above a reply box"
+    ]
+  },
+  {
+    "id": "template-slots-take-bindings",
+    "name": "Template Slots Take Bindings",
+    "type": "Template binding",
+    "category": "Product UI & Devices",
+    "description": "A builder window cuts in and pushes into a tilted 3D view of a template page. The nav and breadcrumb chips fade up, the Heading and Paragraph slots insert as hatched blocks and turn into dashed binding outlines with a Heading chip, then the image slot does the same and the bound template holds.",
+    "tags": [
+      "cms binding",
+      "template",
+      "builder",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 651,
+      "endFrame": 684,
+      "startSeconds": 27.125,
+      "endSeconds": 28.5,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 651,
+        "endFrame": 684,
+        "startSeconds": 27.125,
+        "endSeconds": 28.5,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Builder window",
+      "3D tilt",
+      "Hatched insert",
+      "Dashed binding outline",
+      "Element chip"
+    ],
+    "motion": [
+      "Cut in",
+      "Perspective push",
+      "Insert",
+      "Bind",
+      "Hold"
+    ],
+    "roles": [
+      "Template binding",
+      "Scene",
+      "Site builder"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 48,
+    "posterFrame": 40,
+    "poster": "/component-previews/template-slots-take-bindings.png",
+    "preview": "/components/template-slots-take-bindings/",
+    "tier": "pro",
+    "clip": "/component-previews/template-slots-take-bindings.mp4",
+    "useCases": [
+      "Turn a template page's placeholder slots into dashed data bindings"
+    ]
+  },
+  {
+    "id": "terminal-argument-highlighter",
+    "name": "Terminal Argument Highlighter",
+    "type": "Command input",
+    "category": "Product UI & Devices",
+    "description": "A terminal types a command in steps, pulls back to fit its arguments and moves the selection from the remote to the branch.",
+    "tags": [
+      "terminal",
+      "git",
+      "command line",
+      "argument",
+      "selection",
+      "pro"
+    ],
+    "source": {
+      "id": "FXLmWojBELE",
+      "film": "Build it your way with Base44",
+      "creator": "Base44",
+      "page": "/films/FXLmWojBELE/",
+      "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
+      "startFrame": 583,
+      "endFrame": 624,
+      "startSeconds": 23.32,
+      "endSeconds": 25,
+      "title": "Build it your way with Base44",
+      "company": "Base44"
+    },
+    "sources": [
+      {
+        "id": "FXLmWojBELE",
+        "film": "Build it your way with Base44",
+        "creator": "Base44",
+        "page": "/films/FXLmWojBELE/",
+        "video": "https://www.youtube.com/watch?v=FXLmWojBELE",
+        "startFrame": 583,
+        "endFrame": 624,
+        "startSeconds": 23.32,
+        "endSeconds": 25,
+        "title": "Build it your way with Base44",
+        "company": "Base44"
+      }
+    ],
+    "appearance": [
+      "Dark UI",
+      "Typography"
+    ],
+    "motion": [
+      "Typing",
+      "Camera zoom"
+    ],
+    "roles": [
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 65,
+    "posterFrame": 40,
+    "poster": "/component-previews/terminal-argument-highlighter.png",
+    "preview": "/components/terminal-argument-highlighter/",
+    "tier": "pro",
+    "clip": "/component-previews/terminal-argument-highlighter.mp4",
+    "useCases": [
+      "Show which remote and branch a deployment command targets"
+    ]
+  },
+  {
     "id": "three-step-travel-workflow",
     "name": "Three-step Travel Workflow",
     "type": "Workflow diagram",
@@ -8559,6 +9524,78 @@
     ]
   },
   {
+    "id": "tilted-preview-card-rise",
+    "name": "Tilted Preview Card Rise",
+    "type": "Card entrance",
+    "category": "Product UI & Devices",
+    "description": "A dark design board turned in 3D perspective rises out of a blur in front of a ghosted chapter title and settles at a tilt. It shows a preview of the site, with its heading and a credit card, over a footer with the brand, an edit time and a small badge. It leaves room for a prompt box to land on top.",
+    "tags": [
+      "design board",
+      "design import",
+      "card entrance",
+      "3D card",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 157,
+      "endFrame": 193,
+      "startSeconds": 6.541666666666667,
+      "endSeconds": 8.041666666666666,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 157,
+        "endFrame": 193,
+        "startSeconds": 6.541666666666667,
+        "endSeconds": 8.041666666666666,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "3D design board",
+      "Site preview",
+      "Ghosted title",
+      "Soft shadow",
+      "Word-by-word caption",
+      "Brand badges"
+    ],
+    "motion": [
+      "Rise and focus",
+      "Turn in perspective",
+      "Settle"
+    ],
+    "roles": [
+      "Overlay",
+      "Design board"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 58,
+    "posterFrame": 36,
+    "poster": "/component-previews/tilted-preview-card-rise.png",
+    "preview": "/components/tilted-preview-card-rise/",
+    "tier": "pro",
+    "clip": "/component-previews/tilted-preview-card-rise.mp4",
+    "useCases": [
+      "Raise a tilted design preview card out of a blur to set up a build request"
+    ]
+  },
+  {
     "id": "timecoded-review-comment-pins",
     "name": "Timecoded Review Comment Pins",
     "type": "Timeline annotation",
@@ -8619,6 +9656,141 @@
     "clip": "/component-previews/timecoded-review-comment-pins.mp4",
     "useCases": [
       "Show reviewers leaving feedback at specific moments in a cut"
+    ]
+  },
+  {
+    "id": "two-line-title-in-selection-bounds",
+    "name": "Two Line Title in Selection Bounds",
+    "type": "Title entrance",
+    "category": "Kinetic Typography",
+    "description": "A word sharpens out of a blur inside a selection box, then shrinks as a second line arrives in a frosted box that softens the line above. A blue element chip and an emphasis glow light the second line while the caption builds word by word.",
+    "tags": [
+      "title entrance",
+      "chapter title",
+      "blur reveal",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 107,
+      "endFrame": 156,
+      "startSeconds": 4.458333333333333,
+      "endSeconds": 6.541666666666667,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 107,
+        "endFrame": 156,
+        "startSeconds": 4.458333333333333,
+        "endSeconds": 6.541666666666667,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Selection bounds",
+      "Frosted overlap",
+      "Element chip",
+      "Emphasis glow"
+    ],
+    "motion": [
+      "Blur to focus",
+      "Settle",
+      "Glow",
+      "Word build"
+    ],
+    "roles": [
+      "Title entrance",
+      "Chapter title",
+      "Scene"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 62,
+    "posterFrame": 40,
+    "poster": "/component-previews/two-line-title-in-selection-bounds.png",
+    "preview": "/components/two-line-title-in-selection-bounds/",
+    "tier": "pro",
+    "clip": "/component-previews/two-line-title-in-selection-bounds.mp4",
+    "useCases": [
+      "Open a chapter with a title that sharpens inside selection boxes, then lights its second line with a chip and glow"
+    ]
+  },
+  {
+    "id": "unread-question-inbox-stack",
+    "name": "Unread Question Inbox Stack",
+    "type": "Notification stack",
+    "category": "Agents & Prompts",
+    "description": "Three incoming questions stack under an unread badge while a reply marker sweeps across the first message.",
+    "tags": [
+      "unread count",
+      "support queue",
+      "messages",
+      "inbox",
+      "pro"
+    ],
+    "source": {
+      "id": "yrEic418kjg",
+      "film": "Meet Custom Agents",
+      "creator": "Notion",
+      "page": "/films/yrEic418kjg/",
+      "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+      "startFrame": 1050,
+      "endFrame": 1091,
+      "startSeconds": 35,
+      "endSeconds": 36.4,
+      "title": "Meet Custom Agents",
+      "company": "Notion"
+    },
+    "sources": [
+      {
+        "id": "yrEic418kjg",
+        "film": "Meet Custom Agents",
+        "creator": "Notion",
+        "page": "/films/yrEic418kjg/",
+        "video": "https://www.youtube.com/watch?v=yrEic418kjg",
+        "startFrame": 1050,
+        "endFrame": 1091,
+        "startSeconds": 35,
+        "endSeconds": 36.4,
+        "title": "Meet Custom Agents",
+        "company": "Notion"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Cards"
+    ],
+    "motion": [
+      "Stack",
+      "Slide"
+    ],
+    "roles": [
+      "Status feedback"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 72,
+    "posterFrame": 44,
+    "poster": "/component-previews/unread-question-inbox-stack.png",
+    "preview": "/components/unread-question-inbox-stack/",
+    "tier": "pro",
+    "clip": "/component-previews/unread-question-inbox-stack.mp4",
+    "useCases": [
+      "Show customer questions arriving in a shared inbox"
     ]
   },
   {

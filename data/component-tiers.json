@@ -409,5 +409,21 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "two-line-title-in-selection-bounds": "pro",
+  "analytics-dashboard-swing-in": "pro",
+  "answer-bubbles-over-focus-pull": "pro",
+  "bound-page-reveal": "pro",
+  "builder-opens-and-builds-nav": "pro",
+  "builder-pulls-back-to-finished-page": "pro",
+  "change-digest-above-prompt": "pro",
+  "cms-item-editor-fills-fields": "pro",
+  "heading-types-in-element-selection": "pro",
+  "pricing-page-swing-in": "pro",
+  "prompt-composer-lands-and-types": "pro",
+  "seo-panel-search-preview": "pro",
+  "site-page-grid-pull-back": "pro",
+  "team-thread-above-reply-box": "pro",
+  "template-slots-take-bindings": "pro",
+  "tilted-preview-card-rise": "pro"
 }
