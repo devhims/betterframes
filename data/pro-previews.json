@@ -8767,5 +8767,453 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "collection-record-to-bound-page",
+    "name": "Collection Record to Bound Page",
+    "type": "CMS binding",
+    "category": "Product UI & Devices",
+    "description": "The selected record exposes the actual mapped fields before its title, body, plate and CTA appear on the styled page. Field names and the record are editable.",
+    "tags": [
+      "cms binding",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 543,
+      "endFrame": 847,
+      "startSeconds": 22.625,
+      "endSeconds": 35.333333333333336,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 543,
+        "endFrame": 847,
+        "startSeconds": 22.625,
+        "endSeconds": 35.333333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Editable site",
+      "Context panel"
+    ],
+    "motion": [
+      "Request",
+      "Bind",
+      "Preview"
+    ],
+    "roles": [
+      "CMS binding"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 305,
+    "posterFrame": 235,
+    "poster": "/component-previews/collection-record-to-bound-page.png",
+    "preview": "/components/collection-record-to-bound-page/",
+    "tier": "pro",
+    "clip": "/component-previews/collection-record-to-bound-page.mp4",
+    "useCases": [
+      "Show how a selected content record supplies the fields of a designed page"
+    ]
+  },
+  {
+    "id": "design-board-to-built-page",
+    "name": "Design Board to Built Page",
+    "type": "Design import",
+    "category": "Product UI & Devices",
+    "description": "A tilted source board and the finished page share the same artwork, headline and CTA. The site camera moves across the element bounds and settles on the assembled design.",
+    "tags": [
+      "design import",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 157,
+      "endFrame": 498,
+      "startSeconds": 6.541666666666667,
+      "endSeconds": 20.791666666666668,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 157,
+        "endFrame": 498,
+        "startSeconds": 6.541666666666667,
+        "endSeconds": 20.791666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Editable site",
+      "Context panel"
+    ],
+    "motion": [
+      "Attach",
+      "Inspect",
+      "Assemble"
+    ],
+    "roles": [
+      "Design import"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 342,
+    "posterFrame": 280,
+    "poster": "/component-previews/design-board-to-built-page.png",
+    "preview": "/components/design-board-to-built-page/",
+    "tier": "pro",
+    "clip": "/component-previews/design-board-to-built-page.mp4",
+    "useCases": [
+      "Carry a selected page design through a request into the staged site canvas"
+    ]
+  },
+  {
+    "id": "page-comment-digest-to-team-room",
+    "name": "Page Comment Digest to Team Room",
+    "type": "Comment handoff",
+    "category": "Product UI & Devices",
+    "description": "A request highlights comments from the chosen page and status. The destination room receives that same set, retaining author and comment text.",
+    "tags": [
+      "comment handoff",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1356,
+      "endFrame": 1592,
+      "startSeconds": 56.5,
+      "endSeconds": 66.375,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1356,
+        "endFrame": 1592,
+        "startSeconds": 56.5,
+        "endSeconds": 66.375,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Editable site",
+      "Context panel"
+    ],
+    "motion": [
+      "Request",
+      "Collect",
+      "Post"
+    ],
+    "roles": [
+      "Comment handoff"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 237,
+    "posterFrame": 215,
+    "poster": "/component-previews/page-comment-digest-to-team-room.png",
+    "preview": "/components/page-comment-digest-to-team-room/",
+    "tier": "pro",
+    "clip": "/component-previews/page-comment-digest-to-team-room.mp4",
+    "useCases": [
+      "Send only the matching page comments into a named team room"
+    ]
+  },
+  {
+    "id": "page-metadata-to-search-snippet",
+    "name": "Page Metadata to Search Snippet",
+    "type": "Search preview",
+    "category": "Product UI & Devices",
+    "description": "The selected page supplies the URL path while its matched metadata record supplies the title and description. The search result lands over the site pages.",
+    "tags": [
+      "search preview",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1150,
+      "endFrame": 1317,
+      "startSeconds": 47.916666666666664,
+      "endSeconds": 54.916666666666664,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1150,
+        "endFrame": 1317,
+        "startSeconds": 47.916666666666664,
+        "endSeconds": 54.916666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Editable site",
+      "Context panel"
+    ],
+    "motion": [
+      "Scope",
+      "Select",
+      "Preview"
+    ],
+    "roles": [
+      "Search preview"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 168,
+    "posterFrame": 163,
+    "poster": "/component-previews/page-metadata-to-search-snippet.png",
+    "preview": "/components/page-metadata-to-search-snippet/",
+    "tier": "pro",
+    "clip": "/component-previews/page-metadata-to-search-snippet.mp4",
+    "useCases": [
+      "Resolve the requested page and show how its metadata appears in a search result"
+    ]
+  },
+  {
+    "id": "page-revision-digest-by-date",
+    "name": "Page Revision Digest by Date",
+    "type": "Scoped revision history",
+    "category": "Product UI & Devices",
+    "description": "Author, date, changed field and old and new values remain attached to their page. Events on a different page or outside the half-open date interval stay out of the response.",
+    "tags": [
+      "scoped revision history",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 904,
+      "endFrame": 1102,
+      "startSeconds": 37.666666666666664,
+      "endSeconds": 45.958333333333336,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 904,
+        "endFrame": 1102,
+        "startSeconds": 37.666666666666664,
+        "endSeconds": 45.958333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Editable site",
+      "Context panel"
+    ],
+    "motion": [
+      "Scope",
+      "Read",
+      "Attribute"
+    ],
+    "roles": [
+      "Scoped revision history"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 199,
+    "posterFrame": 143,
+    "poster": "/component-previews/page-revision-digest-by-date.png",
+    "preview": "/components/page-revision-digest-by-date/",
+    "tier": "pro",
+    "clip": "/component-previews/page-revision-digest-by-date.mp4",
+    "useCases": [
+      "Summarize the edits to one page inside an explicit time window"
+    ]
+  },
+  {
+    "id": "period-chart-to-performance-answer",
+    "name": "Period Chart to Performance Answer",
+    "type": "Analytics comparison",
+    "category": "Product UI & Devices",
+    "description": "The plotted periods share a scale. Their totals drive a readable period-over-period change, with separate responses for zero baselines and unequal sample counts.",
+    "tags": [
+      "analytics comparison",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 1641,
+      "endFrame": 1909,
+      "startSeconds": 68.375,
+      "endSeconds": 79.58333333333333,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1641,
+        "endFrame": 1909,
+        "startSeconds": 68.375,
+        "endSeconds": 79.58333333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Editable site",
+      "Context panel"
+    ],
+    "motion": [
+      "Ask",
+      "Compare",
+      "Answer"
+    ],
+    "roles": [
+      "Analytics comparison"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 269,
+    "posterFrame": 196,
+    "poster": "/component-previews/period-chart-to-performance-answer.png",
+    "preview": "/components/period-chart-to-performance-answer/",
+    "tier": "pro",
+    "clip": "/component-previews/period-chart-to-performance-answer.mp4",
+    "useCases": [
+      "Answer a performance question from the exact two series shown in the plot"
+    ]
+  },
+  {
+    "id": "two-line-title-in-selection-bounds",
+    "name": "Two Line Title in Selection Bounds",
+    "type": "Title entrance",
+    "category": "Kinetic Typography",
+    "description": "Two lines rise inside their own measured bounds. A moving highlight traverses the second line and clears. Both lines share a type size adapted to the longer replacement.",
+    "tags": [
+      "title entrance",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "GPUpvxQ-_NU",
+      "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "creator": "Webflow",
+      "page": "/films/GPUpvxQ-_NU/",
+      "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+      "startFrame": 107,
+      "endFrame": 156,
+      "startSeconds": 4.458333333333333,
+      "endSeconds": 6.541666666666667,
+      "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+      "company": "Webflow"
+    },
+    "sources": [
+      {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 107,
+        "endFrame": 156,
+        "startSeconds": 4.458333333333333,
+        "endSeconds": 6.541666666666667,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      }
+    ],
+    "appearance": [
+      "Measured bounds",
+      "Color sweep"
+    ],
+    "motion": [
+      "Rise",
+      "Sweep",
+      "Hold"
+    ],
+    "roles": [
+      "Title entrance"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 50,
+    "posterFrame": 30,
+    "poster": "/component-previews/two-line-title-in-selection-bounds.png",
+    "preview": "/components/two-line-title-in-selection-bounds/",
+    "tier": "pro",
+    "clip": "/component-previews/two-line-title-in-selection-bounds.mp4",
+    "useCases": [
+      "Set a two-line chapter title in separate measure boxes as a color sweep underlines the second line"
+    ]
   }
 ]

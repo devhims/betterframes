@@ -411,6 +411,22 @@
     ]
   },
   {
+    "id": "GPUpvxQ-_NU",
+    "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+    "company": "Webflow",
+    "page": "/films/GPUpvxQ-_NU/",
+    "scope": "Source shot review",
+    "components": [
+      "collection-record-to-bound-page",
+      "design-board-to-built-page",
+      "page-comment-digest-to-team-room",
+      "page-metadata-to-search-snippet",
+      "page-revision-digest-by-date",
+      "period-chart-to-performance-answer",
+      "two-line-title-in-selection-bounds"
+    ]
+  },
+  {
     "id": "yrEic418kjg",
     "title": "Meet Custom Agents: Your 24/7 AI Team",
     "company": "Notion",

@@ -569,5 +569,143 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "GPUpvxQ-_NU": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.458333333333333,
+        "name": "Publisher and release name",
+        "decision": "Skip",
+        "note": "The identity and release wording introduce the publisher."
+      },
+      {
+        "start": 4.458333333333333,
+        "end": 6.541666666666667,
+        "name": "Two Line Title in Selection Bounds",
+        "decision": "Built",
+        "note": "Two lines rise inside their own measured bounds. A moving highlight traverses the second line and clears. Both lines share a type size adapted to the longer replacement.",
+        "preview": "/components/two-line-title-in-selection-bounds/",
+        "pick": true,
+        "editorialUse": "Set a two-line chapter title in separate measure boxes as a color sweep underlines the second line",
+        "closestMatch": "Masked Text Reveal"
+      },
+      {
+        "start": 6.541666666666667,
+        "end": 20.791666666666668,
+        "name": "Design Board to Built Page",
+        "decision": "Built",
+        "note": "A tilted source board and the finished page share the same artwork, headline and CTA. The site camera moves across the element bounds and settles on the assembled design.",
+        "preview": "/components/design-board-to-built-page/",
+        "pick": true,
+        "editorialUse": "Carry a selected page design through a request into the staged site canvas",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 20.791666666666668,
+        "end": 22.625,
+        "name": "Brand chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment repeats with a different qualifier."
+      },
+      {
+        "start": 22.625,
+        "end": 35.333333333333336,
+        "name": "Collection Record to Bound Page",
+        "decision": "Built",
+        "note": "The selected record exposes the actual mapped fields before its title, body, plate and CTA appear on the styled page. Field names and the record are editable.",
+        "preview": "/components/collection-record-to-bound-page/",
+        "pick": true,
+        "editorialUse": "Show how a selected content record supplies the fields of a designed page",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 35.333333333333336,
+        "end": 37.666666666666664,
+        "name": "Control chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment carries the site-history chapter."
+      },
+      {
+        "start": 37.666666666666664,
+        "end": 45.958333333333336,
+        "name": "Page Revision Digest by Date",
+        "decision": "Built",
+        "note": "Author, date, changed field and old and new values remain attached to their page. Events on a different page or outside the half-open date interval stay out of the response.",
+        "preview": "/components/page-revision-digest-by-date/",
+        "pick": true,
+        "editorialUse": "Summarize the edits to one page inside an explicit time window",
+        "closestMatch": "Agent Tool Activity Log"
+      },
+      {
+        "start": 45.958333333333336,
+        "end": 47.916666666666664,
+        "name": "Search visibility chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment introduces the search scene."
+      },
+      {
+        "start": 47.916666666666664,
+        "end": 54.916666666666664,
+        "name": "Page Metadata to Search Snippet",
+        "decision": "Built",
+        "note": "The selected page supplies the URL path while its matched metadata record supplies the title and description. The search result lands over the site pages.",
+        "preview": "/components/page-metadata-to-search-snippet/",
+        "pick": true,
+        "editorialUse": "Resolve the requested page and show how its metadata appears in a search result",
+        "closestMatch": "Website Showcase Grid"
+      },
+      {
+        "start": 54.916666666666664,
+        "end": 56.5,
+        "name": "Collaboration chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment introduces the team request."
+      },
+      {
+        "start": 56.5,
+        "end": 66.375,
+        "name": "Page Comment Digest to Team Room",
+        "decision": "Built",
+        "note": "A request highlights comments from the chosen page and status. The destination room receives that same set, retaining author and comment text.",
+        "preview": "/components/page-comment-digest-to-team-room/",
+        "pick": true,
+        "editorialUse": "Send only the matching page comments into a named team room",
+        "closestMatch": "Document Summary and Status"
+      },
+      {
+        "start": 66.375,
+        "end": 68.375,
+        "name": "Performance chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment leads into the performance question."
+      },
+      {
+        "start": 68.375,
+        "end": 79.58333333333333,
+        "name": "Period Chart to Performance Answer",
+        "decision": "Built",
+        "note": "The plotted periods share a scale. Their totals drive a readable period-over-period change, with separate responses for zero baselines and unequal sample counts.",
+        "preview": "/components/period-chart-to-performance-answer/",
+        "pick": true,
+        "editorialUse": "Answer a performance question from the exact two series shown in the plot",
+        "closestMatch": "Analytics Dashboard Reveal"
+      },
+      {
+        "start": 79.58333333333333,
+        "end": 82.08333333333333,
+        "name": "Closing chapter line",
+        "decision": "Reuse",
+        "note": "The two-line selection bounds treatment closes the feature chapters with a different phrase."
+      },
+      {
+        "start": 82.08333333333333,
+        "end": 86.58333333333333,
+        "name": "Publisher lockup",
+        "decision": "Skip",
+        "note": "The final animation resolves to the publisher wordmark."
+      }
+    ]
   }
 }

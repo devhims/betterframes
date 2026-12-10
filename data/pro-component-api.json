@@ -1777,5 +1777,155 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "collection-record-to-bound-page": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "muted": "string",
+      "accent": "string",
+      "ink": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "collection": "string",
+      "records": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }[]",
+      "selected": "string",
+      "bindings": "{ heading: string; subtitle: string; cta: string; color: string; }",
+      "brand": "string",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "design-board-to-built-page": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "muted": "string",
+      "accent": "string",
+      "ink": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "designs": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }[]",
+      "selected": "string",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "page-comment-digest-to-team-room": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "muted": "string",
+      "accent": "string",
+      "ink": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "site": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }",
+      "state": "string",
+      "request": "string",
+      "room": "string",
+      "threads": "{ page: string; state: string; author: string; text: string; }[]",
+      "sent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "page-metadata-to-search-snippet": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "muted": "string",
+      "accent": "string",
+      "ink": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "pages": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; slug: string; }[]",
+      "selected": "string",
+      "origin": "string",
+      "metadata": "{ page: string; title: string; description: string; }[]",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "page-revision-digest-by-date": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "muted": "string",
+      "accent": "string",
+      "ink": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "site": "{ id: string; brand: string; heading: string; subtitle: string; cta: string; color: string; seed: number; }",
+      "from": "string",
+      "until": "string",
+      "request": "string",
+      "events": "{ page: string; date: string; author: string; field: string; before: string; after: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "period-chart-to-performance-answer": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "muted": "string",
+      "accent": "string",
+      "ink": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "metric": "string",
+      "current": "number[]",
+      "previous": "number[]",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "two-line-title-in-selection-bounds": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "muted": "string",
+      "accent": "string",
+      "ink": "string",
+      "edge": "string",
+      "transparent": "boolean",
+      "first": "string",
+      "second": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

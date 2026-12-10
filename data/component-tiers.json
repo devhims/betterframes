@@ -409,5 +409,12 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "collection-record-to-bound-page": "pro",
+  "design-board-to-built-page": "pro",
+  "page-comment-digest-to-team-room": "pro",
+  "page-metadata-to-search-snippet": "pro",
+  "page-revision-digest-by-date": "pro",
+  "period-chart-to-performance-answer": "pro",
+  "two-line-title-in-selection-bounds": "pro"
 }
