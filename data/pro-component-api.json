@@ -1777,5 +1777,123 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "banking-icon-with-particle-wake": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "image": "null",
+      "body": "string",
+      "fold": "string",
+      "wake": "string",
+      "path": "number[][]",
+      "trail": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "editor-changes-to-draft-pull-request": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "repo": "string",
+      "change": "{ id: string; title: string; branch: string; base: string; fileIds: string[]; number: number; }",
+      "files": "{ id: string; path: string; }[]",
+      "request": "string",
+      "submitted": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "entity-diagram-to-typed-model": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "entities": "{ id: string; name: string; fields: { name: string; type: string; }[]; }[]",
+      "links": "{ from: string; to: string; field: string; many: boolean; }[]",
+      "file": "string",
+      "request": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reviewed-diff-to-merge-receipt": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "change": "{ id: string; title: string; base: string; head: string; }",
+      "diff": "{ kind: string; line: string; }[]",
+      "review": "{ change: string; head: string; author: string; choice: string; text: string; }",
+      "checks": "{ head: string; name: string; state: string; }[]",
+      "clean": "boolean",
+      "merge": "boolean",
+      "deployed": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selected-issues-to-agent-assignment": {
+    "props": {
+      "ground": "string",
+      "panel": "string",
+      "paper": "string",
+      "ink": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "warm": "string",
+      "transparent": "boolean",
+      "repo": "string",
+      "issues": "{ id: number; title: string; owners: string[]; }[]",
+      "directory": "{ id: string; name: string; kind: string; }[]",
+      "selected": "number[]",
+      "assignee": "string",
+      "assign": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

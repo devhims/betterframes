@@ -569,5 +569,112 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "EPyyyB23NUU": {
+    "fps": 59.94005994005994,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.85285,
+        "name": "Banking Icon with Particle Wake",
+        "decision": "Built",
+        "note": "A folded-paper icon comes in low, holds near the center and banks toward its exit. Trail elements sample earlier positions of the same flight path. Supply a different path, colors or a decoded icon.",
+        "preview": "/components/banking-icon-with-particle-wake/",
+        "pick": true,
+        "editorialUse": "Bring a replaceable launch mark into frame, let it bank, then send it out along its own particle trail",
+        "closestMatch": "Mascot Card Orbit"
+      },
+      {
+        "start": 2.85285,
+        "end": 4.821483333333333,
+        "name": "Editor agent headline",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short editor introduction.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 4.821483333333333,
+        "end": 9.042366666666666,
+        "name": "Entity Diagram to Typed Model",
+        "decision": "Built",
+        "note": "The supplied entities remain visible beside the declarations. Scalar fields keep their types, one-to-many links become arrays and missing targets stay out of the generated model. The installed renderer exposes the same declarations as structured data.",
+        "preview": "/components/entity-diagram-to-typed-model/",
+        "pick": true,
+        "editorialUse": "Turn named diagram entities and relationship cardinality into readable model declarations",
+        "closestMatch": "Animated Code Editor"
+      },
+      {
+        "start": 9.042366666666666,
+        "end": 14.798116666666667,
+        "name": "IDE coverage and remote work chapter",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons supplies the software family. Masked Text Reveal supplies the two chapter lines.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 14.798116666666667,
+        "end": 20.003316666666667,
+        "name": "Editor Changes to Draft Pull Request",
+        "decision": "Built",
+        "note": "An editor request opens a numbered draft for the selected branch and base. The draft repeats the source file paths and title, while invalid or unsubmitted changes remain in the editor.",
+        "preview": "/components/editor-changes-to-draft-pull-request/",
+        "pick": true,
+        "editorialUse": "Carry the edited files and branch from an editor request into its draft change record",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 20.003316666666667,
+        "end": 21.938583333333334,
+        "name": "Delegate issues title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short chapter question.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 21.938583333333334,
+        "end": 27.9279,
+        "name": "Selected Issues to Agent Assignment",
+        "decision": "Built",
+        "note": "Multiple issue IDs are selected before the directory opens. The chosen person or agent is added only to selected issues. Existing owners persist, and an agent already on an issue appears once.",
+        "preview": "/components/selected-issues-to-agent-assignment/",
+        "pick": true,
+        "editorialUse": "Show which selected issues gain a second assignee while preserving the rest of the queue",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 27.9279,
+        "end": 34.6346,
+        "name": "Watch the build and task checklist",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the build chapter. Phased Task Checklist supplies the changing work steps keyed to the same change request.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 34.6346,
+        "end": 42.79275,
+        "name": "Reviewed Diff to Merge Receipt",
+        "decision": "Built",
+        "note": "The review is keyed to the change and its current revision. An approved review, passing checks and a clean base allow the illustrated merge. The final record distinguishes merge from deployment.",
+        "preview": "/components/reviewed-diff-to-merge-receipt/",
+        "pick": true,
+        "editorialUse": "Follow a diff through review, matching revision checks and merge while tracking deployment separately",
+        "closestMatch": "App Connection Checklist"
+      },
+      {
+        "start": 42.79275,
+        "end": 46.89685,
+        "name": "Agent release claim and return flight",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the claim. The opening icon flyby can be reversed with a new path for its return.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 46.89685,
+        "end": 50.2502,
+        "name": "Publisher and product signature",
+        "decision": "Skip",
+        "note": "The closing wordmark and site identify the source release."
+      }
+    ]
   }
 }

@@ -409,5 +409,10 @@
   "number-ticker": "free",
   "prompt-box": "free",
   "split-text": "free",
-  "typewriter": "free"
+  "typewriter": "free",
+  "banking-icon-with-particle-wake": "pro",
+  "editor-changes-to-draft-pull-request": "pro",
+  "entity-diagram-to-typed-model": "pro",
+  "reviewed-diff-to-merge-receipt": "pro",
+  "selected-issues-to-agent-assignment": "pro"
 }
