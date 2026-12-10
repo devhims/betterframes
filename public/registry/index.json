@@ -24807,6 +24807,153 @@
       ]
     },
     {
+      "id": "analytics-dashboard-swing-in",
+      "name": "Analytics Dashboard Swing In",
+      "type": "Analytics dashboard",
+      "category": "Product UI & Devices",
+      "description": "A dark analytics dashboard swings up tilted back in perspective. Its totals count up, and the blue gradient area and the dashed previous-period line morph into the data on a scale fitted to it. The camera then pulls back to the full layout as the time-on-page and top-events cards slide in, and the dashboard settles sharp, on the pose where the answer bubbles take over.",
+      "tags": [
+        "analytics",
+        "dashboard",
+        "area chart",
+        "count up",
+        "perspective",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1716,
+        "endFrame": 1792,
+        "startSeconds": 71.5,
+        "endSeconds": 74.66666666666667,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1716,
+          "endFrame": 1792,
+          "startSeconds": 71.5,
+          "endSeconds": 74.66666666666667,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Perspective dashboard",
+        "Gradient area chart",
+        "Dashed comparison line",
+        "Sparkline card",
+        "Bar list card"
+      ],
+      "motion": [
+        "Swing up",
+        "Count up",
+        "Chart morph",
+        "Pull back",
+        "Slide in",
+        "Settle"
+      ],
+      "roles": [
+        "Analytics dashboard",
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 88,
+      "posterFrame": 67,
+      "poster": "https://media.betterframes.dev/component-previews/analytics-dashboard-swing-in.d326c113e2c3feed5306.png",
+      "preview": "/components/analytics-dashboard-swing-in/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/analytics-dashboard-swing-in.7359afb60f34a095676d.mp4",
+      "useCases": [
+        "Swing an analytics dashboard into view as totals count up and the period chart draws"
+      ]
+    },
+    {
+      "id": "answer-bubbles-over-focus-pull",
+      "name": "Answer Bubbles Over Focus Pull",
+      "type": "Chat answer",
+      "category": "Agents & Prompts",
+      "description": "Three answer bubbles rise one after another as dark frosted glass and clear to white, each handing over to the next. The first states the period-over-period change worked out from the data, the second an engagement note, the third a follow-up offer. By default the analytics dashboard sits behind them and pulls out of focus as the first answer lands.",
+      "tags": [
+        "chat answer",
+        "agent reply",
+        "period over period",
+        "analytics",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1777,
+        "endFrame": 1910,
+        "startSeconds": 74.04166666666667,
+        "endSeconds": 79.58333333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1777,
+          "endFrame": 1910,
+          "startSeconds": 74.04166666666667,
+          "endSeconds": 79.58333333333333,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Answer bubble",
+        "Frosted glass",
+        "Copy and retry icons",
+        "Blurred dashboard backdrop"
+      ],
+      "motion": [
+        "Rise",
+        "Frost to white",
+        "Staggered lines",
+        "Hand over",
+        "Focus pull"
+      ],
+      "roles": [
+        "Chat answer",
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 145,
+      "posterFrame": 36,
+      "poster": "https://media.betterframes.dev/component-previews/answer-bubbles-over-focus-pull.262951727c279846c721.png",
+      "preview": "/components/answer-bubbles-over-focus-pull/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/answer-bubbles-over-focus-pull.d3ba576554c93832f6e0.mp4",
+      "useCases": [
+        "Answer a performance question in bubbles over a blurred dashboard, with the change worked out from the data"
+      ]
+    },
+    {
       "id": "audio-editor-tool-panel-transition",
       "name": "Audio Editor Tool Panel Transition",
       "type": "Audio editor",
@@ -25003,6 +25150,226 @@
       ]
     },
     {
+      "id": "bound-page-reveal",
+      "name": "Bound Page Reveal",
+      "type": "CMS binding",
+      "category": "Product UI & Devices",
+      "description": "The builder preview flashes to the bound page as the outgoing editor ghosts away. A light two-line heading, a grey subline and breadcrumb chips rise over a phone standing on a moonlit boulder, and the camera settles on the full-bleed page. The bindings decide which record fields fill the heading, subline, button and hero light.",
+      "tags": [
+        "cms binding",
+        "landing page",
+        "collection",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 786,
+        "endFrame": 848,
+        "startSeconds": 32.75,
+        "endSeconds": 35.333333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 786,
+          "endFrame": 848,
+          "startSeconds": 32.75,
+          "endSeconds": 35.333333333333336,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Bound landing page",
+        "Phone mock",
+        "Boulder stand-in",
+        "Element chip",
+        "Builder window"
+      ],
+      "motion": [
+        "Preview flash",
+        "Ghost out",
+        "Rise",
+        "Push in",
+        "Settle",
+        "Hold"
+      ],
+      "roles": [
+        "CMS binding",
+        "Page reveal",
+        "Builder scene"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 77,
+      "posterFrame": 66,
+      "poster": "https://media.betterframes.dev/component-previews/bound-page-reveal.5ab17e927e3698ec4039.png",
+      "preview": "/components/bound-page-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/bound-page-reveal.61c7aff884cf053aff7f.mp4",
+      "useCases": [
+        "Reveal a page whose heading, copy and button come from the bound record"
+      ]
+    },
+    {
+      "id": "builder-opens-and-builds-nav",
+      "name": "Builder Opens and Builds the Nav",
+      "type": "Product walkthrough",
+      "category": "Product UI & Devices",
+      "description": "A hard cut opens on a dark site builder under a grey wash: left toolbar, top bar with avatars and a dense Style panel. The camera eases out, the hero artwork lands on the canvas, then a decelerating 3D push-in reaches the Style panel as the navbar is selected. The nav builds item by item, then a turning whip pan swings onto the new logo and unwinds to rest as the selection clears.",
+      "tags": [
+        "site builder",
+        "navbar",
+        "style panel",
+        "camera move",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 291,
+        "endFrame": 370,
+        "startSeconds": 12.125,
+        "endSeconds": 15.416666666666666,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 291,
+          "endFrame": 370,
+          "startSeconds": 12.125,
+          "endSeconds": 15.416666666666666,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Site builder",
+        "Style panel",
+        "Element selection",
+        "Moonlit hero stand-in"
+      ],
+      "motion": [
+        "Hard cut in",
+        "Pull out",
+        "Turning camera push",
+        "Build in sequence",
+        "Whip pan",
+        "Settle"
+      ],
+      "roles": [
+        "Scene",
+        "Site builder"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 94,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/builder-opens-and-builds-nav.61057a2625ee36db9066.png",
+      "preview": "/components/builder-opens-and-builds-nav/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/builder-opens-and-builds-nav.e5146633907a0f3300f9.mp4",
+      "useCases": [
+        "Cut into a site builder and push in while the navigation builds under its selection"
+      ]
+    },
+    {
+      "id": "builder-pulls-back-to-finished-page",
+      "name": "Builder Pulls Back to the Finished Page",
+      "type": "Product walkthrough",
+      "category": "Product UI & Devices",
+      "description": "The camera pulls back from a close-up of a built page to the whole dark site builder as a credit card turns into place under a \"Credit Card\" selection. Then the canvas pushes in, the builder chrome slides away, and the finished landing page settles full frame: nav, a two-line heading, moonlit artwork, the tilted card and an email signup.",
+      "tags": [
+        "site builder",
+        "landing page",
+        "reveal",
+        "camera move",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 430,
+        "endFrame": 499,
+        "startSeconds": 17.916666666666668,
+        "endSeconds": 20.791666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 430,
+          "endFrame": 499,
+          "startSeconds": 17.916666666666668,
+          "endSeconds": 20.791666666666668,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Site builder",
+        "Dark landing page",
+        "3D credit card",
+        "Moonlit hero stand-in"
+      ],
+      "motion": [
+        "Pull back",
+        "3D card turn",
+        "Push in",
+        "Chrome slides off",
+        "Settle"
+      ],
+      "roles": [
+        "Scene",
+        "Site builder",
+        "Landing page"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 82,
+      "posterFrame": 76,
+      "poster": "https://media.betterframes.dev/component-previews/builder-pulls-back-to-finished-page.66639638138272426a8f.png",
+      "preview": "/components/builder-pulls-back-to-finished-page/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/builder-pulls-back-to-finished-page.193ca4c4cb397fdae1d8.mp4",
+      "useCases": [
+        "Pull back from the builder and settle on the finished landing page"
+      ]
+    },
+    {
       "id": "calendar-booking-blocks-reveal",
       "name": "Calendar Booking Blocks Reveal",
       "type": "Calendar grid",
@@ -25147,6 +25514,79 @@
             "endSeconds": 14.848166666666666
           }
         }
+      ]
+    },
+    {
+      "id": "change-digest-above-prompt",
+      "name": "Change Digest Rises Above the Prompt",
+      "type": "Agent answer",
+      "category": "Agents & Prompts",
+      "description": "Below a docked prompt box that holds a question about one page, answer lines rise one at a time: one per change made to that page inside a half-open date window, each with a check-circle icon and a bold author name. The stack settles just above the prompt, older lines ghost as new ones arrive, and an indented closing line ends it.",
+      "tags": [
+        "change log",
+        "revision history",
+        "agent answer",
+        "date window",
+        "overlay",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1016,
+        "endFrame": 1103,
+        "startSeconds": 42.333333333333336,
+        "endSeconds": 45.958333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1016,
+          "endFrame": 1103,
+          "startSeconds": 42.333333333333336,
+          "endSeconds": 45.958333333333336,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Docked prompt composer",
+        "Check-circle answer lines",
+        "Bold author names",
+        "Ghosted earlier lines"
+      ],
+      "motion": [
+        "Rising stack",
+        "Blur to focus",
+        "Ghosting",
+        "Settle"
+      ],
+      "roles": [
+        "Agent answer",
+        "Overlay",
+        "Scoped revision history"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 99,
+      "posterFrame": 86,
+      "poster": "https://media.betterframes.dev/component-previews/change-digest-above-prompt.42c2e081c393324750c8.png",
+      "preview": "/components/change-digest-above-prompt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/change-digest-above-prompt.fc9b592dfa0e9a9184b2.mp4",
+      "useCases": [
+        "Stack the changes made to a page in a date window above the prompt that asked for them"
       ]
     },
     {
@@ -25317,6 +25757,80 @@
       ]
     },
     {
+      "id": "cms-item-editor-fills-fields",
+      "name": "CMS Item Editor Fills Its Fields",
+      "type": "CMS editor",
+      "category": "Product UI & Devices",
+      "description": "A CMS item editor fades in on the tilted template, detaches and grows forward while the builder recedes. The bound heading and subtitle type in with blue focus outlines, image fields slide in with thumbnails, file sizes and Replace and Delete, then the editor shrinks back into the builder and holds.",
+      "tags": [
+        "cms",
+        "item editor",
+        "collection",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 684,
+        "endFrame": 786,
+        "startSeconds": 28.5,
+        "endSeconds": 32.75,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 684,
+          "endFrame": 786,
+          "startSeconds": 28.5,
+          "endSeconds": 32.75,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Item editor",
+        "Focus outline",
+        "Image fields",
+        "Builder window",
+        "3D tilt"
+      ],
+      "motion": [
+        "Fade in",
+        "Fly forward",
+        "Typing",
+        "Field insert",
+        "Pull back",
+        "Hold"
+      ],
+      "roles": [
+        "CMS editor",
+        "Field fill",
+        "Builder scene"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 117,
+      "posterFrame": 92,
+      "poster": "https://media.betterframes.dev/component-previews/cms-item-editor-fills-fields.8fd60e8e917e44498707.png",
+      "preview": "/components/cms-item-editor-fills-fields/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/cms-item-editor-fills-fields.490751046edb5577d6e1.mp4",
+      "useCases": [
+        "Fill a collection item's fields and images in a floating CMS editor"
+      ]
+    },
+    {
       "id": "code-mode-glow-switch",
       "name": "Code Mode Glow Switch",
       "type": "Toggle switch",
@@ -25440,80 +25954,6 @@
       "clip": "https://media.betterframes.dev/component-previews/collaborator-avatar-overflow.231148bc1b6a2b9c0230.mp4",
       "useCases": [
         "Show collaborators joining a shared report"
-      ]
-    },
-    {
-      "id": "collection-record-to-bound-page",
-      "name": "Collection Record to Bound Page",
-      "type": "CMS binding",
-      "category": "Product UI & Devices",
-      "description": "A prompt composer lands over a ghosted \"Build on brand\" title, types its request and attaches a PDF. The film cuts to a tilted builder template with dashed heading, paragraph and image slots, then flies into a dense CMS item editor where the bound fields type in and image fields arrive with blue focus outlines. It pulls back into the builder and lands on the finished page, where the bindings decide which record fields fill the heading, subline, button and hero light.",
-      "tags": [
-        "cms binding",
-        "collection",
-        "item editor",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 543,
-        "endFrame": 847,
-        "startSeconds": 22.625,
-        "endSeconds": 35.333333333333336,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 543,
-          "endFrame": 847,
-          "startSeconds": 22.625,
-          "endSeconds": 35.333333333333336,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Prompt composer",
-        "Ghosted chapter title",
-        "3D builder tilt",
-        "CMS item editor",
-        "Bound landing page"
-      ],
-      "motion": [
-        "Composer land",
-        "Typing",
-        "Perspective push",
-        "Fly-in",
-        "Field fill",
-        "Pull back",
-        "Settle"
-      ],
-      "roles": [
-        "CMS binding",
-        "Prompt to page"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 305,
-      "posterFrame": 290,
-      "poster": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.77248b4ef161ede6efd5.png",
-      "preview": "/components/collection-record-to-bound-page/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/collection-record-to-bound-page.c1616e344028116e4258.mp4",
-      "useCases": [
-        "Show how a selected content record supplies the fields of a designed page"
       ]
     },
     {
@@ -25740,77 +26180,6 @@
       "clip": "https://media.betterframes.dev/component-previews/custom-domain-publish-card.5c533f76ecf2f48f159d.mp4",
       "useCases": [
         "Demonstrate publishing a site to its own domain"
-      ]
-    },
-    {
-      "id": "design-board-to-built-page",
-      "name": "Design Board to Built Page",
-      "type": "Design import",
-      "category": "Product UI & Devices",
-      "description": "A tilted design board rises over a ghosted chapter title and a prompt composer lands on it and types the request. The shot cuts to a dark site builder, pushes into the canvas on a turning 3D camera while the nav, a typed heading, a paragraph and a signup form are built under element chips, pulls back to the whole page as a credit card turns into place, then pushes in until the finished landing page fills the frame.",
-      "tags": [
-        "design import",
-        "site builder",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 157,
-        "endFrame": 498,
-        "startSeconds": 6.541666666666667,
-        "endSeconds": 20.791666666666668,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 157,
-          "endFrame": 498,
-          "startSeconds": 6.541666666666667,
-          "endSeconds": 20.791666666666668,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "3D design board",
-        "Prompt composer",
-        "Site builder",
-        "Element chips",
-        "Dark landing page"
-      ],
-      "motion": [
-        "Rise and focus",
-        "Typing",
-        "Turning camera push",
-        "Pull back",
-        "Settle"
-      ],
-      "roles": [
-        "Design import",
-        "Product walkthrough"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 342,
-      "posterFrame": 318,
-      "poster": "https://media.betterframes.dev/component-previews/design-board-to-built-page.02b6136b64c25700b9f5.png",
-      "preview": "/components/design-board-to-built-page/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/design-board-to-built-page.de6ffbc476a933472f66.mp4",
-      "useCases": [
-        "Carry a selected page design through a request into the staged site canvas"
       ]
     },
     {
@@ -26072,6 +26441,80 @@
       "clip": "https://media.betterframes.dev/component-previews/greeting-and-briefing-composer.55b2d26ab054973ad539.mp4",
       "useCases": [
         "Introduce a briefing workspace and submit a question"
+      ]
+    },
+    {
+      "id": "heading-types-in-element-selection",
+      "name": "Heading Types in an Element Selection",
+      "type": "Product walkthrough",
+      "category": "Product UI & Devices",
+      "description": "Inside a dark site builder, a blue \"H1 Heading\" chip and selection box land on the page and the heading types itself with a caret. The camera glides down the page as a \"Paragraph\" selection types the subtitle, then a green \"Signup Form\" box appears and its email field and call to action rise into place.",
+      "tags": [
+        "site builder",
+        "heading",
+        "typing",
+        "element selection",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 370,
+        "endFrame": 430,
+        "startSeconds": 15.416666666666666,
+        "endSeconds": 17.916666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 370,
+          "endFrame": 430,
+          "startSeconds": 15.416666666666666,
+          "endSeconds": 17.916666666666668,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Site builder",
+        "Element chips",
+        "Selection boxes",
+        "Typed heading",
+        "Signup form",
+        "Moonlit hero stand-in"
+      ],
+      "motion": [
+        "Chip arrival",
+        "Typing",
+        "Camera glide",
+        "Rise in",
+        "Settle"
+      ],
+      "roles": [
+        "Scene",
+        "Site builder"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 75,
+      "posterFrame": 22,
+      "poster": "https://media.betterframes.dev/component-previews/heading-types-in-element-selection.87a2d4f3e2066401587b.png",
+      "preview": "/components/heading-types-in-element-selection/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/heading-types-in-element-selection.850278e3312368c77f92.mp4",
+      "useCases": [
+        "Type a heading, paragraph and form into place under element selection chips"
       ]
     },
     {
@@ -26359,14 +26802,16 @@
       ]
     },
     {
-      "id": "page-comment-digest-to-team-room",
-      "name": "Page Comment Digest to Team Room",
-      "type": "Comment handoff",
+      "id": "pricing-page-swing-in",
+      "name": "Pricing Page Swings In and Settles",
+      "type": "Page reveal",
       "category": "Product UI & Devices",
-      "description": "A chat-app composer lands over the ghosted chapter title and types a request for the page comments. The editor behind falls into a heavy blur while the matching comments rise one by one above a reply box, each with avatar, author, time and wrapped text, and the agent signs off.",
+      "description": "A full-width pricing page reaches full opacity within a few frames, then swings in rolled and pitched in strong perspective while scaling down, its two plan cards rising into place. It decelerates flat, the nav comes in with a gentle zoom-out, and a focus pull softens the page so an overlay can sit on it. Optional highlights mark changed elements on the page.",
       "tags": [
-        "comment handoff",
-        "chat thread",
+        "pricing page",
+        "page reveal",
+        "perspective",
+        "3d tilt",
         "focus pull",
         "launch film",
         "editable content",
@@ -26378,10 +26823,10 @@
         "creator": "Webflow",
         "page": "/films/GPUpvxQ-_NU/",
         "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 1356,
-        "endFrame": 1592,
-        "startSeconds": 56.5,
-        "endSeconds": 66.375,
+        "startFrame": 984,
+        "endFrame": 1016,
+        "startSeconds": 41,
+        "endSeconds": 42.333333333333336,
         "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
         "company": "Webflow"
       },
@@ -26392,208 +26837,58 @@
           "creator": "Webflow",
           "page": "/films/GPUpvxQ-_NU/",
           "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 1356,
-          "endFrame": 1592,
-          "startSeconds": 56.5,
-          "endSeconds": 66.375,
+          "startFrame": 984,
+          "endFrame": 1016,
+          "startSeconds": 41,
+          "endSeconds": 42.333333333333336,
           "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
           "company": "Webflow"
         }
       ],
       "appearance": [
-        "Chat composer",
-        "Ghosted chapter title",
-        "Blurred editor",
-        "Message rows",
-        "Reply box"
-      ],
-      "motion": [
-        "Composer landing",
-        "Typing",
-        "Pull back",
-        "Focus pull",
-        "Rising messages",
-        "Zoom out"
-      ],
-      "roles": [
-        "Comment handoff",
-        "Chat thread"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 237,
-      "posterFrame": 200,
-      "poster": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.f18c8e94cfeb5bf61e4e.png",
-      "preview": "/components/page-comment-digest-to-team-room/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/page-comment-digest-to-team-room.f34c673b1d20f24bb1b4.mp4",
-      "useCases": [
-        "Send only the matching page comments into a named team room"
-      ]
-    },
-    {
-      "id": "page-metadata-to-search-snippet",
-      "name": "Page Metadata to Search Snippet",
-      "type": "Search preview",
-      "category": "Product UI & Devices",
-      "description": "The prompt composer lands over a ghosted chapter title and types a request, the ground lifts to a cold moonlit grey, then the camera pulls back over a 2 × 2 grid of dark site pages. A shadowed SEO Settings panel slides in front of a deck of offset copies, and its title tag and meta description are retyped while the white search preview updates with them. The URL comes from the selected page and the title and description from its matched metadata.",
-      "tags": [
-        "search preview",
-        "seo",
-        "meta description",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 1150,
-        "endFrame": 1317,
-        "startSeconds": 47.916666666666664,
-        "endSeconds": 54.916666666666664,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 1150,
-          "endFrame": 1317,
-          "startSeconds": 47.916666666666664,
-          "endSeconds": 54.916666666666664,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Ghosted title in selection boxes",
-        "Floating prompt composer",
-        "Dark site page grid",
-        "Stacked settings panel",
-        "Search result preview"
-      ],
-      "motion": [
-        "Scale in",
-        "Typing",
-        "Light lift",
-        "Pull back",
-        "Slide over deck",
-        "Focus pull",
-        "Live retype"
-      ],
-      "roles": [
-        "Search preview",
-        "Chapter opening",
-        "Prompt composer"
-      ],
-      "format": "canvas",
-      "fps": 24,
-      "frames": 168,
-      "posterFrame": 162,
-      "poster": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.8755f568ecd7d01a729d.png",
-      "preview": "/components/page-metadata-to-search-snippet/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/page-metadata-to-search-snippet.903efdbb298be616a640.mp4",
-      "useCases": [
-        "Resolve the requested page and show how its metadata appears in a search result"
-      ]
-    },
-    {
-      "id": "page-revision-digest-by-date",
-      "name": "Page Revision Digest by Date",
-      "type": "Scoped revision history",
-      "category": "Product UI & Devices",
-      "description": "A prompt composer lands over a ghosted chapter title and types a question about one page. A full-width pricing page tilts up into view, settles, then slips into a soft focus blur while the composer stays sharp. Answer lines rise above the composer, one per change made to that page inside a half-open date window, each with a check icon and a bold author name, and the page marks each changed element as its line arrives. Older lines ghost as new ones arrive and a closing line ends the stack.",
-      "tags": [
-        "scoped revision history",
-        "change log",
-        "agent answer",
-        "pricing page",
-        "launch film",
-        "editable content",
-        "pro"
-      ],
-      "source": {
-        "id": "GPUpvxQ-_NU",
-        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "creator": "Webflow",
-        "page": "/films/GPUpvxQ-_NU/",
-        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-        "startFrame": 904,
-        "endFrame": 1102,
-        "startSeconds": 37.666666666666664,
-        "endSeconds": 45.958333333333336,
-        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-        "company": "Webflow"
-      },
-      "sources": [
-        {
-          "id": "GPUpvxQ-_NU",
-          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "creator": "Webflow",
-          "page": "/films/GPUpvxQ-_NU/",
-          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
-          "startFrame": 904,
-          "endFrame": 1102,
-          "startSeconds": 37.666666666666664,
-          "endSeconds": 45.958333333333336,
-          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
-          "company": "Webflow"
-        }
-      ],
-      "appearance": [
-        "Prompt composer",
-        "Ghosted chapter title",
         "Perspective pricing page",
+        "Plan cards",
+        "Dark cold gradient",
         "Focus blur",
-        "Check-circle answer lines",
         "Element highlights"
       ],
       "motion": [
-        "Scale in",
-        "Typing",
-        "Perspective tilt",
-        "Settle",
-        "Focus pull",
-        "Rising stack",
-        "Ghosting"
+        "Perspective swing",
+        "Roll settle",
+        "Scale down",
+        "Rise",
+        "Zoom out",
+        "Focus pull"
       ],
       "roles": [
-        "Scoped revision history",
-        "Agent answer",
-        "Chapter opening"
+        "Page reveal",
+        "Scene",
+        "Pricing page"
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 199,
-      "posterFrame": 182,
-      "poster": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.2bb4c3558ad3315ed232.png",
-      "preview": "/components/page-revision-digest-by-date/",
+      "frames": 48,
+      "posterFrame": 18,
+      "poster": "https://media.betterframes.dev/component-previews/pricing-page-swing-in.cd067f1520d3fe10416d.png",
+      "preview": "/components/pricing-page-swing-in/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/page-revision-digest-by-date.60b69da11342fbd688b9.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pricing-page-swing-in.bf08fe1c6b0135710e1d.mp4",
       "useCases": [
-        "Summarize the edits to one page inside an explicit time window"
+        "Swing a pricing page into view in perspective and settle it behind an answer"
       ]
     },
     {
-      "id": "period-chart-to-performance-answer",
-      "name": "Period Chart to Performance Answer",
-      "type": "Analytics comparison",
-      "category": "Product UI & Devices",
-      "description": "A prompt composer lands over a ghosted chapter title and types a performance question. A dark analytics dashboard swings up behind it in perspective: totals count up, a blue gradient area chart and a dashed previous-period line draw in on a scale fitted to the data, and side cards for time on page and top events slide in. The camera settles, pushes in and pulls focus as white answer bubbles rise, the first stating the period-over-period change worked out from the data.",
+      "id": "prompt-composer-lands-and-types",
+      "name": "Prompt Composer Lands and Types",
+      "type": "Prompt entry",
+      "category": "Agents & Prompts",
+      "description": "A white prompt composer scales in over a ghosted chapter title and types the request while its send button warms from a waveform to the arrow. It can attach a file, take a chat-app toolbar, and leave by lifting away in a blur or by gliding down to dock below where an answer will rise.",
       "tags": [
-        "analytics comparison",
-        "dashboard",
-        "area chart",
-        "chat answer",
+        "prompt",
+        "composer",
+        "typing",
+        "ai agent",
+        "chat input",
         "launch film",
         "editable content",
         "pro"
@@ -26605,9 +26900,9 @@
         "page": "/films/GPUpvxQ-_NU/",
         "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
         "startFrame": 1641,
-        "endFrame": 1909,
+        "endFrame": 1733,
         "startSeconds": 68.375,
-        "endSeconds": 79.58333333333333,
+        "endSeconds": 72.20833333333333,
         "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
         "company": "Webflow"
       },
@@ -26619,45 +26914,41 @@
           "page": "/films/GPUpvxQ-_NU/",
           "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
           "startFrame": 1641,
-          "endFrame": 1909,
+          "endFrame": 1733,
           "startSeconds": 68.375,
-          "endSeconds": 79.58333333333333,
+          "endSeconds": 72.20833333333333,
           "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
           "company": "Webflow"
         }
       ],
       "appearance": [
-        "Ghosted chapter title",
-        "Prompt composer",
-        "Perspective dashboard",
-        "Gradient area chart",
-        "Focus pull",
-        "Answer bubble"
+        "Floating composer",
+        "Ghosted title",
+        "Word-by-word caption",
+        "Brand badges"
       ],
       "motion": [
-        "Type",
-        "Swing up",
-        "Chart draw-in",
-        "Count up",
-        "Settle",
-        "Push in",
-        "Focus pull",
-        "Rise"
+        "Scale-in with overshoot",
+        "Typing",
+        "Send warm-up",
+        "Lift away",
+        "Dock"
       ],
       "roles": [
-        "Analytics comparison",
-        "Chat answer"
+        "Prompt entry",
+        "Overlay",
+        "Chapter opening"
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 269,
-      "posterFrame": 136,
-      "poster": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.c867b3ef8a46e4214fe1.png",
-      "preview": "/components/period-chart-to-performance-answer/",
+      "frames": 108,
+      "posterFrame": 60,
+      "poster": "https://media.betterframes.dev/component-previews/prompt-composer-lands-and-types.6953d0a80e6767aa6674.png",
+      "preview": "/components/prompt-composer-lands-and-types/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/period-chart-to-performance-answer.e794dac69fc59cf36536.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/prompt-composer-lands-and-types.65cd621f7af9f70a77ff.mp4",
       "useCases": [
-        "Answer a performance question from the exact two series shown in the plot"
+        "Land a prompt over a dimmed chapter title and type the request before the product answers"
       ]
     },
     {
@@ -27095,6 +27386,77 @@
       ]
     },
     {
+      "id": "seo-panel-search-preview",
+      "name": "SEO Panel Updates Its Search Preview",
+      "type": "Search preview",
+      "category": "Product UI & Devices",
+      "description": "A shadowed SEO Settings panel slides in over the site's pages in front of a fanned deck of offset copies. Its title tag and meta description are then erased and retyped, and the white search result preview updates with them. The URL comes from the selected page and the title and description from that page's matched metadata.",
+      "tags": [
+        "search preview",
+        "seo",
+        "meta description",
+        "title tag",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1279,
+        "endFrame": 1318,
+        "startSeconds": 53.291666666666664,
+        "endSeconds": 54.916666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1279,
+          "endFrame": 1318,
+          "startSeconds": 53.291666666666664,
+          "endSeconds": 54.916666666666664,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Stacked settings panel",
+        "Search result preview",
+        "Form fields",
+        "Dimmed page grid backdrop"
+      ],
+      "motion": [
+        "Slide over deck",
+        "Focus pull",
+        "Live retype"
+      ],
+      "roles": [
+        "Search preview",
+        "Settings panel",
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 54,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/seo-panel-search-preview.d2ce1e2810527390b64f.png",
+      "preview": "/components/seo-panel-search-preview/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/seo-panel-search-preview.1516b9c60106385eea0d.mp4",
+      "useCases": [
+        "Retype a page's title tag and meta description while its search result preview updates"
+      ]
+    },
+    {
       "id": "sequential-use-case-highlights",
       "name": "Sequential Use-case Highlights",
       "type": "Feature list",
@@ -27287,6 +27649,75 @@
       ]
     },
     {
+      "id": "site-page-grid-pull-back",
+      "name": "Pull Back Over a Grid of Site Pages",
+      "type": "Page grid reveal",
+      "category": "Product UI & Devices",
+      "description": "A 2 × 2 grid of dark, readable site pages, each under a title tab, arrives from a soft blur close up at about 1.8× while the camera pulls back with a long deceleration and settles on the whole set.",
+      "tags": [
+        "site pages",
+        "page grid",
+        "pull back",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1252,
+        "endFrame": 1279,
+        "startSeconds": 52.166666666666664,
+        "endSeconds": 53.291666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1252,
+          "endFrame": 1279,
+          "startSeconds": 52.166666666666664,
+          "endSeconds": 53.291666666666664,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Dark site pages",
+        "Title tabs",
+        "2 × 2 grid",
+        "Soft shadows"
+      ],
+      "motion": [
+        "Blur to focus",
+        "Pull back",
+        "Settle"
+      ],
+      "roles": [
+        "Page grid reveal",
+        "Site overview"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 60,
+      "posterFrame": 56,
+      "poster": "https://media.betterframes.dev/component-previews/site-page-grid-pull-back.b71f08245a0ad6273a85.png",
+      "preview": "/components/site-page-grid-pull-back/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/site-page-grid-pull-back.548d0ea84b99596f8d4e.mp4",
+      "useCases": [
+        "Pull back over a grid of a site's pages to show the whole site at once"
+      ]
+    },
+    {
       "id": "split-action-button-reveal",
       "name": "Split Action Button Reveal",
       "type": "Button reveal",
@@ -27471,6 +27902,152 @@
       ]
     },
     {
+      "id": "team-thread-above-reply-box",
+      "name": "Team Thread Rises Above a Reply Box",
+      "type": "Chat thread",
+      "category": "Agents & Prompts",
+      "description": "A frosted reply box settles at the bottom of a chat thread while the editor behind falls into a heavy blur. The page comments that match the chosen page and status rise one by one above it, each with avatar, author, time and wrapped text, the agent signs off, and a follow-up types into the reply box.",
+      "tags": [
+        "chat thread",
+        "comments",
+        "reply box",
+        "focus pull",
+        "overlay",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1440,
+        "endFrame": 1593,
+        "startSeconds": 60,
+        "endSeconds": 66.375,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1440,
+          "endFrame": 1593,
+          "startSeconds": 60,
+          "endSeconds": 66.375,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Reply box",
+        "Message rows",
+        "Avatars",
+        "Blurred editor backdrop"
+      ],
+      "motion": [
+        "Frosted arrival",
+        "Dock",
+        "Rising messages",
+        "Focus pull",
+        "Zoom out",
+        "Typing"
+      ],
+      "roles": [
+        "Chat thread",
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 165,
+      "posterFrame": 132,
+      "poster": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.7f386a682d2c1c857ad0.png",
+      "preview": "/components/team-thread-above-reply-box/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.5b5f2cecba04b7424341.mp4",
+      "useCases": [
+        "Bring a page's matching comments into a team chat thread above a reply box"
+      ]
+    },
+    {
+      "id": "template-slots-take-bindings",
+      "name": "Template Slots Take Bindings",
+      "type": "Template binding",
+      "category": "Product UI & Devices",
+      "description": "A builder window cuts in and pushes into a tilted 3D view of a template page. The nav and breadcrumb chips fade up, the Heading and Paragraph slots insert as hatched blocks and turn into dashed binding outlines with a Heading chip, then the image slot does the same and the bound template holds.",
+      "tags": [
+        "cms binding",
+        "template",
+        "builder",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 651,
+        "endFrame": 684,
+        "startSeconds": 27.125,
+        "endSeconds": 28.5,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 651,
+          "endFrame": 684,
+          "startSeconds": 27.125,
+          "endSeconds": 28.5,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Builder window",
+        "3D tilt",
+        "Hatched insert",
+        "Dashed binding outline",
+        "Element chip"
+      ],
+      "motion": [
+        "Cut in",
+        "Perspective push",
+        "Insert",
+        "Bind",
+        "Hold"
+      ],
+      "roles": [
+        "Template binding",
+        "Builder scene"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 48,
+      "posterFrame": 40,
+      "poster": "https://media.betterframes.dev/component-previews/template-slots-take-bindings.683a523b88523267c79f.png",
+      "preview": "/components/template-slots-take-bindings/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/template-slots-take-bindings.747a62f11cddc227333f.mp4",
+      "useCases": [
+        "Turn a template page's placeholder slots into dashed data bindings"
+      ]
+    },
+    {
       "id": "terminal-argument-highlighter",
       "name": "Terminal Argument Highlighter",
       "type": "Command input",
@@ -27607,6 +28184,78 @@
       ]
     },
     {
+      "id": "tilted-preview-card-rise",
+      "name": "Tilted Preview Card Rise",
+      "type": "Card entrance",
+      "category": "Product UI & Devices",
+      "description": "A dark design board turned in 3D perspective rises out of a blur in front of a ghosted chapter title and settles at a tilt. It shows a preview of the site, with its heading and a credit card, over a footer with the brand, an edit time and a small badge. It leaves room for a prompt box to land on top.",
+      "tags": [
+        "design board",
+        "design import",
+        "card entrance",
+        "3D card",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 157,
+        "endFrame": 193,
+        "startSeconds": 6.541666666666667,
+        "endSeconds": 8.041666666666666,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 157,
+          "endFrame": 193,
+          "startSeconds": 6.541666666666667,
+          "endSeconds": 8.041666666666666,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "3D design board",
+        "Site preview",
+        "Ghosted title",
+        "Soft shadow",
+        "Word-by-word caption",
+        "Brand badges"
+      ],
+      "motion": [
+        "Rise and focus",
+        "Turn in perspective",
+        "Settle"
+      ],
+      "roles": [
+        "Overlay",
+        "Design board"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 58,
+      "posterFrame": 36,
+      "poster": "https://media.betterframes.dev/component-previews/tilted-preview-card-rise.bcdc74e742066da87b9d.png",
+      "preview": "/components/tilted-preview-card-rise/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tilted-preview-card-rise.e722c0589b689c15600e.mp4",
+      "useCases": [
+        "Raise a tilted design preview card out of a blur to set up a build request"
+      ]
+    },
+    {
       "id": "timecoded-review-comment-pins",
       "name": "Timecoded Review Comment Pins",
       "type": "Timeline annotation",
@@ -27729,14 +28378,14 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 50,
+      "frames": 62,
       "posterFrame": 40,
       "poster": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.4f863d5778dc54e27fa0.png",
       "preview": "/components/two-line-title-in-selection-bounds/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.3a463a70b259cb94a802.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.ea6ea5bcb4eec011d967.mp4",
       "useCases": [
-        "Set a two-line chapter title in separate measure boxes as a color sweep underlines the second line"
+        "Open a chapter with a title that sharpens inside selection boxes, then lights its second line with a chip and glow"
       ]
     },
     {

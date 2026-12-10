@@ -585,21 +585,61 @@
         "end": 6.541666666666667,
         "name": "Two Line Title in Selection Bounds",
         "decision": "Built",
-        "note": "Two lines rise inside their own measured bounds. A moving highlight traverses the second line and clears. Both lines share a type size adapted to the longer replacement.",
+        "note": "The first word sharpens out of a blur inside a square hairline selection box. A second line arrives in a frosted box that softens the line above, then a blue chip and a glow at its lower right light up as the caption builds word by word.",
         "preview": "/components/two-line-title-in-selection-bounds/",
         "pick": true,
-        "editorialUse": "Set a two-line chapter title in separate measure boxes as a color sweep underlines the second line",
+        "editorialUse": "Open a chapter with a title that sharpens inside selection boxes, then lights its second line with a chip and glow",
         "closestMatch": "Masked Text Reveal"
       },
       {
         "start": 6.541666666666667,
-        "end": 20.791666666666668,
-        "name": "Design Board to Built Page",
+        "end": 8.041666666666666,
+        "name": "Tilted Preview Card Rise",
         "decision": "Built",
-        "note": "A tilted source board and the finished page share the same artwork, headline and CTA. The site camera moves across the element bounds and settles on the assembled design.",
-        "preview": "/components/design-board-to-built-page/",
+        "note": "A tilted design card rises out of a blur in 3D in front of a ghosted title and settles at its angle, under the chapter caption and badges. The film's prompt box then lands on top of it, so the card is an overlay that holds still for one.",
+        "preview": "/components/tilted-preview-card-rise/",
         "pick": true,
-        "editorialUse": "Carry a selected page design through a request into the staged site canvas",
+        "editorialUse": "Raise a tilted design preview card out of a blur to set up a build request",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 7.541666666666667,
+        "end": 12.125,
+        "name": "Prompt composer over the design card",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening over the design card."
+      },
+      {
+        "start": 12.125,
+        "end": 15.416666666666666,
+        "name": "Builder Opens and Builds the Nav",
+        "decision": "Built",
+        "note": "A hard cut into the site builder under a grey wash, a second cut as the hero lands, then a decelerating push toward the style panel. Under the Navbar selection the nav builds item by item, and a whip pan comes to rest on the logo.",
+        "preview": "/components/builder-opens-and-builds-nav/",
+        "pick": true,
+        "editorialUse": "Cut into a site builder and push in while the navigation builds under its selection",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 15.416666666666666,
+        "end": 17.916666666666668,
+        "name": "Heading Types in an Element Selection",
+        "decision": "Built",
+        "note": "The H1 chip and box land and the heading types itself with a caret. The camera glides down to a paragraph that types, then a green Signup Form box whose field and button rise in. It ends on the pose the next component starts from.",
+        "preview": "/components/heading-types-in-element-selection/",
+        "pick": true,
+        "editorialUse": "Type a heading, paragraph and form into place under element selection chips",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 17.916666666666668,
+        "end": 20.791666666666668,
+        "name": "Builder Pulls Back to the Finished Page",
+        "decision": "Built",
+        "note": "A decelerating pull-back from the form to the whole builder. A card is selected and turns into place, then the chrome slides away and the finished landing page settles full frame.",
+        "preview": "/components/builder-pulls-back-to-finished-page/",
+        "pick": true,
+        "editorialUse": "Pull back from the builder and settle on the finished landing page",
         "closestMatch": "Prompt to Layered App"
       },
       {
@@ -611,13 +651,42 @@
       },
       {
         "start": 22.625,
-        "end": 35.333333333333336,
-        "name": "Collection Record to Bound Page",
+        "end": 27.125,
+        "name": "Prompt composer with an attached file",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening with an attached file."
+      },
+      {
+        "start": 27.125,
+        "end": 28.5,
+        "name": "Template Slots Take Bindings",
         "decision": "Built",
-        "note": "The selected record exposes the actual mapped fields before its title, body, plate and CTA appear on the styled page. Field names and the record are editable.",
-        "preview": "/components/collection-record-to-bound-page/",
+        "note": "A hard cut to the builder, pushing in on a 3D tilt. The template's heading and paragraph slots pop in hatched grey, then turn into dashed binding outlines with a chip, and the image slot follows.",
+        "preview": "/components/template-slots-take-bindings/",
         "pick": true,
-        "editorialUse": "Show how a selected content record supplies the fields of a designed page",
+        "editorialUse": "Turn a template page's placeholder slots into dashed data bindings",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 28.5,
+        "end": 32.75,
+        "name": "CMS Item Editor Fills Its Fields",
+        "decision": "Built",
+        "note": "A CMS item editor fades in on the tilted builder and flies forward as the builder recedes. The bound heading and subtitle type with blue focus outlines, image fields slide in with Replace and Delete, and it pulls back into the builder.",
+        "preview": "/components/cms-item-editor-fills-fields/",
+        "pick": true,
+        "editorialUse": "Fill a collection item's fields and images in a floating CMS editor",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 32.75,
+        "end": 35.333333333333336,
+        "name": "Bound Page Reveal",
+        "decision": "Built",
+        "note": "At the cut the outgoing editor blurs away before anything rises. Then the bound page's light heading, subline, chips and phone-on-a-boulder arrive and settle. Which record fields fill the page comes from the bindings.",
+        "preview": "/components/bound-page-reveal/",
+        "pick": true,
+        "editorialUse": "Reveal a page whose heading, copy and button come from the bound record",
         "closestMatch": "Source Files to Artifact Shelf"
       },
       {
@@ -629,13 +698,31 @@
       },
       {
         "start": 37.666666666666664,
-        "end": 45.958333333333336,
-        "name": "Page Revision Digest by Date",
+        "end": 41.0,
+        "name": "Prompt composer docking below the answer",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening docking below the answer."
+      },
+      {
+        "start": 41,
+        "end": 42.333333333333336,
+        "name": "Pricing Page Swings In and Settles",
         "decision": "Built",
-        "note": "Author, date, changed field and old and new values remain attached to their page. Events on a different page or outside the half-open date interval stay out of the response.",
-        "preview": "/components/page-revision-digest-by-date/",
+        "note": "The pricing page is fully opaque within four frames, rolled and pitched, and settles flat while scaling down. A zoom-out brings the nav in, then a focus pull softens the page so an answer can sit on it.",
+        "preview": "/components/pricing-page-swing-in/",
         "pick": true,
-        "editorialUse": "Summarize the edits to one page inside an explicit time window",
+        "editorialUse": "Swing a pricing page into view in perspective and settle it behind an answer",
+        "closestMatch": "Agent Tool Activity Log"
+      },
+      {
+        "start": 42.333333333333336,
+        "end": 45.958333333333336,
+        "name": "Change Digest Rises Above the Prompt",
+        "decision": "Built",
+        "note": "It opens on the docked prompt, exactly where the composer's dock exit ends. Answer lines rise above it with check icons and bold names, one for each change to that page inside the date window. Older lines ghost, and a closing line ends the stack.",
+        "preview": "/components/change-digest-above-prompt/",
+        "pick": true,
+        "editorialUse": "Stack the changes made to a page in a date window above the prompt that asked for them",
         "closestMatch": "Agent Tool Activity Log"
       },
       {
@@ -647,13 +734,31 @@
       },
       {
         "start": 47.916666666666664,
-        "end": 54.916666666666664,
-        "name": "Page Metadata to Search Snippet",
+        "end": 52.166666666666664,
+        "name": "Prompt composer lifting away before the page grid",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening lifting away before the page grid."
+      },
+      {
+        "start": 52.166666666666664,
+        "end": 53.291666666666664,
+        "name": "Pull Back Over a Grid of Site Pages",
         "decision": "Built",
-        "note": "The selected page supplies the URL path while its matched metadata record supplies the title and description. The search result lands over the site pages.",
-        "preview": "/components/page-metadata-to-search-snippet/",
+        "note": "A 2 x 2 grid of readable site pages arrives from a blur at about 1.8x and pulls back with deceleration, then holds.",
+        "preview": "/components/site-page-grid-pull-back/",
         "pick": true,
-        "editorialUse": "Resolve the requested page and show how its metadata appears in a search result",
+        "editorialUse": "Pull back over a grid of a site's pages to show the whole site at once",
+        "closestMatch": "Website Showcase Grid"
+      },
+      {
+        "start": 53.291666666666664,
+        "end": 54.916666666666664,
+        "name": "SEO Panel Updates Its Search Preview",
+        "decision": "Built",
+        "note": "A shadowed SEO panel slides in front of a fanned deck of copies over the dimmed page grid. The title tag and meta description are erased and retyped, and the white search preview follows.",
+        "preview": "/components/seo-panel-search-preview/",
+        "pick": true,
+        "editorialUse": "Retype a page's title tag and meta description while its search result preview updates",
         "closestMatch": "Website Showcase Grid"
       },
       {
@@ -665,13 +770,20 @@
       },
       {
         "start": 56.5,
+        "end": 60.0,
+        "name": "Prompt composer in the chat style",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening in the chat style."
+      },
+      {
+        "start": 60,
         "end": 66.375,
-        "name": "Page Comment Digest to Team Room",
+        "name": "Team Thread Rises Above a Reply Box",
         "decision": "Built",
-        "note": "A request highlights comments from the chosen page and status. The destination room receives that same set, retaining author and comment text.",
-        "preview": "/components/page-comment-digest-to-team-room/",
+        "note": "The editor falls into a heavy blur as a frosted reply box docks at the bottom. The page's matching comments rise one by one with avatar, author, time and wrapped text, the bot replies, and a follow-up types.",
+        "preview": "/components/team-thread-above-reply-box/",
         "pick": true,
-        "editorialUse": "Send only the matching page comments into a named team room",
+        "editorialUse": "Bring a page's matching comments into a team chat thread above a reply box",
         "closestMatch": "Document Summary and Status"
       },
       {
@@ -683,13 +795,35 @@
       },
       {
         "start": 68.375,
-        "end": 79.58333333333333,
-        "name": "Period Chart to Performance Answer",
+        "end": 72.20833333333333,
+        "name": "Prompt Composer Lands and Types",
         "decision": "Built",
-        "note": "The plotted periods share a scale. Their totals drive a readable period-over-period change, with separate responses for zero baselines and unequal sample counts.",
-        "preview": "/components/period-chart-to-performance-answer/",
+        "note": "The white composer scales in with a slight overshoot over a ghosted title, and its send button warms from a waveform to the arrow as the request types. Variants: lift away, dock below, chat toolbar, attached file. It stands in for the film's six chapter openings.",
+        "preview": "/components/prompt-composer-lands-and-types/",
         "pick": true,
-        "editorialUse": "Answer a performance question from the exact two series shown in the plot",
+        "editorialUse": "Land a prompt over a dimmed chapter title and type the request before the product answers",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 71.5,
+        "end": 74.66666666666667,
+        "name": "Analytics Dashboard Swing In",
+        "decision": "Built",
+        "note": "The dashboard swings up tilted while totals count up and the area chart morphs into the data. The camera pulls back as the side cards slide in, and it holds sharp on the pose the answer bubbles open on.",
+        "preview": "/components/analytics-dashboard-swing-in/",
+        "pick": true,
+        "editorialUse": "Swing an analytics dashboard into view as totals count up and the period chart draws",
+        "closestMatch": "Analytics Dashboard Reveal"
+      },
+      {
+        "start": 74.04166666666667,
+        "end": 79.58333333333333,
+        "name": "Answer Bubbles Over Focus Pull",
+        "decision": "Built",
+        "note": "It opens on the settled dashboard, pushes in and pulls focus, then white bubbles rise as dark frosted glass and clear to white, handing over one to the next. The first states the period-over-period change worked out from the data.",
+        "preview": "/components/answer-bubbles-over-focus-pull/",
+        "pick": true,
+        "editorialUse": "Answer a performance question in bubbles over a blurred dashboard, with the change worked out from the data",
         "closestMatch": "Analytics Dashboard Reveal"
       },
       {
