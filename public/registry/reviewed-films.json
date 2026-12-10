@@ -305,6 +305,19 @@
     ]
   },
   {
+    "id": "YeldJ4UezDQ",
+    "title": "Introducing Comet: Browse at the Speed of Thought",
+    "company": "Perplexity",
+    "page": "/films/YeldJ4UezDQ/",
+    "scope": "Source shot review",
+    "components": [
+      "folded-sphere-category-reel",
+      "map-request-to-walkable-stops",
+      "spoken-request-to-video-chapter",
+      "thread-host-replies-to-topic-digest"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",
