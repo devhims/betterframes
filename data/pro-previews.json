@@ -8839,7 +8839,7 @@
     "name": "Draft Gallery Insertion",
     "type": "Draft Gallery Insertion",
     "category": "Agents & Prompts",
-    "description": "Open a row of pending image slots above the previous request, moving its results down together.",
+    "description": "Insert pending image slots above the previous request, moving the earlier results down together.",
     "tags": [
       "Insert",
       "draft",
@@ -8898,6 +8898,26 @@
     "clip": "/component-previews/draft-gallery-insertion.mp4",
     "useCases": [
       "Keep a previous moodboard visible while a new request enters the queue"
+    ],
+    "presets": [
+      {
+        "id": "square",
+        "name": "Square strip",
+        "tier": "pro",
+        "clip": "/component-previews/draft-gallery-insertion.mp4"
+      },
+      {
+        "id": "wide",
+        "name": "Wide grid",
+        "tier": "pro",
+        "clip": "/component-previews/draft-gallery-insertion--wide.mp4"
+      },
+      {
+        "id": "cinema",
+        "name": "Cinema grid",
+        "tier": "pro",
+        "clip": "/component-previews/draft-gallery-insertion--cinema.mp4"
+      }
     ]
   },
   {
@@ -8905,7 +8925,7 @@
     "name": "Draft Image Resolution",
     "type": "Draft Image Resolution",
     "category": "Agents & Prompts",
-    "description": "Resolve pending image tiles from soft color to focused artwork and update their status.",
+    "description": "Sharpen pending previews in stages as their progress labels advance.",
     "tags": [
       "Focus",
       "Resolve",
@@ -8966,6 +8986,26 @@
     "clip": "/component-previews/draft-image-resolution.mp4",
     "useCases": [
       "Reveal a set of travel studies as their previews finish processing"
+    ],
+    "presets": [
+      {
+        "id": "square",
+        "name": "Square strip",
+        "tier": "pro",
+        "clip": "/component-previews/draft-image-resolution.mp4"
+      },
+      {
+        "id": "wide",
+        "name": "Wide grid",
+        "tier": "pro",
+        "clip": "/component-previews/draft-image-resolution--wide.mp4"
+      },
+      {
+        "id": "cinema",
+        "name": "Cinema grid",
+        "tier": "pro",
+        "clip": "/component-previews/draft-image-resolution--cinema.mp4"
+      }
     ]
   }
 ]

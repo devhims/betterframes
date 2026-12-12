@@ -592,7 +592,7 @@
         "end": 7.9,
         "name": "Draft Gallery Insertion",
         "decision": "Built",
-        "note": "Open a row of pending image slots above the previous request, moving its results down together.",
+        "note": "Insert pending image slots above the previous request, moving the earlier results down together.",
         "preview": "/components/draft-gallery-insertion/",
         "pick": true,
         "editorialUse": "Keep a previous moodboard visible while a new request enters the queue",
@@ -603,7 +603,7 @@
         "end": 11.233333333333333,
         "name": "Draft Image Resolution",
         "decision": "Built",
-        "note": "Resolve pending image tiles from soft color to focused artwork and update their status.",
+        "note": "Sharpen pending previews in stages as their progress labels advance.",
         "preview": "/components/draft-image-resolution/",
         "pick": true,
         "editorialUse": "Reveal a set of travel studies as their previews finish processing",
@@ -611,35 +611,77 @@
       },
       {
         "start": 11.233333333333333,
-        "end": 22.666666666666668,
-        "name": "Strawberries and a unicorn",
+        "end": 11.7,
+        "name": "Picnic revision",
+        "decision": "Context",
+        "note": "The earlier request remains visible during the spoken edit."
+      },
+      {
+        "start": 11.7,
+        "end": 13.066666666666666,
+        "name": "Wide grid insertion",
         "decision": "Variant",
-        "note": "Further revisions repeat the batch insertion with a wide two-column layout and new content. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
+        "note": "The Wide grid preset inserts four 16:9 slots above a square strip.",
+        "preview": "/components/draft-gallery-insertion/"
+      },
+      {
+        "start": 13.066666666666666,
+        "end": 16.4,
+        "name": "Wide grid refinement",
+        "decision": "Variant",
+        "note": "The Wide grid preset sharpens all four cells in place.",
         "preview": "/components/draft-image-resolution/"
+      },
+      {
+        "start": 16.4,
+        "end": 22.666666666666668,
+        "name": "Additional revisions",
+        "decision": "Context",
+        "note": "An additional request changes the subject. Timing for this example has no dedicated preset."
       },
       {
         "start": 22.666666666666668,
         "end": 38.5,
         "name": "Winter and moonlit landscapes",
-        "decision": "Variant",
-        "note": "Multiple square variants progressively resolve above the prior results. The same motion accommodates a different prompt. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
-        "preview": "/components/draft-image-resolution/"
+        "decision": "Context",
+        "note": "Longer waits and portrait studies use different timing. No exact preset is claimed for this sequence."
       },
       {
         "start": 38.5,
         "end": 51.8,
         "name": "Cinematic studies and cats",
-        "decision": "Variant",
-        "note": "The subject and gallery density change across examples while the result ordering stays the same. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
-        "preview": "/components/draft-image-resolution/"
+        "decision": "Context",
+        "note": "The film cuts between finished batches and other variations. These cuts are outside the gallery presets."
       },
       {
         "start": 51.8,
-        "end": 59.0,
-        "name": "Last character drafts",
+        "end": 54.0,
+        "name": "Character studies",
+        "decision": "Context",
+        "note": "Earlier results establish the starting view for the next prompt."
+      },
+      {
+        "start": 54.0,
+        "end": 55.36666666666667,
+        "name": "Cinema grid insertion",
         "decision": "Variant",
-        "note": "Two wide drafts resolve through the same empty and blurred states. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
+        "note": "The Cinema grid preset inserts a two by two grid of 7:3 cells after a longer opening hold.",
+        "preview": "/components/draft-gallery-insertion/"
+      },
+      {
+        "start": 55.36666666666667,
+        "end": 58.7,
+        "name": "Cinema grid refinement",
+        "decision": "Variant",
+        "note": "Use the Cinema grid preset to follow the faster status changes while the frames resolve.",
         "preview": "/components/draft-image-resolution/"
+      },
+      {
+        "start": 58.7,
+        "end": 59.0,
+        "name": "Final results",
+        "decision": "Context",
+        "note": "Hold the last image grid before the scanned type field appears."
       },
       {
         "start": 59,

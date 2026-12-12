@@ -27491,10 +27491,10 @@
       "fps": 30,
       "frames": 159,
       "posterFrame": 91,
-      "poster": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.2c1af84ed185cfebf560.png",
+      "poster": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.7e850377763cc2a11e1a.png",
       "preview": "/components/ascii-orbit-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.6cb9d5ebd16c7ded3d97.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.72582f3bd0378d122e27.mp4",
       "useCases": [
         "Carry a short studio or tool wordmark over a shifting typographic field"
       ]
@@ -27504,7 +27504,7 @@
       "name": "Draft Gallery Insertion",
       "type": "Draft Gallery Insertion",
       "category": "Agents & Prompts",
-      "description": "Open a row of pending image slots above the previous request, moving its results down together.",
+      "description": "Insert pending image slots above the previous request, moving the earlier results down together.",
       "tags": [
         "Insert",
         "draft",
@@ -27557,12 +27557,32 @@
       "fps": 30,
       "frames": 56,
       "posterFrame": 32,
-      "poster": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.c63566b30ae0dfc04f13.png",
+      "poster": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.74231a1b2dea78dcc8e4.png",
       "preview": "/components/draft-gallery-insertion/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.ca340e29d093e5bbfce1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.7902a0f97fed14870313.mp4",
       "useCases": [
         "Keep a previous moodboard visible while a new request enters the queue"
+      ],
+      "presets": [
+        {
+          "id": "square",
+          "name": "Square strip",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.7902a0f97fed14870313.mp4"
+        },
+        {
+          "id": "wide",
+          "name": "Wide grid",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion--wide.370cccb409225965c8f2.mp4"
+        },
+        {
+          "id": "cinema",
+          "name": "Cinema grid",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion--cinema.4b82ad18134c195e5600.mp4"
+        }
       ]
     },
     {
@@ -27570,7 +27590,7 @@
       "name": "Draft Image Resolution",
       "type": "Draft Image Resolution",
       "category": "Agents & Prompts",
-      "description": "Resolve pending image tiles from soft color to focused artwork and update their status.",
+      "description": "Sharpen pending previews in stages as their progress labels advance.",
       "tags": [
         "Focus",
         "Resolve",
@@ -27625,12 +27645,32 @@
       "fps": 30,
       "frames": 115,
       "posterFrame": 62,
-      "poster": "https://media.betterframes.dev/component-previews/draft-image-resolution.48785a7f42fdddee7a01.png",
+      "poster": "https://media.betterframes.dev/component-previews/draft-image-resolution.6a985c907c231777bc78.png",
       "preview": "/components/draft-image-resolution/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution.03ead6b51b3b7c999304.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution.74a24352ab42cbb026cf.mp4",
       "useCases": [
         "Reveal a set of travel studies as their previews finish processing"
+      ],
+      "presets": [
+        {
+          "id": "square",
+          "name": "Square strip",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution.74a24352ab42cbb026cf.mp4"
+        },
+        {
+          "id": "wide",
+          "name": "Wide grid",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution--wide.2bfa4df81f1f239b651b.mp4"
+        },
+        {
+          "id": "cinema",
+          "name": "Cinema grid",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution--cinema.e94331a49d5d430febe5.mp4"
+        }
       ]
     }
   ]
