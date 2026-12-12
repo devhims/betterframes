@@ -574,14 +574,14 @@
     "fps": 59.94005994005994,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 3.2032,
         "name": "Banking Icon with Particle Wake",
         "decision": "Built",
-        "note": "A lit violet icon rises from below, settles facing the viewer, then banks away and sweeps down-left toward the camera. Replace its artwork, colors, or flight path.",
+        "note": "A lit violet icon rises from below, settles facing the viewer, then tips its dome toward the lens and sweeps up to the right. Replace its artwork, colors, or flight path.",
         "preview": "/components/banking-icon-with-particle-wake/",
         "pick": true,
-        "editorialUse": "A lit violet icon rises from below, settles facing the viewer, then banks away and sweeps down-left toward the camera. Replace its artwork, colors, or flight path.",
+        "editorialUse": "Introduce a product icon before a headline",
         "closestMatch": "Mascot Card Orbit"
       },
       {
@@ -600,7 +600,7 @@
         "note": "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer.",
         "preview": "/components/diagram-context-prompt/",
         "pick": true,
-        "editorialUse": "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer.",
+        "editorialUse": "Attach a visual reference before asking for a model",
         "closestMatch": "Draft Request in Editor"
       },
       {
@@ -611,7 +611,7 @@
         "note": "A source editor opens on the model and types declarations derived from the supplied entities and relationships.",
         "preview": "/components/entity-diagram-to-typed-model/",
         "pick": true,
-        "editorialUse": "A source editor opens on the model and types declarations derived from the supplied entities and relationships.",
+        "editorialUse": "Show how a schema becomes typed declarations",
         "closestMatch": "Animated Code Editor"
       },
       {
@@ -626,7 +626,7 @@
         "end": 12.645966666666666,
         "name": "Staggered Icon Row Reveal",
         "decision": "Built",
-        "note": "Three editors rise into place, followed by three more and a final pair. The row lifts away from left to right.",
+        "note": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
         "preview": "/components/staggered-icon-row-reveal/",
         "pick": true,
         "editorialUse": "Introduce supported editors in small groups before the next headline",
@@ -647,18 +647,29 @@
         "note": "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs.",
         "preview": "/components/draft-request-in-editor/",
         "pick": true,
-        "editorialUse": "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs.",
+        "editorialUse": "Request a draft after editing a set of files",
         "closestMatch": "Diagram Context Prompt"
       },
       {
         "start": 16.833483333333334,
-        "end": 19.803116666666668,
-        "name": "Editor Changes to Draft Pull Request",
+        "end": 18.2182,
+        "name": "Draft List Hover",
         "decision": "Built",
-        "note": "A draft appears in the change list. A hover summary gives way to the discussion, then the camera closes in on the first comment.",
-        "preview": "/components/editor-changes-to-draft-pull-request/",
+        "note": "Move from the editor to the draft list and reveal the hovered change summary.",
+        "preview": "/components/draft-list-hover/",
         "pick": true,
-        "editorialUse": "A draft appears in the change list. A hover summary gives way to the discussion, then the camera closes in on the first comment.",
+        "editorialUse": "Preview a proposed release without opening the full discussion",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 18.2182,
+        "end": 19.803116666666668,
+        "name": "Draft Discussion Closeup",
+        "decision": "Built",
+        "note": "Open the hovered draft and push in toward its first comment.",
+        "preview": "/components/draft-discussion-closeup/",
+        "pick": true,
+        "editorialUse": "Highlight feedback on a design proposal",
         "closestMatch": "Source Files to Artifact Shelf"
       },
       {
@@ -671,13 +682,24 @@
       },
       {
         "start": 21.97195,
-        "end": 27.560866666666666,
-        "name": "Selected Issues to Agent Assignment",
+        "end": 24.040683333333334,
+        "name": "Issue Row Selection",
         "decision": "Built",
-        "note": "Select issues in an editable list, push into the assignment menu, then check the chosen agent while keeping the picker open.",
-        "preview": "/components/selected-issues-to-agent-assignment/",
+        "note": "Select the requested rows in order and count only checked issues.",
+        "preview": "/components/issue-row-selection/",
         "pick": true,
-        "editorialUse": "Select issues in an editable list, push into the assignment menu, then check the chosen agent while keeping the picker open.",
+        "editorialUse": "Collect a set of support requests for triage",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 24.040683333333334,
+        "end": 27.560866666666666,
+        "name": "Bulk Agent Assignment",
+        "decision": "Built",
+        "note": "Push into the picker and assign the selected rows to one team member or agent.",
+        "preview": "/components/bulk-agent-assignment/",
+        "pick": true,
+        "editorialUse": "Hand a batch of editorial tasks to a reviewer",
         "closestMatch": "Phased Task Checklist"
       },
       {
@@ -690,13 +712,24 @@
       },
       {
         "start": 34.801433333333335,
-        "end": 40.2402,
-        "name": "Diff Review Decision",
+        "end": 37.18715,
+        "name": "Changed Files Reveal",
         "decision": "Built",
-        "note": "Open a revision from the discussion, inspect the changed lines and enter a decision in the review panel.",
-        "preview": "/components/diff-review-decision/",
+        "note": "Open the changed files from the discussion and settle on the revision diff.",
+        "preview": "/components/changed-files-reveal/",
         "pick": true,
-        "editorialUse": "Open a revision from the discussion, inspect the changed lines and enter a decision in the review panel.",
+        "editorialUse": "Inspect the edits proposed for a release",
+        "closestMatch": "Reviewed Diff to Merge Receipt"
+      },
+      {
+        "start": 37.18715,
+        "end": 40.2402,
+        "name": "Review Panel Decision",
+        "decision": "Built",
+        "note": "Open the review form, enter feedback and submit a decision on the current revision.",
+        "preview": "/components/review-panel-decision/",
+        "pick": true,
+        "editorialUse": "Sign off on a proposed documentation update",
         "closestMatch": "Reviewed Diff to Merge Receipt"
       },
       {
@@ -707,7 +740,7 @@
         "note": "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state.",
         "preview": "/components/reviewed-diff-to-merge-receipt/",
         "pick": true,
-        "editorialUse": "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state.",
+        "editorialUse": "Confirm a reviewed change while deployment is still pending",
         "closestMatch": "App Connection Checklist"
       },
       {
