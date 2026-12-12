@@ -27556,10 +27556,10 @@
       "fps": 59.94005994005994,
       "frames": 208,
       "posterFrame": 169,
-      "poster": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.a13fafc3696e88b411d0.png",
+      "poster": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.fb8368df6ba754519004.png",
       "preview": "/components/editor-changes-to-draft-pull-request/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.8f2d22d9209880f869aa.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.7372e713f70a630c2f95.mp4",
       "useCases": [
         "A draft appears in the change list. A hover summary gives way to the discussion, then the camera closes in on the first comment."
       ]
@@ -27621,10 +27621,10 @@
       "fps": 59.94005994005994,
       "frames": 140,
       "posterFrame": 101,
-      "poster": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.e3c8d65e48e54bc311ae.png",
+      "poster": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.7cce030ed103e9744b6b.png",
       "preview": "/components/entity-diagram-to-typed-model/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.3910814cae6f1f0b3b1e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.10630044e2ba0781fa6c.mp4",
       "useCases": [
         "A source editor opens on the model and types declarations derived from the supplied entities and relationships."
       ]
@@ -27686,10 +27686,10 @@
       "fps": 59.94005994005994,
       "frames": 176,
       "posterFrame": 137,
-      "poster": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.6736c8243746c4128e2e.png",
+      "poster": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.da7929d08b0db9b6fe42.png",
       "preview": "/components/reviewed-diff-to-merge-receipt/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.b96cc953fcb9f445a0fb.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.5f8dc916b2e84ef1a155.mp4",
       "useCases": [
         "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state."
       ]
@@ -27751,10 +27751,10 @@
       "fps": 59.94005994005994,
       "frames": 365,
       "posterFrame": 326,
-      "poster": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.0538ce5ee34f9ef4af40.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.312db78434c51276234c.png",
       "preview": "/components/selected-issues-to-agent-assignment/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.b129e4b349e9815c47d8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.95f8b2783fea6b17c282.mp4",
       "useCases": [
         "Show which selected issues gain a second assignee while preserving the rest of the queue"
       ]
@@ -27816,10 +27816,10 @@
       "fps": 59.94005994005994,
       "frames": 146,
       "posterFrame": 107,
-      "poster": "https://media.betterframes.dev/component-previews/diagram-context-prompt.f3257bc56495c9a43425.png",
+      "poster": "https://media.betterframes.dev/component-previews/diagram-context-prompt.358298391e26ff7feecd.png",
       "preview": "/components/diagram-context-prompt/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/diagram-context-prompt.60fe446f452358ddbe7b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/diagram-context-prompt.38d850c5a167d6463ed2.mp4",
       "useCases": [
         "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer."
       ]
@@ -27881,10 +27881,10 @@
       "fps": 59.94005994005994,
       "frames": 356,
       "posterFrame": 317,
-      "poster": "https://media.betterframes.dev/component-previews/diff-review-decision.985818a4c79c9a574323.png",
+      "poster": "https://media.betterframes.dev/component-previews/diff-review-decision.726d4e17d9ab0f2a9ab3.png",
       "preview": "/components/diff-review-decision/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/diff-review-decision.c87eeaee65b0112309f0.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/diff-review-decision.48b3c63ec12b5d8b5846.mp4",
       "useCases": [
         "Open a revision from the discussion, inspect the changed lines and enter a decision in the review panel."
       ]
@@ -27946,10 +27946,10 @@
       "fps": 59.94005994005994,
       "frames": 146,
       "posterFrame": 107,
-      "poster": "https://media.betterframes.dev/component-previews/draft-request-in-editor.d5b0a5fb946ac783274c.png",
+      "poster": "https://media.betterframes.dev/component-previews/draft-request-in-editor.90c72675a268e91a5a02.png",
       "preview": "/components/draft-request-in-editor/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/draft-request-in-editor.5fe247d16f455ec74d26.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/draft-request-in-editor.c9e6902305f065d1ccf7.mp4",
       "useCases": [
         "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs."
       ]
@@ -28011,10 +28011,10 @@
       "fps": 59.94005994005994,
       "frames": 135,
       "posterFrame": 84,
-      "poster": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.e608631693055926b44c.png",
+      "poster": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.9620619d950ae6dd75f0.png",
       "preview": "/components/staggered-icon-row-reveal/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.bc2ba3e408f4a3864660.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.3950bab2dcf8d2d4856d.mp4",
       "useCases": [
         "Introduce supported editors in small groups before the next headline",
         "Reveal a lineup of app integrations or partner logos"
