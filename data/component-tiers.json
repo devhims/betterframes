@@ -414,5 +414,8 @@
   "editor-changes-to-draft-pull-request": "pro",
   "entity-diagram-to-typed-model": "pro",
   "reviewed-diff-to-merge-receipt": "pro",
-  "selected-issues-to-agent-assignment": "pro"
+  "selected-issues-to-agent-assignment": "pro",
+  "diagram-context-prompt": "pro",
+  "diff-review-decision": "pro",
+  "draft-request-in-editor": "pro"
 }

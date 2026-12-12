@@ -357,7 +357,10 @@
       "editor-changes-to-draft-pull-request",
       "entity-diagram-to-typed-model",
       "reviewed-diff-to-merge-receipt",
-      "selected-issues-to-agent-assignment"
+      "selected-issues-to-agent-assignment",
+      "diagram-context-prompt",
+      "diff-review-decision",
+      "draft-request-in-editor"
     ]
   },
   {
