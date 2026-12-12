@@ -9288,5 +9288,71 @@
     "useCases": [
       "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs."
     ]
+  },
+  {
+    "id": "staggered-icon-row-reveal",
+    "name": "Staggered Icon Row Reveal",
+    "type": "Icon reveal",
+    "category": "Transitions & Effects",
+    "description": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
+    "tags": [
+      "icon row",
+      "software integrations",
+      "partner logos",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "EPyyyB23NUU",
+      "film": "Introducing the GitHub Copilot coding agent",
+      "creator": "GitHub",
+      "page": "/films/EPyyyB23NUU/",
+      "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+      "startFrame": 654,
+      "endFrame": 757,
+      "startSeconds": 10.9109,
+      "endSeconds": 12.645966666666666,
+      "title": "Introducing the GitHub Copilot coding agent",
+      "company": "GitHub"
+    },
+    "sources": [
+      {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 654,
+        "endFrame": 757,
+        "startSeconds": 10.9109,
+        "endSeconds": 12.645966666666666,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      }
+    ],
+    "appearance": [
+      "Unframed app icons",
+      "Midnight blue falloff"
+    ],
+    "motion": [
+      "Grouped rise",
+      "Settle",
+      "Cascading exit"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 135,
+    "posterFrame": 84,
+    "poster": "/component-previews/staggered-icon-row-reveal.png",
+    "preview": "/components/staggered-icon-row-reveal/",
+    "tier": "pro",
+    "clip": "/component-previews/staggered-icon-row-reveal.mp4",
+    "useCases": [
+      "Introduce supported editors in small groups before the next headline",
+      "Reveal a lineup of app integrations or partner logos"
+    ]
   }
 ]

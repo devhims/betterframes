@@ -417,5 +417,6 @@
   "selected-issues-to-agent-assignment": "pro",
   "diagram-context-prompt": "pro",
   "diff-review-decision": "pro",
-  "draft-request-in-editor": "pro"
+  "draft-request-in-editor": "pro",
+  "staggered-icon-row-reveal": "pro"
 }

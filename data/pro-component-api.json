@@ -1965,5 +1965,23 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "staggered-icon-row-reveal": {
+    "props": {
+      "stagger": "number",
+      "spacing": "number",
+      "transparent": "boolean",
+      "size": "number",
+      "groupSize": "number",
+      "groupDelay": "number",
+      "exitAt": "number",
+      "exit": "boolean",
+      "icons": "(string | HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas)[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
   }
 }

@@ -616,11 +616,28 @@
       },
       {
         "start": 8.892216666666666,
+        "end": 11.044366666666667,
+        "name": "Favorite IDE headline",
+        "decision": "Supporting typography",
+        "note": "The line rises in reading order. Its last words are still fading as the first icons arrive."
+      },
+      {
+        "start": 10.9109,
+        "end": 12.645966666666666,
+        "name": "Staggered Icon Row Reveal",
+        "decision": "Built",
+        "note": "Three editors rise into place, followed by three more and a final pair. The row lifts away from left to right.",
+        "preview": "/components/staggered-icon-row-reveal/",
+        "pick": true,
+        "editorialUse": "Introduce supported editors in small groups before the next headline",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 12.645966666666666,
         "end": 14.898216666666666,
-        "name": "IDE coverage and remote work chapter",
-        "decision": "Reuse",
-        "note": "Orbiting Integration Icons supplies the software family. Masked Text Reveal supplies the two chapter lines.",
-        "preview": "/components/orbiting-integration-icons/"
+        "name": "Beyond the editor headline",
+        "decision": "Supporting typography",
+        "note": "After the row clears, a new line rises word by word on the same dark background."
       },
       {
         "start": 14.898216666666666,

@@ -360,7 +360,8 @@
       "selected-issues-to-agent-assignment",
       "diagram-context-prompt",
       "diff-review-decision",
-      "draft-request-in-editor"
+      "draft-request-in-editor",
+      "staggered-icon-row-reveal"
     ]
   },
   {

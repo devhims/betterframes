@@ -5541,6 +5541,16 @@
     "sha256": "64d752c4ea0ae7f425fa45c10ca77efa0a1d09a487749c26a07ad76e93244038",
     "url": "https://media.betterframes.dev/component-previews/stacked-panel-reveal.64d752c4ea0ae7f425fa.mp4"
   },
+  "/component-previews/staggered-icon-row-reveal.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 135,
+    "sha256": "bc2ba3e408f4a386466050031dd5228da0fc883b7bed7aefce87e55aa23193f6",
+    "url": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.bc2ba3e408f4a3864660.mp4"
+  },
+  "/component-previews/staggered-icon-row-reveal.png": {
+    "sha256": "e608631693055926b44cf49795204f572b48d8d6a9f87ce8b5847107b8b5efaa",
+    "url": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.e608631693055926b44c.png"
+  },
   "/component-previews/staggered-letter-reveal.jpg": {
     "sha256": "df944b50b6c9c54f0108c02ee57c2b7db843bfd53781848aef5460e10f3d7284",
     "url": "https://media.betterframes.dev/component-previews/staggered-letter-reveal.df944b50b6c9c54f0108.jpg"
