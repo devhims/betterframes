@@ -577,8 +577,8 @@
         "start": 0.0,
         "end": 3.8666666666666667,
         "name": "Introducing Draft Mode",
-        "decision": "Reuse",
-        "note": "The teaser line and settled two-line title use a conventional type reveal."
+        "decision": "Supporting typography",
+        "note": "A static italic teaser cuts directly to a two-line title. Neither card animates."
       },
       {
         "start": 3.8666666666666667,
@@ -589,49 +589,64 @@
       },
       {
         "start": 6.533333333333333,
-        "end": 11.233333333333333,
-        "name": "Draft Batch Insertion",
+        "end": 7.9,
+        "name": "Draft Gallery Insertion",
         "decision": "Built",
-        "note": "The new request pushes the prior batch down. Its four slots fill with coarse color, then resolve in place.",
-        "preview": "/components/draft-batch-insertion/",
+        "note": "Open a row of pending image slots above the previous request, moving its results down together.",
+        "preview": "/components/draft-gallery-insertion/",
         "pick": true,
-        "editorialUse": "Compare new moodboard directions with an earlier set of product studies",
+        "editorialUse": "Keep a previous moodboard visible while a new request enters the queue",
+        "closestMatch": "Photo Collage Loader"
+      },
+      {
+        "start": 7.9,
+        "end": 11.233333333333333,
+        "name": "Draft Image Resolution",
+        "decision": "Built",
+        "note": "Resolve pending image tiles from soft color to focused artwork and update their status.",
+        "preview": "/components/draft-image-resolution/",
+        "pick": true,
+        "editorialUse": "Reveal a set of travel studies as their previews finish processing",
         "closestMatch": "Photo Collage Loader"
       },
       {
         "start": 11.233333333333333,
         "end": 22.666666666666668,
         "name": "Strawberries and a unicorn",
-        "decision": "Reuse",
-        "note": "Further revisions repeat the batch insertion with a wide two-column layout and new content."
+        "decision": "Variant",
+        "note": "Further revisions repeat the batch insertion with a wide two-column layout and new content. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
+        "preview": "/components/draft-image-resolution/"
       },
       {
         "start": 22.666666666666668,
         "end": 38.5,
         "name": "Winter and moonlit landscapes",
-        "decision": "Reuse",
-        "note": "Multiple square variants progressively resolve above the prior results. The same motion accommodates a different prompt."
+        "decision": "Variant",
+        "note": "Multiple square variants progressively resolve above the prior results. The same motion accommodates a different prompt. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
+        "preview": "/components/draft-image-resolution/"
       },
       {
         "start": 38.5,
         "end": 51.8,
         "name": "Cinematic studies and cats",
-        "decision": "Reuse",
-        "note": "The subject and gallery density change across examples while the result ordering stays the same."
+        "decision": "Variant",
+        "note": "The subject and gallery density change across examples while the result ordering stays the same. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
+        "preview": "/components/draft-image-resolution/"
       },
       {
         "start": 51.8,
         "end": 59.0,
         "name": "Last character drafts",
-        "decision": "Reuse",
-        "note": "Two wide drafts resolve through the same empty and blurred states."
+        "decision": "Variant",
+        "note": "Two wide drafts resolve through the same empty and blurred states. Use Draft Gallery Insertion followed by Draft Image Resolution with the same image keys and column count.",
+        "preview": "/components/draft-image-resolution/"
       },
       {
-        "start": 59.0,
+        "start": 59,
         "end": 63.8,
         "name": "ASCII Orbit Backdrop",
         "decision": "Built",
-        "note": "Elliptical clusters of letters remain legible behind the final mark while scan lines persist across the center.",
+        "note": "Horizontal scan lines and fragments of monospaced text emerge over a deep field. The characters cluster along elliptical bands around a quiet space for an editor’s title.",
         "preview": "/components/ascii-orbit-backdrop/",
         "pick": true,
         "editorialUse": "Carry a short studio or tool wordmark over a shifting typographic field",

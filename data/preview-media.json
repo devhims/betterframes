@@ -3065,13 +3065,13 @@
   },
   "/component-previews/ascii-orbit-backdrop.mp4": {
     "fps": 30.0,
-    "frames": 144,
-    "sha256": "5e122f01d08e3e392ee6fa9a76f6ee9cdfad32d03ebae1e5214aca3ff65c23ee",
-    "url": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.5e122f01d08e3e392ee6.mp4"
+    "frames": 159,
+    "sha256": "6cb9d5ebd16c7ded3d973ccd983ef2596d78f1c9d16f90c16d3cdcffe332970e",
+    "url": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.6cb9d5ebd16c7ded3d97.mp4"
   },
   "/component-previews/ascii-orbit-backdrop.png": {
-    "sha256": "ff46514f6ddd4556ea789fac7e2ff8d6aacef9ce144bb58eb56cd84509dbaefe",
-    "url": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.ff46514f6ddd4556ea78.png"
+    "sha256": "2c1af84ed185cfebf560b1dadb794d844ade700f428fc27030db51c27066037a",
+    "url": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.2c1af84ed185cfebf560.png"
   },
   "/component-previews/assistant-status-bubble.mp4": {
     "fps": 60,
@@ -3872,16 +3872,6 @@
     "frames": 138,
     "sha256": "9d5b6d435b55e682bff68c8aa616e82f88bb05112e934d193effa24b6f41d689",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4"
-  },
-  "/component-previews/draft-batch-insertion.mp4": {
-    "fps": 30.0,
-    "frames": 141,
-    "sha256": "e98ca4c128a78b66f2d4345d90d26c02c82d5f14ff058b07aa9fb5e2f3276b71",
-    "url": "https://media.betterframes.dev/component-previews/draft-batch-insertion.e98ca4c128a78b66f2d4.mp4"
-  },
-  "/component-previews/draft-batch-insertion.png": {
-    "sha256": "42824cce93ecd64ef6d27dc9bd7f5929357e87552ac5be22607ed58941698160",
-    "url": "https://media.betterframes.dev/component-previews/draft-batch-insertion.42824cce93ecd64ef6d2.png"
   },
   "/component-previews/drafting-grid-sweep.mp4": {
     "fps": 29.97002997002997,
@@ -12040,5 +12030,25 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/draft-gallery-insertion.mp4": {
+    "fps": 30.0,
+    "frames": 56,
+    "sha256": "ca340e29d093e5bbfce172e982d0a5a25d001435721cfb718d815cf902556d2d",
+    "url": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.ca340e29d093e5bbfce1.mp4"
+  },
+  "/component-previews/draft-gallery-insertion.png": {
+    "sha256": "c63566b30ae0dfc04f133088300791c9a75c31d92018c67765c1d57522f38703",
+    "url": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.c63566b30ae0dfc04f13.png"
+  },
+  "/component-previews/draft-image-resolution.mp4": {
+    "fps": 30.0,
+    "frames": 115,
+    "sha256": "03ead6b51b3b7c99930488a6b26ea1fa5a1029ccbcced6df4c7bfa1024bd3d35",
+    "url": "https://media.betterframes.dev/component-previews/draft-image-resolution.03ead6b51b3b7c999304.mp4"
+  },
+  "/component-previews/draft-image-resolution.png": {
+    "sha256": "48785a7f42fdddee7a0121ffafefa3ff23bb56b79f153e91c55e65f789c06007",
+    "url": "https://media.betterframes.dev/component-previews/draft-image-resolution.48785a7f42fdddee7a01.png"
   }
 }

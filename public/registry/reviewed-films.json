@@ -330,7 +330,8 @@
     "scope": "Source shot review",
     "components": [
       "ascii-orbit-backdrop",
-      "draft-batch-insertion"
+      "draft-gallery-insertion",
+      "draft-image-resolution"
     ]
   },
   {
