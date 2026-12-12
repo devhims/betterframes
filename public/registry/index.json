@@ -27432,6 +27432,593 @@
           "clip": "https://media.betterframes.dev/component-previews/virtual-clock-jump--renewal.6219f085b08c4731b40b.mp4"
         }
       ]
+    },
+    {
+      "id": "banking-icon-with-particle-wake",
+      "name": "Banking Icon with Particle Wake",
+      "type": "Icon flyby",
+      "category": "Transitions & Effects",
+      "description": "A lit violet icon rises from below, settles facing the viewer, then banks away and sweeps down-left toward the camera. Replace its artwork, colors, or flight path.",
+      "tags": [
+        "icon flyby",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 0,
+        "endFrame": 191,
+        "startSeconds": 0,
+        "endSeconds": 3.2032,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 0,
+          "endFrame": 191,
+          "startSeconds": 0,
+          "endSeconds": 3.2032,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Violet enamel shell",
+        "Tinted glass",
+        "Cyan particle wake"
+      ],
+      "motion": [
+        "Lift",
+        "Settle",
+        "Bank",
+        "Fly past camera"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 235,
+      "posterFrame": 85,
+      "poster": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.bc5509f45552ad0781c6.png",
+      "preview": "/components/banking-icon-with-particle-wake/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.15adf14467a52b12ad35.mp4",
+      "useCases": [
+        "A lit violet icon rises from below, settles facing the viewer, then banks away and sweeps down-left toward the camera. Replace its artwork, colors, or flight path."
+      ]
+    },
+    {
+      "id": "editor-changes-to-draft-pull-request",
+      "name": "Editor Changes to Draft Pull Request",
+      "type": "Draft change handoff",
+      "category": "Product UI & Devices",
+      "description": "A draft appears in the change list. A hover summary gives way to the discussion, then the camera closes in on the first comment.",
+      "tags": [
+        "draft change handoff",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 1009,
+        "endFrame": 1186,
+        "startSeconds": 16.833483333333334,
+        "endSeconds": 19.803116666666668,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 1009,
+          "endFrame": 1186,
+          "startSeconds": 16.833483333333334,
+          "endSeconds": 19.803116666666668,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Draft list",
+        "Hover summary",
+        "Discussion thread"
+      ],
+      "motion": [
+        "Pan to list",
+        "Select draft",
+        "Push to comment"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 208,
+      "posterFrame": 169,
+      "poster": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.fb8368df6ba754519004.png",
+      "preview": "/components/editor-changes-to-draft-pull-request/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.7372e713f70a630c2f95.mp4",
+      "useCases": [
+        "A draft appears in the change list. A hover summary gives way to the discussion, then the camera closes in on the first comment."
+      ]
+    },
+    {
+      "id": "entity-diagram-to-typed-model",
+      "name": "Entity Diagram to Typed Model",
+      "type": "Schema translation",
+      "category": "Product UI & Devices",
+      "description": "A source editor opens on the model and types declarations derived from the supplied entities and relationships.",
+      "tags": [
+        "schema translation",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 423,
+        "endFrame": 532,
+        "startSeconds": 7.05705,
+        "endSeconds": 8.892216666666666,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 423,
+          "endFrame": 532,
+          "startSeconds": 7.05705,
+          "endSeconds": 8.892216666666666,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Project explorer",
+        "Syntax-highlighted declarations",
+        "Assistant"
+      ],
+      "motion": [
+        "Replace diagram",
+        "Type definitions",
+        "Hold"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 140,
+      "posterFrame": 101,
+      "poster": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.7cce030ed103e9744b6b.png",
+      "preview": "/components/entity-diagram-to-typed-model/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.10630044e2ba0781fa6c.mp4",
+      "useCases": [
+        "A source editor opens on the model and types declarations derived from the supplied entities and relationships."
+      ]
+    },
+    {
+      "id": "reviewed-diff-to-merge-receipt",
+      "name": "Reviewed Diff to Merge Receipt",
+      "type": "Code review handoff",
+      "category": "Product UI & Devices",
+      "description": "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state.",
+      "tags": [
+        "code review handoff",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 2412,
+        "endFrame": 2557,
+        "startSeconds": 40.2402,
+        "endSeconds": 42.67596666666667,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 2412,
+          "endFrame": 2557,
+          "startSeconds": 40.2402,
+          "endSeconds": 42.67596666666667,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Revision checks",
+        "Merge timeline",
+        "Comment editor"
+      ],
+      "motion": [
+        "Verify",
+        "Merge",
+        "Hold"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 176,
+      "posterFrame": 137,
+      "poster": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.da7929d08b0db9b6fe42.png",
+      "preview": "/components/reviewed-diff-to-merge-receipt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.5f8dc916b2e84ef1a155.mp4",
+      "useCases": [
+        "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state."
+      ]
+    },
+    {
+      "id": "selected-issues-to-agent-assignment",
+      "name": "Selected Issues to Agent Assignment",
+      "type": "Bulk assignment",
+      "category": "Product UI & Devices",
+      "description": "Select issues in an editable list, push into the assignment menu, then check the chosen agent while keeping the picker open.",
+      "tags": [
+        "bulk assignment",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 1317,
+        "endFrame": 1651,
+        "startSeconds": 21.97195,
+        "endSeconds": 27.560866666666666,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 1317,
+          "endFrame": 1651,
+          "startSeconds": 21.97195,
+          "endSeconds": 27.560866666666666,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Repository list",
+        "Blue selection",
+        "Searchable assignees"
+      ],
+      "motion": [
+        "Select rows",
+        "Push in",
+        "Check assignee"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 365,
+      "posterFrame": 326,
+      "poster": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.312db78434c51276234c.png",
+      "preview": "/components/selected-issues-to-agent-assignment/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.95f8b2783fea6b17c282.mp4",
+      "useCases": [
+        "Show which selected issues gain a second assignee while preserving the rest of the queue"
+      ]
+    },
+    {
+      "id": "diagram-context-prompt",
+      "name": "Diagram Context Prompt",
+      "type": "Diagram Context Prompt",
+      "category": "Product UI & Devices",
+      "description": "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer.",
+      "tags": [
+        "schema translation",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 307,
+        "endFrame": 422,
+        "startSeconds": 5.121783333333333,
+        "endSeconds": 7.05705,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 307,
+          "endFrame": 422,
+          "startSeconds": 5.121783333333333,
+          "endSeconds": 7.05705,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Relationship diagram",
+        "Attachment chips",
+        "Project explorer"
+      ],
+      "motion": [
+        "Focus composer",
+        "Type request",
+        "Return to workspace"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 146,
+      "posterFrame": 107,
+      "poster": "https://media.betterframes.dev/component-previews/diagram-context-prompt.358298391e26ff7feecd.png",
+      "preview": "/components/diagram-context-prompt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/diagram-context-prompt.38d850c5a167d6463ed2.mp4",
+      "useCases": [
+        "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer."
+      ]
+    },
+    {
+      "id": "diff-review-decision",
+      "name": "Diff Review Decision",
+      "type": "Diff Review Decision",
+      "category": "Product UI & Devices",
+      "description": "Open a revision from the discussion, inspect the changed lines and enter a decision in the review panel.",
+      "tags": [
+        "code review handoff",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 2086,
+        "endFrame": 2411,
+        "startSeconds": 34.801433333333335,
+        "endSeconds": 40.2402,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 2086,
+          "endFrame": 2411,
+          "startSeconds": 34.801433333333335,
+          "endSeconds": 40.2402,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Revision list",
+        "Colored diff",
+        "Decision panel"
+      ],
+      "motion": [
+        "Open revision",
+        "Inspect",
+        "Approve"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 356,
+      "posterFrame": 317,
+      "poster": "https://media.betterframes.dev/component-previews/diff-review-decision.726d4e17d9ab0f2a9ab3.png",
+      "preview": "/components/diff-review-decision/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/diff-review-decision.48b3c63ec12b5d8b5846.mp4",
+      "useCases": [
+        "Open a revision from the discussion, inspect the changed lines and enter a decision in the review panel."
+      ]
+    },
+    {
+      "id": "draft-request-in-editor",
+      "name": "Draft Request in Editor",
+      "type": "Draft Request in Editor",
+      "category": "Product UI & Devices",
+      "description": "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs.",
+      "tags": [
+        "draft change handoff",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 893,
+        "endFrame": 1008,
+        "startSeconds": 14.898216666666666,
+        "endSeconds": 16.833483333333334,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 893,
+          "endFrame": 1008,
+          "startSeconds": 14.898216666666666,
+          "endSeconds": 16.833483333333334,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Source editor",
+        "Assistant panel",
+        "Revision files"
+      ],
+      "motion": [
+        "Type request",
+        "Submit",
+        "Working state"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 146,
+      "posterFrame": 107,
+      "poster": "https://media.betterframes.dev/component-previews/draft-request-in-editor.90c72675a268e91a5a02.png",
+      "preview": "/components/draft-request-in-editor/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/draft-request-in-editor.c9e6902305f065d1ccf7.mp4",
+      "useCases": [
+        "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs."
+      ]
+    },
+    {
+      "id": "staggered-icon-row-reveal",
+      "name": "Staggered Icon Row Reveal",
+      "type": "Icon reveal",
+      "category": "Transitions & Effects",
+      "description": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
+      "tags": [
+        "icon row",
+        "software integrations",
+        "partner logos",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 654,
+        "endFrame": 757,
+        "startSeconds": 10.9109,
+        "endSeconds": 12.645966666666666,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 654,
+          "endFrame": 757,
+          "startSeconds": 10.9109,
+          "endSeconds": 12.645966666666666,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Unframed app icons",
+        "Midnight blue falloff"
+      ],
+      "motion": [
+        "Grouped rise",
+        "Settle",
+        "Cascading exit"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 135,
+      "posterFrame": 84,
+      "poster": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.9620619d950ae6dd75f0.png",
+      "preview": "/components/staggered-icon-row-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.3950bab2dcf8d2d4856d.mp4",
+      "useCases": [
+        "Introduce supported editors in small groups before the next headline",
+        "Reveal a lineup of app integrations or partner logos"
+      ]
     }
   ]
 }

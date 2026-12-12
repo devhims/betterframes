@@ -3143,6 +3143,16 @@
     "sha256": "d3258966a2d3833a15f6aa3779c0b4805dffd32f6a5e9dd042f0947f17a1fcc8",
     "url": "https://media.betterframes.dev/component-previews/badge-to-search-caret.d3258966a2d3833a15f6.png"
   },
+  "/component-previews/banking-icon-with-particle-wake.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 235,
+    "sha256": "15adf14467a52b12ad35108aacd4bc008cd5033441e21e78f8f84eb774f35c83",
+    "url": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.15adf14467a52b12ad35.mp4"
+  },
+  "/component-previews/banking-icon-with-particle-wake.png": {
+    "sha256": "bc5509f45552ad0781c67515284541f57c3e16019b728807caac01961f660d14",
+    "url": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.bc5509f45552ad0781c6.png"
+  },
   "/component-previews/bolt-closing-wordmark.jpg": {
     "sha256": "0f11c53003625c4a95cc2e4919e078b47c5eb9d1121549917fdcf5431c924c8f",
     "url": "https://media.betterframes.dev/component-previews/bolt-closing-wordmark.0f11c53003625c4a95cc.jpg"
@@ -3853,6 +3863,16 @@
     "sha256": "f49229850a09ce87efd330e94a5b4b3dff9b4dfba43766b3e0a1422fba32dd34",
     "url": "https://media.betterframes.dev/component-previews/diagonal-media-gallery.f49229850a09ce87efd3.mp4"
   },
+  "/component-previews/diagram-context-prompt.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 146,
+    "sha256": "38d850c5a167d6463ed2b6a0ba86c90b355643782a6e775132cbdf2129d231a1",
+    "url": "https://media.betterframes.dev/component-previews/diagram-context-prompt.38d850c5a167d6463ed2.mp4"
+  },
+  "/component-previews/diagram-context-prompt.png": {
+    "sha256": "358298391e26ff7feecd52b234c376d6595d06b2013a0e589a045e61fe246bfe",
+    "url": "https://media.betterframes.dev/component-previews/diagram-context-prompt.358298391e26ff7feecd.png"
+  },
   "/component-previews/diagram-evidence-split-view.jpg": {
     "sha256": "3387f926da277dd06f4be55e1563d2950401b4c413740133d921006d16ca4a2a",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.3387f926da277dd06f4b.jpg"
@@ -3863,6 +3883,26 @@
     "sha256": "9d5b6d435b55e682bff68c8aa616e82f88bb05112e934d193effa24b6f41d689",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4"
   },
+  "/component-previews/diff-review-decision.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 356,
+    "sha256": "48b3c63ec12b5d8b58469d5d8144c1e7f1978ce218119891c055209e807e255f",
+    "url": "https://media.betterframes.dev/component-previews/diff-review-decision.48b3c63ec12b5d8b5846.mp4"
+  },
+  "/component-previews/diff-review-decision.png": {
+    "sha256": "726d4e17d9ab0f2a9ab3d33aeac4ac10c6fa1da81a89177848f8196539c5fd1a",
+    "url": "https://media.betterframes.dev/component-previews/diff-review-decision.726d4e17d9ab0f2a9ab3.png"
+  },
+  "/component-previews/draft-request-in-editor.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 146,
+    "sha256": "c9e6902305f065d1ccf7c5379db7ab008bce53500926568d5959bb7c4668f474",
+    "url": "https://media.betterframes.dev/component-previews/draft-request-in-editor.c9e6902305f065d1ccf7.mp4"
+  },
+  "/component-previews/draft-request-in-editor.png": {
+    "sha256": "90c72675a268e91a5a02328c430496687c7604a68a8f7aba35d913a813fe0d03",
+    "url": "https://media.betterframes.dev/component-previews/draft-request-in-editor.90c72675a268e91a5a02.png"
+  },
   "/component-previews/drafting-grid-sweep.mp4": {
     "fps": 29.97002997002997,
     "frames": 207,
@@ -3872,6 +3912,16 @@
   "/component-previews/drafting-grid-sweep.png": {
     "sha256": "3a764f7bb7ba4c21f04f411dcfb076acc4c74b5863a3c23d4590792d38225353",
     "url": "https://media.betterframes.dev/component-previews/drafting-grid-sweep.3a764f7bb7ba4c21f04f.png"
+  },
+  "/component-previews/editor-changes-to-draft-pull-request.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 208,
+    "sha256": "7372e713f70a630c2f9589f82a9f81b3e1c3a9dd2bcc4130dca789ab1516a5ac",
+    "url": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.7372e713f70a630c2f95.mp4"
+  },
+  "/component-previews/editor-changes-to-draft-pull-request.png": {
+    "sha256": "fb8368df6ba754519004e58e035605e0a93547cf954a7d3a3164d5cee9587650",
+    "url": "https://media.betterframes.dev/component-previews/editor-changes-to-draft-pull-request.fb8368df6ba754519004.png"
   },
   "/component-previews/editorial-image-collage.jpg": {
     "sha256": "b92f6c10ee250925152b5ebd446d0c9feef2476995608b69f7c213dd6d4502d8",
@@ -3972,6 +4022,16 @@
     "frames": 34,
     "sha256": "62dffc7ebcf514c055cd484a3faf4403d38283faeaba4973b8d1a595b38dbd9b",
     "url": "https://media.betterframes.dev/component-previews/employee-training-panel.62dffc7ebcf514c055cd.mp4"
+  },
+  "/component-previews/entity-diagram-to-typed-model.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 140,
+    "sha256": "10630044e2ba0781fa6ce1bf0a4630b6448a48697685340a5b476e3c1753e7a7",
+    "url": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.10630044e2ba0781fa6c.mp4"
+  },
+  "/component-previews/entity-diagram-to-typed-model.png": {
+    "sha256": "7cce030ed103e9744b6bcac72a8a4f48ddaa318ef86d3c654ad373d9f1271396",
+    "url": "https://media.betterframes.dev/component-previews/entity-diagram-to-typed-model.7cce030ed103e9744b6b.png"
   },
   "/component-previews/expanding-file-tree.mp4": {
     "fps": 25,
@@ -5185,6 +5245,16 @@
     "sha256": "463bb8a8fe345625c7013dd6b05cab7b5f2a54d38472a9500f72b4146afc3a87",
     "url": "https://media.betterframes.dev/component-previews/responsive-headline-resize.463bb8a8fe345625c701.png"
   },
+  "/component-previews/reviewed-diff-to-merge-receipt.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 176,
+    "sha256": "5f8dc916b2e84ef1a1550f0aaa174a8037b3be75644722cda65f6a010f3ff903",
+    "url": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.5f8dc916b2e84ef1a155.mp4"
+  },
+  "/component-previews/reviewed-diff-to-merge-receipt.png": {
+    "sha256": "da7929d08b0db9b6fe42c02f21d0b5a8c4f9e3698728b66374d1f3e62dc32af3",
+    "url": "https://media.betterframes.dev/component-previews/reviewed-diff-to-merge-receipt.da7929d08b0db9b6fe42.png"
+  },
   "/component-previews/ribbon-path-draw.jpg": {
     "sha256": "8bfed22e728d765b84874e4b3248eb51407d33f6ba6c6a9d82ce54328e6eb15b",
     "url": "https://media.betterframes.dev/component-previews/ribbon-path-draw.8bfed22e728d765b8487.jpg"
@@ -5300,6 +5370,16 @@
   "/component-previews/security-scan-shield-reveal.png": {
     "sha256": "56000e3c510d5985be29e336630768c8e2d746d2f971807cc0da523805826f50",
     "url": "https://media.betterframes.dev/component-previews/security-scan-shield-reveal.56000e3c510d5985be29.png"
+  },
+  "/component-previews/selected-issues-to-agent-assignment.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 365,
+    "sha256": "95f8b2783fea6b17c282a518b728365b38aecca4242e8543ea4e74866d470e90",
+    "url": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.95f8b2783fea6b17c282.mp4"
+  },
+  "/component-previews/selected-issues-to-agent-assignment.png": {
+    "sha256": "312db78434c51276234c17ec3a141872b9204875d45bf8e62b2f26f9885061ab",
+    "url": "https://media.betterframes.dev/component-previews/selected-issues-to-agent-assignment.312db78434c51276234c.png"
   },
   "/component-previews/send-button-iris-transition.jpg": {
     "sha256": "5b06dd26472726b17e552ac0577a53a9bb096b68906ece207e89e4391e4f4b74",
@@ -5460,6 +5540,16 @@
     "frames": 96,
     "sha256": "64d752c4ea0ae7f425fa45c10ca77efa0a1d09a487749c26a07ad76e93244038",
     "url": "https://media.betterframes.dev/component-previews/stacked-panel-reveal.64d752c4ea0ae7f425fa.mp4"
+  },
+  "/component-previews/staggered-icon-row-reveal.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 135,
+    "sha256": "3950bab2dcf8d2d4856ddeef96235f240c9444b8b1946b9e73ec5b7ae80ca971",
+    "url": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.3950bab2dcf8d2d4856d.mp4"
+  },
+  "/component-previews/staggered-icon-row-reveal.png": {
+    "sha256": "9620619d950ae6dd75f0517f12ba902772abd1cf70b43f15513fc7b2de84a95e",
+    "url": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.9620619d950ae6dd75f0.png"
   },
   "/component-previews/staggered-letter-reveal.jpg": {
     "sha256": "df944b50b6c9c54f0108c02ee57c2b7db843bfd53781848aef5460e10f3d7284",

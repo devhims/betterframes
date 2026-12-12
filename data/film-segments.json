@@ -569,5 +569,162 @@
         "editorialUse": "Product-specific closing signature"
       }
     ]
+  },
+  "EPyyyB23NUU": {
+    "fps": 59.94005994005994,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.2032,
+        "name": "Banking Icon with Particle Wake",
+        "decision": "Built",
+        "note": "A lit violet icon rises from below, settles facing the viewer, then banks away and sweeps down-left toward the camera. Replace its artwork, colors, or flight path.",
+        "preview": "/components/banking-icon-with-particle-wake/",
+        "pick": true,
+        "editorialUse": "A lit violet icon rises from below, settles facing the viewer, then banks away and sweeps down-left toward the camera. Replace its artwork, colors, or flight path.",
+        "closestMatch": "Mascot Card Orbit"
+      },
+      {
+        "start": 2.85285,
+        "end": 5.121783333333333,
+        "name": "Editor agent headline",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short editor introduction.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 5.121783333333333,
+        "end": 7.05705,
+        "name": "Diagram Context Prompt",
+        "decision": "Built",
+        "note": "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer.",
+        "preview": "/components/diagram-context-prompt/",
+        "pick": true,
+        "editorialUse": "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer.",
+        "closestMatch": "Draft Request in Editor"
+      },
+      {
+        "start": 7.05705,
+        "end": 8.892216666666666,
+        "name": "Entity Diagram to Typed Model",
+        "decision": "Built",
+        "note": "A source editor opens on the model and types declarations derived from the supplied entities and relationships.",
+        "preview": "/components/entity-diagram-to-typed-model/",
+        "pick": true,
+        "editorialUse": "A source editor opens on the model and types declarations derived from the supplied entities and relationships.",
+        "closestMatch": "Animated Code Editor"
+      },
+      {
+        "start": 8.892216666666666,
+        "end": 11.044366666666667,
+        "name": "Favorite IDE headline",
+        "decision": "Supporting typography",
+        "note": "The line rises in reading order. Its last words are still fading as the first icons arrive."
+      },
+      {
+        "start": 10.9109,
+        "end": 12.645966666666666,
+        "name": "Staggered Icon Row Reveal",
+        "decision": "Built",
+        "note": "Three editors rise into place, followed by three more and a final pair. The row lifts away from left to right.",
+        "preview": "/components/staggered-icon-row-reveal/",
+        "pick": true,
+        "editorialUse": "Introduce supported editors in small groups before the next headline",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 12.645966666666666,
+        "end": 14.898216666666666,
+        "name": "Beyond the editor headline",
+        "decision": "Supporting typography",
+        "note": "After the row clears, a new line rises word by word on the same dark background."
+      },
+      {
+        "start": 14.898216666666666,
+        "end": 16.833483333333334,
+        "name": "Draft Request in Editor",
+        "decision": "Built",
+        "note": "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs.",
+        "preview": "/components/draft-request-in-editor/",
+        "pick": true,
+        "editorialUse": "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs.",
+        "closestMatch": "Diagram Context Prompt"
+      },
+      {
+        "start": 16.833483333333334,
+        "end": 19.803116666666668,
+        "name": "Editor Changes to Draft Pull Request",
+        "decision": "Built",
+        "note": "A draft appears in the change list. A hover summary gives way to the discussion, then the camera closes in on the first comment.",
+        "preview": "/components/editor-changes-to-draft-pull-request/",
+        "pick": true,
+        "editorialUse": "A draft appears in the change list. A hover summary gives way to the discussion, then the camera closes in on the first comment.",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 19.803116666666668,
+        "end": 21.97195,
+        "name": "Delegate issues title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short chapter question.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 21.97195,
+        "end": 27.560866666666666,
+        "name": "Selected Issues to Agent Assignment",
+        "decision": "Built",
+        "note": "Select issues in an editable list, push into the assignment menu, then check the chosen agent while keeping the picker open.",
+        "preview": "/components/selected-issues-to-agent-assignment/",
+        "pick": true,
+        "editorialUse": "Select issues in an editable list, push into the assignment menu, then check the chosen agent while keeping the picker open.",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 27.560866666666666,
+        "end": 34.801433333333335,
+        "name": "Watch the build and task checklist",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the build chapter. Phased Task Checklist supplies the changing work steps keyed to the same change request.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 34.801433333333335,
+        "end": 40.2402,
+        "name": "Diff Review Decision",
+        "decision": "Built",
+        "note": "Open a revision from the discussion, inspect the changed lines and enter a decision in the review panel.",
+        "preview": "/components/diff-review-decision/",
+        "pick": true,
+        "editorialUse": "Open a revision from the discussion, inspect the changed lines and enter a decision in the review panel.",
+        "closestMatch": "Reviewed Diff to Merge Receipt"
+      },
+      {
+        "start": 40.2402,
+        "end": 42.67596666666667,
+        "name": "Reviewed Diff to Merge Receipt",
+        "decision": "Built",
+        "note": "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state.",
+        "preview": "/components/reviewed-diff-to-merge-receipt/",
+        "pick": true,
+        "editorialUse": "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state.",
+        "closestMatch": "App Connection Checklist"
+      },
+      {
+        "start": 42.67596666666667,
+        "end": 46.89685,
+        "name": "Agent release claim and return flight",
+        "decision": "Reuse",
+        "note": "The headline can use Masked Text Reveal. Reposition the icon flight with an editable path for its return.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 46.89685,
+        "end": 50.2502,
+        "name": "Publisher and product signature",
+        "decision": "Skip",
+        "note": "The closing wordmark and site identify the source release."
+      }
+    ]
   }
 }
