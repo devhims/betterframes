@@ -628,9 +628,11 @@
       {
         "start": 25.959266666666668,
         "end": 29.4294,
-        "name": "Ribbon shelf",
-        "decision": "Product demo",
-        "note": "The ribbon thumbnails show available materials in Painter."
+        "name": "Expanding Frame Label · Ribbon Assets",
+        "decision": "Built preset",
+        "note": "Ribbon Assets uses the same red frame with a narrow text inset. Keep the material shelf as footage.",
+        "preview": "/components/expanding-frame-label/?preset=assets",
+        "pick": true
       },
       {
         "start": 29.4294,
@@ -645,7 +647,8 @@
         "name": "Expanding Frame Label · Fill Symmetry",
         "decision": "Built preset",
         "note": "The red square opens around two staggered lines. The underlying material placement stays in the footage.",
-        "preview": "/components/expanding-frame-label/?preset=two-lines"
+        "preview": "/components/expanding-frame-label/?preset=two-lines",
+        "pick": true
       },
       {
         "start": 30.497133333333334,
@@ -663,6 +666,15 @@
       },
       {
         "start": 40.974266666666665,
+        "end": 45.27856666666667,
+        "name": "Expanding Frame Label · Physical Displacement",
+        "decision": "Built preset",
+        "note": "The two-line title holds over the terrain demo. The material response stays in the recording.",
+        "preview": "/components/expanding-frame-label/?preset=displacement",
+        "pick": true
+      },
+      {
+        "start": 45.27856666666667,
         "end": 49.71633333333333,
         "name": "Displacement settings",
         "decision": "Product demo",

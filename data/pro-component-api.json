@@ -1785,9 +1785,11 @@
       "textColor": "string",
       "backplate": "string",
       "left": "number",
+      "textInset": "number",
       "bottom": "number",
       "frame": "number",
-      "className": "string"
+      "className": "string",
+      "preset": "\"single\" | \"two-lines\" | \"assets\" | \"displacement\""
     },
     "dependencies": [],
     "fileCount": 4,

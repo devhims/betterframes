@@ -8773,7 +8773,7 @@
     "name": "Expanding Frame Label",
     "type": "Feature label",
     "category": "Kinetic Typography",
-    "description": "A red square opens into a hollow lower third. Each letter slides into place in reading order. Use one or two lines on top of your footage.",
+    "description": "A red square opens into a hollow lower third. Each letter slides into place in reading order. Use up to three lines on top of your footage.",
     "tags": [
       "lower third",
       "tool label",
@@ -8851,6 +8851,32 @@
           "endSeconds": 35.76906666666667
         },
         "clip": "/component-previews/expanding-frame-label--two-lines.mp4"
+      },
+      {
+        "id": "assets",
+        "name": "Ribbon Assets",
+        "tier": "pro",
+        "frames": 104,
+        "source": {
+          "startFrame": 778,
+          "endFrame": 881,
+          "startSeconds": 25.959266666666668,
+          "endSeconds": 29.4294
+        },
+        "clip": "/component-previews/expanding-frame-label--assets.mp4"
+      },
+      {
+        "id": "displacement",
+        "name": "Physical Displacement",
+        "tier": "pro",
+        "frames": 129,
+        "source": {
+          "startFrame": 1228,
+          "endFrame": 1356,
+          "startSeconds": 40.974266666666665,
+          "endSeconds": 45.27856666666667
+        },
+        "clip": "/component-previews/expanding-frame-label--displacement.mp4"
       }
     ]
   }

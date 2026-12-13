@@ -3983,21 +3983,33 @@
     "sha256": "d56fcb48fc2425d345ed6fe6ad5c848b5347b32be7e4d8a6b46e1cbe9dd8fc64",
     "url": "https://media.betterframes.dev/component-previews/expanding-file-tree.d56fcb48fc2425d345ed.png"
   },
+  "/component-previews/expanding-frame-label--assets.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 104,
+    "sha256": "7af881185eb93d4b24e7fd8baa2a8cccb8e6149c2107419f40f6f100d04d670a",
+    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label--assets.7af881185eb93d4b24e7.mp4"
+  },
+  "/component-previews/expanding-frame-label--displacement.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 129,
+    "sha256": "99f742c3ff138f1cc7d2154314a1b737d0b91d64f12bda8a403b6bd51b5a9486",
+    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label--displacement.99f742c3ff138f1cc7d2.mp4"
+  },
   "/component-previews/expanding-frame-label--two-lines.mp4": {
     "fps": 29.97002997002997,
     "frames": 175,
-    "sha256": "127d8322df7b7711f6f65e9227b0ce893b6cd069f9ee5352f6bc8f807859cef2",
-    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.127d8322df7b7711f6f6.mp4"
+    "sha256": "7b09ecd9204bb5cec35b775c8dfa8dcb3071594152b82553cc727209bcda92a2",
+    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.7b09ecd9204bb5cec35b.mp4"
   },
   "/component-previews/expanding-frame-label.mp4": {
     "fps": 29.97002997002997,
     "frames": 205,
-    "sha256": "5df302db73aa2b7d8cb8f888526e01008cd13c7432020e9df05af300f2db1dd8",
-    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label.5df302db73aa2b7d8cb8.mp4"
+    "sha256": "feed2327929588b71936fdb5600a2b388950c75c640a9c47f97cc5e3d97abefb",
+    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label.feed2327929588b71936.mp4"
   },
   "/component-previews/expanding-frame-label.png": {
-    "sha256": "ad2765423ec6034994fd4aa218d410204f4d9df2b6ace5c2c3ca4b20bf69a6d7",
-    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label.ad2765423ec6034994fd.png"
+    "sha256": "8b4fc9ffc8542f4eeddc7d02f814266b938fceb68869e69e87331a49d45e23ca",
+    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label.8b4fc9ffc8542f4eeddc.png"
   },
   "/component-previews/expense-amount-counters.jpg": {
     "sha256": "1d3e02e5e1f93861c481f82d49dd1ab7a374393a0666e602c980dd56404527cb",

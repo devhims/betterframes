@@ -27438,7 +27438,7 @@
       "name": "Expanding Frame Label",
       "type": "Feature label",
       "category": "Kinetic Typography",
-      "description": "A red square opens into a hollow lower third. Each letter slides into place in reading order. Use one or two lines on top of your footage.",
+      "description": "A red square opens into a hollow lower third. Each letter slides into place in reading order. Use up to three lines on top of your footage.",
       "tags": [
         "lower third",
         "tool label",
@@ -27489,10 +27489,10 @@
       "fps": 29.97002997002997,
       "frames": 205,
       "posterFrame": 75,
-      "poster": "https://media.betterframes.dev/component-previews/expanding-frame-label.ad2765423ec6034994fd.png",
+      "poster": "https://media.betterframes.dev/component-previews/expanding-frame-label.8b4fc9ffc8542f4eeddc.png",
       "preview": "/components/expanding-frame-label/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.5df302db73aa2b7d8cb8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.feed2327929588b71936.mp4",
       "useCases": [
         "Label a tutorial chapter over a recording",
         "Introduce a two-line feature name over a product shot"
@@ -27502,19 +27502,45 @@
           "id": "single",
           "name": "Ribbon Tool",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.5df302db73aa2b7d8cb8.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.feed2327929588b71936.mp4"
         },
         {
           "id": "two-lines",
           "name": "Fill Symmetry",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.127d8322df7b7711f6f6.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.7b09ecd9204bb5cec35b.mp4",
           "frames": 175,
           "source": {
             "startFrame": 897,
             "endFrame": 1071,
             "startSeconds": 29.9299,
             "endSeconds": 35.76906666666667
+          }
+        },
+        {
+          "id": "assets",
+          "name": "Ribbon Assets",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--assets.7af881185eb93d4b24e7.mp4",
+          "frames": 104,
+          "source": {
+            "startFrame": 778,
+            "endFrame": 881,
+            "startSeconds": 25.959266666666668,
+            "endSeconds": 29.4294
+          }
+        },
+        {
+          "id": "displacement",
+          "name": "Physical Displacement",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--displacement.99f742c3ff138f1cc7d2.mp4",
+          "frames": 129,
+          "source": {
+            "startFrame": 1228,
+            "endFrame": 1356,
+            "startSeconds": 40.974266666666665,
+            "endSeconds": 45.27856666666667
           }
         }
       ]
