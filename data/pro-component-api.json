@@ -1807,6 +1807,8 @@
   },
   "repeating-word-caption": {
     "props": {
+      "style": "string",
+      "top": "number",
       "lead": "string",
       "word": "string",
       "count": "number",
@@ -1815,7 +1817,8 @@
       "halo": "string",
       "maxWidth": "number",
       "frame": "number",
-      "className": "string"
+      "className": "string",
+      "preset": "\"echo\" | \"color\""
     },
     "dependencies": [],
     "fileCount": 4,
@@ -1823,16 +1826,17 @@
   },
   "codec-dropout-field": {
     "props": {
-      "primary": "string",
-      "secondary": "string",
-      "background": "string",
       "strength": "number",
+      "center": "number",
+      "protectedWidth": "number",
+      "seed": "number",
       "frame": "number",
-      "className": "string"
+      "className": "string",
+      "source": "CanvasImageSource"
     },
     "dependencies": [],
     "fileCount": 3,
-    "prepare": true
+    "prepare": false
   },
   "rolling-feature-caption": {
     "props": {

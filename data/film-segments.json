@@ -612,10 +612,12 @@
       },
       {
         "start": 19.12,
-        "end": 23.0,
-        "name": "Repeating headline outline",
-        "decision": "Context",
-        "note": "The rack sits above changing copy and outline echoes."
+        "end": 23,
+        "name": "Repeating Word Caption · Color worth repeating",
+        "decision": "Built preset",
+        "note": "The words light up in sequence. Colored outlines of the last word expand behind the caption.",
+        "preview": "/components/repeating-word-caption/?preset=color",
+        "pick": true
       },
       {
         "start": 23.0,
@@ -636,7 +638,7 @@
         "end": 39.84,
         "name": "Codec Dropout Field",
         "decision": "Built",
-        "note": "Vertical noise gathers on the flanks and bursts into rippling static around an open center.",
+        "note": "The footage and letters break into displaced color channels and static. The protected strip can move or be disabled.",
         "preview": "/components/codec-dropout-field/",
         "pick": true,
         "editorialUse": "Stage a before-and-after signal test behind a central meter"

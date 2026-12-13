@@ -8898,7 +8898,7 @@
   {
     "id": "repeating-word-caption",
     "name": "Repeating Word Caption",
-    "type": "Word reveal",
+    "type": "Word Reveal",
     "category": "Kinetic Typography",
     "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades.",
     "tags": [
@@ -8960,14 +8960,35 @@
     "clip": "/component-previews/repeating-word-caption.mp4",
     "useCases": [
       "Give a repeating chorus or a loop control its own rhythmic caption"
+    ],
+    "presets": [
+      {
+        "id": "echo",
+        "name": "Now with echo",
+        "tier": "pro",
+        "clip": "/component-previews/repeating-word-caption.mp4"
+      },
+      {
+        "id": "color",
+        "name": "Color worth repeating",
+        "tier": "pro",
+        "frames": 97,
+        "source": {
+          "startFrame": 478,
+          "endFrame": 574,
+          "startSeconds": 19.12,
+          "endSeconds": 23
+        },
+        "clip": "/component-previews/repeating-word-caption--color.mp4"
+      }
     ]
   },
   {
     "id": "codec-dropout-field",
     "name": "Codec Dropout Field",
-    "type": "Animated background",
-    "category": "Backgrounds",
-    "description": "A dark field breaks into vertical runs of displaced color and scan noise. The flanks surge toward static while the central channel stays quiet for a foreground control.",
+    "type": "Footage effect",
+    "category": "Transitions & Effects",
+    "description": "Break a rendered frame into displaced color channels and rippling vertical static. Draw over fresh footage each frame or supply a CanvasImageSource. Set protectedWidth to zero to affect the entire image.",
     "tags": [
       "signal damage",
       "codec",
@@ -9014,8 +9035,7 @@
       "Pulse"
     ],
     "roles": [
-      "Background",
-      "Feature reveal"
+      "Footage treatment"
     ],
     "format": "canvas",
     "fps": 25,
@@ -9026,7 +9046,7 @@
     "tier": "pro",
     "clip": "/component-previews/codec-dropout-field.mp4",
     "useCases": [
-      "Stage a before-and-after signal test behind a central meter"
+      "Distort footage and captions while protecting a central product or meter"
     ]
   },
   {

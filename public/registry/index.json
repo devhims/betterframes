@@ -27488,10 +27488,10 @@
       "fps": 25,
       "frames": 89,
       "posterFrame": 60,
-      "poster": "https://media.betterframes.dev/component-previews/neon-title-trace.f977f4b24ca689685957.png",
+      "poster": "https://media.betterframes.dev/component-previews/neon-title-trace.4974bc56b1ec94224451.png",
       "preview": "/components/neon-title-trace/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/neon-title-trace.51aedff6a8b0821b7e6c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/neon-title-trace.c9212ee814e96ae3c508.mp4",
       "useCases": [
         "Draw a product name in sparks before a reveal"
       ]
@@ -27552,10 +27552,10 @@
       "fps": 25,
       "frames": 94,
       "posterFrame": 55,
-      "poster": "https://media.betterframes.dev/component-previews/expanding-title-echoes.83257d1617e4a34a17fb.png",
+      "poster": "https://media.betterframes.dev/component-previews/expanding-title-echoes.cc7b37646abdfa9a191e.png",
       "preview": "/components/expanding-title-echoes/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/expanding-title-echoes.d969ec018393cd4013f7.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-title-echoes.4e5246f389c91709a3be.mp4",
       "useCases": [
         "Send successive outlines of a release number toward the viewer"
       ]
@@ -27619,20 +27619,41 @@
       "fps": 25,
       "frames": 102,
       "posterFrame": 58,
-      "poster": "https://media.betterframes.dev/component-previews/repeating-word-caption.004ee71039497e8e0c8d.png",
+      "poster": "https://media.betterframes.dev/component-previews/repeating-word-caption.5930873c56f2a6360ce9.png",
       "preview": "/components/repeating-word-caption/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption.7d696a7cfa8cdf4acd2b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption.360ebf7f4e85e46b2533.mp4",
       "useCases": [
         "Give a repeating chorus or a loop control its own rhythmic caption"
+      ],
+      "presets": [
+        {
+          "id": "echo",
+          "name": "Now with echo",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption.360ebf7f4e85e46b2533.mp4"
+        },
+        {
+          "id": "color",
+          "name": "Color worth repeating",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--color.94ca5dd8940bbdb4cb50.mp4",
+          "frames": 97,
+          "source": {
+            "startFrame": 478,
+            "endFrame": 574,
+            "startSeconds": 19.12,
+            "endSeconds": 23
+          }
+        }
       ]
     },
     {
       "id": "codec-dropout-field",
       "name": "Codec Dropout Field",
-      "type": "Animated background",
-      "category": "Backgrounds",
-      "description": "A dark field breaks into vertical runs of displaced color and scan noise. The flanks surge toward static while the central channel stays quiet for a foreground control.",
+      "type": "Footage effect",
+      "category": "Transitions & Effects",
+      "description": "Break a rendered frame into displaced color channels and rippling vertical static. Draw over fresh footage each frame or supply a CanvasImageSource. Set protectedWidth to zero to affect the entire image.",
       "tags": [
         "signal damage",
         "codec",
@@ -27679,19 +27700,18 @@
         "Pulse"
       ],
       "roles": [
-        "Background",
-        "Feature reveal"
+        "Footage treatment"
       ],
       "format": "canvas",
       "fps": 25,
       "frames": 199,
       "posterFrame": 164,
-      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.18942f5fd0cbd0ecc204.png",
+      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.d7c78586d83393ece429.png",
       "preview": "/components/codec-dropout-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.a6d8495075b4ec9e8900.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.b9fba63bd96eedcec9f5.mp4",
       "useCases": [
-        "Stage a before-and-after signal test behind a central meter"
+        "Distort footage and captions while protecting a central product or meter"
       ]
     },
     {
@@ -27752,7 +27772,7 @@
       "poster": "https://media.betterframes.dev/component-previews/rolling-feature-caption.b1b12eade63b44dcb408.png",
       "preview": "/components/rolling-feature-caption/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/rolling-feature-caption.b54ed0501f2031b6eaae.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/rolling-feature-caption.cd1a586390cf7c60d9f7.mp4",
       "useCases": [
         "Spin through a list of release highlights before landing on the final feature"
       ]
@@ -27815,10 +27835,10 @@
       "fps": 25,
       "frames": 175,
       "posterFrame": 93,
-      "poster": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.baf88551030b6b65f74e.png",
+      "poster": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.d8640498c22ae3ccb29d.png",
       "preview": "/components/spectrum-track-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.134ffca6ae835387e15c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.386d40d539ab1298ad5b.mp4",
       "useCases": [
         "Hold a product roadmap title over a fan of colored lanes"
       ]
