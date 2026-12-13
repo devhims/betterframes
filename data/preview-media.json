@@ -2827,6 +2827,22 @@
     "sha256": "d7ef2e1f829a6acf4088c32ef846bbd3392db0de659aa79ec15df145b6b06b93",
     "url": "https://media.betterframes.dev/component-previews/accelerating-phrase-headline.d7ef2e1f829a6acf4088.png"
   },
+  "/component-previews/afterglow-line-caption--centered.mp4": {
+    "fps": 25.0,
+    "frames": 97,
+    "sha256": "9513898ce5a13e73dd37345c43bc64db8f2085fd71c6d2aadcbfa1568823f4ac",
+    "url": "https://media.betterframes.dev/component-previews/afterglow-line-caption--centered.9513898ce5a13e73dd37.mp4"
+  },
+  "/component-previews/afterglow-line-caption.mp4": {
+    "fps": 25.0,
+    "frames": 48,
+    "sha256": "7282d1fe4e1bd97a1e0074094ead9a29ebc8a2a3500f5b01dbc5ad51e7af54a2",
+    "url": "https://media.betterframes.dev/component-previews/afterglow-line-caption.7282d1fe4e1bd97a1e00.mp4"
+  },
+  "/component-previews/afterglow-line-caption.png": {
+    "sha256": "a26fbfd39439804e75cac43f5c5211ba9fa270a93c0574247735fe0f8c4eeca0",
+    "url": "https://media.betterframes.dev/component-previews/afterglow-line-caption.a26fbfd39439804e75ca.png"
+  },
   "/component-previews/afternoon-results-notification.jpg": {
     "sha256": "e37f76ffc448043cb1fd6afb597ecd0b1a90afd84c9e0b0365472241c86b75e3",
     "url": "https://media.betterframes.dev/component-previews/afternoon-results-notification.e37f76ffc448043cb1fd.jpg"
@@ -5200,24 +5216,6 @@
     "frames": 97,
     "sha256": "d439282a7f2d236b9a0db6f767830e74e3b92170d254bc9c0eab22ac38a239b5",
     "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--color.d439282a7f2d236b9a0d.mp4"
-  },
-  "/component-previews/repeating-word-caption--lead.mp4": {
-    "fps": 25.0,
-    "frames": 97,
-    "sha256": "72f504d5fb80bd59b15527f609ea45399d51d1df0954e49b1887d646fc6fefe1",
-    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--lead.72f504d5fb80bd59b155.mp4"
-  },
-  "/component-previews/repeating-word-caption--palette.mp4": {
-    "fps": 25.0,
-    "frames": 48,
-    "sha256": "86355801490cd90ce2e148e470c63048f24787edfe84fec53e6ddfe8c3b54854",
-    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--palette.86355801490cd90ce2e1.mp4"
-  },
-  "/component-previews/repeating-word-caption--shades.mp4": {
-    "fps": 25.0,
-    "frames": 53,
-    "sha256": "c65c33a2f777900f53178722117e403960e58a47d3e318e5c55bd2f04d4a1d12",
-    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--shades.c65c33a2f777900f5317.mp4"
   },
   "/component-previews/repeating-word-caption.mp4": {
     "fps": 25.0,

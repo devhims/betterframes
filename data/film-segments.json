@@ -603,10 +603,10 @@
       {
         "start": 10.72,
         "end": 12.64,
-        "name": "Repeating Word Caption · Same familiar palette",
-        "decision": "Built preset",
+        "name": "Afterglow Line Caption",
+        "decision": "Built",
         "note": "Three lines light up in sequence beside the product. The stack cools to blue before clearing.",
-        "preview": "/components/repeating-word-caption/?preset=palette",
+        "preview": "/components/afterglow-line-caption/",
         "pick": true
       },
       {
@@ -619,10 +619,10 @@
       {
         "start": 12.72,
         "end": 14.84,
-        "name": "Repeating Word Caption · More shades",
-        "decision": "Built preset",
-        "note": "The next stack holds its second line longer before revealing the final phrase.",
-        "preview": "/components/repeating-word-caption/?preset=shades",
+        "name": "Afterglow Line Caption · More shades",
+        "decision": "Reuse",
+        "note": "The stacked caption again, with “More / shades to / draw with.”, left 399, cues 2, 7 and 16, and hold 44. The default preset reproduces it with those props.",
+        "preview": "/components/afterglow-line-caption/",
         "pick": true
       },
       {
@@ -661,10 +661,10 @@
       {
         "start": 23.4,
         "end": 27.28,
-        "name": "Repeating Word Caption · Lead only",
+        "name": "Afterglow Line Caption · Centered lines",
         "decision": "Built preset",
-        "note": "The lead lights up from blue to warm white. An optional second line follows in the same position over different footage.",
-        "preview": "/components/repeating-word-caption/?preset=lead",
+        "note": "The centered preset: each line glows blue, then warm white. The second line follows on its own cue in the same position over different footage.",
+        "preview": "/components/afterglow-line-caption/?preset=centered",
         "pick": true
       },
       {

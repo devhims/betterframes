@@ -8898,9 +8898,9 @@
   {
     "id": "repeating-word-caption",
     "name": "Repeating Word Caption",
-    "type": "Word Reveal",
+    "type": "Word reveal",
     "category": "Kinetic Typography",
-    "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats. The stacked presets reveal each line of the lead separately.",
+    "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. For captions without a repeated word, use Afterglow Line Caption.",
     "tags": [
       "echo",
       "repetition",
@@ -8980,10 +8980,83 @@
           "endSeconds": 23
         },
         "clip": "/component-previews/repeating-word-caption--color.mp4"
+      }
+    ]
+  },
+  {
+    "id": "afterglow-line-caption",
+    "name": "Afterglow Line Caption",
+    "type": "Caption reveal",
+    "category": "Kinetic Typography",
+    "description": "Each line arrives as a blue afterglow, then lights warm white on its own cue. Stack short lines beside a product or center a longer two-line caption.",
+    "tags": [
+      "caption",
+      "afterglow",
+      "line by line",
+      "stacked",
+      "overlay",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "startFrame": 268,
+      "endFrame": 315,
+      "startSeconds": 10.72,
+      "endSeconds": 12.64,
+      "title": "Introducing RC-20 Retro Color v2",
+      "company": "XLN Audio"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 268,
+        "endFrame": 315,
+        "startSeconds": 10.72,
+        "endSeconds": 12.64,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      }
+    ],
+    "appearance": [
+      "Typography",
+      "Glow"
+    ],
+    "motion": [
+      "Stagger",
+      "Fade"
+    ],
+    "roles": [
+      "Caption"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 48,
+    "posterFrame": 24,
+    "poster": "/component-previews/afterglow-line-caption.png",
+    "preview": "/components/afterglow-line-caption/",
+    "tier": "pro",
+    "clip": "/component-previews/afterglow-line-caption.mp4",
+    "useCases": [
+      "Light a short product claim line by line beside a hero shot"
+    ],
+    "presets": [
+      {
+        "id": "stacked",
+        "name": "Stacked",
+        "tier": "pro",
+        "clip": "/component-previews/afterglow-line-caption.mp4"
       },
       {
-        "id": "lead",
-        "name": "Lead only",
+        "id": "centered",
+        "name": "Centered lines",
         "tier": "pro",
         "frames": 97,
         "source": {
@@ -8992,33 +9065,7 @@
           "startSeconds": 23.4,
           "endSeconds": 27.28
         },
-        "clip": "/component-previews/repeating-word-caption--lead.mp4"
-      },
-      {
-        "id": "palette",
-        "name": "Same familiar palette",
-        "tier": "pro",
-        "frames": 48,
-        "source": {
-          "startFrame": 268,
-          "endFrame": 315,
-          "startSeconds": 10.72,
-          "endSeconds": 12.64
-        },
-        "clip": "/component-previews/repeating-word-caption--palette.mp4"
-      },
-      {
-        "id": "shades",
-        "name": "More shades",
-        "tier": "pro",
-        "frames": 53,
-        "source": {
-          "startFrame": 318,
-          "endFrame": 370,
-          "startSeconds": 12.72,
-          "endSeconds": 14.84
-        },
-        "clip": "/component-previews/repeating-word-caption--shades.mp4"
+        "clip": "/component-previews/afterglow-line-caption--centered.mp4"
       }
     ]
   },

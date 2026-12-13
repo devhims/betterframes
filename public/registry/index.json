@@ -27565,7 +27565,7 @@
       "name": "Repeating Word Caption",
       "type": "Word Reveal",
       "category": "Kinetic Typography",
-      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats. The stacked presets reveal each line of the lead separately.",
+      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. For captions without a repeated word, use Afterglow Line Caption.",
       "tags": [
         "echo",
         "repetition",
@@ -27645,44 +27645,91 @@
             "startSeconds": 19.12,
             "endSeconds": 23
           }
+        }
+      ]
+    },
+    {
+      "id": "afterglow-line-caption",
+      "name": "Afterglow Line Caption",
+      "type": "Caption reveal",
+      "category": "Kinetic Typography",
+      "description": "Each line arrives as a blue afterglow, then lights warm white on its own cue. Stack short lines beside a product or center a longer two-line caption.",
+      "tags": [
+        "caption",
+        "afterglow",
+        "line by line",
+        "stacked",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 268,
+        "endFrame": 315,
+        "startSeconds": 10.72,
+        "endSeconds": 12.64,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "startFrame": 268,
+          "endFrame": 315,
+          "startSeconds": 10.72,
+          "endSeconds": 12.64,
+          "title": "Introducing RC-20 Retro Color v2",
+          "company": "XLN Audio"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Glow"
+      ],
+      "motion": [
+        "Stagger",
+        "Fade"
+      ],
+      "roles": [
+        "Caption"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 48,
+      "posterFrame": 24,
+      "poster": "https://media.betterframes.dev/component-previews/afterglow-line-caption.a26fbfd39439804e75ca.png",
+      "preview": "/components/afterglow-line-caption/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/afterglow-line-caption.7282d1fe4e1bd97a1e00.mp4",
+      "useCases": [
+        "Light a short product claim line by line beside a hero shot"
+      ],
+      "presets": [
+        {
+          "id": "stacked",
+          "name": "Stacked",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/afterglow-line-caption.7282d1fe4e1bd97a1e00.mp4"
         },
         {
-          "id": "lead",
-          "name": "Lead only",
+          "id": "centered",
+          "name": "Centered lines",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--lead.72f504d5fb80bd59b155.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/afterglow-line-caption--centered.9513898ce5a13e73dd37.mp4",
           "frames": 97,
           "source": {
             "startFrame": 585,
             "endFrame": 681,
             "startSeconds": 23.4,
             "endSeconds": 27.28
-          }
-        },
-        {
-          "id": "palette",
-          "name": "Same familiar palette",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--palette.86355801490cd90ce2e1.mp4",
-          "frames": 48,
-          "source": {
-            "startFrame": 268,
-            "endFrame": 315,
-            "startSeconds": 10.72,
-            "endSeconds": 12.64
-          }
-        },
-        {
-          "id": "shades",
-          "name": "More shades",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--shades.c65c33a2f777900f5317.mp4",
-          "frames": 53,
-          "source": {
-            "startFrame": 318,
-            "endFrame": 370,
-            "startSeconds": 12.72,
-            "endSeconds": 14.84
           }
         }
       ]

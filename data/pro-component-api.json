@@ -1808,8 +1808,6 @@
   "repeating-word-caption": {
     "props": {
       "style": "string",
-      "left": "number",
-      "secondLine": "string",
       "top": "number",
       "lead": "string",
       "word": "string",
@@ -1818,7 +1816,27 @@
       "afterglow": "string",
       "halo": "string",
       "maxWidth": "number",
-      "preset": "\"lead\" | \"echo\" | \"color\" | \"palette\" | \"shades\"",
+      "preset": "\"echo\" | \"color\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "afterglow-line-caption": {
+    "props": {
+      "layout": "string",
+      "lines": "string[]",
+      "cues": "number[]",
+      "hold": "number",
+      "left": "number",
+      "top": "number",
+      "maxWidth": "number",
+      "ink": "string",
+      "afterglow": "string",
+      "halo": "string",
+      "preset": "\"stacked\" | \"centered\"",
       "frame": "number",
       "className": "string"
     },
