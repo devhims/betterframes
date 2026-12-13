@@ -1786,6 +1786,7 @@
       "backplate": "string",
       "left": "number",
       "textInset": "number",
+      "textScaleX": "number",
       "bottom": "number",
       "preset": "\"single\" | \"two-lines\" | \"assets\" | \"displacement\"",
       "frame": "number",
