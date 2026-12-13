@@ -8833,75 +8833,11 @@
     ]
   },
   {
-    "id": "sky-fold-backdrop",
-    "name": "Sky Fold Backdrop",
-    "type": "Still background",
-    "category": "Backgrounds",
-    "description": "A still cyan field with a soft diagonal fold, a diffuse highlight and a cool rim.",
-    "tags": [
-      "sky",
-      "fold",
-      "ambient",
-      "pro"
-    ],
-    "source": {
-      "layerId": "sky-fold-backdrop",
-      "id": "yyvVUEPSCu0",
-      "film": "Introducing workspace agents in ChatGPT",
-      "creator": "OpenAI",
-      "page": "/films/yyvVUEPSCu0/",
-      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
-      "company": "OpenAI",
-      "startFrame": 340,
-      "endFrame": 470,
-      "startSeconds": 5.666666666666667,
-      "endSeconds": 7.85,
-      "title": "Introducing workspace agents in ChatGPT"
-    },
-    "sources": [
-      {
-        "layerId": "sky-fold-backdrop",
-        "id": "yyvVUEPSCu0",
-        "film": "Introducing workspace agents in ChatGPT",
-        "creator": "OpenAI",
-        "page": "/films/yyvVUEPSCu0/",
-        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
-        "company": "OpenAI",
-        "startFrame": 340,
-        "endFrame": 470,
-        "startSeconds": 5.666666666666667,
-        "endSeconds": 7.85,
-        "title": "Introducing workspace agents in ChatGPT"
-      }
-    ],
-    "appearance": [
-      "Gradient",
-      "Soft light"
-    ],
-    "motion": [
-      "Still"
-    ],
-    "roles": [
-      "Background"
-    ],
-    "format": "canvas",
-    "fps": 60,
-    "frames": 131,
-    "posterFrame": 65,
-    "poster": "/component-previews/sky-fold-backdrop.png",
-    "preview": "/components/sky-fold-backdrop/",
-    "tier": "pro",
-    "clip": "/component-previews/sky-fold-backdrop.mp4",
-    "useCases": [
-      "Set an airy field of blue light behind a product lineup"
-    ]
-  },
-  {
     "id": "sliding-profile-strip",
     "name": "Sliding Profile Strip",
     "type": "Card strip",
     "category": "Product UI & Devices",
-    "description": "Equal-size profile cards coast past the center before picking up speed again. Each entry supplies an icon or initial, name and two short lines.",
+    "description": "Equal-size profile cards coast past the center before picking up speed again. Each entry supplies an icon or initial, name and two short lines. Disable the sky to use the cards over footage.",
     "tags": [
       "directory",
       "team",
@@ -8910,7 +8846,6 @@
       "pro"
     ],
     "source": {
-      "layerId": "sliding-profile-strip",
       "id": "yyvVUEPSCu0",
       "film": "Introducing workspace agents in ChatGPT",
       "creator": "OpenAI",
@@ -8925,7 +8860,6 @@
     },
     "sources": [
       {
-        "layerId": "sliding-profile-strip",
         "id": "yyvVUEPSCu0",
         "film": "Introducing workspace agents in ChatGPT",
         "creator": "OpenAI",

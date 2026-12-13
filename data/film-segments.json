@@ -593,19 +593,9 @@
       {
         "start": 5.666666666666667,
         "end": 7.85,
-        "name": "Sky Fold Backdrop",
-        "decision": "Built",
-        "note": "The sky is still. Only the foreground cards move.",
-        "preview": "/components/sky-fold-backdrop/",
-        "pick": true,
-        "editorialUse": "Set an airy field of blue light behind a product lineup"
-      },
-      {
-        "start": 5.666666666666667,
-        "end": 7.85,
         "name": "Sliding Profile Strip",
         "decision": "Built",
-        "note": "Equal-size icon cards move sideways, slow down for reading, then accelerate. The preview uses the separate sky background.",
+        "note": "Profile cards slow for reading, then accelerate. The default folded sky is still. Disable the backdrop to place the cards over footage.",
         "preview": "/components/sliding-profile-strip/",
         "pick": true,
         "editorialUse": "Introduce a team by moving equally sized profile cards across the screen"

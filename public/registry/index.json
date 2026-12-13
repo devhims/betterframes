@@ -27492,73 +27492,9 @@
       "poster": "https://media.betterframes.dev/component-previews/pointer-tag-headline.0131fe2ac1ea3d9dfa2b.png",
       "preview": "/components/pointer-tag-headline/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pointer-tag-headline.1864d832bf3fa06d0075.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pointer-tag-headline.5e50584d51213438af33.mp4",
       "useCases": [
         "Call out a new collaborator with a pointer and an expanding invitation"
-      ]
-    },
-    {
-      "id": "sky-fold-backdrop",
-      "name": "Sky Fold Backdrop",
-      "type": "Still background",
-      "category": "Backgrounds",
-      "description": "A still cyan field with a soft diagonal fold, a diffuse highlight and a cool rim.",
-      "tags": [
-        "sky",
-        "fold",
-        "ambient",
-        "pro"
-      ],
-      "source": {
-        "layerId": "sky-fold-backdrop",
-        "id": "yyvVUEPSCu0",
-        "film": "Introducing workspace agents in ChatGPT",
-        "creator": "OpenAI",
-        "page": "/films/yyvVUEPSCu0/",
-        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
-        "company": "OpenAI",
-        "startFrame": 340,
-        "endFrame": 470,
-        "startSeconds": 5.666666666666667,
-        "endSeconds": 7.85,
-        "title": "Introducing workspace agents in ChatGPT"
-      },
-      "sources": [
-        {
-          "layerId": "sky-fold-backdrop",
-          "id": "yyvVUEPSCu0",
-          "film": "Introducing workspace agents in ChatGPT",
-          "creator": "OpenAI",
-          "page": "/films/yyvVUEPSCu0/",
-          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
-          "company": "OpenAI",
-          "startFrame": 340,
-          "endFrame": 470,
-          "startSeconds": 5.666666666666667,
-          "endSeconds": 7.85,
-          "title": "Introducing workspace agents in ChatGPT"
-        }
-      ],
-      "appearance": [
-        "Gradient",
-        "Soft light"
-      ],
-      "motion": [
-        "Still"
-      ],
-      "roles": [
-        "Background"
-      ],
-      "format": "canvas",
-      "fps": 60,
-      "frames": 131,
-      "posterFrame": 65,
-      "poster": "https://media.betterframes.dev/component-previews/sky-fold-backdrop.3980a619eaa23a3b4c05.png",
-      "preview": "/components/sky-fold-backdrop/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/sky-fold-backdrop.960d848215add5062507.mp4",
-      "useCases": [
-        "Set an airy field of blue light behind a product lineup"
       ]
     },
     {
@@ -27566,7 +27502,7 @@
       "name": "Sliding Profile Strip",
       "type": "Card strip",
       "category": "Product UI & Devices",
-      "description": "Equal-size profile cards coast past the center before picking up speed again. Each entry supplies an icon or initial, name and two short lines.",
+      "description": "Equal-size profile cards coast past the center before picking up speed again. Each entry supplies an icon or initial, name and two short lines. Disable the sky to use the cards over footage.",
       "tags": [
         "directory",
         "team",
@@ -27575,7 +27511,6 @@
         "pro"
       ],
       "source": {
-        "layerId": "sliding-profile-strip",
         "id": "yyvVUEPSCu0",
         "film": "Introducing workspace agents in ChatGPT",
         "creator": "OpenAI",
@@ -27590,7 +27525,6 @@
       },
       "sources": [
         {
-          "layerId": "sliding-profile-strip",
           "id": "yyvVUEPSCu0",
           "film": "Introducing workspace agents in ChatGPT",
           "creator": "OpenAI",
@@ -27619,10 +27553,10 @@
       "fps": 60,
       "frames": 131,
       "posterFrame": 72,
-      "poster": "https://media.betterframes.dev/component-previews/sliding-profile-strip.65df987dd5af8bc0fb81.png",
+      "poster": "https://media.betterframes.dev/component-previews/sliding-profile-strip.11508879922bca6ec822.png",
       "preview": "/components/sliding-profile-strip/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/sliding-profile-strip.4aee2edecd075dd890ea.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/sliding-profile-strip.cc2eca6c789d1f3cfef9.mp4",
       "useCases": [
         "Introduce a team by moving equally sized profile cards across the screen"
       ]
@@ -27809,7 +27743,7 @@
       "poster": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.2e9655b681a3de6e5f2d.png",
       "preview": "/components/staggered-spinner-checklist/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.ab6192b31fa04497a625.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.c5f4d4602760dac8cfdc.mp4",
       "useCases": [
         "Confirm the steps of a deployment or export in quick succession"
       ]
@@ -27936,7 +27870,7 @@
       "poster": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.0f2e3167d3522608128c.png",
       "preview": "/components/accelerating-icon-roster/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.eb9130ac0d7b92b867a5.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.2a7a46faeaf56596b31c.mp4",
       "useCases": [
         "Introduce a team's service menu before rolling through its full range"
       ]

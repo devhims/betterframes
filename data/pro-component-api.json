@@ -1791,22 +1791,15 @@
     "fileCount": 4,
     "prepare": true
   },
-  "sky-fold-backdrop": {
-    "props": {
-      "sky": "string",
-      "edge": "string",
-      "light": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 3,
-    "prepare": false
-  },
   "sliding-profile-strip": {
     "props": {
       "items": "string[]",
       "colors": "string[]",
+      "backdrop": "boolean",
+      "sky": "string",
+      "edge": "string",
+      "light": "string",
+      "deep": "string",
       "card": "string",
       "ink": "string",
       "muted": "string",
@@ -1824,9 +1817,9 @@
       "lead": "string",
       "completion": "string",
       "ink": "string",
+      "preset": "\"build\" | \"tools\" | \"always\" | \"work\" | \"promise\"",
       "frame": "number",
-      "className": "string",
-      "preset": "\"build\" | \"tools\" | \"always\" | \"work\" | \"promise\""
+      "className": "string"
     },
     "dependencies": [],
     "fileCount": 4,

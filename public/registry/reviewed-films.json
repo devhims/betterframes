@@ -354,7 +354,6 @@
     "scope": "Source shot review",
     "components": [
       "pointer-tag-headline",
-      "sky-fold-backdrop",
       "sliding-profile-strip",
       "lift-and-type-headline",
       "staggered-spinner-checklist",
