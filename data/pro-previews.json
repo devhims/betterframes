@@ -8769,83 +8769,15 @@
     ]
   },
   {
-    "id": "codec-dropout-field",
-    "name": "Codec Dropout Field",
-    "type": "Animated background",
-    "category": "Backgrounds",
-    "description": "A dark field breaks into vertical runs of displaced color and scan noise. The flanks surge toward static while the central channel stays quiet for a foreground control.",
-    "tags": [
-      "signal damage",
-      "codec",
-      "VHS",
-      "scan noise",
-      "glitch",
-      "center slot",
-      "pro"
-    ],
-    "source": {
-      "id": "3_OfReqFY5c",
-      "film": "Introducing RC-20 Retro Color v2",
-      "creator": "XLN Audio",
-      "page": "/films/3_OfReqFY5c/",
-      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-      "startFrame": 797,
-      "endFrame": 995,
-      "startSeconds": 31.88,
-      "endSeconds": 39.84,
-      "title": "Introducing RC-20 Retro Color v2",
-      "company": "XLN Audio"
-    },
-    "sources": [
-      {
-        "id": "3_OfReqFY5c",
-        "film": "Introducing RC-20 Retro Color v2",
-        "creator": "XLN Audio",
-        "page": "/films/3_OfReqFY5c/",
-        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 797,
-        "endFrame": 995,
-        "startSeconds": 31.88,
-        "endSeconds": 39.84,
-        "title": "Introducing RC-20 Retro Color v2",
-        "company": "XLN Audio"
-      }
-    ],
-    "appearance": [
-      "Texture",
-      "Dark UI"
-    ],
-    "motion": [
-      "Distort",
-      "Pulse"
-    ],
-    "roles": [
-      "Background",
-      "Feature reveal"
-    ],
-    "format": "canvas",
-    "fps": 25,
-    "frames": 215,
-    "posterFrame": 164,
-    "poster": "/component-previews/codec-dropout-field.png",
-    "preview": "/components/codec-dropout-field/",
-    "tier": "pro",
-    "clip": "/component-previews/codec-dropout-field.mp4",
-    "useCases": [
-      "Stage a before-and-after signal test behind a central meter"
-    ]
-  },
-  {
-    "id": "outline-title-tunnel",
-    "name": "Outline Title Tunnel",
+    "id": "neon-title-trace",
+    "name": "Neon Title Trace",
     "type": "Title reveal",
     "category": "Kinetic Typography",
-    "description": "Small points of light trace a title. Its completed outline repeats at increasing scales, creating a moving corridor around a bright, readable center.",
+    "description": "Scattered sparks lengthen into a glowing outline. A small flare crosses the finished letters.",
     "tags": [
-      "outline type",
-      "echo",
-      "neon tunnel",
-      "version title",
+      "title",
+      "sparks",
+      "outline",
       "pro"
     ],
     "source": {
@@ -8854,12 +8786,12 @@
       "creator": "XLN Audio",
       "page": "/films/3_OfReqFY5c/",
       "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "company": "XLN Audio",
       "startFrame": 0,
-      "endFrame": 156,
+      "endFrame": 75,
       "startSeconds": 0,
-      "endSeconds": 6.28,
-      "title": "Introducing RC-20 Retro Color v2",
-      "company": "XLN Audio"
+      "endSeconds": 3.04,
+      "title": "Introducing RC-20 Retro Color v2"
     },
     "sources": [
       {
@@ -8868,12 +8800,12 @@
         "creator": "XLN Audio",
         "page": "/films/3_OfReqFY5c/",
         "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
         "startFrame": 0,
-        "endFrame": 156,
+        "endFrame": 75,
         "startSeconds": 0,
-        "endSeconds": 6.28,
-        "title": "Introducing RC-20 Retro Color v2",
-        "company": "XLN Audio"
+        "endSeconds": 3.04,
+        "title": "Introducing RC-20 Retro Color v2"
       }
     ],
     "appearance": [
@@ -8882,22 +8814,85 @@
     ],
     "motion": [
       "Trace",
+      "Glow"
+    ],
+    "roles": [
+      "Opening title"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 89,
+    "posterFrame": 60,
+    "poster": "/component-previews/neon-title-trace.png",
+    "preview": "/components/neon-title-trace/",
+    "tier": "pro",
+    "clip": "/component-previews/neon-title-trace.mp4",
+    "useCases": [
+      "Draw a product name in sparks before a reveal"
+    ]
+  },
+  {
+    "id": "expanding-title-echoes",
+    "name": "Expanding Title Echoes",
+    "type": "Title echo",
+    "category": "Kinetic Typography",
+    "description": "A steady title sends successive outlines toward the viewer, moving through a palette as the outer letters pass the frame.",
+    "tags": [
+      "title",
+      "echo",
+      "outline",
+      "tunnel",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "company": "XLN Audio",
+      "startFrame": 76,
+      "endFrame": 156,
+      "startSeconds": 3.04,
+      "endSeconds": 6.28,
+      "title": "Introducing RC-20 Retro Color v2"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 76,
+        "endFrame": 156,
+        "startSeconds": 3.04,
+        "endSeconds": 6.28,
+        "title": "Introducing RC-20 Retro Color v2"
+      }
+    ],
+    "appearance": [
+      "Neon",
+      "Typography"
+    ],
+    "motion": [
+      "Repeat",
       "Scale"
     ],
     "roles": [
-      "Opening title",
       "Product reveal"
     ],
     "format": "canvas",
     "fps": 25,
-    "frames": 157,
-    "posterFrame": 112,
-    "poster": "/component-previews/outline-title-tunnel.png",
-    "preview": "/components/outline-title-tunnel/",
+    "frames": 94,
+    "posterFrame": 55,
+    "poster": "/component-previews/expanding-title-echoes.png",
+    "preview": "/components/expanding-title-echoes/",
     "tier": "pro",
-    "clip": "/component-previews/outline-title-tunnel.mp4",
+    "clip": "/component-previews/expanding-title-echoes.mp4",
     "useCases": [
-      "Announce a synth release with a bright version number that recedes into outlines"
+      "Send successive outlines of a release number toward the viewer"
     ]
   },
   {
@@ -8905,7 +8900,7 @@
     "name": "Repeating Word Caption",
     "type": "Word reveal",
     "category": "Kinetic Typography",
-    "description": "A lead phrase lights up word by word. The final word repeats across a line break at shortening intervals, then the phrase cools to blue and fades.",
+    "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades.",
     "tags": [
       "echo",
       "repetition",
@@ -8968,11 +8963,141 @@
     ]
   },
   {
+    "id": "codec-dropout-field",
+    "name": "Codec Dropout Field",
+    "type": "Animated background",
+    "category": "Backgrounds",
+    "description": "A dark field breaks into vertical runs of displaced color and scan noise. The flanks surge toward static while the central channel stays quiet for a foreground control.",
+    "tags": [
+      "signal damage",
+      "codec",
+      "VHS",
+      "scan noise",
+      "glitch",
+      "center slot",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "startFrame": 797,
+      "endFrame": 995,
+      "startSeconds": 31.88,
+      "endSeconds": 39.84,
+      "title": "Introducing RC-20 Retro Color v2",
+      "company": "XLN Audio"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 797,
+        "endFrame": 995,
+        "startSeconds": 31.88,
+        "endSeconds": 39.84,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      }
+    ],
+    "appearance": [
+      "Texture",
+      "Dark UI"
+    ],
+    "motion": [
+      "Distort",
+      "Pulse"
+    ],
+    "roles": [
+      "Background",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 199,
+    "posterFrame": 164,
+    "poster": "/component-previews/codec-dropout-field.png",
+    "preview": "/components/codec-dropout-field/",
+    "tier": "pro",
+    "clip": "/component-previews/codec-dropout-field.mp4",
+    "useCases": [
+      "Stage a before-and-after signal test behind a central meter"
+    ]
+  },
+  {
+    "id": "rolling-feature-caption",
+    "name": "Rolling Feature Caption",
+    "type": "Text sequence",
+    "category": "Kinetic Typography",
+    "description": "A fixed lead-in makes room for a vertical reel of features. Several readable holds accelerate into a blur before the last feature lands.",
+    "tags": [
+      "caption",
+      "feature list",
+      "vertical reel",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "company": "XLN Audio",
+      "startFrame": 1204,
+      "endFrame": 1349,
+      "startSeconds": 48.16,
+      "endSeconds": 54,
+      "title": "Introducing RC-20 Retro Color v2"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 1204,
+        "endFrame": 1349,
+        "startSeconds": 48.16,
+        "endSeconds": 54,
+        "title": "Introducing RC-20 Retro Color v2"
+      }
+    ],
+    "appearance": [
+      "Typography",
+      "Glow"
+    ],
+    "motion": [
+      "Roll",
+      "Stagger"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 146,
+    "posterFrame": 117,
+    "poster": "/component-previews/rolling-feature-caption.png",
+    "preview": "/components/rolling-feature-caption/",
+    "tier": "pro",
+    "clip": "/component-previews/rolling-feature-caption.mp4",
+    "useCases": [
+      "Spin through a list of release highlights before landing on the final feature"
+    ]
+  },
+  {
     "id": "spectrum-track-backdrop",
     "name": "Spectrum Track Backdrop",
     "type": "Animated background",
     "category": "Backgrounds",
-    "description": "Broad colored lanes rise from the lower edge and taper into a single bend on the horizon. A flare travels along the curve and the tracks hold behind the next shot.",
+    "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares.",
     "tags": [
       "rainbow",
       "retro",
@@ -8987,10 +9112,10 @@
       "creator": "XLN Audio",
       "page": "/films/3_OfReqFY5c/",
       "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-      "startFrame": 1225,
-      "endFrame": 1424,
-      "startSeconds": 49,
-      "endSeconds": 57,
+      "startFrame": 1232,
+      "endFrame": 1406,
+      "startSeconds": 49.28,
+      "endSeconds": 56.28,
       "title": "Introducing RC-20 Retro Color v2",
       "company": "XLN Audio"
     },
@@ -9001,10 +9126,10 @@
         "creator": "XLN Audio",
         "page": "/films/3_OfReqFY5c/",
         "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 1225,
-        "endFrame": 1424,
-        "startSeconds": 49,
-        "endSeconds": 57,
+        "startFrame": 1232,
+        "endFrame": 1406,
+        "startSeconds": 49.28,
+        "endSeconds": 56.28,
         "title": "Introducing RC-20 Retro Color v2",
         "company": "XLN Audio"
       }
@@ -9015,7 +9140,7 @@
     ],
     "motion": [
       "Perspective",
-      "Draw"
+      "Glow"
     ],
     "roles": [
       "Background",
@@ -9023,7 +9148,7 @@
     ],
     "format": "canvas",
     "fps": 25,
-    "frames": 200,
+    "frames": 175,
     "posterFrame": 93,
     "poster": "/component-previews/spectrum-track-backdrop.png",
     "preview": "/components/spectrum-track-backdrop/",

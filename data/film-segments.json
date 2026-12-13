@@ -574,40 +574,48 @@
     "fps": 25,
     "segments": [
       {
-        "start": 0.0,
-        "end": 6.28,
-        "name": "Outline Title Tunnel",
+        "start": 0,
+        "end": 3.04,
+        "name": "Neon Title Trace",
         "decision": "Built",
-        "note": "Short dashes join into the central outline before increasingly large colored copies appear around it.",
-        "preview": "/components/outline-title-tunnel/",
+        "note": "Sparks grow into a complete glowing outline. Cut on the flare to continue with the expanding echoes.",
+        "preview": "/components/neon-title-trace/",
         "pick": true,
-        "editorialUse": "Announce a synth release with a bright version number that recedes into outlines",
-        "closestMatch": "Outlined Expense Headline"
+        "editorialUse": "Draw a product name in sparks before a reveal"
+      },
+      {
+        "start": 3.04,
+        "end": 6.28,
+        "name": "Expanding Title Echoes",
+        "decision": "Built",
+        "note": "Successive colored outlines expand around a readable central title.",
+        "preview": "/components/expanding-title-echoes/",
+        "pick": true,
+        "editorialUse": "Send successive outlines of a release number toward the viewer"
       },
       {
         "start": 6.28,
         "end": 15.04,
         "name": "Rack and palette headline",
-        "decision": "Reuse",
-        "note": "The expanding outlines continue behind the product and short feature copy. Use the title tunnel as the background for a new card."
+        "decision": "Context",
+        "note": "The rack enters over the opening graphics."
       },
       {
         "start": 15.04,
         "end": 19.12,
         "name": "Repeating Word Caption",
         "decision": "Built",
-        "note": "The last word repeats onto a second line, cools to blue and clears. Earlier words keep their settled positions.",
+        "note": "Repeated words keep their positions as the caption fills its second line, cools and fades.",
         "preview": "/components/repeating-word-caption/",
         "pick": true,
-        "editorialUse": "Give a repeating chorus or a loop control its own rhythmic caption",
-        "closestMatch": "Accelerating Phrase Headline"
+        "editorialUse": "Give a repeating chorus or a loop control its own rhythmic caption"
       },
       {
         "start": 19.12,
         "end": 23.0,
         "name": "Repeating headline outline",
-        "decision": "Reuse",
-        "note": "The caption changes, then colored outlines repeat the tunnel motif behind it."
+        "decision": "Context",
+        "note": "The rack sits above changing copy and outline echoes."
       },
       {
         "start": 23.0,
@@ -619,46 +627,46 @@
       {
         "start": 28.16,
         "end": 31.88,
-        "name": "Grain controls and caption",
-        "decision": "Reuse",
-        "note": "The familiar flashing caption punctuates a feature-specific dial closeup."
+        "name": "Grain controls",
+        "decision": "Product demo",
+        "note": "The plugin controls demonstrate the grain setting."
       },
       {
         "start": 31.88,
         "end": 39.84,
         "name": "Codec Dropout Field",
         "decision": "Built",
-        "note": "Short vertical streaks grow into horizontal blocks and full-height static on the flanks. The center stays dark.",
+        "note": "Vertical noise gathers on the flanks and bursts into rippling static around an open center.",
         "preview": "/components/codec-dropout-field/",
         "pick": true,
-        "editorialUse": "Stage a before-and-after signal test behind a central meter",
-        "closestMatch": "Signal Arch Backdrop"
+        "editorialUse": "Stage a before-and-after signal test behind a central meter"
       },
       {
         "start": 39.84,
-        "end": 48.0,
+        "end": 48.16,
         "name": "Varispeed and added modules",
         "decision": "Skip",
         "note": "The moving rack, frequency variables and custom control faces describe specific plug-in modules."
       },
       {
-        "start": 48.0,
-        "end": 54.0,
-        "name": "Rapid feature completions",
-        "decision": "Reuse",
-        "note": "A fixed conjunction precedes rapidly changing features. Accelerating Phrase Headline covers the masked changes.",
-        "preview": "/components/accelerating-phrase-headline/"
+        "start": 48.16,
+        "end": 54,
+        "name": "Rolling Feature Caption",
+        "decision": "Built",
+        "note": "Features roll past a fixed lead-in, speeding up before the last feature settles.",
+        "preview": "/components/rolling-feature-caption/",
+        "pick": true,
+        "editorialUse": "Spin through a list of release highlights before landing on the final feature"
       },
       {
-        "start": 49.0,
-        "end": 57.0,
+        "start": 49.28,
+        "end": 56.28,
         "name": "Spectrum Track Backdrop",
         "decision": "Built",
-        "note": "Wide foreground lanes converge to a right-hand bend. A small flare precedes the next product shot.",
+        "note": "Colored lanes sweep into a tight bend and catch a flare. The background is complete from frame one.",
         "preview": "/components/spectrum-track-backdrop/",
         "pick": true,
-        "editorialUse": "Hold a product roadmap title over a fan of colored lanes",
-        "closestMatch": "Looping Ribbon Backdrop"
+        "editorialUse": "Hold a product roadmap title over a fan of colored lanes"
       },
       {
         "start": 54.0,

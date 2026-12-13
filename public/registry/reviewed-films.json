@@ -339,9 +339,11 @@
     "page": "/films/3_OfReqFY5c/",
     "scope": "Source shot review",
     "components": [
-      "codec-dropout-field",
-      "outline-title-tunnel",
+      "neon-title-trace",
+      "expanding-title-echoes",
       "repeating-word-caption",
+      "codec-dropout-field",
+      "rolling-feature-caption",
       "spectrum-track-backdrop"
     ]
   },

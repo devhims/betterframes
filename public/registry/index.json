@@ -27434,6 +27434,200 @@
       ]
     },
     {
+      "id": "neon-title-trace",
+      "name": "Neon Title Trace",
+      "type": "Title reveal",
+      "category": "Kinetic Typography",
+      "description": "Scattered sparks lengthen into a glowing outline. A small flare crosses the finished letters.",
+      "tags": [
+        "title",
+        "sparks",
+        "outline",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 0,
+        "endFrame": 75,
+        "startSeconds": 0,
+        "endSeconds": 3.04,
+        "title": "Introducing RC-20 Retro Color v2"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "company": "XLN Audio",
+          "startFrame": 0,
+          "endFrame": 75,
+          "startSeconds": 0,
+          "endSeconds": 3.04,
+          "title": "Introducing RC-20 Retro Color v2"
+        }
+      ],
+      "appearance": [
+        "Neon",
+        "Typography"
+      ],
+      "motion": [
+        "Trace",
+        "Glow"
+      ],
+      "roles": [
+        "Opening title"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 89,
+      "posterFrame": 60,
+      "poster": "https://media.betterframes.dev/component-previews/neon-title-trace.f977f4b24ca689685957.png",
+      "preview": "/components/neon-title-trace/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/neon-title-trace.51aedff6a8b0821b7e6c.mp4",
+      "useCases": [
+        "Draw a product name in sparks before a reveal"
+      ]
+    },
+    {
+      "id": "expanding-title-echoes",
+      "name": "Expanding Title Echoes",
+      "type": "Title echo",
+      "category": "Kinetic Typography",
+      "description": "A steady title sends successive outlines toward the viewer, moving through a palette as the outer letters pass the frame.",
+      "tags": [
+        "title",
+        "echo",
+        "outline",
+        "tunnel",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 76,
+        "endFrame": 156,
+        "startSeconds": 3.04,
+        "endSeconds": 6.28,
+        "title": "Introducing RC-20 Retro Color v2"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "company": "XLN Audio",
+          "startFrame": 76,
+          "endFrame": 156,
+          "startSeconds": 3.04,
+          "endSeconds": 6.28,
+          "title": "Introducing RC-20 Retro Color v2"
+        }
+      ],
+      "appearance": [
+        "Neon",
+        "Typography"
+      ],
+      "motion": [
+        "Repeat",
+        "Scale"
+      ],
+      "roles": [
+        "Product reveal"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 94,
+      "posterFrame": 55,
+      "poster": "https://media.betterframes.dev/component-previews/expanding-title-echoes.83257d1617e4a34a17fb.png",
+      "preview": "/components/expanding-title-echoes/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-title-echoes.d969ec018393cd4013f7.mp4",
+      "useCases": [
+        "Send successive outlines of a release number toward the viewer"
+      ]
+    },
+    {
+      "id": "repeating-word-caption",
+      "name": "Repeating Word Caption",
+      "type": "Word Reveal",
+      "category": "Kinetic Typography",
+      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades.",
+      "tags": [
+        "echo",
+        "repetition",
+        "line break",
+        "caption",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 376,
+        "endFrame": 477,
+        "startSeconds": 15.04,
+        "endSeconds": 19.12,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "startFrame": 376,
+          "endFrame": 477,
+          "startSeconds": 15.04,
+          "endSeconds": 19.12,
+          "title": "Introducing RC-20 Retro Color v2",
+          "company": "XLN Audio"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Glow"
+      ],
+      "motion": [
+        "Stagger",
+        "Repeat",
+        "Fade"
+      ],
+      "roles": [
+        "Feature reveal",
+        "Caption"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 102,
+      "posterFrame": 58,
+      "poster": "https://media.betterframes.dev/component-previews/repeating-word-caption.004ee71039497e8e0c8d.png",
+      "preview": "/components/repeating-word-caption/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption.7d696a7cfa8cdf4acd2b.mp4",
+      "useCases": [
+        "Give a repeating chorus or a loop control its own rhythmic caption"
+      ]
+    },
+    {
       "id": "codec-dropout-field",
       "name": "Codec Dropout Field",
       "type": "Animated background",
@@ -27490,93 +27684,26 @@
       ],
       "format": "canvas",
       "fps": 25,
-      "frames": 215,
+      "frames": 199,
       "posterFrame": 164,
-      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.07c8a333361978839efd.png",
+      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.18942f5fd0cbd0ecc204.png",
       "preview": "/components/codec-dropout-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.bafca2ce5afa1b2c85dc.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.a6d8495075b4ec9e8900.mp4",
       "useCases": [
         "Stage a before-and-after signal test behind a central meter"
       ]
     },
     {
-      "id": "outline-title-tunnel",
-      "name": "Outline Title Tunnel",
-      "type": "Title reveal",
+      "id": "rolling-feature-caption",
+      "name": "Rolling Feature Caption",
+      "type": "Text sequence",
       "category": "Kinetic Typography",
-      "description": "Small points of light trace a title. Its completed outline repeats at increasing scales, creating a moving corridor around a bright, readable center.",
+      "description": "A fixed lead-in makes room for a vertical reel of features. Several readable holds accelerate into a blur before the last feature lands.",
       "tags": [
-        "outline type",
-        "echo",
-        "neon tunnel",
-        "version title",
-        "pro"
-      ],
-      "source": {
-        "id": "3_OfReqFY5c",
-        "film": "Introducing RC-20 Retro Color v2",
-        "creator": "XLN Audio",
-        "page": "/films/3_OfReqFY5c/",
-        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 0,
-        "endFrame": 156,
-        "startSeconds": 0,
-        "endSeconds": 6.28,
-        "title": "Introducing RC-20 Retro Color v2",
-        "company": "XLN Audio"
-      },
-      "sources": [
-        {
-          "id": "3_OfReqFY5c",
-          "film": "Introducing RC-20 Retro Color v2",
-          "creator": "XLN Audio",
-          "page": "/films/3_OfReqFY5c/",
-          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-          "startFrame": 0,
-          "endFrame": 156,
-          "startSeconds": 0,
-          "endSeconds": 6.28,
-          "title": "Introducing RC-20 Retro Color v2",
-          "company": "XLN Audio"
-        }
-      ],
-      "appearance": [
-        "Neon",
-        "Typography"
-      ],
-      "motion": [
-        "Trace",
-        "Scale"
-      ],
-      "roles": [
-        "Opening title",
-        "Product reveal"
-      ],
-      "format": "canvas",
-      "fps": 25,
-      "frames": 157,
-      "posterFrame": 112,
-      "poster": "https://media.betterframes.dev/component-previews/outline-title-tunnel.03da17686b37ee0db1f8.png",
-      "preview": "/components/outline-title-tunnel/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/outline-title-tunnel.8627102f5be50ca208cf.mp4",
-      "useCases": [
-        "Announce a synth release with a bright version number that recedes into outlines"
-      ]
-    },
-    {
-      "id": "repeating-word-caption",
-      "name": "Repeating Word Caption",
-      "type": "Word Reveal",
-      "category": "Kinetic Typography",
-      "description": "A lead phrase lights up word by word. The final word repeats across a line break at shortening intervals, then the phrase cools to blue and fades.",
-      "tags": [
-        "echo",
-        "repetition",
-        "line break",
         "caption",
-        "overlay",
+        "feature list",
+        "vertical reel",
         "pro"
       ],
       "source": {
@@ -27585,12 +27712,12 @@
         "creator": "XLN Audio",
         "page": "/films/3_OfReqFY5c/",
         "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 376,
-        "endFrame": 477,
-        "startSeconds": 15.04,
-        "endSeconds": 19.12,
-        "title": "Introducing RC-20 Retro Color v2",
-        "company": "XLN Audio"
+        "company": "XLN Audio",
+        "startFrame": 1204,
+        "endFrame": 1349,
+        "startSeconds": 48.16,
+        "endSeconds": 54,
+        "title": "Introducing RC-20 Retro Color v2"
       },
       "sources": [
         {
@@ -27599,12 +27726,12 @@
           "creator": "XLN Audio",
           "page": "/films/3_OfReqFY5c/",
           "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-          "startFrame": 376,
-          "endFrame": 477,
-          "startSeconds": 15.04,
-          "endSeconds": 19.12,
-          "title": "Introducing RC-20 Retro Color v2",
-          "company": "XLN Audio"
+          "company": "XLN Audio",
+          "startFrame": 1204,
+          "endFrame": 1349,
+          "startSeconds": 48.16,
+          "endSeconds": 54,
+          "title": "Introducing RC-20 Retro Color v2"
         }
       ],
       "appearance": [
@@ -27612,24 +27739,22 @@
         "Glow"
       ],
       "motion": [
-        "Stagger",
-        "Repeat",
-        "Fade"
+        "Roll",
+        "Stagger"
       ],
       "roles": [
-        "Feature reveal",
-        "Caption"
+        "Overlay"
       ],
       "format": "canvas",
       "fps": 25,
-      "frames": 102,
-      "posterFrame": 58,
-      "poster": "https://media.betterframes.dev/component-previews/repeating-word-caption.9fae3c08f78c5631a12f.png",
-      "preview": "/components/repeating-word-caption/",
+      "frames": 146,
+      "posterFrame": 117,
+      "poster": "https://media.betterframes.dev/component-previews/rolling-feature-caption.b1b12eade63b44dcb408.png",
+      "preview": "/components/rolling-feature-caption/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption.46411688ea4ccc0488fa.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/rolling-feature-caption.b54ed0501f2031b6eaae.mp4",
       "useCases": [
-        "Give a repeating chorus or a loop control its own rhythmic caption"
+        "Spin through a list of release highlights before landing on the final feature"
       ]
     },
     {
@@ -27637,7 +27762,7 @@
       "name": "Spectrum Track Backdrop",
       "type": "Animated background",
       "category": "Backgrounds",
-      "description": "Broad colored lanes rise from the lower edge and taper into a single bend on the horizon. A flare travels along the curve and the tracks hold behind the next shot.",
+      "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares.",
       "tags": [
         "rainbow",
         "retro",
@@ -27652,10 +27777,10 @@
         "creator": "XLN Audio",
         "page": "/films/3_OfReqFY5c/",
         "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 1225,
-        "endFrame": 1424,
-        "startSeconds": 49,
-        "endSeconds": 57,
+        "startFrame": 1232,
+        "endFrame": 1406,
+        "startSeconds": 49.28,
+        "endSeconds": 56.28,
         "title": "Introducing RC-20 Retro Color v2",
         "company": "XLN Audio"
       },
@@ -27666,10 +27791,10 @@
           "creator": "XLN Audio",
           "page": "/films/3_OfReqFY5c/",
           "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-          "startFrame": 1225,
-          "endFrame": 1424,
-          "startSeconds": 49,
-          "endSeconds": 57,
+          "startFrame": 1232,
+          "endFrame": 1406,
+          "startSeconds": 49.28,
+          "endSeconds": 56.28,
           "title": "Introducing RC-20 Retro Color v2",
           "company": "XLN Audio"
         }
@@ -27680,7 +27805,7 @@
       ],
       "motion": [
         "Perspective",
-        "Draw"
+        "Glow"
       ],
       "roles": [
         "Background",
@@ -27688,12 +27813,12 @@
       ],
       "format": "canvas",
       "fps": 25,
-      "frames": 200,
+      "frames": 175,
       "posterFrame": 93,
-      "poster": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.8047ae2d12e160e31f5f.png",
+      "poster": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.baf88551030b6b65f74e.png",
       "preview": "/components/spectrum-track-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.9a89835ceb7c21869c4c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.134ffca6ae835387e15c.mp4",
       "useCases": [
         "Hold a product roadmap title over a fan of colored lanes"
       ]
