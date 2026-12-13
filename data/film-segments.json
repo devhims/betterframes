@@ -584,8 +584,8 @@
         "start": 1.8018,
         "end": 5.372033333333333,
         "name": "Release title on the diorama",
-        "decision": "Reuse",
-        "note": "The stacked release billing and dissolve can use the existing headline tools. The dragon scene supplies the setting."
+        "decision": "Context",
+        "note": "The release title sits over a finished dragon diorama."
       },
       {
         "start": 5.372033333333333,
@@ -606,36 +606,31 @@
         "end": 19.8198,
         "name": "Expanding Frame Label",
         "decision": "Built",
-        "note": "A solid red square opens into a hollow rectangle in ten frames. The letters continue wiping on inside it.",
+        "note": "A small red square opens into a hollow frame. The letters slide into place in sequence.",
         "preview": "/components/expanding-frame-label/",
         "pick": true,
-        "editorialUse": "Label a new editing tool over a screencast",
-        "closestMatch": "Sequencer Caption Entrance"
+        "editorialUse": "Label a tutorial chapter over a recording"
       },
       {
         "start": 14.481133333333334,
         "end": 19.8198,
-        "name": "Contour Material Stroke",
-        "decision": "Built",
-        "note": "The checkered stroke follows the contour in increments, then changes material along its entire length.",
-        "preview": "/components/contour-material-stroke/",
-        "pick": true,
-        "editorialUse": "Demonstrate applying a knurled finish along a product edge",
-        "closestMatch": "Ribbon Path Draw"
+        "name": "Follow a mesh contour",
+        "decision": "Product demo",
+        "note": "The artist draws along the model and changes the ribbon material. Preserve the viewport recording under the label."
       },
       {
         "start": 19.8198,
         "end": 25.959266666666668,
-        "name": "Fabric edge examples",
-        "decision": "Reuse",
-        "note": "The ribbon follows another mesh edge. Use a different contour and material as a second placement."
+        "name": "Fabric edges",
+        "decision": "Product demo",
+        "note": "The ribbon follows another mesh edge. Keep the model and material response together."
       },
       {
         "start": 25.959266666666668,
         "end": 29.4294,
-        "name": "Ribbon asset shelf",
-        "decision": "Reuse",
-        "note": "The feature label repeats over a grid of ribbon thumbnails. The samples themselves belong to the product."
+        "name": "Ribbon shelf",
+        "decision": "Product demo",
+        "note": "The ribbon thumbnails show available materials in Painter."
       },
       {
         "start": 29.4294,
@@ -647,20 +642,17 @@
       {
         "start": 29.9299,
         "end": 35.76906666666667,
-        "name": "Two-line feature label",
-        "decision": "Reuse",
-        "note": "The same expanding frame accommodates two lines. The editable label accepts an array of lines."
+        "name": "Expanding Frame Label · Fill Symmetry",
+        "decision": "Built preset",
+        "note": "The red square opens around two staggered lines. The underlying material placement stays in the footage.",
+        "preview": "/components/expanding-frame-label/?preset=two-lines"
       },
       {
         "start": 30.497133333333334,
         "end": 36.036,
-        "name": "Mirrored Motif Placement",
-        "decision": "Built",
-        "note": "One placement becomes a reflected pair. Rotating the original moves the opposite motif in the other direction.",
-        "preview": "/components/mirrored-motif-placement/",
-        "pick": true,
-        "editorialUse": "Show a packaging ornament mirrored and adjusted around a label",
-        "closestMatch": "Ribbon Path Draw"
+        "name": "Symmetry controls",
+        "decision": "Product demo",
+        "note": "The viewport mirrors the selected motif while the artist moves and rotates it."
       },
       {
         "start": 36.036,
@@ -672,9 +664,9 @@
       {
         "start": 40.974266666666665,
         "end": 49.71633333333333,
-        "name": "Physical displacement controls",
-        "decision": "Reuse",
-        "note": "The same framed label introduces a terrain-specific material demonstration."
+        "name": "Displacement settings",
+        "decision": "Product demo",
+        "note": "The artist adjusts the terrain material in the viewport."
       },
       {
         "start": 49.71633333333333,

@@ -762,9 +762,7 @@
     "page": "/films/EFLKCWqQ1mk/",
     "scope": "Source shot review",
     "components": [
-      "contour-material-stroke",
-      "expanding-frame-label",
-      "mirrored-motif-placement"
+      "expanding-frame-label"
     ]
   },
   {
