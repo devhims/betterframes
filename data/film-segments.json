@@ -592,7 +592,7 @@
         "end": 63.8,
         "name": "ASCII Orbit Backdrop",
         "decision": "Built",
-        "note": "Scan lines cross shifting bands of letters and digits around an open center. The background starts fully visible. The film adds its own dissolve and wordmark.",
+        "note": "Short lowercase words flicker across a deep blue field cut by fine scan lines. Narrow elliptical orbits part the text around a clear title box. The film adds its own dissolve and wordmark.",
         "preview": "/components/ascii-orbit-backdrop/",
         "pick": true,
         "editorialUse": "Carry a short studio or tool wordmark over a shifting typographic field",

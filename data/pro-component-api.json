@@ -1785,6 +1785,8 @@
       "letters": "string",
       "scan": "string",
       "opening": "number",
+      "openingHeight": "number",
+      "openingOffset": "number",
       "frame": "number",
       "className": "string"
     },
