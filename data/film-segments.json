@@ -629,9 +629,9 @@
         "start": 25.959266666666668,
         "end": 29.4294,
         "name": "Expanding Frame Label · Ribbon Assets",
-        "decision": "Built preset",
-        "note": "Ribbon Assets uses the same red frame with a narrow text inset. Keep the material shelf as footage.",
-        "preview": "/components/expanding-frame-label/?preset=assets",
+        "decision": "Reuse",
+        "note": "The same Expanding Frame Label with the words Ribbon Assets (textInset 3). Keep the material shelf as footage.",
+        "preview": "/components/expanding-frame-label/",
         "pick": true
       },
       {
@@ -668,9 +668,9 @@
         "start": 40.974266666666665,
         "end": 44.97826666666667,
         "name": "Expanding Frame Label · Physical Displacement",
-        "decision": "Built preset",
-        "note": "The two-line frame holds over terrain, ending on the last fully opaque frame before the dissolve.",
-        "preview": "/components/expanding-frame-label/?preset=displacement",
+        "decision": "Reuse",
+        "note": "The same Expanding Frame Label with the words Physical / Displacement on two lines (textInset 5). It holds over terrain until the dissolve.",
+        "preview": "/components/expanding-frame-label/",
         "pick": true
       },
       {

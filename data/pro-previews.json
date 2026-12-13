@@ -8835,13 +8835,13 @@
     "presets": [
       {
         "id": "single",
-        "name": "Ribbon Tool",
+        "name": "One line",
         "tier": "pro",
         "clip": "/component-previews/expanding-frame-label.mp4"
       },
       {
         "id": "two-lines",
-        "name": "Fill Symmetry",
+        "name": "Two lines",
         "tier": "pro",
         "frames": 175,
         "source": {
@@ -8851,32 +8851,6 @@
           "endSeconds": 35.76906666666667
         },
         "clip": "/component-previews/expanding-frame-label--two-lines.mp4"
-      },
-      {
-        "id": "assets",
-        "name": "Ribbon Assets",
-        "tier": "pro",
-        "frames": 104,
-        "source": {
-          "startFrame": 778,
-          "endFrame": 881,
-          "startSeconds": 25.959266666666668,
-          "endSeconds": 29.4294
-        },
-        "clip": "/component-previews/expanding-frame-label--assets.mp4"
-      },
-      {
-        "id": "displacement",
-        "name": "Physical Displacement",
-        "tier": "pro",
-        "frames": 120,
-        "source": {
-          "startFrame": 1228,
-          "endFrame": 1347,
-          "startSeconds": 40.974266666666665,
-          "endSeconds": 44.97826666666667
-        },
-        "clip": "/component-previews/expanding-frame-label--displacement.mp4"
       }
     ]
   }

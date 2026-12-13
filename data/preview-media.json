@@ -3983,18 +3983,6 @@
     "sha256": "d56fcb48fc2425d345ed6fe6ad5c848b5347b32be7e4d8a6b46e1cbe9dd8fc64",
     "url": "https://media.betterframes.dev/component-previews/expanding-file-tree.d56fcb48fc2425d345ed.png"
   },
-  "/component-previews/expanding-frame-label--assets.mp4": {
-    "fps": 29.97002997002997,
-    "frames": 104,
-    "sha256": "7af881185eb93d4b24e7fd8baa2a8cccb8e6149c2107419f40f6f100d04d670a",
-    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label--assets.7af881185eb93d4b24e7.mp4"
-  },
-  "/component-previews/expanding-frame-label--displacement.mp4": {
-    "fps": 29.97002997002997,
-    "frames": 120,
-    "sha256": "ef0f2bd8bb9103fa297688de3cac1a910517b7483105b6f17720574dbd5b87ef",
-    "url": "https://media.betterframes.dev/component-previews/expanding-frame-label--displacement.ef0f2bd8bb9103fa2976.mp4"
-  },
   "/component-previews/expanding-frame-label--two-lines.mp4": {
     "fps": 29.97002997002997,
     "frames": 175,

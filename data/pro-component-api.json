@@ -1788,7 +1788,7 @@
       "textInset": "number",
       "textScaleX": "number",
       "bottom": "number",
-      "preset": "\"single\" | \"two-lines\" | \"assets\" | \"displacement\"",
+      "preset": "\"single\" | \"two-lines\"",
       "frame": "number",
       "className": "string"
     },
