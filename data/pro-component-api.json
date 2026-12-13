@@ -1784,7 +1784,7 @@
       "tint": "string",
       "speed": "number",
       "layout": "string",
-      "preset": "\"approval\" | \"status\" | \"draft\" | \"trust\"",
+      "preset": "\"approval\" | \"status\"",
       "frame": "number",
       "className": "string"
     },

@@ -8839,19 +8839,6 @@
         "clip": "/component-previews/drifting-color-wash.mp4"
       },
       {
-        "id": "draft",
-        "name": "Draft",
-        "tier": "pro",
-        "frames": 109,
-        "source": {
-          "startFrame": 1197,
-          "endFrame": 1305,
-          "startSeconds": 39.9,
-          "endSeconds": 43.53333333333333
-        },
-        "clip": "/component-previews/drifting-color-wash--draft.mp4"
-      },
-      {
         "id": "status",
         "name": "Task started",
         "tier": "pro",
@@ -8863,19 +8850,6 @@
           "endSeconds": 56.56666666666667
         },
         "clip": "/component-previews/drifting-color-wash--status.mp4"
-      },
-      {
-        "id": "trust",
-        "name": "Trust",
-        "tier": "pro",
-        "frames": 67,
-        "source": {
-          "startFrame": 2021,
-          "endFrame": 2087,
-          "startSeconds": 67.36666666666666,
-          "endSeconds": 69.6
-        },
-        "clip": "/component-previews/drifting-color-wash--trust.mp4"
       }
     ]
   },

@@ -620,11 +620,9 @@
       {
         "start": 39.9,
         "end": 43.53333333333333,
-        "name": "Drifting Color Wash · Draft",
-        "decision": "Built preset",
-        "note": "A pale blue horizon under the draft summary.",
-        "preview": "/components/drifting-color-wash/?preset=draft",
-        "pick": true
+        "name": "Still blue gradient",
+        "decision": "Context",
+        "note": "The draft summary sits on a still white-to-pale-blue gradient (#cfdff9). Its corners don't change across the shot, so it's a background the editor sets rather than a drifting wash."
       },
       {
         "start": 43.53333333333333,
@@ -704,11 +702,9 @@
       {
         "start": 67.36666666666666,
         "end": 69.6,
-        "name": "Drifting Color Wash · Trust",
-        "decision": "Built preset",
-        "note": "A green horizon behind the trust claim.",
-        "preview": "/components/drifting-color-wash/?preset=trust",
-        "pick": true
+        "name": "Still green gradient",
+        "decision": "Context",
+        "note": "The trust claim sits on a still white-to-mint gradient (#ccecd1). Set it as the editor's background; the moving wash is the Approval or Task started preset."
       },
       {
         "start": 69.6,

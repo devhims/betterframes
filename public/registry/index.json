@@ -27504,19 +27504,6 @@
           "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash.1121432e766d957db955.mp4"
         },
         {
-          "id": "draft",
-          "name": "Draft",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash--draft.6641d38d31322dffbfbb.mp4",
-          "frames": 109,
-          "source": {
-            "startFrame": 1197,
-            "endFrame": 1305,
-            "startSeconds": 39.9,
-            "endSeconds": 43.53333333333333
-          }
-        },
-        {
           "id": "status",
           "name": "Task started",
           "tier": "pro",
@@ -27527,19 +27514,6 @@
             "endFrame": 1696,
             "startSeconds": 54.03333333333333,
             "endSeconds": 56.56666666666667
-          }
-        },
-        {
-          "id": "trust",
-          "name": "Trust",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash--trust.7748277be4efaec9560f.mp4",
-          "frames": 67,
-          "source": {
-            "startFrame": 2021,
-            "endFrame": 2087,
-            "startSeconds": 67.36666666666666,
-            "endSeconds": 69.6
           }
         }
       ]

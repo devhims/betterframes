@@ -3873,23 +3873,11 @@
     "sha256": "3a764f7bb7ba4c21f04f411dcfb076acc4c74b5863a3c23d4590792d38225353",
     "url": "https://media.betterframes.dev/component-previews/drafting-grid-sweep.3a764f7bb7ba4c21f04f.png"
   },
-  "/component-previews/drifting-color-wash--draft.mp4": {
-    "fps": 30.0,
-    "frames": 109,
-    "sha256": "6641d38d31322dffbfbbf3924d554fe737aaf0f9ef01e177f91a12d5bd8653d3",
-    "url": "https://media.betterframes.dev/component-previews/drifting-color-wash--draft.6641d38d31322dffbfbb.mp4"
-  },
   "/component-previews/drifting-color-wash--status.mp4": {
     "fps": 30.0,
     "frames": 76,
     "sha256": "ae6c4d2a3db245d8d8eefebe003dd0cf5257071690e4daeb9f769fad58111efc",
     "url": "https://media.betterframes.dev/component-previews/drifting-color-wash--status.ae6c4d2a3db245d8d8ee.mp4"
-  },
-  "/component-previews/drifting-color-wash--trust.mp4": {
-    "fps": 30.0,
-    "frames": 67,
-    "sha256": "7748277be4efaec9560fac6ad9c8dd6cfff80a145f815453ccb6a8c272f0bb2b",
-    "url": "https://media.betterframes.dev/component-previews/drifting-color-wash--trust.7748277be4efaec9560f.mp4"
   },
   "/component-previews/drifting-color-wash.mp4": {
     "fps": 30.0,
