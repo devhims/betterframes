@@ -8769,18 +8769,15 @@
     ]
   },
   {
-    "id": "context-to-draft",
-    "name": "Context to Draft",
-    "type": "Draft generation",
-    "category": "Agents & Prompts",
-    "description": "Source tokens sit above a typing request. The camera eases back as the brief wraps, then the composer folds into a populated draft with recipients, a subject and a message.",
+    "id": "drifting-color-wash",
+    "name": "Drifting Color Wash",
+    "type": "Animated background",
+    "category": "Backgrounds",
+    "description": "Soft pools of light drift across opposite edges of a bright field. The middle stays open for an editor’s copy.",
     "tags": [
-      "compose",
-      "context",
-      "email draft",
-      "recipients",
-      "tabs",
-      "overlay",
+      "color wash",
+      "ambient",
+      "gradient",
       "pro"
     ],
     "source": {
@@ -8790,10 +8787,10 @@
       "company": "Google",
       "page": "/films/56b9uHAcHYc/",
       "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
-      "startFrame": 885,
-      "endFrame": 1200,
-      "startSeconds": 29.5,
-      "endSeconds": 40.03333333333333,
+      "startFrame": 1838,
+      "endFrame": 1960,
+      "startSeconds": 61.266666666666666,
+      "endSeconds": 65.36666666666666,
       "title": "Gemini in Chrome: Help right where you need it"
     },
     "sources": [
@@ -8804,36 +8801,33 @@
         "company": "Google",
         "page": "/films/56b9uHAcHYc/",
         "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
-        "startFrame": 885,
-        "endFrame": 1200,
-        "startSeconds": 29.5,
-        "endSeconds": 40.03333333333333,
+        "startFrame": 1838,
+        "endFrame": 1960,
+        "startSeconds": 61.266666666666666,
+        "endSeconds": 65.36666666666666,
         "title": "Gemini in Chrome: Help right where you need it"
       }
     ],
     "appearance": [
-      "Light UI",
-      "Cards"
+      "Pastel",
+      "Diffuse light"
     ],
     "motion": [
-      "Typewriter",
-      "Zoom",
-      "Expand"
+      "Drift"
     ],
     "roles": [
-      "Workflow step",
-      "UI walkthrough"
+      "Background"
     ],
     "format": "canvas",
     "fps": 30,
-    "frames": 316,
-    "posterFrame": 273,
-    "poster": "/component-previews/context-to-draft.png",
-    "preview": "/components/context-to-draft/",
+    "frames": 123,
+    "posterFrame": 76,
+    "poster": "/component-previews/drifting-color-wash.png",
+    "preview": "/components/drifting-color-wash/",
     "tier": "pro",
-    "clip": "/component-previews/context-to-draft.mp4",
+    "clip": "/component-previews/drifting-color-wash.mp4",
     "useCases": [
-      "Turn a shortlist and meeting notes into a reviewable supplier email"
+      "Carry a headline or a product walkthrough across cuts on a moving pastel field"
     ]
   },
   {
@@ -8841,11 +8835,11 @@
     "name": "Headline Action Insert",
     "type": "Call to action",
     "category": "Kinetic Typography",
-    "description": "Two lines settle together, then part to admit a small action card. A pointer approaches the button while the headline holds around it.",
+    "description": "Two lines part around a bouncing action button. A pointer lands and clears, leaving the approval request in place.",
     "tags": [
       "split headline",
-      "action card",
-      "human handoff",
+      "CTA",
+      "approval",
       "overlay",
       "pro"
     ],
@@ -8878,93 +8872,29 @@
       }
     ],
     "appearance": [
-      "Typography",
-      "Minimal"
+      "Headline",
+      "Action card"
     ],
     "motion": [
-      "Slide",
-      "Expand"
+      "Rise",
+      "Part",
+      "Expand",
+      "Point"
     ],
     "roles": [
-      "Call to action",
-      "Feature reveal"
+      "Overlay"
     ],
     "format": "canvas",
     "fps": 30,
     "frames": 123,
-    "posterFrame": 91,
+    "posterFrame": 65,
     "poster": "/component-previews/headline-action-insert.png",
     "preview": "/components/headline-action-insert/",
     "tier": "pro",
     "clip": "/component-previews/headline-action-insert.mp4",
     "useCases": [
-      "Invite an approver to take over a scheduled payment between two lines of copy"
-    ]
-  },
-  {
-    "id": "task-trail-panel",
-    "name": "Task Trail Panel",
-    "type": "Activity log",
-    "category": "Agents & Prompts",
-    "description": "A compact task window lifts into view. A vertical trail grows through each completed step before a live activity pill appears beneath the last entry.",
-    "tags": [
-      "task history",
-      "browser assistant",
-      "activity log",
-      "workflow",
-      "overlay",
-      "pro"
-    ],
-    "source": {
-      "id": "56b9uHAcHYc",
-      "film": "Gemini in Chrome: Help right where you need it",
-      "creator": "Google Chrome",
-      "company": "Google",
-      "page": "/films/56b9uHAcHYc/",
-      "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
-      "startFrame": 1709,
-      "endFrame": 1837,
-      "startSeconds": 56.96666666666667,
-      "endSeconds": 61.266666666666666,
-      "title": "Gemini in Chrome: Help right where you need it"
-    },
-    "sources": [
-      {
-        "id": "56b9uHAcHYc",
-        "film": "Gemini in Chrome: Help right where you need it",
-        "creator": "Google Chrome",
-        "company": "Google",
-        "page": "/films/56b9uHAcHYc/",
-        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
-        "startFrame": 1709,
-        "endFrame": 1837,
-        "startSeconds": 56.96666666666667,
-        "endSeconds": 61.266666666666666,
-        "title": "Gemini in Chrome: Help right where you need it"
-      }
-    ],
-    "appearance": [
-      "Light UI",
-      "Timeline"
-    ],
-    "motion": [
-      "Slide",
-      "Stagger"
-    ],
-    "roles": [
-      "Product demo",
-      "Progress"
-    ],
-    "format": "canvas",
-    "fps": 30,
-    "frames": 129,
-    "posterFrame": 106,
-    "poster": "/component-previews/task-trail-panel.png",
-    "preview": "/components/task-trail-panel/",
-    "tier": "pro",
-    "clip": "/component-previews/task-trail-panel.mp4",
-    "useCases": [
-      "Show a report moving through collection, validation and delivery"
+      "Part a two-line invitation to reveal a registration button",
+      "Introduce an active status between two lines of copy"
     ]
   }
 ]

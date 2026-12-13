@@ -1778,24 +1778,17 @@
     "fileCount": 4,
     "prepare": true
   },
-  "context-to-draft": {
+  "drifting-color-wash": {
     "props": {
-      "sources": "string[]",
-      "context": "string",
-      "request": "string",
-      "recipients": "string[]",
-      "subject": "string",
-      "body": "string",
-      "status": "string",
-      "panel": "string",
-      "accent": "string",
-      "ink": "string",
+      "paper": "string",
+      "tint": "string",
+      "speed": "number",
       "frame": "number",
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
+    "fileCount": 3,
+    "prepare": false
   },
   "headline-action-insert": {
     "props": {
@@ -1807,22 +1800,7 @@
       "panel": "string",
       "accent": "string",
       "buttonText": "string",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "task-trail-panel": {
-    "props": {
-      "task": "string",
-      "heading": "string",
-      "steps": "string[]",
-      "activity": "string",
-      "ink": "string",
-      "accent": "string",
-      "panel": "string",
+      "showPointer": "boolean",
       "frame": "number",
       "className": "string"
     },

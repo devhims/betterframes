@@ -263,9 +263,8 @@
     "page": "/films/56b9uHAcHYc/",
     "scope": "Source shot review",
     "components": [
-      "context-to-draft",
-      "headline-action-insert",
-      "task-trail-panel"
+      "drifting-color-wash",
+      "headline-action-insert"
     ]
   },
   {

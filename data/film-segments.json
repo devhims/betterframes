@@ -590,11 +590,9 @@
       {
         "start": 10.0,
         "end": 26.0,
-        "name": "Greeting, prompt and remembered interests",
-        "decision": "Reuse",
-        "note": "Greeting and Briefing Composer covers the greeting, suggested prompts and sent question. The remembered answer is specific to this demo.",
-        "preview": "/components/greeting-and-briefing-composer/",
-        "pick": false
+        "name": "Prompt and remembered interests",
+        "decision": "Product demo",
+        "note": "Gemini responds with details from a previous session. Use footage of the actual chat."
       },
       {
         "start": 26.0,
@@ -606,20 +604,16 @@
       {
         "start": 29.5,
         "end": 40.03333333333333,
-        "name": "Context to Draft",
-        "decision": "Built",
-        "note": "Try a supplier brief. Context tokens stay over the typing field as the camera pulls back. Recipients, subject and body then appear in order. Composer to Sent Message ends with a bubble.",
-        "preview": "/components/context-to-draft/",
-        "pick": true
+        "name": "Generate a draft from browser context",
+        "decision": "Product demo",
+        "note": "The user adds context, types a request and receives a draft with recipients and a subject. Keep the browser session as footage."
       },
       {
         "start": 40.03333333333333,
         "end": 43.666666666666664,
         "name": "Draft confirmation between two lines",
-        "decision": "Reuse",
-        "note": "The same split headline treatment frames a compact draft receipt. Change the central action for another approval.",
-        "preview": "/components/headline-action-insert/",
-        "pick": false
+        "decision": "Context",
+        "note": "A compact receipt between two lines reports the draft status."
       },
       {
         "start": 43.666666666666664,
@@ -631,45 +625,50 @@
       {
         "start": 49.666666666666664,
         "end": 53.93333333333333,
-        "name": "Shared invitation request",
-        "decision": "Reuse",
-        "note": "The composer holds a single shared context and sends the instruction. The draft-generation component covers the typing portion.",
-        "preview": "/components/context-to-draft/",
-        "pick": false
+        "name": "Request a shared invitation",
+        "decision": "Product demo",
+        "note": "The composer sends an instruction with the invitation attached."
       },
       {
         "start": 53.93333333333333,
         "end": 56.96666666666667,
         "name": "Task started between headline lines",
-        "decision": "Reuse",
-        "note": "A status strip sits between two lines of type. The action insert provides the two-line framing.",
-        "preview": "/components/headline-action-insert/",
-        "pick": false
+        "decision": "Context",
+        "note": "A status strip occupies the gap in a split headline."
       },
       {
         "start": 56.96666666666667,
         "end": 61.266666666666666,
-        "name": "Task Trail Panel",
+        "name": "Task history in the side panel",
+        "decision": "Product demo",
+        "note": "The browser lists the steps taken on the invitation. Keep the recorded result with the request."
+      },
+      {
+        "start": 61.266666666666666,
+        "end": 65.36666666666666,
+        "name": "Drifting Color Wash",
         "decision": "Built",
-        "note": "Try fulfillment checks. The pane rises, its connected markers accumulate and the active step appears as a pill. The task history can stand alone over other footage.",
-        "preview": "/components/task-trail-panel/",
-        "pick": true
+        "note": "A mint wash drifts around a clear center. Use it alone under a title or product image.",
+        "preview": "/components/drifting-color-wash/",
+        "pick": true,
+        "editorialUse": "Carry a headline or a product walkthrough across cuts on a moving pastel field"
       },
       {
         "start": 61.266666666666666,
         "end": 65.36666666666666,
         "name": "Headline Action Insert",
         "decision": "Built",
-        "note": "Try a release approval. Watch the lines settle together and move apart for a button before the pointer arrives.",
+        "note": "Two lines move apart. A dot expands past the final button width, settles and receives a click. The separate color wash sits behind the preview.",
         "preview": "/components/headline-action-insert/",
-        "pick": true
+        "pick": true,
+        "editorialUse": "Part a two-line invitation to reveal a registration button"
       },
       {
         "start": 65.36666666666666,
         "end": 70.16666666666667,
         "name": "Trust message and shield",
-        "decision": "Reuse",
-        "note": "The shield occupies the gap in a related two-line title. The centered framing repeats, with a brand-specific icon in place of the action."
+        "decision": "Context",
+        "note": "A brand shield appears between lines of copy."
       },
       {
         "start": 70.16666666666667,
