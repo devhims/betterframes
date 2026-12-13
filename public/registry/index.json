@@ -27491,10 +27491,10 @@
       "fps": 30,
       "frames": 159,
       "posterFrame": 91,
-      "poster": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.7e850377763cc2a11e1a.png",
+      "poster": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.20f49134c4069f00cdc1.png",
       "preview": "/components/ascii-orbit-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.72582f3bd0378d122e27.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.eb93464d9decb5982fed.mp4",
       "useCases": [
         "Carry a short studio or tool wordmark over a shifting typographic field"
       ]
@@ -27557,10 +27557,10 @@
       "fps": 30,
       "frames": 56,
       "posterFrame": 32,
-      "poster": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.74231a1b2dea78dcc8e4.png",
+      "poster": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.e31305c3a5086e15db38.png",
       "preview": "/components/draft-gallery-insertion/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.7902a0f97fed14870313.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.15145522639c07076c92.mp4",
       "useCases": [
         "Keep a previous moodboard visible while a new request enters the queue"
       ],
@@ -27569,19 +27569,19 @@
           "id": "square",
           "name": "Square strip",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.7902a0f97fed14870313.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion.15145522639c07076c92.mp4"
         },
         {
           "id": "wide",
           "name": "Wide grid",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion--wide.370cccb409225965c8f2.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion--wide.4a7db194303f94d0beb2.mp4"
         },
         {
           "id": "cinema",
           "name": "Cinema grid",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion--cinema.4b82ad18134c195e5600.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/draft-gallery-insertion--cinema.35a6f48581576cf83a93.mp4"
         }
       ]
     },
@@ -27645,10 +27645,10 @@
       "fps": 30,
       "frames": 115,
       "posterFrame": 62,
-      "poster": "https://media.betterframes.dev/component-previews/draft-image-resolution.6a985c907c231777bc78.png",
+      "poster": "https://media.betterframes.dev/component-previews/draft-image-resolution.35cbbaa2971dbad7b2fd.png",
       "preview": "/components/draft-image-resolution/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution.74a24352ab42cbb026cf.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution.fefe1e3c70d85a8eca6b.mp4",
       "useCases": [
         "Reveal a set of travel studies as their previews finish processing"
       ],
@@ -27657,19 +27657,19 @@
           "id": "square",
           "name": "Square strip",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution.74a24352ab42cbb026cf.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution.fefe1e3c70d85a8eca6b.mp4"
         },
         {
           "id": "wide",
           "name": "Wide grid",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution--wide.2bfa4df81f1f239b651b.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution--wide.a0102f788fcb124478d3.mp4"
         },
         {
           "id": "cinema",
           "name": "Cinema grid",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution--cinema.e94331a49d5d430febe5.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/draft-image-resolution--cinema.a42d0b3c9ce8bd4f78e5.mp4"
         }
       ]
     }

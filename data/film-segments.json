@@ -592,7 +592,7 @@
         "end": 7.9,
         "name": "Draft Gallery Insertion",
         "decision": "Built",
-        "note": "Insert pending image slots above the previous request, moving the earlier results down together.",
+        "note": "An italic transcript appears as the new square strip enters above earlier results.",
         "preview": "/components/draft-gallery-insertion/",
         "pick": true,
         "editorialUse": "Keep a previous moodboard visible while a new request enters the queue",
@@ -621,7 +621,7 @@
         "end": 13.066666666666666,
         "name": "Wide grid insertion",
         "decision": "Variant",
-        "note": "The Wide grid preset inserts four 16:9 slots above a square strip.",
+        "note": "The film opens on four square results. When the pending grid arrives, a two-column 16:9 history batch is visible below it.",
         "preview": "/components/draft-gallery-insertion/"
       },
       {
@@ -665,7 +665,7 @@
         "end": 55.36666666666667,
         "name": "Cinema grid insertion",
         "decision": "Variant",
-        "note": "The Cinema grid preset inserts a two by two grid of 7:3 cells after a longer opening hold.",
+        "note": "The compact microphone toolbar stays visible while four 7:3 slots arrive in a two-column grid.",
         "preview": "/components/draft-gallery-insertion/"
       },
       {
@@ -688,7 +688,7 @@
         "end": 63.8,
         "name": "ASCII Orbit Backdrop",
         "decision": "Built",
-        "note": "Horizontal scan lines and fragments of monospaced text emerge over a deep field. The characters cluster along elliptical bands around a quiet space for an editor’s title.",
+        "note": "A linear dissolve reveals a scanned field of moving letters and digits. The texture stays active after the dissolve settles.",
         "preview": "/components/ascii-orbit-backdrop/",
         "pick": true,
         "editorialUse": "Carry a short studio or tool wordmark over a shifting typographic field",
