@@ -594,25 +594,10 @@
       },
       {
         "start": 5.121783333333333,
-        "end": 7.05705,
-        "name": "Diagram Context Prompt",
-        "decision": "Built",
-        "note": "An editable relationship diagram opens in the workbench. The camera moves into the attached diagram and the request types into the composer.",
-        "preview": "/components/diagram-context-prompt/",
-        "pick": true,
-        "editorialUse": "Attach a visual reference before asking for a model",
-        "closestMatch": "Draft Request in Editor"
-      },
-      {
-        "start": 7.05705,
         "end": 8.892216666666666,
-        "name": "Entity Diagram to Typed Model",
-        "decision": "Built",
-        "note": "The returning camera settles on the diagram before declarations appear in the editor.",
-        "preview": "/components/entity-diagram-to-typed-model/",
-        "pick": true,
-        "editorialUse": "Show how a schema becomes typed declarations",
-        "closestMatch": "Animated Code Editor"
+        "name": "Diagram and code generation",
+        "decision": "Product demo",
+        "note": "The editor zooms into a prompt and returns to show generated code. Keep the recorded workspace."
       },
       {
         "start": 8.892216666666666,
@@ -641,36 +626,10 @@
       },
       {
         "start": 14.898216666666666,
-        "end": 16.833483333333334,
-        "name": "Draft Request in Editor",
-        "decision": "Built",
-        "note": "Type a draft request beside the changed files in an editor with the source branch and paths supplied as inputs.",
-        "preview": "/components/draft-request-in-editor/",
-        "pick": true,
-        "editorialUse": "Request a draft after editing a set of files",
-        "closestMatch": "Diagram Context Prompt"
-      },
-      {
-        "start": 16.833483333333334,
-        "end": 18.2182,
-        "name": "Draft List Hover",
-        "decision": "Built",
-        "note": "Move from the editor to the draft list and reveal the hovered change summary.",
-        "preview": "/components/draft-list-hover/",
-        "pick": true,
-        "editorialUse": "Preview a proposed release without opening the full discussion",
-        "closestMatch": "Source Files to Artifact Shelf"
-      },
-      {
-        "start": 18.2182,
         "end": 19.803116666666668,
-        "name": "Draft Discussion Closeup",
-        "decision": "Built",
-        "note": "The draft title arrives before the discussion. The cursor hovers on Commits as the camera moves toward the first comment.",
-        "preview": "/components/draft-discussion-closeup/",
-        "pick": true,
-        "editorialUse": "Highlight feedback on a design proposal",
-        "closestMatch": "Source Files to Artifact Shelf"
+        "name": "Draft request and discussion",
+        "decision": "Product demo",
+        "note": "The user requests a draft, finds it in the list and opens the conversation."
       },
       {
         "start": 19.803116666666668,
@@ -682,74 +641,42 @@
       },
       {
         "start": 21.97195,
-        "end": 24.040683333333334,
-        "name": "Issue Row Selection",
-        "decision": "Built",
-        "note": "Select the requested rows in order and count only checked issues.",
-        "preview": "/components/issue-row-selection/",
-        "pick": true,
-        "editorialUse": "Collect a set of support requests for triage",
-        "closestMatch": "Phased Task Checklist"
-      },
-      {
-        "start": 24.040683333333334,
         "end": 27.560866666666666,
-        "name": "Bulk Agent Assignment",
-        "decision": "Built",
-        "note": "Push into the picker and assign the selected rows to one team member or agent.",
-        "preview": "/components/bulk-agent-assignment/",
-        "pick": true,
-        "editorialUse": "Hand a batch of editorial tasks to a reviewer",
-        "closestMatch": "Phased Task Checklist"
+        "name": "Issue selection and assignment",
+        "decision": "Product demo",
+        "note": "The pointer selects issues and chooses an assignee from the menu."
       },
       {
         "start": 27.560866666666666,
+        "end": 30.013316666666668,
+        "name": "Rolling Word Headline",
+        "decision": "Built",
+        "note": "The opening phrase rises and stays in place while plans, builds and tests roll upward in turn. The last word holds through the cut.",
+        "preview": "/components/rolling-word-headline/",
+        "pick": true,
+        "editorialUse": "Cycle through what a product does while keeping its name in place",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 30.013316666666668,
         "end": 34.801433333333335,
-        "name": "Watch the build and task checklist",
-        "decision": "Reuse",
-        "note": "Masked Text Reveal supplies the build chapter. Phased Task Checklist supplies the changing work steps keyed to the same change request.",
-        "preview": "/components/masked-text-reveal/"
+        "name": "Build checklist and review introduction",
+        "decision": "Product demo",
+        "note": "The pull request shows tasks completing before the review title."
       },
       {
         "start": 34.801433333333335,
-        "end": 37.18715,
-        "name": "Changed Files Reveal",
-        "decision": "Built",
-        "note": "Select Add your review to open the changed files from the conversation.",
-        "preview": "/components/changed-files-reveal/",
-        "pick": true,
-        "editorialUse": "Inspect the edits proposed for a release",
-        "closestMatch": "Reviewed Diff to Merge Receipt"
-      },
-      {
-        "start": 37.18715,
-        "end": 40.2402,
-        "name": "Review Panel Decision",
-        "decision": "Built",
-        "note": "Open the review form, enter feedback and submit a decision on the current revision.",
-        "preview": "/components/review-panel-decision/",
-        "pick": true,
-        "editorialUse": "Sign off on a proposed documentation update",
-        "closestMatch": "Reviewed Diff to Merge Receipt"
-      },
-      {
-        "start": 40.2402,
         "end": 42.67596666666667,
-        "name": "Reviewed Diff to Merge Receipt",
-        "decision": "Built",
-        "note": "Matching revision checks and an approved review lead to a merge receipt. Deployment retains its own state.",
-        "preview": "/components/reviewed-diff-to-merge-receipt/",
-        "pick": true,
-        "editorialUse": "Confirm a reviewed change while deployment is still pending",
-        "closestMatch": "App Connection Checklist"
+        "name": "Review and merge",
+        "decision": "Product demo",
+        "note": "The user opens the changed files, submits feedback and checks the merge result."
       },
       {
         "start": 42.67596666666667,
         "end": 46.89685,
         "name": "Agent release claim and return flight",
-        "decision": "Reuse",
-        "note": "The headline can use Masked Text Reveal. Reposition the icon flight with an editable path for its return.",
-        "preview": "/components/masked-text-reveal/"
+        "decision": "Context",
+        "note": "The icon returns after the headline. The opening flight is the standalone example."
       },
       {
         "start": 46.89685,

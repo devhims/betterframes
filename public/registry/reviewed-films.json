@@ -354,17 +354,8 @@
     "scope": "Source shot review",
     "components": [
       "banking-icon-with-particle-wake",
-      "entity-diagram-to-typed-model",
-      "reviewed-diff-to-merge-receipt",
-      "diagram-context-prompt",
-      "draft-request-in-editor",
       "staggered-icon-row-reveal",
-      "draft-list-hover",
-      "draft-discussion-closeup",
-      "issue-row-selection",
-      "bulk-agent-assignment",
-      "changed-files-reveal",
-      "review-panel-decision"
+      "rolling-word-headline"
     ]
   },
   {

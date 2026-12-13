@@ -411,15 +411,6 @@
   "split-text": "free",
   "typewriter": "free",
   "banking-icon-with-particle-wake": "pro",
-  "entity-diagram-to-typed-model": "pro",
-  "reviewed-diff-to-merge-receipt": "pro",
-  "diagram-context-prompt": "pro",
-  "draft-request-in-editor": "pro",
   "staggered-icon-row-reveal": "pro",
-  "draft-list-hover": "pro",
-  "draft-discussion-closeup": "pro",
-  "issue-row-selection": "pro",
-  "bulk-agent-assignment": "pro",
-  "changed-files-reveal": "pro",
-  "review-panel-decision": "pro"
+  "rolling-word-headline": "pro"
 }
