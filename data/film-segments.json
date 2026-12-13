@@ -585,7 +585,7 @@
         "end": 5.666666666666667,
         "name": "Pointer Tag Headline",
         "decision": "Built",
-        "note": "A rotating plus follows the growing sentence. The pointer comes back up to meet it.",
+        "note": "The plus moves above the growing phrase, settles upright and shrinks under the click.",
         "preview": "/components/pointer-tag-headline/",
         "pick": true,
         "editorialUse": "Call out a new collaborator with a pointer and an expanding invitation"
@@ -595,7 +595,7 @@
         "end": 7.85,
         "name": "Sky Fold Backdrop",
         "decision": "Built",
-        "note": "A diagonal streak of light moves behind the cards. The field works on its own with no card animation.",
+        "note": "The sky is still. Only the foreground cards move.",
         "preview": "/components/sky-fold-backdrop/",
         "pick": true,
         "editorialUse": "Set an airy field of blue light behind a product lineup"
@@ -622,37 +622,36 @@
       },
       {
         "start": 10.283333333333333,
-        "end": 17.283333333333335,
+        "end": 17.4,
         "name": "Builder and brief",
         "decision": "Product demo",
         "note": "The user opens the builder and types a request. Keep the product session as footage."
       },
       {
-        "start": 17.283333333333335,
+        "start": 17.4,
         "end": 26.066666666666666,
-        "name": "Labeled Pointer Tour",
-        "decision": "Built",
-        "note": "A pointer glides between stops and drops its label before reaching the last control. Supply a path over your own footage.",
-        "preview": "/components/labeled-pointer-tour/",
-        "pick": true,
-        "editorialUse": "Guide a viewer through a recording with timed, labeled stops"
+        "name": "Configure the agent profile",
+        "decision": "Product demo",
+        "note": "Keep the builder recording. The task label follows the pointer between controls and collapses into it before creation."
       },
       {
         "start": 26.066666666666666,
-        "end": 28.0,
+        "end": 27.75,
         "name": "Create button",
         "decision": "Product demo",
         "note": "The user presses the button to create the configured agent."
       },
       {
-        "start": 28.0,
-        "end": 31.0,
-        "name": "Tools and context title",
-        "decision": "Context",
-        "note": "A short headline introduces the tools example."
+        "start": 27.75,
+        "end": 30.766666666666666,
+        "name": "Lift and Type Headline · Tools and context",
+        "decision": "Built preset",
+        "note": "Lead words arrive in sequence. The line lifts as the completion slides into place.",
+        "preview": "/components/lift-and-type-headline/?preset=tools",
+        "pick": true
       },
       {
-        "start": 31.0,
+        "start": 30.766666666666666,
         "end": 38.06666666666667,
         "name": "Request and activity",
         "decision": "Product demo",
@@ -680,24 +679,35 @@
       },
       {
         "start": 42.85,
-        "end": 46.0,
-        "name": "Always-on title",
-        "decision": "Context",
-        "note": "A two-line headline introduces the next scenario."
+        "end": 45.71666666666667,
+        "name": "Lift and Type Headline · Moving 24/7",
+        "decision": "Built preset",
+        "note": "The first line builds word by word, then lifts for the 24/7 claim.",
+        "preview": "/components/lift-and-type-headline/?preset=always",
+        "pick": true
       },
       {
-        "start": 46.0,
-        "end": 52.333333333333336,
+        "start": 45.71666666666667,
+        "end": 51.916666666666664,
         "name": "Channel and linked issue",
         "decision": "Product demo",
         "note": "Keep the actual question, linked issue and answer in the channel recording."
       },
       {
-        "start": 52.333333333333336,
+        "start": 51.916666666666664,
+        "end": 54.43333333333333,
+        "name": "Lift and Type Headline · Work done",
+        "decision": "Built preset",
+        "note": "The same lift introduces the short work claim.",
+        "preview": "/components/lift-and-type-headline/?preset=work",
+        "pick": true
+      },
+      {
+        "start": 54.43333333333333,
         "end": 54.5,
-        "name": "Agents get work done",
+        "name": "Roster entrance",
         "decision": "Context",
-        "note": "The claim leads into examples of work."
+        "note": "The first icon enters before the column settles."
       },
       {
         "start": 54.5,
@@ -711,13 +721,15 @@
       },
       {
         "start": 59.78333333333333,
-        "end": 65.0,
-        "name": "Team promise",
-        "decision": "Context",
-        "note": "The closing headline adds verbs to the promise."
+        "end": 65.18333333333334,
+        "name": "Lift and Type Headline · Team promise",
+        "decision": "Built preset",
+        "note": "A short introduction gives way to the headline. The verbs accumulate in three groups.",
+        "preview": "/components/lift-and-type-headline/?preset=promise",
+        "pick": true
       },
       {
-        "start": 65.0,
+        "start": 65.18333333333334,
         "end": 70.01666666666667,
         "name": "Mark and availability",
         "decision": "Skip",

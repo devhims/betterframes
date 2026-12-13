@@ -27438,7 +27438,7 @@
       "name": "Pointer Tag Headline",
       "type": "Headline reveal",
       "category": "Kinetic Typography",
-      "description": "A rotating plus follows a phrase as the first words slide aside. A pointer sweeps back to tag the extended line.",
+      "description": "A plus moves above a growing phrase, settles upright and contracts under a click.",
       "tags": [
         "tag",
         "headline",
@@ -27480,7 +27480,7 @@
       "motion": [
         "Type",
         "Track",
-        "Rotate"
+        "Click"
       ],
       "roles": [
         "Overlay"
@@ -27489,10 +27489,10 @@
       "fps": 60,
       "frames": 163,
       "posterFrame": 131,
-      "poster": "https://media.betterframes.dev/component-previews/pointer-tag-headline.7c41202004d9a27eeab9.png",
+      "poster": "https://media.betterframes.dev/component-previews/pointer-tag-headline.0131fe2ac1ea3d9dfa2b.png",
       "preview": "/components/pointer-tag-headline/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pointer-tag-headline.bf60681139bf7abf266e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pointer-tag-headline.1864d832bf3fa06d0075.mp4",
       "useCases": [
         "Call out a new collaborator with a pointer and an expanding invitation"
       ]
@@ -27500,9 +27500,9 @@
     {
       "id": "sky-fold-backdrop",
       "name": "Sky Fold Backdrop",
-      "type": "Animated background",
+      "type": "Still background",
       "category": "Backgrounds",
-      "description": "A soft diagonal fold passes through an airy field of blue and cyan light.",
+      "description": "A still cyan field with a soft diagonal fold, a diffuse highlight and a cool rim.",
       "tags": [
         "sky",
         "fold",
@@ -27510,6 +27510,7 @@
         "pro"
       ],
       "source": {
+        "layerId": "sky-fold-backdrop",
         "id": "yyvVUEPSCu0",
         "film": "Introducing workspace agents in ChatGPT",
         "creator": "OpenAI",
@@ -27524,6 +27525,7 @@
       },
       "sources": [
         {
+          "layerId": "sky-fold-backdrop",
           "id": "yyvVUEPSCu0",
           "film": "Introducing workspace agents in ChatGPT",
           "creator": "OpenAI",
@@ -27542,7 +27544,7 @@
         "Soft light"
       ],
       "motion": [
-        "Drift"
+        "Still"
       ],
       "roles": [
         "Background"
@@ -27551,10 +27553,10 @@
       "fps": 60,
       "frames": 131,
       "posterFrame": 65,
-      "poster": "https://media.betterframes.dev/component-previews/sky-fold-backdrop.64de445ba74a9f60e2a8.png",
+      "poster": "https://media.betterframes.dev/component-previews/sky-fold-backdrop.3980a619eaa23a3b4c05.png",
       "preview": "/components/sky-fold-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/sky-fold-backdrop.8da57fd1d080e3569bd6.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/sky-fold-backdrop.960d848215add5062507.mp4",
       "useCases": [
         "Set an airy field of blue light behind a product lineup"
       ]
@@ -27573,6 +27575,7 @@
         "pro"
       ],
       "source": {
+        "layerId": "sliding-profile-strip",
         "id": "yyvVUEPSCu0",
         "film": "Introducing workspace agents in ChatGPT",
         "creator": "OpenAI",
@@ -27587,6 +27590,7 @@
       },
       "sources": [
         {
+          "layerId": "sliding-profile-strip",
           "id": "yyvVUEPSCu0",
           "film": "Introducing workspace agents in ChatGPT",
           "creator": "OpenAI",
@@ -27615,10 +27619,10 @@
       "fps": 60,
       "frames": 131,
       "posterFrame": 72,
-      "poster": "https://media.betterframes.dev/component-previews/sliding-profile-strip.076fb4caa5c5af80eb56.png",
+      "poster": "https://media.betterframes.dev/component-previews/sliding-profile-strip.65df987dd5af8bc0fb81.png",
       "preview": "/components/sliding-profile-strip/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/sliding-profile-strip.35b2b75d4b7f12be3f03.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/sliding-profile-strip.4aee2edecd075dd890ea.mp4",
       "useCases": [
         "Introduce a team by moving equally sized profile cards across the screen"
       ]
@@ -27628,7 +27632,7 @@
       "name": "Lift and Type Headline",
       "type": "Headline reveal",
       "category": "Kinetic Typography",
-      "description": "A centered phrase lifts to make room for a second line that types in underneath it. The final width sets the starting edge.",
+      "description": "A centered phrase lifts to make room for a second line that types in underneath it. The completion slides into place while its letters arrive.",
       "tags": [
         "headline",
         "two lines",
@@ -27681,73 +27685,69 @@
       "poster": "https://media.betterframes.dev/component-previews/lift-and-type-headline.43647c6727069ab810b1.png",
       "preview": "/components/lift-and-type-headline/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline.685da925ea4ad45ada2d.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline.c15d20ca8de8e68ad67a.mp4",
       "useCases": [
         "Complete a claim by typing a second line beneath it"
-      ]
-    },
-    {
-      "id": "labeled-pointer-tour",
-      "name": "Labeled Pointer Tour",
-      "type": "Cursor overlay",
-      "category": "Product UI & Devices",
-      "description": "A tagged pointer glides between points of interest and sheds its label at the final stop. Place it over a recording or mockup using a timed path.",
-      "tags": [
-        "cursor",
-        "annotation",
-        "walkthrough",
-        "pro"
       ],
-      "source": {
-        "id": "yyvVUEPSCu0",
-        "film": "Introducing workspace agents in ChatGPT",
-        "creator": "OpenAI",
-        "page": "/films/yyvVUEPSCu0/",
-        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
-        "company": "OpenAI",
-        "startFrame": 1037,
-        "endFrame": 1563,
-        "startSeconds": 17.283333333333335,
-        "endSeconds": 26.066666666666666,
-        "title": "Introducing workspace agents in ChatGPT"
-      },
-      "sources": [
+      "presets": [
         {
-          "id": "yyvVUEPSCu0",
-          "film": "Introducing workspace agents in ChatGPT",
-          "creator": "OpenAI",
-          "page": "/films/yyvVUEPSCu0/",
-          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
-          "company": "OpenAI",
-          "startFrame": 1037,
-          "endFrame": 1563,
-          "startSeconds": 17.283333333333335,
-          "endSeconds": 26.066666666666666,
-          "title": "Introducing workspace agents in ChatGPT"
+          "id": "build",
+          "name": "Easy for anyone",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline.c15d20ca8de8e68ad67a.mp4"
+        },
+        {
+          "id": "tools",
+          "name": "Tools and context",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--tools.0dabc522f19282634709.mp4",
+          "frames": 181,
+          "source": {
+            "startFrame": 1665,
+            "endFrame": 1845,
+            "startSeconds": 27.75,
+            "endSeconds": 30.766666666666666
+          }
+        },
+        {
+          "id": "always",
+          "name": "Moving 24/7",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--always.632b7d6b06e469d4472a.mp4",
+          "frames": 172,
+          "source": {
+            "startFrame": 2571,
+            "endFrame": 2742,
+            "startSeconds": 42.85,
+            "endSeconds": 45.71666666666667
+          }
+        },
+        {
+          "id": "work",
+          "name": "Work done",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--work.eb9284a23a1cda44b606.mp4",
+          "frames": 151,
+          "source": {
+            "startFrame": 3115,
+            "endFrame": 3265,
+            "startSeconds": 51.916666666666664,
+            "endSeconds": 54.43333333333333
+          }
+        },
+        {
+          "id": "promise",
+          "name": "Team promise",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--promise.41ebee0375db539bb78f.mp4",
+          "frames": 324,
+          "source": {
+            "startFrame": 3587,
+            "endFrame": 3910,
+            "startSeconds": 59.78333333333333,
+            "endSeconds": 65.18333333333334
+          }
         }
-      ],
-      "appearance": [
-        "Pointer",
-        "Label"
-      ],
-      "motion": [
-        "Glide",
-        "Pause",
-        "Fade"
-      ],
-      "roles": [
-        "Overlay"
-      ],
-      "format": "canvas",
-      "fps": 60,
-      "frames": 557,
-      "posterFrame": 258,
-      "poster": "https://media.betterframes.dev/component-previews/labeled-pointer-tour.5f1977cdb3d21a38f6f4.png",
-      "preview": "/components/labeled-pointer-tour/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/labeled-pointer-tour.a29230c191a69b31a8ed.mp4",
-      "useCases": [
-        "Guide a viewer through a recording with timed, labeled stops"
       ]
     },
     {
@@ -27806,10 +27806,10 @@
       "fps": 60,
       "frames": 197,
       "posterFrame": 138,
-      "poster": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.dfc45c4db30bb072f374.png",
+      "poster": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.2e9655b681a3de6e5f2d.png",
       "preview": "/components/staggered-spinner-checklist/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.a68cca1cd0ee32c9a64a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.ab6192b31fa04497a625.mp4",
       "useCases": [
         "Confirm the steps of a deployment or export in quick succession"
       ]
@@ -27869,10 +27869,10 @@
       "fps": 60,
       "frames": 90,
       "posterFrame": 54,
-      "poster": "https://media.betterframes.dev/component-previews/completion-check-closeup.00aee2c0df763725cc8e.png",
+      "poster": "https://media.betterframes.dev/component-previews/completion-check-closeup.4a05be4cc8dc7086fc72.png",
       "preview": "/components/completion-check-closeup/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/completion-check-closeup.cb664808c4125054a3c6.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/completion-check-closeup.7c6d903662a385673f85.mp4",
       "useCases": [
         "Resolve an upload or sign-up with an enlarged spinning indicator and check"
       ]
@@ -27936,7 +27936,7 @@
       "poster": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.0f2e3167d3522608128c.png",
       "preview": "/components/accelerating-icon-roster/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.81d2c01a808bdc61d7a7.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.eb9130ac0d7b92b867a5.mp4",
       "useCases": [
         "Introduce a team's service menu before rolling through its full range"
       ]

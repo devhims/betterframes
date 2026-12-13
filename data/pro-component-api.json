@@ -1796,7 +1796,6 @@
       "sky": "string",
       "edge": "string",
       "light": "string",
-      "speed": "number",
       "frame": "number",
       "className": "string"
     },
@@ -1820,24 +1819,14 @@
   },
   "lift-and-type-headline": {
     "props": {
+      "timing": "string",
+      "intro": "string",
       "lead": "string",
       "completion": "string",
       "ink": "string",
       "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 4,
-    "prepare": true
-  },
-  "labeled-pointer-tour": {
-    "props": {
-      "cursorLabel": "string",
-      "ink": "string",
-      "paper": "string",
-      "path": "number[][]",
-      "frame": "number",
-      "className": "string"
+      "className": "string",
+      "preset": "\"build\" | \"tools\" | \"always\" | \"work\" | \"promise\""
     },
     "dependencies": [],
     "fileCount": 4,
