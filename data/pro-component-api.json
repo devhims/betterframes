@@ -1783,8 +1783,10 @@
       "paper": "string",
       "tint": "string",
       "speed": "number",
+      "layout": "string",
       "frame": "number",
-      "className": "string"
+      "className": "string",
+      "preset": "\"approval\" | \"status\" | \"draft\" | \"trust\""
     },
     "dependencies": [],
     "fileCount": 3,
@@ -1792,6 +1794,7 @@
   },
   "headline-action-insert": {
     "props": {
+      "insert": "string",
       "firstLine": "string",
       "secondLine": "string",
       "message": "string",
@@ -1802,7 +1805,8 @@
       "buttonText": "string",
       "showPointer": "boolean",
       "frame": "number",
-      "className": "string"
+      "className": "string",
+      "preset": "\"approval\" | \"status\" | \"draft\" | \"trust\""
     },
     "dependencies": [],
     "fileCount": 4,

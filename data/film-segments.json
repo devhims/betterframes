@@ -603,20 +603,31 @@
       },
       {
         "start": 29.5,
-        "end": 40.03333333333333,
+        "end": 39.9,
         "name": "Generate a draft from browser context",
         "decision": "Product demo",
         "note": "The user adds context, types a request and receives a draft with recipients and a subject. Keep the browser session as footage."
       },
       {
-        "start": 40.03333333333333,
-        "end": 43.666666666666664,
-        "name": "Draft confirmation between two lines",
-        "decision": "Context",
-        "note": "A compact receipt between two lines reports the draft status."
+        "start": 39.9,
+        "end": 43.53333333333333,
+        "name": "Headline Action Insert · Draft",
+        "decision": "Built preset",
+        "note": "The headline frames a summary. The example uses a generic card to leave the browser session in the footage.",
+        "preview": "/components/headline-action-insert/?preset=draft",
+        "pick": true
       },
       {
-        "start": 43.666666666666664,
+        "start": 39.9,
+        "end": 43.53333333333333,
+        "name": "Drifting Color Wash · Draft",
+        "decision": "Built preset",
+        "note": "A pale blue horizon under the draft summary.",
+        "preview": "/components/drifting-color-wash/?preset=draft",
+        "pick": true
+      },
+      {
+        "start": 43.53333333333333,
         "end": 49.666666666666664,
         "name": "Train and photo booth invitation",
         "decision": "Skip",
@@ -624,20 +635,31 @@
       },
       {
         "start": 49.666666666666664,
-        "end": 53.93333333333333,
+        "end": 54.03333333333333,
         "name": "Request a shared invitation",
         "decision": "Product demo",
         "note": "The composer sends an instruction with the invitation attached."
       },
       {
-        "start": 53.93333333333333,
-        "end": 56.96666666666667,
-        "name": "Task started between headline lines",
-        "decision": "Context",
-        "note": "A status strip occupies the gap in a split headline."
+        "start": 54.03333333333333,
+        "end": 56.56666666666667,
+        "name": "Headline Action Insert · Task started",
+        "decision": "Built preset",
+        "note": "The status strip shrinks as the words arrive above and below it.",
+        "preview": "/components/headline-action-insert/?preset=status",
+        "pick": true
       },
       {
-        "start": 56.96666666666667,
+        "start": 54.03333333333333,
+        "end": 56.56666666666667,
+        "name": "Drifting Color Wash · Task started",
+        "decision": "Built preset",
+        "note": "Cyan pools of light behind the status strip.",
+        "preview": "/components/drifting-color-wash/?preset=status",
+        "pick": true
+      },
+      {
+        "start": 56.56666666666667,
         "end": 61.266666666666666,
         "name": "Task history in the side panel",
         "decision": "Product demo",
@@ -665,13 +687,31 @@
       },
       {
         "start": 65.36666666666666,
-        "end": 70.16666666666667,
-        "name": "Trust message and shield",
+        "end": 67.36666666666666,
+        "name": "Return to the train",
         "decision": "Context",
-        "note": "A brand shield appears between lines of copy."
+        "note": "The full scene returns between the two titles."
       },
       {
-        "start": 70.16666666666667,
+        "start": 67.36666666666666,
+        "end": 69.6,
+        "name": "Headline Action Insert · Trust",
+        "decision": "Built preset",
+        "note": "A shield settles between the two lines.",
+        "preview": "/components/headline-action-insert/?preset=trust",
+        "pick": true
+      },
+      {
+        "start": 67.36666666666666,
+        "end": 69.6,
+        "name": "Drifting Color Wash · Trust",
+        "decision": "Built preset",
+        "note": "A green horizon behind the trust claim.",
+        "preview": "/components/drifting-color-wash/?preset=trust",
+        "pick": true
+      },
+      {
+        "start": 69.6,
         "end": 74.93333333333334,
         "name": "Train and closing call to action",
         "decision": "Skip",

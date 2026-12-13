@@ -27446,6 +27446,7 @@
         "pro"
       ],
       "source": {
+        "layerId": "drifting-color-wash",
         "id": "56b9uHAcHYc",
         "film": "Gemini in Chrome: Help right where you need it",
         "creator": "Google Chrome",
@@ -27460,6 +27461,7 @@
       },
       "sources": [
         {
+          "layerId": "drifting-color-wash",
           "id": "56b9uHAcHYc",
           "film": "Gemini in Chrome: Help right where you need it",
           "creator": "Google Chrome",
@@ -27487,12 +27489,59 @@
       "fps": 30,
       "frames": 123,
       "posterFrame": 76,
-      "poster": "https://media.betterframes.dev/component-previews/drifting-color-wash.c1e54a85a0ee6b29344c.png",
+      "poster": "https://media.betterframes.dev/component-previews/drifting-color-wash.ba5ad8dc2db8d649c8d4.png",
       "preview": "/components/drifting-color-wash/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash.b7cee1bbb5005f487407.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash.1121432e766d957db955.mp4",
       "useCases": [
         "Carry a headline or a product walkthrough across cuts on a moving pastel field"
+      ],
+      "presets": [
+        {
+          "id": "approval",
+          "name": "Approval",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash.1121432e766d957db955.mp4"
+        },
+        {
+          "id": "draft",
+          "name": "Draft",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash--draft.6641d38d31322dffbfbb.mp4",
+          "frames": 109,
+          "source": {
+            "startFrame": 1197,
+            "endFrame": 1305,
+            "startSeconds": 39.9,
+            "endSeconds": 43.53333333333333
+          }
+        },
+        {
+          "id": "status",
+          "name": "Task started",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash--status.ae6c4d2a3db245d8d8ee.mp4",
+          "frames": 76,
+          "source": {
+            "startFrame": 1621,
+            "endFrame": 1696,
+            "startSeconds": 54.03333333333333,
+            "endSeconds": 56.56666666666667
+          }
+        },
+        {
+          "id": "trust",
+          "name": "Trust",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash--trust.7748277be4efaec9560f.mp4",
+          "frames": 67,
+          "source": {
+            "startFrame": 2021,
+            "endFrame": 2087,
+            "startSeconds": 67.36666666666666,
+            "endSeconds": 69.6
+          }
+        }
       ]
     },
     {
@@ -27500,7 +27549,7 @@
       "name": "Headline Action Insert",
       "type": "Call to action",
       "category": "Kinetic Typography",
-      "description": "Two lines part around a bouncing action button. A pointer lands and clears, leaving the approval request in place.",
+      "description": "Two lines frame an independent insert. Use a bouncing approval button, a summary card, a status strip or a shield.",
       "tags": [
         "split headline",
         "CTA",
@@ -27509,6 +27558,7 @@
         "pro"
       ],
       "source": {
+        "layerId": "headline-action-insert",
         "id": "56b9uHAcHYc",
         "film": "Gemini in Chrome: Help right where you need it",
         "creator": "Google Chrome",
@@ -27523,6 +27573,7 @@
       },
       "sources": [
         {
+          "layerId": "headline-action-insert",
           "id": "56b9uHAcHYc",
           "film": "Gemini in Chrome: Help right where you need it",
           "creator": "Google Chrome",
@@ -27553,13 +27604,60 @@
       "fps": 30,
       "frames": 123,
       "posterFrame": 65,
-      "poster": "https://media.betterframes.dev/component-previews/headline-action-insert.fc6e64d588a14dc0716a.png",
+      "poster": "https://media.betterframes.dev/component-previews/headline-action-insert.764607c839cd063fc921.png",
       "preview": "/components/headline-action-insert/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.86c29a6d145d86e3272a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.5fc8c599d80477a904fd.mp4",
       "useCases": [
         "Part a two-line invitation to reveal a registration button",
         "Introduce an active status between two lines of copy"
+      ],
+      "presets": [
+        {
+          "id": "approval",
+          "name": "Approval",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.5fc8c599d80477a904fd.mp4"
+        },
+        {
+          "id": "draft",
+          "name": "Draft",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--draft.be972644eaa0c213eb9b.mp4",
+          "frames": 109,
+          "source": {
+            "startFrame": 1197,
+            "endFrame": 1305,
+            "startSeconds": 39.9,
+            "endSeconds": 43.53333333333333
+          }
+        },
+        {
+          "id": "status",
+          "name": "Task started",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--status.fc858767c2a2e09198ed.mp4",
+          "frames": 76,
+          "source": {
+            "startFrame": 1621,
+            "endFrame": 1696,
+            "startSeconds": 54.03333333333333,
+            "endSeconds": 56.56666666666667
+          }
+        },
+        {
+          "id": "trust",
+          "name": "Trust",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--trust.3f5aea7867bd59e9163d.mp4",
+          "frames": 67,
+          "source": {
+            "startFrame": 2021,
+            "endFrame": 2087,
+            "startSeconds": 67.36666666666666,
+            "endSeconds": 69.6
+          }
+        }
       ]
     }
   ]

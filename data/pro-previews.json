@@ -8781,6 +8781,7 @@
       "pro"
     ],
     "source": {
+      "layerId": "drifting-color-wash",
       "id": "56b9uHAcHYc",
       "film": "Gemini in Chrome: Help right where you need it",
       "creator": "Google Chrome",
@@ -8795,6 +8796,7 @@
     },
     "sources": [
       {
+        "layerId": "drifting-color-wash",
         "id": "56b9uHAcHYc",
         "film": "Gemini in Chrome: Help right where you need it",
         "creator": "Google Chrome",
@@ -8828,6 +8830,53 @@
     "clip": "/component-previews/drifting-color-wash.mp4",
     "useCases": [
       "Carry a headline or a product walkthrough across cuts on a moving pastel field"
+    ],
+    "presets": [
+      {
+        "id": "approval",
+        "name": "Approval",
+        "tier": "pro",
+        "clip": "/component-previews/drifting-color-wash.mp4"
+      },
+      {
+        "id": "draft",
+        "name": "Draft",
+        "tier": "pro",
+        "frames": 109,
+        "source": {
+          "startFrame": 1197,
+          "endFrame": 1305,
+          "startSeconds": 39.9,
+          "endSeconds": 43.53333333333333
+        },
+        "clip": "/component-previews/drifting-color-wash--draft.mp4"
+      },
+      {
+        "id": "status",
+        "name": "Task started",
+        "tier": "pro",
+        "frames": 76,
+        "source": {
+          "startFrame": 1621,
+          "endFrame": 1696,
+          "startSeconds": 54.03333333333333,
+          "endSeconds": 56.56666666666667
+        },
+        "clip": "/component-previews/drifting-color-wash--status.mp4"
+      },
+      {
+        "id": "trust",
+        "name": "Trust",
+        "tier": "pro",
+        "frames": 67,
+        "source": {
+          "startFrame": 2021,
+          "endFrame": 2087,
+          "startSeconds": 67.36666666666666,
+          "endSeconds": 69.6
+        },
+        "clip": "/component-previews/drifting-color-wash--trust.mp4"
+      }
     ]
   },
   {
@@ -8835,7 +8884,7 @@
     "name": "Headline Action Insert",
     "type": "Call to action",
     "category": "Kinetic Typography",
-    "description": "Two lines part around a bouncing action button. A pointer lands and clears, leaving the approval request in place.",
+    "description": "Two lines frame an independent insert. Use a bouncing approval button, a summary card, a status strip or a shield.",
     "tags": [
       "split headline",
       "CTA",
@@ -8844,6 +8893,7 @@
       "pro"
     ],
     "source": {
+      "layerId": "headline-action-insert",
       "id": "56b9uHAcHYc",
       "film": "Gemini in Chrome: Help right where you need it",
       "creator": "Google Chrome",
@@ -8858,6 +8908,7 @@
     },
     "sources": [
       {
+        "layerId": "headline-action-insert",
         "id": "56b9uHAcHYc",
         "film": "Gemini in Chrome: Help right where you need it",
         "creator": "Google Chrome",
@@ -8895,6 +8946,53 @@
     "useCases": [
       "Part a two-line invitation to reveal a registration button",
       "Introduce an active status between two lines of copy"
+    ],
+    "presets": [
+      {
+        "id": "approval",
+        "name": "Approval",
+        "tier": "pro",
+        "clip": "/component-previews/headline-action-insert.mp4"
+      },
+      {
+        "id": "draft",
+        "name": "Draft",
+        "tier": "pro",
+        "frames": 109,
+        "source": {
+          "startFrame": 1197,
+          "endFrame": 1305,
+          "startSeconds": 39.9,
+          "endSeconds": 43.53333333333333
+        },
+        "clip": "/component-previews/headline-action-insert--draft.mp4"
+      },
+      {
+        "id": "status",
+        "name": "Task started",
+        "tier": "pro",
+        "frames": 76,
+        "source": {
+          "startFrame": 1621,
+          "endFrame": 1696,
+          "startSeconds": 54.03333333333333,
+          "endSeconds": 56.56666666666667
+        },
+        "clip": "/component-previews/headline-action-insert--status.mp4"
+      },
+      {
+        "id": "trust",
+        "name": "Trust",
+        "tier": "pro",
+        "frames": 67,
+        "source": {
+          "startFrame": 2021,
+          "endFrame": 2087,
+          "startSeconds": 67.36666666666666,
+          "endSeconds": 69.6
+        },
+        "clip": "/component-previews/headline-action-insert--trust.mp4"
+      }
     ]
   }
 ]
