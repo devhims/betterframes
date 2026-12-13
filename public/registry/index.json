@@ -27607,7 +27607,7 @@
       "poster": "https://media.betterframes.dev/component-previews/headline-action-insert.2704ded952c40e754928.png",
       "preview": "/components/headline-action-insert/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.9fecf60d72a5e99244d3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.a13cab423b23cb6db9d4.mp4",
       "useCases": [
         "Part a two-line invitation to reveal a registration button",
         "Introduce an active status between two lines of copy"
@@ -27617,13 +27617,13 @@
           "id": "approval",
           "name": "Approval",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.9fecf60d72a5e99244d3.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.a13cab423b23cb6db9d4.mp4"
         },
         {
           "id": "draft",
           "name": "Draft",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--draft.402ca5083f16aff07fe0.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--draft.22c8532101b382dd6203.mp4",
           "frames": 109,
           "source": {
             "startFrame": 1197,
@@ -27649,7 +27649,7 @@
           "id": "trust",
           "name": "Trust",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--trust.df48ea3246fc6d7a692f.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--trust.0445b364549ac20c14e8.mp4",
           "frames": 67,
           "source": {
             "startFrame": 2021,
