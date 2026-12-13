@@ -8900,7 +8900,7 @@
     "name": "Repeating Word Caption",
     "type": "Word Reveal",
     "category": "Kinetic Typography",
-    "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades.",
+    "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats.",
     "tags": [
       "echo",
       "repetition",
@@ -8980,6 +8980,19 @@
           "endSeconds": 23
         },
         "clip": "/component-previews/repeating-word-caption--color.mp4"
+      },
+      {
+        "id": "lead",
+        "name": "Lead only",
+        "tier": "pro",
+        "frames": 97,
+        "source": {
+          "startFrame": 585,
+          "endFrame": 681,
+          "startSeconds": 23.4,
+          "endSeconds": 27.28
+        },
+        "clip": "/component-previews/repeating-word-caption--lead.mp4"
       }
     ]
   },
@@ -9117,7 +9130,7 @@
     "name": "Spectrum Track Backdrop",
     "type": "Animated background",
     "category": "Backgrounds",
-    "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares.",
+    "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares. Switch to diagonal bands for a closing card.",
     "tags": [
       "rainbow",
       "retro",
@@ -9176,6 +9189,27 @@
     "clip": "/component-previews/spectrum-track-backdrop.mp4",
     "useCases": [
       "Hold a product roadmap title over a fan of colored lanes"
+    ],
+    "presets": [
+      {
+        "id": "bend",
+        "name": "Spectrum bend",
+        "tier": "pro",
+        "clip": "/component-previews/spectrum-track-backdrop.mp4"
+      },
+      {
+        "id": "stripes",
+        "name": "End-card stripes",
+        "tier": "pro",
+        "frames": 333,
+        "source": {
+          "startFrame": 1415,
+          "endFrame": 1747,
+          "startSeconds": 56.6,
+          "endSeconds": 69.92
+        },
+        "clip": "/component-previews/spectrum-track-backdrop--stripes.mp4"
+      }
     ]
   }
 ]

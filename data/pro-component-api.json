@@ -1808,6 +1808,7 @@
   "repeating-word-caption": {
     "props": {
       "style": "string",
+      "secondLine": "string",
       "top": "number",
       "lead": "string",
       "word": "string",
@@ -1816,9 +1817,9 @@
       "afterglow": "string",
       "halo": "string",
       "maxWidth": "number",
+      "preset": "\"lead\" | \"echo\" | \"color\"",
       "frame": "number",
-      "className": "string",
-      "preset": "\"echo\" | \"color\""
+      "className": "string"
     },
     "dependencies": [],
     "fileCount": 4,
@@ -1830,9 +1831,9 @@
       "center": "number",
       "protectedWidth": "number",
       "seed": "number",
+      "source": "CanvasImageSource",
       "frame": "number",
-      "className": "string",
-      "source": "CanvasImageSource"
+      "className": "string"
     },
     "dependencies": [],
     "fileCount": 3,
@@ -1854,9 +1855,11 @@
   },
   "spectrum-track-backdrop": {
     "props": {
+      "layout": "string",
       "colors": "string[]",
       "sky": "string",
       "horizon": "number",
+      "preset": "\"bend\" | \"stripes\"",
       "frame": "number",
       "className": "string"
     },

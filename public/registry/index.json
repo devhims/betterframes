@@ -27565,7 +27565,7 @@
       "name": "Repeating Word Caption",
       "type": "Word Reveal",
       "category": "Kinetic Typography",
-      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades.",
+      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats.",
       "tags": [
         "echo",
         "repetition",
@@ -27637,13 +27637,26 @@
           "id": "color",
           "name": "Color worth repeating",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--color.94ca5dd8940bbdb4cb50.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--color.d439282a7f2d236b9a0d.mp4",
           "frames": 97,
           "source": {
             "startFrame": 478,
             "endFrame": 574,
             "startSeconds": 19.12,
             "endSeconds": 23
+          }
+        },
+        {
+          "id": "lead",
+          "name": "Lead only",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--lead.72f504d5fb80bd59b155.mp4",
+          "frames": 97,
+          "source": {
+            "startFrame": 585,
+            "endFrame": 681,
+            "startSeconds": 23.4,
+            "endSeconds": 27.28
           }
         }
       ]
@@ -27706,10 +27719,10 @@
       "fps": 25,
       "frames": 199,
       "posterFrame": 164,
-      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.d7c78586d83393ece429.png",
+      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.06a0e2626231fea2280c.png",
       "preview": "/components/codec-dropout-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.b9fba63bd96eedcec9f5.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.0200ba0c4dc91f2033a0.mp4",
       "useCases": [
         "Distort footage and captions while protecting a central product or meter"
       ]
@@ -27782,7 +27795,7 @@
       "name": "Spectrum Track Backdrop",
       "type": "Animated background",
       "category": "Backgrounds",
-      "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares.",
+      "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares. Switch to diagonal bands for a closing card.",
       "tags": [
         "rainbow",
         "retro",
@@ -27835,12 +27848,33 @@
       "fps": 25,
       "frames": 175,
       "posterFrame": 93,
-      "poster": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.d8640498c22ae3ccb29d.png",
+      "poster": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.44ed45ff7583df20cc38.png",
       "preview": "/components/spectrum-track-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.386d40d539ab1298ad5b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.af3f4cff9a355c26f1b7.mp4",
       "useCases": [
         "Hold a product roadmap title over a fan of colored lanes"
+      ],
+      "presets": [
+        {
+          "id": "bend",
+          "name": "Spectrum bend",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.af3f4cff9a355c26f1b7.mp4"
+        },
+        {
+          "id": "stripes",
+          "name": "End-card stripes",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop--stripes.5826341c07037baf6046.mp4",
+          "frames": 333,
+          "source": {
+            "startFrame": 1415,
+            "endFrame": 1747,
+            "startSeconds": 56.6,
+            "endSeconds": 69.92
+          }
+        }
       ]
     }
   ]
