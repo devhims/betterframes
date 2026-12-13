@@ -28375,10 +28375,10 @@
       "fps": 24,
       "frames": 165,
       "posterFrame": 132,
-      "poster": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.b8de1155265ac1db4a17.png",
+      "poster": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.188633c6d8d02cdf75d3.png",
       "preview": "/components/team-thread-above-reply-box/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.d31853915ba0b1b68222.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.ed4314c53df24760c76c.mp4",
       "useCases": [
         "Bring a page's matching comments into a team chat thread above a reply box"
       ]
