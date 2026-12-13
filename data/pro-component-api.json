@@ -1787,9 +1787,9 @@
       "left": "number",
       "textInset": "number",
       "bottom": "number",
+      "preset": "\"single\" | \"two-lines\" | \"assets\" | \"displacement\"",
       "frame": "number",
-      "className": "string",
-      "preset": "\"single\" | \"two-lines\" | \"assets\" | \"displacement\""
+      "className": "string"
     },
     "dependencies": [],
     "fileCount": 4,

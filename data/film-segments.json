@@ -666,15 +666,15 @@
       },
       {
         "start": 40.974266666666665,
-        "end": 45.27856666666667,
+        "end": 44.97826666666667,
         "name": "Expanding Frame Label · Physical Displacement",
         "decision": "Built preset",
-        "note": "The two-line title holds over the terrain demo. The material response stays in the recording.",
+        "note": "The two-line frame holds over terrain, ending on the last fully opaque frame before the dissolve.",
         "preview": "/components/expanding-frame-label/?preset=displacement",
         "pick": true
       },
       {
-        "start": 45.27856666666667,
+        "start": 44.97826666666667,
         "end": 49.71633333333333,
         "name": "Displacement settings",
         "decision": "Product demo",

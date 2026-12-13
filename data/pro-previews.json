@@ -8869,12 +8869,12 @@
         "id": "displacement",
         "name": "Physical Displacement",
         "tier": "pro",
-        "frames": 129,
+        "frames": 120,
         "source": {
           "startFrame": 1228,
-          "endFrame": 1356,
+          "endFrame": 1347,
           "startSeconds": 40.974266666666665,
-          "endSeconds": 45.27856666666667
+          "endSeconds": 44.97826666666667
         },
         "clip": "/component-previews/expanding-frame-label--displacement.mp4"
       }

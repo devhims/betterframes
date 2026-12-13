@@ -27508,7 +27508,7 @@
           "id": "two-lines",
           "name": "Fill Symmetry",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.7b09ecd9204bb5cec35b.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.318b272c448bcd75ed7a.mp4",
           "frames": 175,
           "source": {
             "startFrame": 897,
@@ -27534,13 +27534,13 @@
           "id": "displacement",
           "name": "Physical Displacement",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--displacement.99f742c3ff138f1cc7d2.mp4",
-          "frames": 129,
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--displacement.8447a2e23b75725b37c6.mp4",
+          "frames": 120,
           "source": {
             "startFrame": 1228,
-            "endFrame": 1356,
+            "endFrame": 1347,
             "startSeconds": 40.974266666666665,
-            "endSeconds": 45.27856666666667
+            "endSeconds": 44.97826666666667
           }
         }
       ]
