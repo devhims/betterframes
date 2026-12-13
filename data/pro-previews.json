@@ -8884,7 +8884,7 @@
     "name": "Headline Action Insert",
     "type": "Call to action",
     "category": "Kinetic Typography",
-    "description": "Two lines frame an independent insert. Use a bouncing approval button, a summary card, a status strip or a shield.",
+    "description": "Two lines frame an independent insert. Use a bouncing approval button, an expanding draft card, a status strip or a shield.",
     "tags": [
       "split headline",
       "CTA",

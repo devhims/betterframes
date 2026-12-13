@@ -27549,7 +27549,7 @@
       "name": "Headline Action Insert",
       "type": "Call to action",
       "category": "Kinetic Typography",
-      "description": "Two lines frame an independent insert. Use a bouncing approval button, a summary card, a status strip or a shield.",
+      "description": "Two lines frame an independent insert. Use a bouncing approval button, an expanding draft card, a status strip or a shield.",
       "tags": [
         "split headline",
         "CTA",
@@ -27604,10 +27604,10 @@
       "fps": 30,
       "frames": 123,
       "posterFrame": 65,
-      "poster": "https://media.betterframes.dev/component-previews/headline-action-insert.764607c839cd063fc921.png",
+      "poster": "https://media.betterframes.dev/component-previews/headline-action-insert.2704ded952c40e754928.png",
       "preview": "/components/headline-action-insert/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.5fc8c599d80477a904fd.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.9fecf60d72a5e99244d3.mp4",
       "useCases": [
         "Part a two-line invitation to reveal a registration button",
         "Introduce an active status between two lines of copy"
@@ -27617,13 +27617,13 @@
           "id": "approval",
           "name": "Approval",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.5fc8c599d80477a904fd.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.9fecf60d72a5e99244d3.mp4"
         },
         {
           "id": "draft",
           "name": "Draft",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--draft.be972644eaa0c213eb9b.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--draft.402ca5083f16aff07fe0.mp4",
           "frames": 109,
           "source": {
             "startFrame": 1197,
@@ -27636,7 +27636,7 @@
           "id": "status",
           "name": "Task started",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--status.fc858767c2a2e09198ed.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--status.93d8c20864f68fba59c6.mp4",
           "frames": 76,
           "source": {
             "startFrame": 1621,
@@ -27649,7 +27649,7 @@
           "id": "trust",
           "name": "Trust",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--trust.3f5aea7867bd59e9163d.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--trust.df48ea3246fc6d7a692f.mp4",
           "frames": 67,
           "source": {
             "startFrame": 2021,
