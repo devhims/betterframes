@@ -582,113 +582,17 @@
       },
       {
         "start": 3.8666666666666667,
-        "end": 6.533333333333333,
-        "name": "Existing batch and spoken prompt",
-        "decision": "Skip",
-        "note": "The toolbar and example images establish the specific product session."
-      },
-      {
-        "start": 6.533333333333333,
-        "end": 7.9,
-        "name": "Draft Gallery Insertion",
-        "decision": "Built",
-        "note": "An italic transcript appears as the new square strip enters above earlier results.",
-        "preview": "/components/draft-gallery-insertion/",
-        "pick": true,
-        "editorialUse": "Keep a previous moodboard visible while a new request enters the queue",
-        "closestMatch": "Photo Collage Loader"
-      },
-      {
-        "start": 7.9,
-        "end": 11.233333333333333,
-        "name": "Draft Image Resolution",
-        "decision": "Built",
-        "note": "Sharpen pending previews in stages as their progress labels advance.",
-        "preview": "/components/draft-image-resolution/",
-        "pick": true,
-        "editorialUse": "Reveal a set of travel studies as their previews finish processing",
-        "closestMatch": "Photo Collage Loader"
-      },
-      {
-        "start": 11.233333333333333,
-        "end": 11.7,
-        "name": "Picnic revision",
-        "decision": "Context",
-        "note": "The earlier request remains visible during the spoken edit."
-      },
-      {
-        "start": 11.7,
-        "end": 13.066666666666666,
-        "name": "Wide grid insertion",
-        "decision": "Variant",
-        "note": "The film opens on four square results. When the pending grid arrives, a two-column 16:9 history batch is visible below it.",
-        "preview": "/components/draft-gallery-insertion/"
-      },
-      {
-        "start": 13.066666666666666,
-        "end": 16.4,
-        "name": "Wide grid refinement",
-        "decision": "Variant",
-        "note": "The Wide grid preset sharpens all four cells in place.",
-        "preview": "/components/draft-image-resolution/"
-      },
-      {
-        "start": 16.4,
-        "end": 22.666666666666668,
-        "name": "Additional revisions",
-        "decision": "Context",
-        "note": "An additional request changes the subject. Timing for this example has no dedicated preset."
-      },
-      {
-        "start": 22.666666666666668,
-        "end": 38.5,
-        "name": "Winter and moonlit landscapes",
-        "decision": "Context",
-        "note": "Longer waits and portrait studies use different timing. No exact preset is claimed for this sequence."
-      },
-      {
-        "start": 38.5,
-        "end": 51.8,
-        "name": "Cinematic studies and cats",
-        "decision": "Context",
-        "note": "The film cuts between finished batches and other variations. These cuts are outside the gallery presets."
-      },
-      {
-        "start": 51.8,
-        "end": 54.0,
-        "name": "Character studies",
-        "decision": "Context",
-        "note": "Earlier results establish the starting view for the next prompt."
-      },
-      {
-        "start": 54.0,
-        "end": 55.36666666666667,
-        "name": "Cinema grid insertion",
-        "decision": "Variant",
-        "note": "The compact microphone toolbar stays visible while four 7:3 slots arrive in a two-column grid.",
-        "preview": "/components/draft-gallery-insertion/"
-      },
-      {
-        "start": 55.36666666666667,
-        "end": 58.7,
-        "name": "Cinema grid refinement",
-        "decision": "Variant",
-        "note": "Use the Cinema grid preset to follow the faster status changes while the frames resolve.",
-        "preview": "/components/draft-image-resolution/"
-      },
-      {
-        "start": 58.7,
         "end": 59.0,
-        "name": "Final results",
-        "decision": "Context",
-        "note": "Hold the last image grid before the scanned type field appears."
+        "name": "Draft Mode gallery",
+        "decision": "Product demo",
+        "note": "The app adds pending batches and sharpens results as each request completes. Trim the original session to show the gallery in use."
       },
       {
         "start": 59,
         "end": 63.8,
         "name": "ASCII Orbit Backdrop",
         "decision": "Built",
-        "note": "A linear dissolve reveals a scanned field of moving letters and digits. The texture stays active after the dissolve settles.",
+        "note": "Scan lines cross shifting bands of letters and digits around an open center. The background starts fully visible. The film adds its own dissolve and wordmark.",
         "preview": "/components/ascii-orbit-backdrop/",
         "pick": true,
         "editorialUse": "Carry a short studio or tool wordmark over a shifting typographic field",

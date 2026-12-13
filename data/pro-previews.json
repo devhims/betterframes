@@ -8773,7 +8773,7 @@
     "name": "ASCII Orbit Backdrop",
     "type": "Animated background",
     "category": "Backgrounds",
-    "description": "Horizontal scan lines and fragments of monospaced text emerge over a deep field. The characters cluster along elliptical bands around a quiet space for an editor’s title.",
+    "description": "Horizontal scan lines and fragments of monospaced text move across a deep blue field. The characters cluster along elliptical bands around a quiet space for an editor’s title.",
     "tags": [
       "ASCII",
       "terminal",
@@ -8816,7 +8816,7 @@
       "Texture"
     ],
     "motion": [
-      "Fade",
+      "Scan",
       "Pulse"
     ],
     "roles": [
@@ -8832,180 +8832,6 @@
     "clip": "/component-previews/ascii-orbit-backdrop.mp4",
     "useCases": [
       "Carry a short studio or tool wordmark over a shifting typographic field"
-    ]
-  },
-  {
-    "id": "draft-gallery-insertion",
-    "name": "Draft Gallery Insertion",
-    "type": "Draft Gallery Insertion",
-    "category": "Agents & Prompts",
-    "description": "Insert pending image slots above the previous request, moving the earlier results down together.",
-    "tags": [
-      "Insert",
-      "draft",
-      "gallery",
-      "insertion",
-      "midjourney",
-      "scene",
-      "pro"
-    ],
-    "source": {
-      "id": "79U_ON0fCdc",
-      "film": "Introducing Draft Mode for Midjourney V7",
-      "creator": "Midjourney",
-      "page": "/films/79U_ON0fCdc/",
-      "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
-      "startFrame": 196,
-      "endFrame": 236,
-      "startSeconds": 6.533333333333333,
-      "endSeconds": 7.9,
-      "title": "Introducing Draft Mode for Midjourney V7",
-      "company": "Midjourney"
-    },
-    "sources": [
-      {
-        "id": "79U_ON0fCdc",
-        "film": "Introducing Draft Mode for Midjourney V7",
-        "creator": "Midjourney",
-        "page": "/films/79U_ON0fCdc/",
-        "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
-        "startFrame": 196,
-        "endFrame": 236,
-        "startSeconds": 6.533333333333333,
-        "endSeconds": 7.9,
-        "title": "Introducing Draft Mode for Midjourney V7",
-        "company": "Midjourney"
-      }
-    ],
-    "appearance": [
-      "Gallery",
-      "Light UI"
-    ],
-    "motion": [
-      "Insert"
-    ],
-    "roles": [
-      "Scene"
-    ],
-    "format": "canvas",
-    "placeholderImages": true,
-    "fps": 30,
-    "frames": 56,
-    "posterFrame": 32,
-    "poster": "/component-previews/draft-gallery-insertion.png",
-    "preview": "/components/draft-gallery-insertion/",
-    "tier": "pro",
-    "clip": "/component-previews/draft-gallery-insertion.mp4",
-    "useCases": [
-      "Keep a previous moodboard visible while a new request enters the queue"
-    ],
-    "presets": [
-      {
-        "id": "square",
-        "name": "Square strip",
-        "tier": "pro",
-        "clip": "/component-previews/draft-gallery-insertion.mp4"
-      },
-      {
-        "id": "wide",
-        "name": "Wide grid",
-        "tier": "pro",
-        "clip": "/component-previews/draft-gallery-insertion--wide.mp4"
-      },
-      {
-        "id": "cinema",
-        "name": "Cinema grid",
-        "tier": "pro",
-        "clip": "/component-previews/draft-gallery-insertion--cinema.mp4"
-      }
-    ]
-  },
-  {
-    "id": "draft-image-resolution",
-    "name": "Draft Image Resolution",
-    "type": "Draft Image Resolution",
-    "category": "Agents & Prompts",
-    "description": "Sharpen pending previews in stages as their progress labels advance.",
-    "tags": [
-      "Focus",
-      "Resolve",
-      "draft",
-      "image",
-      "resolution",
-      "midjourney",
-      "scene",
-      "pro"
-    ],
-    "source": {
-      "id": "79U_ON0fCdc",
-      "film": "Introducing Draft Mode for Midjourney V7",
-      "creator": "Midjourney",
-      "page": "/films/79U_ON0fCdc/",
-      "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
-      "startFrame": 237,
-      "endFrame": 336,
-      "startSeconds": 7.9,
-      "endSeconds": 11.233333333333333,
-      "title": "Introducing Draft Mode for Midjourney V7",
-      "company": "Midjourney"
-    },
-    "sources": [
-      {
-        "id": "79U_ON0fCdc",
-        "film": "Introducing Draft Mode for Midjourney V7",
-        "creator": "Midjourney",
-        "page": "/films/79U_ON0fCdc/",
-        "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
-        "startFrame": 237,
-        "endFrame": 336,
-        "startSeconds": 7.9,
-        "endSeconds": 11.233333333333333,
-        "title": "Introducing Draft Mode for Midjourney V7",
-        "company": "Midjourney"
-      }
-    ],
-    "appearance": [
-      "Gallery",
-      "Light UI"
-    ],
-    "motion": [
-      "Focus",
-      "Resolve"
-    ],
-    "roles": [
-      "Scene"
-    ],
-    "format": "canvas",
-    "placeholderImages": true,
-    "fps": 30,
-    "frames": 115,
-    "posterFrame": 62,
-    "poster": "/component-previews/draft-image-resolution.png",
-    "preview": "/components/draft-image-resolution/",
-    "tier": "pro",
-    "clip": "/component-previews/draft-image-resolution.mp4",
-    "useCases": [
-      "Reveal a set of travel studies as their previews finish processing"
-    ],
-    "presets": [
-      {
-        "id": "square",
-        "name": "Square strip",
-        "tier": "pro",
-        "clip": "/component-previews/draft-image-resolution.mp4"
-      },
-      {
-        "id": "wide",
-        "name": "Wide grid",
-        "tier": "pro",
-        "clip": "/component-previews/draft-image-resolution--wide.mp4"
-      },
-      {
-        "id": "cinema",
-        "name": "Cinema grid",
-        "tier": "pro",
-        "clip": "/component-previews/draft-image-resolution--cinema.mp4"
-      }
     ]
   }
 ]
