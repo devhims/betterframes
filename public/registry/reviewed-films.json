@@ -353,9 +353,14 @@
     "page": "/films/yyvVUEPSCu0/",
     "scope": "Source shot review",
     "components": [
-      "accelerating-icon-roster",
-      "checklist-result-closeup",
-      "guided-profile-assembly"
+      "pointer-tag-headline",
+      "sky-fold-backdrop",
+      "sliding-profile-strip",
+      "lift-and-type-headline",
+      "labeled-pointer-tour",
+      "staggered-spinner-checklist",
+      "completion-check-closeup",
+      "accelerating-icon-roster"
     ]
   },
   {

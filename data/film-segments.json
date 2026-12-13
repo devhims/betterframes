@@ -575,121 +575,146 @@
     "segments": [
       {
         "start": 0.0,
-        "end": 2.966666666666667,
+        "end": 2.95,
         "name": "Introducing workspace agents",
-        "decision": "Reuse",
-        "note": "The short type-on title and blinking insertion point fit an existing typewriter title."
+        "decision": "Context",
+        "note": "The opening billing introduces the product."
       },
       {
-        "start": 2.966666666666667,
-        "end": 5.866666666666666,
-        "name": "Tag in a teammate",
-        "decision": "Reuse",
-        "note": "The line types beside a pointer. This is another headline treatment with the same cadence."
+        "start": 2.95,
+        "end": 5.666666666666667,
+        "name": "Pointer Tag Headline",
+        "decision": "Built",
+        "note": "A rotating plus follows the growing sentence. The pointer comes back up to meet it.",
+        "preview": "/components/pointer-tag-headline/",
+        "pick": true,
+        "editorialUse": "Call out a new collaborator with a pointer and an expanding invitation"
       },
       {
-        "start": 5.866666666666666,
-        "end": 8.0,
-        "name": "Agent directory cards",
-        "decision": "Reuse",
-        "note": "Profile cards slide horizontally with their names and roles. Team Directory Carousel supplies the directory movement.",
-        "preview": "/components/team-directory-carousel/"
+        "start": 5.666666666666667,
+        "end": 7.85,
+        "name": "Sky Fold Backdrop",
+        "decision": "Built",
+        "note": "A diagonal streak of light moves behind the cards. The field works on its own with no card animation.",
+        "preview": "/components/sky-fold-backdrop/",
+        "pick": true,
+        "editorialUse": "Set an airy field of blue light behind a product lineup"
       },
       {
-        "start": 8.0,
-        "end": 10.45,
-        "name": "Builder title",
-        "decision": "Reuse",
-        "note": "Another centered type-on feature headline."
+        "start": 5.666666666666667,
+        "end": 7.85,
+        "name": "Sliding Profile Strip",
+        "decision": "Built",
+        "note": "Equal-size icon cards move sideways, slow down for reading, then accelerate. The preview uses the separate sky background.",
+        "preview": "/components/sliding-profile-strip/",
+        "pick": true,
+        "editorialUse": "Introduce a team by moving equally sized profile cards across the screen"
       },
       {
-        "start": 10.45,
+        "start": 7.85,
+        "end": 10.283333333333333,
+        "name": "Lift and Type Headline",
+        "decision": "Built",
+        "note": "The first line lifts before the second line finishes typing.",
+        "preview": "/components/lift-and-type-headline/",
+        "pick": true,
+        "editorialUse": "Complete a claim by typing a second line beneath it"
+      },
+      {
+        "start": 10.283333333333333,
         "end": 17.283333333333335,
-        "name": "Open builder and type a brief",
-        "decision": "Reuse",
-        "note": "A menu selection opens a composer. The brief stays readable during typing before the view switches to the configuration."
+        "name": "Builder and brief",
+        "decision": "Product demo",
+        "note": "The user opens the builder and types a request. Keep the product session as footage."
       },
       {
         "start": 17.283333333333335,
-        "end": 25.983333333333334,
-        "name": "Guided Profile Assembly",
+        "end": 26.066666666666666,
+        "name": "Labeled Pointer Tour",
         "decision": "Built",
-        "note": "A labelled pointer moves from profile copy to tools to destination as the corresponding setup tasks complete.",
-        "preview": "/components/guided-profile-assembly/",
+        "note": "A pointer glides between stops and drops its label before reaching the last control. Supply a path over your own footage.",
+        "preview": "/components/labeled-pointer-tour/",
         "pick": true,
-        "editorialUse": "Introduce a report assistant by showing its profile, tools and destination being configured",
-        "closestMatch": "Agent Campaign Plan Checklist"
+        "editorialUse": "Guide a viewer through a recording with timed, labeled stops"
       },
       {
-        "start": 25.983333333333334,
+        "start": 26.066666666666666,
         "end": 28.0,
-        "name": "Create button closeup",
-        "decision": "Reuse",
-        "note": "A pointer presses the creation control after the profile is complete."
+        "name": "Create button",
+        "decision": "Product demo",
+        "note": "The user presses the button to create the configured agent."
       },
       {
         "start": 28.0,
         "end": 31.0,
         "name": "Tools and context title",
-        "decision": "Reuse",
-        "note": "A typed statement introduces the next product example."
+        "decision": "Context",
+        "note": "A short headline introduces the tools example."
       },
       {
         "start": 31.0,
-        "end": 38.0,
-        "name": "Request and tool activity",
-        "decision": "Reuse",
-        "note": "A sent brief gives way to tool activity. The request and working state can use the existing composer and task-list components."
+        "end": 38.06666666666667,
+        "name": "Request and activity",
+        "decision": "Product demo",
+        "note": "The app sends a brief and reports the tools it uses."
       },
       {
-        "start": 38.0,
-        "end": 42.85,
-        "name": "Checklist Result Closeup",
+        "start": 38.06666666666667,
+        "end": 41.35,
+        "name": "Staggered Spinner Checklist",
         "decision": "Built",
-        "note": "The small spinners turn into checks. A cut isolates the last spinner and repeats its completion at display size.",
-        "preview": "/components/checklist-result-closeup/",
+        "note": "Spinners arrive in sequence. The arcs close and turn into checks from top to bottom.",
+        "preview": "/components/staggered-spinner-checklist/",
         "pick": true,
-        "editorialUse": "Close a release checklist with a large final approval state",
-        "closestMatch": "Animated Task Checklist"
+        "editorialUse": "Confirm the steps of a deployment or export in quick succession"
+      },
+      {
+        "start": 41.35,
+        "end": 42.85,
+        "name": "Completion Check Closeup",
+        "decision": "Built",
+        "note": "A cut isolates a larger spinner. Its gap closes and the check rotates into place.",
+        "preview": "/components/completion-check-closeup/",
+        "pick": true,
+        "editorialUse": "Resolve an upload or sign-up with an enlarged spinning indicator and check"
       },
       {
         "start": 42.85,
         "end": 46.0,
         "name": "Always-on title",
-        "decision": "Reuse",
-        "note": "Two lines type on over the same white field."
+        "decision": "Context",
+        "note": "A two-line headline introduces the next scenario."
       },
       {
         "start": 46.0,
         "end": 52.333333333333336,
-        "name": "Channel question and response",
-        "decision": "Reuse",
-        "note": "The Slack thread and linked issue tell this feedback story. An existing comment feed can present a different exchange."
+        "name": "Channel and linked issue",
+        "decision": "Product demo",
+        "note": "Keep the actual question, linked issue and answer in the channel recording."
       },
       {
         "start": 52.333333333333336,
         "end": 54.5,
         "name": "Agents get work done",
-        "decision": "Reuse",
-        "note": "A centered type-on bridges into the roster."
+        "decision": "Context",
+        "note": "The claim leads into examples of work."
       },
       {
         "start": 54.5,
-        "end": 59.88333333333333,
+        "end": 59.78333333333333,
         "name": "Accelerating Icon Roster",
         "decision": "Built",
-        "note": "The first pairs enter slowly and re-center together. Later rows accelerate upward with their own symbols.",
+        "note": "Icon and label pairs settle at reading speed, then accelerate past the top.",
         "preview": "/components/accelerating-icon-roster/",
         "pick": true,
-        "editorialUse": "Introduce a team's service menu before rolling through its full range",
-        "closestMatch": "Rolling Word Slot"
+        "editorialUse": "Introduce a team's service menu before rolling through its full range"
       },
       {
-        "start": 59.88333333333333,
+        "start": 59.78333333333333,
         "end": 65.0,
         "name": "Team promise",
-        "decision": "Reuse",
-        "note": "The type-on headline repeats with an accumulating list of verbs."
+        "decision": "Context",
+        "note": "The closing headline adds verbs to the promise."
       },
       {
         "start": 65.0,

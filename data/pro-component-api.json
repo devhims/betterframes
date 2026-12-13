@@ -1778,10 +1778,50 @@
     "fileCount": 4,
     "prepare": true
   },
-  "accelerating-icon-roster": {
+  "pointer-tag-headline": {
+    "props": {
+      "lead": "string",
+      "suffix": "string",
+      "ink": "string",
+      "showPointer": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "sky-fold-backdrop": {
+    "props": {
+      "sky": "string",
+      "edge": "string",
+      "light": "string",
+      "speed": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "sliding-profile-strip": {
     "props": {
       "items": "string[]",
       "colors": "string[]",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "lift-and-type-headline": {
+    "props": {
+      "lead": "string",
+      "completion": "string",
       "ink": "string",
       "frame": "number",
       "className": "string"
@@ -1790,7 +1830,20 @@
     "fileCount": 4,
     "prepare": true
   },
-  "checklist-result-closeup": {
+  "labeled-pointer-tour": {
+    "props": {
+      "cursorLabel": "string",
+      "ink": "string",
+      "paper": "string",
+      "path": "number[][]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "staggered-spinner-checklist": {
     "props": {
       "steps": "string[]",
       "result": "string",
@@ -1804,16 +1857,23 @@
     "fileCount": 4,
     "prepare": true
   },
-  "guided-profile-assembly": {
+  "completion-check-closeup": {
     "props": {
-      "request": "string",
-      "name": "string",
-      "summary": "string",
-      "tasks": "string[]",
-      "tools": "string[]",
-      "channel": "string",
-      "cursorLabel": "string",
-      "accent": "string",
+      "result": "string",
+      "ink": "string",
+      "success": "string",
+      "tick": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "accelerating-icon-roster": {
+    "props": {
+      "items": "string[]",
+      "colors": "string[]",
       "ink": "string",
       "frame": "number",
       "className": "string"
