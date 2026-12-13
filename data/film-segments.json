@@ -595,10 +595,42 @@
       },
       {
         "start": 6.28,
-        "end": 15.04,
+        "end": 10.72,
         "name": "Rack and palette headline",
         "decision": "Context",
         "note": "The rack enters over the opening graphics."
+      },
+      {
+        "start": 10.72,
+        "end": 12.64,
+        "name": "Repeating Word Caption · Same familiar palette",
+        "decision": "Built preset",
+        "note": "Three lines light up in sequence beside the product. The stack cools to blue before clearing.",
+        "preview": "/components/repeating-word-caption/?preset=palette",
+        "pick": true
+      },
+      {
+        "start": 12.64,
+        "end": 12.72,
+        "name": "Caption pause",
+        "decision": "Context",
+        "note": "The rack stays in view as the first caption clears."
+      },
+      {
+        "start": 12.72,
+        "end": 14.84,
+        "name": "Repeating Word Caption · More shades",
+        "decision": "Built preset",
+        "note": "The next stack holds its second line longer before revealing the final phrase.",
+        "preview": "/components/repeating-word-caption/?preset=shades",
+        "pick": true
+      },
+      {
+        "start": 14.84,
+        "end": 15.04,
+        "name": "Rack closeup",
+        "decision": "Context",
+        "note": "The control panel moves closer before the next caption."
       },
       {
         "start": 15.04,

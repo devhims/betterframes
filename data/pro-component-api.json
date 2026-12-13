@@ -1808,6 +1808,7 @@
   "repeating-word-caption": {
     "props": {
       "style": "string",
+      "left": "number",
       "secondLine": "string",
       "top": "number",
       "lead": "string",
@@ -1817,7 +1818,7 @@
       "afterglow": "string",
       "halo": "string",
       "maxWidth": "number",
-      "preset": "\"lead\" | \"echo\" | \"color\"",
+      "preset": "\"lead\" | \"echo\" | \"color\" | \"palette\" | \"shades\"",
       "frame": "number",
       "className": "string"
     },

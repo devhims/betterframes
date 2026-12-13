@@ -27565,7 +27565,7 @@
       "name": "Repeating Word Caption",
       "type": "Word Reveal",
       "category": "Kinetic Typography",
-      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats.",
+      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats. The stacked presets reveal each line of the lead separately.",
       "tags": [
         "echo",
         "repetition",
@@ -27658,6 +27658,32 @@
             "startSeconds": 23.4,
             "endSeconds": 27.28
           }
+        },
+        {
+          "id": "palette",
+          "name": "Same familiar palette",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--palette.86355801490cd90ce2e1.mp4",
+          "frames": 48,
+          "source": {
+            "startFrame": 268,
+            "endFrame": 315,
+            "startSeconds": 10.72,
+            "endSeconds": 12.64
+          }
+        },
+        {
+          "id": "shades",
+          "name": "More shades",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--shades.c65c33a2f777900f5317.mp4",
+          "frames": 53,
+          "source": {
+            "startFrame": 318,
+            "endFrame": 370,
+            "startSeconds": 12.72,
+            "endSeconds": 14.84
+          }
         }
       ]
     },
@@ -27719,10 +27745,10 @@
       "fps": 25,
       "frames": 199,
       "posterFrame": 164,
-      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.06a0e2626231fea2280c.png",
+      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.efd98f5cb887ebe2080b.png",
       "preview": "/components/codec-dropout-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.0200ba0c4dc91f2033a0.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.5f9c8050b741f5a91810.mp4",
       "useCases": [
         "Distort footage and captions while protecting a central product or meter"
       ]
@@ -27866,7 +27892,7 @@
           "id": "stripes",
           "name": "End-card stripes",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop--stripes.5826341c07037baf6046.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop--stripes.d4c572bc2d8b9862b3df.mp4",
           "frames": 333,
           "source": {
             "startFrame": 1415,

@@ -3440,12 +3440,12 @@
   "/component-previews/codec-dropout-field.mp4": {
     "fps": 25.0,
     "frames": 199,
-    "sha256": "0200ba0c4dc91f2033a0f0627761638297f77789aae9e248479cbf446897273a",
-    "url": "https://media.betterframes.dev/component-previews/codec-dropout-field.0200ba0c4dc91f2033a0.mp4"
+    "sha256": "5f9c8050b741f5a91810577399cc44b1e4ea3fe16357a5bc3118d39b17dce2ed",
+    "url": "https://media.betterframes.dev/component-previews/codec-dropout-field.5f9c8050b741f5a91810.mp4"
   },
   "/component-previews/codec-dropout-field.png": {
-    "sha256": "06a0e2626231fea2280c944b9d6bc5fad80adffbe21b02342e58982321d0c40b",
-    "url": "https://media.betterframes.dev/component-previews/codec-dropout-field.06a0e2626231fea2280c.png"
+    "sha256": "efd98f5cb887ebe2080b448244bb49e0b44f1564d68ad6a2aacaeb55e252c355",
+    "url": "https://media.betterframes.dev/component-previews/codec-dropout-field.efd98f5cb887ebe2080b.png"
   },
   "/component-previews/codex-chat-submission.jpg": {
     "sha256": "ce3dd02f77b17763d7eb5f00b9fb4a78095e8b46f2e09bf3fb1d9973dcc44b92",
@@ -5207,6 +5207,18 @@
     "sha256": "72f504d5fb80bd59b15527f609ea45399d51d1df0954e49b1887d646fc6fefe1",
     "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--lead.72f504d5fb80bd59b155.mp4"
   },
+  "/component-previews/repeating-word-caption--palette.mp4": {
+    "fps": 25.0,
+    "frames": 48,
+    "sha256": "86355801490cd90ce2e148e470c63048f24787edfe84fec53e6ddfe8c3b54854",
+    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--palette.86355801490cd90ce2e1.mp4"
+  },
+  "/component-previews/repeating-word-caption--shades.mp4": {
+    "fps": 25.0,
+    "frames": 53,
+    "sha256": "c65c33a2f777900f53178722117e403960e58a47d3e318e5c55bd2f04d4a1d12",
+    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--shades.c65c33a2f777900f5317.mp4"
+  },
   "/component-previews/repeating-word-caption.mp4": {
     "fps": 25.0,
     "frames": 102,
@@ -5486,8 +5498,8 @@
   "/component-previews/spectrum-track-backdrop--stripes.mp4": {
     "fps": 25.0,
     "frames": 333,
-    "sha256": "5826341c07037baf6046ade4729aee75884628a31c1df969b734c26ea6420b11",
-    "url": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop--stripes.5826341c07037baf6046.mp4"
+    "sha256": "d4c572bc2d8b9862b3df63ac4fad1a24236b48f3294805fcd5a34950204024d1",
+    "url": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop--stripes.d4c572bc2d8b9862b3df.mp4"
   },
   "/component-previews/spectrum-track-backdrop.mp4": {
     "fps": 25.0,

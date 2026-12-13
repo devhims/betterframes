@@ -8900,7 +8900,7 @@
     "name": "Repeating Word Caption",
     "type": "Word Reveal",
     "category": "Kinetic Typography",
-    "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats.",
+    "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. Set count to zero for a lead without repeats. The stacked presets reveal each line of the lead separately.",
     "tags": [
       "echo",
       "repetition",
@@ -8993,6 +8993,32 @@
           "endSeconds": 27.28
         },
         "clip": "/component-previews/repeating-word-caption--lead.mp4"
+      },
+      {
+        "id": "palette",
+        "name": "Same familiar palette",
+        "tier": "pro",
+        "frames": 48,
+        "source": {
+          "startFrame": 268,
+          "endFrame": 315,
+          "startSeconds": 10.72,
+          "endSeconds": 12.64
+        },
+        "clip": "/component-previews/repeating-word-caption--palette.mp4"
+      },
+      {
+        "id": "shades",
+        "name": "More shades",
+        "tier": "pro",
+        "frames": 53,
+        "source": {
+          "startFrame": 318,
+          "endFrame": 370,
+          "startSeconds": 12.72,
+          "endSeconds": 14.84
+        },
+        "clip": "/component-previews/repeating-word-caption--shades.mp4"
       }
     ]
   },
