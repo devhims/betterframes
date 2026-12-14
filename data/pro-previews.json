@@ -11592,7 +11592,6 @@
       "Workflow"
     ],
     "format": "canvas",
-    "placeholderImages": true,
     "fps": 30,
     "frames": 228,
     "posterFrame": 120,
@@ -11660,7 +11659,6 @@
       "Workflow"
     ],
     "format": "canvas",
-    "placeholderImages": true,
     "fps": 30,
     "frames": 362,
     "posterFrame": 190,

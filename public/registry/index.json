@@ -30126,10 +30126,10 @@
       "fps": 30,
       "frames": 145,
       "posterFrame": 62,
-      "poster": "https://media.betterframes.dev/component-previews/mention-picker-to-send.9dfdb49e4b9fb93c85d8.png",
+      "poster": "https://media.betterframes.dev/component-previews/mention-picker-to-send.31e0f32719839388647a.png",
       "preview": "/components/mention-picker-to-send/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mention-picker-to-send.74ebbf6f53a25e04c7b3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mention-picker-to-send.6b3501a24115682ee847.mp4",
       "useCases": [
         "Show a project coordinator selecting the right specialist before sending a request"
       ]
@@ -30192,10 +30192,10 @@
       "fps": 30,
       "frames": 218,
       "posterFrame": 135,
-      "poster": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.4835b10da6c2f93cda07.png",
+      "poster": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.f91710812d4970cabde5.png",
       "preview": "/components/mention-verb-sendoff/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.2175b5b6f7fd51906ee6.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.9f8932463402cd36fe6e.mp4",
       "useCases": [
         "Close a gallery film by cycling through tasks its assistant can perform"
       ]
@@ -30257,14 +30257,13 @@
         "Workflow"
       ],
       "format": "canvas",
-      "placeholderImages": true,
       "fps": 30,
       "frames": 228,
       "posterFrame": 120,
-      "poster": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.adb523e9477be5aa18a1.png",
+      "poster": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.1ec548d07921a006f277.png",
       "preview": "/components/reaction-to-review-receipt/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.51e317f077a1c562c3e3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.7ba0637c1f9d3530db25.mp4",
       "useCases": [
         "Take a viewer from a teammate’s reaction to a checked production proof and back to the same conversation"
       ]
@@ -30325,14 +30324,13 @@
         "Workflow"
       ],
       "format": "canvas",
-      "placeholderImages": true,
       "fps": 30,
       "frames": 362,
       "posterFrame": 190,
-      "poster": "https://media.betterframes.dev/component-previews/threaded-request-correction.c68e2951561e19886b49.png",
+      "poster": "https://media.betterframes.dev/component-previews/threaded-request-correction.785e87375ceea9a047a6.png",
       "preview": "/components/threaded-request-correction/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/threaded-request-correction.437728f5763f81dd90a2.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/threaded-request-correction.d663eca2fb09f5bf0625.mp4",
       "useCases": [
         "Explain how a curator can correct a labeling brief inside an active thread"
       ]

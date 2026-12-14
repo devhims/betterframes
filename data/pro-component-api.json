@@ -2649,7 +2649,6 @@
       "callouts": "string[]",
       "accent": "string",
       "images": "{}",
-      "transparent": "boolean",
       "frame": "number",
       "className": "string"
     },
@@ -2682,7 +2681,6 @@
       "answer": "string",
       "accent": "string",
       "images": "{}",
-      "transparent": "boolean",
       "frame": "number",
       "className": "string"
     },
