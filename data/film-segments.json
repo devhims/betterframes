@@ -1149,5 +1149,162 @@
         "note": "The closing dot and custom brand mark lead into a product-specific availability notice."
       }
     ]
+  },
+  "3_OfReqFY5c": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0,
+        "end": 3.04,
+        "name": "Neon Title Trace",
+        "decision": "Built",
+        "note": "Sparks grow into a complete glowing outline. Cut on the flare to continue with the expanding echoes.",
+        "preview": "/components/neon-title-trace/",
+        "pick": true,
+        "editorialUse": "Draw a product name in sparks before a reveal"
+      },
+      {
+        "start": 3.04,
+        "end": 6.28,
+        "name": "Expanding Title Echoes",
+        "decision": "Built",
+        "note": "Successive colored outlines expand around a readable central title.",
+        "preview": "/components/expanding-title-echoes/",
+        "pick": true,
+        "editorialUse": "Send successive outlines of a release number toward the viewer"
+      },
+      {
+        "start": 6.28,
+        "end": 10.72,
+        "name": "Rack and palette headline",
+        "decision": "Context",
+        "note": "The rack enters over the opening graphics."
+      },
+      {
+        "start": 10.72,
+        "end": 12.64,
+        "name": "Stacked product claim",
+        "decision": "Context",
+        "note": "The copy lights up next to the product."
+      },
+      {
+        "start": 12.64,
+        "end": 12.72,
+        "name": "Caption pause",
+        "decision": "Context",
+        "note": "The rack stays in view as the first caption clears."
+      },
+      {
+        "start": 12.72,
+        "end": 14.84,
+        "name": "Second product claim",
+        "decision": "Context",
+        "note": "Another line-by-line reveal accompanies the rack."
+      },
+      {
+        "start": 14.84,
+        "end": 15.04,
+        "name": "Rack closeup",
+        "decision": "Context",
+        "note": "The control panel moves closer before the next caption."
+      },
+      {
+        "start": 15.04,
+        "end": 15.52,
+        "name": "Echo controls",
+        "decision": "Context",
+        "note": "Faint arcs carry over as the echo controls move into view."
+      },
+      {
+        "start": 15.52,
+        "end": 19.12,
+        "name": "Concentric Echo Rings",
+        "decision": "Built",
+        "note": "Blue and amber circles spread out on the left as green pulses rise on the right. The circles continue behind the rack and caption in the original shot.",
+        "preview": "/components/concentric-echo-rings/",
+        "pick": true,
+        "editorialUse": "Send pulses of colored light behind an audio product reveal"
+      },
+      {
+        "start": 19.12,
+        "end": 23,
+        "name": "Color worth repeating",
+        "decision": "Context",
+        "note": "The final word echoes behind the foreground copy."
+      },
+      {
+        "start": 23.0,
+        "end": 23.4,
+        "name": "Echo controls closeup",
+        "decision": "Skip",
+        "note": "The close crop illustrates a specific feedback control on this audio plug-in."
+      },
+      {
+        "start": 23.4,
+        "end": 27.28,
+        "name": "Centered feature text",
+        "decision": "Context",
+        "note": "Two lines of copy introduce the next control."
+      },
+      {
+        "start": 27.28,
+        "end": 28.16,
+        "name": "Feedback closeup",
+        "decision": "Skip",
+        "note": "The close crop illustrates a specific feedback control on this audio plug-in."
+      },
+      {
+        "start": 28.16,
+        "end": 31.88,
+        "name": "Grain controls",
+        "decision": "Product demo",
+        "note": "The plugin controls demonstrate the grain setting."
+      },
+      {
+        "start": 31.88,
+        "end": 39.84,
+        "name": "Codec demonstration",
+        "decision": "Context",
+        "note": "The demo breaks up the footage to illustrate the codec controls."
+      },
+      {
+        "start": 39.84,
+        "end": 48.16,
+        "name": "Varispeed and added modules",
+        "decision": "Skip",
+        "note": "The moving rack, frequency variables and custom control faces describe specific plug-in modules."
+      },
+      {
+        "start": 48.16,
+        "end": 54,
+        "name": "Feature list",
+        "decision": "Context",
+        "note": "Names of features roll by above the moving tracks."
+      },
+      {
+        "start": 49.28,
+        "end": 56.28,
+        "name": "Spectrum Track Backdrop",
+        "decision": "Built",
+        "note": "Colored lanes sweep into a tight bend and catch a flare. The background is complete from frame one.",
+        "preview": "/components/spectrum-track-backdrop/",
+        "pick": true,
+        "editorialUse": "Hold a product roadmap title over a fan of colored lanes"
+      },
+      {
+        "start": 54.0,
+        "end": 56.6,
+        "name": "Movable rack strips",
+        "decision": "Skip",
+        "note": "The screen moves the actual rack modules to demonstrate the new product behavior."
+      },
+      {
+        "start": 56.6,
+        "end": 69.92,
+        "name": "End card",
+        "decision": "Context",
+        "note": "The diagonal bands hold nearly still beneath the product name."
+      }
+    ]
   }
 }
