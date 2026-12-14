@@ -9,6 +9,7 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, Eye, Link2, MessageCircle, ThumbsUp } from 'lucide-react';
 import { Save } from './chrome';
 import FilmSegmentReview from './film-segment-review';
+import {readFilmHash} from '../lib/film-segment';
 import FilmComponentGallery from './film-component-gallery';
 import SourcePlayer from './source-player';
 import { dateLabel, filmPath } from '../lib/format';
@@ -31,7 +32,7 @@ export default function FilmDetail({film,previous,next,components=[],alternateCu
     return () => controller.abort();
   }, [segmentReview, reviewSrc]);
   useEffect(()=>{
-    const seek=()=>setStart(Number(/^#t=(\d+(?:\.\d+)?)$/.exec(location.hash)?.[1]||0));
+    const seek=()=>setStart(readFilmHash(location.hash, []).time);
     seek();window.addEventListener('hashchange',seek);
     return ()=>window.removeEventListener('hashchange',seek);
   },[film.id]);
@@ -47,7 +48,7 @@ export default function FilmDetail({film,previous,next,components=[],alternateCu
       <div className="detail-actions">{watch && <a className="mk-btn primary" href={watch} target="_blank" rel="noreferrer">Watch on YouTube <ArrowUpRight size={15}/></a>}<Save film={film} full/><button className="mk-btn ghost" data-glass="" onClick={share}>{copied==='Copied'?<Check size={15}/>:<Link2 size={15}/>} {copied||'Copy link'}</button></div>
       {alternateCuts.map(cut => <p key={cut.page}><Link className="back" href={cut.page}>Watch the alternate cut · {cut.title} ↗</Link></p>)}
       {related.map(link => <p key={link.page}><Link className="back" href={link.page}>{link.title} →</Link></p>)}
-      <FilmComponentGallery items={components}/>
+      <FilmComponentGallery items={components} segments={segmentReview?.segments}/>
   </div>;
   const details = <aside className="facts" data-glass="warm"><h2>Film details</h2><dl>
       {film.company && <><dt>Company / brand</dt><dd>{film.ycCompanyUrl ? <a href={film.ycCompanyUrl} target="_blank" rel="noreferrer" aria-label={film.company+' on Y Combinator'}>{film.company} <ArrowUpRight size={13}/></a> : film.company}</dd></>}<dt>Original video title</dt><dd>{film.title}</dd>{film.channel && <><dt>Published by</dt><dd>{film.channelId?<a href={'https://www.youtube.com/channel/'+film.channelId} target="_blank" rel="noreferrer">{film.channel} <ArrowUpRight size={13}/></a>:film.channel}</dd></>}

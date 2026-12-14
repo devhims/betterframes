@@ -8769,6 +8769,1337 @@
     ]
   },
   {
+    "id": "expanding-frame-label",
+    "name": "Expanding Frame Label",
+    "type": "Feature label",
+    "category": "Kinetic Typography",
+    "description": "A red square opens into a hollow lower third. Each letter slides into place in reading order. Use up to three lines on top of your footage.",
+    "tags": [
+      "lower third",
+      "tool label",
+      "chapter",
+      "overlay",
+      "pro"
+    ],
+    "source": {
+      "id": "EFLKCWqQ1mk",
+      "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+      "creator": "Adobe Substance 3D",
+      "company": "Adobe",
+      "page": "/films/EFLKCWqQ1mk/",
+      "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+      "startFrame": 389,
+      "endFrame": 593,
+      "startSeconds": 12.979633333333334,
+      "endSeconds": 19.8198,
+      "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+    },
+    "sources": [
+      {
+        "id": "EFLKCWqQ1mk",
+        "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+        "creator": "Adobe Substance 3D",
+        "company": "Adobe",
+        "page": "/films/EFLKCWqQ1mk/",
+        "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+        "startFrame": 389,
+        "endFrame": 593,
+        "startSeconds": 12.979633333333334,
+        "endSeconds": 19.8198,
+        "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+      }
+    ],
+    "appearance": [
+      "Bold type",
+      "Open frame"
+    ],
+    "motion": [
+      "Expand",
+      "Stagger"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 29.97002997002997,
+    "frames": 60,
+    "posterFrame": 40,
+    "poster": "/component-previews/expanding-frame-label.png",
+    "preview": "/components/expanding-frame-label/",
+    "tier": "pro",
+    "clip": "/component-previews/expanding-frame-label.mp4",
+    "useCases": [
+      "Label a tutorial chapter over a recording",
+      "Introduce a two-line feature name over a product shot"
+    ],
+    "presets": [
+      {
+        "id": "single",
+        "name": "One line",
+        "tier": "pro",
+        "clip": "/component-previews/expanding-frame-label.mp4"
+      },
+      {
+        "id": "two-lines",
+        "name": "Two lines",
+        "tier": "pro",
+        "source": {
+          "startFrame": 897,
+          "endFrame": 1071,
+          "startSeconds": 29.9299,
+          "endSeconds": 35.76906666666667
+        },
+        "clip": "/component-previews/expanding-frame-label--two-lines.mp4"
+      }
+    ]
+  },
+  {
+    "id": "banking-icon-with-particle-wake",
+    "name": "GitHub Copilot Icon with Particle Wake",
+    "type": "Icon flyby",
+    "category": "Transitions & Effects",
+    "description": "The violet GitHub Copilot icon rises into view, banks and sweeps up to the right, leaving a curved trail of cyan particles. Replace the icon, colors or flight path.",
+    "tags": [
+      "GitHub Copilot",
+      "banking icon",
+      "icon flyby",
+      "launch film",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "EPyyyB23NUU",
+      "film": "Introducing the GitHub Copilot coding agent",
+      "creator": "GitHub",
+      "page": "/films/EPyyyB23NUU/",
+      "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+      "startFrame": 0,
+      "endFrame": 191,
+      "startSeconds": 0,
+      "endSeconds": 3.2032,
+      "title": "Introducing the GitHub Copilot coding agent",
+      "company": "GitHub"
+    },
+    "sources": [
+      {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 0,
+        "endFrame": 191,
+        "startSeconds": 0,
+        "endSeconds": 3.2032,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      }
+    ],
+    "appearance": [
+      "Violet enamel shell",
+      "Tinted glass",
+      "Cyan particle wake"
+    ],
+    "motion": [
+      "Lift",
+      "Settle",
+      "Bank",
+      "Fly past camera"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 235,
+    "posterFrame": 85,
+    "poster": "/component-previews/banking-icon-with-particle-wake.png",
+    "preview": "/components/banking-icon-with-particle-wake/",
+    "tier": "pro",
+    "clip": "/component-previews/banking-icon-with-particle-wake.mp4",
+    "useCases": [
+      "Introduce a product icon before a headline",
+      "Fly a custom badge through a chapter transition"
+    ]
+  },
+  {
+    "id": "staggered-icon-row-reveal",
+    "name": "Staggered Icon Row Reveal",
+    "type": "Icon reveal",
+    "category": "Transitions & Effects",
+    "description": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
+    "tags": [
+      "icon row",
+      "software integrations",
+      "partner logos",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "EPyyyB23NUU",
+      "film": "Introducing the GitHub Copilot coding agent",
+      "creator": "GitHub",
+      "page": "/films/EPyyyB23NUU/",
+      "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+      "startFrame": 654,
+      "endFrame": 757,
+      "startSeconds": 10.9109,
+      "endSeconds": 12.645966666666666,
+      "title": "Introducing the GitHub Copilot coding agent",
+      "company": "GitHub"
+    },
+    "sources": [
+      {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 654,
+        "endFrame": 757,
+        "startSeconds": 10.9109,
+        "endSeconds": 12.645966666666666,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      }
+    ],
+    "appearance": [
+      "Unframed app icons",
+      "Midnight blue falloff"
+    ],
+    "motion": [
+      "Grouped rise",
+      "Settle",
+      "Cascading exit"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 135,
+    "posterFrame": 84,
+    "poster": "/component-previews/staggered-icon-row-reveal.png",
+    "preview": "/components/staggered-icon-row-reveal/",
+    "tier": "pro",
+    "clip": "/component-previews/staggered-icon-row-reveal.mp4",
+    "useCases": [
+      "Introduce supported editors in small groups before the next headline",
+      "Reveal a lineup of app integrations or partner logos"
+    ]
+  },
+  {
+    "id": "rolling-word-headline",
+    "name": "Rolling Word Headline",
+    "type": "Text sequence",
+    "category": "Kinetic Typography",
+    "description": "A headline rises into place. Its final word rolls upward through a list while the opening phrase stays anchored. Supply your own lead and words, or lay the type over footage.",
+    "tags": [
+      "rolling words",
+      "rotating headline",
+      "verbs",
+      "product capabilities",
+      "pro"
+    ],
+    "source": {
+      "id": "EPyyyB23NUU",
+      "film": "Introducing the GitHub Copilot coding agent",
+      "creator": "GitHub",
+      "page": "/films/EPyyyB23NUU/",
+      "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+      "startFrame": 1652,
+      "endFrame": 1798,
+      "startSeconds": 27.560866666666666,
+      "endSeconds": 30.013316666666668,
+      "title": "Introducing the GitHub Copilot coding agent",
+      "company": "GitHub"
+    },
+    "sources": [
+      {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 1652,
+        "endFrame": 1798,
+        "startSeconds": 27.560866666666666,
+        "endSeconds": 30.013316666666668,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      }
+    ],
+    "appearance": [
+      "White type",
+      "Midnight blue falloff"
+    ],
+    "motion": [
+      "Rise",
+      "Vertical word replacement",
+      "Hold"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 59.94005994005994,
+    "frames": 156,
+    "posterFrame": 86,
+    "poster": "/component-previews/rolling-word-headline.png",
+    "preview": "/components/rolling-word-headline/",
+    "tier": "pro",
+    "clip": "/component-previews/rolling-word-headline.mp4",
+    "useCases": [
+      "Cycle through what a product does while keeping its name in place",
+      "Introduce a team with a sequence of verbs"
+    ]
+  },
+  {
+    "id": "headline-action-insert",
+    "name": "Headline Action Insert",
+    "type": "Call to action",
+    "category": "Kinetic Typography",
+    "description": "Two lines frame an independent insert. Use a bouncing approval button, an expanding draft card, a status strip or a shield.",
+    "tags": [
+      "split headline",
+      "CTA",
+      "approval",
+      "overlay",
+      "pro"
+    ],
+    "source": {
+      "layerId": "headline-action-insert",
+      "id": "56b9uHAcHYc",
+      "film": "Gemini in Chrome: Help right where you need it",
+      "creator": "Google Chrome",
+      "company": "Google",
+      "page": "/films/56b9uHAcHYc/",
+      "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+      "startFrame": 1838,
+      "endFrame": 1960,
+      "startSeconds": 61.266666666666666,
+      "endSeconds": 65.36666666666666,
+      "title": "Gemini in Chrome: Help right where you need it"
+    },
+    "sources": [
+      {
+        "layerId": "headline-action-insert",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 1838,
+        "endFrame": 1960,
+        "startSeconds": 61.266666666666666,
+        "endSeconds": 65.36666666666666,
+        "title": "Gemini in Chrome: Help right where you need it"
+      }
+    ],
+    "appearance": [
+      "Headline",
+      "Action card"
+    ],
+    "motion": [
+      "Rise",
+      "Part",
+      "Expand",
+      "Point"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 123,
+    "posterFrame": 65,
+    "poster": "/component-previews/headline-action-insert.png",
+    "preview": "/components/headline-action-insert/",
+    "tier": "pro",
+    "clip": "/component-previews/headline-action-insert.mp4",
+    "useCases": [
+      "Part a two-line invitation to reveal a registration button",
+      "Introduce an active status between two lines of copy"
+    ],
+    "presets": [
+      {
+        "id": "approval",
+        "name": "Approval",
+        "tier": "pro",
+        "clip": "/component-previews/headline-action-insert.mp4"
+      },
+      {
+        "id": "draft",
+        "name": "Draft",
+        "tier": "pro",
+        "frames": 109,
+        "source": {
+          "startFrame": 1197,
+          "endFrame": 1305,
+          "startSeconds": 39.9,
+          "endSeconds": 43.53333333333333
+        },
+        "clip": "/component-previews/headline-action-insert--draft.mp4"
+      },
+      {
+        "id": "status",
+        "name": "Task started",
+        "tier": "pro",
+        "frames": 76,
+        "source": {
+          "startFrame": 1621,
+          "endFrame": 1696,
+          "startSeconds": 54.03333333333333,
+          "endSeconds": 56.56666666666667
+        },
+        "clip": "/component-previews/headline-action-insert--status.mp4"
+      },
+      {
+        "id": "trust",
+        "name": "Trust",
+        "tier": "pro",
+        "frames": 67,
+        "source": {
+          "startFrame": 2021,
+          "endFrame": 2087,
+          "startSeconds": 67.36666666666666,
+          "endSeconds": 69.6
+        },
+        "clip": "/component-previews/headline-action-insert--trust.mp4"
+      }
+    ]
+  },
+  {
+    "id": "cinematic-typewriter",
+    "name": "Cinematic Typewriter",
+    "type": "Typewriter",
+    "category": "Kinetic Typography",
+    "description": "Follow the caret into a question or pull back as a longer request fills a composer. The camera and line breaks adapt to your text.",
+    "tags": [
+      "typing",
+      "prompt",
+      "chat",
+      "caret",
+      "camera pan",
+      "pro"
+    ],
+    "source": {
+      "layerId": "cinematic-typewriter",
+      "id": "56b9uHAcHYc",
+      "film": "Gemini in Chrome: Help right where you need it",
+      "creator": "Google Chrome",
+      "company": "Google",
+      "page": "/films/56b9uHAcHYc/",
+      "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+      "startFrame": 411,
+      "endFrame": 523,
+      "startSeconds": 13.7,
+      "endSeconds": 17.466666666666665,
+      "title": "Gemini in Chrome: Help right where you need it"
+    },
+    "sources": [
+      {
+        "layerId": "cinematic-typewriter",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 411,
+        "endFrame": 523,
+        "startSeconds": 13.7,
+        "endSeconds": 17.466666666666665,
+        "title": "Gemini in Chrome: Help right where you need it"
+      }
+    ],
+    "appearance": [
+      "Text field",
+      "Cursor"
+    ],
+    "motion": [
+      "Type",
+      "Track",
+      "Zoom"
+    ],
+    "roles": [
+      "Scene"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 113,
+    "posterFrame": 41,
+    "poster": "/component-previews/cinematic-typewriter.png",
+    "preview": "/components/cinematic-typewriter/",
+    "tier": "pro",
+    "clip": "/component-previews/cinematic-typewriter.mp4",
+    "useCases": [
+      "Track the caret as someone types a question",
+      "Pull back to reveal a request spanning multiple lines"
+    ],
+    "presets": [
+      {
+        "id": "track-cursor",
+        "name": "Track Cursor",
+        "tier": "pro",
+        "clip": "/component-previews/cinematic-typewriter.mp4"
+      },
+      {
+        "id": "zoom-out",
+        "name": "Zoom Out",
+        "tier": "pro",
+        "frames": 159,
+        "source": {
+          "startFrame": 897,
+          "endFrame": 1055,
+          "startSeconds": 29.9,
+          "endSeconds": 35.2
+        },
+        "clip": "/component-previews/cinematic-typewriter--zoom-out.mp4"
+      }
+    ]
+  },
+  {
+    "id": "masked-headline-behind-card",
+    "name": "Masked Headline Behind Card",
+    "type": "Masked reveal",
+    "category": "Kinetic Typography",
+    "description": "A headline rises from behind a shrinking chat card. As the card grows, a second word slides up and disappears behind its lower edge. Supply your own image to replace the chat.",
+    "tags": [
+      "occlusion",
+      "kinetic type",
+      "foreground",
+      "chat",
+      "reveal",
+      "pro"
+    ],
+    "source": {
+      "layerId": "masked-headline-behind-card",
+      "id": "56b9uHAcHYc",
+      "film": "Gemini in Chrome: Help right where you need it",
+      "creator": "Google Chrome",
+      "company": "Google",
+      "page": "/films/56b9uHAcHYc/",
+      "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+      "startFrame": 589,
+      "endFrame": 660,
+      "startSeconds": 19.633333333333333,
+      "endSeconds": 22.033333333333335,
+      "title": "Gemini in Chrome: Help right where you need it"
+    },
+    "sources": [
+      {
+        "layerId": "masked-headline-behind-card",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 589,
+        "endFrame": 660,
+        "startSeconds": 19.633333333333333,
+        "endSeconds": 22.033333333333335,
+        "title": "Gemini in Chrome: Help right where you need it"
+      }
+    ],
+    "appearance": [
+      "Headline",
+      "Chat card"
+    ],
+    "motion": [
+      "Rise",
+      "Mask",
+      "Scale"
+    ],
+    "roles": [
+      "Scene"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 72,
+    "posterFrame": 20,
+    "poster": "/component-previews/masked-headline-behind-card.png",
+    "preview": "/components/masked-headline-behind-card/",
+    "tier": "pro",
+    "clip": "/component-previews/masked-headline-behind-card.mp4",
+    "useCases": [
+      "Reveal a benefit above a product screenshot",
+      "Pair a second claim with a changing chat response"
+    ]
+  },
+  {
+    "id": "introducing-title",
+    "name": "Introducing Title",
+    "type": "Opening title",
+    "category": "Kinetic Typography",
+    "description": "Type a short introduction, then reveal the product name in two beats. A pointer arcs up to the end of the second line as it types in.",
+    "tags": [
+      "introducing",
+      "launch opener",
+      "product announcement",
+      "cursor",
+      "headline",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "company": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "startFrame": 0,
+      "endFrame": 176,
+      "startSeconds": 0,
+      "endSeconds": 2.95,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "company": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "startFrame": 0,
+        "endFrame": 176,
+        "startSeconds": 0,
+        "endSeconds": 2.95,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Typography",
+      "Pointer"
+    ],
+    "motion": [
+      "Type",
+      "Slide",
+      "Point"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 177,
+    "posterFrame": 128,
+    "poster": "/component-previews/introducing-title.png",
+    "preview": "/components/introducing-title/",
+    "tier": "pro",
+    "clip": "/component-previews/introducing-title.mp4",
+    "useCases": [
+      "Introduce a product before revealing its name and platform",
+      "Announce a release with a pointer landing on the feature name"
+    ]
+  },
+  {
+    "id": "pointer-tag-headline",
+    "name": "Pointer Tag Headline",
+    "type": "Headline reveal",
+    "category": "Kinetic Typography",
+    "description": "A plus moves above a growing phrase, settles upright and contracts under a click.",
+    "tags": [
+      "tag",
+      "headline",
+      "extension",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "company": "OpenAI",
+      "startFrame": 177,
+      "endFrame": 339,
+      "startSeconds": 2.95,
+      "endSeconds": 5.666666666666667,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 177,
+        "endFrame": 339,
+        "startSeconds": 2.95,
+        "endSeconds": 5.666666666666667,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Pointer",
+      "Typography"
+    ],
+    "motion": [
+      "Type",
+      "Track",
+      "Click"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 163,
+    "posterFrame": 131,
+    "poster": "/component-previews/pointer-tag-headline.png",
+    "preview": "/components/pointer-tag-headline/",
+    "tier": "pro",
+    "clip": "/component-previews/pointer-tag-headline.mp4",
+    "useCases": [
+      "Call out a new collaborator with a pointer and an expanding invitation"
+    ]
+  },
+  {
+    "id": "sliding-profile-strip",
+    "name": "Sliding Profile Strip",
+    "type": "Card strip",
+    "category": "Product UI & Devices",
+    "description": "Equal-size profile cards coast past the center before picking up speed again. Each entry supplies an icon or initial, name and two short lines. Disable the sky to use the cards over footage.",
+    "tags": [
+      "directory",
+      "team",
+      "cards",
+      "profiles",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "company": "OpenAI",
+      "startFrame": 340,
+      "endFrame": 470,
+      "startSeconds": 5.666666666666667,
+      "endSeconds": 7.85,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 340,
+        "endFrame": 470,
+        "startSeconds": 5.666666666666667,
+        "endSeconds": 7.85,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Cards",
+      "Icons"
+    ],
+    "motion": [
+      "Slide",
+      "Accelerate"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 131,
+    "posterFrame": 72,
+    "poster": "/component-previews/sliding-profile-strip.png",
+    "preview": "/components/sliding-profile-strip/",
+    "tier": "pro",
+    "clip": "/component-previews/sliding-profile-strip.mp4",
+    "useCases": [
+      "Introduce a team by moving equally sized profile cards across the screen"
+    ]
+  },
+  {
+    "id": "lift-and-type-headline",
+    "name": "Lift and Type Headline",
+    "type": "Headline reveal",
+    "category": "Kinetic Typography",
+    "description": "A centered phrase lifts to make room for a second line that types in underneath it. The completion slides into place while its letters arrive.",
+    "tags": [
+      "headline",
+      "two lines",
+      "feature",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "company": "OpenAI",
+      "startFrame": 471,
+      "endFrame": 616,
+      "startSeconds": 7.85,
+      "endSeconds": 10.283333333333333,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 471,
+        "endFrame": 616,
+        "startSeconds": 7.85,
+        "endSeconds": 10.283333333333333,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Typography",
+      "Minimal"
+    ],
+    "motion": [
+      "Lift",
+      "Type"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 146,
+    "posterFrame": 82,
+    "poster": "/component-previews/lift-and-type-headline.png",
+    "preview": "/components/lift-and-type-headline/",
+    "tier": "pro",
+    "clip": "/component-previews/lift-and-type-headline.mp4",
+    "useCases": [
+      "Complete a claim by typing a second line beneath it"
+    ],
+    "presets": [
+      {
+        "id": "build",
+        "name": "Easy for anyone",
+        "tier": "pro",
+        "clip": "/component-previews/lift-and-type-headline.mp4"
+      },
+      {
+        "id": "tools",
+        "name": "Tools and context",
+        "tier": "pro",
+        "frames": 181,
+        "source": {
+          "startFrame": 1665,
+          "endFrame": 1845,
+          "startSeconds": 27.75,
+          "endSeconds": 30.766666666666666
+        },
+        "clip": "/component-previews/lift-and-type-headline--tools.mp4"
+      },
+      {
+        "id": "always",
+        "name": "Moving 24/7",
+        "tier": "pro",
+        "frames": 172,
+        "source": {
+          "startFrame": 2571,
+          "endFrame": 2742,
+          "startSeconds": 42.85,
+          "endSeconds": 45.71666666666667
+        },
+        "clip": "/component-previews/lift-and-type-headline--always.mp4"
+      },
+      {
+        "id": "work",
+        "name": "Work done",
+        "tier": "pro",
+        "frames": 151,
+        "source": {
+          "startFrame": 3115,
+          "endFrame": 3265,
+          "startSeconds": 51.916666666666664,
+          "endSeconds": 54.43333333333333
+        },
+        "clip": "/component-previews/lift-and-type-headline--work.mp4"
+      },
+      {
+        "id": "promise",
+        "name": "Team promise",
+        "tier": "pro",
+        "frames": 324,
+        "source": {
+          "startFrame": 3587,
+          "endFrame": 3910,
+          "startSeconds": 59.78333333333333,
+          "endSeconds": 65.18333333333334
+        },
+        "clip": "/component-previews/lift-and-type-headline--promise.mp4"
+      }
+    ]
+  },
+  {
+    "id": "staggered-spinner-checklist",
+    "name": "Staggered Spinner Checklist",
+    "type": "Task completion",
+    "category": "Agents & Prompts",
+    "description": "A stack of animated spinners resolves into green checks from top to bottom. Vary the steps or the closing line.",
+    "tags": [
+      "progress",
+      "spinner",
+      "tasks",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "company": "OpenAI",
+      "startFrame": 2284,
+      "endFrame": 2480,
+      "startSeconds": 38.06666666666667,
+      "endSeconds": 41.35,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 2284,
+        "endFrame": 2480,
+        "startSeconds": 38.06666666666667,
+        "endSeconds": 41.35,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Task list",
+      "Status"
+    ],
+    "motion": [
+      "Spin",
+      "Stagger",
+      "Check"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 197,
+    "posterFrame": 138,
+    "poster": "/component-previews/staggered-spinner-checklist.png",
+    "preview": "/components/staggered-spinner-checklist/",
+    "tier": "pro",
+    "clip": "/component-previews/staggered-spinner-checklist.mp4",
+    "useCases": [
+      "Confirm the steps of a deployment or export in quick succession"
+    ]
+  },
+  {
+    "id": "completion-check-closeup",
+    "name": "Completion Check Closeup",
+    "type": "Status reveal",
+    "category": "Agents & Prompts",
+    "description": "A spinning ring closes and turns into a green check beside “Done.” Replace the status text and set the ring, track and check colors.",
+    "tags": [
+      "success",
+      "confirmation",
+      "done",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "company": "OpenAI",
+      "startFrame": 2481,
+      "endFrame": 2570,
+      "startSeconds": 41.35,
+      "endSeconds": 42.85,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 2481,
+        "endFrame": 2570,
+        "startSeconds": 41.35,
+        "endSeconds": 42.85,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Checkmark",
+      "Close-up"
+    ],
+    "motion": [
+      "Spin",
+      "Check"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 90,
+    "posterFrame": 54,
+    "poster": "/component-previews/completion-check-closeup.png",
+    "preview": "/components/completion-check-closeup/",
+    "tier": "pro",
+    "clip": "/component-previews/completion-check-closeup.mp4",
+    "useCases": [
+      "Resolve an upload or sign-up with an enlarged spinning indicator and check"
+    ]
+  },
+  {
+    "id": "accelerating-icon-roster",
+    "name": "Accelerating Icon Roster",
+    "type": "Feature list",
+    "category": "Kinetic Typography",
+    "description": "Icon and label pairs settle into a centered column. The first three arrive at reading speed before the stack accelerates and clears. Short lists stay centered until the exit.",
+    "tags": [
+      "icon list",
+      "capabilities",
+      "roster",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "company": "OpenAI",
+      "startFrame": 3270,
+      "endFrame": 3586,
+      "startSeconds": 54.5,
+      "endSeconds": 59.78333333333333,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 3270,
+        "endFrame": 3586,
+        "startSeconds": 54.5,
+        "endSeconds": 59.78333333333333,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Dimensional icons",
+      "Typography"
+    ],
+    "motion": [
+      "Rise",
+      "Accelerate",
+      "Exit"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 323,
+    "posterFrame": 185,
+    "poster": "/component-previews/accelerating-icon-roster.png",
+    "preview": "/components/accelerating-icon-roster/",
+    "tier": "pro",
+    "clip": "/component-previews/accelerating-icon-roster.mp4",
+    "useCases": [
+      "Introduce a team's service menu before rolling through its full range"
+    ]
+  },
+  {
+    "id": "neon-title-trace",
+    "name": "Neon Title Trace",
+    "type": "Title reveal",
+    "category": "Kinetic Typography",
+    "description": "Scattered sparks lengthen into a glowing outline. A small flare crosses the finished letters.",
+    "tags": [
+      "title",
+      "sparks",
+      "outline",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "company": "XLN Audio",
+      "startFrame": 0,
+      "endFrame": 75,
+      "startSeconds": 0,
+      "endSeconds": 3.04,
+      "title": "Introducing RC-20 Retro Color v2"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 0,
+        "endFrame": 75,
+        "startSeconds": 0,
+        "endSeconds": 3.04,
+        "title": "Introducing RC-20 Retro Color v2"
+      }
+    ],
+    "appearance": [
+      "Neon",
+      "Typography"
+    ],
+    "motion": [
+      "Trace",
+      "Glow"
+    ],
+    "roles": [
+      "Opening title"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 89,
+    "posterFrame": 60,
+    "poster": "/component-previews/neon-title-trace.png",
+    "preview": "/components/neon-title-trace/",
+    "tier": "pro",
+    "clip": "/component-previews/neon-title-trace.mp4",
+    "useCases": [
+      "Draw a product name in sparks before a reveal"
+    ]
+  },
+  {
+    "id": "expanding-title-echoes",
+    "name": "Expanding Title Echoes",
+    "type": "Title echo",
+    "category": "Kinetic Typography",
+    "description": "A steady title sends successive outlines toward the viewer, moving through a palette as the outer letters pass the frame.",
+    "tags": [
+      "title",
+      "echo",
+      "outline",
+      "tunnel",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "company": "XLN Audio",
+      "startFrame": 76,
+      "endFrame": 156,
+      "startSeconds": 3.04,
+      "endSeconds": 6.28,
+      "title": "Introducing RC-20 Retro Color v2"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 76,
+        "endFrame": 156,
+        "startSeconds": 3.04,
+        "endSeconds": 6.28,
+        "title": "Introducing RC-20 Retro Color v2"
+      }
+    ],
+    "appearance": [
+      "Neon",
+      "Typography"
+    ],
+    "motion": [
+      "Repeat",
+      "Scale"
+    ],
+    "roles": [
+      "Product reveal"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 94,
+    "posterFrame": 55,
+    "poster": "/component-previews/expanding-title-echoes.png",
+    "preview": "/components/expanding-title-echoes/",
+    "tier": "pro",
+    "clip": "/component-previews/expanding-title-echoes.mp4",
+    "useCases": [
+      "Send successive outlines of a release number toward the viewer"
+    ]
+  },
+  {
+    "id": "concentric-echo-rings",
+    "name": "Concentric Echo Rings",
+    "type": "Animated background",
+    "category": "Backgrounds",
+    "description": "Fine rings of blue, amber and mint light expand in staggered waves over a grainy midnight sky.",
+    "tags": [
+      "concentric circles",
+      "expanding rings",
+      "ripples",
+      "echo",
+      "audio",
+      "retro",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "startFrame": 388,
+      "endFrame": 477,
+      "startSeconds": 15.52,
+      "endSeconds": 19.12,
+      "title": "Introducing RC-20 Retro Color v2",
+      "company": "XLN Audio"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 388,
+        "endFrame": 477,
+        "startSeconds": 15.52,
+        "endSeconds": 19.12,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      }
+    ],
+    "appearance": [
+      "Dark UI",
+      "Neon"
+    ],
+    "motion": [
+      "Expansion",
+      "Glow"
+    ],
+    "roles": [
+      "Background",
+      "Product reveal"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 90,
+    "posterFrame": 57,
+    "poster": "/component-previews/concentric-echo-rings.png",
+    "preview": "/components/concentric-echo-rings/",
+    "tier": "pro",
+    "clip": "/component-previews/concentric-echo-rings.mp4",
+    "useCases": [
+      "Send pulses of colored light behind an audio product reveal",
+      "Show a signal spreading from multiple points behind a title"
+    ]
+  },
+  {
+    "id": "spectrum-track-backdrop",
+    "name": "Spectrum Track Backdrop",
+    "type": "Animated background",
+    "category": "Backgrounds",
+    "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares.",
+    "tags": [
+      "rainbow",
+      "retro",
+      "perspective lanes",
+      "spectrum",
+      "vanishing point",
+      "pro"
+    ],
+    "source": {
+      "id": "3_OfReqFY5c",
+      "film": "Introducing RC-20 Retro Color v2",
+      "creator": "XLN Audio",
+      "page": "/films/3_OfReqFY5c/",
+      "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+      "startFrame": 1232,
+      "endFrame": 1406,
+      "startSeconds": 49.28,
+      "endSeconds": 56.28,
+      "title": "Introducing RC-20 Retro Color v2",
+      "company": "XLN Audio"
+    },
+    "sources": [
+      {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 1232,
+        "endFrame": 1406,
+        "startSeconds": 49.28,
+        "endSeconds": 56.28,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      }
+    ],
+    "appearance": [
+      "Dark UI",
+      "Gradient"
+    ],
+    "motion": [
+      "Perspective",
+      "Glow"
+    ],
+    "roles": [
+      "Background",
+      "Product reveal"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 175,
+    "posterFrame": 93,
+    "poster": "/component-previews/spectrum-track-backdrop.png",
+    "preview": "/components/spectrum-track-backdrop/",
+    "tier": "pro",
+    "clip": "/component-previews/spectrum-track-backdrop.mp4",
+    "useCases": [
+      "Hold a product roadmap title over a fan of colored lanes"
+    ]
+  },
+  {
     "id": "ascii-orbit-backdrop",
     "name": "ASCII Orbit Backdrop",
     "type": "Animated background",
