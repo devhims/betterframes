@@ -2837,22 +2837,6 @@
     "sha256": "d7ef2e1f829a6acf4088c32ef846bbd3392db0de659aa79ec15df145b6b06b93",
     "url": "https://media.betterframes.dev/component-previews/accelerating-phrase-headline.d7ef2e1f829a6acf4088.png"
   },
-  "/component-previews/afterglow-line-caption--centered.mp4": {
-    "fps": 25.0,
-    "frames": 97,
-    "sha256": "9513898ce5a13e73dd37345c43bc64db8f2085fd71c6d2aadcbfa1568823f4ac",
-    "url": "https://media.betterframes.dev/component-previews/afterglow-line-caption--centered.9513898ce5a13e73dd37.mp4"
-  },
-  "/component-previews/afterglow-line-caption.mp4": {
-    "fps": 25.0,
-    "frames": 48,
-    "sha256": "7282d1fe4e1bd97a1e0074094ead9a29ebc8a2a3500f5b01dbc5ad51e7af54a2",
-    "url": "https://media.betterframes.dev/component-previews/afterglow-line-caption.7282d1fe4e1bd97a1e00.mp4"
-  },
-  "/component-previews/afterglow-line-caption.png": {
-    "sha256": "a26fbfd39439804e75cac43f5c5211ba9fa270a93c0574247735fe0f8c4eeca0",
-    "url": "https://media.betterframes.dev/component-previews/afterglow-line-caption.a26fbfd39439804e75ca.png"
-  },
   "/component-previews/afternoon-results-notification.jpg": {
     "sha256": "e37f76ffc448043cb1fd6afb597ecd0b1a90afd84c9e0b0365472241c86b75e3",
     "url": "https://media.betterframes.dev/component-previews/afternoon-results-notification.e37f76ffc448043cb1fd.jpg"
@@ -3489,16 +3473,6 @@
     "sha256": "ad7ba0c112b3a738c9ce3c61b9e36c6bd1bfd2c1781d3566fd773ec499fadc65",
     "url": "https://media.betterframes.dev/component-previews/code-mode-glow-switch.ad7ba0c112b3a738c9ce.png"
   },
-  "/component-previews/codec-dropout-field.mp4": {
-    "fps": 25.0,
-    "frames": 199,
-    "sha256": "5f9c8050b741f5a91810577399cc44b1e4ea3fe16357a5bc3118d39b17dce2ed",
-    "url": "https://media.betterframes.dev/component-previews/codec-dropout-field.5f9c8050b741f5a91810.mp4"
-  },
-  "/component-previews/codec-dropout-field.png": {
-    "sha256": "efd98f5cb887ebe2080b448244bb49e0b44f1564d68ad6a2aacaeb55e252c355",
-    "url": "https://media.betterframes.dev/component-previews/codec-dropout-field.efd98f5cb887ebe2080b.png"
-  },
   "/component-previews/codex-chat-submission.jpg": {
     "sha256": "ce3dd02f77b17763d7eb5f00b9fb4a78095e8b46f2e09bf3fb1d9973dcc44b92",
     "url": "https://media.betterframes.dev/component-previews/codex-chat-submission.ce3dd02f77b17763d7eb.jpg"
@@ -3564,6 +3538,16 @@
   "/component-previews/composer-to-sent-message.png": {
     "sha256": "2cc4ace0e7dd71a54de1871f5de3a4d96de0d4ec291346a4094286d5ee60ee2e",
     "url": "https://media.betterframes.dev/component-previews/composer-to-sent-message.2cc4ace0e7dd71a54de1.png"
+  },
+  "/component-previews/concentric-echo-rings.mp4": {
+    "fps": 25.0,
+    "frames": 90,
+    "sha256": "909aff9fbfe80ad0359e119c356760b62caefde40fd55dc38f03550deb13998c",
+    "url": "https://media.betterframes.dev/component-previews/concentric-echo-rings.909aff9fbfe80ad0359e.mp4"
+  },
+  "/component-previews/concentric-echo-rings.png": {
+    "sha256": "5eb0a269a13cacfde3c58602bfa4163fbd9cc6618ae0f824b723dc4fc8b86459",
+    "url": "https://media.betterframes.dev/component-previews/concentric-echo-rings.5eb0a269a13cacfde3c5.png"
   },
   "/component-previews/concentric-ring-background.jpg": {
     "sha256": "cfa25d8b223013f946de0b3d9377d9e497321a8eb63aff7de9509be5e1e60d48",
@@ -5365,22 +5349,6 @@
     "sha256": "cad4bcc70e5cb4b82b0d50b208547fb14001953da6ee3c6ff3791655e343940d",
     "url": "https://media.betterframes.dev/component-previews/repeatable-run-replay.cad4bcc70e5cb4b82b0d.png"
   },
-  "/component-previews/repeating-word-caption--color.mp4": {
-    "fps": 25.0,
-    "frames": 97,
-    "sha256": "d439282a7f2d236b9a0db6f767830e74e3b92170d254bc9c0eab22ac38a239b5",
-    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption--color.d439282a7f2d236b9a0d.mp4"
-  },
-  "/component-previews/repeating-word-caption.mp4": {
-    "fps": 25.0,
-    "frames": 102,
-    "sha256": "360ebf7f4e85e46b253350cfc2308fc903c5b14c7a486eb77cc8bb7aedbf29fe",
-    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption.360ebf7f4e85e46b2533.mp4"
-  },
-  "/component-previews/repeating-word-caption.png": {
-    "sha256": "5930873c56f2a6360ce9c6705508e37aeb86d9e7e8f1667342102e0533f596bc",
-    "url": "https://media.betterframes.dev/component-previews/repeating-word-caption.5930873c56f2a6360ce9.png"
-  },
   "/component-previews/research-feature-card-grid.jpg": {
     "sha256": "053f69ddff26ec5e46a0c3c8768a7e57e0228a8413c403719d90379dc9175ade",
     "url": "https://media.betterframes.dev/component-previews/research-feature-card-grid.053f69ddff26ec5e46a0.jpg"
@@ -5440,16 +5408,6 @@
     "frames": 201,
     "sha256": "33d0f6750905f313f3a6af87e2a61f7ba188491b229f34ce476f382d94834b37",
     "url": "https://media.betterframes.dev/component-previews/rising-sequencer-columns.33d0f6750905f313f3a6.mp4"
-  },
-  "/component-previews/rolling-feature-caption.mp4": {
-    "fps": 25.0,
-    "frames": 146,
-    "sha256": "cd1a586390cf7c60d9f7576da0fd369919fa958773ed6958137729d79344f615",
-    "url": "https://media.betterframes.dev/component-previews/rolling-feature-caption.cd1a586390cf7c60d9f7.mp4"
-  },
-  "/component-previews/rolling-feature-caption.png": {
-    "sha256": "b1b12eade63b44dcb408bae9d61af060f033d95f8b6cbe47fd88875e2003312e",
-    "url": "https://media.betterframes.dev/component-previews/rolling-feature-caption.b1b12eade63b44dcb408.png"
   },
   "/component-previews/rolling-word-headline.mp4": {
     "fps": 59.94005994005994,
@@ -5666,12 +5624,6 @@
     "frames": 135,
     "sha256": "54d7989f288c4c04ed7408e78f6cb5be11c84e80bd18f3c452748a93d88f812d",
     "url": "https://media.betterframes.dev/component-previews/sliding-tab-indicator.54d7989f288c4c04ed74.mp4"
-  },
-  "/component-previews/spectrum-track-backdrop--stripes.mp4": {
-    "fps": 25.0,
-    "frames": 333,
-    "sha256": "d4c572bc2d8b9862b3df63ac4fad1a24236b48f3294805fcd5a34950204024d1",
-    "url": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop--stripes.d4c572bc2d8b9862b3df.mp4"
   },
   "/component-previews/spectrum-track-backdrop.mp4": {
     "fps": 25.0,

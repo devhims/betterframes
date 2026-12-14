@@ -28631,17 +28631,18 @@
       ]
     },
     {
-      "id": "repeating-word-caption",
-      "name": "Repeating Word Caption",
-      "type": "Word Reveal",
-      "category": "Kinetic Typography",
-      "description": "A lead phrase lights up word by word. The final word repeats across a line break at regular intervals, then the phrase cools to blue and fades. For captions without a repeated word, use Afterglow Line Caption.",
+      "id": "concentric-echo-rings",
+      "name": "Concentric Echo Rings",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Fine rings of blue, amber and mint light expand in staggered waves over a grainy midnight sky.",
       "tags": [
+        "concentric circles",
+        "expanding rings",
+        "ripples",
         "echo",
-        "repetition",
-        "line break",
-        "caption",
-        "overlay",
+        "audio",
+        "retro",
         "pro"
       ],
       "source": {
@@ -28650,9 +28651,9 @@
         "creator": "XLN Audio",
         "page": "/films/3_OfReqFY5c/",
         "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 376,
+        "startFrame": 388,
         "endFrame": 477,
-        "startSeconds": 15.04,
+        "startSeconds": 15.52,
         "endSeconds": 19.12,
         "title": "Introducing RC-20 Retro Color v2",
         "company": "XLN Audio"
@@ -28664,273 +28665,37 @@
           "creator": "XLN Audio",
           "page": "/films/3_OfReqFY5c/",
           "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-          "startFrame": 376,
+          "startFrame": 388,
           "endFrame": 477,
-          "startSeconds": 15.04,
+          "startSeconds": 15.52,
           "endSeconds": 19.12,
           "title": "Introducing RC-20 Retro Color v2",
           "company": "XLN Audio"
         }
       ],
       "appearance": [
-        "Typography",
+        "Dark UI",
+        "Neon"
+      ],
+      "motion": [
+        "Expansion",
         "Glow"
       ],
-      "motion": [
-        "Stagger",
-        "Repeat",
-        "Fade"
-      ],
       "roles": [
-        "Feature reveal",
-        "Caption"
+        "Background",
+        "Product reveal"
       ],
       "format": "canvas",
       "fps": 25,
-      "frames": 102,
-      "posterFrame": 58,
-      "poster": "https://media.betterframes.dev/component-previews/repeating-word-caption.5930873c56f2a6360ce9.png",
-      "preview": "/components/repeating-word-caption/",
+      "frames": 90,
+      "posterFrame": 57,
+      "poster": "https://media.betterframes.dev/component-previews/concentric-echo-rings.5eb0a269a13cacfde3c5.png",
+      "preview": "/components/concentric-echo-rings/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption.360ebf7f4e85e46b2533.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/concentric-echo-rings.909aff9fbfe80ad0359e.mp4",
       "useCases": [
-        "Give a repeating chorus or a loop control its own rhythmic caption"
-      ],
-      "presets": [
-        {
-          "id": "echo",
-          "name": "Now with echo",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption.360ebf7f4e85e46b2533.mp4"
-        },
-        {
-          "id": "color",
-          "name": "Color worth repeating",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/repeating-word-caption--color.d439282a7f2d236b9a0d.mp4",
-          "frames": 97,
-          "source": {
-            "startFrame": 478,
-            "endFrame": 574,
-            "startSeconds": 19.12,
-            "endSeconds": 23
-          }
-        }
-      ]
-    },
-    {
-      "id": "afterglow-line-caption",
-      "name": "Afterglow Line Caption",
-      "type": "Caption reveal",
-      "category": "Kinetic Typography",
-      "description": "Each line arrives as a blue afterglow, then lights warm white on its own cue. Stack short lines beside a product or center a longer two-line caption.",
-      "tags": [
-        "caption",
-        "afterglow",
-        "line by line",
-        "stacked",
-        "overlay",
-        "pro"
-      ],
-      "source": {
-        "id": "3_OfReqFY5c",
-        "film": "Introducing RC-20 Retro Color v2",
-        "creator": "XLN Audio",
-        "page": "/films/3_OfReqFY5c/",
-        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 268,
-        "endFrame": 315,
-        "startSeconds": 10.72,
-        "endSeconds": 12.64,
-        "title": "Introducing RC-20 Retro Color v2",
-        "company": "XLN Audio"
-      },
-      "sources": [
-        {
-          "id": "3_OfReqFY5c",
-          "film": "Introducing RC-20 Retro Color v2",
-          "creator": "XLN Audio",
-          "page": "/films/3_OfReqFY5c/",
-          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-          "startFrame": 268,
-          "endFrame": 315,
-          "startSeconds": 10.72,
-          "endSeconds": 12.64,
-          "title": "Introducing RC-20 Retro Color v2",
-          "company": "XLN Audio"
-        }
-      ],
-      "appearance": [
-        "Typography",
-        "Glow"
-      ],
-      "motion": [
-        "Stagger",
-        "Fade"
-      ],
-      "roles": [
-        "Caption"
-      ],
-      "format": "canvas",
-      "fps": 25,
-      "frames": 48,
-      "posterFrame": 24,
-      "poster": "https://media.betterframes.dev/component-previews/afterglow-line-caption.a26fbfd39439804e75ca.png",
-      "preview": "/components/afterglow-line-caption/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/afterglow-line-caption.7282d1fe4e1bd97a1e00.mp4",
-      "useCases": [
-        "Light a short product claim line by line beside a hero shot"
-      ],
-      "presets": [
-        {
-          "id": "stacked",
-          "name": "Stacked",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/afterglow-line-caption.7282d1fe4e1bd97a1e00.mp4"
-        },
-        {
-          "id": "centered",
-          "name": "Centered lines",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/afterglow-line-caption--centered.9513898ce5a13e73dd37.mp4",
-          "frames": 97,
-          "source": {
-            "startFrame": 585,
-            "endFrame": 681,
-            "startSeconds": 23.4,
-            "endSeconds": 27.28
-          }
-        }
-      ]
-    },
-    {
-      "id": "codec-dropout-field",
-      "name": "Codec Dropout Field",
-      "type": "Footage effect",
-      "category": "Transitions & Effects",
-      "description": "Break a rendered frame into displaced color channels and rippling vertical static. Draw over fresh footage each frame or supply a CanvasImageSource. Set protectedWidth to zero to affect the entire image.",
-      "tags": [
-        "signal damage",
-        "codec",
-        "VHS",
-        "scan noise",
-        "glitch",
-        "center slot",
-        "pro"
-      ],
-      "source": {
-        "id": "3_OfReqFY5c",
-        "film": "Introducing RC-20 Retro Color v2",
-        "creator": "XLN Audio",
-        "page": "/films/3_OfReqFY5c/",
-        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "startFrame": 797,
-        "endFrame": 995,
-        "startSeconds": 31.88,
-        "endSeconds": 39.84,
-        "title": "Introducing RC-20 Retro Color v2",
-        "company": "XLN Audio"
-      },
-      "sources": [
-        {
-          "id": "3_OfReqFY5c",
-          "film": "Introducing RC-20 Retro Color v2",
-          "creator": "XLN Audio",
-          "page": "/films/3_OfReqFY5c/",
-          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-          "startFrame": 797,
-          "endFrame": 995,
-          "startSeconds": 31.88,
-          "endSeconds": 39.84,
-          "title": "Introducing RC-20 Retro Color v2",
-          "company": "XLN Audio"
-        }
-      ],
-      "appearance": [
-        "Texture",
-        "Dark UI"
-      ],
-      "motion": [
-        "Distort",
-        "Pulse"
-      ],
-      "roles": [
-        "Footage treatment"
-      ],
-      "format": "canvas",
-      "fps": 25,
-      "frames": 199,
-      "posterFrame": 164,
-      "poster": "https://media.betterframes.dev/component-previews/codec-dropout-field.efd98f5cb887ebe2080b.png",
-      "preview": "/components/codec-dropout-field/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/codec-dropout-field.5f9c8050b741f5a91810.mp4",
-      "useCases": [
-        "Distort footage and captions while protecting a central product or meter"
-      ]
-    },
-    {
-      "id": "rolling-feature-caption",
-      "name": "Rolling Feature Caption",
-      "type": "Text sequence",
-      "category": "Kinetic Typography",
-      "description": "A fixed lead-in makes room for a vertical reel of features. Several readable holds accelerate into a blur before the last feature lands.",
-      "tags": [
-        "caption",
-        "feature list",
-        "vertical reel",
-        "pro"
-      ],
-      "source": {
-        "id": "3_OfReqFY5c",
-        "film": "Introducing RC-20 Retro Color v2",
-        "creator": "XLN Audio",
-        "page": "/films/3_OfReqFY5c/",
-        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-        "company": "XLN Audio",
-        "startFrame": 1204,
-        "endFrame": 1349,
-        "startSeconds": 48.16,
-        "endSeconds": 54,
-        "title": "Introducing RC-20 Retro Color v2"
-      },
-      "sources": [
-        {
-          "id": "3_OfReqFY5c",
-          "film": "Introducing RC-20 Retro Color v2",
-          "creator": "XLN Audio",
-          "page": "/films/3_OfReqFY5c/",
-          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
-          "company": "XLN Audio",
-          "startFrame": 1204,
-          "endFrame": 1349,
-          "startSeconds": 48.16,
-          "endSeconds": 54,
-          "title": "Introducing RC-20 Retro Color v2"
-        }
-      ],
-      "appearance": [
-        "Typography",
-        "Glow"
-      ],
-      "motion": [
-        "Roll",
-        "Stagger"
-      ],
-      "roles": [
-        "Overlay"
-      ],
-      "format": "canvas",
-      "fps": 25,
-      "frames": 146,
-      "posterFrame": 117,
-      "poster": "https://media.betterframes.dev/component-previews/rolling-feature-caption.b1b12eade63b44dcb408.png",
-      "preview": "/components/rolling-feature-caption/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/rolling-feature-caption.cd1a586390cf7c60d9f7.mp4",
-      "useCases": [
-        "Spin through a list of release highlights before landing on the final feature"
+        "Send pulses of colored light behind an audio product reveal",
+        "Show a signal spreading from multiple points behind a title"
       ]
     },
     {
@@ -28938,7 +28703,7 @@
       "name": "Spectrum Track Backdrop",
       "type": "Animated background",
       "category": "Backgrounds",
-      "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares. Switch to diagonal bands for a closing card.",
+      "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares.",
       "tags": [
         "rainbow",
         "retro",
@@ -28997,27 +28762,6 @@
       "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.af3f4cff9a355c26f1b7.mp4",
       "useCases": [
         "Hold a product roadmap title over a fan of colored lanes"
-      ],
-      "presets": [
-        {
-          "id": "bend",
-          "name": "Spectrum bend",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.af3f4cff9a355c26f1b7.mp4"
-        },
-        {
-          "id": "stripes",
-          "name": "End-card stripes",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop--stripes.d4c572bc2d8b9862b3df.mp4",
-          "frames": 333,
-          "source": {
-            "startFrame": 1415,
-            "endFrame": 1747,
-            "startSeconds": 56.6,
-            "endSeconds": 69.92
-          }
-        }
       ]
     }
   ]

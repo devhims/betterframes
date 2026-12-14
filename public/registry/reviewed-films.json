@@ -353,10 +353,7 @@
     "components": [
       "neon-title-trace",
       "expanding-title-echoes",
-      "repeating-word-caption",
-      "afterglow-line-caption",
-      "codec-dropout-field",
-      "rolling-feature-caption",
+      "concentric-echo-rings",
       "spectrum-track-backdrop"
     ]
   },

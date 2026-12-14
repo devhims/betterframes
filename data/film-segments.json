@@ -1183,11 +1183,9 @@
       {
         "start": 10.72,
         "end": 12.64,
-        "name": "Afterglow Line Caption",
-        "decision": "Built",
-        "note": "Three lines light up in sequence beside the product. The stack cools to blue before clearing.",
-        "preview": "/components/afterglow-line-caption/",
-        "pick": true
+        "name": "Stacked product claim",
+        "decision": "Context",
+        "note": "The copy lights up next to the product."
       },
       {
         "start": 12.64,
@@ -1199,11 +1197,9 @@
       {
         "start": 12.72,
         "end": 14.84,
-        "name": "Afterglow Line Caption · More shades",
-        "decision": "Reuse",
-        "note": "The stacked caption again, with “More / shades to / draw with.”, left 399, cues 2, 7 and 16, and hold 44. The default preset reproduces it with those props.",
-        "preview": "/components/afterglow-line-caption/",
-        "pick": true
+        "name": "Second product claim",
+        "decision": "Context",
+        "note": "Another line-by-line reveal accompanies the rack."
       },
       {
         "start": 14.84,
@@ -1214,22 +1210,27 @@
       },
       {
         "start": 15.04,
+        "end": 15.52,
+        "name": "Echo controls",
+        "decision": "Context",
+        "note": "Faint arcs carry over as the echo controls move into view."
+      },
+      {
+        "start": 15.52,
         "end": 19.12,
-        "name": "Repeating Word Caption",
+        "name": "Concentric Echo Rings",
         "decision": "Built",
-        "note": "Repeated words keep their positions as the caption fills its second line, cools and fades.",
-        "preview": "/components/repeating-word-caption/",
+        "note": "Blue and amber circles spread out on the left as green pulses rise on the right. The circles continue behind the rack and caption in the original shot.",
+        "preview": "/components/concentric-echo-rings/",
         "pick": true,
-        "editorialUse": "Give a repeating chorus or a loop control its own rhythmic caption"
+        "editorialUse": "Send pulses of colored light behind an audio product reveal"
       },
       {
         "start": 19.12,
         "end": 23,
-        "name": "Repeating Word Caption · Color worth repeating",
-        "decision": "Built preset",
-        "note": "The words light up in sequence. Colored outlines of the last word expand behind the caption.",
-        "preview": "/components/repeating-word-caption/?preset=color",
-        "pick": true
+        "name": "Color worth repeating",
+        "decision": "Context",
+        "note": "The final word echoes behind the foreground copy."
       },
       {
         "start": 23.0,
@@ -1241,11 +1242,9 @@
       {
         "start": 23.4,
         "end": 27.28,
-        "name": "Afterglow Line Caption · Centered lines",
-        "decision": "Built preset",
-        "note": "The centered preset: each line glows blue, then warm white. The second line follows on its own cue in the same position over different footage.",
-        "preview": "/components/afterglow-line-caption/?preset=centered",
-        "pick": true
+        "name": "Centered feature text",
+        "decision": "Context",
+        "note": "Two lines of copy introduce the next control."
       },
       {
         "start": 27.28,
@@ -1264,12 +1263,9 @@
       {
         "start": 31.88,
         "end": 39.84,
-        "name": "Codec Dropout Field",
-        "decision": "Built",
-        "note": "The footage and letters break into displaced color channels and static. The protected strip can move or be disabled.",
-        "preview": "/components/codec-dropout-field/",
-        "pick": true,
-        "editorialUse": "Distort footage and captions while protecting a central product or meter"
+        "name": "Codec demonstration",
+        "decision": "Context",
+        "note": "The demo breaks up the footage to illustrate the codec controls."
       },
       {
         "start": 39.84,
@@ -1281,12 +1277,9 @@
       {
         "start": 48.16,
         "end": 54,
-        "name": "Rolling Feature Caption",
-        "decision": "Built",
-        "note": "Features roll past a fixed lead-in, speeding up before the last feature settles.",
-        "preview": "/components/rolling-feature-caption/",
-        "pick": true,
-        "editorialUse": "Spin through a list of release highlights before landing on the final feature"
+        "name": "Feature list",
+        "decision": "Context",
+        "note": "Names of features roll by above the moving tracks."
       },
       {
         "start": 49.28,
@@ -1308,11 +1301,9 @@
       {
         "start": 56.6,
         "end": 69.92,
-        "name": "Spectrum Track Backdrop · End-card stripes",
-        "decision": "Built preset",
-        "note": "A subtle push on diagonal bands of light frames the end card. Replace the lettering and product in the foreground separately.",
-        "preview": "/components/spectrum-track-backdrop/?preset=stripes",
-        "pick": true
+        "name": "End card",
+        "decision": "Context",
+        "note": "The diagonal bands hold nearly still beneath the product name."
       }
     ]
   }
