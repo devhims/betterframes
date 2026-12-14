@@ -2619,6 +2619,7 @@
   "app-strip-to-add": {
     "props": {
       "apps": "string[]",
+      "caption": "string",
       "selected": "string",
       "button": "string",
       "host": "string",
@@ -2635,15 +2636,21 @@
   "document-summary-and-status": {
     "props": {
       "title": "string",
+      "author": "string",
+      "owner": "string",
+      "editor": "string",
       "request": "string",
       "summary": "string",
-      "author": "string",
       "fields": "string[][]",
       "statuses": "string[]",
       "selected": "number",
       "accent": "string",
       "paper": "string",
       "ink": "string",
+      "goals": "string[]",
+      "milestones": "string[][]",
+      "multiline": "boolean",
+      "preset": "\"summary\" | \"multiline\"",
       "frame": "number",
       "className": "string"
     },
@@ -2657,12 +2664,14 @@
       "label": "string",
       "large": "number",
       "small": "number",
+      "range": "number",
       "steps": "number",
       "monochrome": "boolean",
       "strength": "number",
       "accent": "string",
       "background": "string",
       "images": "{}",
+      "request": "string",
       "frame": "number",
       "className": "string"
     },
@@ -2674,11 +2683,12 @@
     "props": {
       "title": "string",
       "revision": "string",
-      "updates": "string[]",
       "report": "string",
       "accent": "string",
       "images": "{}",
+      "request": "string",
       "changes": "{ text: string; region: number[]; }[]",
+      "updates": "string[]",
       "frame": "number",
       "className": "string"
     },
@@ -2693,6 +2703,64 @@
       "ink": "string",
       "selection": "string",
       "background": "string",
+      "transparent": "boolean",
+      "collaborator": "string",
+      "closingMark": "string",
+      "size": "number",
+      "selectAt": "number",
+      "changeAt": "number",
+      "interval": "number",
+      "clearAt": "number",
+      "departAt": "number",
+      "eraseAt": "number",
+      "entrance": "number",
+      "preset": "\"collaborator\" | \"cursor\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "symbol-to-wordmark": {
+    "props": {
+      "brand": "string",
+      "symbol": "string",
+      "accent": "string",
+      "ink": "string",
+      "background": "string",
+      "images": "{}",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "tile-to-workspace": {
+    "props": {
+      "mode": "string",
+      "service": "string",
+      "title": "string",
+      "apps": "string[]",
+      "showPointer": "boolean",
+      "pointerUntil": "number",
+      "background": "string",
+      "images": "{}",
+      "preset": "\"open\" | \"return\" | \"photo\" | \"sheet\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "workspace-carousel": {
+    "props": {
+      "background": "string",
+      "radius": "number",
+      "images": "{}",
+      "showPointer": "boolean",
       "frame": "number",
       "className": "string"
     },

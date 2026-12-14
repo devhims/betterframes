@@ -900,7 +900,10 @@
       "dither-size-scrub",
       "document-summary-and-status",
       "revision-sheet-highlights",
-      "selected-verb-headline"
+      "selected-verb-headline",
+      "workspace-carousel",
+      "tile-to-workspace",
+      "symbol-to-wordmark"
     ]
   },
   {

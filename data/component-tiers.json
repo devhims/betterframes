@@ -450,5 +450,8 @@
   "document-summary-and-status": "pro",
   "dither-size-scrub": "pro",
   "revision-sheet-highlights": "pro",
-  "selected-verb-headline": "pro"
+  "selected-verb-headline": "pro",
+  "symbol-to-wordmark": "pro",
+  "tile-to-workspace": "pro",
+  "workspace-carousel": "pro"
 }

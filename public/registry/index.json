@@ -30074,7 +30074,7 @@
       "name": "App Strip to Add",
       "type": "Integration reveal",
       "category": "Product UI & Devices",
-      "description": "A scrolling strip of integrations bends around an Add control. The icons collapse, a click scatters small colored marks and the selected app tile takes their place.",
+      "description": "A scrolling strip of integrations bends around an Add control. The icons fly outward, a click scatters small colored marks and the selected app tile takes their place.",
       "tags": [
         "app integrations",
         "add button",
@@ -30117,7 +30117,7 @@
       "motion": [
         "Scroll",
         "Orbit",
-        "Collapse"
+        "Expand"
       ],
       "roles": [
         "Feature reveal",
@@ -30126,11 +30126,11 @@
       "format": "canvas",
       "fps": 24,
       "frames": 270,
-      "posterFrame": 169,
-      "poster": "https://media.betterframes.dev/component-previews/app-strip-to-add.67ddd40c6a6d70d5c065.png",
+      "posterFrame": 120,
+      "poster": "https://media.betterframes.dev/component-previews/app-strip-to-add.f05f0df2443cf63050a3.png",
       "preview": "/components/app-strip-to-add/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/app-strip-to-add.574fc109465d45999198.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/app-strip-to-add.4238f467c718d4768334.mp4",
       "useCases": [
         "Demonstrate connecting one tool from a collection of available integrations"
       ]
@@ -30156,9 +30156,9 @@
         "page": "/films/Gy1jSeSzAhk/",
         "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
         "startFrame": 682,
-        "endFrame": 803,
+        "endFrame": 764,
         "startSeconds": 28.416666666666668,
-        "endSeconds": 33.5,
+        "endSeconds": 31.875,
         "title": "Your apps have moved into Claude",
         "company": "Anthropic"
       },
@@ -30170,9 +30170,9 @@
           "page": "/films/Gy1jSeSzAhk/",
           "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
           "startFrame": 682,
-          "endFrame": 803,
+          "endFrame": 764,
           "startSeconds": 28.416666666666668,
-          "endSeconds": 33.5,
+          "endSeconds": 31.875,
           "title": "Your apps have moved into Claude",
           "company": "Anthropic"
         }
@@ -30192,12 +30192,12 @@
       "format": "canvas",
       "placeholderImages": true,
       "fps": 24,
-      "frames": 122,
+      "frames": 83,
       "posterFrame": 60,
-      "poster": "https://media.betterframes.dev/component-previews/dither-size-scrub.615a1bd7dcc8d8857b60.png",
+      "poster": "https://media.betterframes.dev/component-previews/dither-size-scrub.20d736638dfb8d42b05a.png",
       "preview": "/components/dither-size-scrub/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/dither-size-scrub.4350b57788207610afb4.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/dither-size-scrub.ae099e626599585a21b9.mp4",
       "useCases": [
         "Show how dot spacing changes the finish of a portrait or print proof"
       ]
@@ -30221,10 +30221,10 @@
         "creator": "Anthropic",
         "page": "/films/Gy1jSeSzAhk/",
         "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-        "startFrame": 329,
-        "endFrame": 542,
-        "startSeconds": 13.708333333333334,
-        "endSeconds": 22.625,
+        "startFrame": 325,
+        "endFrame": 536,
+        "startSeconds": 13.541666666666666,
+        "endSeconds": 22.375,
         "title": "Your apps have moved into Claude",
         "company": "Anthropic"
       },
@@ -30235,10 +30235,10 @@
           "creator": "Anthropic",
           "page": "/films/Gy1jSeSzAhk/",
           "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-          "startFrame": 329,
-          "endFrame": 542,
-          "startSeconds": 13.708333333333334,
-          "endSeconds": 22.625,
+          "startFrame": 325,
+          "endFrame": 536,
+          "startSeconds": 13.541666666666666,
+          "endSeconds": 22.375,
           "title": "Your apps have moved into Claude",
           "company": "Anthropic"
         }
@@ -30258,14 +30258,40 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 214,
-      "posterFrame": 139,
-      "poster": "https://media.betterframes.dev/component-previews/document-summary-and-status.14d6d6ff970d931e2bba.png",
+      "frames": 212,
+      "posterFrame": 181,
+      "poster": "https://media.betterframes.dev/component-previews/document-summary-and-status.71138ee951401e78d1cc.png",
       "preview": "/components/document-summary-and-status/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.02f2ff86ad76db35c3c7.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.71f75e9ea29d07b8d1c5.mp4",
       "useCases": [
         "Show an assistant inserting a project summary before a reviewer changes the document status"
+      ],
+      "presets": [
+        {
+          "id": "summary",
+          "name": "Live document",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.71f75e9ea29d07b8d1c5.mp4"
+        },
+        {
+          "id": "multiline",
+          "name": "Multiline review request",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status--multiline.a2cc45f83bb4a6ce4035.mp4",
+          "frames": 119,
+          "source": {
+            "id": "Gy1jSeSzAhk",
+            "film": "Your apps have moved into Claude",
+            "creator": "Anthropic",
+            "page": "/films/Gy1jSeSzAhk/",
+            "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+            "startFrame": 866,
+            "endFrame": 984,
+            "startSeconds": 36.083333333333336,
+            "endSeconds": 41.041666666666664
+          }
+        }
       ]
     },
     {
@@ -30288,10 +30314,10 @@
         "creator": "Anthropic",
         "page": "/films/Gy1jSeSzAhk/",
         "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-        "startFrame": 980,
-        "endFrame": 1167,
-        "startSeconds": 40.833333333333336,
-        "endSeconds": 48.666666666666664,
+        "startFrame": 985,
+        "endFrame": 1144,
+        "startSeconds": 41.041666666666664,
+        "endSeconds": 47.708333333333336,
         "title": "Your apps have moved into Claude",
         "company": "Anthropic"
       },
@@ -30302,10 +30328,10 @@
           "creator": "Anthropic",
           "page": "/films/Gy1jSeSzAhk/",
           "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-          "startFrame": 980,
-          "endFrame": 1167,
-          "startSeconds": 40.833333333333336,
-          "endSeconds": 48.666666666666664,
+          "startFrame": 985,
+          "endFrame": 1144,
+          "startSeconds": 41.041666666666664,
+          "endSeconds": 47.708333333333336,
           "title": "Your apps have moved into Claude",
           "company": "Anthropic"
         }
@@ -30325,12 +30351,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 188,
-      "posterFrame": 108,
-      "poster": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.e11a04940e0cde930ec8.png",
+      "frames": 160,
+      "posterFrame": 149,
+      "poster": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.7364c933dfbc3eca2547.png",
       "preview": "/components/revision-sheet-highlights/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.50ac45f6a76172498e80.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.2216be01753096626f3f.mp4",
       "useCases": [
         "Present a board proof with the revised regions and a corresponding list of changes"
       ]
@@ -30355,10 +30381,10 @@
         "creator": "Anthropic",
         "page": "/films/Gy1jSeSzAhk/",
         "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-        "startFrame": 1253,
-        "endFrame": 1356,
-        "startSeconds": 52.208333333333336,
-        "endSeconds": 56.541666666666664,
+        "startFrame": 1245,
+        "endFrame": 1359,
+        "startSeconds": 51.875,
+        "endSeconds": 56.666666666666664,
         "title": "Your apps have moved into Claude",
         "company": "Anthropic"
       },
@@ -30369,10 +30395,10 @@
           "creator": "Anthropic",
           "page": "/films/Gy1jSeSzAhk/",
           "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-          "startFrame": 1253,
-          "endFrame": 1356,
-          "startSeconds": 52.208333333333336,
-          "endSeconds": 56.541666666666664,
+          "startFrame": 1245,
+          "endFrame": 1359,
+          "startSeconds": 51.875,
+          "endSeconds": 56.666666666666664,
           "title": "Your apps have moved into Claude",
           "company": "Anthropic"
         }
@@ -30391,14 +30417,305 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 104,
+      "frames": 115,
       "posterFrame": 52,
-      "poster": "https://media.betterframes.dev/component-previews/selected-verb-headline.f35511055e075a755d5c.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-verb-headline.683f328c30bd18e6de2d.png",
       "preview": "/components/selected-verb-headline/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.846e8756ba1e9ca07306.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.ea95230458890bfb71d4.mp4",
       "useCases": [
         "Cycle through audience actions while keeping the rest of a campaign headline readable"
+      ],
+      "presets": [
+        {
+          "id": "cursor",
+          "name": "Selection cursor",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.ea95230458890bfb71d4.mp4"
+        },
+        {
+          "id": "collaborator",
+          "name": "Collaborator cursor",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline--collaborator.7d91911152202a59de5d.mp4",
+          "frames": 169,
+          "source": {
+            "id": "YUYeHMsqbmY",
+            "film": "Introducing Claude Meetings",
+            "creator": "Anthropic",
+            "page": "/films/YUYeHMsqbmY/",
+            "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+            "startFrame": 1249,
+            "endFrame": 1417,
+            "startSeconds": 52.041666666666664,
+            "endSeconds": 59.083333333333336
+          }
+        }
+      ]
+    },
+    {
+      "id": "symbol-to-wordmark",
+      "name": "Symbol to Wordmark",
+      "type": "Brand end card",
+      "category": "Logos & Identity",
+      "description": "A small brand symbol opens out and shifts left, revealing the name from behind it as the lockup centers.",
+      "tags": [
+        "brand",
+        "logo",
+        "symbol",
+        "wordmark",
+        "end card",
+        "pro"
+      ],
+      "source": {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 1360,
+        "endFrame": 1442,
+        "startSeconds": 56.666666666666664,
+        "endSeconds": 60.125,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "Gy1jSeSzAhk",
+          "film": "Your apps have moved into Claude",
+          "creator": "Anthropic",
+          "page": "/films/Gy1jSeSzAhk/",
+          "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+          "startFrame": 1360,
+          "endFrame": 1442,
+          "startSeconds": 56.666666666666664,
+          "endSeconds": 60.125,
+          "title": "Your apps have moved into Claude",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Minimal"
+      ],
+      "motion": [
+        "Scale",
+        "Reveal",
+        "Slide"
+      ],
+      "roles": [
+        "Outro",
+        "Brand reveal"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 54,
+      "posterFrame": 39,
+      "poster": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.ca7eac9f008fc6ceb164.png",
+      "preview": "/components/symbol-to-wordmark/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.f208c835a4274ea41bf3.mp4",
+      "useCases": [
+        "Grow a brand symbol and slide it aside to reveal a centered wordmark"
+      ]
+    },
+    {
+      "id": "tile-to-workspace",
+      "name": "Tile to Workspace",
+      "type": "App transition",
+      "category": "Product UI & Devices",
+      "description": "A service badge peels off a growing window. Reverse the move into a travelling app row or open the next app from the strip.",
+      "tags": [
+        "tile",
+        "workspace",
+        "app switch",
+        "strip",
+        "open app",
+        "close app",
+        "pro"
+      ],
+      "source": {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 270,
+        "endFrame": 324,
+        "startSeconds": 11.25,
+        "endSeconds": 13.541666666666666,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "Gy1jSeSzAhk",
+          "film": "Your apps have moved into Claude",
+          "creator": "Anthropic",
+          "page": "/films/Gy1jSeSzAhk/",
+          "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+          "startFrame": 270,
+          "endFrame": 324,
+          "startSeconds": 11.25,
+          "endSeconds": 13.541666666666666,
+          "title": "Your apps have moved into Claude",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Light UI",
+        "App icons"
+      ],
+      "motion": [
+        "Reveal",
+        "Expand",
+        "Fold"
+      ],
+      "roles": [
+        "Transition",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 55,
+      "posterFrame": 15,
+      "poster": "https://media.betterframes.dev/component-previews/tile-to-workspace.7c8ce00993629a5abebd.png",
+      "preview": "/components/tile-to-workspace/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace.42cf3d950dc8635e82b4.mp4",
+      "useCases": [
+        "Open a service icon into a live workspace and fold the workspace back into an app strip"
+      ],
+      "presets": [
+        {
+          "id": "open",
+          "name": "Open workspace",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace.42cf3d950dc8635e82b4.mp4"
+        },
+        {
+          "id": "return",
+          "name": "Return to strip",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--return.dc5a688c88362608d7b2.mp4",
+          "frames": 29,
+          "source": {
+            "id": "Gy1jSeSzAhk",
+            "film": "Your apps have moved into Claude",
+            "creator": "Anthropic",
+            "page": "/films/Gy1jSeSzAhk/",
+            "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+            "startFrame": 537,
+            "endFrame": 565,
+            "startSeconds": 22.375,
+            "endSeconds": 23.583333333333332
+          }
+        },
+        {
+          "id": "photo",
+          "name": "Open photo",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--photo.e1dec2a41a69a2553ae6.mp4",
+          "frames": 58,
+          "source": {
+            "id": "Gy1jSeSzAhk",
+            "film": "Your apps have moved into Claude",
+            "creator": "Anthropic",
+            "page": "/films/Gy1jSeSzAhk/",
+            "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+            "startFrame": 566,
+            "endFrame": 623,
+            "startSeconds": 23.583333333333332,
+            "endSeconds": 26
+          }
+        },
+        {
+          "id": "sheet",
+          "name": "Fold sheet and sweep",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--sheet.d7fdd5a1d3402b2dc80c.mp4",
+          "frames": 110,
+          "source": {
+            "id": "Gy1jSeSzAhk",
+            "film": "Your apps have moved into Claude",
+            "creator": "Anthropic",
+            "page": "/films/Gy1jSeSzAhk/",
+            "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+            "startFrame": 1145,
+            "endFrame": 1254,
+            "startSeconds": 47.708333333333336,
+            "endSeconds": 52.291666666666664
+          }
+        }
+      ]
+    },
+    {
+      "id": "workspace-carousel",
+      "name": "Workspace Carousel",
+      "type": "Window transition",
+      "category": "Product UI & Devices",
+      "description": "Pull back from one workspace, slide two rounded windows across the stage and fill the frame with the next workspace.",
+      "tags": [
+        "carousel",
+        "swap apps",
+        "two clips",
+        "window switch",
+        "pro"
+      ],
+      "source": {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 765,
+        "endFrame": 833,
+        "startSeconds": 31.875,
+        "endSeconds": 34.75,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "Gy1jSeSzAhk",
+          "film": "Your apps have moved into Claude",
+          "creator": "Anthropic",
+          "page": "/films/Gy1jSeSzAhk/",
+          "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+          "startFrame": 765,
+          "endFrame": 833,
+          "startSeconds": 31.875,
+          "endSeconds": 34.75,
+          "title": "Your apps have moved into Claude",
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Light UI",
+        "Windows"
+      ],
+      "motion": [
+        "Pullback",
+        "Slide",
+        "Push in"
+      ],
+      "roles": [
+        "Transition",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 24,
+      "frames": 69,
+      "posterFrame": 34,
+      "poster": "https://media.betterframes.dev/component-previews/workspace-carousel.5c155697b2ded40e1735.png",
+      "preview": "/components/workspace-carousel/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/workspace-carousel.0225f6d30620f338c18e.mp4",
+      "useCases": [
+        "Pull back from one editor, slide to another and push in on the new document"
       ]
     }
   ]
