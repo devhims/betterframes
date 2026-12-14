@@ -30127,10 +30127,10 @@
       "fps": 24,
       "frames": 270,
       "posterFrame": 120,
-      "poster": "https://media.betterframes.dev/component-previews/app-strip-to-add.f05f0df2443cf63050a3.png",
+      "poster": "https://media.betterframes.dev/component-previews/app-strip-to-add.5692db711ad2093a091f.png",
       "preview": "/components/app-strip-to-add/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/app-strip-to-add.4238f467c718d4768334.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/app-strip-to-add.48df3047baace47c1dfd.mp4",
       "useCases": [
         "Demonstrate connecting one tool from a collection of available integrations"
       ]
@@ -30194,10 +30194,10 @@
       "fps": 24,
       "frames": 83,
       "posterFrame": 60,
-      "poster": "https://media.betterframes.dev/component-previews/dither-size-scrub.20d736638dfb8d42b05a.png",
+      "poster": "https://media.betterframes.dev/component-previews/dither-size-scrub.7d70613b19dbf8729cfc.png",
       "preview": "/components/dither-size-scrub/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/dither-size-scrub.ae099e626599585a21b9.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/dither-size-scrub.561565d6673489ebb4a0.mp4",
       "useCases": [
         "Show how dot spacing changes the finish of a portrait or print proof"
       ]
@@ -30260,10 +30260,10 @@
       "fps": 24,
       "frames": 212,
       "posterFrame": 181,
-      "poster": "https://media.betterframes.dev/component-previews/document-summary-and-status.71138ee951401e78d1cc.png",
+      "poster": "https://media.betterframes.dev/component-previews/document-summary-and-status.cbda4b9eb51be047c963.png",
       "preview": "/components/document-summary-and-status/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.71f75e9ea29d07b8d1c5.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.041ba68e4f83c945ca3a.mp4",
       "useCases": [
         "Show an assistant inserting a project summary before a reviewer changes the document status"
       ],
@@ -30272,13 +30272,13 @@
           "id": "summary",
           "name": "Live document",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.71f75e9ea29d07b8d1c5.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.041ba68e4f83c945ca3a.mp4"
         },
         {
           "id": "multiline",
           "name": "Multiline review request",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status--multiline.a2cc45f83bb4a6ce4035.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status--multiline.0d6f850436882cd45f99.mp4",
           "frames": 119,
           "source": {
             "id": "Gy1jSeSzAhk",
@@ -30353,10 +30353,10 @@
       "fps": 24,
       "frames": 160,
       "posterFrame": 149,
-      "poster": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.7364c933dfbc3eca2547.png",
+      "poster": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.b95b3718b3367b15cb89.png",
       "preview": "/components/revision-sheet-highlights/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.2216be01753096626f3f.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.f5acf9da63f3882a9e04.mp4",
       "useCases": [
         "Present a board proof with the revised regions and a corresponding list of changes"
       ]
@@ -30419,10 +30419,10 @@
       "fps": 24,
       "frames": 115,
       "posterFrame": 52,
-      "poster": "https://media.betterframes.dev/component-previews/selected-verb-headline.683f328c30bd18e6de2d.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-verb-headline.5f96737e2cc6127a16f6.png",
       "preview": "/components/selected-verb-headline/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.ea95230458890bfb71d4.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.722f00caae69a2abaa34.mp4",
       "useCases": [
         "Cycle through audience actions while keeping the rest of a campaign headline readable"
       ],
@@ -30431,13 +30431,13 @@
           "id": "cursor",
           "name": "Selection cursor",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.ea95230458890bfb71d4.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.722f00caae69a2abaa34.mp4"
         },
         {
           "id": "collaborator",
           "name": "Collaborator cursor",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline--collaborator.7d91911152202a59de5d.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline--collaborator.d31d3f69ae8a750bec2b.mp4",
           "frames": 169,
           "source": {
             "id": "YUYeHMsqbmY",
@@ -30512,10 +30512,10 @@
       "fps": 24,
       "frames": 54,
       "posterFrame": 39,
-      "poster": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.ca7eac9f008fc6ceb164.png",
+      "poster": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.d0e44e1e4c31f93bd4c0.png",
       "preview": "/components/symbol-to-wordmark/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.f208c835a4274ea41bf3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.aeebf6cfa3075a08d431.mp4",
       "useCases": [
         "Grow a brand symbol and slide it aside to reveal a centered wordmark"
       ]
@@ -30581,10 +30581,10 @@
       "fps": 24,
       "frames": 55,
       "posterFrame": 15,
-      "poster": "https://media.betterframes.dev/component-previews/tile-to-workspace.7c8ce00993629a5abebd.png",
+      "poster": "https://media.betterframes.dev/component-previews/tile-to-workspace.4c57091a81d73cc46c34.png",
       "preview": "/components/tile-to-workspace/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace.42cf3d950dc8635e82b4.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace.2ca3aadd17634b019db1.mp4",
       "useCases": [
         "Open a service icon into a live workspace and fold the workspace back into an app strip"
       ],
@@ -30593,13 +30593,13 @@
           "id": "open",
           "name": "Open workspace",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace.42cf3d950dc8635e82b4.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace.2ca3aadd17634b019db1.mp4"
         },
         {
           "id": "return",
           "name": "Return to strip",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--return.dc5a688c88362608d7b2.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--return.6ed128d5373339759929.mp4",
           "frames": 29,
           "source": {
             "id": "Gy1jSeSzAhk",
@@ -30617,7 +30617,7 @@
           "id": "photo",
           "name": "Open photo",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--photo.e1dec2a41a69a2553ae6.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--photo.6d7cf75709a1408eab14.mp4",
           "frames": 58,
           "source": {
             "id": "Gy1jSeSzAhk",
@@ -30635,7 +30635,7 @@
           "id": "sheet",
           "name": "Fold sheet and sweep",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--sheet.d7fdd5a1d3402b2dc80c.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/tile-to-workspace--sheet.844f88bc381852a11e28.mp4",
           "frames": 110,
           "source": {
             "id": "Gy1jSeSzAhk",
@@ -30710,10 +30710,10 @@
       "fps": 24,
       "frames": 69,
       "posterFrame": 34,
-      "poster": "https://media.betterframes.dev/component-previews/workspace-carousel.5c155697b2ded40e1735.png",
+      "poster": "https://media.betterframes.dev/component-previews/workspace-carousel.28f6c24e6c82ca17da2e.png",
       "preview": "/components/workspace-carousel/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/workspace-carousel.0225f6d30620f338c18e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/workspace-carousel.6f790c8d07a83bf050a6.mp4",
       "useCases": [
         "Pull back from one editor, slide to another and push in on the new document"
       ]
