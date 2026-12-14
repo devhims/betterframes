@@ -1844,20 +1844,6 @@
     "fileCount": 4,
     "prepare": true
   },
-  "drifting-color-wash": {
-    "props": {
-      "paper": "string",
-      "tint": "string",
-      "speed": "number",
-      "layout": "string",
-      "preset": "\"approval\" | \"status\"",
-      "frame": "number",
-      "className": "string"
-    },
-    "dependencies": [],
-    "fileCount": 3,
-    "prepare": false
-  },
   "headline-action-insert": {
     "props": {
       "insert": "string",
@@ -1877,6 +1863,62 @@
       "buttonText": "string",
       "showPointer": "boolean",
       "preset": "\"approval\" | \"status\" | \"draft\" | \"trust\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "cinematic-typewriter": {
+    "props": {
+      "text": "string",
+      "mode": "string",
+      "suggestion": "string",
+      "summary": "string",
+      "reply": "string",
+      "header": "string",
+      "placeholder": "string",
+      "showCursor": "boolean",
+      "transparent": "boolean",
+      "sky": "string",
+      "background": "string",
+      "panel": "string",
+      "ink": "string",
+      "tint": "string",
+      "glow": "string",
+      "accent": "string",
+      "edge": "string",
+      "halo": "string",
+      "preset": "\"track-cursor\" | \"zoom-out\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "masked-headline-behind-card": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "title": "string",
+      "status": "string",
+      "headline": "string",
+      "transparent": "boolean",
+      "background": "string",
+      "header": "string",
+      "sky": "string",
+      "panel": "string",
+      "tint": "string",
+      "glow": "string",
+      "message": "string",
+      "firstWord": "string",
+      "secondWord": "string",
+      "waiting": "string",
+      "response": "string",
+      "detail": "string",
+      "image": "HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas | null",
       "frame": "number",
       "className": "string"
     },

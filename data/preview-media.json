@@ -3407,6 +3407,22 @@
     "sha256": "465c94425db177167e283127dff3fccab7ddd382c0a44cb7febfd6a48c6e32b6",
     "url": "https://media.betterframes.dev/component-previews/checks-to-timeline.465c94425db177167e28.png"
   },
+  "/component-previews/cinematic-typewriter--zoom-out.mp4": {
+    "fps": 30.0,
+    "frames": 159,
+    "sha256": "d4cbb4a0f130765e75315c87fd8ac5a63ee31b0d8ec125f7a76b51dfa54dd78e",
+    "url": "https://media.betterframes.dev/component-previews/cinematic-typewriter--zoom-out.d4cbb4a0f130765e7531.mp4"
+  },
+  "/component-previews/cinematic-typewriter.mp4": {
+    "fps": 30.0,
+    "frames": 113,
+    "sha256": "a2b3c55c9beab4adf2fe2e7fda00914d3b6de9396f75f56b2bd90df63381c085",
+    "url": "https://media.betterframes.dev/component-previews/cinematic-typewriter.a2b3c55c9beab4adf2fe.mp4"
+  },
+  "/component-previews/cinematic-typewriter.png": {
+    "sha256": "052c6d733acb0e4762dea369fa5f80ca54d9732901068e9b97320b1bdcb8b0ab",
+    "url": "https://media.betterframes.dev/component-previews/cinematic-typewriter.052c6d733acb0e4762de.png"
+  },
   "/component-previews/cli-install-end-card.jpg": {
     "sha256": "890bb894b7709e35ee2a9d7d91110f5a0a99154b6edd1604e7de28c0715a64ab",
     "url": "https://media.betterframes.dev/component-previews/cli-install-end-card.890bb894b7709e35ee2a.jpg"
@@ -3882,22 +3898,6 @@
   "/component-previews/drafting-grid-sweep.png": {
     "sha256": "3a764f7bb7ba4c21f04f411dcfb076acc4c74b5863a3c23d4590792d38225353",
     "url": "https://media.betterframes.dev/component-previews/drafting-grid-sweep.3a764f7bb7ba4c21f04f.png"
-  },
-  "/component-previews/drifting-color-wash--status.mp4": {
-    "fps": 30.0,
-    "frames": 76,
-    "sha256": "ae6c4d2a3db245d8d8eefebe003dd0cf5257071690e4daeb9f769fad58111efc",
-    "url": "https://media.betterframes.dev/component-previews/drifting-color-wash--status.ae6c4d2a3db245d8d8ee.mp4"
-  },
-  "/component-previews/drifting-color-wash.mp4": {
-    "fps": 30.0,
-    "frames": 123,
-    "sha256": "1121432e766d957db955028c098441a96806b510e2e4d0f6662b98606613a8bd",
-    "url": "https://media.betterframes.dev/component-previews/drifting-color-wash.1121432e766d957db955.mp4"
-  },
-  "/component-previews/drifting-color-wash.png": {
-    "sha256": "ba5ad8dc2db8d649c8d403aba1a3ce84edadfd5f5b4ab7bdf4fdcde4fc4564b6",
-    "url": "https://media.betterframes.dev/component-previews/drifting-color-wash.ba5ad8dc2db8d649c8d4.png"
   },
   "/component-previews/editorial-image-collage.jpg": {
     "sha256": "b92f6c10ee250925152b5ebd446d0c9feef2476995608b69f7c213dd6d4502d8",
@@ -4598,6 +4598,16 @@
     "frames": 116,
     "sha256": "c5b4dec2ba4d92bd6f69dd9ff99bba2128b0ae60ecb2987bdfa88b86fcd4be00",
     "url": "https://media.betterframes.dev/component-previews/mascot-card-orbit.c5b4dec2ba4d92bd6f69.mp4"
+  },
+  "/component-previews/masked-headline-behind-card.mp4": {
+    "fps": 30.0,
+    "frames": 72,
+    "sha256": "273df1c71cc7ac0f1c23a2661d45932f01d9f3facec1812ab59158a8a0aaac32",
+    "url": "https://media.betterframes.dev/component-previews/masked-headline-behind-card.273df1c71cc7ac0f1c23.mp4"
+  },
+  "/component-previews/masked-headline-behind-card.png": {
+    "sha256": "8b35765cfba62a9a674833e6eb5145a04ac982733dcbec497e3861af3342e9c6",
+    "url": "https://media.betterframes.dev/component-previews/masked-headline-behind-card.8b35765cfba62a9a6748.png"
   },
   "/component-previews/masked-text-reveal.jpg": {
     "sha256": "6d4bc811c4617aee60f3d835f10245f834ca43761011a0e21160c7aed55a92ae",

@@ -27720,91 +27720,6 @@
       ]
     },
     {
-      "id": "drifting-color-wash",
-      "name": "Drifting Color Wash",
-      "type": "Animated background",
-      "category": "Backgrounds",
-      "description": "Soft pools of light drift across opposite edges of a bright field. The middle stays open for an editor’s copy.",
-      "tags": [
-        "color wash",
-        "ambient",
-        "gradient",
-        "pro"
-      ],
-      "source": {
-        "layerId": "drifting-color-wash",
-        "id": "56b9uHAcHYc",
-        "film": "Gemini in Chrome: Help right where you need it",
-        "creator": "Google Chrome",
-        "company": "Google",
-        "page": "/films/56b9uHAcHYc/",
-        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
-        "startFrame": 1838,
-        "endFrame": 1960,
-        "startSeconds": 61.266666666666666,
-        "endSeconds": 65.36666666666666,
-        "title": "Gemini in Chrome: Help right where you need it"
-      },
-      "sources": [
-        {
-          "layerId": "drifting-color-wash",
-          "id": "56b9uHAcHYc",
-          "film": "Gemini in Chrome: Help right where you need it",
-          "creator": "Google Chrome",
-          "company": "Google",
-          "page": "/films/56b9uHAcHYc/",
-          "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
-          "startFrame": 1838,
-          "endFrame": 1960,
-          "startSeconds": 61.266666666666666,
-          "endSeconds": 65.36666666666666,
-          "title": "Gemini in Chrome: Help right where you need it"
-        }
-      ],
-      "appearance": [
-        "Pastel",
-        "Diffuse light"
-      ],
-      "motion": [
-        "Drift"
-      ],
-      "roles": [
-        "Background"
-      ],
-      "format": "canvas",
-      "fps": 30,
-      "frames": 123,
-      "posterFrame": 76,
-      "poster": "https://media.betterframes.dev/component-previews/drifting-color-wash.ba5ad8dc2db8d649c8d4.png",
-      "preview": "/components/drifting-color-wash/",
-      "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash.1121432e766d957db955.mp4",
-      "useCases": [
-        "Carry a headline or a product walkthrough across cuts on a moving pastel field"
-      ],
-      "presets": [
-        {
-          "id": "approval",
-          "name": "Approval",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash.1121432e766d957db955.mp4"
-        },
-        {
-          "id": "status",
-          "name": "Task started",
-          "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/drifting-color-wash--status.ae6c4d2a3db245d8d8ee.mp4",
-          "frames": 76,
-          "source": {
-            "startFrame": 1621,
-            "endFrame": 1696,
-            "startSeconds": 54.03333333333333,
-            "endSeconds": 56.56666666666667
-          }
-        }
-      ]
-    },
-    {
       "id": "headline-action-insert",
       "name": "Headline Action Insert",
       "type": "Call to action",
@@ -27918,6 +27833,165 @@
             "endSeconds": 69.6
           }
         }
+      ]
+    },
+    {
+      "id": "cinematic-typewriter",
+      "name": "Cinematic Typewriter",
+      "type": "Typewriter",
+      "category": "Kinetic Typography",
+      "description": "Follow the caret into a question or pull back as a longer request fills a composer. The camera and line breaks adapt to your text.",
+      "tags": [
+        "typing",
+        "prompt",
+        "chat",
+        "caret",
+        "camera pan",
+        "pro"
+      ],
+      "source": {
+        "layerId": "cinematic-typewriter",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 411,
+        "endFrame": 523,
+        "startSeconds": 13.7,
+        "endSeconds": 17.466666666666665,
+        "title": "Gemini in Chrome: Help right where you need it"
+      },
+      "sources": [
+        {
+          "layerId": "cinematic-typewriter",
+          "id": "56b9uHAcHYc",
+          "film": "Gemini in Chrome: Help right where you need it",
+          "creator": "Google Chrome",
+          "company": "Google",
+          "page": "/films/56b9uHAcHYc/",
+          "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+          "startFrame": 411,
+          "endFrame": 523,
+          "startSeconds": 13.7,
+          "endSeconds": 17.466666666666665,
+          "title": "Gemini in Chrome: Help right where you need it"
+        }
+      ],
+      "appearance": [
+        "Text field",
+        "Cursor"
+      ],
+      "motion": [
+        "Type",
+        "Track",
+        "Zoom"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 113,
+      "posterFrame": 41,
+      "poster": "https://media.betterframes.dev/component-previews/cinematic-typewriter.052c6d733acb0e4762de.png",
+      "preview": "/components/cinematic-typewriter/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/cinematic-typewriter.a2b3c55c9beab4adf2fe.mp4",
+      "useCases": [
+        "Track the caret as someone types a question",
+        "Pull back to reveal a request spanning multiple lines"
+      ],
+      "presets": [
+        {
+          "id": "track-cursor",
+          "name": "Track Cursor",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/cinematic-typewriter.a2b3c55c9beab4adf2fe.mp4"
+        },
+        {
+          "id": "zoom-out",
+          "name": "Zoom Out",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/cinematic-typewriter--zoom-out.d4cbb4a0f130765e7531.mp4",
+          "frames": 159,
+          "source": {
+            "startFrame": 897,
+            "endFrame": 1055,
+            "startSeconds": 29.9,
+            "endSeconds": 35.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "masked-headline-behind-card",
+      "name": "Masked Headline Behind Card",
+      "type": "Masked reveal",
+      "category": "Kinetic Typography",
+      "description": "A headline rises from behind a shrinking chat card. As the card grows, a second word slides up and disappears behind its lower edge. Supply your own image to replace the chat.",
+      "tags": [
+        "occlusion",
+        "kinetic type",
+        "foreground",
+        "chat",
+        "reveal",
+        "pro"
+      ],
+      "source": {
+        "layerId": "masked-headline-behind-card",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 589,
+        "endFrame": 660,
+        "startSeconds": 19.633333333333333,
+        "endSeconds": 22.033333333333335,
+        "title": "Gemini in Chrome: Help right where you need it"
+      },
+      "sources": [
+        {
+          "layerId": "masked-headline-behind-card",
+          "id": "56b9uHAcHYc",
+          "film": "Gemini in Chrome: Help right where you need it",
+          "creator": "Google Chrome",
+          "company": "Google",
+          "page": "/films/56b9uHAcHYc/",
+          "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+          "startFrame": 589,
+          "endFrame": 660,
+          "startSeconds": 19.633333333333333,
+          "endSeconds": 22.033333333333335,
+          "title": "Gemini in Chrome: Help right where you need it"
+        }
+      ],
+      "appearance": [
+        "Headline",
+        "Chat card"
+      ],
+      "motion": [
+        "Rise",
+        "Mask",
+        "Scale"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 72,
+      "posterFrame": 20,
+      "poster": "https://media.betterframes.dev/component-previews/masked-headline-behind-card.8b35765cfba62a9a6748.png",
+      "preview": "/components/masked-headline-behind-card/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/masked-headline-behind-card.273df1c71cc7ac0f1c23.mp4",
+      "useCases": [
+        "Reveal a benefit above a product screenshot",
+        "Pair a second claim with a changing chat response"
       ]
     }
   ]

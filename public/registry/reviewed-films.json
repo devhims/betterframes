@@ -263,8 +263,9 @@
     "page": "/films/56b9uHAcHYc/",
     "scope": "Source shot review",
     "components": [
-      "drifting-color-wash",
-      "headline-action-insert"
+      "headline-action-insert",
+      "cinematic-typewriter",
+      "masked-headline-behind-card"
     ]
   },
   {

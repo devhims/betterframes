@@ -817,28 +817,63 @@
     "fps": 30,
     "segments": [
       {
-        "start": 0.0,
-        "end": 7.0,
+        "start": 0,
+        "end": 7,
         "name": "Browser on rails",
         "decision": "Skip",
         "note": "The toy train and browser mark establish this film’s recurring visual metaphor."
       },
       {
-        "start": 7.0,
-        "end": 10.0,
+        "start": 7,
+        "end": 10,
         "name": "Browser toolbar to side panel",
         "decision": "Skip",
         "note": "The pointer opens a branded browser control before the greeting."
       },
       {
-        "start": 10.0,
-        "end": 26.0,
-        "name": "Prompt and remembered interests",
+        "start": 10,
+        "end": 13.7,
+        "name": "Open the assistant",
         "decision": "Product demo",
-        "note": "Gemini responds with details from a previous session. Use footage of the actual chat."
+        "note": "The browser panel opens on the current page and offers a list of suggested questions."
       },
       {
-        "start": 26.0,
+        "start": 13.7,
+        "end": 17.466666666666665,
+        "name": "Cinematic Typewriter",
+        "decision": "Built",
+        "note": "The camera pushes into the field and tracks the caret as the question grows.",
+        "preview": "/components/cinematic-typewriter/",
+        "pick": true,
+        "editorialUse": "Track the caret as someone types a question"
+      },
+      {
+        "start": 17.466666666666665,
+        "end": 19.633333333333333,
+        "name": "Greeting and Briefing Composer",
+        "decision": "Reuse",
+        "note": "The sent request moves into the conversation. Reuse the existing composer for this transition.",
+        "preview": "/components/greeting-and-briefing-composer/"
+      },
+      {
+        "start": 19.633333333333333,
+        "end": 22.033333333333335,
+        "name": "Masked Headline Behind Card",
+        "decision": "Built",
+        "note": "The first word rises from behind a shrinking chat card. The next word enters from below and slides behind the expanding card.",
+        "preview": "/components/masked-headline-behind-card/",
+        "pick": true,
+        "editorialUse": "Reveal a benefit above a product screenshot"
+      },
+      {
+        "start": 22.033333333333335,
+        "end": 26,
+        "name": "Recall previous interests",
+        "decision": "Product demo",
+        "note": "The chat shows interests from a previous session. Keep this specific answer with the browser recording."
+      },
+      {
+        "start": 26,
         "end": 29.5,
         "name": "Train and project document",
         "decision": "Skip",
@@ -846,10 +881,26 @@
       },
       {
         "start": 29.5,
-        "end": 39.9,
-        "name": "Generate a draft from browser context",
+        "end": 29.9,
+        "name": "Attach tabs",
         "decision": "Product demo",
-        "note": "The user adds context, types a request and receives a draft with recipients and a subject. Keep the browser session as footage."
+        "note": "The browser adds project documents to the prompt."
+      },
+      {
+        "start": 29.9,
+        "end": 35.2,
+        "name": "Cinematic Typewriter · Zoom Out",
+        "decision": "Built preset",
+        "note": "Pull back from the first few words to show the composer expanding as the request wraps onto three lines.",
+        "preview": "/components/cinematic-typewriter/?preset=zoom-out",
+        "pick": true
+      },
+      {
+        "start": 35.2,
+        "end": 39.9,
+        "name": "Generate the draft",
+        "decision": "Product demo",
+        "note": "The chat turns the request into an email with recipients and a subject."
       },
       {
         "start": 39.9,
@@ -865,7 +916,7 @@
         "end": 43.53333333333333,
         "name": "Still blue gradient",
         "decision": "Context",
-        "note": "The draft summary sits on a still white-to-pale-blue gradient (#cfdff9). Its corners don't change across the shot, so it's a background the editor sets rather than a drifting wash."
+        "note": "The draft summary sits on a still white-to-pale-blue gradient (#cfdff9)."
       },
       {
         "start": 43.53333333333333,
@@ -891,15 +942,6 @@
         "pick": true
       },
       {
-        "start": 54.03333333333333,
-        "end": 56.56666666666667,
-        "name": "Drifting Color Wash · Task started",
-        "decision": "Built preset",
-        "note": "Cyan pools of light behind the status strip.",
-        "preview": "/components/drifting-color-wash/?preset=status",
-        "pick": true
-      },
-      {
         "start": 56.56666666666667,
         "end": 61.266666666666666,
         "name": "Task history in the side panel",
@@ -909,19 +951,9 @@
       {
         "start": 61.266666666666666,
         "end": 65.36666666666666,
-        "name": "Drifting Color Wash",
-        "decision": "Built",
-        "note": "A mint wash drifts around a clear center. Use it alone under a title or product image.",
-        "preview": "/components/drifting-color-wash/",
-        "pick": true,
-        "editorialUse": "Carry a headline or a product walkthrough across cuts on a moving pastel field"
-      },
-      {
-        "start": 61.266666666666666,
-        "end": 65.36666666666666,
         "name": "Headline Action Insert",
         "decision": "Built",
-        "note": "Two lines move apart. A dot expands past the final button width, settles and receives a click. The separate color wash sits behind the preview.",
+        "note": "Two lines move apart. A dot expands past the final button width, settles and receives a click. The preview shows the overlay on a mint background.",
         "preview": "/components/headline-action-insert/",
         "pick": true,
         "editorialUse": "Part a two-line invitation to reveal a registration button"
@@ -947,7 +979,7 @@
         "end": 69.6,
         "name": "Still green gradient",
         "decision": "Context",
-        "note": "The trust claim sits on a still white-to-mint gradient (#ccecd1). Set it as the editor's background; the moving wash is the Approval or Task started preset."
+        "note": "The trust claim sits on a still white-to-mint gradient (#ccecd1)."
       },
       {
         "start": 69.6,
