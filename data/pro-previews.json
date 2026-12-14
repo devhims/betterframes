@@ -11475,7 +11475,7 @@
     "name": "Mention Verb Sendoff",
     "type": "Closing message",
     "category": "Kinetic Typography",
-    "description": "A typed lead and a colored mention hold still while a short sequence of verbs replaces the last word. A final send clears the composer to reveal the underlying shot.",
+    "description": "A roster filters into a highlighted mention, which holds still while a short sequence of verbs replaces the last word. A final send clears the composer to reveal the underlying shot.",
     "tags": [
       "closing message",
       "capability roundup",
@@ -11542,12 +11542,13 @@
     "name": "Reaction to Review Receipt",
     "type": "Collaboration walkthrough",
     "category": "Product UI & Devices",
-    "description": "A reaction increments under a linked update. The referenced review fills the frame, scrolls to a checklist and approval action, then returns to the thread with the reaction intact.",
+    "description": "Reactions pop in under an update and a click adds one more. The linked review grows into a full page, scrolls and zooms to its checks and merge button, then blurs back to the thread, where a teammate replies and the counts have moved on.",
     "tags": [
       "approval receipt",
       "link preview",
       "thread context",
       "social reaction",
+      "merge checks",
       "pro"
     ],
     "source": {
@@ -11580,7 +11581,8 @@
     ],
     "appearance": [
       "Thread",
-      "Checklist"
+      "Review page",
+      "Reactions"
     ],
     "motion": [
       "React",
@@ -11592,9 +11594,10 @@
       "Workflow"
     ],
     "format": "canvas",
+    "placeholderImages": true,
     "fps": 30,
     "frames": 228,
-    "posterFrame": 134,
+    "posterFrame": 120,
     "poster": "/component-previews/reaction-to-review-receipt.png",
     "preview": "/components/reaction-to-review-receipt/",
     "tier": "pro",
@@ -11608,12 +11611,13 @@
     "name": "Threaded Request Correction",
     "type": "Collaboration walkthrough",
     "category": "Agents & Prompts",
-    "description": "A reply count opens a side thread beside the original request. A second teammate corrects the brief while a task is in progress, and the assistant acknowledges the change before approval.",
+    "description": "A reply link whips the camera out to a thread beside the request. A teammate types a correction, the camera pushes in as a callout pill lands, then pulls back while the assistant answers and pushes in again on the approval.",
     "tags": [
       "collaboration",
       "correct request",
       "threaded approval",
       "reply count",
+      "feature callout",
       "pro"
     ],
     "source": {
@@ -11646,21 +11650,22 @@
     ],
     "appearance": [
       "Thread",
-      "Activity"
+      "Callout pill"
     ],
     "motion": [
-      "Open",
+      "Whip zoom",
       "Type",
-      "Scroll"
+      "Push in"
     ],
     "roles": [
       "UI walkthrough",
       "Workflow"
     ],
     "format": "canvas",
+    "placeholderImages": true,
     "fps": 30,
     "frames": 362,
-    "posterFrame": 222,
+    "posterFrame": 190,
     "poster": "/component-previews/threaded-request-correction.png",
     "preview": "/components/threaded-request-correction/",
     "tier": "pro",

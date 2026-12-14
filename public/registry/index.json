@@ -30127,10 +30127,10 @@
       "fps": 30,
       "frames": 145,
       "posterFrame": 62,
-      "poster": "https://media.betterframes.dev/component-previews/mention-picker-to-send.2c97fc2b9c62bb889b9f.png",
+      "poster": "https://media.betterframes.dev/component-previews/mention-picker-to-send.2e636b3daec0fcfdd28d.png",
       "preview": "/components/mention-picker-to-send/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mention-picker-to-send.6ac41529489f2063ce9c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mention-picker-to-send.484219e0275b79085a9e.mp4",
       "useCases": [
         "Show a project coordinator selecting the right specialist before sending a request"
       ]
@@ -30140,7 +30140,7 @@
       "name": "Mention Verb Sendoff",
       "type": "Closing message",
       "category": "Kinetic Typography",
-      "description": "A typed lead and a colored mention hold still while a short sequence of verbs replaces the last word. A final send clears the composer to reveal the underlying shot.",
+      "description": "A roster filters into a highlighted mention, which holds still while a short sequence of verbs replaces the last word. A final send clears the composer to reveal the underlying shot.",
       "tags": [
         "closing message",
         "capability roundup",
@@ -30194,10 +30194,10 @@
       "fps": 30,
       "frames": 228,
       "posterFrame": 135,
-      "poster": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.8387932a0f4ea4531529.png",
+      "poster": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.7b2dcf85b9a9acb97d00.png",
       "preview": "/components/mention-verb-sendoff/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.0ecd7131a7f67da6f7a2.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.def4065c9bc805a15714.mp4",
       "useCases": [
         "Close a gallery film by cycling through tasks its assistant can perform"
       ]
@@ -30207,12 +30207,13 @@
       "name": "Reaction to Review Receipt",
       "type": "Collaboration walkthrough",
       "category": "Product UI & Devices",
-      "description": "A reaction increments under a linked update. The referenced review fills the frame, scrolls to a checklist and approval action, then returns to the thread with the reaction intact.",
+      "description": "Reactions pop in under an update and a click adds one more. The linked review grows into a full page, scrolls and zooms to its checks and merge button, then blurs back to the thread, where a teammate replies and the counts have moved on.",
       "tags": [
         "approval receipt",
         "link preview",
         "thread context",
         "social reaction",
+        "merge checks",
         "pro"
       ],
       "source": {
@@ -30245,7 +30246,8 @@
       ],
       "appearance": [
         "Thread",
-        "Checklist"
+        "Review page",
+        "Reactions"
       ],
       "motion": [
         "React",
@@ -30257,13 +30259,14 @@
         "Workflow"
       ],
       "format": "canvas",
+      "placeholderImages": true,
       "fps": 30,
       "frames": 228,
-      "posterFrame": 134,
-      "poster": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.8b5b7137f75ba466eaaa.png",
+      "posterFrame": 120,
+      "poster": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.adb523e9477be5aa18a1.png",
       "preview": "/components/reaction-to-review-receipt/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.b5510a80480584eaf7b2.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.51e317f077a1c562c3e3.mp4",
       "useCases": [
         "Take a viewer from a teammate’s reaction to a checked production proof and back to the same conversation"
       ]
@@ -30273,12 +30276,13 @@
       "name": "Threaded Request Correction",
       "type": "Collaboration walkthrough",
       "category": "Agents & Prompts",
-      "description": "A reply count opens a side thread beside the original request. A second teammate corrects the brief while a task is in progress, and the assistant acknowledges the change before approval.",
+      "description": "A reply link whips the camera out to a thread beside the request. A teammate types a correction, the camera pushes in as a callout pill lands, then pulls back while the assistant answers and pushes in again on the approval.",
       "tags": [
         "collaboration",
         "correct request",
         "threaded approval",
         "reply count",
+        "feature callout",
         "pro"
       ],
       "source": {
@@ -30311,25 +30315,26 @@
       ],
       "appearance": [
         "Thread",
-        "Activity"
+        "Callout pill"
       ],
       "motion": [
-        "Open",
+        "Whip zoom",
         "Type",
-        "Scroll"
+        "Push in"
       ],
       "roles": [
         "UI walkthrough",
         "Workflow"
       ],
       "format": "canvas",
+      "placeholderImages": true,
       "fps": 30,
       "frames": 362,
-      "posterFrame": 222,
-      "poster": "https://media.betterframes.dev/component-previews/threaded-request-correction.72fb05d7a54410c889fc.png",
+      "posterFrame": 190,
+      "poster": "https://media.betterframes.dev/component-previews/threaded-request-correction.c68e2951561e19886b49.png",
       "preview": "/components/threaded-request-correction/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/threaded-request-correction.11cb3ee645806f447257.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/threaded-request-correction.437728f5763f81dd90a2.mp4",
       "useCases": [
         "Explain how a curator can correct a labeling brief inside an active thread"
       ]
