@@ -28763,6 +28763,72 @@
       "useCases": [
         "Hold a product roadmap title over a fan of colored lanes"
       ]
+    },
+    {
+      "id": "ascii-orbit-backdrop",
+      "name": "ASCII Orbit Backdrop",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Short lowercase words flicker across a deep blue field sliced by fine scan lines. Narrow elliptical orbits part the text around a clear box for an editor’s title.",
+      "tags": [
+        "ASCII",
+        "terminal",
+        "scan lines",
+        "end card",
+        "orbit",
+        "background",
+        "pro"
+      ],
+      "source": {
+        "id": "79U_ON0fCdc",
+        "film": "Introducing Draft Mode for Midjourney V7",
+        "creator": "Midjourney",
+        "page": "/films/79U_ON0fCdc/",
+        "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+        "startFrame": 1808,
+        "endFrame": 1913,
+        "startSeconds": 60.266666666666666,
+        "endSeconds": 63.8,
+        "title": "Introducing Draft Mode for Midjourney V7",
+        "company": "Midjourney"
+      },
+      "sources": [
+        {
+          "id": "79U_ON0fCdc",
+          "film": "Introducing Draft Mode for Midjourney V7",
+          "creator": "Midjourney",
+          "page": "/films/79U_ON0fCdc/",
+          "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+          "startFrame": 1808,
+          "endFrame": 1913,
+          "startSeconds": 60.266666666666666,
+          "endSeconds": 63.8,
+          "title": "Introducing Draft Mode for Midjourney V7",
+          "company": "Midjourney"
+        }
+      ],
+      "appearance": [
+        "Monospace",
+        "Texture"
+      ],
+      "motion": [
+        "Scan",
+        "Flicker"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 159,
+      "posterFrame": 91,
+      "poster": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.a2a822034b67199134d7.png",
+      "preview": "/components/ascii-orbit-backdrop/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.94c538e79dde2b166921.mp4",
+      "useCases": [
+        "Carry a short studio or tool wordmark over a shifting typographic field"
+      ]
     }
   ]
 }

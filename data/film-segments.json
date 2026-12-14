@@ -1306,5 +1306,42 @@
         "note": "The diagonal bands hold nearly still beneath the product name."
       }
     ]
+  },
+  "79U_ON0fCdc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.533333333333333,
+        "name": "Introducing Draft Mode",
+        "decision": "Skip",
+        "note": "A static italic teaser cuts directly to a two-line title. Neither card animates."
+      },
+      {
+        "start": 3.533333333333333,
+        "end": 59.0,
+        "name": "Draft Mode gallery",
+        "decision": "Product demo",
+        "note": "The app adds pending batches and sharpens results as each request completes. Trim the original session to show the gallery in use."
+      },
+      {
+        "start": 59.0,
+        "end": 60.266666666666666,
+        "name": "Gallery dissolve",
+        "decision": "Context",
+        "note": "The gallery fades into the ASCII field and the Midjourney wordmark appears."
+      },
+      {
+        "start": 60.266666666666666,
+        "end": 63.8,
+        "name": "ASCII Orbit Backdrop",
+        "decision": "Built",
+        "note": "Short lowercase words flicker across a deep blue field cut by fine scan lines. Narrow elliptical orbits part the text around a clear title box. The film adds its own dissolve and wordmark.",
+        "preview": "/components/ascii-orbit-backdrop/",
+        "pick": true,
+        "editorialUse": "Carry a short studio or tool wordmark over a shifting typographic field",
+        "closestMatch": "Signal Dot Field Headline"
+      }
+    ]
   }
 }
