@@ -257,6 +257,18 @@
     ]
   },
   {
+    "id": "56b9uHAcHYc",
+    "title": "Gemini in Chrome: Help right where you need it",
+    "company": "Google",
+    "page": "/films/56b9uHAcHYc/",
+    "scope": "Source shot review",
+    "components": [
+      "headline-action-insert",
+      "cinematic-typewriter",
+      "masked-headline-behind-card"
+    ]
+  },
+  {
     "id": "ref-supercomputer",
     "title": "Higgsfield SuperComputer",
     "scope": "Film with extracted components",
@@ -323,6 +335,16 @@
     ]
   },
   {
+    "id": "79U_ON0fCdc",
+    "title": "Introducing Draft Mode for Midjourney V7",
+    "company": "Midjourney",
+    "page": "/films/79U_ON0fCdc/",
+    "scope": "Source shot review",
+    "components": [
+      "ascii-orbit-backdrop"
+    ]
+  },
+  {
     "id": "R1cF4T4lgI4",
     "title": "Introducing Notion 3.0: Agents",
     "company": "Notion",
@@ -330,6 +352,19 @@
     "scope": "Source shot review",
     "components": [
       "avatar-accessory-carousel"
+    ]
+  },
+  {
+    "id": "3_OfReqFY5c",
+    "title": "Introducing RC-20 Retro Color v2",
+    "company": "XLN Audio",
+    "page": "/films/3_OfReqFY5c/",
+    "scope": "Source shot review",
+    "components": [
+      "neon-title-trace",
+      "expanding-title-echoes",
+      "concentric-echo-rings",
+      "spectrum-track-backdrop"
     ]
   },
   {
@@ -344,6 +379,34 @@
       "reflective-version-number-reveal",
       "split-action-button-reveal",
       "timecoded-review-comment-pins"
+    ]
+  },
+  {
+    "id": "EPyyyB23NUU",
+    "title": "Introducing the GitHub Copilot coding agent",
+    "company": "GitHub",
+    "page": "/films/EPyyyB23NUU/",
+    "scope": "Source shot review",
+    "components": [
+      "banking-icon-with-particle-wake",
+      "staggered-icon-row-reveal",
+      "rolling-word-headline"
+    ]
+  },
+  {
+    "id": "yyvVUEPSCu0",
+    "title": "Introducing workspace agents in ChatGPT",
+    "company": "OpenAI",
+    "page": "/films/yyvVUEPSCu0/",
+    "scope": "Source shot review",
+    "components": [
+      "introducing-title",
+      "pointer-tag-headline",
+      "sliding-profile-strip",
+      "lift-and-type-headline",
+      "staggered-spinner-checklist",
+      "completion-check-closeup",
+      "accelerating-icon-roster"
     ]
   },
   {
@@ -408,6 +471,32 @@
       "gradient-brace-headline",
       "code-mode-glow-switch",
       "custom-domain-publish-card"
+    ]
+  },
+  {
+    "id": "GPUpvxQ-_NU",
+    "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+    "company": "Webflow",
+    "page": "/films/GPUpvxQ-_NU/",
+    "scope": "Source shot review",
+    "components": [
+      "rising-release-title",
+      "two-line-title-in-selection-bounds",
+      "tilted-preview-card-rise",
+      "builder-opens-and-builds-nav",
+      "heading-types-in-element-selection",
+      "builder-pulls-back-to-finished-page",
+      "template-slots-take-bindings",
+      "cms-item-editor-fills-fields",
+      "bound-page-reveal",
+      "pricing-page-swing-in",
+      "change-digest-above-prompt",
+      "site-page-grid-pull-back",
+      "seo-panel-search-preview",
+      "team-thread-above-reply-box",
+      "prompt-composer-lands-and-types",
+      "analytics-dashboard-swing-in",
+      "answer-bubbles-over-focus-pull"
     ]
   },
   {
@@ -753,6 +842,16 @@
     "category": "3D creation",
     "components": [
       "3d-voxel-logo-assembly"
+    ]
+  },
+  {
+    "id": "EFLKCWqQ1mk",
+    "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+    "company": "Adobe",
+    "page": "/films/EFLKCWqQ1mk/",
+    "scope": "Source shot review",
+    "components": [
+      "expanding-frame-label"
     ]
   },
   {

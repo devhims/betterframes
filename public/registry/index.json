@@ -27434,6 +27434,2642 @@
       ]
     },
     {
+      "id": "expanding-frame-label",
+      "name": "Expanding Frame Label",
+      "type": "Feature label",
+      "category": "Kinetic Typography",
+      "description": "A red square opens into a hollow lower third. Each letter slides into place in reading order. Use up to three lines on top of your footage.",
+      "tags": [
+        "lower third",
+        "tool label",
+        "chapter",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "EFLKCWqQ1mk",
+        "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+        "creator": "Adobe Substance 3D",
+        "company": "Adobe",
+        "page": "/films/EFLKCWqQ1mk/",
+        "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+        "startFrame": 389,
+        "endFrame": 593,
+        "startSeconds": 12.979633333333334,
+        "endSeconds": 19.8198,
+        "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+      },
+      "sources": [
+        {
+          "id": "EFLKCWqQ1mk",
+          "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+          "creator": "Adobe Substance 3D",
+          "company": "Adobe",
+          "page": "/films/EFLKCWqQ1mk/",
+          "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+          "startFrame": 389,
+          "endFrame": 593,
+          "startSeconds": 12.979633333333334,
+          "endSeconds": 19.8198,
+          "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+        }
+      ],
+      "appearance": [
+        "Bold type",
+        "Open frame"
+      ],
+      "motion": [
+        "Expand",
+        "Stagger"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 29.97002997002997,
+      "frames": 60,
+      "posterFrame": 40,
+      "poster": "https://media.betterframes.dev/component-previews/expanding-frame-label.6522da502b9914a6b103.png",
+      "preview": "/components/expanding-frame-label/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.f3ed93d74f523ac3f4ab.mp4",
+      "useCases": [
+        "Label a tutorial chapter over a recording",
+        "Introduce a two-line feature name over a product shot"
+      ],
+      "presets": [
+        {
+          "id": "single",
+          "name": "One line",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.f3ed93d74f523ac3f4ab.mp4"
+        },
+        {
+          "id": "two-lines",
+          "name": "Two lines",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.8451c3adf5cbd0d7fd8a.mp4",
+          "source": {
+            "startFrame": 897,
+            "endFrame": 1071,
+            "startSeconds": 29.9299,
+            "endSeconds": 35.76906666666667
+          }
+        }
+      ]
+    },
+    {
+      "id": "banking-icon-with-particle-wake",
+      "name": "GitHub Copilot Icon with Particle Wake",
+      "type": "Icon flyby",
+      "category": "Transitions & Effects",
+      "description": "The violet GitHub Copilot icon rises into view, banks and sweeps up to the right, leaving a curved trail of cyan particles. Replace the icon, colors or flight path.",
+      "tags": [
+        "GitHub Copilot",
+        "banking icon",
+        "icon flyby",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 0,
+        "endFrame": 191,
+        "startSeconds": 0,
+        "endSeconds": 3.2032,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 0,
+          "endFrame": 191,
+          "startSeconds": 0,
+          "endSeconds": 3.2032,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Violet enamel shell",
+        "Tinted glass",
+        "Cyan particle wake"
+      ],
+      "motion": [
+        "Lift",
+        "Settle",
+        "Bank",
+        "Fly past camera"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 235,
+      "posterFrame": 85,
+      "poster": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.2e63a3dca8baaf32a917.png",
+      "preview": "/components/banking-icon-with-particle-wake/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.7d5609acca6966f1b187.mp4",
+      "useCases": [
+        "Introduce a product icon before a headline",
+        "Fly a custom badge through a chapter transition"
+      ]
+    },
+    {
+      "id": "staggered-icon-row-reveal",
+      "name": "Staggered Icon Row Reveal",
+      "type": "Icon reveal",
+      "category": "Transitions & Effects",
+      "description": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
+      "tags": [
+        "icon row",
+        "software integrations",
+        "partner logos",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 654,
+        "endFrame": 757,
+        "startSeconds": 10.9109,
+        "endSeconds": 12.645966666666666,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 654,
+          "endFrame": 757,
+          "startSeconds": 10.9109,
+          "endSeconds": 12.645966666666666,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "Unframed app icons",
+        "Midnight blue falloff"
+      ],
+      "motion": [
+        "Grouped rise",
+        "Settle",
+        "Cascading exit"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 135,
+      "posterFrame": 84,
+      "poster": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.9620619d950ae6dd75f0.png",
+      "preview": "/components/staggered-icon-row-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.3950bab2dcf8d2d4856d.mp4",
+      "useCases": [
+        "Introduce supported editors in small groups before the next headline",
+        "Reveal a lineup of app integrations or partner logos"
+      ]
+    },
+    {
+      "id": "rolling-word-headline",
+      "name": "Rolling Word Headline",
+      "type": "Text sequence",
+      "category": "Kinetic Typography",
+      "description": "A headline rises into place. Its final word rolls upward through a list while the opening phrase stays anchored. Supply your own lead and words, or lay the type over footage.",
+      "tags": [
+        "rolling words",
+        "rotating headline",
+        "verbs",
+        "product capabilities",
+        "pro"
+      ],
+      "source": {
+        "id": "EPyyyB23NUU",
+        "film": "Introducing the GitHub Copilot coding agent",
+        "creator": "GitHub",
+        "page": "/films/EPyyyB23NUU/",
+        "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+        "startFrame": 1652,
+        "endFrame": 1798,
+        "startSeconds": 27.560866666666666,
+        "endSeconds": 30.013316666666668,
+        "title": "Introducing the GitHub Copilot coding agent",
+        "company": "GitHub"
+      },
+      "sources": [
+        {
+          "id": "EPyyyB23NUU",
+          "film": "Introducing the GitHub Copilot coding agent",
+          "creator": "GitHub",
+          "page": "/films/EPyyyB23NUU/",
+          "video": "https://www.youtube.com/watch?v=EPyyyB23NUU",
+          "startFrame": 1652,
+          "endFrame": 1798,
+          "startSeconds": 27.560866666666666,
+          "endSeconds": 30.013316666666668,
+          "title": "Introducing the GitHub Copilot coding agent",
+          "company": "GitHub"
+        }
+      ],
+      "appearance": [
+        "White type",
+        "Midnight blue falloff"
+      ],
+      "motion": [
+        "Rise",
+        "Vertical word replacement",
+        "Hold"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 59.94005994005994,
+      "frames": 156,
+      "posterFrame": 86,
+      "poster": "https://media.betterframes.dev/component-previews/rolling-word-headline.99e6acf2bb97d7f36b05.png",
+      "preview": "/components/rolling-word-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/rolling-word-headline.017f19a39a13c287f4ad.mp4",
+      "useCases": [
+        "Cycle through what a product does while keeping its name in place",
+        "Introduce a team with a sequence of verbs"
+      ]
+    },
+    {
+      "id": "headline-action-insert",
+      "name": "Headline Action Insert",
+      "type": "Call to action",
+      "category": "Kinetic Typography",
+      "description": "Two lines frame an independent insert. Use a bouncing approval button, an expanding draft card, a status strip or a shield.",
+      "tags": [
+        "split headline",
+        "CTA",
+        "approval",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "layerId": "headline-action-insert",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 1838,
+        "endFrame": 1960,
+        "startSeconds": 61.266666666666666,
+        "endSeconds": 65.36666666666666,
+        "title": "Gemini in Chrome: Help right where you need it"
+      },
+      "sources": [
+        {
+          "layerId": "headline-action-insert",
+          "id": "56b9uHAcHYc",
+          "film": "Gemini in Chrome: Help right where you need it",
+          "creator": "Google Chrome",
+          "company": "Google",
+          "page": "/films/56b9uHAcHYc/",
+          "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+          "startFrame": 1838,
+          "endFrame": 1960,
+          "startSeconds": 61.266666666666666,
+          "endSeconds": 65.36666666666666,
+          "title": "Gemini in Chrome: Help right where you need it"
+        }
+      ],
+      "appearance": [
+        "Headline",
+        "Action card"
+      ],
+      "motion": [
+        "Rise",
+        "Part",
+        "Expand",
+        "Point"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 123,
+      "posterFrame": 65,
+      "poster": "https://media.betterframes.dev/component-previews/headline-action-insert.2704ded952c40e754928.png",
+      "preview": "/components/headline-action-insert/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.a13cab423b23cb6db9d4.mp4",
+      "useCases": [
+        "Part a two-line invitation to reveal a registration button",
+        "Introduce an active status between two lines of copy"
+      ],
+      "presets": [
+        {
+          "id": "approval",
+          "name": "Approval",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert.a13cab423b23cb6db9d4.mp4"
+        },
+        {
+          "id": "draft",
+          "name": "Draft",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--draft.22c8532101b382dd6203.mp4",
+          "frames": 109,
+          "source": {
+            "startFrame": 1197,
+            "endFrame": 1305,
+            "startSeconds": 39.9,
+            "endSeconds": 43.53333333333333
+          }
+        },
+        {
+          "id": "status",
+          "name": "Task started",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--status.93d8c20864f68fba59c6.mp4",
+          "frames": 76,
+          "source": {
+            "startFrame": 1621,
+            "endFrame": 1696,
+            "startSeconds": 54.03333333333333,
+            "endSeconds": 56.56666666666667
+          }
+        },
+        {
+          "id": "trust",
+          "name": "Trust",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/headline-action-insert--trust.0445b364549ac20c14e8.mp4",
+          "frames": 67,
+          "source": {
+            "startFrame": 2021,
+            "endFrame": 2087,
+            "startSeconds": 67.36666666666666,
+            "endSeconds": 69.6
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinematic-typewriter",
+      "name": "Cinematic Typewriter",
+      "type": "Typewriter",
+      "category": "Kinetic Typography",
+      "description": "Follow the caret into a question or pull back as a longer request fills a composer. The camera and line breaks adapt to your text.",
+      "tags": [
+        "typing",
+        "prompt",
+        "chat",
+        "caret",
+        "camera pan",
+        "pro"
+      ],
+      "source": {
+        "layerId": "cinematic-typewriter",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 411,
+        "endFrame": 523,
+        "startSeconds": 13.7,
+        "endSeconds": 17.466666666666665,
+        "title": "Gemini in Chrome: Help right where you need it"
+      },
+      "sources": [
+        {
+          "layerId": "cinematic-typewriter",
+          "id": "56b9uHAcHYc",
+          "film": "Gemini in Chrome: Help right where you need it",
+          "creator": "Google Chrome",
+          "company": "Google",
+          "page": "/films/56b9uHAcHYc/",
+          "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+          "startFrame": 411,
+          "endFrame": 523,
+          "startSeconds": 13.7,
+          "endSeconds": 17.466666666666665,
+          "title": "Gemini in Chrome: Help right where you need it"
+        }
+      ],
+      "appearance": [
+        "Text field",
+        "Cursor"
+      ],
+      "motion": [
+        "Type",
+        "Track",
+        "Zoom"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 113,
+      "posterFrame": 41,
+      "poster": "https://media.betterframes.dev/component-previews/cinematic-typewriter.052c6d733acb0e4762de.png",
+      "preview": "/components/cinematic-typewriter/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/cinematic-typewriter.a2b3c55c9beab4adf2fe.mp4",
+      "useCases": [
+        "Track the caret as someone types a question",
+        "Pull back to reveal a request spanning multiple lines"
+      ],
+      "presets": [
+        {
+          "id": "track-cursor",
+          "name": "Track Cursor",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/cinematic-typewriter.a2b3c55c9beab4adf2fe.mp4"
+        },
+        {
+          "id": "zoom-out",
+          "name": "Zoom Out",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/cinematic-typewriter--zoom-out.d4cbb4a0f130765e7531.mp4",
+          "frames": 159,
+          "source": {
+            "startFrame": 897,
+            "endFrame": 1055,
+            "startSeconds": 29.9,
+            "endSeconds": 35.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "masked-headline-behind-card",
+      "name": "Masked Headline Behind Card",
+      "type": "Masked reveal",
+      "category": "Kinetic Typography",
+      "description": "A headline rises from behind a shrinking chat card. As the card grows, a second word slides up and disappears behind its lower edge. Supply your own image to replace the chat.",
+      "tags": [
+        "occlusion",
+        "kinetic type",
+        "foreground",
+        "chat",
+        "reveal",
+        "pro"
+      ],
+      "source": {
+        "layerId": "masked-headline-behind-card",
+        "id": "56b9uHAcHYc",
+        "film": "Gemini in Chrome: Help right where you need it",
+        "creator": "Google Chrome",
+        "company": "Google",
+        "page": "/films/56b9uHAcHYc/",
+        "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+        "startFrame": 589,
+        "endFrame": 660,
+        "startSeconds": 19.633333333333333,
+        "endSeconds": 22.033333333333335,
+        "title": "Gemini in Chrome: Help right where you need it"
+      },
+      "sources": [
+        {
+          "layerId": "masked-headline-behind-card",
+          "id": "56b9uHAcHYc",
+          "film": "Gemini in Chrome: Help right where you need it",
+          "creator": "Google Chrome",
+          "company": "Google",
+          "page": "/films/56b9uHAcHYc/",
+          "video": "https://www.youtube.com/watch?v=56b9uHAcHYc",
+          "startFrame": 589,
+          "endFrame": 660,
+          "startSeconds": 19.633333333333333,
+          "endSeconds": 22.033333333333335,
+          "title": "Gemini in Chrome: Help right where you need it"
+        }
+      ],
+      "appearance": [
+        "Headline",
+        "Chat card"
+      ],
+      "motion": [
+        "Rise",
+        "Mask",
+        "Scale"
+      ],
+      "roles": [
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 72,
+      "posterFrame": 20,
+      "poster": "https://media.betterframes.dev/component-previews/masked-headline-behind-card.8b35765cfba62a9a6748.png",
+      "preview": "/components/masked-headline-behind-card/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/masked-headline-behind-card.273df1c71cc7ac0f1c23.mp4",
+      "useCases": [
+        "Reveal a benefit above a product screenshot",
+        "Pair a second claim with a changing chat response"
+      ]
+    },
+    {
+      "id": "introducing-title",
+      "name": "Introducing Title",
+      "type": "Opening title",
+      "category": "Kinetic Typography",
+      "description": "Type a short introduction, then reveal the product name in two beats. A pointer arcs up to the end of the second line as it types in.",
+      "tags": [
+        "introducing",
+        "launch opener",
+        "product announcement",
+        "cursor",
+        "headline",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "company": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "startFrame": 0,
+        "endFrame": 176,
+        "startSeconds": 0,
+        "endSeconds": 2.95,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "company": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "startFrame": 0,
+          "endFrame": 176,
+          "startSeconds": 0,
+          "endSeconds": 2.95,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Pointer"
+      ],
+      "motion": [
+        "Type",
+        "Slide",
+        "Point"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 177,
+      "posterFrame": 128,
+      "poster": "https://media.betterframes.dev/component-previews/introducing-title.34276e8fcfc92f503294.png",
+      "preview": "/components/introducing-title/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/introducing-title.7c53d43093c5f0ae85c1.mp4",
+      "useCases": [
+        "Introduce a product before revealing its name and platform",
+        "Announce a release with a pointer landing on the feature name"
+      ]
+    },
+    {
+      "id": "pointer-tag-headline",
+      "name": "Pointer Tag Headline",
+      "type": "Headline reveal",
+      "category": "Kinetic Typography",
+      "description": "A plus moves above a growing phrase, settles upright and contracts under a click.",
+      "tags": [
+        "tag",
+        "headline",
+        "extension",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 177,
+        "endFrame": 339,
+        "startSeconds": 2.95,
+        "endSeconds": 5.666666666666667,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 177,
+          "endFrame": 339,
+          "startSeconds": 2.95,
+          "endSeconds": 5.666666666666667,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Pointer",
+        "Typography"
+      ],
+      "motion": [
+        "Type",
+        "Track",
+        "Click"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 163,
+      "posterFrame": 131,
+      "poster": "https://media.betterframes.dev/component-previews/pointer-tag-headline.0131fe2ac1ea3d9dfa2b.png",
+      "preview": "/components/pointer-tag-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/pointer-tag-headline.5e50584d51213438af33.mp4",
+      "useCases": [
+        "Call out a new collaborator with a pointer and an expanding invitation"
+      ]
+    },
+    {
+      "id": "sliding-profile-strip",
+      "name": "Sliding Profile Strip",
+      "type": "Card strip",
+      "category": "Product UI & Devices",
+      "description": "Equal-size profile cards coast past the center before picking up speed again. Each entry supplies an icon or initial, name and two short lines. Disable the sky to use the cards over footage.",
+      "tags": [
+        "directory",
+        "team",
+        "cards",
+        "profiles",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 340,
+        "endFrame": 470,
+        "startSeconds": 5.666666666666667,
+        "endSeconds": 7.85,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 340,
+          "endFrame": 470,
+          "startSeconds": 5.666666666666667,
+          "endSeconds": 7.85,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Cards",
+        "Icons"
+      ],
+      "motion": [
+        "Slide",
+        "Accelerate"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 131,
+      "posterFrame": 72,
+      "poster": "https://media.betterframes.dev/component-previews/sliding-profile-strip.11508879922bca6ec822.png",
+      "preview": "/components/sliding-profile-strip/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/sliding-profile-strip.cc2eca6c789d1f3cfef9.mp4",
+      "useCases": [
+        "Introduce a team by moving equally sized profile cards across the screen"
+      ]
+    },
+    {
+      "id": "lift-and-type-headline",
+      "name": "Lift and Type Headline",
+      "type": "Headline reveal",
+      "category": "Kinetic Typography",
+      "description": "A centered phrase lifts to make room for a second line that types in underneath it. The completion slides into place while its letters arrive.",
+      "tags": [
+        "headline",
+        "two lines",
+        "feature",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 471,
+        "endFrame": 616,
+        "startSeconds": 7.85,
+        "endSeconds": 10.283333333333333,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 471,
+          "endFrame": 616,
+          "startSeconds": 7.85,
+          "endSeconds": 10.283333333333333,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Minimal"
+      ],
+      "motion": [
+        "Lift",
+        "Type"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 146,
+      "posterFrame": 82,
+      "poster": "https://media.betterframes.dev/component-previews/lift-and-type-headline.43647c6727069ab810b1.png",
+      "preview": "/components/lift-and-type-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline.c15d20ca8de8e68ad67a.mp4",
+      "useCases": [
+        "Complete a claim by typing a second line beneath it"
+      ],
+      "presets": [
+        {
+          "id": "build",
+          "name": "Easy for anyone",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline.c15d20ca8de8e68ad67a.mp4"
+        },
+        {
+          "id": "tools",
+          "name": "Tools and context",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--tools.0dabc522f19282634709.mp4",
+          "frames": 181,
+          "source": {
+            "startFrame": 1665,
+            "endFrame": 1845,
+            "startSeconds": 27.75,
+            "endSeconds": 30.766666666666666
+          }
+        },
+        {
+          "id": "always",
+          "name": "Moving 24/7",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--always.632b7d6b06e469d4472a.mp4",
+          "frames": 172,
+          "source": {
+            "startFrame": 2571,
+            "endFrame": 2742,
+            "startSeconds": 42.85,
+            "endSeconds": 45.71666666666667
+          }
+        },
+        {
+          "id": "work",
+          "name": "Work done",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--work.eb9284a23a1cda44b606.mp4",
+          "frames": 151,
+          "source": {
+            "startFrame": 3115,
+            "endFrame": 3265,
+            "startSeconds": 51.916666666666664,
+            "endSeconds": 54.43333333333333
+          }
+        },
+        {
+          "id": "promise",
+          "name": "Team promise",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--promise.41ebee0375db539bb78f.mp4",
+          "frames": 324,
+          "source": {
+            "startFrame": 3587,
+            "endFrame": 3910,
+            "startSeconds": 59.78333333333333,
+            "endSeconds": 65.18333333333334
+          }
+        }
+      ]
+    },
+    {
+      "id": "staggered-spinner-checklist",
+      "name": "Staggered Spinner Checklist",
+      "type": "Task completion",
+      "category": "Agents & Prompts",
+      "description": "A stack of animated spinners resolves into green checks from top to bottom. Vary the steps or the closing line.",
+      "tags": [
+        "progress",
+        "spinner",
+        "tasks",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 2284,
+        "endFrame": 2480,
+        "startSeconds": 38.06666666666667,
+        "endSeconds": 41.35,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 2284,
+          "endFrame": 2480,
+          "startSeconds": 38.06666666666667,
+          "endSeconds": 41.35,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Task list",
+        "Status"
+      ],
+      "motion": [
+        "Spin",
+        "Stagger",
+        "Check"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 197,
+      "posterFrame": 138,
+      "poster": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.2e9655b681a3de6e5f2d.png",
+      "preview": "/components/staggered-spinner-checklist/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.c5f4d4602760dac8cfdc.mp4",
+      "useCases": [
+        "Confirm the steps of a deployment or export in quick succession"
+      ]
+    },
+    {
+      "id": "completion-check-closeup",
+      "name": "Completion Check Closeup",
+      "type": "Status reveal",
+      "category": "Agents & Prompts",
+      "description": "A spinning ring closes and turns into a green check beside “Done.” Replace the status text and set the ring, track and check colors.",
+      "tags": [
+        "success",
+        "confirmation",
+        "done",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 2481,
+        "endFrame": 2570,
+        "startSeconds": 41.35,
+        "endSeconds": 42.85,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 2481,
+          "endFrame": 2570,
+          "startSeconds": 41.35,
+          "endSeconds": 42.85,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Checkmark",
+        "Close-up"
+      ],
+      "motion": [
+        "Spin",
+        "Check"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 90,
+      "posterFrame": 54,
+      "poster": "https://media.betterframes.dev/component-previews/completion-check-closeup.37dc227598e4ff0b9cc2.png",
+      "preview": "/components/completion-check-closeup/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/completion-check-closeup.c3984678a5b2521d91d8.mp4",
+      "useCases": [
+        "Resolve an upload or sign-up with an enlarged spinning indicator and check"
+      ]
+    },
+    {
+      "id": "accelerating-icon-roster",
+      "name": "Accelerating Icon Roster",
+      "type": "Feature list",
+      "category": "Kinetic Typography",
+      "description": "Icon and label pairs settle into a centered column. The first three arrive at reading speed before the stack accelerates and clears. Short lists stay centered until the exit.",
+      "tags": [
+        "icon list",
+        "capabilities",
+        "roster",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 3270,
+        "endFrame": 3586,
+        "startSeconds": 54.5,
+        "endSeconds": 59.78333333333333,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 3270,
+          "endFrame": 3586,
+          "startSeconds": 54.5,
+          "endSeconds": 59.78333333333333,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Dimensional icons",
+        "Typography"
+      ],
+      "motion": [
+        "Rise",
+        "Accelerate",
+        "Exit"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 323,
+      "posterFrame": 185,
+      "poster": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.0f2e3167d3522608128c.png",
+      "preview": "/components/accelerating-icon-roster/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.2a7a46faeaf56596b31c.mp4",
+      "useCases": [
+        "Introduce a team's service menu before rolling through its full range"
+      ]
+    },
+    {
+      "id": "neon-title-trace",
+      "name": "Neon Title Trace",
+      "type": "Title reveal",
+      "category": "Kinetic Typography",
+      "description": "Scattered sparks lengthen into a glowing outline. A small flare crosses the finished letters.",
+      "tags": [
+        "title",
+        "sparks",
+        "outline",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 0,
+        "endFrame": 75,
+        "startSeconds": 0,
+        "endSeconds": 3.04,
+        "title": "Introducing RC-20 Retro Color v2"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "company": "XLN Audio",
+          "startFrame": 0,
+          "endFrame": 75,
+          "startSeconds": 0,
+          "endSeconds": 3.04,
+          "title": "Introducing RC-20 Retro Color v2"
+        }
+      ],
+      "appearance": [
+        "Neon",
+        "Typography"
+      ],
+      "motion": [
+        "Trace",
+        "Glow"
+      ],
+      "roles": [
+        "Opening title"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 89,
+      "posterFrame": 60,
+      "poster": "https://media.betterframes.dev/component-previews/neon-title-trace.4974bc56b1ec94224451.png",
+      "preview": "/components/neon-title-trace/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/neon-title-trace.c9212ee814e96ae3c508.mp4",
+      "useCases": [
+        "Draw a product name in sparks before a reveal"
+      ]
+    },
+    {
+      "id": "expanding-title-echoes",
+      "name": "Expanding Title Echoes",
+      "type": "Title echo",
+      "category": "Kinetic Typography",
+      "description": "A steady title sends successive outlines toward the viewer, moving through a palette as the outer letters pass the frame.",
+      "tags": [
+        "title",
+        "echo",
+        "outline",
+        "tunnel",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "company": "XLN Audio",
+        "startFrame": 76,
+        "endFrame": 156,
+        "startSeconds": 3.04,
+        "endSeconds": 6.28,
+        "title": "Introducing RC-20 Retro Color v2"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "company": "XLN Audio",
+          "startFrame": 76,
+          "endFrame": 156,
+          "startSeconds": 3.04,
+          "endSeconds": 6.28,
+          "title": "Introducing RC-20 Retro Color v2"
+        }
+      ],
+      "appearance": [
+        "Neon",
+        "Typography"
+      ],
+      "motion": [
+        "Repeat",
+        "Scale"
+      ],
+      "roles": [
+        "Product reveal"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 94,
+      "posterFrame": 55,
+      "poster": "https://media.betterframes.dev/component-previews/expanding-title-echoes.cc7b37646abdfa9a191e.png",
+      "preview": "/components/expanding-title-echoes/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-title-echoes.4e5246f389c91709a3be.mp4",
+      "useCases": [
+        "Send successive outlines of a release number toward the viewer"
+      ]
+    },
+    {
+      "id": "concentric-echo-rings",
+      "name": "Concentric Echo Rings",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Fine rings of blue, amber and mint light expand in staggered waves over a grainy midnight sky.",
+      "tags": [
+        "concentric circles",
+        "expanding rings",
+        "ripples",
+        "echo",
+        "audio",
+        "retro",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 388,
+        "endFrame": 477,
+        "startSeconds": 15.52,
+        "endSeconds": 19.12,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "startFrame": 388,
+          "endFrame": 477,
+          "startSeconds": 15.52,
+          "endSeconds": 19.12,
+          "title": "Introducing RC-20 Retro Color v2",
+          "company": "XLN Audio"
+        }
+      ],
+      "appearance": [
+        "Dark UI",
+        "Neon"
+      ],
+      "motion": [
+        "Expansion",
+        "Glow"
+      ],
+      "roles": [
+        "Background",
+        "Product reveal"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 90,
+      "posterFrame": 57,
+      "poster": "https://media.betterframes.dev/component-previews/concentric-echo-rings.5eb0a269a13cacfde3c5.png",
+      "preview": "/components/concentric-echo-rings/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/concentric-echo-rings.909aff9fbfe80ad0359e.mp4",
+      "useCases": [
+        "Send pulses of colored light behind an audio product reveal",
+        "Show a signal spreading from multiple points behind a title"
+      ]
+    },
+    {
+      "id": "spectrum-track-backdrop",
+      "name": "Spectrum Track Backdrop",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Curving lanes of colored light taper into a hairpin bend. A soft highlight travels along the tracks before the horizon flares.",
+      "tags": [
+        "rainbow",
+        "retro",
+        "perspective lanes",
+        "spectrum",
+        "vanishing point",
+        "pro"
+      ],
+      "source": {
+        "id": "3_OfReqFY5c",
+        "film": "Introducing RC-20 Retro Color v2",
+        "creator": "XLN Audio",
+        "page": "/films/3_OfReqFY5c/",
+        "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+        "startFrame": 1232,
+        "endFrame": 1406,
+        "startSeconds": 49.28,
+        "endSeconds": 56.28,
+        "title": "Introducing RC-20 Retro Color v2",
+        "company": "XLN Audio"
+      },
+      "sources": [
+        {
+          "id": "3_OfReqFY5c",
+          "film": "Introducing RC-20 Retro Color v2",
+          "creator": "XLN Audio",
+          "page": "/films/3_OfReqFY5c/",
+          "video": "https://www.youtube.com/watch?v=3_OfReqFY5c",
+          "startFrame": 1232,
+          "endFrame": 1406,
+          "startSeconds": 49.28,
+          "endSeconds": 56.28,
+          "title": "Introducing RC-20 Retro Color v2",
+          "company": "XLN Audio"
+        }
+      ],
+      "appearance": [
+        "Dark UI",
+        "Gradient"
+      ],
+      "motion": [
+        "Perspective",
+        "Glow"
+      ],
+      "roles": [
+        "Background",
+        "Product reveal"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 175,
+      "posterFrame": 93,
+      "poster": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.44ed45ff7583df20cc38.png",
+      "preview": "/components/spectrum-track-backdrop/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/spectrum-track-backdrop.af3f4cff9a355c26f1b7.mp4",
+      "useCases": [
+        "Hold a product roadmap title over a fan of colored lanes"
+      ]
+    },
+    {
+      "id": "ascii-orbit-backdrop",
+      "name": "ASCII Orbit Backdrop",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Short lowercase words flicker across a deep blue field sliced by fine scan lines. Narrow elliptical orbits part the text around a clear box for an editor’s title.",
+      "tags": [
+        "ASCII",
+        "terminal",
+        "scan lines",
+        "end card",
+        "orbit",
+        "background",
+        "pro"
+      ],
+      "source": {
+        "id": "79U_ON0fCdc",
+        "film": "Introducing Draft Mode for Midjourney V7",
+        "creator": "Midjourney",
+        "page": "/films/79U_ON0fCdc/",
+        "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+        "startFrame": 1808,
+        "endFrame": 1913,
+        "startSeconds": 60.266666666666666,
+        "endSeconds": 63.8,
+        "title": "Introducing Draft Mode for Midjourney V7",
+        "company": "Midjourney"
+      },
+      "sources": [
+        {
+          "id": "79U_ON0fCdc",
+          "film": "Introducing Draft Mode for Midjourney V7",
+          "creator": "Midjourney",
+          "page": "/films/79U_ON0fCdc/",
+          "video": "https://www.youtube.com/watch?v=79U_ON0fCdc",
+          "startFrame": 1808,
+          "endFrame": 1913,
+          "startSeconds": 60.266666666666666,
+          "endSeconds": 63.8,
+          "title": "Introducing Draft Mode for Midjourney V7",
+          "company": "Midjourney"
+        }
+      ],
+      "appearance": [
+        "Monospace",
+        "Texture"
+      ],
+      "motion": [
+        "Scan",
+        "Flicker"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 159,
+      "posterFrame": 91,
+      "poster": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.a2a822034b67199134d7.png",
+      "preview": "/components/ascii-orbit-backdrop/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/ascii-orbit-backdrop.94c538e79dde2b166921.mp4",
+      "useCases": [
+        "Carry a short studio or tool wordmark over a shifting typographic field"
+      ]
+    },
+    {
+      "id": "rising-release-title",
+      "name": "Rising Release Title",
+      "type": "Opening title",
+      "category": "Kinetic Typography",
+      "description": "A mark assembles, shrinks and rises. Each word lifts into place before the headline expands and settles.",
+      "tags": [
+        "introducing",
+        "release",
+        "word by word",
+        "Webflow",
+        "launch opener",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 0,
+        "endFrame": 106,
+        "startSeconds": 0,
+        "endSeconds": 4.458333333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 0,
+          "endFrame": 106,
+          "startSeconds": 0,
+          "endSeconds": 4.458333333333333,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Dark UI"
+      ],
+      "motion": [
+        "Rise",
+        "Scale",
+        "Blur"
+      ],
+      "roles": [
+        "Opening title"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 107,
+      "posterFrame": 72,
+      "poster": "https://media.betterframes.dev/component-previews/rising-release-title.3966ecafd48e3545f9b1.png",
+      "preview": "/components/rising-release-title/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/rising-release-title.98555e528893cdb72806.mp4",
+      "useCases": [
+        "Open a version announcement with a logo and a rising product name",
+        "Introduce a studio before its first demo"
+      ]
+    },
+    {
+      "id": "two-line-title-in-selection-bounds",
+      "name": "Two Line Title in Selection Bounds",
+      "type": "Title entrance",
+      "category": "Kinetic Typography",
+      "description": "A word sharpens out of a blur inside a selection box, then shrinks as a second line arrives in a frosted box that softens the line above. A blue element chip and an emphasis glow light the second line while the caption builds word by word.",
+      "tags": [
+        "title entrance",
+        "chapter title",
+        "blur reveal",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 107,
+        "endFrame": 156,
+        "startSeconds": 4.458333333333333,
+        "endSeconds": 6.541666666666667,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 107,
+          "endFrame": 156,
+          "startSeconds": 4.458333333333333,
+          "endSeconds": 6.541666666666667,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Selection bounds",
+        "Frosted overlap",
+        "Element chip",
+        "Emphasis glow"
+      ],
+      "motion": [
+        "Blur to focus",
+        "Settle",
+        "Glow",
+        "Word build"
+      ],
+      "roles": [
+        "Title entrance",
+        "Chapter title",
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 62,
+      "posterFrame": 40,
+      "poster": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.4f863d5778dc54e27fa0.png",
+      "preview": "/components/two-line-title-in-selection-bounds/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.ea6ea5bcb4eec011d967.mp4",
+      "useCases": [
+        "Open a chapter with a title that sharpens inside selection boxes, then lights its second line with a chip and glow"
+      ]
+    },
+    {
+      "id": "tilted-preview-card-rise",
+      "name": "Tilted Preview Card Rise",
+      "type": "Card entrance",
+      "category": "Product UI & Devices",
+      "description": "A dark design board turned in 3D perspective rises out of a blur in front of a ghosted chapter title and settles at a tilt. It shows a preview of the site, with its heading and a credit card, over a footer with the brand, an edit time and a small badge. It leaves room for a prompt box to land on top.",
+      "tags": [
+        "design board",
+        "design import",
+        "card entrance",
+        "3D card",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 157,
+        "endFrame": 193,
+        "startSeconds": 6.541666666666667,
+        "endSeconds": 8.041666666666666,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 157,
+          "endFrame": 193,
+          "startSeconds": 6.541666666666667,
+          "endSeconds": 8.041666666666666,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "3D design board",
+        "Site preview",
+        "Ghosted title",
+        "Soft shadow",
+        "Word-by-word caption",
+        "Brand badges"
+      ],
+      "motion": [
+        "Rise and focus",
+        "Turn in perspective",
+        "Settle"
+      ],
+      "roles": [
+        "Overlay",
+        "Design board"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 58,
+      "posterFrame": 36,
+      "poster": "https://media.betterframes.dev/component-previews/tilted-preview-card-rise.bcdc74e742066da87b9d.png",
+      "preview": "/components/tilted-preview-card-rise/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tilted-preview-card-rise.e722c0589b689c15600e.mp4",
+      "useCases": [
+        "Raise a tilted design preview card out of a blur to set up a build request"
+      ]
+    },
+    {
+      "id": "builder-opens-and-builds-nav",
+      "name": "Builder Opens and Builds the Nav",
+      "type": "Product walkthrough",
+      "category": "Product UI & Devices",
+      "description": "A hard cut opens on a dark site builder under a grey wash: left toolbar, top bar with avatars and a dense Style panel. The camera eases out, the hero artwork lands on the canvas, then a decelerating 3D push-in reaches the Style panel as the navbar is selected. The nav builds item by item, then a turning whip pan swings onto the new logo and unwinds to rest as the selection clears.",
+      "tags": [
+        "site builder",
+        "navbar",
+        "style panel",
+        "camera move",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 291,
+        "endFrame": 370,
+        "startSeconds": 12.125,
+        "endSeconds": 15.416666666666666,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 291,
+          "endFrame": 370,
+          "startSeconds": 12.125,
+          "endSeconds": 15.416666666666666,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Site builder",
+        "Style panel",
+        "Element selection",
+        "Moonlit hero stand-in"
+      ],
+      "motion": [
+        "Hard cut in",
+        "Pull out",
+        "Turning camera push",
+        "Build in sequence",
+        "Whip pan",
+        "Settle"
+      ],
+      "roles": [
+        "Scene",
+        "Site builder"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 94,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/builder-opens-and-builds-nav.61057a2625ee36db9066.png",
+      "preview": "/components/builder-opens-and-builds-nav/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/builder-opens-and-builds-nav.e5146633907a0f3300f9.mp4",
+      "useCases": [
+        "Cut into a site builder and push in while the navigation builds under its selection"
+      ]
+    },
+    {
+      "id": "heading-types-in-element-selection",
+      "name": "Heading Types in an Element Selection",
+      "type": "Product walkthrough",
+      "category": "Product UI & Devices",
+      "description": "Inside a dark site builder, a blue \"H1 Heading\" chip and selection box land on the page and the heading types itself with a caret. The camera glides down the page as a \"Paragraph\" selection types the subtitle, then a green \"Signup Form\" box appears and its email field and call to action rise into place.",
+      "tags": [
+        "site builder",
+        "heading",
+        "typing",
+        "element selection",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 370,
+        "endFrame": 430,
+        "startSeconds": 15.416666666666666,
+        "endSeconds": 17.916666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 370,
+          "endFrame": 430,
+          "startSeconds": 15.416666666666666,
+          "endSeconds": 17.916666666666668,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Site builder",
+        "Element chips",
+        "Selection boxes",
+        "Typed heading",
+        "Signup form",
+        "Moonlit hero stand-in"
+      ],
+      "motion": [
+        "Chip arrival",
+        "Typing",
+        "Camera glide",
+        "Rise in",
+        "Settle"
+      ],
+      "roles": [
+        "Scene",
+        "Site builder"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 75,
+      "posterFrame": 22,
+      "poster": "https://media.betterframes.dev/component-previews/heading-types-in-element-selection.87a2d4f3e2066401587b.png",
+      "preview": "/components/heading-types-in-element-selection/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/heading-types-in-element-selection.850278e3312368c77f92.mp4",
+      "useCases": [
+        "Type a heading, paragraph and form into place under element selection chips"
+      ]
+    },
+    {
+      "id": "builder-pulls-back-to-finished-page",
+      "name": "Builder Pulls Back to the Finished Page",
+      "type": "Product walkthrough",
+      "category": "Product UI & Devices",
+      "description": "The camera pulls back from a close-up of a built page to the whole dark site builder as a credit card turns into place under a \"Credit Card\" selection. Then the canvas pushes in, the builder chrome slides away, and the finished landing page settles full frame: nav, a two-line heading, moonlit artwork, the tilted card and an email signup.",
+      "tags": [
+        "site builder",
+        "landing page",
+        "reveal",
+        "camera move",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 430,
+        "endFrame": 499,
+        "startSeconds": 17.916666666666668,
+        "endSeconds": 20.791666666666668,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 430,
+          "endFrame": 499,
+          "startSeconds": 17.916666666666668,
+          "endSeconds": 20.791666666666668,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Site builder",
+        "Dark landing page",
+        "3D credit card",
+        "Moonlit hero stand-in"
+      ],
+      "motion": [
+        "Pull back",
+        "3D card turn",
+        "Push in",
+        "Chrome slides off",
+        "Settle"
+      ],
+      "roles": [
+        "Scene",
+        "Site builder",
+        "Landing page"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 82,
+      "posterFrame": 76,
+      "poster": "https://media.betterframes.dev/component-previews/builder-pulls-back-to-finished-page.66639638138272426a8f.png",
+      "preview": "/components/builder-pulls-back-to-finished-page/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/builder-pulls-back-to-finished-page.193ca4c4cb397fdae1d8.mp4",
+      "useCases": [
+        "Pull back from the builder and settle on the finished landing page"
+      ]
+    },
+    {
+      "id": "template-slots-take-bindings",
+      "name": "Template Slots Take Bindings",
+      "type": "Template binding",
+      "category": "Product UI & Devices",
+      "description": "A builder window cuts in and pushes into a tilted 3D view of a template page. The nav and breadcrumb chips fade up, the Heading and Paragraph slots insert as hatched blocks and turn into dashed binding outlines with a Heading chip, then the image slot does the same and the bound template holds.",
+      "tags": [
+        "cms binding",
+        "template",
+        "builder",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 651,
+        "endFrame": 684,
+        "startSeconds": 27.125,
+        "endSeconds": 28.5,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 651,
+          "endFrame": 684,
+          "startSeconds": 27.125,
+          "endSeconds": 28.5,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Builder window",
+        "3D tilt",
+        "Hatched insert",
+        "Dashed binding outline",
+        "Element chip"
+      ],
+      "motion": [
+        "Cut in",
+        "Perspective push",
+        "Insert",
+        "Bind",
+        "Hold"
+      ],
+      "roles": [
+        "Template binding",
+        "Scene",
+        "Site builder"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 48,
+      "posterFrame": 40,
+      "poster": "https://media.betterframes.dev/component-previews/template-slots-take-bindings.683a523b88523267c79f.png",
+      "preview": "/components/template-slots-take-bindings/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/template-slots-take-bindings.747a62f11cddc227333f.mp4",
+      "useCases": [
+        "Turn a template page's placeholder slots into dashed data bindings"
+      ]
+    },
+    {
+      "id": "cms-item-editor-fills-fields",
+      "name": "CMS Item Editor Fills Its Fields",
+      "type": "CMS editor",
+      "category": "Product UI & Devices",
+      "description": "A CMS item editor fades in on the tilted template, detaches and grows forward while the builder recedes. The bound heading and subtitle type in with blue focus outlines, image fields slide in with thumbnails, file sizes and Replace and Delete, then the editor shrinks back into the builder and holds.",
+      "tags": [
+        "cms",
+        "item editor",
+        "collection",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 684,
+        "endFrame": 786,
+        "startSeconds": 28.5,
+        "endSeconds": 32.75,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 684,
+          "endFrame": 786,
+          "startSeconds": 28.5,
+          "endSeconds": 32.75,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Item editor",
+        "Focus outline",
+        "Image fields",
+        "Builder window",
+        "3D tilt"
+      ],
+      "motion": [
+        "Fade in",
+        "Fly forward",
+        "Typing",
+        "Field insert",
+        "Pull back",
+        "Hold"
+      ],
+      "roles": [
+        "CMS editor",
+        "Field fill",
+        "Scene",
+        "Site builder"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 117,
+      "posterFrame": 92,
+      "poster": "https://media.betterframes.dev/component-previews/cms-item-editor-fills-fields.8fd60e8e917e44498707.png",
+      "preview": "/components/cms-item-editor-fills-fields/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/cms-item-editor-fills-fields.490751046edb5577d6e1.mp4",
+      "useCases": [
+        "Fill a collection item's fields and images in a floating CMS editor"
+      ]
+    },
+    {
+      "id": "bound-page-reveal",
+      "name": "Bound Page Reveal",
+      "type": "CMS binding",
+      "category": "Product UI & Devices",
+      "description": "The builder preview flashes to the bound page as the outgoing editor ghosts away. A light two-line heading, a grey subline and breadcrumb chips rise over a phone standing on a moonlit boulder, and the camera settles on the full-bleed page. The bindings decide which record fields fill the heading, subline, button and hero light.",
+      "tags": [
+        "cms binding",
+        "landing page",
+        "collection",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 786,
+        "endFrame": 848,
+        "startSeconds": 32.75,
+        "endSeconds": 35.333333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 786,
+          "endFrame": 848,
+          "startSeconds": 32.75,
+          "endSeconds": 35.333333333333336,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Bound landing page",
+        "Phone mock",
+        "Boulder stand-in",
+        "Element chip",
+        "Builder window"
+      ],
+      "motion": [
+        "Preview flash",
+        "Ghost out",
+        "Rise",
+        "Push in",
+        "Settle",
+        "Hold"
+      ],
+      "roles": [
+        "CMS binding",
+        "Page reveal",
+        "Scene",
+        "Site builder"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 77,
+      "posterFrame": 66,
+      "poster": "https://media.betterframes.dev/component-previews/bound-page-reveal.5ab17e927e3698ec4039.png",
+      "preview": "/components/bound-page-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/bound-page-reveal.61c7aff884cf053aff7f.mp4",
+      "useCases": [
+        "Reveal a page whose heading, copy and button come from the bound record"
+      ]
+    },
+    {
+      "id": "pricing-page-swing-in",
+      "name": "Pricing Page Swings In and Settles",
+      "type": "Page reveal",
+      "category": "Product UI & Devices",
+      "description": "A full-width pricing page reaches full opacity within a few frames, then swings in rolled and pitched in strong perspective while scaling down, its two plan cards rising into place. It decelerates flat, the nav comes in with a gentle zoom-out, and a focus pull softens the page so an overlay can sit on it. Optional highlights mark changed elements on the page.",
+      "tags": [
+        "pricing page",
+        "page reveal",
+        "perspective",
+        "3d tilt",
+        "focus pull",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 984,
+        "endFrame": 1016,
+        "startSeconds": 41,
+        "endSeconds": 42.333333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 984,
+          "endFrame": 1016,
+          "startSeconds": 41,
+          "endSeconds": 42.333333333333336,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Perspective pricing page",
+        "Plan cards",
+        "Dark cold gradient",
+        "Focus blur",
+        "Element highlights"
+      ],
+      "motion": [
+        "Perspective swing",
+        "Roll settle",
+        "Scale down",
+        "Rise",
+        "Zoom out",
+        "Focus pull"
+      ],
+      "roles": [
+        "Page reveal",
+        "Scene",
+        "Pricing page"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 48,
+      "posterFrame": 18,
+      "poster": "https://media.betterframes.dev/component-previews/pricing-page-swing-in.cd067f1520d3fe10416d.png",
+      "preview": "/components/pricing-page-swing-in/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/pricing-page-swing-in.bf08fe1c6b0135710e1d.mp4",
+      "useCases": [
+        "Swing a pricing page into view in perspective and settle it behind an answer"
+      ]
+    },
+    {
+      "id": "change-digest-above-prompt",
+      "name": "Change Digest Rises Above the Prompt",
+      "type": "Agent answer",
+      "category": "Agents & Prompts",
+      "description": "Below a docked prompt box that holds a question about one page, answer lines rise one at a time: one per change made to that page inside a half-open date window, each with a check-circle icon and a bold author name. The stack settles just above the prompt, older lines ghost as new ones arrive, and an indented closing line ends it.",
+      "tags": [
+        "change log",
+        "revision history",
+        "agent answer",
+        "date window",
+        "overlay",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1016,
+        "endFrame": 1103,
+        "startSeconds": 42.333333333333336,
+        "endSeconds": 45.958333333333336,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1016,
+          "endFrame": 1103,
+          "startSeconds": 42.333333333333336,
+          "endSeconds": 45.958333333333336,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Docked prompt composer",
+        "Check-circle answer lines",
+        "Bold author names",
+        "Ghosted earlier lines"
+      ],
+      "motion": [
+        "Rising stack",
+        "Blur to focus",
+        "Ghosting",
+        "Settle"
+      ],
+      "roles": [
+        "Agent answer",
+        "Overlay",
+        "Scoped revision history"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 99,
+      "posterFrame": 86,
+      "poster": "https://media.betterframes.dev/component-previews/change-digest-above-prompt.42c2e081c393324750c8.png",
+      "preview": "/components/change-digest-above-prompt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/change-digest-above-prompt.fc9b592dfa0e9a9184b2.mp4",
+      "useCases": [
+        "Stack the changes made to a page in a date window above the prompt that asked for them"
+      ]
+    },
+    {
+      "id": "site-page-grid-pull-back",
+      "name": "Pull Back Over a Grid of Site Pages",
+      "type": "Page grid reveal",
+      "category": "Product UI & Devices",
+      "description": "A 2 × 2 grid of dark, readable site pages, each under a title tab, arrives from a soft blur close up at about 1.8× while the camera pulls back with a long deceleration and settles on the whole set.",
+      "tags": [
+        "site pages",
+        "page grid",
+        "pull back",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1252,
+        "endFrame": 1279,
+        "startSeconds": 52.166666666666664,
+        "endSeconds": 53.291666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1252,
+          "endFrame": 1279,
+          "startSeconds": 52.166666666666664,
+          "endSeconds": 53.291666666666664,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Dark site pages",
+        "Title tabs",
+        "2 × 2 grid",
+        "Soft shadows"
+      ],
+      "motion": [
+        "Blur to focus",
+        "Pull back",
+        "Settle"
+      ],
+      "roles": [
+        "Page grid reveal",
+        "Site overview",
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 60,
+      "posterFrame": 56,
+      "poster": "https://media.betterframes.dev/component-previews/site-page-grid-pull-back.b71f08245a0ad6273a85.png",
+      "preview": "/components/site-page-grid-pull-back/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/site-page-grid-pull-back.548d0ea84b99596f8d4e.mp4",
+      "useCases": [
+        "Pull back over a grid of a site's pages to show the whole site at once"
+      ]
+    },
+    {
+      "id": "seo-panel-search-preview",
+      "name": "SEO Panel Updates Its Search Preview",
+      "type": "Search preview",
+      "category": "Product UI & Devices",
+      "description": "A shadowed SEO Settings panel slides in over the site's pages in front of a fanned deck of offset copies. Its title tag and meta description are then erased and retyped, and the white search result preview updates with them. The URL comes from the selected page and the title and description from that page's matched metadata.",
+      "tags": [
+        "search preview",
+        "seo",
+        "meta description",
+        "title tag",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1279,
+        "endFrame": 1318,
+        "startSeconds": 53.291666666666664,
+        "endSeconds": 54.916666666666664,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1279,
+          "endFrame": 1318,
+          "startSeconds": 53.291666666666664,
+          "endSeconds": 54.916666666666664,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Stacked settings panel",
+        "Search result preview",
+        "Form fields",
+        "Dimmed page grid backdrop"
+      ],
+      "motion": [
+        "Slide over deck",
+        "Focus pull",
+        "Live retype"
+      ],
+      "roles": [
+        "Search preview",
+        "Settings panel",
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 54,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/seo-panel-search-preview.d2ce1e2810527390b64f.png",
+      "preview": "/components/seo-panel-search-preview/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/seo-panel-search-preview.1516b9c60106385eea0d.mp4",
+      "useCases": [
+        "Retype a page's title tag and meta description while its search result preview updates"
+      ]
+    },
+    {
+      "id": "team-thread-above-reply-box",
+      "name": "Team Thread Rises Above a Reply Box",
+      "type": "Chat thread",
+      "category": "Agents & Prompts",
+      "description": "A frosted reply box settles at the bottom of a chat thread while the editor behind falls into a heavy blur. The page comments that match the chosen page and status rise one by one above it, each with avatar, author, time and wrapped text, the agent signs off, and a follow-up types into the reply box.",
+      "tags": [
+        "chat thread",
+        "comments",
+        "reply box",
+        "focus pull",
+        "overlay",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1440,
+        "endFrame": 1592,
+        "startSeconds": 60,
+        "endSeconds": 66.375,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1440,
+          "endFrame": 1592,
+          "startSeconds": 60,
+          "endSeconds": 66.375,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Reply box",
+        "Message rows",
+        "Avatars",
+        "Blurred editor backdrop"
+      ],
+      "motion": [
+        "Frosted arrival",
+        "Dock",
+        "Rising messages",
+        "Focus pull",
+        "Zoom out",
+        "Typing"
+      ],
+      "roles": [
+        "Chat thread",
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 165,
+      "posterFrame": 132,
+      "poster": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.188633c6d8d02cdf75d3.png",
+      "preview": "/components/team-thread-above-reply-box/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/team-thread-above-reply-box.ed4314c53df24760c76c.mp4",
+      "useCases": [
+        "Bring a page's matching comments into a team chat thread above a reply box"
+      ]
+    },
+    {
+      "id": "prompt-composer-lands-and-types",
+      "name": "Prompt Composer Lands and Types",
+      "type": "Prompt entry",
+      "category": "Agents & Prompts",
+      "description": "A white prompt composer scales in over a ghosted chapter title and types the request while its send button warms from a waveform to the arrow. It can attach a file, take a chat-app toolbar, and leave by lifting away in a blur or by gliding down to dock below where an answer will rise.",
+      "tags": [
+        "prompt",
+        "composer",
+        "typing",
+        "ai agent",
+        "chat input",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1641,
+        "endFrame": 1733,
+        "startSeconds": 68.375,
+        "endSeconds": 72.20833333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1641,
+          "endFrame": 1733,
+          "startSeconds": 68.375,
+          "endSeconds": 72.20833333333333,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Floating composer",
+        "Ghosted title",
+        "Word-by-word caption",
+        "Brand badges"
+      ],
+      "motion": [
+        "Scale-in with overshoot",
+        "Typing",
+        "Send warm-up",
+        "Lift away",
+        "Dock"
+      ],
+      "roles": [
+        "Prompt entry",
+        "Overlay",
+        "Chapter opening"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 108,
+      "posterFrame": 60,
+      "poster": "https://media.betterframes.dev/component-previews/prompt-composer-lands-and-types.6953d0a80e6767aa6674.png",
+      "preview": "/components/prompt-composer-lands-and-types/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/prompt-composer-lands-and-types.65cd621f7af9f70a77ff.mp4",
+      "useCases": [
+        "Land a prompt over a dimmed chapter title and type the request before the product answers"
+      ]
+    },
+    {
+      "id": "analytics-dashboard-swing-in",
+      "name": "Analytics Dashboard Swing In",
+      "type": "Analytics dashboard",
+      "category": "Product UI & Devices",
+      "description": "A dark analytics dashboard swings up tilted back in perspective. Its totals count up, and the blue gradient area and the dashed previous-period line morph into the data on a scale fitted to it. The camera then pulls back to the full layout as the time-on-page and top-events cards slide in, and the dashboard settles sharp, on the pose where the answer bubbles take over. With the bars chart, the same data draws as labelled previous and current bars per category, the largest rise lit with its percentage.",
+      "tags": [
+        "analytics",
+        "dashboard",
+        "area chart",
+        "count up",
+        "perspective",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1716,
+        "endFrame": 1792,
+        "startSeconds": 71.5,
+        "endSeconds": 74.66666666666667,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1716,
+          "endFrame": 1792,
+          "startSeconds": 71.5,
+          "endSeconds": 74.66666666666667,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Perspective dashboard",
+        "Gradient area chart",
+        "Grouped bar chart",
+        "Dashed comparison line",
+        "Sparkline card",
+        "Bar list card"
+      ],
+      "motion": [
+        "Swing up",
+        "Count up",
+        "Chart morph",
+        "Pull back",
+        "Slide in",
+        "Settle"
+      ],
+      "roles": [
+        "Analytics dashboard",
+        "Scene"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 88,
+      "posterFrame": 67,
+      "poster": "https://media.betterframes.dev/component-previews/analytics-dashboard-swing-in.d326c113e2c3feed5306.png",
+      "preview": "/components/analytics-dashboard-swing-in/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/analytics-dashboard-swing-in.7359afb60f34a095676d.mp4",
+      "useCases": [
+        "Swing an analytics dashboard into view as totals count up and the period chart draws"
+      ]
+    },
+    {
+      "id": "answer-bubbles-over-focus-pull",
+      "name": "Answer Bubbles Over Focus Pull",
+      "type": "Chat answer",
+      "category": "Agents & Prompts",
+      "description": "Three answer bubbles rise one after another as dark frosted glass and clear to white, each handing over to the next. The first states the period-over-period change worked out from the data, in your unit and comparison wording, the second an engagement note, the third a follow-up offer. By default the analytics dashboard sits behind them and pulls out of focus as the first answer lands.",
+      "tags": [
+        "chat answer",
+        "agent reply",
+        "period over period",
+        "analytics",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 1777,
+        "endFrame": 1910,
+        "startSeconds": 74.04166666666667,
+        "endSeconds": 79.58333333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 1777,
+          "endFrame": 1910,
+          "startSeconds": 74.04166666666667,
+          "endSeconds": 79.58333333333333,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Answer bubble",
+        "Frosted glass",
+        "Copy and retry icons",
+        "Blurred dashboard backdrop"
+      ],
+      "motion": [
+        "Rise",
+        "Frost to white",
+        "Staggered lines",
+        "Hand over",
+        "Focus pull"
+      ],
+      "roles": [
+        "Chat answer",
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 145,
+      "posterFrame": 36,
+      "poster": "https://media.betterframes.dev/component-previews/answer-bubbles-over-focus-pull.262951727c279846c721.png",
+      "preview": "/components/answer-bubbles-over-focus-pull/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/answer-bubbles-over-focus-pull.d3ba576554c93832f6e0.mp4",
+      "useCases": [
+        "Answer a performance question in bubbles over a blurred dashboard, with the change worked out from the data"
+      ]
+    },
+    {
       "id": "app-strip-to-add",
       "name": "App Strip to Add",
       "type": "Integration reveal",
