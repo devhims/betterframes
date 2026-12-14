@@ -3143,6 +3143,16 @@
     "sha256": "d3258966a2d3833a15f6aa3779c0b4805dffd32f6a5e9dd042f0947f17a1fcc8",
     "url": "https://media.betterframes.dev/component-previews/badge-to-search-caret.d3258966a2d3833a15f6.png"
   },
+  "/component-previews/banking-icon-with-particle-wake.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 235,
+    "sha256": "7d5609acca6966f1b187fbdf36536ccb7319cb0aeb9290ce1af50713462ebf7c",
+    "url": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.7d5609acca6966f1b187.mp4"
+  },
+  "/component-previews/banking-icon-with-particle-wake.png": {
+    "sha256": "2e63a3dca8baaf32a917dea0f3b9f629695cfcfa2fcf9047edb607f34b399384",
+    "url": "https://media.betterframes.dev/component-previews/banking-icon-with-particle-wake.2e63a3dca8baaf32a917.png"
+  },
   "/component-previews/bolt-closing-wordmark.jpg": {
     "sha256": "0f11c53003625c4a95cc2e4919e078b47c5eb9d1121549917fdcf5431c924c8f",
     "url": "https://media.betterframes.dev/component-previews/bolt-closing-wordmark.0f11c53003625c4a95cc.jpg"
@@ -5241,6 +5251,16 @@
     "sha256": "33d0f6750905f313f3a6af87e2a61f7ba188491b229f34ce476f382d94834b37",
     "url": "https://media.betterframes.dev/component-previews/rising-sequencer-columns.33d0f6750905f313f3a6.mp4"
   },
+  "/component-previews/rolling-word-headline.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 156,
+    "sha256": "017f19a39a13c287f4ad366991e4efcddf71b813d99080252dfc5877caa8ab2f",
+    "url": "https://media.betterframes.dev/component-previews/rolling-word-headline.017f19a39a13c287f4ad.mp4"
+  },
+  "/component-previews/rolling-word-headline.png": {
+    "sha256": "99e6acf2bb97d7f36b05439da26ce269420f0c2505bb058c8e7f4ecef0ce17fa",
+    "url": "https://media.betterframes.dev/component-previews/rolling-word-headline.99e6acf2bb97d7f36b05.png"
+  },
   "/component-previews/rolling-word-slot.jpg": {
     "sha256": "e514c8e7311624c9116add38f6b4c0133eedb1bea637b0b464bc0d461e312f38",
     "url": "https://media.betterframes.dev/component-previews/rolling-word-slot.e514c8e7311624c9116a.jpg"
@@ -5476,6 +5496,16 @@
     "frames": 96,
     "sha256": "64d752c4ea0ae7f425fa45c10ca77efa0a1d09a487749c26a07ad76e93244038",
     "url": "https://media.betterframes.dev/component-previews/stacked-panel-reveal.64d752c4ea0ae7f425fa.mp4"
+  },
+  "/component-previews/staggered-icon-row-reveal.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 135,
+    "sha256": "3950bab2dcf8d2d4856ddeef96235f240c9444b8b1946b9e73ec5b7ae80ca971",
+    "url": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.3950bab2dcf8d2d4856d.mp4"
+  },
+  "/component-previews/staggered-icon-row-reveal.png": {
+    "sha256": "9620619d950ae6dd75f0517f12ba902772abd1cf70b43f15513fc7b2de84a95e",
+    "url": "https://media.betterframes.dev/component-previews/staggered-icon-row-reveal.9620619d950ae6dd75f0.png"
   },
   "/component-previews/staggered-letter-reveal.jpg": {
     "sha256": "df944b50b6c9c54f0108c02ee57c2b7db843bfd53781848aef5460e10f3d7284",

@@ -1795,5 +1795,53 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "banking-icon-with-particle-wake": {
+    "props": {
+      "transparent": "boolean",
+      "ground": "string",
+      "body": "string",
+      "fold": "string",
+      "wake": "string",
+      "trail": "number",
+      "image": "HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas | null",
+      "path": "number[][] | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": false
+  },
+  "staggered-icon-row-reveal": {
+    "props": {
+      "stagger": "number",
+      "spacing": "number",
+      "transparent": "boolean",
+      "size": "number",
+      "groupSize": "number",
+      "groupDelay": "number",
+      "exitAt": "number",
+      "exit": "boolean",
+      "icons": "(string | HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas)[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
+    "prepare": true
+  },
+  "rolling-word-headline": {
+    "props": {
+      "lead": "string",
+      "words": "string[]",
+      "ink": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

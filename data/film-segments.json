@@ -695,5 +695,122 @@
         "note": "The red square resolves into Adobe’s custom wordmark."
       }
     ]
+  },
+  "EPyyyB23NUU": {
+    "fps": 59.94005994005994,
+    "segments": [
+      {
+        "start": 0,
+        "end": 3.2032,
+        "name": "GitHub Copilot Icon with Particle Wake",
+        "decision": "Built",
+        "note": "The violet GitHub Copilot icon rises into view, banks and sweeps up to the right, leaving a curved trail of cyan particles. Replace the icon, colors or flight path.",
+        "preview": "/components/banking-icon-with-particle-wake/",
+        "pick": true,
+        "editorialUse": "Introduce a product icon before a headline",
+        "closestMatch": "Mascot Card Orbit"
+      },
+      {
+        "start": 2.85285,
+        "end": 5.121783333333333,
+        "name": "Editor agent headline",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short editor introduction.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 5.121783333333333,
+        "end": 8.892216666666666,
+        "name": "Diagram and code generation",
+        "decision": "Product demo",
+        "note": "The editor zooms into a prompt and returns to show generated code. Keep the recorded workspace."
+      },
+      {
+        "start": 8.892216666666666,
+        "end": 11.044366666666667,
+        "name": "Favorite IDE headline",
+        "decision": "Supporting typography",
+        "note": "The line rises in reading order. Its last words are still fading as the first icons arrive."
+      },
+      {
+        "start": 10.9109,
+        "end": 12.645966666666666,
+        "name": "Staggered Icon Row Reveal",
+        "decision": "Built",
+        "note": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
+        "preview": "/components/staggered-icon-row-reveal/",
+        "pick": true,
+        "editorialUse": "Introduce supported editors in small groups before the next headline",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 12.645966666666666,
+        "end": 14.898216666666666,
+        "name": "Beyond the editor headline",
+        "decision": "Supporting typography",
+        "note": "After the row clears, a new line rises word by word on the same dark background."
+      },
+      {
+        "start": 14.898216666666666,
+        "end": 19.803116666666668,
+        "name": "Draft request and discussion",
+        "decision": "Product demo",
+        "note": "The user requests a draft, finds it in the list and opens the conversation."
+      },
+      {
+        "start": 19.803116666666668,
+        "end": 21.97195,
+        "name": "Delegate issues title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short chapter question.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 21.97195,
+        "end": 27.560866666666666,
+        "name": "Issue selection and assignment",
+        "decision": "Product demo",
+        "note": "The pointer selects issues and chooses an assignee from the menu."
+      },
+      {
+        "start": 27.560866666666666,
+        "end": 30.013316666666668,
+        "name": "Rolling Word Headline",
+        "decision": "Built",
+        "note": "The opening phrase rises and stays in place while plans, builds and tests roll upward in turn. The last word holds through the cut.",
+        "preview": "/components/rolling-word-headline/",
+        "pick": true,
+        "editorialUse": "Cycle through what a product does while keeping its name in place",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 30.013316666666668,
+        "end": 34.801433333333335,
+        "name": "Build checklist and review introduction",
+        "decision": "Product demo",
+        "note": "The pull request shows tasks completing before the review title."
+      },
+      {
+        "start": 34.801433333333335,
+        "end": 42.67596666666667,
+        "name": "Review and merge",
+        "decision": "Product demo",
+        "note": "The user opens the changed files, submits feedback and checks the merge result."
+      },
+      {
+        "start": 42.67596666666667,
+        "end": 46.89685,
+        "name": "Agent release claim and return flight",
+        "decision": "Context",
+        "note": "The icon returns after the headline. The opening flight is the standalone example."
+      },
+      {
+        "start": 46.89685,
+        "end": 50.2502,
+        "name": "Publisher and product signature",
+        "decision": "Skip",
+        "note": "The closing wordmark and site identify the source release."
+      }
+    ]
   }
 }
