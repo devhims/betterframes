@@ -257,6 +257,18 @@
     ]
   },
   {
+    "id": "56b9uHAcHYc",
+    "title": "Gemini in Chrome: Help right where you need it",
+    "company": "Google",
+    "page": "/films/56b9uHAcHYc/",
+    "scope": "Source shot review",
+    "components": [
+      "headline-action-insert",
+      "cinematic-typewriter",
+      "masked-headline-behind-card"
+    ]
+  },
+  {
     "id": "ref-supercomputer",
     "title": "Higgsfield SuperComputer",
     "scope": "Film with extracted components",
@@ -360,6 +372,34 @@
       "reflective-version-number-reveal",
       "split-action-button-reveal",
       "timecoded-review-comment-pins"
+    ]
+  },
+  {
+    "id": "EPyyyB23NUU",
+    "title": "Introducing the GitHub Copilot coding agent",
+    "company": "GitHub",
+    "page": "/films/EPyyyB23NUU/",
+    "scope": "Source shot review",
+    "components": [
+      "banking-icon-with-particle-wake",
+      "staggered-icon-row-reveal",
+      "rolling-word-headline"
+    ]
+  },
+  {
+    "id": "yyvVUEPSCu0",
+    "title": "Introducing workspace agents in ChatGPT",
+    "company": "OpenAI",
+    "page": "/films/yyvVUEPSCu0/",
+    "scope": "Source shot review",
+    "components": [
+      "introducing-title",
+      "pointer-tag-headline",
+      "sliding-profile-strip",
+      "lift-and-type-headline",
+      "staggered-spinner-checklist",
+      "completion-check-closeup",
+      "accelerating-icon-roster"
     ]
   },
   {
@@ -769,6 +809,16 @@
     "category": "3D creation",
     "components": [
       "3d-voxel-logo-assembly"
+    ]
+  },
+  {
+    "id": "EFLKCWqQ1mk",
+    "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+    "company": "Adobe",
+    "page": "/films/EFLKCWqQ1mk/",
+    "scope": "Source shot review",
+    "components": [
+      "expanding-frame-label"
     ]
   },
   {

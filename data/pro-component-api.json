@@ -1778,12 +1778,17 @@
     "fileCount": 4,
     "prepare": true
   },
-  "neon-title-trace": {
+  "expanding-frame-label": {
     "props": {
-      "title": "string",
-      "background": "string",
-      "stroke": "string",
-      "light": "string",
+      "lines": "string[]",
+      "frameColor": "string",
+      "textColor": "string",
+      "backplate": "string",
+      "left": "number",
+      "textInset": "number",
+      "textScaleX": "number",
+      "bottom": "number",
+      "preset": "\"single\" | \"two-lines\"",
       "frame": "number",
       "className": "string"
     },
@@ -1791,32 +1796,232 @@
     "fileCount": 4,
     "prepare": true
   },
-  "expanding-title-echoes": {
+  "banking-icon-with-particle-wake": {
     "props": {
-      "title": "string",
-      "background": "string",
-      "stroke": "string",
-      "light": "string",
-      "echoColors": "string[]",
+      "transparent": "boolean",
+      "ground": "string",
+      "body": "string",
+      "fold": "string",
+      "wake": "string",
+      "trail": "number",
+      "image": "HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas | null",
+      "path": "number[][] | null",
       "frame": "number",
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 4,
+    "fileCount": 3,
+    "prepare": false
+  },
+  "staggered-icon-row-reveal": {
+    "props": {
+      "stagger": "number",
+      "spacing": "number",
+      "transparent": "boolean",
+      "size": "number",
+      "groupSize": "number",
+      "groupDelay": "number",
+      "exitAt": "number",
+      "exit": "boolean",
+      "icons": "(string | HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas)[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 3,
     "prepare": true
   },
-  "repeating-word-caption": {
+  "rolling-word-headline": {
     "props": {
-      "style": "string",
-      "top": "number",
       "lead": "string",
-      "word": "string",
-      "count": "number",
+      "words": "string[]",
       "ink": "string",
-      "afterglow": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "headline-action-insert": {
+    "props": {
+      "insert": "string",
+      "header": "string",
+      "field": "string",
+      "recipients": "string",
+      "subject": "string",
+      "confirmation": "string",
+      "rim": "string",
+      "firstLine": "string",
+      "secondLine": "string",
+      "message": "string",
+      "button": "string",
+      "ink": "string",
+      "panel": "string",
+      "accent": "string",
+      "buttonText": "string",
+      "showPointer": "boolean",
+      "preset": "\"approval\" | \"status\" | \"draft\" | \"trust\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "cinematic-typewriter": {
+    "props": {
+      "text": "string",
+      "mode": "string",
+      "suggestion": "string",
+      "summary": "string",
+      "reply": "string",
+      "header": "string",
+      "placeholder": "string",
+      "showCursor": "boolean",
+      "transparent": "boolean",
+      "sky": "string",
+      "background": "string",
+      "panel": "string",
+      "ink": "string",
+      "tint": "string",
+      "glow": "string",
+      "accent": "string",
+      "edge": "string",
       "halo": "string",
-      "maxWidth": "number",
-      "preset": "\"echo\" | \"color\"",
+      "preset": "\"track-cursor\" | \"zoom-out\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "masked-headline-behind-card": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "title": "string",
+      "status": "string",
+      "headline": "string",
+      "transparent": "boolean",
+      "background": "string",
+      "header": "string",
+      "sky": "string",
+      "panel": "string",
+      "tint": "string",
+      "glow": "string",
+      "message": "string",
+      "firstWord": "string",
+      "secondWord": "string",
+      "waiting": "string",
+      "response": "string",
+      "detail": "string",
+      "image": "HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "introducing-title": {
+    "props": {
+      "intro": "string",
+      "title": "string",
+      "subtitle": "string",
+      "ink": "string",
+      "pointerColor": "string",
+      "showPointer": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "pointer-tag-headline": {
+    "props": {
+      "lead": "string",
+      "suffix": "string",
+      "ink": "string",
+      "showPointer": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "sliding-profile-strip": {
+    "props": {
+      "items": "string[]",
+      "colors": "string[]",
+      "backdrop": "boolean",
+      "sky": "string",
+      "edge": "string",
+      "light": "string",
+      "deep": "string",
+      "card": "string",
+      "ink": "string",
+      "muted": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "lift-and-type-headline": {
+    "props": {
+      "timing": "string",
+      "intro": "string",
+      "lead": "string",
+      "completion": "string",
+      "ink": "string",
+      "preset": "\"build\" | \"tools\" | \"always\" | \"work\" | \"promise\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "staggered-spinner-checklist": {
+    "props": {
+      "steps": "string[]",
+      "result": "string",
+      "ink": "string",
+      "success": "string",
+      "tick": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "completion-check-closeup": {
+    "props": {
+      "result": "string",
+      "ink": "string",
+      "success": "string",
+      "spinner": "string",
+      "track": "string",
+      "tick": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "accelerating-icon-roster": {
+    "props": {
+      "items": "string[]",
+      "colors": "string[]",
+      "ink": "string",
       "frame": "number",
       "className": "string"
     },
@@ -1865,6 +2070,52 @@
       "ink": "string",
       "halo": "string",
       "top": "number",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "repeating-word-caption": {
+    "props": {
+      "style": "string",
+      "top": "number",
+      "lead": "string",
+      "word": "string",
+      "count": "number",
+      "ink": "string",
+      "afterglow": "string",
+      "halo": "string",
+      "maxWidth": "number",
+      "preset": "\"echo\" | \"color\"",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "neon-title-trace": {
+    "props": {
+      "title": "string",
+      "background": "string",
+      "stroke": "string",
+      "light": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "expanding-title-echoes": {
+    "props": {
+      "title": "string",
+      "background": "string",
+      "stroke": "string",
+      "light": "string",
+      "echoColors": "string[]",
       "frame": "number",
       "className": "string"
     },
