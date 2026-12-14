@@ -27487,12 +27487,12 @@
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
-      "frames": 205,
-      "posterFrame": 75,
-      "poster": "https://media.betterframes.dev/component-previews/expanding-frame-label.8b4fc9ffc8542f4eeddc.png",
+      "frames": 60,
+      "posterFrame": 40,
+      "poster": "https://media.betterframes.dev/component-previews/expanding-frame-label.6522da502b9914a6b103.png",
       "preview": "/components/expanding-frame-label/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.feed2327929588b71936.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.f3ed93d74f523ac3f4ab.mp4",
       "useCases": [
         "Label a tutorial chapter over a recording",
         "Introduce a two-line feature name over a product shot"
@@ -27502,14 +27502,13 @@
           "id": "single",
           "name": "One line",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.feed2327929588b71936.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label.f3ed93d74f523ac3f4ab.mp4"
         },
         {
           "id": "two-lines",
           "name": "Two lines",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.d58f0b14106cc4fa79f6.mp4",
-          "frames": 175,
+          "clip": "https://media.betterframes.dev/component-previews/expanding-frame-label--two-lines.8451c3adf5cbd0d7fd8a.mp4",
           "source": {
             "startFrame": 897,
             "endFrame": 1071,
