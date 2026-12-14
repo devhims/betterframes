@@ -1723,10 +1723,21 @@
       },
       {
         "start": 41.041666666666664,
+        "end": 43.875,
+        "name": "Agent Progress Line",
+        "decision": "Built",
+        "note": "A status line drops in beside a four-dot spinner. Progress updates replace one another under a passing shimmer while the elapsed timer counts up.",
+        "preview": "/components/agent-progress-line/",
+        "pick": true,
+        "editorialUse": "Show an agent working through a task with short status updates and an elapsed timer",
+        "closestMatch": "Assistant Status Bubble"
+      },
+      {
+        "start": 43.875,
         "end": 47.708333333333336,
         "name": "Revision Sheet Highlights",
         "decision": "Built",
-        "note": "Progress gives way to an isometric drawing. Yellow revisions appear with the room schedule and a written change report.",
+        "note": "An isometric drawing opens beside the chat. Yellow revisions appear with the room schedule and a written change report.",
         "preview": "/components/revision-sheet-highlights/",
         "pick": true,
         "editorialUse": "Present a board proof with the revised regions and a corresponding list of changes",

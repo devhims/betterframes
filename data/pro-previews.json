@@ -6142,6 +6142,73 @@
     ]
   },
   {
+    "id": "agent-progress-line",
+    "name": "Agent Progress Line",
+    "type": "Status indicator",
+    "category": "Product UI & Devices",
+    "description": "A single status line drops into place beside a four-dot spinner. Short progress updates replace one another while a shimmer sweeps the text and an elapsed timer counts up.",
+    "tags": [
+      "agent status",
+      "progress",
+      "spinner",
+      "timer",
+      "thinking",
+      "pro"
+    ],
+    "source": {
+      "id": "Gy1jSeSzAhk",
+      "film": "Your apps have moved into Claude",
+      "creator": "Anthropic",
+      "page": "/films/Gy1jSeSzAhk/",
+      "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+      "startFrame": 985,
+      "endFrame": 1052,
+      "startSeconds": 41.041666666666664,
+      "endSeconds": 43.875,
+      "title": "Your apps have moved into Claude",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "Gy1jSeSzAhk",
+        "film": "Your apps have moved into Claude",
+        "creator": "Anthropic",
+        "page": "/films/Gy1jSeSzAhk/",
+        "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+        "startFrame": 985,
+        "endFrame": 1052,
+        "startSeconds": 41.041666666666664,
+        "endSeconds": 43.875,
+        "title": "Your apps have moved into Claude",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Light UI",
+      "Status line"
+    ],
+    "motion": [
+      "Drop in",
+      "Replace",
+      "Shimmer"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Loading state"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 70,
+    "posterFrame": 30,
+    "poster": "/component-previews/agent-progress-line.png",
+    "preview": "/components/agent-progress-line/",
+    "tier": "pro",
+    "clip": "/component-previews/agent-progress-line.mp4",
+    "useCases": [
+      "Show an agent working through a task with short status updates and an elapsed timer"
+    ]
+  },
+  {
     "id": "audio-editor-tool-panel-transition",
     "name": "Audio Editor Tool Panel Transition",
     "type": "Audio editor",
@@ -11634,7 +11701,7 @@
     "name": "Revision Sheet Highlights",
     "type": "Document review",
     "category": "Product UI & Devices",
-    "description": "A series of short review updates gives way to a revised drawing and an accompanying change list. Marked locations stay registered to the document as the split view settles.",
+    "description": "A revised drawing opens beside an accompanying change list. Marked locations stay registered to the document as the split view settles.",
     "tags": [
       "document review",
       "revision",
@@ -11649,9 +11716,9 @@
       "creator": "Anthropic",
       "page": "/films/Gy1jSeSzAhk/",
       "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-      "startFrame": 985,
+      "startFrame": 1053,
       "endFrame": 1144,
-      "startSeconds": 41.041666666666664,
+      "startSeconds": 43.875,
       "endSeconds": 47.708333333333336,
       "title": "Your apps have moved into Claude",
       "company": "Anthropic"
@@ -11663,9 +11730,9 @@
         "creator": "Anthropic",
         "page": "/films/Gy1jSeSzAhk/",
         "video": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-        "startFrame": 985,
+        "startFrame": 1053,
         "endFrame": 1144,
-        "startSeconds": 41.041666666666664,
+        "startSeconds": 43.875,
         "endSeconds": 47.708333333333336,
         "title": "Your apps have moved into Claude",
         "company": "Anthropic"
@@ -11686,8 +11753,8 @@
     ],
     "format": "canvas",
     "fps": 24,
-    "frames": 160,
-    "posterFrame": 149,
+    "frames": 92,
+    "posterFrame": 81,
     "poster": "/component-previews/revision-sheet-highlights.png",
     "preview": "/components/revision-sheet-highlights/",
     "tier": "pro",

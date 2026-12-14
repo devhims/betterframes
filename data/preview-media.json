@@ -2887,6 +2887,16 @@
     "sha256": "0cdde98a5cbeadf9343b0503346e35467e6030dff6eb566e434e14791116832a",
     "url": "https://media.betterframes.dev/component-previews/agent-onboarding-chat.0cdde98a5cbeadf9343b.png"
   },
+  "/component-previews/agent-progress-line.mp4": {
+    "fps": 24.0,
+    "frames": 70,
+    "sha256": "a848991ab087afba0a137189a7da2b97a514d8bacfe8e23cbccb9a05a0f13d9f",
+    "url": "https://media.betterframes.dev/component-previews/agent-progress-line.a848991ab087afba0a13.mp4"
+  },
+  "/component-previews/agent-progress-line.png": {
+    "sha256": "a5c324b8afc0a738fac803667d76c9d86fe740c71190f2f63b575b0b5733b4bd",
+    "url": "https://media.betterframes.dev/component-previews/agent-progress-line.a5c324b8afc0a738fac8.png"
+  },
   "/component-previews/agent-tool-activity-log--chat.mp4": {
     "fps": 30,
     "frames": 180,
@@ -5517,9 +5527,9 @@
   },
   "/component-previews/revision-sheet-highlights.mp4": {
     "fps": 24.0,
-    "frames": 160,
-    "sha256": "f5acf9da63f3882a9e048aa9ff4630ea37dce3732f74242df5d27de52f068b9d",
-    "url": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.f5acf9da63f3882a9e04.mp4"
+    "frames": 92,
+    "sha256": "87c04f072539b48d8478e25c35ecb96030c75710d1dee85cfd80f7583e523e25",
+    "url": "https://media.betterframes.dev/component-previews/revision-sheet-highlights.87c04f072539b48d8478.mp4"
   },
   "/component-previews/revision-sheet-highlights.png": {
     "sha256": "b95b3718b3367b15cb8983b442c98fa1c2847a27f8fd4edfe4e0277c509aebb5",
