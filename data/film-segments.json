@@ -702,9 +702,9 @@
       {
         "start": 0,
         "end": 3.2032,
-        "name": "Banking Icon with Particle Wake",
+        "name": "GitHub Copilot Icon with Particle Wake",
         "decision": "Built",
-        "note": "A lit violet icon rises from below, settles facing the viewer, then tips its dome toward the lens and sweeps up to the right. Replace its artwork, colors, or flight path.",
+        "note": "The violet GitHub Copilot icon rises into view, banks and sweeps up to the right, leaving a curved trail of cyan particles. Replace the icon, colors or flight path.",
         "preview": "/components/banking-icon-with-particle-wake/",
         "pick": true,
         "editorialUse": "Introduce a product icon before a headline",
