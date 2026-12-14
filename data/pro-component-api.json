@@ -2624,8 +2624,6 @@
       "request": "string",
       "hint": "string",
       "accent": "string",
-      "images": "{}",
-      "transparent": "boolean",
       "frame": "number",
       "className": "string"
     },
@@ -2699,8 +2697,6 @@
       "people": "string[]",
       "verbs": "string[]",
       "accent": "string",
-      "images": "{}",
-      "transparent": "boolean",
       "frame": "number",
       "className": "string"
     },

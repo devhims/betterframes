@@ -30123,14 +30123,13 @@
         "UI walkthrough"
       ],
       "format": "canvas",
-      "placeholderImages": true,
       "fps": 30,
       "frames": 145,
       "posterFrame": 62,
-      "poster": "https://media.betterframes.dev/component-previews/mention-picker-to-send.2e636b3daec0fcfdd28d.png",
+      "poster": "https://media.betterframes.dev/component-previews/mention-picker-to-send.9dfdb49e4b9fb93c85d8.png",
       "preview": "/components/mention-picker-to-send/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mention-picker-to-send.484219e0275b79085a9e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mention-picker-to-send.74ebbf6f53a25e04c7b3.mp4",
       "useCases": [
         "Show a project coordinator selecting the right specialist before sending a request"
       ]
@@ -30140,7 +30139,7 @@
       "name": "Mention Verb Sendoff",
       "type": "Closing message",
       "category": "Kinetic Typography",
-      "description": "A roster filters into a highlighted mention, which holds still while a short sequence of verbs replaces the last word. A final send clears the composer to reveal the underlying shot.",
+      "description": "A roster filters into a highlighted mention, which holds still while a short sequence of verbs replaces the last word. A final send clears the composer away, leaving only the shot it sits over.",
       "tags": [
         "closing message",
         "capability roundup",
@@ -30155,9 +30154,9 @@
         "page": "/films/SaVTePqaPeM/",
         "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
         "startFrame": 1527,
-        "endFrame": 1754,
+        "endFrame": 1744,
         "startSeconds": 50.9,
-        "endSeconds": 58.5,
+        "endSeconds": 58.166666666666664,
         "title": "Tag @PostHog in Slack",
         "company": "PostHog"
       },
@@ -30169,9 +30168,9 @@
           "page": "/films/SaVTePqaPeM/",
           "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
           "startFrame": 1527,
-          "endFrame": 1754,
+          "endFrame": 1744,
           "startSeconds": 50.9,
-          "endSeconds": 58.5,
+          "endSeconds": 58.166666666666664,
           "title": "Tag @PostHog in Slack",
           "company": "PostHog"
         }
@@ -30190,14 +30189,13 @@
         "Feature reveal"
       ],
       "format": "canvas",
-      "placeholderImages": true,
       "fps": 30,
-      "frames": 228,
+      "frames": 218,
       "posterFrame": 135,
-      "poster": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.7b2dcf85b9a9acb97d00.png",
+      "poster": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.4835b10da6c2f93cda07.png",
       "preview": "/components/mention-verb-sendoff/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.def4065c9bc805a15714.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.2175b5b6f7fd51906ee6.mp4",
       "useCases": [
         "Close a gallery film by cycling through tasks its assistant can perform"
       ]

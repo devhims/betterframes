@@ -11458,7 +11458,6 @@
       "UI walkthrough"
     ],
     "format": "canvas",
-    "placeholderImages": true,
     "fps": 30,
     "frames": 145,
     "posterFrame": 62,
@@ -11475,7 +11474,7 @@
     "name": "Mention Verb Sendoff",
     "type": "Closing message",
     "category": "Kinetic Typography",
-    "description": "A roster filters into a highlighted mention, which holds still while a short sequence of verbs replaces the last word. A final send clears the composer to reveal the underlying shot.",
+    "description": "A roster filters into a highlighted mention, which holds still while a short sequence of verbs replaces the last word. A final send clears the composer away, leaving only the shot it sits over.",
     "tags": [
       "closing message",
       "capability roundup",
@@ -11490,9 +11489,9 @@
       "page": "/films/SaVTePqaPeM/",
       "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
       "startFrame": 1527,
-      "endFrame": 1754,
+      "endFrame": 1744,
       "startSeconds": 50.9,
-      "endSeconds": 58.5,
+      "endSeconds": 58.166666666666664,
       "title": "Tag @PostHog in Slack",
       "company": "PostHog"
     },
@@ -11504,9 +11503,9 @@
         "page": "/films/SaVTePqaPeM/",
         "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
         "startFrame": 1527,
-        "endFrame": 1754,
+        "endFrame": 1744,
         "startSeconds": 50.9,
-        "endSeconds": 58.5,
+        "endSeconds": 58.166666666666664,
         "title": "Tag @PostHog in Slack",
         "company": "PostHog"
       }
@@ -11525,9 +11524,8 @@
       "Feature reveal"
     ],
     "format": "canvas",
-    "placeholderImages": true,
     "fps": 30,
-    "frames": 228,
+    "frames": 218,
     "posterFrame": 135,
     "poster": "/component-previews/mention-verb-sendoff.png",
     "preview": "/components/mention-verb-sendoff/",
