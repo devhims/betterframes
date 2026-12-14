@@ -9330,6 +9330,73 @@
     ]
   },
   {
+    "id": "introducing-title",
+    "name": "Introducing Title",
+    "type": "Opening title",
+    "category": "Kinetic Typography",
+    "description": "Type a short introduction, then reveal the product name in two beats. A pointer arcs up to the end of the second line as it types in.",
+    "tags": [
+      "introducing",
+      "launch opener",
+      "product announcement",
+      "cursor",
+      "headline",
+      "pro"
+    ],
+    "source": {
+      "id": "yyvVUEPSCu0",
+      "film": "Introducing workspace agents in ChatGPT",
+      "creator": "OpenAI",
+      "company": "OpenAI",
+      "page": "/films/yyvVUEPSCu0/",
+      "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+      "startFrame": 0,
+      "endFrame": 176,
+      "startSeconds": 0,
+      "endSeconds": 2.95,
+      "title": "Introducing workspace agents in ChatGPT"
+    },
+    "sources": [
+      {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "company": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "startFrame": 0,
+        "endFrame": 176,
+        "startSeconds": 0,
+        "endSeconds": 2.95,
+        "title": "Introducing workspace agents in ChatGPT"
+      }
+    ],
+    "appearance": [
+      "Typography",
+      "Pointer"
+    ],
+    "motion": [
+      "Type",
+      "Slide",
+      "Point"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 60,
+    "frames": 177,
+    "posterFrame": 128,
+    "poster": "/component-previews/introducing-title.png",
+    "preview": "/components/introducing-title/",
+    "tier": "pro",
+    "clip": "/component-previews/introducing-title.mp4",
+    "useCases": [
+      "Introduce a product before revealing its name and platform",
+      "Announce a release with a pointer landing on the feature name"
+    ]
+  },
+  {
     "id": "pointer-tag-headline",
     "name": "Pointer Tag Headline",
     "type": "Headline reveal",
@@ -9649,7 +9716,7 @@
     "name": "Completion Check Closeup",
     "type": "Status reveal",
     "category": "Agents & Prompts",
-    "description": "A single large spinner settles into a checked disc beside an editable result.",
+    "description": "A spinning ring closes and turns into a green check beside “Done.” Replace the status text and set the ring, track and check colors.",
     "tags": [
       "success",
       "confirmation",

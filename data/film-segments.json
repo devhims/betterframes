@@ -996,9 +996,12 @@
       {
         "start": 0.0,
         "end": 2.95,
-        "name": "Introducing workspace agents",
-        "decision": "Context",
-        "note": "The opening billing introduces the product."
+        "name": "Introducing Title",
+        "decision": "Built",
+        "note": "Introducing types in before the larger two-line name. The pointer curves up to the last letter and settles with a slight press.",
+        "preview": "/components/introducing-title/",
+        "pick": true,
+        "editorialUse": "Introduce a product before revealing its name and platform"
       },
       {
         "start": 2.95,
@@ -1082,7 +1085,7 @@
         "end": 42.85,
         "name": "Completion Check Closeup",
         "decision": "Built",
-        "note": "A cut isolates a larger spinner. Its gap closes and the check rotates into place.",
+        "note": "The ring closes beside “Done.” and turns green. The white check rotates upright as the result settles.",
         "preview": "/components/completion-check-closeup/",
         "pick": true,
         "editorialUse": "Resolve an upload or sign-up with an enlarged spinning indicator and check"

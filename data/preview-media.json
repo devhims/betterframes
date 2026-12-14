@@ -3516,12 +3516,12 @@
   "/component-previews/completion-check-closeup.mp4": {
     "fps": 60.0,
     "frames": 90,
-    "sha256": "7c6d903662a385673f855be03bfd033c8828e7f69f8e1fa7cbd1029315cf7c0c",
-    "url": "https://media.betterframes.dev/component-previews/completion-check-closeup.7c6d903662a385673f85.mp4"
+    "sha256": "c3984678a5b2521d91d8abc69d78b2c32af09a55edbd86cb12e2c7aafcf8539d",
+    "url": "https://media.betterframes.dev/component-previews/completion-check-closeup.c3984678a5b2521d91d8.mp4"
   },
   "/component-previews/completion-check-closeup.png": {
-    "sha256": "4a05be4cc8dc7086fc72cc85677bacf4c93ad86ba25134cb8b525212f333308f",
-    "url": "https://media.betterframes.dev/component-previews/completion-check-closeup.4a05be4cc8dc7086fc72.png"
+    "sha256": "37dc227598e4ff0b9cc25df12142946ef856f49de7773702f91daf63b7bfe46f",
+    "url": "https://media.betterframes.dev/component-previews/completion-check-closeup.37dc227598e4ff0b9cc2.png"
   },
   "/component-previews/composer-to-sent-message--travel.mp4": {
     "fps": 25,
@@ -4426,6 +4426,16 @@
   "/component-previews/integration-command-input.png": {
     "sha256": "cca01ec409c76f481f50945413219baf8bd847c09ea404b014ab7a82c7e62c65",
     "url": "https://media.betterframes.dev/component-previews/integration-command-input.cca01ec409c76f481f50.png"
+  },
+  "/component-previews/introducing-title.mp4": {
+    "fps": 60.0,
+    "frames": 177,
+    "sha256": "7c53d43093c5f0ae85c1ba747cab9ee786e2a34985c4e83acfe997160f25b659",
+    "url": "https://media.betterframes.dev/component-previews/introducing-title.7c53d43093c5f0ae85c1.mp4"
+  },
+  "/component-previews/introducing-title.png": {
+    "sha256": "34276e8fcfc92f5032947a6587579fab12a31aca94c31d9f28c0b586cc832509",
+    "url": "https://media.betterframes.dev/component-previews/introducing-title.34276e8fcfc92f503294.png"
   },
   "/component-previews/ios-app-icon-spotlight.jpg": {
     "sha256": "c9da8c46ab764024838f7300db8f603422ed5afcb27e191702e55f76bfa27d9d",

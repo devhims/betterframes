@@ -371,6 +371,22 @@
     ]
   },
   {
+    "id": "yyvVUEPSCu0",
+    "title": "Introducing workspace agents in ChatGPT",
+    "company": "OpenAI",
+    "page": "/films/yyvVUEPSCu0/",
+    "scope": "Source shot review",
+    "components": [
+      "introducing-title",
+      "pointer-tag-headline",
+      "sliding-profile-strip",
+      "lift-and-type-headline",
+      "staggered-spinner-checklist",
+      "completion-check-closeup",
+      "accelerating-icon-roster"
+    ]
+  },
+  {
     "id": "011",
     "title": "Jusk",
     "scope": "Film with extracted components",
@@ -851,21 +867,6 @@
       "video-frame-extraction-demo",
       "diagram-evidence-split-view",
       "cli-install-end-card"
-    ]
-  },
-  {
-    "id": "yyvVUEPSCu0",
-    "title": "Introducing workspace agents in ChatGPT",
-    "company": "OpenAI",
-    "page": "/films/yyvVUEPSCu0/",
-    "scope": "Source shot review",
-    "components": [
-      "pointer-tag-headline",
-      "sliding-profile-strip",
-      "lift-and-type-headline",
-      "staggered-spinner-checklist",
-      "completion-check-closeup",
-      "accelerating-icon-roster"
     ]
   }
 ]
