@@ -8767,5 +8767,91 @@
         "clip": "/component-previews/virtual-clock-jump--renewal.mp4"
       }
     ]
+  },
+  {
+    "id": "expanding-frame-label",
+    "name": "Expanding Frame Label",
+    "type": "Feature label",
+    "category": "Kinetic Typography",
+    "description": "A red square opens into a hollow lower third. Each letter slides into place in reading order. Use up to three lines on top of your footage.",
+    "tags": [
+      "lower third",
+      "tool label",
+      "chapter",
+      "overlay",
+      "pro"
+    ],
+    "source": {
+      "id": "EFLKCWqQ1mk",
+      "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+      "creator": "Adobe Substance 3D",
+      "company": "Adobe",
+      "page": "/films/EFLKCWqQ1mk/",
+      "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+      "startFrame": 389,
+      "endFrame": 593,
+      "startSeconds": 12.979633333333334,
+      "endSeconds": 19.8198,
+      "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+    },
+    "sources": [
+      {
+        "id": "EFLKCWqQ1mk",
+        "film": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+        "creator": "Adobe Substance 3D",
+        "company": "Adobe",
+        "page": "/films/EFLKCWqQ1mk/",
+        "video": "https://www.youtube.com/watch?v=EFLKCWqQ1mk",
+        "startFrame": 389,
+        "endFrame": 593,
+        "startSeconds": 12.979633333333334,
+        "endSeconds": 19.8198,
+        "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D"
+      }
+    ],
+    "appearance": [
+      "Bold type",
+      "Open frame"
+    ],
+    "motion": [
+      "Expand",
+      "Stagger"
+    ],
+    "roles": [
+      "Overlay"
+    ],
+    "format": "canvas",
+    "fps": 29.97002997002997,
+    "frames": 205,
+    "posterFrame": 75,
+    "poster": "/component-previews/expanding-frame-label.png",
+    "preview": "/components/expanding-frame-label/",
+    "tier": "pro",
+    "clip": "/component-previews/expanding-frame-label.mp4",
+    "useCases": [
+      "Label a tutorial chapter over a recording",
+      "Introduce a two-line feature name over a product shot"
+    ],
+    "presets": [
+      {
+        "id": "single",
+        "name": "One line",
+        "tier": "pro",
+        "clip": "/component-previews/expanding-frame-label.mp4"
+      },
+      {
+        "id": "two-lines",
+        "name": "Two lines",
+        "tier": "pro",
+        "frames": 175,
+        "source": {
+          "startFrame": 897,
+          "endFrame": 1071,
+          "startSeconds": 29.9299,
+          "endSeconds": 35.76906666666667
+        },
+        "clip": "/component-previews/expanding-frame-label--two-lines.mp4"
+      }
+    ]
   }
 ]
