@@ -570,6 +570,249 @@
       }
     ]
   },
+  "EFLKCWqQ1mk": {
+    "fps": 29.97002997002997,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.8018,
+        "name": "Adobe opener",
+        "decision": "Skip",
+        "note": "The opening square resolves into the publisher’s custom mark."
+      },
+      {
+        "start": 1.8018,
+        "end": 5.372033333333333,
+        "name": "Release title on the diorama",
+        "decision": "Context",
+        "note": "The release title sits over a finished dragon diorama."
+      },
+      {
+        "start": 5.372033333333333,
+        "end": 12.512500000000001,
+        "name": "Finished scene and chest detail",
+        "decision": "Skip",
+        "note": "The model, light and material assets carry this camera walkthrough."
+      },
+      {
+        "start": 12.512500000000001,
+        "end": 12.979633333333334,
+        "name": "Painter viewport",
+        "decision": "Skip",
+        "note": "The interface establishes the chest and selected material."
+      },
+      {
+        "start": 12.979633333333334,
+        "end": 19.8198,
+        "name": "Expanding Frame Label",
+        "decision": "Built",
+        "note": "A small red square opens into a hollow frame. The letters slide into place in sequence.",
+        "preview": "/components/expanding-frame-label/",
+        "pick": true,
+        "editorialUse": "Label a tutorial chapter over a recording"
+      },
+      {
+        "start": 14.481133333333334,
+        "end": 19.8198,
+        "name": "Follow a mesh contour",
+        "decision": "Product demo",
+        "note": "The artist draws along the model and changes the ribbon material. Preserve the viewport recording under the label."
+      },
+      {
+        "start": 19.8198,
+        "end": 25.959266666666668,
+        "name": "Fabric edges",
+        "decision": "Product demo",
+        "note": "The ribbon follows another mesh edge. Keep the model and material response together."
+      },
+      {
+        "start": 25.959266666666668,
+        "end": 29.4294,
+        "name": "Expanding Frame Label · Ribbon Assets",
+        "decision": "Reuse",
+        "note": "The same Expanding Frame Label with the words Ribbon Assets (textInset 3). Keep the material shelf as footage.",
+        "preview": "/components/expanding-frame-label/",
+        "pick": true
+      },
+      {
+        "start": 29.4294,
+        "end": 29.9299,
+        "name": "Asset picker",
+        "decision": "Skip",
+        "note": "The editor selects the decorative stamp."
+      },
+      {
+        "start": 29.9299,
+        "end": 35.76906666666667,
+        "name": "Expanding Frame Label · Fill Symmetry",
+        "decision": "Built preset",
+        "note": "The red square opens around two staggered lines. The underlying material placement stays in the footage.",
+        "preview": "/components/expanding-frame-label/?preset=two-lines",
+        "pick": true
+      },
+      {
+        "start": 30.497133333333334,
+        "end": 36.036,
+        "name": "Symmetry controls",
+        "decision": "Product demo",
+        "note": "The viewport mirrors the selected motif while the artist moves and rotates it."
+      },
+      {
+        "start": 36.036,
+        "end": 40.974266666666665,
+        "name": "Chest turntable",
+        "decision": "Skip",
+        "note": "The turntable demonstrates this model’s finished surfaces."
+      },
+      {
+        "start": 40.974266666666665,
+        "end": 44.97826666666667,
+        "name": "Expanding Frame Label · Physical Displacement",
+        "decision": "Reuse",
+        "note": "The same Expanding Frame Label with the words Physical / Displacement on two lines (textInset 5). It holds over terrain until the dissolve.",
+        "preview": "/components/expanding-frame-label/",
+        "pick": true
+      },
+      {
+        "start": 44.97826666666667,
+        "end": 49.71633333333333,
+        "name": "Displacement settings",
+        "decision": "Product demo",
+        "note": "The artist adjusts the terrain material in the viewport."
+      },
+      {
+        "start": 49.71633333333333,
+        "end": 56.956900000000005,
+        "name": "Terrain turntable and final scene",
+        "decision": "Skip",
+        "note": "The orbit returns to the completed dragon environment."
+      },
+      {
+        "start": 56.956900000000005,
+        "end": 58.89216666666667,
+        "name": "Closing wordmark",
+        "decision": "Skip",
+        "note": "The red square resolves into Adobe’s custom wordmark."
+      }
+    ]
+  },
+  "EPyyyB23NUU": {
+    "fps": 59.94005994005994,
+    "segments": [
+      {
+        "start": 0,
+        "end": 3.2032,
+        "name": "GitHub Copilot Icon with Particle Wake",
+        "decision": "Built",
+        "note": "The violet GitHub Copilot icon rises into view, banks and sweeps up to the right, leaving a curved trail of cyan particles. Replace the icon, colors or flight path.",
+        "preview": "/components/banking-icon-with-particle-wake/",
+        "pick": true,
+        "editorialUse": "Introduce a product icon before a headline",
+        "closestMatch": "Mascot Card Orbit"
+      },
+      {
+        "start": 2.85285,
+        "end": 5.121783333333333,
+        "name": "Editor agent headline",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short editor introduction.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 5.121783333333333,
+        "end": 8.892216666666666,
+        "name": "Diagram and code generation",
+        "decision": "Product demo",
+        "note": "The editor zooms into a prompt and returns to show generated code. Keep the recorded workspace."
+      },
+      {
+        "start": 8.892216666666666,
+        "end": 11.044366666666667,
+        "name": "Favorite IDE headline",
+        "decision": "Supporting typography",
+        "note": "The line rises in reading order. Its last words are still fading as the first icons arrive."
+      },
+      {
+        "start": 10.9109,
+        "end": 12.645966666666666,
+        "name": "Staggered Icon Row Reveal",
+        "decision": "Built",
+        "note": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
+        "preview": "/components/staggered-icon-row-reveal/",
+        "pick": true,
+        "editorialUse": "Introduce supported editors in small groups before the next headline",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 12.645966666666666,
+        "end": 14.898216666666666,
+        "name": "Beyond the editor headline",
+        "decision": "Supporting typography",
+        "note": "After the row clears, a new line rises word by word on the same dark background."
+      },
+      {
+        "start": 14.898216666666666,
+        "end": 19.803116666666668,
+        "name": "Draft request and discussion",
+        "decision": "Product demo",
+        "note": "The user requests a draft, finds it in the list and opens the conversation."
+      },
+      {
+        "start": 19.803116666666668,
+        "end": 21.97195,
+        "name": "Delegate issues title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short chapter question.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 21.97195,
+        "end": 27.560866666666666,
+        "name": "Issue selection and assignment",
+        "decision": "Product demo",
+        "note": "The pointer selects issues and chooses an assignee from the menu."
+      },
+      {
+        "start": 27.560866666666666,
+        "end": 30.013316666666668,
+        "name": "Rolling Word Headline",
+        "decision": "Built",
+        "note": "The opening phrase rises and stays in place while plans, builds and tests roll upward in turn. The last word holds through the cut.",
+        "preview": "/components/rolling-word-headline/",
+        "pick": true,
+        "editorialUse": "Cycle through what a product does while keeping its name in place",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 30.013316666666668,
+        "end": 34.801433333333335,
+        "name": "Build checklist and review introduction",
+        "decision": "Product demo",
+        "note": "The pull request shows tasks completing before the review title."
+      },
+      {
+        "start": 34.801433333333335,
+        "end": 42.67596666666667,
+        "name": "Review and merge",
+        "decision": "Product demo",
+        "note": "The user opens the changed files, submits feedback and checks the merge result."
+      },
+      {
+        "start": 42.67596666666667,
+        "end": 46.89685,
+        "name": "Agent release claim and return flight",
+        "decision": "Context",
+        "note": "The icon returns after the headline. The opening flight is the standalone example."
+      },
+      {
+        "start": 46.89685,
+        "end": 50.2502,
+        "name": "Publisher and product signature",
+        "decision": "Skip",
+        "note": "The closing wordmark and site identify the source release."
+      }
+    ]
+  },
   "56b9uHAcHYc": {
     "fps": 30,
     "segments": [
