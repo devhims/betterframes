@@ -1350,9 +1350,12 @@
       {
         "start": 0.0,
         "end": 4.458333333333333,
-        "name": "Publisher and release name",
-        "decision": "Skip",
-        "note": "The identity and release wording introduce the publisher."
+        "name": "Rising Release Title",
+        "decision": "Built",
+        "note": "The Webflow mark assembles in blue, shrinks and rises. The release title lifts word by word, expands and holds before the cut.",
+        "preview": "/components/rising-release-title/",
+        "pick": true,
+        "editorialUse": "Open a version announcement with a logo and a rising product name"
       },
       {
         "start": 4.458333333333333,

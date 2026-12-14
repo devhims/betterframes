@@ -28831,6 +28831,73 @@
       ]
     },
     {
+      "id": "rising-release-title",
+      "name": "Rising Release Title",
+      "type": "Opening title",
+      "category": "Kinetic Typography",
+      "description": "A mark assembles, shrinks and rises. Each word lifts into place before the headline expands and settles.",
+      "tags": [
+        "introducing",
+        "release",
+        "word by word",
+        "Webflow",
+        "launch opener",
+        "pro"
+      ],
+      "source": {
+        "id": "GPUpvxQ-_NU",
+        "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "creator": "Webflow",
+        "page": "/films/GPUpvxQ-_NU/",
+        "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+        "startFrame": 0,
+        "endFrame": 106,
+        "startSeconds": 0,
+        "endSeconds": 4.458333333333333,
+        "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+        "company": "Webflow"
+      },
+      "sources": [
+        {
+          "id": "GPUpvxQ-_NU",
+          "film": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "creator": "Webflow",
+          "page": "/films/GPUpvxQ-_NU/",
+          "video": "https://www.youtube.com/watch?v=GPUpvxQ-_NU",
+          "startFrame": 0,
+          "endFrame": 106,
+          "startSeconds": 0,
+          "endSeconds": 4.458333333333333,
+          "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+          "company": "Webflow"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Dark UI"
+      ],
+      "motion": [
+        "Rise",
+        "Scale",
+        "Blur"
+      ],
+      "roles": [
+        "Opening title"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 107,
+      "posterFrame": 72,
+      "poster": "https://media.betterframes.dev/component-previews/rising-release-title.3966ecafd48e3545f9b1.png",
+      "preview": "/components/rising-release-title/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/rising-release-title.98555e528893cdb72806.mp4",
+      "useCases": [
+        "Open a version announcement with a logo and a rising product name",
+        "Introduce a studio before its first demo"
+      ]
+    },
+    {
       "id": "two-line-title-in-selection-bounds",
       "name": "Two Line Title in Selection Bounds",
       "type": "Title entrance",

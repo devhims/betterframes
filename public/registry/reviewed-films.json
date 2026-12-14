@@ -480,6 +480,7 @@
     "page": "/films/GPUpvxQ-_NU/",
     "scope": "Source shot review",
     "components": [
+      "rising-release-title",
       "two-line-title-in-selection-bounds",
       "tilted-preview-card-rise",
       "builder-opens-and-builds-nav",

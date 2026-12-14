@@ -5509,6 +5509,16 @@
     "sha256": "579d14a065ae2e93308a79a6c203c9b2528b3dda5144018a70759ef973083953",
     "url": "https://media.betterframes.dev/component-previews/ripple-text-reveal.579d14a065ae2e93308a.png"
   },
+  "/component-previews/rising-release-title.mp4": {
+    "fps": 24.0,
+    "frames": 107,
+    "sha256": "98555e528893cdb72806f67a5dcc7bad6ec5ded08150fca2c88663a7f9d557d1",
+    "url": "https://media.betterframes.dev/component-previews/rising-release-title.98555e528893cdb72806.mp4"
+  },
+  "/component-previews/rising-release-title.png": {
+    "sha256": "3966ecafd48e3545f9b122ab94092d911e069e2bc891c5a30a7471cfb0911798",
+    "url": "https://media.betterframes.dev/component-previews/rising-release-title.3966ecafd48e3545f9b1.png"
+  },
   "/component-previews/rising-sequencer-columns.jpg": {
     "sha256": "aa1193734c779423e73defa4bc4957290306784d202ef7acf976440c0d45ffc3",
     "url": "https://media.betterframes.dev/component-previews/rising-sequencer-columns.aa1193734c779423e73d.jpg"
