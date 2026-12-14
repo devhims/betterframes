@@ -812,5 +812,182 @@
         "note": "The closing wordmark and site identify the source release."
       }
     ]
+  },
+  "56b9uHAcHYc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0,
+        "end": 7,
+        "name": "Browser on rails",
+        "decision": "Skip",
+        "note": "The toy train and browser mark establish this film’s recurring visual metaphor."
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "name": "Browser toolbar to side panel",
+        "decision": "Skip",
+        "note": "The pointer opens a branded browser control before the greeting."
+      },
+      {
+        "start": 10,
+        "end": 13.7,
+        "name": "Open the assistant",
+        "decision": "Product demo",
+        "note": "The browser panel opens on the current page and offers a list of suggested questions."
+      },
+      {
+        "start": 13.7,
+        "end": 17.466666666666665,
+        "name": "Cinematic Typewriter",
+        "decision": "Built",
+        "note": "The camera pushes into the field and tracks the caret as the question grows.",
+        "preview": "/components/cinematic-typewriter/",
+        "pick": true,
+        "editorialUse": "Track the caret as someone types a question"
+      },
+      {
+        "start": 17.466666666666665,
+        "end": 19.633333333333333,
+        "name": "Greeting and Briefing Composer",
+        "decision": "Reuse",
+        "note": "The sent request moves into the conversation. Reuse the existing composer for this transition.",
+        "preview": "/components/greeting-and-briefing-composer/"
+      },
+      {
+        "start": 19.633333333333333,
+        "end": 22.033333333333335,
+        "name": "Masked Headline Behind Card",
+        "decision": "Built",
+        "note": "The first word rises from behind a shrinking chat card. The next word enters from below and slides behind the expanding card.",
+        "preview": "/components/masked-headline-behind-card/",
+        "pick": true,
+        "editorialUse": "Reveal a benefit above a product screenshot"
+      },
+      {
+        "start": 22.033333333333335,
+        "end": 26,
+        "name": "Recall previous interests",
+        "decision": "Product demo",
+        "note": "The chat shows interests from a previous session. Keep this specific answer with the browser recording."
+      },
+      {
+        "start": 26,
+        "end": 29.5,
+        "name": "Train and project document",
+        "decision": "Skip",
+        "note": "The carriage returns between demos. The live document supplies the context for the next request."
+      },
+      {
+        "start": 29.5,
+        "end": 29.9,
+        "name": "Attach tabs",
+        "decision": "Product demo",
+        "note": "The browser adds project documents to the prompt."
+      },
+      {
+        "start": 29.9,
+        "end": 35.2,
+        "name": "Cinematic Typewriter · Zoom Out",
+        "decision": "Built preset",
+        "note": "Pull back from the first few words to show the composer expanding as the request wraps onto three lines.",
+        "preview": "/components/cinematic-typewriter/?preset=zoom-out",
+        "pick": true
+      },
+      {
+        "start": 35.2,
+        "end": 39.9,
+        "name": "Generate the draft",
+        "decision": "Product demo",
+        "note": "The chat turns the request into an email with recipients and a subject."
+      },
+      {
+        "start": 39.9,
+        "end": 43.53333333333333,
+        "name": "Headline Action Insert · Draft",
+        "decision": "Built preset",
+        "note": "The panel contracts between two lines of type. The header changes, a Send pill rises into view and recipient details replace it after confirmation.",
+        "preview": "/components/headline-action-insert/?preset=draft",
+        "pick": true
+      },
+      {
+        "start": 39.9,
+        "end": 43.53333333333333,
+        "name": "Still blue gradient",
+        "decision": "Context",
+        "note": "The draft summary sits on a still white-to-pale-blue gradient (#cfdff9)."
+      },
+      {
+        "start": 43.53333333333333,
+        "end": 49.666666666666664,
+        "name": "Train and photo booth invitation",
+        "decision": "Skip",
+        "note": "The invitation and shopping example provide content for the next request."
+      },
+      {
+        "start": 49.666666666666664,
+        "end": 54.03333333333333,
+        "name": "Request a shared invitation",
+        "decision": "Product demo",
+        "note": "The composer sends an instruction with the invitation attached."
+      },
+      {
+        "start": 54.03333333333333,
+        "end": 56.56666666666667,
+        "name": "Headline Action Insert · Task started",
+        "decision": "Built preset",
+        "note": "The status strip shrinks as the words arrive above and below it.",
+        "preview": "/components/headline-action-insert/?preset=status",
+        "pick": true
+      },
+      {
+        "start": 56.56666666666667,
+        "end": 61.266666666666666,
+        "name": "Task history in the side panel",
+        "decision": "Product demo",
+        "note": "The browser lists the steps taken on the invitation. Keep the recorded result with the request."
+      },
+      {
+        "start": 61.266666666666666,
+        "end": 65.36666666666666,
+        "name": "Headline Action Insert",
+        "decision": "Built",
+        "note": "Two lines move apart. A dot expands past the final button width, settles and receives a click. The preview shows the overlay on a mint background.",
+        "preview": "/components/headline-action-insert/",
+        "pick": true,
+        "editorialUse": "Part a two-line invitation to reveal a registration button"
+      },
+      {
+        "start": 65.36666666666666,
+        "end": 67.36666666666666,
+        "name": "Return to the train",
+        "decision": "Context",
+        "note": "The full scene returns between the two titles."
+      },
+      {
+        "start": 67.36666666666666,
+        "end": 69.6,
+        "name": "Headline Action Insert · Trust",
+        "decision": "Built preset",
+        "note": "A shield settles between the two lines.",
+        "preview": "/components/headline-action-insert/?preset=trust",
+        "pick": true
+      },
+      {
+        "start": 67.36666666666666,
+        "end": 69.6,
+        "name": "Still green gradient",
+        "decision": "Context",
+        "note": "The trust claim sits on a still white-to-mint gradient (#ccecd1)."
+      },
+      {
+        "start": 69.6,
+        "end": 74.93333333333334,
+        "name": "Train and closing call to action",
+        "decision": "Skip",
+        "note": "The final line and browser-mark carriage resolve the opening motif. The moving background is the same staged product shot."
+      }
+    ]
   }
 }
