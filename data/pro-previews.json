@@ -8822,8 +8822,8 @@
     ],
     "format": "canvas",
     "fps": 29.97002997002997,
-    "frames": 205,
-    "posterFrame": 75,
+    "frames": 60,
+    "posterFrame": 40,
     "poster": "/component-previews/expanding-frame-label.png",
     "preview": "/components/expanding-frame-label/",
     "tier": "pro",
@@ -8843,7 +8843,6 @@
         "id": "two-lines",
         "name": "Two lines",
         "tier": "pro",
-        "frames": 175,
         "source": {
           "startFrame": 897,
           "endFrame": 1071,
