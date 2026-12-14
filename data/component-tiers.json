@@ -428,5 +428,22 @@
   "expanding-title-echoes": "pro",
   "concentric-echo-rings": "pro",
   "spectrum-track-backdrop": "pro",
-  "ascii-orbit-backdrop": "pro"
+  "ascii-orbit-backdrop": "pro",
+  "rising-release-title": "pro",
+  "two-line-title-in-selection-bounds": "pro",
+  "tilted-preview-card-rise": "pro",
+  "builder-opens-and-builds-nav": "pro",
+  "heading-types-in-element-selection": "pro",
+  "builder-pulls-back-to-finished-page": "pro",
+  "template-slots-take-bindings": "pro",
+  "cms-item-editor-fills-fields": "pro",
+  "bound-page-reveal": "pro",
+  "pricing-page-swing-in": "pro",
+  "change-digest-above-prompt": "pro",
+  "site-page-grid-pull-back": "pro",
+  "seo-panel-search-preview": "pro",
+  "team-thread-above-reply-box": "pro",
+  "prompt-composer-lands-and-types": "pro",
+  "analytics-dashboard-swing-in": "pro",
+  "answer-bubbles-over-focus-pull": "pro"
 }
