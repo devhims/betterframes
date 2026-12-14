@@ -27993,6 +27993,515 @@
         "Reveal a benefit above a product screenshot",
         "Pair a second claim with a changing chat response"
       ]
+    },
+    {
+      "id": "introducing-title",
+      "name": "Introducing Title",
+      "type": "Opening title",
+      "category": "Kinetic Typography",
+      "description": "Type a short introduction, then reveal the product name in two beats. A pointer arcs up to the end of the second line as it types in.",
+      "tags": [
+        "introducing",
+        "launch opener",
+        "product announcement",
+        "cursor",
+        "headline",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "company": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "startFrame": 0,
+        "endFrame": 176,
+        "startSeconds": 0,
+        "endSeconds": 2.95,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "company": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "startFrame": 0,
+          "endFrame": 176,
+          "startSeconds": 0,
+          "endSeconds": 2.95,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Pointer"
+      ],
+      "motion": [
+        "Type",
+        "Slide",
+        "Point"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 177,
+      "posterFrame": 128,
+      "poster": "https://media.betterframes.dev/component-previews/introducing-title.34276e8fcfc92f503294.png",
+      "preview": "/components/introducing-title/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/introducing-title.7c53d43093c5f0ae85c1.mp4",
+      "useCases": [
+        "Introduce a product before revealing its name and platform",
+        "Announce a release with a pointer landing on the feature name"
+      ]
+    },
+    {
+      "id": "pointer-tag-headline",
+      "name": "Pointer Tag Headline",
+      "type": "Headline reveal",
+      "category": "Kinetic Typography",
+      "description": "A plus moves above a growing phrase, settles upright and contracts under a click.",
+      "tags": [
+        "tag",
+        "headline",
+        "extension",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 177,
+        "endFrame": 339,
+        "startSeconds": 2.95,
+        "endSeconds": 5.666666666666667,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 177,
+          "endFrame": 339,
+          "startSeconds": 2.95,
+          "endSeconds": 5.666666666666667,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Pointer",
+        "Typography"
+      ],
+      "motion": [
+        "Type",
+        "Track",
+        "Click"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 163,
+      "posterFrame": 131,
+      "poster": "https://media.betterframes.dev/component-previews/pointer-tag-headline.0131fe2ac1ea3d9dfa2b.png",
+      "preview": "/components/pointer-tag-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/pointer-tag-headline.5e50584d51213438af33.mp4",
+      "useCases": [
+        "Call out a new collaborator with a pointer and an expanding invitation"
+      ]
+    },
+    {
+      "id": "sliding-profile-strip",
+      "name": "Sliding Profile Strip",
+      "type": "Card strip",
+      "category": "Product UI & Devices",
+      "description": "Equal-size profile cards coast past the center before picking up speed again. Each entry supplies an icon or initial, name and two short lines. Disable the sky to use the cards over footage.",
+      "tags": [
+        "directory",
+        "team",
+        "cards",
+        "profiles",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 340,
+        "endFrame": 470,
+        "startSeconds": 5.666666666666667,
+        "endSeconds": 7.85,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 340,
+          "endFrame": 470,
+          "startSeconds": 5.666666666666667,
+          "endSeconds": 7.85,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Cards",
+        "Icons"
+      ],
+      "motion": [
+        "Slide",
+        "Accelerate"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 131,
+      "posterFrame": 72,
+      "poster": "https://media.betterframes.dev/component-previews/sliding-profile-strip.11508879922bca6ec822.png",
+      "preview": "/components/sliding-profile-strip/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/sliding-profile-strip.cc2eca6c789d1f3cfef9.mp4",
+      "useCases": [
+        "Introduce a team by moving equally sized profile cards across the screen"
+      ]
+    },
+    {
+      "id": "lift-and-type-headline",
+      "name": "Lift and Type Headline",
+      "type": "Headline reveal",
+      "category": "Kinetic Typography",
+      "description": "A centered phrase lifts to make room for a second line that types in underneath it. The completion slides into place while its letters arrive.",
+      "tags": [
+        "headline",
+        "two lines",
+        "feature",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 471,
+        "endFrame": 616,
+        "startSeconds": 7.85,
+        "endSeconds": 10.283333333333333,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 471,
+          "endFrame": 616,
+          "startSeconds": 7.85,
+          "endSeconds": 10.283333333333333,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Typography",
+        "Minimal"
+      ],
+      "motion": [
+        "Lift",
+        "Type"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 146,
+      "posterFrame": 82,
+      "poster": "https://media.betterframes.dev/component-previews/lift-and-type-headline.43647c6727069ab810b1.png",
+      "preview": "/components/lift-and-type-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline.c15d20ca8de8e68ad67a.mp4",
+      "useCases": [
+        "Complete a claim by typing a second line beneath it"
+      ],
+      "presets": [
+        {
+          "id": "build",
+          "name": "Easy for anyone",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline.c15d20ca8de8e68ad67a.mp4"
+        },
+        {
+          "id": "tools",
+          "name": "Tools and context",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--tools.0dabc522f19282634709.mp4",
+          "frames": 181,
+          "source": {
+            "startFrame": 1665,
+            "endFrame": 1845,
+            "startSeconds": 27.75,
+            "endSeconds": 30.766666666666666
+          }
+        },
+        {
+          "id": "always",
+          "name": "Moving 24/7",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--always.632b7d6b06e469d4472a.mp4",
+          "frames": 172,
+          "source": {
+            "startFrame": 2571,
+            "endFrame": 2742,
+            "startSeconds": 42.85,
+            "endSeconds": 45.71666666666667
+          }
+        },
+        {
+          "id": "work",
+          "name": "Work done",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--work.eb9284a23a1cda44b606.mp4",
+          "frames": 151,
+          "source": {
+            "startFrame": 3115,
+            "endFrame": 3265,
+            "startSeconds": 51.916666666666664,
+            "endSeconds": 54.43333333333333
+          }
+        },
+        {
+          "id": "promise",
+          "name": "Team promise",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/lift-and-type-headline--promise.41ebee0375db539bb78f.mp4",
+          "frames": 324,
+          "source": {
+            "startFrame": 3587,
+            "endFrame": 3910,
+            "startSeconds": 59.78333333333333,
+            "endSeconds": 65.18333333333334
+          }
+        }
+      ]
+    },
+    {
+      "id": "staggered-spinner-checklist",
+      "name": "Staggered Spinner Checklist",
+      "type": "Task completion",
+      "category": "Agents & Prompts",
+      "description": "A stack of animated spinners resolves into green checks from top to bottom. Vary the steps or the closing line.",
+      "tags": [
+        "progress",
+        "spinner",
+        "tasks",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 2284,
+        "endFrame": 2480,
+        "startSeconds": 38.06666666666667,
+        "endSeconds": 41.35,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 2284,
+          "endFrame": 2480,
+          "startSeconds": 38.06666666666667,
+          "endSeconds": 41.35,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Task list",
+        "Status"
+      ],
+      "motion": [
+        "Spin",
+        "Stagger",
+        "Check"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 197,
+      "posterFrame": 138,
+      "poster": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.2e9655b681a3de6e5f2d.png",
+      "preview": "/components/staggered-spinner-checklist/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-spinner-checklist.c5f4d4602760dac8cfdc.mp4",
+      "useCases": [
+        "Confirm the steps of a deployment or export in quick succession"
+      ]
+    },
+    {
+      "id": "completion-check-closeup",
+      "name": "Completion Check Closeup",
+      "type": "Status reveal",
+      "category": "Agents & Prompts",
+      "description": "A spinning ring closes and turns into a green check beside “Done.” Replace the status text and set the ring, track and check colors.",
+      "tags": [
+        "success",
+        "confirmation",
+        "done",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 2481,
+        "endFrame": 2570,
+        "startSeconds": 41.35,
+        "endSeconds": 42.85,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 2481,
+          "endFrame": 2570,
+          "startSeconds": 41.35,
+          "endSeconds": 42.85,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Checkmark",
+        "Close-up"
+      ],
+      "motion": [
+        "Spin",
+        "Check"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 90,
+      "posterFrame": 54,
+      "poster": "https://media.betterframes.dev/component-previews/completion-check-closeup.37dc227598e4ff0b9cc2.png",
+      "preview": "/components/completion-check-closeup/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/completion-check-closeup.c3984678a5b2521d91d8.mp4",
+      "useCases": [
+        "Resolve an upload or sign-up with an enlarged spinning indicator and check"
+      ]
+    },
+    {
+      "id": "accelerating-icon-roster",
+      "name": "Accelerating Icon Roster",
+      "type": "Feature list",
+      "category": "Kinetic Typography",
+      "description": "Icon and label pairs settle into a centered column. The first three arrive at reading speed before the stack accelerates and clears. Short lists stay centered until the exit.",
+      "tags": [
+        "icon list",
+        "capabilities",
+        "roster",
+        "pro"
+      ],
+      "source": {
+        "id": "yyvVUEPSCu0",
+        "film": "Introducing workspace agents in ChatGPT",
+        "creator": "OpenAI",
+        "page": "/films/yyvVUEPSCu0/",
+        "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+        "company": "OpenAI",
+        "startFrame": 3270,
+        "endFrame": 3586,
+        "startSeconds": 54.5,
+        "endSeconds": 59.78333333333333,
+        "title": "Introducing workspace agents in ChatGPT"
+      },
+      "sources": [
+        {
+          "id": "yyvVUEPSCu0",
+          "film": "Introducing workspace agents in ChatGPT",
+          "creator": "OpenAI",
+          "page": "/films/yyvVUEPSCu0/",
+          "video": "https://www.youtube.com/watch?v=yyvVUEPSCu0",
+          "company": "OpenAI",
+          "startFrame": 3270,
+          "endFrame": 3586,
+          "startSeconds": 54.5,
+          "endSeconds": 59.78333333333333,
+          "title": "Introducing workspace agents in ChatGPT"
+        }
+      ],
+      "appearance": [
+        "Dimensional icons",
+        "Typography"
+      ],
+      "motion": [
+        "Rise",
+        "Accelerate",
+        "Exit"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 60,
+      "frames": 323,
+      "posterFrame": 185,
+      "poster": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.0f2e3167d3522608128c.png",
+      "preview": "/components/accelerating-icon-roster/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/accelerating-icon-roster.2a7a46faeaf56596b31c.mp4",
+      "useCases": [
+        "Introduce a team's service menu before rolling through its full range"
+      ]
     }
   ]
 }

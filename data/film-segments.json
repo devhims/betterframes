@@ -989,5 +989,165 @@
         "note": "The final line and browser-mark carriage resolve the opening motif. The moving background is the same staged product shot."
       }
     ]
+  },
+  "yyvVUEPSCu0": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.95,
+        "name": "Introducing Title",
+        "decision": "Built",
+        "note": "Introducing types in before the larger two-line name. The pointer curves up to the last letter and settles with a slight press.",
+        "preview": "/components/introducing-title/",
+        "pick": true,
+        "editorialUse": "Introduce a product before revealing its name and platform"
+      },
+      {
+        "start": 2.95,
+        "end": 5.666666666666667,
+        "name": "Pointer Tag Headline",
+        "decision": "Built",
+        "note": "The plus moves above the growing phrase, settles upright and shrinks under the click.",
+        "preview": "/components/pointer-tag-headline/",
+        "pick": true,
+        "editorialUse": "Call out a new collaborator with a pointer and an expanding invitation"
+      },
+      {
+        "start": 5.666666666666667,
+        "end": 7.85,
+        "name": "Sliding Profile Strip",
+        "decision": "Built",
+        "note": "Profile cards slow for reading, then accelerate. The default folded sky is still. Disable the backdrop to place the cards over footage.",
+        "preview": "/components/sliding-profile-strip/",
+        "pick": true,
+        "editorialUse": "Introduce a team by moving equally sized profile cards across the screen"
+      },
+      {
+        "start": 7.85,
+        "end": 10.283333333333333,
+        "name": "Lift and Type Headline",
+        "decision": "Built",
+        "note": "The first line lifts before the second line finishes typing.",
+        "preview": "/components/lift-and-type-headline/",
+        "pick": true,
+        "editorialUse": "Complete a claim by typing a second line beneath it"
+      },
+      {
+        "start": 10.283333333333333,
+        "end": 17.4,
+        "name": "Builder and brief",
+        "decision": "Product demo",
+        "note": "The user opens the builder and types a request. Keep the product session as footage."
+      },
+      {
+        "start": 17.4,
+        "end": 26.066666666666666,
+        "name": "Configure the agent profile",
+        "decision": "Product demo",
+        "note": "Keep the builder recording. The task label follows the pointer between controls and collapses into it before creation."
+      },
+      {
+        "start": 26.066666666666666,
+        "end": 27.75,
+        "name": "Create button",
+        "decision": "Product demo",
+        "note": "The user presses the button to create the configured agent."
+      },
+      {
+        "start": 27.75,
+        "end": 30.766666666666666,
+        "name": "Lift and Type Headline · Tools and context",
+        "decision": "Built preset",
+        "note": "Lead words arrive in sequence. The line lifts as the completion slides into place.",
+        "preview": "/components/lift-and-type-headline/?preset=tools",
+        "pick": true
+      },
+      {
+        "start": 30.766666666666666,
+        "end": 38.06666666666667,
+        "name": "Request and activity",
+        "decision": "Product demo",
+        "note": "The app sends a brief and reports the tools it uses."
+      },
+      {
+        "start": 38.06666666666667,
+        "end": 41.35,
+        "name": "Staggered Spinner Checklist",
+        "decision": "Built",
+        "note": "Spinners arrive in sequence. The arcs close and turn into checks from top to bottom.",
+        "preview": "/components/staggered-spinner-checklist/",
+        "pick": true,
+        "editorialUse": "Confirm the steps of a deployment or export in quick succession"
+      },
+      {
+        "start": 41.35,
+        "end": 42.85,
+        "name": "Completion Check Closeup",
+        "decision": "Built",
+        "note": "The ring closes beside “Done.” and turns green. The white check rotates upright as the result settles.",
+        "preview": "/components/completion-check-closeup/",
+        "pick": true,
+        "editorialUse": "Resolve an upload or sign-up with an enlarged spinning indicator and check"
+      },
+      {
+        "start": 42.85,
+        "end": 45.71666666666667,
+        "name": "Lift and Type Headline · Moving 24/7",
+        "decision": "Built preset",
+        "note": "The first line builds word by word, then lifts for the 24/7 claim.",
+        "preview": "/components/lift-and-type-headline/?preset=always",
+        "pick": true
+      },
+      {
+        "start": 45.71666666666667,
+        "end": 51.916666666666664,
+        "name": "Channel and linked issue",
+        "decision": "Product demo",
+        "note": "Keep the actual question, linked issue and answer in the channel recording."
+      },
+      {
+        "start": 51.916666666666664,
+        "end": 54.43333333333333,
+        "name": "Lift and Type Headline · Work done",
+        "decision": "Built preset",
+        "note": "The same lift introduces the short work claim.",
+        "preview": "/components/lift-and-type-headline/?preset=work",
+        "pick": true
+      },
+      {
+        "start": 54.43333333333333,
+        "end": 54.5,
+        "name": "Roster entrance",
+        "decision": "Context",
+        "note": "The first icon enters before the column settles."
+      },
+      {
+        "start": 54.5,
+        "end": 59.78333333333333,
+        "name": "Accelerating Icon Roster",
+        "decision": "Built",
+        "note": "Icon and label pairs settle at reading speed, then accelerate past the top.",
+        "preview": "/components/accelerating-icon-roster/",
+        "pick": true,
+        "editorialUse": "Introduce a team's service menu before rolling through its full range"
+      },
+      {
+        "start": 59.78333333333333,
+        "end": 65.18333333333334,
+        "name": "Lift and Type Headline · Team promise",
+        "decision": "Built preset",
+        "note": "A short introduction gives way to the headline. The verbs accumulate in three groups.",
+        "preview": "/components/lift-and-type-headline/?preset=promise",
+        "pick": true
+      },
+      {
+        "start": 65.18333333333334,
+        "end": 70.01666666666667,
+        "name": "Mark and availability",
+        "decision": "Skip",
+        "note": "The closing dot and custom brand mark lead into a product-specific availability notice."
+      }
+    ]
   }
 }
