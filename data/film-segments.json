@@ -1619,6 +1619,164 @@
       }
     ]
   },
+  "Gy1jSeSzAhk": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 11.25,
+        "name": "App Strip to Add",
+        "decision": "Built",
+        "note": "The integration strip bends into an orbit. A click scatters fine marks and the chosen tile grows through the button.",
+        "preview": "/components/app-strip-to-add/",
+        "pick": true,
+        "editorialUse": "Demonstrate connecting one tool from a collection of available integrations",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 11.25,
+        "end": 13.541666666666666,
+        "name": "Tile to Workspace",
+        "decision": "Built",
+        "note": "The selected badge slides away as the document and conversation open behind it.",
+        "preview": "/components/tile-to-workspace/",
+        "pick": true,
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 13.541666666666666,
+        "end": 22.375,
+        "name": "Document Summary and Status",
+        "decision": "Built",
+        "note": "A request becomes a live summary. The author caret wraps across lines, existing fields move down and the reviewer selects a status.",
+        "preview": "/components/document-summary-and-status/",
+        "pick": true,
+        "editorialUse": "Show an assistant inserting a project summary before a reviewer changes the document status",
+        "closestMatch": "Connection Approval Sequence"
+      },
+      {
+        "start": 22.375,
+        "end": 23.583333333333332,
+        "name": "Tile to Workspace · Return to strip",
+        "decision": "Built",
+        "note": "The document folds shut behind the service badge as the neighboring tiles arrive.",
+        "preview": "/components/tile-to-workspace/?preset=return",
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 23.583333333333332,
+        "end": 26.0,
+        "name": "Tile to Workspace · Open photo",
+        "decision": "Built",
+        "note": "The row slides to the next app. The badge peels back to reveal the photo and its request.",
+        "preview": "/components/tile-to-workspace/?preset=photo",
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Design Review Prompt"
+      },
+      {
+        "start": 26.0,
+        "end": 28.416666666666668,
+        "name": "Photo tool response",
+        "decision": "Skip",
+        "note": "The upload and tool-specific reply explain this photograph. The handoff into the effect controls begins in the next cut."
+      },
+      {
+        "start": 28.416666666666668,
+        "end": 31.875,
+        "name": "Dither Size Scrub",
+        "decision": "Built",
+        "note": "The reply cuts to the editor. The pointer stays on the slider as the print resolves from size 14 to 2.",
+        "preview": "/components/dither-size-scrub/",
+        "pick": true,
+        "editorialUse": "Show how dot spacing changes the finish of a portrait or print proof",
+        "closestMatch": "Live Hue Picker"
+      },
+      {
+        "start": 31.875,
+        "end": 34.75,
+        "name": "Workspace Carousel",
+        "decision": "Built",
+        "note": "The editor pulls back, slides past the incoming workspace and gives the drawing the full frame.",
+        "preview": "/components/workspace-carousel/",
+        "pick": true,
+        "editorialUse": "Pull back from one editor, slide to another and push in on the new document",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 34.75,
+        "end": 36.083333333333336,
+        "name": "Workplace plan hold",
+        "decision": "Skip",
+        "note": "The existing preview stays open for reading. The next reusable action begins when the view cuts to the composer."
+      },
+      {
+        "start": 36.083333333333336,
+        "end": 41.041666666666664,
+        "name": "Document Summary and Status · Multiline request",
+        "decision": "Built",
+        "note": "The composer grows upward as the request wraps, then the camera drops away from the field.",
+        "preview": "/components/document-summary-and-status/?preset=multiline",
+        "editorialUse": "Show an assistant inserting a project summary before a reviewer changes the document status",
+        "closestMatch": "Launch Monitoring Prompt"
+      },
+      {
+        "start": 41.041666666666664,
+        "end": 43.875,
+        "name": "Agent Progress Line",
+        "decision": "Built",
+        "note": "A status line drops in beside a four-dot spinner. Progress updates replace one another under a passing shimmer while the elapsed timer counts up.",
+        "preview": "/components/agent-progress-line/",
+        "pick": true,
+        "editorialUse": "Show an agent working through a task with short status updates and an elapsed timer",
+        "closestMatch": "Assistant Status Bubble"
+      },
+      {
+        "start": 43.875,
+        "end": 47.708333333333336,
+        "name": "Revision Sheet Highlights",
+        "decision": "Built",
+        "note": "An isometric drawing opens beside the chat. Yellow revisions appear with the room schedule and a written change report.",
+        "preview": "/components/revision-sheet-highlights/",
+        "pick": true,
+        "editorialUse": "Present a board proof with the revised regions and a corresponding list of changes",
+        "closestMatch": "Timecoded Review Comment Pins"
+      },
+      {
+        "start": 47.708333333333336,
+        "end": 52.291666666666664,
+        "name": "Tile to Workspace · Fold sheet and sweep",
+        "decision": "Built",
+        "note": "The annotated sheet folds into its service tile. The strip accelerates left and overlaps the headline for ten frames.",
+        "preview": "/components/tile-to-workspace/?preset=sheet",
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 51.875,
+        "end": 56.666666666666664,
+        "name": "Selected Verb Headline",
+        "decision": "Built",
+        "note": "The verbs roll within the selection while the suffix holds still. The pointer leaves, then the sentence erases in reading order.",
+        "preview": "/components/selected-verb-headline/",
+        "pick": true,
+        "editorialUse": "Cycle through audience actions while keeping the rest of a campaign headline readable",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 56.666666666666664,
+        "end": 60.125,
+        "name": "Symbol to Wordmark",
+        "decision": "Built",
+        "note": "The dot grows into a symbol and opens space for the name. The preview trims 29 frames of the closing hold.",
+        "preview": "/components/symbol-to-wordmark/",
+        "pick": true,
+        "editorialUse": "Grow a brand symbol and slide it aside to reveal a centered wordmark",
+        "closestMatch": "Rising Release Title"
+      }
+    ]
+  },
   "SaVTePqaPeM": {
     "fps": 30,
     "segments": [
