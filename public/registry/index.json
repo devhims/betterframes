@@ -30330,7 +30330,7 @@
       "poster": "https://media.betterframes.dev/component-previews/document-summary-and-status.cbda4b9eb51be047c963.png",
       "preview": "/components/document-summary-and-status/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.041ba68e4f83c945ca3a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.ec79c275850609ff3f9d.mp4",
       "useCases": [
         "Show an assistant inserting a project summary before a reviewer changes the document status"
       ],
@@ -30339,13 +30339,13 @@
           "id": "summary",
           "name": "Live document",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.041ba68e4f83c945ca3a.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status.ec79c275850609ff3f9d.mp4"
         },
         {
           "id": "multiline",
           "name": "Multiline review request",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status--multiline.0d6f850436882cd45f99.mp4",
+          "clip": "https://media.betterframes.dev/component-previews/document-summary-and-status--multiline.0b81f5a12ffdbe740e80.mp4",
           "frames": 119,
           "source": {
             "id": "Gy1jSeSzAhk",
@@ -30486,10 +30486,10 @@
       "fps": 24,
       "frames": 115,
       "posterFrame": 52,
-      "poster": "https://media.betterframes.dev/component-previews/selected-verb-headline.5f96737e2cc6127a16f6.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-verb-headline.f870871605bdb30559f6.png",
       "preview": "/components/selected-verb-headline/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.722f00caae69a2abaa34.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.27e53632bea997c18a32.mp4",
       "useCases": [
         "Cycle through audience actions while keeping the rest of a campaign headline readable"
       ],
@@ -30498,7 +30498,7 @@
           "id": "cursor",
           "name": "Selection cursor",
           "tier": "pro",
-          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.722f00caae69a2abaa34.mp4"
+          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline.27e53632bea997c18a32.mp4"
         },
         {
           "id": "collaborator",
@@ -30582,7 +30582,7 @@
       "poster": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.d0e44e1e4c31f93bd4c0.png",
       "preview": "/components/symbol-to-wordmark/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.aeebf6cfa3075a08d431.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.51504e370511ea1367b5.mp4",
       "useCases": [
         "Grow a brand symbol and slide it aside to reveal a centered wordmark"
       ]

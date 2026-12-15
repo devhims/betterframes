@@ -4032,14 +4032,14 @@
   "/component-previews/document-summary-and-status--multiline.mp4": {
     "fps": 24.0,
     "frames": 119,
-    "sha256": "0d6f850436882cd45f9963dd9d57c078d0663ddcdfb179d1fbdafdde940f88a7",
-    "url": "https://media.betterframes.dev/component-previews/document-summary-and-status--multiline.0d6f850436882cd45f99.mp4"
+    "sha256": "0b81f5a12ffdbe740e805e8ad8891d9bb140ea6d18c0f89eabb15e36321271b9",
+    "url": "https://media.betterframes.dev/component-previews/document-summary-and-status--multiline.0b81f5a12ffdbe740e80.mp4"
   },
   "/component-previews/document-summary-and-status.mp4": {
     "fps": 24.0,
     "frames": 212,
-    "sha256": "041ba68e4f83c945ca3a1a817b309e1815ad94b0debc1485ded284bbd30a6149",
-    "url": "https://media.betterframes.dev/component-previews/document-summary-and-status.041ba68e4f83c945ca3a.mp4"
+    "sha256": "ec79c275850609ff3f9db2a6db4bebc6c82fff1e6a989ba8de8807cd9764acc8",
+    "url": "https://media.betterframes.dev/component-previews/document-summary-and-status.ec79c275850609ff3f9d.mp4"
   },
   "/component-previews/document-summary-and-status.png": {
     "sha256": "cbda4b9eb51be047c96387c0efba8f0693326e30d3c71046ecea218e0f1a1ddf",
@@ -5680,12 +5680,12 @@
   "/component-previews/selected-verb-headline.mp4": {
     "fps": 24.0,
     "frames": 115,
-    "sha256": "722f00caae69a2abaa34cd330dd70cc6c9dd260f248b1b6a02e63b2c495be721",
-    "url": "https://media.betterframes.dev/component-previews/selected-verb-headline.722f00caae69a2abaa34.mp4"
+    "sha256": "27e53632bea997c18a32ba51d8147454ef37a7d940a8d032adcb33aa39e6dd94",
+    "url": "https://media.betterframes.dev/component-previews/selected-verb-headline.27e53632bea997c18a32.mp4"
   },
   "/component-previews/selected-verb-headline.png": {
-    "sha256": "5f96737e2cc6127a16f642fccfff2106dfdd89a1f87132d44c6f9450409e752e",
-    "url": "https://media.betterframes.dev/component-previews/selected-verb-headline.5f96737e2cc6127a16f6.png"
+    "sha256": "f870871605bdb30559f6efd0af3deb79ab293d13d3198fd212bcba0037741abd",
+    "url": "https://media.betterframes.dev/component-previews/selected-verb-headline.f870871605bdb30559f6.png"
   },
   "/component-previews/send-button-iris-transition.jpg": {
     "sha256": "5b06dd26472726b17e552ac0577a53a9bb096b68906ece207e89e4391e4f4b74",
@@ -6044,8 +6044,8 @@
   "/component-previews/symbol-to-wordmark.mp4": {
     "fps": 24.0,
     "frames": 54,
-    "sha256": "aeebf6cfa3075a08d431711e78b03d72d399fdf082bca4c012fe276eb3398ecf",
-    "url": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.aeebf6cfa3075a08d431.mp4"
+    "sha256": "51504e370511ea1367b5612c6c20938f3197f8ccc49b8a533a164cd233b1830e",
+    "url": "https://media.betterframes.dev/component-previews/symbol-to-wordmark.51504e370511ea1367b5.mp4"
   },
   "/component-previews/symbol-to-wordmark.png": {
     "sha256": "d0e44e1e4c31f93bd4c00eacdb7e925f9ffcac4df1595efad700ef723c4b2f01",
