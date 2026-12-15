@@ -754,7 +754,8 @@
       "mention-picker-to-send",
       "mention-verb-sendoff",
       "reaction-to-review-receipt",
-      "threaded-request-correction"
+      "threaded-request-correction",
+      "notification-focus-switch"
     ]
   },
   {

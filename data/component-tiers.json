@@ -458,5 +458,6 @@
   "mention-picker-to-send": "pro",
   "threaded-request-correction": "pro",
   "reaction-to-review-receipt": "pro",
-  "mention-verb-sendoff": "pro"
+  "mention-verb-sendoff": "pro",
+  "notification-focus-switch": "pro"
 }

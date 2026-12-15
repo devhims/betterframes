@@ -12385,5 +12385,71 @@
     "useCases": [
       "Explain how a curator can correct a labeling brief inside an active thread"
     ]
+  },
+  {
+    "id": "notification-focus-switch",
+    "name": "Notification Focus Switch",
+    "type": "Window transition",
+    "category": "Product UI & Devices",
+    "description": "Pull back from a recording as a badged app icon bounces into view. A second recording slides over the first and the camera pushes into a new detail.",
+    "tags": [
+      "notification badge",
+      "replace footage",
+      "screen recording",
+      "switch views",
+      "pro"
+    ],
+    "source": {
+      "id": "SaVTePqaPeM",
+      "film": "Tag @PostHog in Slack",
+      "creator": "PostHog",
+      "page": "/films/SaVTePqaPeM/",
+      "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+      "startFrame": 1189,
+      "endFrame": 1241,
+      "startSeconds": 39.63333333333333,
+      "endSeconds": 41.4,
+      "title": "Tag @PostHog in Slack",
+      "company": "PostHog"
+    },
+    "sources": [
+      {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 1189,
+        "endFrame": 1241,
+        "startSeconds": 39.63333333333333,
+        "endSeconds": 41.4,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      }
+    ],
+    "appearance": [
+      "Windows",
+      "Notification"
+    ],
+    "motion": [
+      "Pullback",
+      "Bounce",
+      "Push in"
+    ],
+    "roles": [
+      "Transition",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 53,
+    "posterFrame": 9,
+    "poster": "/component-previews/notification-focus-switch.png",
+    "preview": "/components/notification-focus-switch/",
+    "tier": "pro",
+    "clip": "/component-previews/notification-focus-switch.mp4",
+    "useCases": [
+      "Connect a project recording to a design review with a badged app icon and a change of focus"
+    ]
   }
 ]
