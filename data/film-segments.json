@@ -1623,7 +1623,7 @@
     "fps": 30,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 4.833333333333333,
         "name": "Mention Picker to Send",
         "decision": "Built",
@@ -1637,9 +1637,8 @@
         "start": 4.833333333333333,
         "end": 9.566666666666666,
         "name": "Posted request and list attachment",
-        "decision": "Reuse",
-        "note": "Codex Chat Submission covers the sent request. The attached sorting example supplies context for the thread.",
-        "preview": "/components/codex-chat-submission/"
+        "decision": "Skip",
+        "note": "Keep the posted request and attachment in the product recording."
       },
       {
         "start": 9.566666666666666,
@@ -1656,9 +1655,8 @@
         "start": 21.633333333333333,
         "end": 31.7,
         "name": "Follow-up task and results message",
-        "decision": "Reuse",
-        "note": "Morning Agent Reply and the new threaded correction cover the additional task and response.",
-        "preview": "/components/morning-agent-reply/"
+        "decision": "Skip",
+        "note": "The follow-up and results are ordinary product interactions. Keep them in the recording."
       },
       {
         "start": 31.7,
@@ -1673,36 +1671,46 @@
       },
       {
         "start": 39.3,
-        "end": 42.06666666666667,
-        "name": "Workspace recedes and another notification arrives",
-        "decision": "Reuse",
-        "note": "Afternoon Results Notification provides the incoming badge, and the workspace pulls back.",
-        "preview": "/components/afternoon-results-notification/"
+        "end": 39.63333333333333,
+        "name": "Workspace hold",
+        "decision": "Skip",
+        "note": "The existing workspace holds before the pullback."
       },
       {
-        "start": 42.06666666666667,
+        "start": 39.63333333333333,
+        "end": 41.4,
+        "name": "Notification Focus Switch",
+        "decision": "Built",
+        "note": "The camera pulls back as a badged icon rises. A second view slides in before the camera pushes toward the next detail.",
+        "preview": "/components/notification-focus-switch/",
+        "pick": true,
+        "editorialUse": "Switch from a project recording to a design review when a notification arrives",
+        "closestMatch": "Workspace Carousel"
+      },
+      {
+        "start": 41.4,
         "end": 50.9,
         "name": "Further examples in message threads",
-        "decision": "Reuse",
-        "note": "The correction thread and review receipt cover these additional requests with different messages, charts and documents."
+        "decision": "Skip",
+        "note": "Keep these examples in the recording. Their value comes from the individual requests and results."
       },
       {
         "start": 50.9,
-        "end": 58.5,
+        "end": 58.166666666666664,
         "name": "Mention Verb Sendoff",
         "decision": "Built",
-        "note": "The mention stays fixed while the verbs turn over. Send removes the entire field, leaving the background visible.",
+        "note": "A second mention search locks in the recipient. Verbs turn over beside the token until a click clears the composer and reveals the garden.",
         "preview": "/components/mention-verb-sendoff/",
         "pick": true,
         "editorialUse": "Close a gallery film by cycling through tasks its assistant can perform",
         "closestMatch": "Accelerating Phrase Headline"
       },
       {
-        "start": 58.0,
+        "start": 58.166666666666664,
         "end": 58.5,
-        "name": "Garden plate after send",
+        "name": "Garden hold",
         "decision": "Skip",
-        "note": "The garden holds still as the composer clears. Both composer scenes accept replacement artwork."
+        "note": "Hold the existing garden after the composer clears."
       }
     ]
   }
