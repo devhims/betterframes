@@ -1776,5 +1776,100 @@
         "closestMatch": "Rising Release Title"
       }
     ]
+  },
+  "SaVTePqaPeM": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0,
+        "end": 4.833333333333333,
+        "name": "Mention Picker to Send",
+        "decision": "Built",
+        "note": "The roster filters against the typed handle. The selected name moves into the message as a highlighted token.",
+        "preview": "/components/mention-picker-to-send/",
+        "pick": true,
+        "editorialUse": "Show a project coordinator selecting the right specialist before sending a request",
+        "closestMatch": "App Launcher Search Results"
+      },
+      {
+        "start": 4.833333333333333,
+        "end": 9.566666666666666,
+        "name": "Posted request and list attachment",
+        "decision": "Skip",
+        "note": "Keep the posted request and attachment in the product recording."
+      },
+      {
+        "start": 9.566666666666666,
+        "end": 21.633333333333333,
+        "name": "Threaded Request Correction",
+        "decision": "Built",
+        "note": "The reply count brings a working thread in beside the parent. The second participant changes the request before the assistant seeks approval.",
+        "preview": "/components/threaded-request-correction/",
+        "pick": true,
+        "editorialUse": "Explain how a curator can correct a labeling brief inside an active thread",
+        "closestMatch": "Agent Onboarding Chat"
+      },
+      {
+        "start": 21.633333333333333,
+        "end": 31.7,
+        "name": "Follow-up task and results message",
+        "decision": "Skip",
+        "note": "The follow-up and results are ordinary product interactions. Keep them in the recording."
+      },
+      {
+        "start": 31.7,
+        "end": 39.3,
+        "name": "Reaction to Review Receipt",
+        "decision": "Built",
+        "note": "The reaction count persists across the cutaway to the review, the scroll to its checks, and the return to chat.",
+        "preview": "/components/reaction-to-review-receipt/",
+        "pick": true,
+        "editorialUse": "Take a viewer from a teammate’s reaction to a checked production proof and back to the same conversation",
+        "closestMatch": "Creative Approval Card"
+      },
+      {
+        "start": 39.3,
+        "end": 39.63333333333333,
+        "name": "Workspace hold",
+        "decision": "Skip",
+        "note": "The existing workspace holds before the pullback."
+      },
+      {
+        "start": 39.63333333333333,
+        "end": 41.4,
+        "name": "Notification Focus Switch",
+        "decision": "Built",
+        "note": "The camera pulls back as a badged icon rises. A second view slides in before the camera pushes toward the next detail.",
+        "preview": "/components/notification-focus-switch/",
+        "pick": true,
+        "editorialUse": "Switch from a project recording to a design review when a notification arrives",
+        "closestMatch": "Workspace Carousel"
+      },
+      {
+        "start": 41.4,
+        "end": 50.9,
+        "name": "Further examples in message threads",
+        "decision": "Skip",
+        "note": "Keep these examples in the recording. Their value comes from the individual requests and results."
+      },
+      {
+        "start": 50.9,
+        "end": 58.166666666666664,
+        "name": "Mention Verb Sendoff",
+        "decision": "Built",
+        "note": "A second mention search locks in the recipient. Verbs turn over beside the token until a click clears the composer and reveals the garden.",
+        "preview": "/components/mention-verb-sendoff/",
+        "pick": true,
+        "editorialUse": "Close a gallery film by cycling through tasks its assistant can perform",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 58.166666666666664,
+        "end": 58.5,
+        "name": "Garden hold",
+        "decision": "Skip",
+        "note": "Hold the existing garden after the composer clears."
+      }
+    ]
   }
 }
