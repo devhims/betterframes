@@ -12789,15 +12789,16 @@
     ]
   },
   {
-    "id": "pressed-key-to-listening-capsule",
-    "name": "Pressed Key to Listening Capsule",
-    "type": "Keyboard gesture",
+    "id": "expanding-window-reveal",
+    "name": "Expanding Window Reveal",
+    "type": "Screen reveal",
     "category": "Product UI & Devices",
-    "description": "A beveled key travels into its base. The adjacent capsule opens a signal trace on the downstroke, then settles as the key returns. The illustration has its own editable labels.",
+    "description": "Open a rounded crop around a recording. The mask races to the edges while the slower push into the desktop continues.",
     "tags": [
-      "keyboard gesture",
+      "screen reveal",
+      "expand",
+      "push in",
       "editable content",
-      "launch film",
       "pro"
     ],
     "source": {
@@ -12806,10 +12807,10 @@
       "creator": "Fireflies AI",
       "page": "/films/XM7bvYF7Kyk/",
       "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-      "startFrame": 382,
-      "endFrame": 477,
-      "startSeconds": 12.733333333333333,
-      "endSeconds": 15.933333333333334,
+      "startFrame": 0,
+      "endFrame": 157,
+      "startSeconds": 0,
+      "endSeconds": 5.266666666666667,
       "title": "Fireflies AI Talk Launch Video",
       "company": "Fireflies AI"
     },
@@ -12820,30 +12821,98 @@
         "creator": "Fireflies AI",
         "page": "/films/XM7bvYF7Kyk/",
         "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-        "startFrame": 382,
-        "endFrame": 477,
-        "startSeconds": 12.733333333333333,
-        "endSeconds": 15.933333333333334,
+        "startFrame": 0,
+        "endFrame": 157,
+        "startSeconds": 0,
+        "endSeconds": 5.266666666666667,
         "title": "Fireflies AI Talk Launch Video",
         "company": "Fireflies AI"
       }
     ],
     "appearance": [
-      "Sculpted key",
-      "Meter capsule"
+      "Rounded crop",
+      "Desktop"
     ],
     "motion": [
-      "Press",
+      "Expand",
+      "Push in"
+    ],
+    "roles": [
+      "Screen reveal"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 158,
+    "posterFrame": 49,
+    "poster": "/component-previews/expanding-window-reveal.png",
+    "preview": "/components/expanding-window-reveal/",
+    "tier": "pro",
+    "clip": "/component-previews/expanding-window-reveal.mp4",
+    "useCases": [
+      "Reveal a desktop recording through a rounded aperture that grows faster than the screen inside it"
+    ]
+  },
+  {
+    "id": "pressed-key-to-listening-capsule",
+    "name": "Pressed Key to Listening Capsule",
+    "type": "Keyboard gesture",
+    "category": "Product UI & Devices",
+    "description": "Slide a shortcut shot alongside the active window. Push past its bottom edge to the waiting dots, listen, then pull back to the window.",
+    "tags": [
+      "keyboard gesture",
+      "split",
+      "focus",
+      "listen",
+      "pull back",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "XM7bvYF7Kyk",
+      "film": "Fireflies AI Talk Launch Video",
+      "creator": "Fireflies AI",
+      "page": "/films/XM7bvYF7Kyk/",
+      "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+      "startFrame": 385,
+      "endFrame": 496,
+      "startSeconds": 12.833333333333334,
+      "endSeconds": 16.566666666666666,
+      "title": "Fireflies AI Talk Launch Video",
+      "company": "Fireflies AI"
+    },
+    "sources": [
+      {
+        "id": "XM7bvYF7Kyk",
+        "film": "Fireflies AI Talk Launch Video",
+        "creator": "Fireflies AI",
+        "page": "/films/XM7bvYF7Kyk/",
+        "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+        "startFrame": 385,
+        "endFrame": 496,
+        "startSeconds": 12.833333333333334,
+        "endSeconds": 16.566666666666666,
+        "title": "Fireflies AI Talk Launch Video",
+        "company": "Fireflies AI"
+      }
+    ],
+    "appearance": [
+      "Split screen",
+      "Signal capsule"
+    ],
+    "motion": [
+      "Split",
+      "Focus",
       "Listen",
-      "Release"
+      "Pull back"
     ],
     "roles": [
       "Keyboard gesture"
     ],
     "format": "canvas",
+    "placeholderImages": true,
     "fps": 30,
-    "frames": 96,
-    "posterFrame": 44,
+    "frames": 112,
+    "posterFrame": 53,
     "poster": "/component-previews/pressed-key-to-listening-capsule.png",
     "preview": "/components/pressed-key-to-listening-capsule/",
     "tier": "pro",
@@ -12857,11 +12926,13 @@
     "name": "Dictated Fragments to Reply Draft",
     "type": "Email dictation",
     "category": "Product UI & Devices",
-    "description": "The spoken fragments accumulate beneath a thread. Once the speaker finishes, the draft keeps the content-bearing fragments, omits explicitly marked hesitations and uses the active sender and author for the greeting and signature.",
+    "description": "Watch a transcript build under the incoming message. Drop marked hesitations and reveal a signed reply addressed to the sender.",
     "tags": [
       "email dictation",
+      "dictate",
+      "clean up",
+      "sign",
       "editable content",
-      "launch film",
       "pro"
     ],
     "source": {
@@ -12870,10 +12941,10 @@
       "creator": "Fireflies AI",
       "page": "/films/XM7bvYF7Kyk/",
       "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-      "startFrame": 478,
-      "endFrame": 660,
-      "startSeconds": 15.933333333333334,
-      "endSeconds": 22.033333333333335,
+      "startFrame": 472,
+      "endFrame": 662,
+      "startSeconds": 15.733333333333333,
+      "endSeconds": 22.1,
       "title": "Fireflies AI Talk Launch Video",
       "company": "Fireflies AI"
     },
@@ -12884,30 +12955,30 @@
         "creator": "Fireflies AI",
         "page": "/films/XM7bvYF7Kyk/",
         "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-        "startFrame": 478,
-        "endFrame": 660,
-        "startSeconds": 15.933333333333334,
-        "endSeconds": 22.033333333333335,
+        "startFrame": 472,
+        "endFrame": 662,
+        "startSeconds": 15.733333333333333,
+        "endSeconds": 22.1,
         "title": "Fireflies AI Talk Launch Video",
         "company": "Fireflies AI"
       }
     ],
     "appearance": [
-      "Thread context",
-      "Live transcript"
+      "Dark mail window",
+      "Quoted transcript"
     ],
     "motion": [
-      "Speak",
-      "Clean",
-      "Draft"
+      "Dictate",
+      "Clean up",
+      "Sign"
     ],
     "roles": [
       "Email dictation"
     ],
     "format": "canvas",
     "fps": 30,
-    "frames": 183,
-    "posterFrame": 157,
+    "frames": 191,
+    "posterFrame": 179,
     "poster": "/component-previews/dictated-fragments-to-reply-draft.png",
     "preview": "/components/dictated-fragments-to-reply-draft/",
     "tier": "pro",
@@ -12921,11 +12992,13 @@
     "name": "Spoken Correction to Chat Draft",
     "type": "In-line speech correction",
     "category": "Product UI & Devices",
-    "description": "Both proposed values remain visible in the spoken transcript. The draft appears after the correction and places only the last value after the original sentence lead.",
+    "description": "Speak a proposal and change it mid-sentence. Both values appear in the transcript. Only the final choice lands in the composer.",
     "tags": [
       "in-line speech correction",
+      "dictate",
+      "correct",
+      "draft",
       "editable content",
-      "launch film",
       "pro"
     ],
     "source": {
@@ -12934,10 +13007,10 @@
       "creator": "Fireflies AI",
       "page": "/films/XM7bvYF7Kyk/",
       "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-      "startFrame": 661,
-      "endFrame": 843,
-      "startSeconds": 22.033333333333335,
-      "endSeconds": 28.133333333333333,
+      "startFrame": 663,
+      "endFrame": 846,
+      "startSeconds": 22.1,
+      "endSeconds": 28.233333333333334,
       "title": "Fireflies AI Talk Launch Video",
       "company": "Fireflies AI"
     },
@@ -12948,30 +13021,30 @@
         "creator": "Fireflies AI",
         "page": "/films/XM7bvYF7Kyk/",
         "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-        "startFrame": 661,
-        "endFrame": 843,
-        "startSeconds": 22.033333333333335,
-        "endSeconds": 28.133333333333333,
+        "startFrame": 663,
+        "endFrame": 846,
+        "startSeconds": 22.1,
+        "endSeconds": 28.233333333333334,
         "title": "Fireflies AI Talk Launch Video",
         "company": "Fireflies AI"
       }
     ],
     "appearance": [
       "Team thread",
-      "Corrected value"
+      "Live transcript"
     ],
     "motion": [
       "Dictate",
-      "Amend",
-      "Land"
+      "Correct",
+      "Draft"
     ],
     "roles": [
       "In-line speech correction"
     ],
     "format": "canvas",
     "fps": 30,
-    "frames": 183,
-    "posterFrame": 167,
+    "frames": 184,
+    "posterFrame": 169,
     "poster": "/component-previews/spoken-correction-to-chat-draft.png",
     "preview": "/components/spoken-correction-to-chat-draft/",
     "tier": "pro",
@@ -12985,11 +13058,13 @@
     "name": "Spoken Ordinals to Agenda Bullets",
     "type": "Structured dictation",
     "category": "Product UI & Devices",
-    "description": "The document waits while the speaker enumerates the topics. The resulting bullets preserve their spoken order and drop the ordinal instructions. Long lists scroll into view.",
+    "description": "Turn a spoken list into a document. Reveal a heading, remove the spoken ordinal instructions and bring in each bullet in order.",
     "tags": [
       "structured dictation",
+      "enumerate",
+      "format",
+      "reveal",
       "editable content",
-      "launch film",
       "pro"
     ],
     "source": {
@@ -12998,10 +13073,10 @@
       "creator": "Fireflies AI",
       "page": "/films/XM7bvYF7Kyk/",
       "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-      "startFrame": 844,
-      "endFrame": 1167,
-      "startSeconds": 28.133333333333333,
-      "endSeconds": 38.93333333333333,
+      "startFrame": 847,
+      "endFrame": 1165,
+      "startSeconds": 28.233333333333334,
+      "endSeconds": 38.86666666666667,
       "title": "Fireflies AI Talk Launch Video",
       "company": "Fireflies AI"
     },
@@ -13012,36 +13087,102 @@
         "creator": "Fireflies AI",
         "page": "/films/XM7bvYF7Kyk/",
         "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-        "startFrame": 844,
-        "endFrame": 1167,
-        "startSeconds": 28.133333333333333,
-        "endSeconds": 38.93333333333333,
+        "startFrame": 847,
+        "endFrame": 1165,
+        "startSeconds": 28.233333333333334,
+        "endSeconds": 38.86666666666667,
         "title": "Fireflies AI Talk Launch Video",
         "company": "Fireflies AI"
       }
     ],
     "appearance": [
-      "Paper document",
-      "Ordered bullets"
+      "White document",
+      "Live transcript"
     ],
     "motion": [
       "Enumerate",
       "Format",
-      "Hold"
+      "Reveal"
     ],
     "roles": [
       "Structured dictation"
     ],
     "format": "canvas",
     "fps": 30,
-    "frames": 324,
-    "posterFrame": 289,
+    "frames": 319,
+    "posterFrame": 295,
     "poster": "/component-previews/spoken-ordinals-to-agenda-bullets.png",
     "preview": "/components/spoken-ordinals-to-agenda-bullets/",
     "tier": "pro",
     "clip": "/component-previews/spoken-ordinals-to-agenda-bullets.mp4",
     "useCases": [
       "Convert spoken agenda items into an ordered set of document bullets"
+    ]
+  },
+  {
+    "id": "listening-capsule-signoff",
+    "name": "Listening Capsule Signoff",
+    "type": "Closing title",
+    "category": "Product UI & Devices",
+    "description": "Carry a listening indicator from a product name to a promise and a final signature. Each phrase shifts the capsule to recenter the line.",
+    "tags": [
+      "closing title",
+      "stagger",
+      "recenter",
+      "sign off",
+      "editable content",
+      "pro"
+    ],
+    "source": {
+      "id": "XM7bvYF7Kyk",
+      "film": "Fireflies AI Talk Launch Video",
+      "creator": "Fireflies AI",
+      "page": "/films/XM7bvYF7Kyk/",
+      "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+      "startFrame": 1172,
+      "endFrame": 1394,
+      "startSeconds": 39.06666666666667,
+      "endSeconds": 46.5,
+      "title": "Fireflies AI Talk Launch Video",
+      "company": "Fireflies AI"
+    },
+    "sources": [
+      {
+        "id": "XM7bvYF7Kyk",
+        "film": "Fireflies AI Talk Launch Video",
+        "creator": "Fireflies AI",
+        "page": "/films/XM7bvYF7Kyk/",
+        "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+        "startFrame": 1172,
+        "endFrame": 1394,
+        "startSeconds": 39.06666666666667,
+        "endSeconds": 46.5,
+        "title": "Fireflies AI Talk Launch Video",
+        "company": "Fireflies AI"
+      }
+    ],
+    "appearance": [
+      "Inline waveform",
+      "Kinetic type"
+    ],
+    "motion": [
+      "Stagger",
+      "Recenter",
+      "Sign off"
+    ],
+    "roles": [
+      "Closing title"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 223,
+    "posterFrame": 123,
+    "poster": "/component-previews/listening-capsule-signoff.png",
+    "preview": "/components/listening-capsule-signoff/",
+    "tier": "pro",
+    "clip": "/component-previews/listening-capsule-signoff.mp4",
+    "useCases": [
+      "Carry a voice indicator through a product name, promise and closing line"
     ]
   }
 ]
