@@ -12455,5 +12455,337 @@
     "useCases": [
       "Introduce a voice assistant by pairing a spoken request with the answer it generates"
     ]
+  },
+  {
+    "id": "mention-picker-to-send",
+    "name": "Mention Picker to Send",
+    "type": "Messaging walkthrough",
+    "category": "Product UI & Devices",
+    "description": "Typing a mention opens a filtered roster above a floating composer. Selection converts the typed query into a colored token before the request finishes and sends.",
+    "tags": [
+      "mention lookup",
+      "autocomplete",
+      "tag teammate",
+      "send request",
+      "pro"
+    ],
+    "source": {
+      "id": "SaVTePqaPeM",
+      "film": "Tag @PostHog in Slack",
+      "creator": "PostHog",
+      "page": "/films/SaVTePqaPeM/",
+      "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+      "startFrame": 0,
+      "endFrame": 144,
+      "startSeconds": 0,
+      "endSeconds": 4.833333333333333,
+      "title": "Tag @PostHog in Slack",
+      "company": "PostHog"
+    },
+    "sources": [
+      {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 0,
+        "endFrame": 144,
+        "startSeconds": 0,
+        "endSeconds": 4.833333333333333,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      }
+    ],
+    "appearance": [
+      "Composer",
+      "Autocomplete"
+    ],
+    "motion": [
+      "Type",
+      "Filter",
+      "Send"
+    ],
+    "roles": [
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 145,
+    "posterFrame": 62,
+    "poster": "/component-previews/mention-picker-to-send.png",
+    "preview": "/components/mention-picker-to-send/",
+    "tier": "pro",
+    "clip": "/component-previews/mention-picker-to-send.mp4",
+    "useCases": [
+      "Show a project coordinator selecting the right specialist before sending a request"
+    ]
+  },
+  {
+    "id": "mention-verb-sendoff",
+    "name": "Mention Verb Sendoff",
+    "type": "Closing message",
+    "category": "Kinetic Typography",
+    "description": "A roster filters into a highlighted mention, which holds still while a short sequence of verbs replaces the last word. A final send clears the composer away, leaving only the shot it sits over.",
+    "tags": [
+      "closing message",
+      "capability roundup",
+      "cycling words",
+      "mention token",
+      "pro"
+    ],
+    "source": {
+      "id": "SaVTePqaPeM",
+      "film": "Tag @PostHog in Slack",
+      "creator": "PostHog",
+      "page": "/films/SaVTePqaPeM/",
+      "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+      "startFrame": 1527,
+      "endFrame": 1744,
+      "startSeconds": 50.9,
+      "endSeconds": 58.166666666666664,
+      "title": "Tag @PostHog in Slack",
+      "company": "PostHog"
+    },
+    "sources": [
+      {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 1527,
+        "endFrame": 1744,
+        "startSeconds": 50.9,
+        "endSeconds": 58.166666666666664,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      }
+    ],
+    "appearance": [
+      "Inline mention",
+      "Composer"
+    ],
+    "motion": [
+      "Type",
+      "Cycle",
+      "Clear"
+    ],
+    "roles": [
+      "End card",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 218,
+    "posterFrame": 135,
+    "poster": "/component-previews/mention-verb-sendoff.png",
+    "preview": "/components/mention-verb-sendoff/",
+    "tier": "pro",
+    "clip": "/component-previews/mention-verb-sendoff.mp4",
+    "useCases": [
+      "Close a gallery film by cycling through tasks its assistant can perform"
+    ]
+  },
+  {
+    "id": "reaction-to-review-receipt",
+    "name": "Reaction to Review Receipt",
+    "type": "Collaboration walkthrough",
+    "category": "Product UI & Devices",
+    "description": "Reactions pop in under an update and a click adds one more. The linked review grows into a full page, scrolls and zooms to its checks and merge button, then blurs back to the thread, where a teammate replies and the counts have moved on.",
+    "tags": [
+      "approval receipt",
+      "link preview",
+      "thread context",
+      "social reaction",
+      "merge checks",
+      "pro"
+    ],
+    "source": {
+      "id": "SaVTePqaPeM",
+      "film": "Tag @PostHog in Slack",
+      "creator": "PostHog",
+      "page": "/films/SaVTePqaPeM/",
+      "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+      "startFrame": 951,
+      "endFrame": 1178,
+      "startSeconds": 31.7,
+      "endSeconds": 39.3,
+      "title": "Tag @PostHog in Slack",
+      "company": "PostHog"
+    },
+    "sources": [
+      {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 951,
+        "endFrame": 1178,
+        "startSeconds": 31.7,
+        "endSeconds": 39.3,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      }
+    ],
+    "appearance": [
+      "Thread",
+      "Review page",
+      "Reactions"
+    ],
+    "motion": [
+      "React",
+      "Zoom",
+      "Return"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Workflow"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 228,
+    "posterFrame": 120,
+    "poster": "/component-previews/reaction-to-review-receipt.png",
+    "preview": "/components/reaction-to-review-receipt/",
+    "tier": "pro",
+    "clip": "/component-previews/reaction-to-review-receipt.mp4",
+    "useCases": [
+      "Take a viewer from a teammate’s reaction to a checked production proof and back to the same conversation"
+    ]
+  },
+  {
+    "id": "threaded-request-correction",
+    "name": "Threaded Request Correction",
+    "type": "Collaboration walkthrough",
+    "category": "Agents & Prompts",
+    "description": "A reply link whips the camera out to a thread beside the request. A teammate types a correction, the camera pushes in as a callout pill lands, then pulls back while the assistant answers and pushes in again on the approval.",
+    "tags": [
+      "collaboration",
+      "correct request",
+      "threaded approval",
+      "reply count",
+      "feature callout",
+      "pro"
+    ],
+    "source": {
+      "id": "SaVTePqaPeM",
+      "film": "Tag @PostHog in Slack",
+      "creator": "PostHog",
+      "page": "/films/SaVTePqaPeM/",
+      "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+      "startFrame": 287,
+      "endFrame": 648,
+      "startSeconds": 9.566666666666666,
+      "endSeconds": 21.633333333333333,
+      "title": "Tag @PostHog in Slack",
+      "company": "PostHog"
+    },
+    "sources": [
+      {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 287,
+        "endFrame": 648,
+        "startSeconds": 9.566666666666666,
+        "endSeconds": 21.633333333333333,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      }
+    ],
+    "appearance": [
+      "Thread",
+      "Callout pill"
+    ],
+    "motion": [
+      "Whip zoom",
+      "Type",
+      "Push in"
+    ],
+    "roles": [
+      "UI walkthrough",
+      "Workflow"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 362,
+    "posterFrame": 190,
+    "poster": "/component-previews/threaded-request-correction.png",
+    "preview": "/components/threaded-request-correction/",
+    "tier": "pro",
+    "clip": "/component-previews/threaded-request-correction.mp4",
+    "useCases": [
+      "Explain how a curator can correct a labeling brief inside an active thread"
+    ]
+  },
+  {
+    "id": "notification-focus-switch",
+    "name": "Notification Focus Switch",
+    "type": "Window transition",
+    "category": "Product UI & Devices",
+    "description": "Pull back from a recording as a badged app icon bounces into view. A second recording slides over the first and the camera pushes into a new detail.",
+    "tags": [
+      "notification badge",
+      "replace footage",
+      "screen recording",
+      "switch views",
+      "pro"
+    ],
+    "source": {
+      "id": "SaVTePqaPeM",
+      "film": "Tag @PostHog in Slack",
+      "creator": "PostHog",
+      "page": "/films/SaVTePqaPeM/",
+      "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+      "startFrame": 1189,
+      "endFrame": 1241,
+      "startSeconds": 39.63333333333333,
+      "endSeconds": 41.4,
+      "title": "Tag @PostHog in Slack",
+      "company": "PostHog"
+    },
+    "sources": [
+      {
+        "id": "SaVTePqaPeM",
+        "film": "Tag @PostHog in Slack",
+        "creator": "PostHog",
+        "page": "/films/SaVTePqaPeM/",
+        "video": "https://www.youtube.com/watch?v=SaVTePqaPeM",
+        "startFrame": 1189,
+        "endFrame": 1241,
+        "startSeconds": 39.63333333333333,
+        "endSeconds": 41.4,
+        "title": "Tag @PostHog in Slack",
+        "company": "PostHog"
+      }
+    ],
+    "appearance": [
+      "Windows",
+      "Notification"
+    ],
+    "motion": [
+      "Pullback",
+      "Bounce",
+      "Push in"
+    ],
+    "roles": [
+      "Transition",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 53,
+    "posterFrame": 9,
+    "poster": "/component-previews/notification-focus-switch.png",
+    "preview": "/components/notification-focus-switch/",
+    "tier": "pro",
+    "clip": "/component-previews/notification-focus-switch.mp4",
+    "useCases": [
+      "Connect a project recording to a design review with a badged app icon and a change of focus"
+    ]
   }
 ]

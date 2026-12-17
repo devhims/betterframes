@@ -459,5 +459,10 @@
   "looping-stroke-status-mark": "pro",
   "brainstorm-to-ranked-board": "pro",
   "meeting-notes-to-workback-plan": "pro",
-  "voice-request-title": "pro"
+  "voice-request-title": "pro",
+  "mention-picker-to-send": "pro",
+  "threaded-request-correction": "pro",
+  "reaction-to-review-receipt": "pro",
+  "mention-verb-sendoff": "pro",
+  "notification-focus-switch": "pro"
 }

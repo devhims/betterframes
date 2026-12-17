@@ -2881,5 +2881,121 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "mention-picker-to-send": {
+    "props": {
+      "prefix": "string",
+      "people": "string[]",
+      "selected": "number",
+      "request": "string",
+      "hint": "string",
+      "images": "{}",
+      "appBadge": "boolean",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "threaded-request-correction": {
+    "props": {
+      "workspace": "string",
+      "channel": "string",
+      "topic": "string",
+      "options": "string[]",
+      "first": "string",
+      "agent": "string",
+      "status": "string",
+      "stage": "string",
+      "logs": "string",
+      "reviewer": "string",
+      "correction": "string",
+      "answer": "string",
+      "approval": "string",
+      "callouts": "string[]",
+      "accent": "string",
+      "threadTitle": "string",
+      "replyLabel": "string",
+      "openLabel": "string",
+      "appBadge": "string",
+      "images": "{}",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reaction-to-review-receipt": {
+    "props": {
+      "number": "number",
+      "accent": "string",
+      "title": "string",
+      "images": "{}",
+      "previous": "string",
+      "host": "string",
+      "note": "string",
+      "reply": "string",
+      "author": "string",
+      "action": "string",
+      "appBadge": "string",
+      "agent": "string",
+      "update": "string",
+      "reactions": "string[]",
+      "pick": "number",
+      "repo": "string",
+      "branch": "string",
+      "problem": "string",
+      "changes": "string[]",
+      "tested": "string",
+      "checks": "string[]",
+      "notes": "string[]",
+      "reviewer": "string",
+      "answer": "string",
+      "replyHint": "string",
+      "channel": "string",
+      "reviewImage": "HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "mention-verb-sendoff": {
+    "props": {
+      "lead": "string",
+      "handle": "string",
+      "people": "string[]",
+      "verbs": "string[]",
+      "images": "{}",
+      "appBadge": "boolean",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "notification-focus-switch": {
+    "props": {
+      "accent": "string",
+      "count": "number",
+      "startX": "number",
+      "startY": "number",
+      "endX": "number",
+      "endY": "number",
+      "from": "CanvasImageSource | null",
+      "to": "CanvasImageSource | null",
+      "icon": "HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

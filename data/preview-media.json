@@ -4919,6 +4919,26 @@
     "sha256": "d5ad641c6790545e1761161adcc9d241c0b940e13eb7e5253e21dbb51314c82f",
     "url": "https://media.betterframes.dev/component-previews/meeting-notes-to-workback-plan.d5ad641c6790545e1761.png"
   },
+  "/component-previews/mention-picker-to-send.mp4": {
+    "fps": 30.0,
+    "frames": 145,
+    "sha256": "1dc6bbff13a8078db30fe29cb341ee8fae13c9ab87f68b9295f5caaeae562798",
+    "url": "https://media.betterframes.dev/component-previews/mention-picker-to-send.1dc6bbff13a8078db30f.mp4"
+  },
+  "/component-previews/mention-picker-to-send.png": {
+    "sha256": "e7deff4795ba397db0d0e44d8604ca9b7f73ca6e7d27fd1bcf1d47b2907eb47f",
+    "url": "https://media.betterframes.dev/component-previews/mention-picker-to-send.e7deff4795ba397db0d0.png"
+  },
+  "/component-previews/mention-verb-sendoff.mp4": {
+    "fps": 30.0,
+    "frames": 218,
+    "sha256": "664aa6d3bd3ab9931c35e1a20def7255c709b3f7f7bc9a7a6a72124073188af1",
+    "url": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.664aa6d3bd3ab9931c35.mp4"
+  },
+  "/component-previews/mention-verb-sendoff.png": {
+    "sha256": "1e9229798eef30ee361189943fd3a405e4ab659ac4417efd077c7016154b1e28",
+    "url": "https://media.betterframes.dev/component-previews/mention-verb-sendoff.1e9229798eef30ee3611.png"
+  },
   "/component-previews/minimal-single-word-title.jpg": {
     "sha256": "31710ef5b0f90c04c18614d5ab856fd0226efb178544d8799a506a2e52a9b134",
     "url": "https://media.betterframes.dev/component-previews/minimal-single-word-title.31710ef5b0f90c04c186.jpg"
@@ -5074,6 +5094,16 @@
     "frames": 130,
     "sha256": "43c957535767339d910c8ccc1d156e82e81b9f7eb0b06285a1e99eb57fb3b921",
     "url": "https://media.betterframes.dev/component-previews/nighttime-agent-metrics.43c957535767339d910c.mp4"
+  },
+  "/component-previews/notification-focus-switch.mp4": {
+    "fps": 30.0,
+    "frames": 53,
+    "sha256": "62eaea8bfa6033a9f1dddeece85af686f212540e588ed6d1c0fd4a1464901012",
+    "url": "https://media.betterframes.dev/component-previews/notification-focus-switch.62eaea8bfa6033a9f1dd.mp4"
+  },
+  "/component-previews/notification-focus-switch.png": {
+    "sha256": "0e27e83170f82c93acb58c4be833506c2ee03134a1da707853d9d689fbf0f159",
+    "url": "https://media.betterframes.dev/component-previews/notification-focus-switch.0e27e83170f82c93acb5.png"
   },
   "/component-previews/openai-sky-logo-reveal.jpg": {
     "sha256": "7170ea5ef2e0d749ec3a43536d50609186e0917bd4243e04b96ae896fe8f64e1",
@@ -5498,6 +5528,16 @@
     "frames": 78,
     "sha256": "9c3feafc92ad4bc1ccdfc1dabee51034a06c4e7f08110493bde9dfa7210e0af7",
     "url": "https://media.betterframes.dev/component-previews/raycast-wordmark-reveal.9c3feafc92ad4bc1ccdf.mp4"
+  },
+  "/component-previews/reaction-to-review-receipt.mp4": {
+    "fps": 30.0,
+    "frames": 228,
+    "sha256": "bd57481b06b75eb42cbf6a82c1e6a5d8c797cf30e1dc2672288f94c5be690c59",
+    "url": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.bd57481b06b75eb42cbf.mp4"
+  },
+  "/component-previews/reaction-to-review-receipt.png": {
+    "sha256": "a6959bdfcdd5c4899a76add12a3cdd047a0c23b31d18307f9ad05c51b88ace64",
+    "url": "https://media.betterframes.dev/component-previews/reaction-to-review-receipt.a6959bdfcdd5c4899a76.png"
   },
   "/component-previews/receding-window-stack.mp4": {
     "fps": 29.97002997002997,
@@ -6170,6 +6210,16 @@
     "frames": 177,
     "sha256": "0057fa315d936fccda7f5429f3099d014bf1ac5c11efa86379c4cff1e2c84584",
     "url": "https://media.betterframes.dev/component-previews/terminal-wordmark-intro.0057fa315d936fccda7f.mp4"
+  },
+  "/component-previews/threaded-request-correction.mp4": {
+    "fps": 30.0,
+    "frames": 362,
+    "sha256": "a83b2af3b9bd6f7fe1174fdf8ae5047110af8cc337ff9e6d711764dc0bb53b2f",
+    "url": "https://media.betterframes.dev/component-previews/threaded-request-correction.a83b2af3b9bd6f7fe117.mp4"
+  },
+  "/component-previews/threaded-request-correction.png": {
+    "sha256": "6b23df1381b9ce325f6f28a32abec4ce8d6e1d178c4f8ed08f885614ed53cac3",
+    "url": "https://media.betterframes.dev/component-previews/threaded-request-correction.6b23df1381b9ce325f6f.png"
   },
   "/component-previews/three-step-travel-workflow.mp4": {
     "fps": 25,
