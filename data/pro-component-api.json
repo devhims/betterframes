@@ -2783,6 +2783,105 @@
     "fileCount": 4,
     "prepare": true
   },
+  "call-grid-admits-assistant": {
+    "props": {
+      "people": "({ name: string; image: string; camera?: undefined; } | { name: string; camera: boolean; image?: undefined; })[]",
+      "assistant": "string",
+      "greeting": "string",
+      "controls": "string[]",
+      "accent": "string",
+      "paper": "string",
+      "images": "{}",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "looping-stroke-status-mark": {
+    "props": {
+      "status": "string",
+      "next": "string",
+      "speaker": "string",
+      "accent": "string",
+      "ink": "string",
+      "tile": "string",
+      "backdrop": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "brainstorm-to-ranked-board": {
+    "props": {
+      "intro": "string",
+      "interlude": "string",
+      "speaker": "string",
+      "status": "string",
+      "question": "string",
+      "instruction": "string",
+      "participants": "string[]",
+      "groups": "string[]",
+      "notes": "{ text: string; group: number; }[]",
+      "votes": "number[]",
+      "colors": "string[]",
+      "paper": "string",
+      "accent": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "meeting-notes-to-workback-plan": {
+    "props": {
+      "title": "string",
+      "heading": "string",
+      "assistant": "string",
+      "recap": "string[]",
+      "plan": "string",
+      "tasks": "({ name: string; owner: string; start: number; end: number; after?: undefined; } | { name: string; owner: string; start: number; end: number; after: number; })[]",
+      "accent": "string",
+      "early": "string",
+      "cursor": "string",
+      "glow": "string",
+      "paper": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "voice-request-title": {
+    "props": {
+      "title": "string",
+      "speaker": "string",
+      "request": "string",
+      "reply": "string",
+      "accent": "string",
+      "paper": "string",
+      "card": "string",
+      "ink": "string",
+      "text": "string",
+      "muted": "string",
+      "transparent": "boolean",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
   "mention-picker-to-send": {
     "props": {
       "prefix": "string",
