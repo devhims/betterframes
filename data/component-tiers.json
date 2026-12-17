@@ -455,13 +455,20 @@
   "symbol-to-wordmark": "pro",
   "tile-to-workspace": "pro",
   "workspace-carousel": "pro",
+  "call-grid-admits-assistant": "pro",
+  "looping-stroke-status-mark": "pro",
+  "brainstorm-to-ranked-board": "pro",
+  "meeting-notes-to-workback-plan": "pro",
+  "voice-request-title": "pro",
   "mention-picker-to-send": "pro",
   "threaded-request-correction": "pro",
   "reaction-to-review-receipt": "pro",
   "mention-verb-sendoff": "pro",
   "notification-focus-switch": "pro",
-  "dictated-fragments-to-reply-draft": "pro",
+  "expanding-window-reveal": "pro",
   "pressed-key-to-listening-capsule": "pro",
+  "dictated-fragments-to-reply-draft": "pro",
   "spoken-correction-to-chat-draft": "pro",
-  "spoken-ordinals-to-agenda-bullets": "pro"
+  "spoken-ordinals-to-agenda-bullets": "pro",
+  "listening-capsule-signoff": "pro"
 }

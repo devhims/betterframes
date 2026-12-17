@@ -12121,6 +12121,342 @@
     ]
   },
   {
+    "id": "brainstorm-to-ranked-board",
+    "name": "Brainstorm to Ranked Board",
+    "type": "Whiteboard workflow",
+    "category": "Product UI & Devices",
+    "description": "Team ideas arrive as scattered colored notes. A sorting request moves the same notes into labeled columns, after which collaborators vote directly on the organized board.",
+    "tags": [
+      "brainstorm",
+      "sticky-note sorting",
+      "facilitated workshop",
+      "ranked board",
+      "team votes",
+      "pro"
+    ],
+    "source": {
+      "id": "YUYeHMsqbmY",
+      "film": "Introducing Claude Meetings",
+      "creator": "Anthropic",
+      "page": "/films/YUYeHMsqbmY/",
+      "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+      "startFrame": 442,
+      "endFrame": 941,
+      "startSeconds": 18.416666666666668,
+      "endSeconds": 39.25,
+      "title": "Introducing Claude Meetings",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 442,
+        "endFrame": 941,
+        "startSeconds": 18.416666666666668,
+        "endSeconds": 39.25,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Sticky notes",
+      "Whiteboard"
+    ],
+    "motion": [
+      "Scatter",
+      "Sort",
+      "React"
+    ],
+    "roles": [
+      "Workflow",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 500,
+    "posterFrame": 425,
+    "poster": "/component-previews/brainstorm-to-ranked-board.png",
+    "preview": "/components/brainstorm-to-ranked-board/",
+    "tier": "pro",
+    "clip": "/component-previews/brainstorm-to-ranked-board.mp4",
+    "useCases": [
+      "Turn workshop ideas into ranked columns while preserving the identity of individual notes"
+    ]
+  },
+  {
+    "id": "call-grid-admits-assistant",
+    "name": "Call Grid Admits Assistant",
+    "type": "Meeting introduction",
+    "category": "Product UI & Devices",
+    "description": "Camera and avatar tiles reflow as people arrive. The last tile belongs to an assistant, and the camera moves into that tile as its speaking mark and greeting appear.",
+    "tags": [
+      "video call",
+      "meeting assistant",
+      "participant grid",
+      "speaker introduction",
+      "pro"
+    ],
+    "source": {
+      "id": "YUYeHMsqbmY",
+      "film": "Introducing Claude Meetings",
+      "creator": "Anthropic",
+      "page": "/films/YUYeHMsqbmY/",
+      "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+      "startFrame": 0,
+      "endFrame": 225,
+      "startSeconds": 0,
+      "endSeconds": 9.416666666666666,
+      "title": "Introducing Claude Meetings",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 0,
+        "endFrame": 225,
+        "startSeconds": 0,
+        "endSeconds": 9.416666666666666,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Meeting grid",
+      "Video tiles"
+    ],
+    "motion": [
+      "Join",
+      "Reflow",
+      "Zoom"
+    ],
+    "roles": [
+      "Feature reveal",
+      "UI walkthrough"
+    ],
+    "format": "canvas",
+    "placeholderImages": true,
+    "fps": 24,
+    "frames": 226,
+    "posterFrame": 125,
+    "poster": "/component-previews/call-grid-admits-assistant.png",
+    "preview": "/components/call-grid-admits-assistant/",
+    "tier": "pro",
+    "clip": "/component-previews/call-grid-admits-assistant.mp4",
+    "useCases": [
+      "Introduce a travel assistant into an existing planning call"
+    ]
+  },
+  {
+    "id": "looping-stroke-status-mark",
+    "name": "Looping Stroke Status Mark",
+    "type": "Work status",
+    "category": "Transitions & Effects",
+    "description": "An assistant tile shows a warm disc with a looping stroke that keeps travelling while its status changes. The stroke wipes away and a pixelated circle opens from the disc into a clean board.",
+    "tags": [
+      "agent status",
+      "looping stroke",
+      "work indicator",
+      "pixel wipe",
+      "whiteboard",
+      "pro"
+    ],
+    "source": {
+      "id": "YUYeHMsqbmY",
+      "film": "Introducing Claude Meetings",
+      "creator": "Anthropic",
+      "page": "/films/YUYeHMsqbmY/",
+      "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+      "startFrame": 355,
+      "endFrame": 422,
+      "startSeconds": 14.791666666666666,
+      "endSeconds": 17.625,
+      "title": "Introducing Claude Meetings",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 355,
+        "endFrame": 422,
+        "startSeconds": 14.791666666666666,
+        "endSeconds": 17.625,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Hand-drawn line",
+      "Disc",
+      "Video tile"
+    ],
+    "motion": [
+      "Loop",
+      "Retext",
+      "Pixel wipe"
+    ],
+    "roles": [
+      "Status",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 68,
+    "posterFrame": 30,
+    "poster": "/component-previews/looping-stroke-status-mark.png",
+    "preview": "/components/looping-stroke-status-mark/",
+    "tier": "pro",
+    "clip": "/component-previews/looping-stroke-status-mark.mp4",
+    "useCases": [
+      "Show a workshop tool preparing a board before its contents appear"
+    ]
+  },
+  {
+    "id": "meeting-notes-to-workback-plan",
+    "name": "Meeting Notes to Workback Plan",
+    "type": "Meeting artifact",
+    "category": "Data & Proof",
+    "description": "An assistant cursor types a next-steps heading into a meeting recap. A glowing card opens beneath it and resolves into a schedule that maps each task and owner to a day range and links dependent tasks.",
+    "tags": [
+      "meeting notes",
+      "workback schedule",
+      "project dependencies",
+      "Gantt",
+      "next steps",
+      "pro"
+    ],
+    "source": {
+      "id": "YUYeHMsqbmY",
+      "film": "Introducing Claude Meetings",
+      "creator": "Anthropic",
+      "page": "/films/YUYeHMsqbmY/",
+      "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+      "startFrame": 1137,
+      "endFrame": 1248,
+      "startSeconds": 47.375,
+      "endSeconds": 52.041666666666664,
+      "title": "Introducing Claude Meetings",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 1137,
+        "endFrame": 1248,
+        "startSeconds": 47.375,
+        "endSeconds": 52.041666666666664,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Document",
+      "Gantt chart"
+    ],
+    "motion": [
+      "Type",
+      "Populate",
+      "Connect"
+    ],
+    "roles": [
+      "Workflow",
+      "Data visualization"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 122,
+    "posterFrame": 94,
+    "poster": "/component-previews/meeting-notes-to-workback-plan.png",
+    "preview": "/components/meeting-notes-to-workback-plan/",
+    "tier": "pro",
+    "clip": "/component-previews/meeting-notes-to-workback-plan.mp4",
+    "useCases": [
+      "Translate a survey meeting recap into an owner-by-owner two-week field schedule"
+    ]
+  },
+  {
+    "id": "voice-request-title",
+    "name": "Voice Request Title",
+    "type": "Spoken introduction",
+    "category": "Kinetic Typography",
+    "description": "A title settles between a live transcript and a reply. The waveform resolves into three dots before the response rises and the camera moves closer.",
+    "tags": [
+      "voice request",
+      "transcript",
+      "reply",
+      "assistant",
+      "title",
+      "pro"
+    ],
+    "source": {
+      "id": "YUYeHMsqbmY",
+      "film": "Introducing Claude Meetings",
+      "creator": "Anthropic",
+      "page": "/films/YUYeHMsqbmY/",
+      "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+      "startFrame": 226,
+      "endFrame": 354,
+      "startSeconds": 9.416666666666666,
+      "endSeconds": 14.791666666666666,
+      "title": "Introducing Claude Meetings",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YUYeHMsqbmY",
+        "film": "Introducing Claude Meetings",
+        "creator": "Anthropic",
+        "page": "/films/YUYeHMsqbmY/",
+        "video": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+        "startFrame": 226,
+        "endFrame": 354,
+        "startSeconds": 9.416666666666666,
+        "endSeconds": 14.791666666666666,
+        "title": "Introducing Claude Meetings",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Serif",
+      "Floating cards"
+    ],
+    "motion": [
+      "Transcribe",
+      "Rise",
+      "Zoom"
+    ],
+    "roles": [
+      "Title",
+      "Feature reveal"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 129,
+    "posterFrame": 95,
+    "poster": "/component-previews/voice-request-title.png",
+    "preview": "/components/voice-request-title/",
+    "tier": "pro",
+    "clip": "/component-previews/voice-request-title.mp4",
+    "useCases": [
+      "Introduce a voice assistant by pairing a spoken request with the answer it generates"
+    ]
+  },
+  {
     "id": "mention-picker-to-send",
     "name": "Mention Picker to Send",
     "type": "Messaging walkthrough",
@@ -12453,70 +12789,6 @@
     ]
   },
   {
-    "id": "dictated-fragments-to-reply-draft",
-    "name": "Dictated Fragments to Reply Draft",
-    "type": "Email dictation",
-    "category": "Product UI & Devices",
-    "description": "The spoken fragments accumulate beneath a thread. Once the speaker finishes, the draft keeps the content-bearing fragments, omits explicitly marked hesitations and uses the active sender and author for the greeting and signature.",
-    "tags": [
-      "email dictation",
-      "editable content",
-      "launch film",
-      "pro"
-    ],
-    "source": {
-      "id": "XM7bvYF7Kyk",
-      "film": "Fireflies AI Talk Launch Video",
-      "creator": "Fireflies AI",
-      "page": "/films/XM7bvYF7Kyk/",
-      "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-      "startFrame": 478,
-      "endFrame": 660,
-      "startSeconds": 15.933333333333334,
-      "endSeconds": 22.033333333333335,
-      "title": "Fireflies AI Talk Launch Video",
-      "company": "Fireflies AI"
-    },
-    "sources": [
-      {
-        "id": "XM7bvYF7Kyk",
-        "film": "Fireflies AI Talk Launch Video",
-        "creator": "Fireflies AI",
-        "page": "/films/XM7bvYF7Kyk/",
-        "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
-        "startFrame": 478,
-        "endFrame": 660,
-        "startSeconds": 15.933333333333334,
-        "endSeconds": 22.033333333333335,
-        "title": "Fireflies AI Talk Launch Video",
-        "company": "Fireflies AI"
-      }
-    ],
-    "appearance": [
-      "Thread context",
-      "Live transcript"
-    ],
-    "motion": [
-      "Speak",
-      "Clean",
-      "Draft"
-    ],
-    "roles": [
-      "Email dictation"
-    ],
-    "format": "canvas",
-    "fps": 30,
-    "frames": 183,
-    "posterFrame": 157,
-    "poster": "/component-previews/dictated-fragments-to-reply-draft.png",
-    "preview": "/components/dictated-fragments-to-reply-draft/",
-    "tier": "pro",
-    "clip": "/component-previews/dictated-fragments-to-reply-draft.mp4",
-    "useCases": [
-      "Turn a spoken observation into a signed reply to the existing sender"
-    ]
-  },
-  {
     "id": "pressed-key-to-listening-capsule",
     "name": "Pressed Key to Listening Capsule",
     "type": "Keyboard gesture",
@@ -12578,6 +12850,70 @@
     "clip": "/component-previews/pressed-key-to-listening-capsule.mp4",
     "useCases": [
       "Show a single physical shortcut arming a separate listening indicator"
+    ]
+  },
+  {
+    "id": "dictated-fragments-to-reply-draft",
+    "name": "Dictated Fragments to Reply Draft",
+    "type": "Email dictation",
+    "category": "Product UI & Devices",
+    "description": "The spoken fragments accumulate beneath a thread. Once the speaker finishes, the draft keeps the content-bearing fragments, omits explicitly marked hesitations and uses the active sender and author for the greeting and signature.",
+    "tags": [
+      "email dictation",
+      "editable content",
+      "launch film",
+      "pro"
+    ],
+    "source": {
+      "id": "XM7bvYF7Kyk",
+      "film": "Fireflies AI Talk Launch Video",
+      "creator": "Fireflies AI",
+      "page": "/films/XM7bvYF7Kyk/",
+      "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+      "startFrame": 478,
+      "endFrame": 660,
+      "startSeconds": 15.933333333333334,
+      "endSeconds": 22.033333333333335,
+      "title": "Fireflies AI Talk Launch Video",
+      "company": "Fireflies AI"
+    },
+    "sources": [
+      {
+        "id": "XM7bvYF7Kyk",
+        "film": "Fireflies AI Talk Launch Video",
+        "creator": "Fireflies AI",
+        "page": "/films/XM7bvYF7Kyk/",
+        "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+        "startFrame": 478,
+        "endFrame": 660,
+        "startSeconds": 15.933333333333334,
+        "endSeconds": 22.033333333333335,
+        "title": "Fireflies AI Talk Launch Video",
+        "company": "Fireflies AI"
+      }
+    ],
+    "appearance": [
+      "Thread context",
+      "Live transcript"
+    ],
+    "motion": [
+      "Speak",
+      "Clean",
+      "Draft"
+    ],
+    "roles": [
+      "Email dictation"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 183,
+    "posterFrame": 157,
+    "poster": "/component-previews/dictated-fragments-to-reply-draft.png",
+    "preview": "/components/dictated-fragments-to-reply-draft/",
+    "tier": "pro",
+    "clip": "/component-previews/dictated-fragments-to-reply-draft.mp4",
+    "useCases": [
+      "Turn a spoken observation into a signed reply to the existing sender"
     ]
   },
   {
