@@ -1,5 +1,6 @@
 import type {ComponentEntry, ReviewedFilm} from './catalog-types.ts';
 import {sourceTime} from './source-link';
+import {filmPresets} from './film-presets.ts';
 import path from 'node:path';
 import { readFilmCatalog, filmCompany } from './film-credits.ts';
 import { recordedFilmSummaries } from './homepage-catalog.ts';
@@ -90,6 +91,13 @@ export type FilmComponentCard = Pick<ComponentEntry,'id' | 'name' | 'preview' | 
 export function getFilmComponents(id: string) {
   const cards: FilmComponentCard[] = [];
   for (const item of registry.components as ComponentEntry[]) {
+    const variant = filmPresets(item).find(p => p.source.id === id);
+    if (variant) {
+      cards.push({id:item.id, name:variant.name, preview:variant.preview, ...cardPoster(variant.poster),
+        clip:variant.clip, tier:item.tier, sourcePage:variant.source.page,
+        at:sourceTime(variant.source, item.fps), alternate:false});
+      continue;
+    }
     const sources = item.sources ?? (item.source ? [item.source] : []);
     const source = sources.find(s => s.id === id) ?? sources.find(s => canonicalFilmId(s.id) === id);
     if (!source) continue;

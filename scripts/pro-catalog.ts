@@ -9,6 +9,7 @@ import editorialUses from '../data/component-use-cases.json' with {type:'json'};
 import {filmCompany, readFilmCatalog} from '../lib/film-credits.ts';
 import {canonicalComponentType} from '../lib/component-type.ts';
 import {publishedPreview} from '../lib/preview-media.ts';
+import {filmPresets} from '../lib/film-presets.ts';
 
 const csv = new URL('../data/films.csv', import.meta.url);
 const byFilm = new Map((existsSync(csv) ? readFilmCatalog(csv) : []).map(row =>
@@ -61,7 +62,7 @@ export function reviewedFilms(components) {
     return [id, {...film, ...(id !== film.id && {id, catalogId:film.id}), components:[]}];
   }));
   for (const item of components) {
-    for (const source of item.sources ?? []) {
+    for (const source of [...(item.sources ?? []), ...filmPresets(item).map(p => p.source)]) {
       if (!films.has(source.id)) films.set(source.id, {id:source.id, title:source.title,
         company:source.company, page:source.page, scope:'Source shot review', components:[]});
       const ids = films.get(source.id)!.components;
