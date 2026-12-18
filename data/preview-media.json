@@ -3613,6 +3613,26 @@
     "sha256": "a314de61e01630eb570e38fed09d8cb26c67be139e134a1ad3dcd59321525653",
     "url": "https://media.betterframes.dev/component-previews/coding-plan-typewriter-title.a314de61e01630eb570e.mp4"
   },
+  "/component-previews/collaborative-headline-with-reactions.mp4": {
+    "fps": 24.0,
+    "frames": 152,
+    "sha256": "51bae009aaa29ec710668598f901660eee338c1a1ffb0a459857738a03a3a82d",
+    "url": "https://media.betterframes.dev/component-previews/collaborative-headline-with-reactions.51bae009aaa29ec71066.mp4"
+  },
+  "/component-previews/collaborative-headline-with-reactions.png": {
+    "sha256": "4fdd87680a9c6a8e28a0e3325be34616bc74ea7cbb220c9e217c7f0c2914000d",
+    "url": "https://media.betterframes.dev/component-previews/collaborative-headline-with-reactions.4fdd87680a9c6a8e28a0.png"
+  },
+  "/component-previews/collaborative-title-assembly.mp4": {
+    "fps": 24.0,
+    "frames": 114,
+    "sha256": "80c561e888b5acc310b6cb8b71200f724070dc4e469340254351b32327b48f8a",
+    "url": "https://media.betterframes.dev/component-previews/collaborative-title-assembly.80c561e888b5acc310b6.mp4"
+  },
+  "/component-previews/collaborative-title-assembly.png": {
+    "sha256": "f93d73ba8ca44b8f9b12fff5ab9fc57f787d2b6cf523be52ea85bce8cf429f5f",
+    "url": "https://media.betterframes.dev/component-previews/collaborative-title-assembly.f93d73ba8ca44b8f9b12.png"
+  },
   "/component-previews/collaborator-avatar-overflow.mp4": {
     "fps": 30,
     "frames": 75,
@@ -3910,6 +3930,16 @@
     "frames": 231,
     "sha256": "660211925c79acfa027a7ac41a13737b2a23c38f9c1e04d6c2842e8774cf641f",
     "url": "https://media.betterframes.dev/component-previews/daily-usage-offer-to-logo.660211925c79acfa027a.mp4"
+  },
+  "/component-previews/dashboard-to-scrolling-data-story.mp4": {
+    "fps": 24.0,
+    "frames": 180,
+    "sha256": "90710af45b7a38f2691f23fe6bdb58a061c5583f9ab1fd9380e7129ad76aa865",
+    "url": "https://media.betterframes.dev/component-previews/dashboard-to-scrolling-data-story.90710af45b7a38f2691f.mp4"
+  },
+  "/component-previews/dashboard-to-scrolling-data-story.png": {
+    "sha256": "f9d758a17149f2639ed06bc37b4efc325bdacefb841fab88a77ea1c8ac85a4f1",
+    "url": "https://media.betterframes.dev/component-previews/dashboard-to-scrolling-data-story.f9d758a17149f2639ed0.png"
   },
   "/component-previews/day-to-night-laptop-desk.jpg": {
     "sha256": "4487e903847dc88c7a4ff0910b4d31b67c14e9a6ba6cd3ee07a83b1712bbb074",
@@ -4543,6 +4573,26 @@
     "sha256": "404ea6666fd7397fcf23af0e147a05502d4ea43a0d57a06c7385f334350afee4",
     "url": "https://media.betterframes.dev/component-previews/headline-to-laptop-transition.404ea6666fd7397fcf23.mp4"
   },
+  "/component-previews/historical-rows-to-forecast-sheet.mp4": {
+    "fps": 24.0,
+    "frames": 126,
+    "sha256": "c361119465c95e8343867f150630f6fbf4555a1ae3ad062432749a16aea37702",
+    "url": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.c361119465c95e834386.mp4"
+  },
+  "/component-previews/historical-rows-to-forecast-sheet.png": {
+    "sha256": "7cc8108a51eb4d36780c0b517dac82bb1109bf812ea34ff8a7c55845b7fdf93e",
+    "url": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.7cc8108a51eb4d36780c.png"
+  },
+  "/component-previews/illustrated-milestone-path.mp4": {
+    "fps": 24.0,
+    "frames": 181,
+    "sha256": "c9bcfe4dd77973b3706a53cb408da2112512fa51a787cb292a0b071c19b700f7",
+    "url": "https://media.betterframes.dev/component-previews/illustrated-milestone-path.c9bcfe4dd77973b3706a.mp4"
+  },
+  "/component-previews/illustrated-milestone-path.png": {
+    "sha256": "8fc342a0567bfdb9acc3d014f2a38802079a865814884a20e2fbdf90fc263f5d",
+    "url": "https://media.betterframes.dev/component-previews/illustrated-milestone-path.8fc342a0567bfdb9acc3.png"
+  },
   "/component-previews/image-gallery-focus.jpg": {
     "sha256": "379e8186f6d6afda423e2a53b1c2e1fb2f3294eb47ecda8bf929aff401d071eb",
     "url": "https://media.betterframes.dev/component-previews/image-gallery-focus.379e8186f6d6afda423e.jpg"
@@ -5084,6 +5134,16 @@
     "frames": 187,
     "sha256": "fedba29a1daa43abfc2e107f2d9bb0fb8afd997a941d159b3c90fbbe41d8eb11",
     "url": "https://media.betterframes.dev/component-previews/multi-video-research-demo.fedba29a1daa43abfc2e.mp4"
+  },
+  "/component-previews/multiplayer-cursor-reactions.mp4": {
+    "fps": 24.0,
+    "frames": 61,
+    "sha256": "1aedb9c831f56f4720390f97219cb0c91b1d1bdc4fe889240eeb8619002a659d",
+    "url": "https://media.betterframes.dev/component-previews/multiplayer-cursor-reactions.1aedb9c831f56f472039.mp4"
+  },
+  "/component-previews/multiplayer-cursor-reactions.png": {
+    "sha256": "8307827ab26875688b09b78776c7056aced76c2ff71e4eee3285e0d2bf7d5574",
+    "url": "https://media.betterframes.dev/component-previews/multiplayer-cursor-reactions.8307827ab26875688b09.png"
   },
   "/component-previews/multistep-headline-reveal.jpg": {
     "sha256": "74add7c09689d7c1a672023e0e6378fb24125f5a46ce548ea533e7ef71358746",
@@ -5801,6 +5861,16 @@
     "sha256": "56000e3c510d5985be29e336630768c8e2d746d2f971807cc0da523805826f50",
     "url": "https://media.betterframes.dev/component-previews/security-scan-shield-reveal.56000e3c510d5985be29.png"
   },
+  "/component-previews/selected-verb-headline--collaborative.mp4": {
+    "fps": 24.0,
+    "frames": 152,
+    "sha256": "4ed21700666a1baa0892ce290c5395b389c8c7b9f9fb0695bdab5d7d1348bb47",
+    "url": "https://media.betterframes.dev/component-previews/selected-verb-headline--collaborative.4ed21700666a1baa0892.mp4"
+  },
+  "/component-previews/selected-verb-headline--collaborative.png": {
+    "sha256": "9e1a4c792dfdf0a22a64a4a967cee61f5a21a32537f37080755ccad65a3aa60e",
+    "url": "https://media.betterframes.dev/component-previews/selected-verb-headline--collaborative.9e1a4c792dfdf0a22a64.png"
+  },
   "/component-previews/selected-verb-headline--collaborator.mp4": {
     "fps": 24.0,
     "frames": 169,
@@ -6438,6 +6508,16 @@
   "/component-previews/two-line-title-in-selection-bounds.png": {
     "sha256": "4f863d5778dc54e27fa0373e179b6a0e3249e9fe215fa6a03b7a74f41d1dc33c",
     "url": "https://media.betterframes.dev/component-previews/two-line-title-in-selection-bounds.4f863d5778dc54e27fa0.png"
+  },
+  "/component-previews/typed-title-to-tool-row.mp4": {
+    "fps": 24.0,
+    "frames": 127,
+    "sha256": "52f26baf372df770f99bf43fd72ac160320ab1869140e0524f55c941963d6f29",
+    "url": "https://media.betterframes.dev/component-previews/typed-title-to-tool-row.52f26baf372df770f99b.mp4"
+  },
+  "/component-previews/typed-title-to-tool-row.png": {
+    "sha256": "fed26141d1654d6299e04ef9e5d054e2bc7cf757e3679bbd907ef360f3dec4a1",
+    "url": "https://media.betterframes.dev/component-previews/typed-title-to-tool-row.fed26141d1654d6299e0.png"
   },
   "/component-previews/typewriter-text-with-caret.jpg": {
     "sha256": "cf929a422177a7c5f657bcfd42ca315f2687f558511f3c6bc89219a3456480f3",

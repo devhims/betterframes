@@ -347,6 +347,22 @@
     ]
   },
   {
+    "id": "YewAJPawE7I",
+    "title": "Introducing Claude Whiteboards, Sheets, and Data",
+    "company": "Anthropic",
+    "page": "/films/YewAJPawE7I/",
+    "scope": "Source shot review",
+    "components": [
+      "selected-verb-headline",
+      "typed-title-to-tool-row",
+      "collaborative-title-assembly",
+      "illustrated-milestone-path",
+      "historical-rows-to-forecast-sheet",
+      "dashboard-to-scrolling-data-story",
+      "multiplayer-cursor-reactions"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",

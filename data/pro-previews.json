@@ -11852,6 +11852,25 @@
           "endSeconds": 59.083333333333336
         },
         "clip": "/component-previews/selected-verb-headline--collaborator.mp4"
+      },
+      {
+        "id": "collaborative",
+        "name": "Collaborative Verb Headline",
+        "tier": "pro",
+        "frames": 152,
+        "source": {
+          "id": "YewAJPawE7I",
+          "film": "Introducing Claude Whiteboards, Sheets, and Data",
+          "title": "Introducing Claude Whiteboards, Sheets, and Data",
+          "creator": "Anthropic",
+          "page": "/films/YewAJPawE7I/",
+          "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+          "startFrame": 1155,
+          "endFrame": 1306,
+          "startSeconds": 48.125,
+          "endSeconds": 54.458333333333336
+        },
+        "clip": "/component-previews/selected-verb-headline--collaborative.mp4"
       }
     ]
   },
@@ -13249,6 +13268,393 @@
     "clip": "/component-previews/live-transcript-overlay.mp4",
     "useCases": [
       "Show speech becoming text over a recording of a scheduling app or code editor"
+    ]
+  },
+  {
+    "id": "typed-title-to-tool-row",
+    "name": "Typed Title to Tool Row",
+    "type": "Release opener",
+    "category": "Kinetic Typography",
+    "description": "A collaborator types a title. Letters give way to individual line icons as the name tag shrinks and slips away.",
+    "tags": [
+      "launch film",
+      "editable content",
+      "release opener",
+      "pro"
+    ],
+    "source": {
+      "id": "YewAJPawE7I",
+      "film": "Introducing Claude Whiteboards, Sheets, and Data",
+      "creator": "Anthropic",
+      "page": "/films/YewAJPawE7I/",
+      "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+      "startFrame": 0,
+      "endFrame": 126,
+      "startSeconds": 0,
+      "endSeconds": 5.291666666666667,
+      "title": "Introducing Claude Whiteboards, Sheets, and Data",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 0,
+        "endFrame": 126,
+        "startSeconds": 0,
+        "endSeconds": 5.291666666666667,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Serif",
+      "Named cursors"
+    ],
+    "motion": [
+      "Type",
+      "Replace",
+      "Pop"
+    ],
+    "roles": [
+      "Release opener"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 127,
+    "posterFrame": 36,
+    "poster": "/component-previews/typed-title-to-tool-row.png",
+    "preview": "/components/typed-title-to-tool-row/",
+    "tier": "pro",
+    "clip": "/component-previews/typed-title-to-tool-row.mp4",
+    "useCases": [
+      "Turn a product name into a row of the tools included in a release"
+    ]
+  },
+  {
+    "id": "collaborative-title-assembly",
+    "name": "Collaborative Title Assembly",
+    "type": "Chapter heading",
+    "category": "Kinetic Typography",
+    "description": "Two editors bring angled text selections into alignment. A third person responds as the handles clear.",
+    "tags": [
+      "launch film",
+      "editable content",
+      "chapter heading",
+      "pro"
+    ],
+    "source": {
+      "id": "YewAJPawE7I",
+      "film": "Introducing Claude Whiteboards, Sheets, and Data",
+      "creator": "Anthropic",
+      "page": "/films/YewAJPawE7I/",
+      "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+      "startFrame": 122,
+      "endFrame": 235,
+      "startSeconds": 5.083333333333333,
+      "endSeconds": 9.833333333333334,
+      "title": "Introducing Claude Whiteboards, Sheets, and Data",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 122,
+        "endFrame": 235,
+        "startSeconds": 5.083333333333333,
+        "endSeconds": 9.833333333333334,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Serif",
+      "Named cursors"
+    ],
+    "motion": [
+      "Rotate",
+      "Align",
+      "Respond"
+    ],
+    "roles": [
+      "Chapter heading"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 114,
+    "posterFrame": 62,
+    "poster": "/component-previews/collaborative-title-assembly.png",
+    "preview": "/components/collaborative-title-assembly/",
+    "tier": "pro",
+    "clip": "/component-previews/collaborative-title-assembly.mp4",
+    "useCases": [
+      "Show two teammates assembling a chapter title together"
+    ]
+  },
+  {
+    "id": "illustrated-milestone-path",
+    "name": "Illustrated Milestone Path",
+    "type": "Whiteboard timeline",
+    "category": "Galleries & Layouts",
+    "description": "A pointer extends a winding schedule while illustrated notes attach above and below each milestone. A pullback reveals the full plan.",
+    "tags": [
+      "launch film",
+      "editable content",
+      "whiteboard timeline",
+      "pro"
+    ],
+    "source": {
+      "id": "YewAJPawE7I",
+      "film": "Introducing Claude Whiteboards, Sheets, and Data",
+      "creator": "Anthropic",
+      "page": "/films/YewAJPawE7I/",
+      "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+      "startFrame": 358,
+      "endFrame": 538,
+      "startSeconds": 14.916666666666666,
+      "endSeconds": 22.458333333333332,
+      "title": "Introducing Claude Whiteboards, Sheets, and Data",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 358,
+        "endFrame": 538,
+        "startSeconds": 14.916666666666666,
+        "endSeconds": 22.458333333333332,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Illustrated notes",
+      "Folded corners"
+    ],
+    "motion": [
+      "Extend",
+      "Pin",
+      "Pull back"
+    ],
+    "roles": [
+      "Whiteboard timeline"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 181,
+    "posterFrame": 116,
+    "poster": "/component-previews/illustrated-milestone-path.png",
+    "preview": "/components/illustrated-milestone-path/",
+    "tier": "pro",
+    "clip": "/component-previews/illustrated-milestone-path.mp4",
+    "useCases": [
+      "Lay out the steps of a print launch on a shared timeline"
+    ]
+  },
+  {
+    "id": "historical-rows-to-forecast-sheet",
+    "name": "Historical Rows to Forecast Sheet",
+    "type": "Worksheet generation",
+    "category": "Data & Proof",
+    "description": "A chat request slides aside as a forecast takes shape. Formulas type in, values count up by row and two collaborators check the projections.",
+    "tags": [
+      "launch film",
+      "editable content",
+      "worksheet generation",
+      "pro"
+    ],
+    "source": {
+      "id": "YewAJPawE7I",
+      "film": "Introducing Claude Whiteboards, Sheets, and Data",
+      "creator": "Anthropic",
+      "page": "/films/YewAJPawE7I/",
+      "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+      "startFrame": 655,
+      "endFrame": 780,
+      "startSeconds": 27.291666666666668,
+      "endSeconds": 32.541666666666664,
+      "title": "Introducing Claude Whiteboards, Sheets, and Data",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 655,
+        "endFrame": 780,
+        "startSeconds": 27.291666666666668,
+        "endSeconds": 32.541666666666664,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Source tab",
+      "Forecast columns"
+    ],
+    "motion": [
+      "Widen",
+      "Populate",
+      "Total"
+    ],
+    "roles": [
+      "Worksheet generation"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 126,
+    "posterFrame": 108,
+    "poster": "/component-previews/historical-rows-to-forecast-sheet.png",
+    "preview": "/components/historical-rows-to-forecast-sheet/",
+    "tier": "pro",
+    "clip": "/component-previews/historical-rows-to-forecast-sheet.mp4",
+    "useCases": [
+      "Project next season’s orders from past sales and individual growth rates"
+    ]
+  },
+  {
+    "id": "dashboard-to-scrolling-data-story",
+    "name": "Dashboard to Scrolling Data Story",
+    "type": "Data storytelling",
+    "category": "Data & Proof",
+    "description": "The format picker opens above the live dashboard. A cover gives way to a ranked edition and then to the change between both totals. All three views read the same rows.",
+    "tags": [
+      "launch film",
+      "editable content",
+      "data storytelling",
+      "pro"
+    ],
+    "source": {
+      "id": "YewAJPawE7I",
+      "film": "Introducing Claude Whiteboards, Sheets, and Data",
+      "creator": "Anthropic",
+      "page": "/films/YewAJPawE7I/",
+      "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+      "startFrame": 882,
+      "endFrame": 1061,
+      "startSeconds": 36.75,
+      "endSeconds": 44.25,
+      "title": "Introducing Claude Whiteboards, Sheets, and Data",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 882,
+        "endFrame": 1061,
+        "startSeconds": 36.75,
+        "endSeconds": 44.25,
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Format picker",
+      "Editorial spread"
+    ],
+    "motion": [
+      "Select",
+      "Reformat",
+      "Scroll"
+    ],
+    "roles": [
+      "Data storytelling"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 180,
+    "posterFrame": 130,
+    "poster": "/component-previews/dashboard-to-scrolling-data-story.png",
+    "preview": "/components/dashboard-to-scrolling-data-story/",
+    "tier": "pro",
+    "clip": "/component-previews/dashboard-to-scrolling-data-story.mp4",
+    "useCases": [
+      "Turn a dashboard into a report that explains the leading edition and the change in sales"
+    ]
+  },
+  {
+    "id": "multiplayer-cursor-reactions",
+    "name": "Multiplayer Cursor Reactions",
+    "type": "Collaboration overlay",
+    "category": "Galleries & Layouts",
+    "description": "Named pointers arrive from different directions and place drawn reactions on a shared canvas. Layer over footage, or start 91 frames after Collaborative Verb Headline at 24 fps.",
+    "tags": [
+      "collaboration",
+      "pointer",
+      "team",
+      "reaction",
+      "overlay",
+      "pro"
+    ],
+    "source": {
+      "id": "YewAJPawE7I",
+      "film": "Introducing Claude Whiteboards, Sheets, and Data",
+      "title": "Introducing Claude Whiteboards, Sheets, and Data",
+      "creator": "Anthropic",
+      "page": "/films/YewAJPawE7I/",
+      "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+      "startFrame": 1246,
+      "endFrame": 1306,
+      "startSeconds": 51.916666666666664,
+      "endSeconds": 54.458333333333336,
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 1246,
+        "endFrame": 1306,
+        "startSeconds": 51.916666666666664,
+        "endSeconds": 54.458333333333336,
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Named cursors",
+      "Reaction stickers"
+    ],
+    "motion": [
+      "Gather",
+      "React",
+      "Lift"
+    ],
+    "roles": [
+      "Overlay",
+      "Collaboration"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 61,
+    "posterFrame": 52,
+    "poster": "/component-previews/multiplayer-cursor-reactions.png",
+    "preview": "/components/multiplayer-cursor-reactions/",
+    "tier": "pro",
+    "clip": "/component-previews/multiplayer-cursor-reactions.mp4",
+    "useCases": [
+      "Show teammates reacting to a shared decision over a title or screen recording"
     ]
   }
 ]

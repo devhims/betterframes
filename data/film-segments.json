@@ -2100,5 +2100,136 @@
         "closestMatch": "Word-by-Word Headline Reveal"
       }
     ]
+  },
+  "YewAJPawE7I": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.291666666666667,
+        "name": "Typed Title to Tool Row",
+        "decision": "Built",
+        "note": "The ring grows two short strokes, then a third. Follow the marks as they clear from right to left while the next heading enters.",
+        "preview": "/components/typed-title-to-tool-row/",
+        "pick": true,
+        "editorialUse": "Turn a product name into a row of the tools included in a release"
+      },
+      {
+        "start": 5.083333333333333,
+        "end": 9.833333333333334,
+        "name": "Collaborative Title Assembly",
+        "decision": "Built",
+        "note": "Two angled selections straighten into one title. A teammate replies and moves above it.",
+        "preview": "/components/collaborative-title-assembly/",
+        "pick": true,
+        "editorialUse": "Show two teammates assembling a chapter title together"
+      },
+      {
+        "start": 9.833333333333334,
+        "end": 14.916666666666666,
+        "name": "Ask for a launch timeline",
+        "decision": "Skip",
+        "note": "Keep the cursor, command menu and request together as a recording of the actual whiteboard workflow."
+      },
+      {
+        "start": 14.916666666666666,
+        "end": 22.458333333333332,
+        "name": "Illustrated Milestone Path",
+        "decision": "Built",
+        "note": "Follow the pointer as it draws the schedule. The pullback reveals the illustrated steps and collaborators.",
+        "preview": "/components/illustrated-milestone-path/",
+        "pick": true,
+        "editorialUse": "Lay out the steps of a print launch on a shared timeline"
+      },
+      {
+        "start": 22.458333333333332,
+        "end": 23.958333333333332,
+        "name": "Introduce the spreadsheet",
+        "decision": "Skip",
+        "note": "The outgoing board slides away to reveal a chapter title. Keep this short transition in the edit."
+      },
+      {
+        "start": 23.958333333333332,
+        "end": 27.291666666666668,
+        "name": "Request a forecast from historical data",
+        "decision": "Skip",
+        "note": "Record the real request and reply so viewers can see which source tab to reference."
+      },
+      {
+        "start": 27.291666666666668,
+        "end": 32.541666666666664,
+        "name": "Historical Rows to Forecast Sheet",
+        "decision": "Built",
+        "note": "Watch the reading indicator in the chat. The sheet slides across, the formula types in and values count up in a wave as two reviewers move between cells.",
+        "preview": "/components/historical-rows-to-forecast-sheet/",
+        "pick": true,
+        "editorialUse": "Project next season’s orders from past sales and individual growth rates"
+      },
+      {
+        "start": 32.541666666666664,
+        "end": 33.875,
+        "name": "Introduce the data chapter",
+        "decision": "Skip",
+        "note": "A second lateral handoff carries the worksheet into the sharing chapter."
+      },
+      {
+        "start": 33.875,
+        "end": 36.75,
+        "name": "Populate a dashboard",
+        "decision": "Skip",
+        "note": "Keep the live dashboard recording and its real data. The next component takes over at the design action."
+      },
+      {
+        "start": 36.75,
+        "end": 44.25,
+        "name": "Dashboard to Scrolling Data Story",
+        "decision": "Built",
+        "note": "Follow the format choice into the cover, then scroll from edition rankings to the cumulative comparison.",
+        "preview": "/components/dashboard-to-scrolling-data-story/",
+        "pick": true,
+        "editorialUse": "Turn a dashboard into a report that explains the leading edition and the change in sales"
+      },
+      {
+        "start": 44.25,
+        "end": 46.083333333333336,
+        "name": "Invite teammates and publish",
+        "decision": "Skip",
+        "note": "Keep the actual permission choices and publish confirmation in the product recording."
+      },
+      {
+        "start": 46.083333333333336,
+        "end": 48.125,
+        "name": "Fly through connected tools",
+        "decision": "Candidate",
+        "note": "A depth pass through a field of logos could introduce another ecosystem. The flying marks need their own motion review."
+      },
+      {
+        "start": 48.125,
+        "end": 54.458333333333336,
+        "name": "Collaborative Verb Headline",
+        "decision": "Built",
+        "note": "Plan, Build, Share and Work replace one another under a selection. The original pointer leaves as teammates arrive. This is a preset of Selected Verb Headline.",
+        "preview": "/components/selected-verb-headline/?preset=collaborative",
+        "pick": true,
+        "editorialUse": "Turn a sequence of product benefits into one closing promise."
+      },
+      {
+        "start": 51.916666666666664,
+        "end": 54.458333333333336,
+        "name": "Multiplayer Cursor Reactions",
+        "decision": "Built",
+        "note": "Four teammates add reactions over any headline or recording. Start this layer 91 frames after the collaborative headline at 24 fps to match the exit.",
+        "preview": "/components/multiplayer-cursor-reactions/",
+        "pick": true,
+        "editorialUse": "Show teammates responding to a shared decision."
+      },
+      {
+        "start": 54.458333333333336,
+        "end": 57.75,
+        "name": "Publisher sign-off",
+        "decision": "Skip",
+        "note": "The publisher’s own logo and wordmark close the film."
+      }
+    ]
   }
 }

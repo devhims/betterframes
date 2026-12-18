@@ -2719,6 +2719,7 @@
       "selection": "string",
       "background": "string",
       "transparent": "boolean",
+      "cursorColor": "string",
       "collaborator": "string",
       "closingMark": "string",
       "size": "number",
@@ -2729,12 +2730,12 @@
       "departAt": "number",
       "eraseAt": "number",
       "entrance": "number",
-      "preset": "\"collaborator\" | \"cursor\"",
+      "preset": "\"cursor\" | \"collaborator\" | \"collaborative\"",
       "frame": "number",
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "symbol-to-wordmark": {
@@ -3162,6 +3163,124 @@
       "processingFrame": "number",
       "clearFrame": "number",
       "icon": "HTMLImageElement | HTMLCanvasElement | ImageBitmap | OffscreenCanvas | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "typed-title-to-tool-row": {
+    "props": {
+      "title": "string",
+      "label": "string",
+      "author": "string",
+      "accent": "string",
+      "ink": "string",
+      "tools": "string[]",
+      "colors": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "collaborative-title-assembly": {
+    "props": {
+      "lead": "string",
+      "title": "string",
+      "author": "string",
+      "partner": "string",
+      "reviewer": "string",
+      "reaction": "string",
+      "ink": "string",
+      "accent": "string",
+      "highlight": "string",
+      "reply": "string",
+      "symbol": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "illustrated-milestone-path": {
+    "props": {
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "accent": "string",
+      "line": "string",
+      "title": "string",
+      "owner": "string",
+      "pointer": "string",
+      "reviewer": "string",
+      "partner": "string",
+      "subtitle": "string",
+      "milestones": "{ when: string; label: string; icon: string; tint: string; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "historical-rows-to-forecast-sheet": {
+    "props": {
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "accent": "string",
+      "line": "string",
+      "workspace": "string",
+      "priorRequest": "string",
+      "priorReply": "string",
+      "acknowledgement": "string",
+      "title": "string",
+      "request": "string",
+      "source": "string",
+      "destination": "string",
+      "unit": "string",
+      "editor": "string",
+      "reviewer": "string",
+      "partner": "string",
+      "upside": "number",
+      "capacity": "number",
+      "rows": "{ name: string; previous: number; rate: number; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "dashboard-to-scrolling-data-story": {
+    "props": {
+      "ink": "string",
+      "muted": "string",
+      "card": "string",
+      "accent": "string",
+      "line": "string",
+      "title": "string",
+      "unit": "string",
+      "oldPeriod": "string",
+      "newPeriod": "string",
+      "format": "string",
+      "rows": "{ name: string; previous: number; rate: number; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "multiplayer-cursor-reactions": {
+    "props": {
+      "liftTogether": "boolean",
+      "peers": "{ name: string; color: string; x: number; y: number; delay: number; reaction: string; }[]",
+      "extraReaction": "string",
       "frame": "number",
       "className": "string"
     },
