@@ -470,5 +470,6 @@
   "dictated-fragments-to-reply-draft": "pro",
   "spoken-correction-to-chat-draft": "pro",
   "spoken-ordinals-to-agenda-bullets": "pro",
-  "listening-capsule-signoff": "pro"
+  "listening-capsule-signoff": "pro",
+  "live-transcript-overlay": "pro"
 }

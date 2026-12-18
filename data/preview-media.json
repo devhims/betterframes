@@ -4042,12 +4042,12 @@
   "/component-previews/dictated-fragments-to-reply-draft.mp4": {
     "fps": 30.0,
     "frames": 191,
-    "sha256": "23daab23c795b3921ea4208822944bba7e9849cc3541c02b05bacac69551f445",
-    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.23daab23c795b3921ea4.mp4"
+    "sha256": "3043eba214d7be7e81ef0c453b675d95c63edb894c60cae9355b92f9c23ad04b",
+    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.3043eba214d7be7e81ef.mp4"
   },
   "/component-previews/dictated-fragments-to-reply-draft.png": {
-    "sha256": "64e3fdadc9379cd68f2f33eb9ed0a169032c648bcf65358e1ae4caefa7d2d1e4",
-    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.64e3fdadc9379cd68f2f.png"
+    "sha256": "2858aaa638aedda51aa6838e027c9920a997b719f7bddbbdbc3d40f474d29ff0",
+    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.2858aaa638aedda51aa6.png"
   },
   "/component-previews/dither-size-scrub.mp4": {
     "fps": 24.0,
@@ -4823,6 +4823,16 @@
     "sha256": "bb403593bc9645db0c2bd1c53b6fd997cac778a8b1a62675eb2515468d0c651f",
     "url": "https://media.betterframes.dev/component-previews/live-hue-picker.bb403593bc9645db0c2b.png"
   },
+  "/component-previews/live-transcript-overlay.mp4": {
+    "fps": 30.0,
+    "frames": 170,
+    "sha256": "635634622f5d8183ba9b0e20bca2642ecfce6e317ee753cce82c7488e864310b",
+    "url": "https://media.betterframes.dev/component-previews/live-transcript-overlay.635634622f5d8183ba9b.mp4"
+  },
+  "/component-previews/live-transcript-overlay.png": {
+    "sha256": "bc3244b45386ffcd57ec316de3afa1592222f43bb8cf8d94bc2c85e6d1449f43",
+    "url": "https://media.betterframes.dev/component-previews/live-transcript-overlay.bc3244b45386ffcd57ec.png"
+  },
   "/component-previews/looping-ribbon-backdrop.mp4": {
     "fps": 25,
     "frames": 715,
@@ -5372,8 +5382,8 @@
   "/component-previews/pressed-key-to-listening-capsule.mp4": {
     "fps": 30.0,
     "frames": 112,
-    "sha256": "52cc009c8be213cc6e3ea8944c7dd88f226a01359b1f8def187a731e062a9bd3",
-    "url": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.52cc009c8be213cc6e3e.mp4"
+    "sha256": "bd1573b70d83733c8fd1e827682667730fa9038eab6955ea0a320f720074488e",
+    "url": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.bd1573b70d83733c8fd1.mp4"
   },
   "/component-previews/pressed-key-to-listening-capsule.png": {
     "sha256": "918c4878481386c7108c6905850f49a9e9b24abea32ec21be611636c231163a7",
@@ -5990,22 +6000,22 @@
   "/component-previews/spoken-correction-to-chat-draft.mp4": {
     "fps": 30.0,
     "frames": 184,
-    "sha256": "0ca1d1b0e07ec8b6651e3c9ac59eadaee29c63292875d1323e2e89f1961d9e08",
-    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.0ca1d1b0e07ec8b6651e.mp4"
+    "sha256": "4a4739c9c2b670dd18bd8f592ae874a60225b8b8787dcc840ca6c2d5b36d879d",
+    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.4a4739c9c2b670dd18bd.mp4"
   },
   "/component-previews/spoken-correction-to-chat-draft.png": {
-    "sha256": "c8338287ddbbea41825d9e25fa38f816ba430c30cddef9adc503be140e86cc06",
-    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.c8338287ddbbea41825d.png"
+    "sha256": "e752325c6ad02636739e63695fae340537b317d8967ade40a2b4b63199c17b2f",
+    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.e752325c6ad02636739e.png"
   },
   "/component-previews/spoken-ordinals-to-agenda-bullets.mp4": {
     "fps": 30.0,
     "frames": 319,
-    "sha256": "c1f0b4ac27bfcc7e96ad62c84d3db2caf0e450997e627b4f211b8976a0e9a613",
-    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.c1f0b4ac27bfcc7e96ad.mp4"
+    "sha256": "2c117632b58a8038276d3c2b304e32512917f48130285217bd62310616c0608c",
+    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.2c117632b58a8038276d.mp4"
   },
   "/component-previews/spoken-ordinals-to-agenda-bullets.png": {
-    "sha256": "17a1fd10f4ecf535732af504622b2eb247ecc9d111805e94025da9d17497a17f",
-    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.17a1fd10f4ecf535732a.png"
+    "sha256": "517f789dace7c9a54a5788dc17859e8e83cb6f64b9844dcd45cb56e1fd878303",
+    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.517f789dace7c9a54a57.png"
   },
   "/component-previews/stacked-feature-headlines.jpg": {
     "sha256": "c26db7c558bc8febb9dcf2c0d954015610f603af091fbcb4e572f8845e2d48f2",

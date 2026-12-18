@@ -31581,17 +31581,17 @@
       "poster": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.918c4878481386c7108c.png",
       "preview": "/components/pressed-key-to-listening-capsule/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.52cc009c8be213cc6e3e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.bd1573b70d83733c8fd1.mp4",
       "useCases": [
         "Show a single physical shortcut arming a separate listening indicator"
       ]
     },
     {
       "id": "dictated-fragments-to-reply-draft",
-      "name": "Dictated Fragments to Reply Draft",
+      "name": "Raw Speech to Polished Writing",
       "type": "Email dictation",
       "category": "Product UI & Devices",
-      "description": "Watch a transcript build under the incoming message. Drop marked hesitations and reveal a signed reply addressed to the sender.",
+      "description": "Turn a hesitant transcript into polished writing. Set output to your finished copy or derive it from fragments. Turn off letter for an unsigned draft.",
       "tags": [
         "email dictation",
         "dictate",
@@ -31644,20 +31644,20 @@
       "fps": 30,
       "frames": 191,
       "posterFrame": 179,
-      "poster": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.64e3fdadc9379cd68f2f.png",
+      "poster": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.2858aaa638aedda51aa6.png",
       "preview": "/components/dictated-fragments-to-reply-draft/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.23daab23c795b3921ea4.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.3043eba214d7be7e81ef.mp4",
       "useCases": [
-        "Turn a spoken observation into a signed reply to the existing sender"
+        "Turn a hesitant voice note into a polished email or unsigned update"
       ]
     },
     {
       "id": "spoken-correction-to-chat-draft",
-      "name": "Spoken Correction to Chat Draft",
+      "name": "Spoken Self-Correction",
       "type": "In-line speech correction",
       "category": "Product UI & Devices",
-      "description": "Speak a proposal and change it mid-sentence. Both values appear in the transcript. Only the final choice lands in the composer.",
+      "description": "Change a time, quantity or destination mid-sentence. Both takes stay in the transcript. The draft uses the final value between your lead-in and suffix.",
       "tags": [
         "in-line speech correction",
         "dictate",
@@ -31710,20 +31710,20 @@
       "fps": 30,
       "frames": 184,
       "posterFrame": 169,
-      "poster": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.c8338287ddbbea41825d.png",
+      "poster": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.e752325c6ad02636739e.png",
       "preview": "/components/spoken-correction-to-chat-draft/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.0ca1d1b0e07ec8b6651e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.4a4739c9c2b670dd18bd.mp4",
       "useCases": [
-        "Correct a proposed meeting time without letting the discarded value reach the draft"
+        "Correct a destination or quantity mid-sentence and keep only the revision in the draft"
       ]
     },
     {
       "id": "spoken-ordinals-to-agenda-bullets",
-      "name": "Spoken Ordinals to Agenda Bullets",
+      "name": "Speech to Structured Content",
       "type": "Structured dictation",
       "category": "Product UI & Devices",
-      "description": "Turn a spoken list into a document. Reveal a heading, remove the spoken ordinal instructions and bring in each bullet in order.",
+      "description": "Turn spoken instructions into a heading and a staggered list. Choose bullets, numbered steps or a checklist and set the timing of the reveal.",
       "tags": [
         "structured dictation",
         "enumerate",
@@ -31776,12 +31776,12 @@
       "fps": 30,
       "frames": 319,
       "posterFrame": 295,
-      "poster": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.17a1fd10f4ecf535732a.png",
+      "poster": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.517f789dace7c9a54a57.png",
       "preview": "/components/spoken-ordinals-to-agenda-bullets/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.c1f0b4ac27bfcc7e96ad.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.2c117632b58a8038276d.mp4",
       "useCases": [
-        "Convert spoken agenda items into an ordered set of document bullets"
+        "Turn a spoken plan into bullets, numbered steps or a checklist"
       ]
     },
     {
@@ -31848,6 +31848,72 @@
       "clip": "https://media.betterframes.dev/component-previews/listening-capsule-signoff.2d02ec2c2dd1451b8dfe.mp4",
       "useCases": [
         "Carry a voice indicator through a product name, promise and closing line"
+      ]
+    },
+    {
+      "id": "live-transcript-overlay",
+      "name": "Live Transcript Overlay",
+      "type": "Overlay",
+      "category": "Product UI & Devices",
+      "description": "Layer a timed transcript and listening capsule over your footage. Set the waveform levels, processing dots and text exit independently of the app underneath.",
+      "tags": [
+        "overlay",
+        "listen",
+        "transcribe",
+        "process",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "XM7bvYF7Kyk",
+        "film": "Fireflies AI Talk Launch Video",
+        "creator": "Fireflies AI",
+        "page": "/films/XM7bvYF7Kyk/",
+        "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+        "startFrame": 673,
+        "endFrame": 842,
+        "startSeconds": 22.433333333333334,
+        "endSeconds": 28.1,
+        "title": "Fireflies AI Talk Launch Video",
+        "company": "Fireflies AI"
+      },
+      "sources": [
+        {
+          "id": "XM7bvYF7Kyk",
+          "film": "Fireflies AI Talk Launch Video",
+          "creator": "Fireflies AI",
+          "page": "/films/XM7bvYF7Kyk/",
+          "video": "https://www.youtube.com/watch?v=XM7bvYF7Kyk",
+          "startFrame": 673,
+          "endFrame": 842,
+          "startSeconds": 22.433333333333334,
+          "endSeconds": 28.1,
+          "title": "Fireflies AI Talk Launch Video",
+          "company": "Fireflies AI"
+        }
+      ],
+      "appearance": [
+        "Live transcript",
+        "Listening capsule"
+      ],
+      "motion": [
+        "Listen",
+        "Transcribe",
+        "Process"
+      ],
+      "roles": [
+        "Overlay"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 170,
+      "posterFrame": 124,
+      "poster": "https://media.betterframes.dev/component-previews/live-transcript-overlay.bc3244b45386ffcd57ec.png",
+      "preview": "/components/live-transcript-overlay/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/live-transcript-overlay.635634622f5d8183ba9b.mp4",
+      "useCases": [
+        "Show speech becoming text over a recording of a scheduling app or code editor"
       ]
     }
   ]
