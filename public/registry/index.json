@@ -11902,11 +11902,27 @@
           "foreground": "#f5f3ef",
           "accent": "#903bff",
           "fontFamily": "Arial, sans-serif"
-        }
+        },
+        "collections": [
+          "Citrus Summer",
+          "Midnight Bloom",
+          "Arctic Light"
+        ],
+        "entities": [
+          "@nova",
+          "@kai",
+          "@mira",
+          "@leo",
+          "@iris",
+          "@juno",
+          "@omar",
+          "@pixel"
+        ],
+        "caption": "fal Library, one click away"
       },
       "module": "/registry/modules/media-collection-browser.mjs",
       "preview": "/components/media-collection-browser/",
-      "poster": "https://media.betterframes.dev/component-previews/media-collection-browser.198a945a7c0ad7f044c9.jpg",
+      "poster": "https://media.betterframes.dev/component-previews/media-collection-browser.61cdf46f3d638e80bdad.jpg",
       "edition": "Source styling",
       "motion": [
         "Panel reveal"
@@ -11919,7 +11935,7 @@
         "Gallery showcase"
       ],
       "tier": "free",
-      "clip": "https://media.betterframes.dev/component-previews/media-collection-browser.4c8f2597ad9392640255.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/media-collection-browser.40bfc6b8ad5313a88dfc.mp4",
       "useCases": [
         "Browse assets saved to a collection"
       ],
