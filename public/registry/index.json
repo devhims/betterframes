@@ -30517,6 +30517,25 @@
             "startSeconds": 52.041666666666664,
             "endSeconds": 59.083333333333336
           }
+        },
+        {
+          "id": "collaborative",
+          "name": "Collaborative Verb Headline",
+          "tier": "pro",
+          "clip": "https://media.betterframes.dev/component-previews/selected-verb-headline--collaborative.4ed21700666a1baa0892.mp4",
+          "frames": 152,
+          "source": {
+            "id": "YewAJPawE7I",
+            "film": "Introducing Claude Whiteboards, Sheets, and Data",
+            "title": "Introducing Claude Whiteboards, Sheets, and Data",
+            "creator": "Anthropic",
+            "page": "/films/YewAJPawE7I/",
+            "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+            "startFrame": 1155,
+            "endFrame": 1306,
+            "startSeconds": 48.125,
+            "endSeconds": 54.458333333333336
+          }
         }
       ]
     },
@@ -31935,9 +31954,9 @@
         "page": "/films/YewAJPawE7I/",
         "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
         "startFrame": 0,
-        "endFrame": 109,
+        "endFrame": 126,
         "startSeconds": 0,
-        "endSeconds": 4.583333333333333,
+        "endSeconds": 5.291666666666667,
         "title": "Introducing Claude Whiteboards, Sheets, and Data",
         "company": "Anthropic"
       },
@@ -31949,9 +31968,9 @@
           "page": "/films/YewAJPawE7I/",
           "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
           "startFrame": 0,
-          "endFrame": 109,
+          "endFrame": 126,
           "startSeconds": 0,
-          "endSeconds": 4.583333333333333,
+          "endSeconds": 5.291666666666667,
           "title": "Introducing Claude Whiteboards, Sheets, and Data",
           "company": "Anthropic"
         }
@@ -31970,12 +31989,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 110,
+      "frames": 127,
       "posterFrame": 36,
       "poster": "https://media.betterframes.dev/component-previews/typed-title-to-tool-row.fed26141d1654d6299e0.png",
       "preview": "/components/typed-title-to-tool-row/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/typed-title-to-tool-row.f9bbd38f5f24dc3500dc.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/typed-title-to-tool-row.52f26baf372df770f99b.mp4",
       "useCases": [
         "Turn a product name into a row of the tools included in a release"
       ]
@@ -32234,6 +32253,73 @@
       "clip": "https://media.betterframes.dev/component-previews/dashboard-to-scrolling-data-story.90710af45b7a38f2691f.mp4",
       "useCases": [
         "Turn a dashboard into a report that explains the leading edition and the change in sales"
+      ]
+    },
+    {
+      "id": "multiplayer-cursor-reactions",
+      "name": "Multiplayer Cursor Reactions",
+      "type": "Collaboration overlay",
+      "category": "Galleries & Layouts",
+      "description": "Named pointers arrive from different directions and place drawn reactions on a shared canvas. Layer over footage, or start 91 frames after Collaborative Verb Headline at 24 fps.",
+      "tags": [
+        "collaboration",
+        "pointer",
+        "team",
+        "reaction",
+        "overlay",
+        "pro"
+      ],
+      "source": {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 1246,
+        "endFrame": 1306,
+        "startSeconds": 51.916666666666664,
+        "endSeconds": 54.458333333333336,
+        "company": "Anthropic"
+      },
+      "sources": [
+        {
+          "id": "YewAJPawE7I",
+          "film": "Introducing Claude Whiteboards, Sheets, and Data",
+          "title": "Introducing Claude Whiteboards, Sheets, and Data",
+          "creator": "Anthropic",
+          "page": "/films/YewAJPawE7I/",
+          "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+          "startFrame": 1246,
+          "endFrame": 1306,
+          "startSeconds": 51.916666666666664,
+          "endSeconds": 54.458333333333336,
+          "company": "Anthropic"
+        }
+      ],
+      "appearance": [
+        "Named cursors",
+        "Reaction stickers"
+      ],
+      "motion": [
+        "Gather",
+        "React",
+        "Lift"
+      ],
+      "roles": [
+        "Overlay",
+        "Collaboration"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 61,
+      "posterFrame": 52,
+      "poster": "https://media.betterframes.dev/component-previews/multiplayer-cursor-reactions.8307827ab26875688b09.png",
+      "preview": "/components/multiplayer-cursor-reactions/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/multiplayer-cursor-reactions.1aedb9c831f56f472039.mp4",
+      "useCases": [
+        "Show teammates reacting to a shared decision over a title or screen recording"
       ]
     }
   ]

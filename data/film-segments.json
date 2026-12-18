@@ -2106,20 +2106,13 @@
     "segments": [
       {
         "start": 0.0,
-        "end": 4.583333333333333,
+        "end": 5.291666666666667,
         "name": "Typed Title to Tool Row",
         "decision": "Built",
-        "note": "Watch the named caret type the title and drop away as colored tool outlines take the place of letters.",
+        "note": "The ring grows two short strokes, then a third. Follow the marks as they clear from right to left while the next heading enters.",
         "preview": "/components/typed-title-to-tool-row/",
         "pick": true,
         "editorialUse": "Turn a product name into a row of the tools included in a release"
-      },
-      {
-        "start": 4.583333333333333,
-        "end": 5.083333333333333,
-        "name": "The last icon races off",
-        "decision": "Skip",
-        "note": "The row clears to make space for the next chapter. The standalone opener holds the readable row."
       },
       {
         "start": 5.083333333333333,
@@ -2205,28 +2198,33 @@
       },
       {
         "start": 46.083333333333336,
-        "end": 48.041666666666664,
+        "end": 48.125,
         "name": "Fly through connected tools",
         "decision": "Candidate",
         "note": "A depth pass through a field of logos could introduce another ecosystem. The flying marks need their own motion review."
       },
       {
-        "start": 48.041666666666664,
-        "end": 51.875,
-        "name": "The leading verb changes",
-        "decision": "Reuse",
-        "note": "Use the collaborator preset with Plan, Build, Share and Work on one baseline. Enable transparency when layering it.",
-        "preview": "/components/selected-verb-headline/"
+        "start": 48.125,
+        "end": 54.458333333333336,
+        "name": "Collaborative Verb Headline",
+        "decision": "Built",
+        "note": "Plan, Build, Share and Work replace one another under a selection. The original pointer leaves as teammates arrive. This is a preset of Selected Verb Headline.",
+        "preview": "/components/selected-verb-headline/?preset=collaborative",
+        "pick": true,
+        "editorialUse": "Turn a sequence of product benefits into one closing promise."
       },
       {
-        "start": 51.875,
-        "end": 54.416666666666664,
-        "name": "Teammates react to the closing line",
-        "decision": "Candidate",
-        "note": "A future overlay could gather named pointers and release reactions over any headline."
+        "start": 51.916666666666664,
+        "end": 54.458333333333336,
+        "name": "Multiplayer Cursor Reactions",
+        "decision": "Built",
+        "note": "Four teammates add reactions over any headline or recording. Start this layer 91 frames after the collaborative headline at 24 fps to match the exit.",
+        "preview": "/components/multiplayer-cursor-reactions/",
+        "pick": true,
+        "editorialUse": "Show teammates responding to a shared decision."
       },
       {
-        "start": 54.416666666666664,
+        "start": 54.458333333333336,
         "end": 57.75,
         "name": "Publisher sign-off",
         "decision": "Skip",

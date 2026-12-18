@@ -11852,6 +11852,25 @@
           "endSeconds": 59.083333333333336
         },
         "clip": "/component-previews/selected-verb-headline--collaborator.mp4"
+      },
+      {
+        "id": "collaborative",
+        "name": "Collaborative Verb Headline",
+        "tier": "pro",
+        "frames": 152,
+        "source": {
+          "id": "YewAJPawE7I",
+          "film": "Introducing Claude Whiteboards, Sheets, and Data",
+          "title": "Introducing Claude Whiteboards, Sheets, and Data",
+          "creator": "Anthropic",
+          "page": "/films/YewAJPawE7I/",
+          "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+          "startFrame": 1155,
+          "endFrame": 1306,
+          "startSeconds": 48.125,
+          "endSeconds": 54.458333333333336
+        },
+        "clip": "/component-previews/selected-verb-headline--collaborative.mp4"
       }
     ]
   },
@@ -13270,9 +13289,9 @@
       "page": "/films/YewAJPawE7I/",
       "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
       "startFrame": 0,
-      "endFrame": 109,
+      "endFrame": 126,
       "startSeconds": 0,
-      "endSeconds": 4.583333333333333,
+      "endSeconds": 5.291666666666667,
       "title": "Introducing Claude Whiteboards, Sheets, and Data",
       "company": "Anthropic"
     },
@@ -13284,9 +13303,9 @@
         "page": "/films/YewAJPawE7I/",
         "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
         "startFrame": 0,
-        "endFrame": 109,
+        "endFrame": 126,
         "startSeconds": 0,
-        "endSeconds": 4.583333333333333,
+        "endSeconds": 5.291666666666667,
         "title": "Introducing Claude Whiteboards, Sheets, and Data",
         "company": "Anthropic"
       }
@@ -13305,7 +13324,7 @@
     ],
     "format": "canvas",
     "fps": 24,
-    "frames": 110,
+    "frames": 127,
     "posterFrame": 36,
     "poster": "/component-previews/typed-title-to-tool-row.png",
     "preview": "/components/typed-title-to-tool-row/",
@@ -13569,6 +13588,73 @@
     "clip": "/component-previews/dashboard-to-scrolling-data-story.mp4",
     "useCases": [
       "Turn a dashboard into a report that explains the leading edition and the change in sales"
+    ]
+  },
+  {
+    "id": "multiplayer-cursor-reactions",
+    "name": "Multiplayer Cursor Reactions",
+    "type": "Collaboration overlay",
+    "category": "Galleries & Layouts",
+    "description": "Named pointers arrive from different directions and place drawn reactions on a shared canvas. Layer over footage, or start 91 frames after Collaborative Verb Headline at 24 fps.",
+    "tags": [
+      "collaboration",
+      "pointer",
+      "team",
+      "reaction",
+      "overlay",
+      "pro"
+    ],
+    "source": {
+      "id": "YewAJPawE7I",
+      "film": "Introducing Claude Whiteboards, Sheets, and Data",
+      "title": "Introducing Claude Whiteboards, Sheets, and Data",
+      "creator": "Anthropic",
+      "page": "/films/YewAJPawE7I/",
+      "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+      "startFrame": 1246,
+      "endFrame": 1306,
+      "startSeconds": 51.916666666666664,
+      "endSeconds": 54.458333333333336,
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "YewAJPawE7I",
+        "film": "Introducing Claude Whiteboards, Sheets, and Data",
+        "title": "Introducing Claude Whiteboards, Sheets, and Data",
+        "creator": "Anthropic",
+        "page": "/films/YewAJPawE7I/",
+        "video": "https://www.youtube.com/watch?v=YewAJPawE7I",
+        "startFrame": 1246,
+        "endFrame": 1306,
+        "startSeconds": 51.916666666666664,
+        "endSeconds": 54.458333333333336,
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Named cursors",
+      "Reaction stickers"
+    ],
+    "motion": [
+      "Gather",
+      "React",
+      "Lift"
+    ],
+    "roles": [
+      "Overlay",
+      "Collaboration"
+    ],
+    "format": "canvas",
+    "fps": 24,
+    "frames": 61,
+    "posterFrame": 52,
+    "poster": "/component-previews/multiplayer-cursor-reactions.png",
+    "preview": "/components/multiplayer-cursor-reactions/",
+    "tier": "pro",
+    "clip": "/component-previews/multiplayer-cursor-reactions.mp4",
+    "useCases": [
+      "Show teammates reacting to a shared decision over a title or screen recording"
     ]
   }
 ]

@@ -2719,6 +2719,7 @@
       "selection": "string",
       "background": "string",
       "transparent": "boolean",
+      "cursorColor": "string",
       "collaborator": "string",
       "closingMark": "string",
       "size": "number",
@@ -2729,12 +2730,12 @@
       "departAt": "number",
       "eraseAt": "number",
       "entrance": "number",
-      "preset": "\"collaborator\" | \"cursor\"",
+      "preset": "\"cursor\" | \"collaborator\" | \"collaborative\"",
       "frame": "number",
       "className": "string"
     },
     "dependencies": [],
-    "fileCount": 3,
+    "fileCount": 4,
     "prepare": true
   },
   "symbol-to-wordmark": {
@@ -3264,6 +3265,18 @@
       "newPeriod": "string",
       "format": "string",
       "rows": "{ name: string; previous: number; rate: number; }[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "multiplayer-cursor-reactions": {
+    "props": {
+      "liftTogether": "boolean",
+      "peers": "{ name: string; color: string; x: number; y: number; delay: number; reaction: string; }[]",
+      "extraReaction": "string",
       "frame": "number",
       "className": "string"
     },

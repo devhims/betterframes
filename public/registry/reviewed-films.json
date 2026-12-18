@@ -353,11 +353,13 @@
     "page": "/films/YewAJPawE7I/",
     "scope": "Source shot review",
     "components": [
+      "selected-verb-headline",
       "typed-title-to-tool-row",
       "collaborative-title-assembly",
       "illustrated-milestone-path",
       "historical-rows-to-forecast-sheet",
-      "dashboard-to-scrolling-data-story"
+      "dashboard-to-scrolling-data-story",
+      "multiplayer-cursor-reactions"
     ]
   },
   {
