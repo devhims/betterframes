@@ -32132,7 +32132,7 @@
       "name": "Historical Rows to Forecast Sheet",
       "type": "Worksheet generation",
       "category": "Data & Proof",
-      "description": "A source request gives way to a sheet. Each highlighted cell receives a value, the forecast uses each row’s own growth rate, and the total sums the rounded projections.",
+      "description": "A chat request slides aside as a forecast takes shape. Formulas type in, values count up by row and two collaborators check the projections.",
       "tags": [
         "launch film",
         "editable content",
@@ -32182,11 +32182,11 @@
       "format": "canvas",
       "fps": 24,
       "frames": 126,
-      "posterFrame": 99,
-      "poster": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.15486fe06623cd44dfb3.png",
+      "posterFrame": 108,
+      "poster": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.7cc8108a51eb4d36780c.png",
       "preview": "/components/historical-rows-to-forecast-sheet/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.47d1b0ab135479808846.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/historical-rows-to-forecast-sheet.c361119465c95e834386.mp4",
       "useCases": [
         "Project next season’s orders from past sales and individual growth rates"
       ]

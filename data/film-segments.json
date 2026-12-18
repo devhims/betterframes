@@ -2160,7 +2160,7 @@
         "end": 32.541666666666664,
         "name": "Historical Rows to Forecast Sheet",
         "decision": "Built",
-        "note": "The request slides out. Compare the two sets of growth rates, rounded projections and totals as the selections move.",
+        "note": "Watch the reading indicator in the chat. The sheet slides across, the formula types in and values count up in a wave as two reviewers move between cells.",
         "preview": "/components/historical-rows-to-forecast-sheet/",
         "pick": true,
         "editorialUse": "Project next season’s orders from past sales and individual growth rates"

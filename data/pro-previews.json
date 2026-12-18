@@ -13467,7 +13467,7 @@
     "name": "Historical Rows to Forecast Sheet",
     "type": "Worksheet generation",
     "category": "Data & Proof",
-    "description": "A source request gives way to a sheet. Each highlighted cell receives a value, the forecast uses each row’s own growth rate, and the total sums the rounded projections.",
+    "description": "A chat request slides aside as a forecast takes shape. Formulas type in, values count up by row and two collaborators check the projections.",
     "tags": [
       "launch film",
       "editable content",
@@ -13517,7 +13517,7 @@
     "format": "canvas",
     "fps": 24,
     "frames": 126,
-    "posterFrame": 99,
+    "posterFrame": 108,
     "poster": "/component-previews/historical-rows-to-forecast-sheet.png",
     "preview": "/components/historical-rows-to-forecast-sheet/",
     "tier": "pro",
