@@ -43,12 +43,21 @@ export const defaults = {
 export function draw(
   c: CanvasRenderingContext2D,
   t: number,
-  options: Partial<typeof defaults> = {},
+  options: Partial<typeof defaults> & { selectedDay?: string; timeLabel?: string } = {},
 ) {
   const p = { ...defaults, ...options },
     f = t * 24,
     open = ease(f, 24, 31),
     zoom = 1 - .09 * ease(f, 25, 42);
+  const days = p.days.slice(0, 7);
+  const count = days.length;
+  const width = 382 / Math.max(1, count);
+  const requested = days.indexOf(options.selectedDay ?? '');
+  const selected = requested >= 0 ? requested : Math.min(3, count - 1);
+  const slotX = 147 + selected * width;
+  // Keep the source gesture within the chosen column as its width changes.
+  const pickX = slotX + width * (21.8 / 76.4);
+  const originalWeek = count === defaults.days.length && days.every((day, i) => day === defaults.days[i]);
   wash(c, "#c4dbe8", "#ddebe6");
   glow(c, 57, 195, 125, 280, "#add2dc");
   c.save();
@@ -88,8 +97,7 @@ export function draw(
     c.shadowBlur = 0;
     text(c, p.headline, x + 12, y + 16, 10, "#202020", "left", 600);
     text(c, "30 min   ·   Next week  ›", x + 397, y + 16, 9, "#5b5e64", "right");
-    const count = Math.max(1, Math.min(7, p.days.length)), width = 382 / count;
-    p.days.slice(0, count).forEach((v, i) => {
+    days.forEach((v, i) => {
       const xx = x + 12 + i * width;
       text(c, v, xx + 2, y + 43, 9, "#494949");
       line(c, xx, y + 54, xx, y + 184, "#e3e4e6");
@@ -103,15 +111,17 @@ export function draw(
         "#393939",
       );
     });
-    const chosen = ease(f, 39, 53);
-    if (chosen) box(c, x + 13 + width * 3, y + 137, width - 6, 17, 3, "#d7e7ef");
-    line(c, x + 13 + width * 3, y + 138, x + 13 + width * 3, y + 154, p.accent, 2);
-    text(c, "Mon, May 14 – 18    1:00 PM", x + 13, y + 203, 9, "#676c70");
+    if (count) {
+      if (ease(f, 39, 53)) box(c, slotX, y + 137, width - 6, 17, 3, '#d7e7ef');
+      line(c, slotX, y + 138, slotX, y + 154, p.accent, 2);
+      const dateLabel = originalWeek && options.selectedDay === undefined ? 'Mon, May 14 – 18' : days[selected];
+      text(c, dateLabel + '    ' + (options.timeLabel ?? '1:00 PM'), x + 13, y + 203, 9, '#676c70');
+    }
     c.restore();
   }
   pointer(
     c,
-    keys(f, [[0, 121], [20, 142], [35, 237], [52, 398], [80, 441]]),
+    keys(f, [[0, 121], [20, 142], [35, 237], [52, count ? pickX : 237], [80, count ? pickX + 43 : 237]]),
     keys(f, [[0, 279], [20, 230], [35, 245], [52, 230], [80, 273]]),
     .9,
   );

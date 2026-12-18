@@ -111,6 +111,14 @@ var component = {
 var defaults = { recipient: "Trey", headline: "Meeting with Trey", days: ["May 14", "May 15", "May 16", "May 17", "May 18"], action: "Schedule", accent: "#3787bc" };
 function draw(c, t, options = {}) {
   const p = { ...defaults, ...options }, f = t * 24, open = ease(f, 24, 31), zoom = 1 - 0.09 * ease(f, 25, 42);
+  const days = p.days.slice(0, 7);
+  const count = days.length;
+  const width = 382 / Math.max(1, count);
+  const requested = days.indexOf(options.selectedDay ?? "");
+  const selected = requested >= 0 ? requested : Math.min(3, count - 1);
+  const slotX = 147 + selected * width;
+  const pickX = slotX + width * (21.8 / 76.4);
+  const originalWeek = count === defaults.days.length && days.every((day, i) => day === defaults.days[i]);
   wash(c, "#c4dbe8", "#ddebe6");
   glow(c, 57, 195, 125, 280, "#add2dc");
   c.save();
@@ -147,21 +155,22 @@ function draw(c, t, options = {}) {
     c.shadowBlur = 0;
     text(c, p.headline, x + 12, y + 16, 10, "#202020", "left", 600);
     text(c, "30 min   \xB7   Next week  \u203A", x + 397, y + 16, 9, "#5b5e64", "right");
-    const count = Math.max(1, Math.min(7, p.days.length)), width = 382 / count;
-    p.days.slice(0, count).forEach((v, i) => {
+    days.forEach((v, i) => {
       const xx = x + 12 + i * width;
       text(c, v, xx + 2, y + 43, 9, "#494949");
       line(c, xx, y + 54, xx, y + 184, "#e3e4e6");
       box(c, xx + 2, y + 55 + i % 3 * 8, width - 5, 35, 3, "#ebebeb");
       text(c, ["Team sync", "Research", "Check-in"][i % 3], xx + 5, y + 63 + i % 3 * 8, 7, "#393939");
     });
-    const chosen = ease(f, 39, 53);
-    if (chosen) box(c, x + 13 + width * 3, y + 137, width - 6, 17, 3, "#d7e7ef");
-    line(c, x + 13 + width * 3, y + 138, x + 13 + width * 3, y + 154, p.accent, 2);
-    text(c, "Mon, May 14 \u2013 18    1:00 PM", x + 13, y + 203, 9, "#676c70");
+    if (count) {
+      if (ease(f, 39, 53)) box(c, slotX, y + 137, width - 6, 17, 3, "#d7e7ef");
+      line(c, slotX, y + 138, slotX, y + 154, p.accent, 2);
+      const dateLabel = originalWeek && options.selectedDay === void 0 ? "Mon, May 14 \u2013 18" : days[selected];
+      text(c, dateLabel + "    " + (options.timeLabel ?? "1:00 PM"), x + 13, y + 203, 9, "#676c70");
+    }
     c.restore();
   }
-  pointer(c, keys(f, [[0, 121], [20, 142], [35, 237], [52, 398], [80, 441]]), keys(f, [[0, 279], [20, 230], [35, 245], [52, 230], [80, 273]]), 0.9);
+  pointer(c, keys(f, [[0, 121], [20, 142], [35, 237], [52, count ? pickX : 237], [80, count ? pickX + 43 : 237]]), keys(f, [[0, 279], [20, 230], [35, 245], [52, 230], [80, 273]]), 0.9);
   c.restore();
 }
 export {

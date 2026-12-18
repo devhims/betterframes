@@ -43,12 +43,13 @@ export const defaults = {
 export function draw(
   c: CanvasRenderingContext2D,
   t: number,
-  options: Partial<typeof defaults> = {},
+  options: Partial<typeof defaults> & { caption?: string } = {},
 ) {
   const p = { ...defaults, ...options },
     f = t * 24,
-    index = keys(f, [[0, 0], [7, 0], [17, 1], [24, 1], [33, 2], [59, 2]]),
     zoom = 1 + .11 * ease(f, 37, 53);
+  const travel = keys(f, [[0, 0], [7, 0], [17, 1], [24, 1], [33, 2], [59, 2]]);
+  const index = Math.min(travel, Math.max(0, p.names.length - 1));
   wash(c, "#fff", "#f2f6fc");
   c.save();
   c.translate(320, 180);
@@ -111,7 +112,7 @@ export function draw(
     c.restore();
   });
   c.restore();
-  text(c, "Coming soon", 320, 342, 7, "#727785", "center");
+  text(c, options.caption ?? 'Coming soon', 320, 342, 7, "#727785", "center");
 }
 
 export const { fps, frames } = component;

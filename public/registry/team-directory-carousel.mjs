@@ -118,7 +118,9 @@ var component = {
 };
 var defaults = { names: ["Mariah Casey", "Bethany Frazier", "Robert Standen"], roles: ["Digital Marketing Specialist", "Senior Director, Brand Marketing", "VP of Marketing"], accent: "#b8a0e1" };
 function draw(c, t, options = {}) {
-  const p = { ...defaults, ...options }, f = t * 24, index = keys(f, [[0, 0], [7, 0], [17, 1], [24, 1], [33, 2], [59, 2]]), zoom = 1 + 0.11 * ease(f, 37, 53);
+  const p = { ...defaults, ...options }, f = t * 24, zoom = 1 + 0.11 * ease(f, 37, 53);
+  const travel = keys(f, [[0, 0], [7, 0], [17, 1], [24, 1], [33, 2], [59, 2]]);
+  const index = Math.min(travel, Math.max(0, p.names.length - 1));
   wash(c, "#fff", "#f2f6fc");
   c.save();
   c.translate(320, 180);
@@ -167,7 +169,7 @@ function draw(c, t, options = {}) {
     c.restore();
   });
   c.restore();
-  text(c, "Coming soon", 320, 342, 7, "#727785", "center");
+  text(c, options.caption ?? "Coming soon", 320, 342, 7, "#727785", "center");
 }
 export {
   component,
