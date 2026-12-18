@@ -4039,6 +4039,16 @@
     "sha256": "9d5b6d435b55e682bff68c8aa616e82f88bb05112e934d193effa24b6f41d689",
     "url": "https://media.betterframes.dev/component-previews/diagram-evidence-split-view.9d5b6d435b55e682bff6.mp4"
   },
+  "/component-previews/dictated-fragments-to-reply-draft.mp4": {
+    "fps": 30.0,
+    "frames": 191,
+    "sha256": "3043eba214d7be7e81ef0c453b675d95c63edb894c60cae9355b92f9c23ad04b",
+    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.3043eba214d7be7e81ef.mp4"
+  },
+  "/component-previews/dictated-fragments-to-reply-draft.png": {
+    "sha256": "2858aaa638aedda51aa6838e027c9920a997b719f7bddbbdbc3d40f474d29ff0",
+    "url": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.2858aaa638aedda51aa6.png"
+  },
   "/component-previews/dither-size-scrub.mp4": {
     "fps": 24.0,
     "frames": 83,
@@ -4210,6 +4220,16 @@
   "/component-previews/expanding-title-echoes.png": {
     "sha256": "cc7b37646abdfa9a191ea0ee8a248bdfcfd64cf2249e555f4508a2745538351d",
     "url": "https://media.betterframes.dev/component-previews/expanding-title-echoes.cc7b37646abdfa9a191e.png"
+  },
+  "/component-previews/expanding-window-reveal.mp4": {
+    "fps": 30.0,
+    "frames": 158,
+    "sha256": "adfe4cc3916bcba097d858bc1c47c7b1576f82e8f8d9db05e2c630ddfc46bcc9",
+    "url": "https://media.betterframes.dev/component-previews/expanding-window-reveal.adfe4cc3916bcba097d8.mp4"
+  },
+  "/component-previews/expanding-window-reveal.png": {
+    "sha256": "516089c2d3b1f6161b9ddb9f982218cfa90eb7eb1a2d348ade7c03a95fece762",
+    "url": "https://media.betterframes.dev/component-previews/expanding-window-reveal.516089c2d3b1f6161b9d.png"
   },
   "/component-previews/expense-amount-counters.jpg": {
     "sha256": "1d3e02e5e1f93861c481f82d49dd1ab7a374393a0666e602c980dd56404527cb",
@@ -4773,6 +4793,16 @@
     "sha256": "5840f40890ec4ee4b8c7763f0cbab3d3c402221dc0418e5614cd7bab2bdad1f6",
     "url": "https://media.betterframes.dev/component-previews/liquid-gradient-orb.5840f40890ec4ee4b8c7.png"
   },
+  "/component-previews/listening-capsule-signoff.mp4": {
+    "fps": 30.0,
+    "frames": 223,
+    "sha256": "2d02ec2c2dd1451b8dfe5c521d4814016f248373f4defd63e3dc65ee550b0052",
+    "url": "https://media.betterframes.dev/component-previews/listening-capsule-signoff.2d02ec2c2dd1451b8dfe.mp4"
+  },
+  "/component-previews/listening-capsule-signoff.png": {
+    "sha256": "592d167eddf4e6a9177006fa79e86c4672d41ff3c6b83749a5025ccdbaa61ac1",
+    "url": "https://media.betterframes.dev/component-previews/listening-capsule-signoff.592d167eddf4e6a91770.png"
+  },
   "/component-previews/live-deployment-build-log.jpg": {
     "sha256": "164d5354f0323bb9b50b30cd5c8c7751b8e943e9aa8e4f8384fed8aa3d0930c7",
     "url": "https://media.betterframes.dev/component-previews/live-deployment-build-log.164d5354f0323bb9b50b.jpg"
@@ -4792,6 +4822,16 @@
   "/component-previews/live-hue-picker.png": {
     "sha256": "bb403593bc9645db0c2bd1c53b6fd997cac778a8b1a62675eb2515468d0c651f",
     "url": "https://media.betterframes.dev/component-previews/live-hue-picker.bb403593bc9645db0c2b.png"
+  },
+  "/component-previews/live-transcript-overlay.mp4": {
+    "fps": 30.0,
+    "frames": 170,
+    "sha256": "635634622f5d8183ba9b0e20bca2642ecfce6e317ee753cce82c7488e864310b",
+    "url": "https://media.betterframes.dev/component-previews/live-transcript-overlay.635634622f5d8183ba9b.mp4"
+  },
+  "/component-previews/live-transcript-overlay.png": {
+    "sha256": "bc3244b45386ffcd57ec316de3afa1592222f43bb8cf8d94bc2c85e6d1449f43",
+    "url": "https://media.betterframes.dev/component-previews/live-transcript-overlay.bc3244b45386ffcd57ec.png"
   },
   "/component-previews/looping-ribbon-backdrop.mp4": {
     "fps": 25,
@@ -5338,6 +5378,16 @@
     "frames": 77,
     "sha256": "325f9111bb331e8b510d4125678fa55a944013687f1b0c6b3d0f2e691374e496",
     "url": "https://media.betterframes.dev/component-previews/poster-design-prompt.325f9111bb331e8b510d.mp4"
+  },
+  "/component-previews/pressed-key-to-listening-capsule.mp4": {
+    "fps": 30.0,
+    "frames": 112,
+    "sha256": "bd1573b70d83733c8fd1e827682667730fa9038eab6955ea0a320f720074488e",
+    "url": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.bd1573b70d83733c8fd1.mp4"
+  },
+  "/component-previews/pressed-key-to-listening-capsule.png": {
+    "sha256": "918c4878481386c7108c6905850f49a9e9b24abea32ec21be611636c231163a7",
+    "url": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.918c4878481386c7108c.png"
   },
   "/component-previews/pricing-chart-arrow-transition.jpg": {
     "sha256": "806a12dc8cdd185e79e5f08de07ddda0ce12a554cb30dcb14d3c3f60600f9c2a",
@@ -5946,6 +5996,26 @@
     "frames": 37,
     "sha256": "7e70bd15338b82cbbdd24f2e976023dcee8614bc97cb2b820e96830751d992c7",
     "url": "https://media.betterframes.dev/component-previews/split-screen-profile-card.7e70bd15338b82cbbdd2.mp4"
+  },
+  "/component-previews/spoken-correction-to-chat-draft.mp4": {
+    "fps": 30.0,
+    "frames": 184,
+    "sha256": "4a4739c9c2b670dd18bd8f592ae874a60225b8b8787dcc840ca6c2d5b36d879d",
+    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.4a4739c9c2b670dd18bd.mp4"
+  },
+  "/component-previews/spoken-correction-to-chat-draft.png": {
+    "sha256": "e752325c6ad02636739e63695fae340537b317d8967ade40a2b4b63199c17b2f",
+    "url": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.e752325c6ad02636739e.png"
+  },
+  "/component-previews/spoken-ordinals-to-agenda-bullets.mp4": {
+    "fps": 30.0,
+    "frames": 319,
+    "sha256": "2c117632b58a8038276d3c2b304e32512917f48130285217bd62310616c0608c",
+    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.2c117632b58a8038276d.mp4"
+  },
+  "/component-previews/spoken-ordinals-to-agenda-bullets.png": {
+    "sha256": "517f789dace7c9a54a5788dc17859e8e83cb6f64b9844dcd45cb56e1fd878303",
+    "url": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.517f789dace7c9a54a57.png"
   },
   "/component-previews/stacked-feature-headlines.jpg": {
     "sha256": "c26db7c558bc8febb9dcf2c0d954015610f603af091fbcb4e572f8845e2d48f2",

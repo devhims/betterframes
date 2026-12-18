@@ -464,5 +464,12 @@
   "threaded-request-correction": "pro",
   "reaction-to-review-receipt": "pro",
   "mention-verb-sendoff": "pro",
-  "notification-focus-switch": "pro"
+  "notification-focus-switch": "pro",
+  "expanding-window-reveal": "pro",
+  "pressed-key-to-listening-capsule": "pro",
+  "dictated-fragments-to-reply-draft": "pro",
+  "spoken-correction-to-chat-draft": "pro",
+  "spoken-ordinals-to-agenda-bullets": "pro",
+  "listening-capsule-signoff": "pro",
+  "live-transcript-overlay": "pro"
 }

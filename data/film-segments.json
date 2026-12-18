@@ -1969,5 +1969,136 @@
         "note": "Hold the existing garden after the composer clears."
       }
     ]
+  },
+  "XM7bvYF7Kyk": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0,
+        "end": 5.266666666666667,
+        "name": "Expanding Window Reveal",
+        "decision": "Built",
+        "note": "The rounded aperture races ahead of the slow desktop push. Replace the chat footage and both moves remain.",
+        "preview": "/components/expanding-window-reveal/",
+        "pick": true,
+        "editorialUse": "Reveal a desktop recording through a rounded aperture that grows faster than the screen inside it",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 5.266666666666667,
+        "end": 6.933333333333334,
+        "name": "Editing a reply",
+        "decision": "Skip",
+        "note": "The cursor moves inside a captured email. The cut and deletion carry the story. Keep the recording."
+      },
+      {
+        "start": 6.933333333333334,
+        "end": 7.933333333333334,
+        "name": "Asking for help",
+        "decision": "Skip",
+        "note": "The question depends on the specific assistant thread. The switch is a straight cut."
+      },
+      {
+        "start": 7.933333333333334,
+        "end": 8.833333333333334,
+        "name": "Rewriting the message",
+        "decision": "Skip",
+        "note": "The long paragraph replaces the short reply in a hard cut. Record the actual text edit."
+      },
+      {
+        "start": 8.833333333333334,
+        "end": 9.966666666666667,
+        "name": "Returning to the assistant",
+        "decision": "Skip",
+        "note": "An ordinary follow-up in the same thread. Preserve the capture and its cursor."
+      },
+      {
+        "start": 9.966666666666667,
+        "end": 11.566666666666666,
+        "name": "Waiting on the empty email",
+        "decision": "Skip",
+        "note": "The hold depends on the missing reply. Only the insertion point blinks."
+      },
+      {
+        "start": 11.566666666666666,
+        "end": 12.833333333333334,
+        "name": "Why?",
+        "decision": "Skip",
+        "note": "A short opacity fade on a centered question. Its purpose comes from the narration and pause."
+      },
+      {
+        "start": 12.833333333333334,
+        "end": 16.566666666666666,
+        "name": "Pressed Key to Listening Capsule",
+        "decision": "Built",
+        "note": "The shortcut and mail split apart. The camera dives past Send to four dots, then the live waveform. The last 25 frames overlap the next shot.",
+        "preview": "/components/pressed-key-to-listening-capsule/",
+        "pick": true,
+        "editorialUse": "Show a single physical shortcut arming a separate listening indicator",
+        "closestMatch": "Hold to Record a Field Memo"
+      },
+      {
+        "start": 15.733333333333333,
+        "end": 22.1,
+        "name": "Raw Speech to Polished Writing",
+        "decision": "Built",
+        "note": "Read the hesitation in the transcript, then watch only the polished reply appear. Supply an independent draft or omit the greeting and signature.",
+        "preview": "/components/dictated-fragments-to-reply-draft/",
+        "pick": true,
+        "editorialUse": "Turn a hesitant voice note into a polished email or unsigned update",
+        "closestMatch": "Context to Draft"
+      },
+      {
+        "start": 22.1,
+        "end": 28.233333333333334,
+        "name": "Spoken Self-Correction",
+        "decision": "Built",
+        "note": "Both proposals appear in the transcript. Only the revision reaches the composer. Change the suffix to correct a quantity or destination.",
+        "preview": "/components/spoken-correction-to-chat-draft/",
+        "pick": true,
+        "editorialUse": "Correct a destination or quantity mid-sentence and keep only the revision in the draft",
+        "closestMatch": "Inline Letter Edit"
+      },
+      {
+        "start": 22.433333333333334,
+        "end": 28.1,
+        "name": "Live Transcript Overlay",
+        "decision": "Built",
+        "note": "Watch the transcript below the chat, then the change from waveform to dots. The standalone overlay centers these elements at twice the size. Set y to 670 and scale to 1 for the original placement.",
+        "preview": "/components/live-transcript-overlay/",
+        "pick": true,
+        "editorialUse": "Show speech becoming text over a recording of a scheduling app or code editor",
+        "closestMatch": "Voice Request Title"
+      },
+      {
+        "start": 28.233333333333334,
+        "end": 38.86666666666667,
+        "name": "Speech to Structured Content",
+        "decision": "Built",
+        "note": "The spoken ordinals disappear as the heading and items arrive. Try numbered steps or a checklist with a different stagger.",
+        "preview": "/components/spoken-ordinals-to-agenda-bullets/",
+        "pick": true,
+        "editorialUse": "Turn a spoken plan into bullets, numbered steps or a checklist",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 38.86666666666667,
+        "end": 39.06666666666667,
+        "name": "Dissolve into plum",
+        "decision": "Skip",
+        "note": "Six frames dissolve the document into the closing title. Use a standard crossfade."
+      },
+      {
+        "start": 39.06666666666667,
+        "end": 46.5,
+        "name": "Listening Capsule Signoff",
+        "decision": "Built",
+        "note": "The waveform slides to recenter three lines of different widths. Words leave in sequence and the small offer badge fades in last.",
+        "preview": "/components/listening-capsule-signoff/",
+        "pick": true,
+        "editorialUse": "Carry a voice indicator through a product name, promise and closing line",
+        "closestMatch": "Word-by-Word Headline Reveal"
+      }
+    ]
   }
 }
