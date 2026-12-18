@@ -31509,10 +31509,10 @@
       "fps": 30,
       "frames": 158,
       "posterFrame": 49,
-      "poster": "https://media.betterframes.dev/component-previews/expanding-window-reveal.516089c2d3b1f6161b9d.png",
+      "poster": "https://media.betterframes.dev/component-previews/expanding-window-reveal.d48906b9903ef01031a3.png",
       "preview": "/components/expanding-window-reveal/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/expanding-window-reveal.adfe4cc3916bcba097d8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-window-reveal.b9c406eaaf825927b0ec.mp4",
       "useCases": [
         "Reveal a desktop recording through a rounded aperture that grows faster than the screen inside it"
       ]
@@ -31578,10 +31578,10 @@
       "fps": 30,
       "frames": 112,
       "posterFrame": 53,
-      "poster": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.918c4878481386c7108c.png",
+      "poster": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.dabc9470bc744fc91928.png",
       "preview": "/components/pressed-key-to-listening-capsule/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.bd1573b70d83733c8fd1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pressed-key-to-listening-capsule.458382df0dca11708615.mp4",
       "useCases": [
         "Show a single physical shortcut arming a separate listening indicator"
       ]
@@ -31644,10 +31644,10 @@
       "fps": 30,
       "frames": 191,
       "posterFrame": 179,
-      "poster": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.2858aaa638aedda51aa6.png",
+      "poster": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.3547eee9d4a7b4bc8804.png",
       "preview": "/components/dictated-fragments-to-reply-draft/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.3043eba214d7be7e81ef.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/dictated-fragments-to-reply-draft.f7c32a033594e1a90789.mp4",
       "useCases": [
         "Turn a hesitant voice note into a polished email or unsigned update"
       ]
@@ -31710,10 +31710,10 @@
       "fps": 30,
       "frames": 184,
       "posterFrame": 169,
-      "poster": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.e752325c6ad02636739e.png",
+      "poster": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.1f9a20034877eaed0777.png",
       "preview": "/components/spoken-correction-to-chat-draft/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.4a4739c9c2b670dd18bd.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spoken-correction-to-chat-draft.d249c4691b1624bfe527.mp4",
       "useCases": [
         "Correct a destination or quantity mid-sentence and keep only the revision in the draft"
       ]
@@ -31776,10 +31776,10 @@
       "fps": 30,
       "frames": 319,
       "posterFrame": 295,
-      "poster": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.517f789dace7c9a54a57.png",
+      "poster": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.0d26005927f16e16e689.png",
       "preview": "/components/spoken-ordinals-to-agenda-bullets/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.2c117632b58a8038276d.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spoken-ordinals-to-agenda-bullets.d721de521ad024271ed7.mp4",
       "useCases": [
         "Turn a spoken plan into bullets, numbered steps or a checklist"
       ]
@@ -31842,10 +31842,10 @@
       "fps": 30,
       "frames": 223,
       "posterFrame": 123,
-      "poster": "https://media.betterframes.dev/component-previews/listening-capsule-signoff.592d167eddf4e6a91770.png",
+      "poster": "https://media.betterframes.dev/component-previews/listening-capsule-signoff.00136b39c7154c8778b7.png",
       "preview": "/components/listening-capsule-signoff/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/listening-capsule-signoff.2d02ec2c2dd1451b8dfe.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/listening-capsule-signoff.b1102796be89d96dca09.mp4",
       "useCases": [
         "Carry a voice indicator through a product name, promise and closing line"
       ]
@@ -31908,10 +31908,10 @@
       "fps": 30,
       "frames": 170,
       "posterFrame": 124,
-      "poster": "https://media.betterframes.dev/component-previews/live-transcript-overlay.bc3244b45386ffcd57ec.png",
+      "poster": "https://media.betterframes.dev/component-previews/live-transcript-overlay.ff5dd6491ae4f04936b9.png",
       "preview": "/components/live-transcript-overlay/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/live-transcript-overlay.635634622f5d8183ba9b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/live-transcript-overlay.3e30c3a958efc16c2058.mp4",
       "useCases": [
         "Show speech becoming text over a recording of a scheduling app or code editor"
       ]
