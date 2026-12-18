@@ -19662,10 +19662,10 @@
       "fps": 30,
       "frames": 162,
       "posterFrame": 105,
-      "poster": "https://media.betterframes.dev/component-previews/animated-code-editor.464c92143dd31a79e917.jpg",
+      "poster": "https://media.betterframes.dev/component-previews/animated-code-editor.d2017a0dedc783cea274.jpg",
       "preview": "/components/animated-code-editor/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/animated-code-editor.3c8bfcf1311331a5c189.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/animated-code-editor.4647f6395042e3785ed5.mp4",
       "placeholderImages": true,
       "useCases": [
         "Show code turning into visual output"
@@ -19735,10 +19735,10 @@
       "fps": 30,
       "frames": 165,
       "posterFrame": 107,
-      "poster": "https://media.betterframes.dev/component-previews/branching-context-tree.91c6b872eda863fe6bcb.jpg",
+      "poster": "https://media.betterframes.dev/component-previews/branching-context-tree.28bd94778930fba727d8.jpg",
       "preview": "/components/branching-context-tree/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/branching-context-tree.4844b5faee3f2c695828.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/branching-context-tree.6c48e0ba2735fc70d9de.mp4",
       "placeholderImages": true,
       "useCases": [
         "Explain how pieces of context branch from one idea"
