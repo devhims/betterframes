@@ -3287,5 +3287,100 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "title-to-browser-sketch": {
+    "props": {
+      "ink": "string",
+      "screen": "string",
+      "rim": "string",
+      "bar": "string",
+      "accent": "string",
+      "title": "string",
+      "profile": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "site-permission-scope-picker": {
+    "props": {
+      "ink": "string",
+      "card": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "tint": "string",
+      "assistant": "string",
+      "host": "string",
+      "site": "string",
+      "action": "string",
+      "current": "string",
+      "choice": "string",
+      "choices": "{ once: string; decline: string; site: string; }",
+      "receipt": "string",
+      "blocked": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "receipts-into-budget-rows": {
+    "props": {
+      "ink": "string",
+      "card": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "tint": "string",
+      "assistant": "string",
+      "title": "string",
+      "unit": "string",
+      "budgetCents": "number",
+      "rows": "({ id: string; label: string; cents: number; note: string; } | { id: string; label: string; cents: null; note: string; } | { id: string; label: string; cents: number; note?: undefined; })[]",
+      "receipts": "({ line: string; vendor: string; cents: number; items: { label: string; cents: number; }[]; } | { line: string; vendor: string; cents: number; items?: undefined; })[]",
+      "sourceLabel": "string",
+      "sheetLabel": "string",
+      "groups": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "reviewed-ledger-to-sent-update": {
+    "props": {
+      "ink": "string",
+      "card": "string",
+      "muted": "string",
+      "line": "string",
+      "accent": "string",
+      "tint": "string",
+      "assistant": "string",
+      "title": "string",
+      "unit": "string",
+      "budgetCents": "number",
+      "rows": "({ id: string; label: string; cents: number; note: string; } | { id: string; label: string; cents: null; note: string; } | { id: string; label: string; cents: number; note?: undefined; })[]",
+      "receipts": "({ line: string; vendor: string; cents: number; items: { label: string; cents: number; }[]; } | { line: string; vendor: string; cents: number; items?: undefined; })[]",
+      "to": "string",
+      "subject": "string",
+      "reviewer": "string",
+      "review": "string",
+      "send": "string",
+      "sent": "string",
+      "approved": "boolean",
+      "greeting": "string",
+      "options": "string[]",
+      "closing": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

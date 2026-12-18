@@ -2231,5 +2231,112 @@
         "note": "The publisher’s own logo and wordmark close the film."
       }
     ]
+  },
+  "IypXvHej9eY": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0,
+        "end": 6.006,
+        "name": "Title to Browser Sketch",
+        "decision": "Built",
+        "note": "Three words lift into place. A pen draws the screen and pointer, then pulls the browser into the shot. Watch the small extension mark appear as the pointer leaves.",
+        "preview": "/components/title-to-browser-sketch/",
+        "pick": true,
+        "editorialUse": "Introduce a browser tool and lead directly into its demo",
+        "closestMatch": "Masked Text Reveal"
+      },
+      {
+        "start": 6.006,
+        "end": 9.759749999999999,
+        "name": "Open the assistant beside the document",
+        "decision": "Skip",
+        "note": "Keep the recording of opening the extension beside the plan. The placement of the toolbar button explains where to start."
+      },
+      {
+        "start": 9.759749999999999,
+        "end": 15.640624999999998,
+        "name": "Enter the renovation brief and read the plan",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response covers the long request and acknowledgment.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 15.640624999999998,
+        "end": 20.02,
+        "name": "Read a document and summarize missing evidence",
+        "decision": "Reuse",
+        "note": "Document Summary and Status covers the visible read and source notes.",
+        "preview": "https://media.betterframes.dev/component-previews/document-summary-and-status.02f2ff86ad76db35c3c7.mp4"
+      },
+      {
+        "start": 20.02,
+        "end": 24.065708333333333,
+        "name": "Site Permission Scope Picker",
+        "decision": "Built",
+        "note": "The activity marker lifts as the permission card slides up. Ink circles the scope before the hand presses it. The browser pulls back as the card drops.",
+        "preview": "/components/site-permission-scope-picker/",
+        "pick": true,
+        "editorialUse": "Show which site and duration a reader authorizes before another workspace opens",
+        "closestMatch": "Connection Approval Sequence"
+      },
+      {
+        "start": 24.065708333333333,
+        "end": 34.576208333333334,
+        "name": "Search the inbox and open the matching invoice",
+        "decision": "Skip",
+        "note": "Keep the actual inbox query, search results and invoice navigation together so viewers can follow the evidence."
+      },
+      {
+        "start": 34.576208333333334,
+        "end": 43.668625,
+        "name": "Receipts into Budget Rows",
+        "decision": "Built",
+        "note": "Follow a circled invoice total through the sidebar into two highlighted sheet cells. The balance changes after each entry. A pen circles the result before the camera pulls back.",
+        "preview": "/components/receipts-into-budget-rows/",
+        "pick": true,
+        "editorialUse": "Carry amounts from vendor receipts to the right missing costs and calculate a remaining balance",
+        "closestMatch": "Research Ledger to Saved Report"
+      },
+      {
+        "start": 43.668625,
+        "end": 46.671625,
+        "name": "Return from the cost sheet to draft a summary",
+        "decision": "Skip",
+        "note": "Keep the switch back to mail in the recording. It establishes which tab the assistant is using before the draft opens."
+      },
+      {
+        "start": 46.671625,
+        "end": 57.39066666666666,
+        "name": "Reviewed Ledger to Sent Update",
+        "decision": "Built",
+        "note": "The composer rises over the inbox. Ink follows the address, subject and pasted paragraphs. A hand reviews the figures and presses Send. An incomplete or unapproved draft stays open.",
+        "preview": "/components/reviewed-ledger-to-sent-update/",
+        "pick": true,
+        "editorialUse": "Turn a reconciled event budget into a reviewed message for the organizing team",
+        "closestMatch": "Context to Draft"
+      },
+      {
+        "start": 57.39066666666666,
+        "end": 60.518791666666665,
+        "name": "See the returned inbox and completion",
+        "decision": "Skip",
+        "note": "The returned inbox and the completion message confirm this particular action. Keep them with the recording."
+      },
+      {
+        "start": 60.518791666666665,
+        "end": 74.074,
+        "name": "Reveal three browser safeguards",
+        "decision": "Skip",
+        "note": "The three illustrated safeguards explain this extension’s specific controls. Keep the illustrations and their labels in the film."
+      },
+      {
+        "start": 74.074,
+        "end": 78.91216666666666,
+        "name": "Publisher signature",
+        "decision": "Skip",
+        "note": "The closing emblem and wordmark are publisher identity artwork."
+      }
+    ]
   }
 }

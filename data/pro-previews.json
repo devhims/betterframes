@@ -13656,5 +13656,259 @@
     "useCases": [
       "Show teammates reacting to a shared decision over a title or screen recording"
     ]
+  },
+  {
+    "id": "title-to-browser-sketch",
+    "name": "Title to Browser Sketch",
+    "type": "Opening title",
+    "category": "Kinetic Typography",
+    "description": "A title rises word by word. A loose ink stroke turns into a monitor and pointer, then the pointer pulls a browser into view.",
+    "tags": [
+      "editable product demo",
+      "browser sketch",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 0,
+      "endFrame": 143,
+      "startSeconds": 0,
+      "endSeconds": 6.006,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 0,
+        "endFrame": 143,
+        "startSeconds": 0,
+        "endSeconds": 6.006,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Serif title",
+      "Hand-drawn monitor"
+    ],
+    "motion": [
+      "Rise",
+      "Sketch",
+      "Pull"
+    ],
+    "roles": [
+      "Opening title"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 144,
+    "posterFrame": 88,
+    "poster": "/component-previews/title-to-browser-sketch.png",
+    "preview": "/components/title-to-browser-sketch/",
+    "tier": "pro",
+    "clip": "/component-previews/title-to-browser-sketch.mp4",
+    "useCases": [
+      "Turn the name of a browser tool into a hand-drawn desktop and pull the cursor into the demo"
+    ]
+  },
+  {
+    "id": "site-permission-scope-picker",
+    "name": "Site Permission Scope Picker",
+    "type": "Permission selection",
+    "category": "Product UI & Devices",
+    "description": "A permission card rises inside the assistant panel. A pen circles the scope and a reviewer chooses it before the browser pulls back.",
+    "tags": [
+      "editable product demo",
+      "permission selection",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 480,
+      "endFrame": 576,
+      "startSeconds": 20.02,
+      "endSeconds": 24.065708333333333,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 480,
+        "endFrame": 576,
+        "startSeconds": 20.02,
+        "endSeconds": 24.065708333333333,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Scope choices",
+      "Site receipt"
+    ],
+    "motion": [
+      "Open",
+      "Select",
+      "Confirm"
+    ],
+    "roles": [
+      "Permission selection"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 97,
+    "posterFrame": 58,
+    "poster": "/component-previews/site-permission-scope-picker.png",
+    "preview": "/components/site-permission-scope-picker/",
+    "tier": "pro",
+    "clip": "/component-previews/site-permission-scope-picker.mp4",
+    "useCases": [
+      "Show which site and duration a reader authorizes before another workspace opens"
+    ]
+  },
+  {
+    "id": "receipts-into-budget-rows",
+    "name": "Receipts into Budget Rows",
+    "type": "Receipt reconciliation",
+    "category": "Data & Proof",
+    "description": "A circled invoice moves into a cost sheet. The camera follows two missing amounts and the remaining balance before returning to the assistant.",
+    "tags": [
+      "editable product demo",
+      "receipt reconciliation",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 829,
+      "endFrame": 1046,
+      "startSeconds": 34.576208333333334,
+      "endSeconds": 43.668625,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 829,
+        "endFrame": 1046,
+        "startSeconds": 34.576208333333334,
+        "endSeconds": 43.668625,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Receipt amount",
+      "Missing costs",
+      "Reconciled balance"
+    ],
+    "motion": [
+      "Read",
+      "Fill",
+      "Recalculate"
+    ],
+    "roles": [
+      "Receipt reconciliation"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 218,
+    "posterFrame": 173,
+    "poster": "/component-previews/receipts-into-budget-rows.png",
+    "preview": "/components/receipts-into-budget-rows/",
+    "tier": "pro",
+    "clip": "/component-previews/receipts-into-budget-rows.mp4",
+    "useCases": [
+      "Carry amounts from vendor receipts to the right missing costs and calculate a remaining balance"
+    ]
+  },
+  {
+    "id": "reviewed-ledger-to-sent-update",
+    "name": "Reviewed Ledger to Sent Update",
+    "type": "Reviewed draft",
+    "category": "Agents & Prompts",
+    "description": "A draft slides up over the inbox. The assistant enters the recipient, subject and reconciled figures. A reviewer checks the message and sends it only when the costs are complete.",
+    "tags": [
+      "editable product demo",
+      "reviewed draft",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 1119,
+      "endFrame": 1375,
+      "startSeconds": 46.671625,
+      "endSeconds": 57.39066666666666,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 1119,
+        "endFrame": 1375,
+        "startSeconds": 46.671625,
+        "endSeconds": 57.39066666666666,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Draft fields",
+      "Budget totals",
+      "Send receipt"
+    ],
+    "motion": [
+      "Compose",
+      "Review",
+      "Send"
+    ],
+    "roles": [
+      "Reviewed draft"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 257,
+    "posterFrame": 146,
+    "poster": "/component-previews/reviewed-ledger-to-sent-update.png",
+    "preview": "/components/reviewed-ledger-to-sent-update/",
+    "tier": "pro",
+    "clip": "/component-previews/reviewed-ledger-to-sent-update.mp4",
+    "useCases": [
+      "Turn a reconciled event budget into a reviewed message for the organizing team"
+    ]
   }
 ]

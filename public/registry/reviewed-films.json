@@ -995,5 +995,18 @@
       "diagram-evidence-split-view",
       "cli-install-end-card"
     ]
+  },
+  {
+    "id": "IypXvHej9eY",
+    "title": "Claude for Chrome brings AI where you’re already working",
+    "company": "Anthropic",
+    "page": "/films/IypXvHej9eY/",
+    "scope": "Source shot review",
+    "components": [
+      "title-to-browser-sketch",
+      "site-permission-scope-picker",
+      "receipts-into-budget-rows",
+      "reviewed-ledger-to-sent-update"
+    ]
   }
 ]
