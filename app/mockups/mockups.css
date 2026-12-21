@@ -1,8 +1,7 @@
 /* Better Frames catalog, navigation and design studies. */
 
 .mk {
-  --sans: 'Geist Variable', system-ui, sans-serif;
-  --mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --mono: 'Geist Mono Variable', 'Geist Mono Fallback', ui-monospace, monospace;
   --subtle: light-dark(#fafafa, #111111);
   --line-strong: light-dark(#d4d4d4, #3a3a3a);
   font-family: var(--sans);
@@ -406,7 +405,7 @@
 /* Public pages share the catalog typography and its dark studio palette. */
 :root:has(.mk-live) {
   color-scheme: dark;
-  --body: 'Geist Variable', system-ui, sans-serif;
+  --body: var(--sans);
   --display: var(--body);
 }
 .mk-live { --body: var(--sans); --display: var(--sans); }
