@@ -14147,7 +14147,8 @@
       "name roll"
     ],
     "roles": [
-      "Headline split and name roll"
+      "Headline split and name roll",
+      "Transition"
     ],
     "format": "canvas",
     "fps": 30,
@@ -14208,7 +14209,8 @@
       "Claim confirmation"
     ],
     "roles": [
-      "Claim confirmation"
+      "Claim confirmation",
+      "Transition"
     ],
     "format": "canvas",
     "fps": 30,
@@ -14331,7 +14333,8 @@
       "Thumbnail fan-out"
     ],
     "roles": [
-      "Thumbnail fan-out"
+      "Thumbnail fan-out",
+      "Transition"
     ],
     "format": "canvas",
     "fps": 30,
@@ -14392,7 +14395,8 @@
       "Answer expansion"
     ],
     "roles": [
-      "Answer expansion"
+      "Answer expansion",
+      "Transition"
     ],
     "format": "canvas",
     "fps": 30,
@@ -14514,7 +14518,8 @@
       "Dashboard reflow"
     ],
     "roles": [
-      "Dashboard reflow"
+      "Dashboard reflow",
+      "Transition"
     ],
     "format": "canvas",
     "fps": 30,

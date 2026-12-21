@@ -22,7 +22,8 @@
       ],
       "roles": [
         "Feature demo",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "motion": [
         "Cursor movement",
@@ -294,7 +295,8 @@
         "Text reveal"
       ],
       "roles": [
-        "Feature demo"
+        "Feature demo",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -428,7 +430,8 @@
       ],
       "roles": [
         "Feature demo",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -857,7 +860,8 @@
         "Scale"
       ],
       "roles": [
-        "Developer workflow"
+        "Developer workflow",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -1004,7 +1008,8 @@
         "Stagger"
       ],
       "roles": [
-        "Gallery showcase"
+        "Gallery showcase",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -1463,7 +1468,8 @@
       ],
       "roles": [
         "Opening title",
-        "Product reveal"
+        "Product reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -1563,7 +1569,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "motion": [
         "Slide"
@@ -1797,7 +1804,8 @@
         "Soft lighting"
       ],
       "roles": [
-        "Status feedback"
+        "Status feedback",
+        "Transition"
       ],
       "motion": [
         "Expand"
@@ -2000,7 +2008,8 @@
         "Panel reveal"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -2212,7 +2221,8 @@
       ],
       "roles": [
         "Feature demo",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/ai-prompt-and-response.8ec867a510021b6175d2.mp4",
@@ -2336,7 +2346,8 @@
         "Restrained"
       ],
       "roles": [
-        "Status feedback"
+        "Status feedback",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/deployment-status-card.e3696eaa6cf0dd04f01a.mp4",
@@ -2975,7 +2986,8 @@
         "Light UI"
       ],
       "roles": [
-        "Product reveal"
+        "Product reveal",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -3396,7 +3408,8 @@
         "Photographic"
       ],
       "roles": [
-        "Gallery showcase"
+        "Gallery showcase",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/image-gallery-focus.63134383e2be0a1bd1b0.mp4",
@@ -4462,7 +4475,8 @@
         "Photographic"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/thumbnail-to-fullscreen-transition.551bcd53dc3e31c0c79e.mp4",
@@ -4586,7 +4600,8 @@
         "Minimal"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/save-to-collection-animation.b3a961e66139bc61b847.mp4",
@@ -5464,7 +5479,8 @@
         "Panel reveal"
       ],
       "roles": [
-        "Developer workflow"
+        "Developer workflow",
+        "Transition"
       ],
       "format": "react",
       "edition": "Standalone adaptation",
@@ -7560,7 +7576,8 @@
         "Restrained"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/checkout-confirmation-card.a9de7a902d6578ba55c0.mp4",
@@ -7965,7 +7982,8 @@
         "Restrained"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/workspace-creation-dialog.630fd528807d141d39de.mp4",
@@ -8378,7 +8396,8 @@
         "Bold typography"
       ],
       "roles": [
-        "Product showcase"
+        "Product showcase",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/product-detail-zoom.e6dc0f9c7957d5b1f365.mp4",
@@ -8487,7 +8506,8 @@
         "Technical"
       ],
       "roles": [
-        "Proof point"
+        "Proof point",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/receipt-scan-animation.c4bfccf8b9ee3695d87c.mp4",
@@ -8765,7 +8785,8 @@
         "Pixel art"
       ],
       "roles": [
-        "Brand reveal"
+        "Brand reveal",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/3d-voxel-logo-assembly.b8ab855472fde7118a6c.mp4",
@@ -8928,7 +8949,8 @@
         "Wipe"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "edition": "Preset family",
@@ -9222,7 +9244,8 @@
         "Playful"
       ],
       "roles": [
-        "Section title"
+        "Section title",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -9551,7 +9574,8 @@
         "Color shift"
       ],
       "roles": [
-        "Product showcase"
+        "Product showcase",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source-themed primitive",
@@ -9841,7 +9865,8 @@
         "Gradient"
       ],
       "roles": [
-        "Problem statement"
+        "Problem statement",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/multistep-headline-reveal.e006bb45a4bd5f8bfa7f.mp4",
@@ -11383,7 +11408,8 @@
         "Dark background"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/codex-chat-submission.3425f63cebed44cecaec.mp4",
@@ -11474,7 +11500,8 @@
         "Photographic"
       ],
       "roles": [
-        "Developer workflow"
+        "Developer workflow",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -11825,7 +11852,8 @@
         "Photographic"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/media-library-navigation.f08dbc3969a72ecc6622.mp4",
@@ -12526,7 +12554,8 @@
         "Rotation"
       ],
       "roles": [
-        "Product reveal"
+        "Product reveal",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source-motion reconstruction",
@@ -14092,7 +14121,8 @@
         "Bold typography"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/bookkeeping-integration-title.b9c77f56d229662b2193.mp4",
@@ -15893,7 +15923,8 @@
         "Dashboard"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/prospect-detail-drawer.c23655841b009d2f08ce.mp4",
@@ -17129,7 +17160,8 @@
         "Light UI"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -19592,7 +19624,8 @@
         "Light UI"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/poster-design-prompt.325f9111bb331e8b510d.mp4",
@@ -19829,7 +19862,8 @@
         "Photographic"
       ],
       "roles": [
-        "Section title"
+        "Section title",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/sky-headline-sequence.ef3ed46b68eccaa457e2.mp4",
@@ -21240,7 +21274,8 @@
       ],
       "roles": [
         "Brand reveal",
-        "End card"
+        "End card",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/daily-usage-offer-to-logo.660211925c79acfa027a.mp4",
@@ -21445,7 +21480,8 @@
         "Highlight"
       ],
       "roles": [
-        "Explainer"
+        "Explainer",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source-motion reconstruction",
@@ -21880,7 +21916,8 @@
         "Minimal"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/pricing-chart-arrow-transition.13c94dc4fc3c797df2fa.mp4",
@@ -22528,7 +22565,8 @@
         "Pixel art"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/pixel-wipe-logo-reveal.2343615cb67b2ffbae4c.mp4",
@@ -22739,7 +22777,8 @@
         "Camera zoom"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "edition": "Standalone adaptation",
@@ -24316,7 +24355,8 @@
         "Scale"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source styling",
@@ -24604,7 +24644,8 @@
         "Panel reveal"
       ],
       "roles": [
-        "Product showcase"
+        "Product showcase",
+        "Transition"
       ],
       "format": "react",
       "fps": 30,
@@ -24638,7 +24679,8 @@
         "Line draw"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "fps": 30,
@@ -24673,7 +24715,8 @@
         "Scale"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "fps": 30,
@@ -24771,7 +24814,8 @@
         "Slide"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -24859,7 +24903,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Loading state"
+        "Loading state",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -24925,7 +24970,8 @@
         "Layout transition"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -24992,7 +25038,8 @@
         "Typewriter"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -25118,7 +25165,8 @@
         "Expand"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -25291,7 +25339,8 @@
       ],
       "roles": [
         "Explainer",
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -25431,7 +25480,8 @@
         "Expand"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -25567,7 +25617,8 @@
       ],
       "roles": [
         "Workflow step",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -25659,7 +25710,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Explainer"
+        "Explainer",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -26005,7 +26057,8 @@
         "Zoom"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -26129,7 +26182,8 @@
         "Icon sequence"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -26401,7 +26455,8 @@
       ],
       "roles": [
         "Feature demo",
-        "Explainer"
+        "Explainer",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -26829,7 +26884,8 @@
         "Color change"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -27021,7 +27077,8 @@
         "Fade"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -27085,7 +27142,8 @@
         "Scale"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -27145,7 +27203,8 @@
         "Iris wipe"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -27771,7 +27830,8 @@
         "Hold"
       ],
       "roles": [
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 59.94005994005994,
@@ -27840,7 +27900,8 @@
         "Point"
       ],
       "roles": [
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -28046,7 +28107,8 @@
         "Scale"
       ],
       "roles": [
-        "Scene"
+        "Scene",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -28492,7 +28554,8 @@
         "Check"
       ],
       "roles": [
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -29313,7 +29376,8 @@
       "roles": [
         "Scene",
         "Site builder",
-        "Landing page"
+        "Landing page",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -29536,7 +29600,8 @@
         "CMS binding",
         "Page reveal",
         "Scene",
-        "Site builder"
+        "Site builder",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30050,7 +30115,8 @@
       ],
       "roles": [
         "Analytics dashboard",
-        "Scene"
+        "Scene",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30122,7 +30188,8 @@
       ],
       "roles": [
         "Chat answer",
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30188,7 +30255,8 @@
       ],
       "roles": [
         "Feature reveal",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30321,7 +30389,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30414,7 +30483,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30592,7 +30662,8 @@
       ],
       "roles": [
         "Outro",
-        "Brand reveal"
+        "Brand reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30857,7 +30928,8 @@
       ],
       "roles": [
         "Workflow",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30923,7 +30995,8 @@
       ],
       "roles": [
         "Feature reveal",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "placeholderImages": true,
@@ -31059,7 +31132,8 @@
       ],
       "roles": [
         "Workflow",
-        "Data visualization"
+        "Data visualization",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -31191,7 +31265,8 @@
         "Send"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31257,7 +31332,8 @@
       ],
       "roles": [
         "End card",
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31325,7 +31401,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Workflow"
+        "Workflow",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31392,7 +31469,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Workflow"
+        "Workflow",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31522,7 +31600,8 @@
         "Push in"
       ],
       "roles": [
-        "Screen reveal"
+        "Screen reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31590,7 +31669,8 @@
         "Pull back"
       ],
       "roles": [
-        "Keyboard gesture"
+        "Keyboard gesture",
+        "Transition"
       ],
       "format": "canvas",
       "placeholderImages": true,
@@ -31657,7 +31737,8 @@
         "Sign"
       ],
       "roles": [
-        "Email dictation"
+        "Email dictation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31723,7 +31804,8 @@
         "Draft"
       ],
       "roles": [
-        "In-line speech correction"
+        "In-line speech correction",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31789,7 +31871,8 @@
         "Reveal"
       ],
       "roles": [
-        "Structured dictation"
+        "Structured dictation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31855,7 +31938,8 @@
         "Sign off"
       ],
       "roles": [
-        "Closing title"
+        "Closing title",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31985,7 +32069,8 @@
         "Pop"
       ],
       "roles": [
-        "Release opener"
+        "Release opener",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -32177,7 +32262,8 @@
         "Total"
       ],
       "roles": [
-        "Worksheet generation"
+        "Worksheet generation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -32241,7 +32327,8 @@
         "Scroll"
       ],
       "roles": [
-        "Data storytelling"
+        "Data storytelling",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -32371,7 +32458,8 @@
         "Pull"
       ],
       "roles": [
-        "Opening title"
+        "Opening title",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32434,7 +32522,8 @@
         "Confirm"
       ],
       "roles": [
-        "Permission selection"
+        "Permission selection",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32498,7 +32587,8 @@
         "Recalculate"
       ],
       "roles": [
-        "Receipt reconciliation"
+        "Receipt reconciliation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32562,7 +32652,8 @@
         "Send"
       ],
       "roles": [
-        "Reviewed draft"
+        "Reviewed draft",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32626,7 +32717,8 @@
         "Pan"
       ],
       "roles": [
-        "Extension launch"
+        "Extension launch",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32812,7 +32904,8 @@
         "name roll"
       ],
       "roles": [
-        "Headline split and name roll"
+        "Headline split and name roll",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -32873,7 +32966,8 @@
         "Claim confirmation"
       ],
       "roles": [
-        "Claim confirmation"
+        "Claim confirmation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -32996,7 +33090,8 @@
         "Thumbnail fan-out"
       ],
       "roles": [
-        "Thumbnail fan-out"
+        "Thumbnail fan-out",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -33057,7 +33152,8 @@
         "Answer expansion"
       ],
       "roles": [
-        "Answer expansion"
+        "Answer expansion",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -33179,7 +33275,8 @@
         "Dashboard reflow"
       ],
       "roles": [
-        "Dashboard reflow"
+        "Dashboard reflow",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,

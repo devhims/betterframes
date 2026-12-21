@@ -5,12 +5,14 @@ import previews from '../data/pro-previews.json' with {type:'json'};
 import recordedFilms from '../data/recorded-films.json' with {type:'json'};
 import brands from '../data/film-brands.json' with {type:'json'};
 import additional from '../data/additional-film-credits.json' with {type:'json'};
+import legacyTransitions from '../data/legacy-transition-roles.json' with {type:'json'};
 import editorialUses from '../data/component-use-cases.json' with {type:'json'};
 import {filmCompany, readFilmCatalog} from '../lib/film-credits.ts';
 import {canonicalComponentType} from '../lib/component-type.ts';
 import {publishedPreview} from '../lib/preview-media.ts';
 import {filmPresets} from '../lib/film-presets.ts';
 
+const transitionIds = new Set(legacyTransitions);
 const csv = new URL('../data/films.csv', import.meta.url);
 const byFilm = new Map((existsSync(csv) ? readFilmCatalog(csv) : []).map(row =>
   [new URL(row.youtube_url).searchParams.get('v'), {title:row.title, company:filmCompany(row)}]));
@@ -52,6 +54,13 @@ export function catalogComponents(existing, exported: ComponentEntry[] = preview
       id,name,tier,clip:publishedPreview(clip),...(frames && {frames}),...(source && {source}),
     }));
     components.splice(catalogPosition ?? components.length, 0, item);
+  }
+  // Preserve older role labels and make handoffs discoverable across both tiers.
+  for (const item of components) {
+    const roles = item.roles ?? [];
+    if ((roles.includes('Scene transition') || transitionIds.has(item.id)) && !roles.includes('Transition')) {
+      item.roles = [...roles, 'Transition'];
+    }
   }
   return components;
 }
