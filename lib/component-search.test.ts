@@ -123,7 +123,8 @@ test('legacy type labels reopen the combined filter', () => {
 test('the Transition role spans layout, input, content and scene changes without absorbing every reveal', () => {
   const results = search('', {role:'Transition'}).map(r => r.item.id);
   for (const id of ['rolling-name-insert','business-listing-to-claim-receipt','product-rows-to-shelf',
-    'shopping-answer-reveal','chart-to-profile-editor','historical-rows-to-forecast-sheet',
+    'shopping-answer-reveal','chart-to-profile-editor','product-arc-to-verification-badge',
+    'badge-to-wordmark','historical-rows-to-forecast-sheet',
     'badge-to-search-caret','tile-to-workspace','mosaic-pixel-transition']) {
     assert.ok(results.includes(id), id);
   }

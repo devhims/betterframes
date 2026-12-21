@@ -3203,6 +3203,16 @@
     "sha256": "d3258966a2d3833a15f6aa3779c0b4805dffd32f6a5e9dd042f0947f17a1fcc8",
     "url": "https://media.betterframes.dev/component-previews/badge-to-search-caret.d3258966a2d3833a15f6.png"
   },
+  "/component-previews/badge-to-wordmark.mp4": {
+    "fps": 30.0,
+    "frames": 84,
+    "sha256": "7f4a4353947ba5fd0de2385160ae737b055d6bfc5f63d42cef560e4c6d75ec7e",
+    "url": "https://media.betterframes.dev/component-previews/badge-to-wordmark.7f4a4353947ba5fd0de2.mp4"
+  },
+  "/component-previews/badge-to-wordmark.png": {
+    "sha256": "aeb49aebc02ec1945db876b789ec995e3d6d991b3c2e7b6e27a79db2dd2e6f5b",
+    "url": "https://media.betterframes.dev/component-previews/badge-to-wordmark.aeb49aebc02ec1945db8.png"
+  },
   "/component-previews/banking-icon-with-particle-wake.mp4": {
     "fps": 59.94005994005994,
     "frames": 235,
@@ -5568,6 +5578,16 @@
     "frames": 131,
     "sha256": "616d6c3b43e5c71e40c688287ed589b9f07d3bdfd2f49206c61d98716a39956d",
     "url": "https://media.betterframes.dev/component-previews/pro-plan-offer-reveal.616d6c3b43e5c71e40c6.mp4"
+  },
+  "/component-previews/product-arc-to-verification-badge.mp4": {
+    "fps": 30.0,
+    "frames": 150,
+    "sha256": "3124602dc05189b1abda220669eef13b84993ca3fa5392c241ebc660af40b6d3",
+    "url": "https://media.betterframes.dev/component-previews/product-arc-to-verification-badge.3124602dc05189b1abda.mp4"
+  },
+  "/component-previews/product-arc-to-verification-badge.png": {
+    "sha256": "36798500ceb66a8b0647da9f7c29184094480f1a2a08c6c13b26ea1d4de9a862",
+    "url": "https://media.betterframes.dev/component-previews/product-arc-to-verification-badge.36798500ceb66a8b0647.png"
   },
   "/component-previews/product-collection-card-grid.jpg": {
     "sha256": "8c63c4f1ae85b12b8fddf82416cdf4cabbfa76edba7f4e3b3aa08b5b01ee7b56",

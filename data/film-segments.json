@@ -2525,24 +2525,32 @@
       },
       {
         "start": 38.7,
-        "end": 41.3,
+        "end": 41.333333333333336,
         "name": "Edit and save",
         "decision": "Skip",
         "note": "The owner adds a price detail and clicks Save. Use the actual copy and save interaction from the screen recording."
       },
       {
-        "start": 41.3,
-        "end": 45.86666666666667,
-        "name": "Claim your business",
-        "decision": "Skip",
-        "note": "The closing line echoes the objects from the opener and the verification mark from the claim. Keep this synchronized reprise with the film’s call to action."
+        "start": 41.333333333333336,
+        "end": 45.8,
+        "name": "Product Arc to Verification Badge",
+        "decision": "Built",
+        "note": "Seven objects arc above the invitation. A dot becomes the verification badge as the last bag leaves. The badge turns, catches the light and settles.",
+        "preview": "/components/product-arc-to-verification-badge/",
+        "pick": true,
+        "editorialUse": "Invite different types of sellers to verify a business",
+        "closestMatch": "Orbiting Product Title"
       },
       {
-        "start": 45.86666666666667,
+        "start": 45.8,
         "end": 48.6,
-        "name": "OpenAI signature",
-        "decision": "Skip",
-        "note": "The checked badge turns into the colored dot of the publisher’s wordmark. Leave that identity animation with the brand."
+        "name": "Badge to Wordmark",
+        "decision": "Built",
+        "note": "The invitation clears as the same badge flips down into a dot. The colors step, the dot shifts left and the letters land out of order.",
+        "preview": "/components/badge-to-wordmark/",
+        "pick": true,
+        "editorialUse": "Turn a successful verification into a brand sign-off",
+        "closestMatch": "Symbol to Wordmark"
       }
     ]
   }

@@ -33289,6 +33289,143 @@
       "useCases": [
         "Put the evidence beside the field it informs"
       ]
+    },
+    {
+      "id": "product-arc-to-verification-badge",
+      "name": "Product Arc to Verification Badge",
+      "type": "Product arc and verification",
+      "category": "Text & Titles",
+      "description": "Seven products turn along a shallow arc above a call to action. A dot follows them, spins into a check badge and catches a glint.",
+      "tags": [
+        "verification",
+        "call to action",
+        "product carousel",
+        "confirmation",
+        "badge",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1240,
+        "endFrame": 1373,
+        "startSeconds": 41.333333333333336,
+        "endSeconds": 45.8,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 1240,
+          "endFrame": 1373,
+          "startSeconds": 41.333333333333336,
+          "endSeconds": 45.8,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Floating product cutouts",
+        "Two-line title",
+        "Dimensional badge"
+      ],
+      "motion": [
+        "Arc",
+        "Spin",
+        "Ripple",
+        "Glint"
+      ],
+      "roles": [
+        "Verification call to action",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 150,
+      "posterFrame": 59,
+      "poster": "https://media.betterframes.dev/component-previews/product-arc-to-verification-badge.36798500ceb66a8b0647.png",
+      "preview": "/components/product-arc-to-verification-badge/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/product-arc-to-verification-badge.3124602dc05189b1abda.mp4",
+      "useCases": [
+        "Invite different types of sellers to verify a business"
+      ]
+    },
+    {
+      "id": "badge-to-wordmark",
+      "name": "Badge to Wordmark",
+      "type": "Badge flip and wordmark reveal",
+      "category": "Logos & Identity",
+      "description": "A checked badge turns as it drops into a dot. The dot steps through a palette before the letters of a name pop into fixed positions.",
+      "tags": [
+        "end card",
+        "verification",
+        "badge flip",
+        "wordmark",
+        "logo reveal",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1374,
+        "endFrame": 1457,
+        "startSeconds": 45.8,
+        "endSeconds": 48.6,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 1374,
+          "endFrame": 1457,
+          "startSeconds": 45.8,
+          "endSeconds": 48.6,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Dimensional badge",
+        "Centered wordmark"
+      ],
+      "motion": [
+        "Flip",
+        "Drop",
+        "Color steps",
+        "Letter reveal"
+      ],
+      "roles": [
+        "Brand sign-off",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 84,
+      "posterFrame": 69,
+      "poster": "https://media.betterframes.dev/component-previews/badge-to-wordmark.aeb49aebc02ec1945db8.png",
+      "preview": "/components/badge-to-wordmark/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/badge-to-wordmark.7f4a4353947ba5fd0de2.mp4",
+      "useCases": [
+        "Turn a successful verification into a brand sign-off"
+      ]
     }
   ]
 }

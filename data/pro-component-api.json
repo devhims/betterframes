@@ -3591,5 +3591,35 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "product-arc-to-verification-badge": {
+    "props": {
+      "badgeColor": "string",
+      "tickColor": "string",
+      "lead": "string",
+      "completion": "string",
+      "ink": "string",
+      "objects": "number[]",
+      "images": "{}",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "badge-to-wordmark": {
+    "props": {
+      "badgeColor": "string",
+      "tickColor": "string",
+      "name": "string",
+      "ink": "string",
+      "colors": "string[]",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }
