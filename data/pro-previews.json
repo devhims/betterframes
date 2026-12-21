@@ -13788,7 +13788,7 @@
     "name": "Receipts into Budget Rows",
     "type": "Receipt reconciliation",
     "category": "Data & Proof",
-    "description": "A circled invoice moves into a cost sheet. The camera follows two missing amounts and the remaining balance before returning to the assistant.",
+    "description": "The assistant opens a budget sheet and fills missing costs. The camera settles on the recalculated balance.",
     "tags": [
       "editable product demo",
       "receipt reconciliation",
@@ -13800,10 +13800,10 @@
       "creator": "Anthropic",
       "page": "/films/IypXvHej9eY/",
       "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
-      "startFrame": 829,
-      "endFrame": 1046,
-      "startSeconds": 34.576208333333334,
-      "endSeconds": 43.668625,
+      "startFrame": 856,
+      "endFrame": 1006,
+      "startSeconds": 35.702333333333335,
+      "endSeconds": 42.00029166666667,
       "title": "Claude for Chrome brings AI where you’re already working",
       "company": "Anthropic"
     },
@@ -13814,21 +13814,21 @@
         "creator": "Anthropic",
         "page": "/films/IypXvHej9eY/",
         "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
-        "startFrame": 829,
-        "endFrame": 1046,
-        "startSeconds": 34.576208333333334,
-        "endSeconds": 43.668625,
+        "startFrame": 856,
+        "endFrame": 1006,
+        "startSeconds": 35.702333333333335,
+        "endSeconds": 42.00029166666667,
         "title": "Claude for Chrome brings AI where you’re already working",
         "company": "Anthropic"
       }
     ],
     "appearance": [
-      "Receipt amount",
+      "Assistant panel",
       "Missing costs",
       "Reconciled balance"
     ],
     "motion": [
-      "Read",
+      "Open",
       "Fill",
       "Recalculate"
     ],
@@ -13837,8 +13837,8 @@
     ],
     "format": "canvas",
     "fps": 23.976023976023978,
-    "frames": 218,
-    "posterFrame": 173,
+    "frames": 163,
+    "posterFrame": 149,
     "poster": "/component-previews/receipts-into-budget-rows.png",
     "preview": "/components/receipts-into-budget-rows/",
     "tier": "pro",
@@ -13909,6 +13909,132 @@
     "clip": "/component-previews/reviewed-ledger-to-sent-update.mp4",
     "useCases": [
       "Turn a reconciled event budget into a reviewed message for the organizing team"
+    ]
+  },
+  {
+    "id": "browser-extension-first-message",
+    "name": "Browser Extension First Message",
+    "type": "Extension launch",
+    "category": "Product UI & Devices",
+    "description": "Click a toolbar icon, slide the document aside and open an assistant with an editable first message.",
+    "tags": [
+      "editable product demo",
+      "extension launch",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 144,
+      "endFrame": 263,
+      "startSeconds": 6.006,
+      "endSeconds": 11.011,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 144,
+        "endFrame": 263,
+        "startSeconds": 6.006,
+        "endSeconds": 11.011,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Browser controls",
+      "Assistant panel",
+      "Message bubble"
+    ],
+    "motion": [
+      "Click",
+      "Expand",
+      "Pan"
+    ],
+    "roles": [
+      "Extension launch"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 120,
+    "posterFrame": 105,
+    "poster": "/component-previews/browser-extension-first-message.png",
+    "preview": "/components/browser-extension-first-message/",
+    "tier": "pro",
+    "clip": "/component-previews/browser-extension-first-message.mp4",
+    "useCases": [
+      "Open a browser assistant beside a document and show the first request"
+    ]
+  },
+  {
+    "id": "invoice-amount-highlight",
+    "name": "Invoice Amount Highlight",
+    "type": "Amount callout",
+    "category": "Data & Proof",
+    "description": "A pen circles the total on an editable invoice. Switch to ink alone to mark a value over your own footage.",
+    "tags": [
+      "editable product demo",
+      "amount callout",
+      "pro"
+    ],
+    "source": {
+      "id": "IypXvHej9eY",
+      "film": "Claude for Chrome brings AI where you’re already working",
+      "creator": "Anthropic",
+      "page": "/films/IypXvHej9eY/",
+      "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+      "startFrame": 829,
+      "endFrame": 855,
+      "startSeconds": 34.576208333333334,
+      "endSeconds": 35.702333333333335,
+      "title": "Claude for Chrome brings AI where you’re already working",
+      "company": "Anthropic"
+    },
+    "sources": [
+      {
+        "id": "IypXvHej9eY",
+        "film": "Claude for Chrome brings AI where you’re already working",
+        "creator": "Anthropic",
+        "page": "/films/IypXvHej9eY/",
+        "video": "https://www.youtube.com/watch?v=IypXvHej9eY",
+        "startFrame": 829,
+        "endFrame": 855,
+        "startSeconds": 34.576208333333334,
+        "endSeconds": 35.702333333333335,
+        "title": "Claude for Chrome brings AI where you’re already working",
+        "company": "Anthropic"
+      }
+    ],
+    "appearance": [
+      "Invoice",
+      "Hand-drawn circle"
+    ],
+    "motion": [
+      "Draw",
+      "Hold"
+    ],
+    "roles": [
+      "Amount callout"
+    ],
+    "format": "canvas",
+    "fps": 23.976023976023978,
+    "frames": 27,
+    "posterFrame": 23,
+    "poster": "/component-previews/invoice-amount-highlight.png",
+    "preview": "/components/invoice-amount-highlight/",
+    "tier": "pro",
+    "clip": "/component-previews/invoice-amount-highlight.mp4",
+    "useCases": [
+      "Circle an invoice total or draw attention to a number in a screen recording"
     ]
   }
 ]

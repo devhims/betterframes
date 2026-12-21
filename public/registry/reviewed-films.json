@@ -1006,7 +1006,9 @@
       "title-to-browser-sketch",
       "site-permission-scope-picker",
       "receipts-into-budget-rows",
-      "reviewed-ledger-to-sent-update"
+      "reviewed-ledger-to-sent-update",
+      "browser-extension-first-message",
+      "invoice-amount-highlight"
     ]
   }
 ]

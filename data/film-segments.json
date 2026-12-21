@@ -2248,17 +2248,21 @@
       },
       {
         "start": 6.006,
-        "end": 9.759749999999999,
-        "name": "Open the assistant beside the document",
-        "decision": "Skip",
-        "note": "Keep the recording of opening the extension beside the plan. The placement of the toolbar button explains where to start."
+        "end": 11.011,
+        "name": "Browser Extension First Message",
+        "decision": "Built",
+        "note": "The pointer clicks a toolbar icon. The document slides aside, the camera follows the panel and the first request appears in one bubble.",
+        "preview": "/components/browser-extension-first-message/",
+        "pick": true,
+        "editorialUse": "Open a browser assistant beside a document and show the first request",
+        "closestMatch": "AI Prompt and Response"
       },
       {
-        "start": 9.759749999999999,
+        "start": 11.011,
         "end": 15.640624999999998,
-        "name": "Enter the renovation brief and read the plan",
+        "name": "Assistant acknowledges the brief",
         "decision": "Reuse",
-        "note": "AI Prompt and Response covers the long request and acknowledgment.",
+        "note": "The response and first action follow the request. AI Prompt and Response covers this exchange.",
         "preview": "/components/ai-prompt-and-response/"
       },
       {
@@ -2289,21 +2293,32 @@
       },
       {
         "start": 34.576208333333334,
-        "end": 43.668625,
+        "end": 35.702333333333335,
+        "name": "Invoice Amount Highlight",
+        "decision": "Built",
+        "note": "Ink circles the total. Use the editable invoice or place the pen stroke over your own recording. The cut back to the assistant belongs to the edit.",
+        "preview": "/components/invoice-amount-highlight/",
+        "pick": true,
+        "editorialUse": "Circle an invoice total or draw attention to a number in a screen recording",
+        "closestMatch": "Itemized Expense Receipt"
+      },
+      {
+        "start": 35.702333333333335,
+        "end": 42.00029166666667,
         "name": "Receipts into Budget Rows",
         "decision": "Built",
-        "note": "Follow a circled invoice total through the sidebar into two highlighted sheet cells. The balance changes after each entry. A pen circles the result before the camera pulls back.",
+        "note": "The assistant opens the sheet. Two missing costs fill in and a pen circles the updated balance. The standalone preview holds the result for an extra half second.",
         "preview": "/components/receipts-into-budget-rows/",
         "pick": true,
         "editorialUse": "Carry amounts from vendor receipts to the right missing costs and calculate a remaining balance",
         "closestMatch": "Research Ledger to Saved Report"
       },
       {
-        "start": 43.668625,
+        "start": 42.00029166666667,
         "end": 46.671625,
         "name": "Return from the cost sheet to draft a summary",
         "decision": "Skip",
-        "note": "Keep the switch back to mail in the recording. It establishes which tab the assistant is using before the draft opens."
+        "note": "The camera pulls back to the assistant and the browser returns to mail. Keep this navigation in the edit."
       },
       {
         "start": 46.671625,

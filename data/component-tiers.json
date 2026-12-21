@@ -481,5 +481,7 @@
   "receipts-into-budget-rows": "pro",
   "reviewed-ledger-to-sent-update": "pro",
   "site-permission-scope-picker": "pro",
-  "title-to-browser-sketch": "pro"
+  "title-to-browser-sketch": "pro",
+  "browser-extension-first-message": "pro",
+  "invoice-amount-highlight": "pro"
 }

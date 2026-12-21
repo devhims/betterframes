@@ -3283,6 +3283,16 @@
     "sha256": "66fe00a8cf654517ac4d4f84eb554e12eae93ea258471e832971fca13c87576c",
     "url": "https://media.betterframes.dev/component-previews/branching-signal-paths.66fe00a8cf654517ac4d.mp4"
   },
+  "/component-previews/browser-extension-first-message.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 120,
+    "sha256": "ef7482d51b1c67639a92041ffb128e816f2eade946621764919250f547266ac4",
+    "url": "https://media.betterframes.dev/component-previews/browser-extension-first-message.ef7482d51b1c67639a92.mp4"
+  },
+  "/component-previews/browser-extension-first-message.png": {
+    "sha256": "2cf8cef33cf4fd82a71a23344086cdb7435c4b9501c28ec0b9671dac66746c33",
+    "url": "https://media.betterframes.dev/component-previews/browser-extension-first-message.2cf8cef33cf4fd82a71a.png"
+  },
   "/component-previews/build-status-chat-prompt.jpg": {
     "sha256": "64aa3c2eb6b5cee63da1898435150865a2372365c081d9a68f2758e37f70d9e6",
     "url": "https://media.betterframes.dev/component-previews/build-status-chat-prompt.64aa3c2eb6b5cee63da1.jpg"
@@ -4683,6 +4693,16 @@
     "sha256": "34276e8fcfc92f5032947a6587579fab12a31aca94c31d9f28c0b586cc832509",
     "url": "https://media.betterframes.dev/component-previews/introducing-title.34276e8fcfc92f503294.png"
   },
+  "/component-previews/invoice-amount-highlight.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 27,
+    "sha256": "2cc03873a1c62d7cbc2fd45e0ab68c2df9e02ec9686acfa5aa63043b5d9f7fb1",
+    "url": "https://media.betterframes.dev/component-previews/invoice-amount-highlight.2cc03873a1c62d7cbc2f.mp4"
+  },
+  "/component-previews/invoice-amount-highlight.png": {
+    "sha256": "e4e0b5f3216b73454752f20d979383818a7fc32650cbed25b09f060f6f09a0d3",
+    "url": "https://media.betterframes.dev/component-previews/invoice-amount-highlight.e4e0b5f3216b73454752.png"
+  },
   "/component-previews/ios-app-icon-spotlight.jpg": {
     "sha256": "c9da8c46ab764024838f7300db8f603422ed5afcb27e191702e55f76bfa27d9d",
     "url": "https://media.betterframes.dev/component-previews/ios-app-icon-spotlight.c9da8c46ab764024838f.jpg"
@@ -5671,13 +5691,13 @@
   },
   "/component-previews/receipts-into-budget-rows.mp4": {
     "fps": 23.976023976023978,
-    "frames": 218,
-    "sha256": "171e0f39ce89ceb676f28d2f9aa19e5573346eb2ae74c83d60aa8d4eab4aae36",
-    "url": "https://media.betterframes.dev/component-previews/receipts-into-budget-rows.171e0f39ce89ceb676f2.mp4"
+    "frames": 163,
+    "sha256": "25edf0daca1514bfe28504055fc8bd24b0d4f93893f2c74f4a145ba3b31fb80b",
+    "url": "https://media.betterframes.dev/component-previews/receipts-into-budget-rows.25edf0daca1514bfe285.mp4"
   },
   "/component-previews/receipts-into-budget-rows.png": {
-    "sha256": "1b0cec91fd2c3b1665b02e545c4f7383a7baa621855d4b7396440b5cc5865174",
-    "url": "https://media.betterframes.dev/component-previews/receipts-into-budget-rows.1b0cec91fd2c3b1665b0.png"
+    "sha256": "8d4e646343a09560e831e7113e2eab492e90c36247b4215c560e5c45b13dadeb",
+    "url": "https://media.betterframes.dev/component-previews/receipts-into-budget-rows.8d4e646343a09560e831.png"
   },
   "/component-previews/reflective-version-number-reveal.mp4": {
     "fps": 30,
