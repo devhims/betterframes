@@ -1010,5 +1010,24 @@
       "browser-extension-first-message",
       "invoice-amount-highlight"
     ]
+  },
+  {
+    "id": "Z9k5oI3Paoc",
+    "title": "Introducing Businesses in ChatGPT in beta",
+    "company": "OpenAI",
+    "page": "/films/Z9k5oI3Paoc/",
+    "scope": "Source shot review",
+    "components": [
+      "orbiting-product-title",
+      "rolling-name-insert",
+      "business-listing-to-claim-receipt",
+      "two-beat-typed-heading",
+      "product-rows-to-shelf",
+      "shopping-answer-reveal",
+      "discovery-topic-ring",
+      "chart-to-profile-editor",
+      "product-arc-to-verification-badge",
+      "badge-to-wordmark"
+    ]
   }
 ]

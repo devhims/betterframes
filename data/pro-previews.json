@@ -14036,5 +14036,638 @@
     "useCases": [
       "Circle an invoice total or draw attention to a number in a screen recording"
     ]
+  },
+  {
+    "id": "orbiting-product-title",
+    "name": "Orbiting Product Title",
+    "type": "Title lift and icon fly-in",
+    "category": "Text & Titles",
+    "description": "A line lifts to make room for a typed completion. Seven objects sweep in from the edges and tuck behind the words.",
+    "tags": [
+      "title lift and icon fly-in",
+      "launch headline",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 1,
+      "endFrame": 45,
+      "startSeconds": 0.03333333333333333,
+      "endSeconds": 1.5333333333333334,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1,
+        "endFrame": 45,
+        "startSeconds": 0.03333333333333333,
+        "endSeconds": 1.5333333333333334,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Two-line title",
+      "Floating product cutouts"
+    ],
+    "motion": [
+      "Title lift",
+      "icon fly-in"
+    ],
+    "roles": [
+      "Title lift and icon fly-in"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 61,
+    "posterFrame": 32,
+    "poster": "/component-previews/orbiting-product-title.png",
+    "preview": "/components/orbiting-product-title/",
+    "tier": "pro",
+    "clip": "/component-previews/orbiting-product-title.mp4",
+    "useCases": [
+      "Announce a marketplace with a ring of products"
+    ]
+  },
+  {
+    "id": "rolling-name-insert",
+    "name": "Rolling Name Insert",
+    "type": "Headline split and name roll",
+    "category": "Text & Titles",
+    "description": "Two lines part around a fast reel of names. The aperture closes around one selection.",
+    "tags": [
+      "headline split and name roll",
+      "launch headline",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 45,
+      "endFrame": 101,
+      "startSeconds": 1.5,
+      "endSeconds": 3.4,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 45,
+        "endFrame": 101,
+        "startSeconds": 1.5,
+        "endSeconds": 3.4,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Colored names",
+      "Masked list"
+    ],
+    "motion": [
+      "Headline split",
+      "name roll"
+    ],
+    "roles": [
+      "Headline split and name roll",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 76,
+    "posterFrame": 34,
+    "poster": "/component-previews/rolling-name-insert.png",
+    "preview": "/components/rolling-name-insert/",
+    "tier": "pro",
+    "clip": "/component-previews/rolling-name-insert.mp4",
+    "useCases": [
+      "Spotlight one partner in a launch lineup"
+    ]
+  },
+  {
+    "id": "business-listing-to-claim-receipt",
+    "name": "Business Listing to Claim Receipt",
+    "type": "Claim confirmation",
+    "category": "Product UI & Devices",
+    "description": "A pointer claims a listing. The card lifts into a receipt with a stamped check and a fading ripple.",
+    "tags": [
+      "claim confirmation",
+      "business profile",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 153,
+      "endFrame": 244,
+      "startSeconds": 5.1,
+      "endSeconds": 8.166666666666666,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 153,
+        "endFrame": 244,
+        "startSeconds": 5.1,
+        "endSeconds": 8.166666666666666,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Profile banner",
+      "Verification seal"
+    ],
+    "motion": [
+      "Claim confirmation"
+    ],
+    "roles": [
+      "Claim confirmation",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 92,
+    "posterFrame": 67,
+    "poster": "/component-previews/business-listing-to-claim-receipt.png",
+    "preview": "/components/business-listing-to-claim-receipt/",
+    "tier": "pro",
+    "clip": "/component-previews/business-listing-to-claim-receipt.mp4",
+    "useCases": [
+      "Verify ownership of a storefront or creator profile"
+    ]
+  },
+  {
+    "id": "two-beat-typed-heading",
+    "name": "Two Beat Typed Heading",
+    "type": "Word reveal and typing",
+    "category": "Text & Titles",
+    "description": "Two word beats hold their positions before a fast, uneven typing burst finishes the second line.",
+    "tags": [
+      "word reveal and typing",
+      "launch headline",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 245,
+      "endFrame": 303,
+      "startSeconds": 8.166666666666666,
+      "endSeconds": 10.133333333333333,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 245,
+        "endFrame": 303,
+        "startSeconds": 8.166666666666666,
+        "endSeconds": 10.133333333333333,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Two fixed baselines",
+      "Bold type"
+    ],
+    "motion": [
+      "Word reveal",
+      "typing"
+    ],
+    "roles": [
+      "Word reveal and typing"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 59,
+    "posterFrame": 50,
+    "poster": "/component-previews/two-beat-typed-heading.png",
+    "preview": "/components/two-beat-typed-heading/",
+    "tier": "pro",
+    "clip": "/component-previews/two-beat-typed-heading.mp4",
+    "useCases": [
+      "Introduce a benefit between product demonstrations"
+    ]
+  },
+  {
+    "id": "product-rows-to-shelf",
+    "name": "Product Rows to Shelf",
+    "type": "Thumbnail fan-out",
+    "category": "Product UI & Devices",
+    "description": "Confirm a table of products and watch the same photos move out of their rows into a priced storefront.",
+    "tags": [
+      "thumbnail fan-out",
+      "business profile",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 535,
+      "endFrame": 618,
+      "startSeconds": 17.833333333333332,
+      "endSeconds": 20.633333333333333,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 535,
+        "endFrame": 618,
+        "startSeconds": 17.833333333333332,
+        "endSeconds": 20.633333333333333,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Product table",
+      "Storefront header"
+    ],
+    "motion": [
+      "Thumbnail fan-out"
+    ],
+    "roles": [
+      "Thumbnail fan-out",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 84,
+    "posterFrame": 74,
+    "poster": "/component-previews/product-rows-to-shelf.png",
+    "preview": "/components/product-rows-to-shelf/",
+    "tier": "pro",
+    "clip": "/component-previews/product-rows-to-shelf.mp4",
+    "useCases": [
+      "Turn a feed preview into a customer-facing collection"
+    ]
+  },
+  {
+    "id": "shopping-answer-reveal",
+    "name": "Shopping Answer Reveal",
+    "type": "Answer expansion",
+    "category": "Agents & Prompts",
+    "description": "The waiting label clears. The question moves up as an answer and two priced recommendations rise above the fixed composer.",
+    "tags": [
+      "answer expansion",
+      "business profile",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 869,
+      "endFrame": 932,
+      "startSeconds": 28.966666666666665,
+      "endSeconds": 31.1,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 869,
+        "endFrame": 932,
+        "startSeconds": 28.966666666666665,
+        "endSeconds": 31.1,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Mobile conversation",
+      "Product cards"
+    ],
+    "motion": [
+      "Answer expansion"
+    ],
+    "roles": [
+      "Answer expansion",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 64,
+    "posterFrame": 49,
+    "poster": "/component-previews/shopping-answer-reveal.png",
+    "preview": "/components/shopping-answer-reveal/",
+    "tier": "pro",
+    "clip": "/component-previews/shopping-answer-reveal.mp4",
+    "useCases": [
+      "Recommend a pair of products in a support conversation"
+    ]
+  },
+  {
+    "id": "discovery-topic-ring",
+    "name": "Discovery Topic Ring",
+    "type": "Segmented chart sweep",
+    "category": "Data & Proof",
+    "description": "A ring grows counterclockwise under three metrics. The counts appear in sequence as the percentages climb alongside the arcs.",
+    "tags": [
+      "segmented chart sweep",
+      "business profile",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 1082,
+      "endFrame": 1123,
+      "startSeconds": 36.06666666666667,
+      "endSeconds": 37.46666666666667,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1082,
+        "endFrame": 1123,
+        "startSeconds": 36.06666666666667,
+        "endSeconds": 37.46666666666667,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Donut chart",
+      "Count table"
+    ],
+    "motion": [
+      "Segmented chart sweep"
+    ],
+    "roles": [
+      "Segmented chart sweep"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 45,
+    "posterFrame": 37,
+    "poster": "/component-previews/discovery-topic-ring.png",
+    "preview": "/components/discovery-topic-ring/",
+    "tier": "pro",
+    "clip": "/component-previews/discovery-topic-ring.mp4",
+    "useCases": [
+      "Explain which topics drive discovery"
+    ]
+  },
+  {
+    "id": "chart-to-profile-editor",
+    "name": "Chart to Profile Editor",
+    "type": "Dashboard reflow",
+    "category": "Data & Proof",
+    "description": "The chart narrows while the editor slides in. The legend returns below the ring and highlights the topic to address.",
+    "tags": [
+      "dashboard reflow",
+      "business profile",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 1124,
+      "endFrame": 1160,
+      "startSeconds": 37.46666666666667,
+      "endSeconds": 38.7,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1124,
+        "endFrame": 1160,
+        "startSeconds": 37.46666666666667,
+        "endSeconds": 38.7,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Split panels",
+      "Selected topic"
+    ],
+    "motion": [
+      "Dashboard reflow"
+    ],
+    "roles": [
+      "Dashboard reflow",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 46,
+    "posterFrame": 35,
+    "poster": "/component-previews/chart-to-profile-editor.png",
+    "preview": "/components/chart-to-profile-editor/",
+    "tier": "pro",
+    "clip": "/component-previews/chart-to-profile-editor.mp4",
+    "useCases": [
+      "Put the evidence beside the field it informs"
+    ]
+  },
+  {
+    "id": "product-arc-to-verification-badge",
+    "name": "Product Arc to Verification Badge",
+    "type": "Product arc and verification",
+    "category": "Text & Titles",
+    "description": "Seven products turn along a shallow arc above a call to action. A dot follows them, spins into a check badge and catches a glint.",
+    "tags": [
+      "verification",
+      "call to action",
+      "product carousel",
+      "confirmation",
+      "badge",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 1240,
+      "endFrame": 1373,
+      "startSeconds": 41.333333333333336,
+      "endSeconds": 45.8,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1240,
+        "endFrame": 1373,
+        "startSeconds": 41.333333333333336,
+        "endSeconds": 45.8,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Floating product cutouts",
+      "Two-line title",
+      "Dimensional badge"
+    ],
+    "motion": [
+      "Arc",
+      "Spin",
+      "Ripple",
+      "Glint"
+    ],
+    "roles": [
+      "Verification call to action",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 150,
+    "posterFrame": 59,
+    "poster": "/component-previews/product-arc-to-verification-badge.png",
+    "preview": "/components/product-arc-to-verification-badge/",
+    "tier": "pro",
+    "clip": "/component-previews/product-arc-to-verification-badge.mp4",
+    "useCases": [
+      "Invite different types of sellers to verify a business"
+    ]
+  },
+  {
+    "id": "badge-to-wordmark",
+    "name": "Badge to Wordmark",
+    "type": "Badge flip and wordmark reveal",
+    "category": "Logos & Identity",
+    "description": "A checked badge turns as it drops into a dot. The dot steps through a palette before the letters of a name pop into fixed positions.",
+    "tags": [
+      "end card",
+      "verification",
+      "badge flip",
+      "wordmark",
+      "logo reveal",
+      "pro"
+    ],
+    "source": {
+      "id": "Z9k5oI3Paoc",
+      "film": "Introducing Businesses in ChatGPT in beta",
+      "creator": "OpenAI",
+      "page": "/films/Z9k5oI3Paoc/",
+      "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+      "startFrame": 1374,
+      "endFrame": 1457,
+      "startSeconds": 45.8,
+      "endSeconds": 48.6,
+      "title": "Introducing Businesses in ChatGPT in beta",
+      "company": "OpenAI"
+    },
+    "sources": [
+      {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1374,
+        "endFrame": 1457,
+        "startSeconds": 45.8,
+        "endSeconds": 48.6,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      }
+    ],
+    "appearance": [
+      "Dimensional badge",
+      "Centered wordmark"
+    ],
+    "motion": [
+      "Flip",
+      "Drop",
+      "Color steps",
+      "Letter reveal"
+    ],
+    "roles": [
+      "Brand sign-off",
+      "Transition"
+    ],
+    "format": "canvas",
+    "fps": 30,
+    "frames": 84,
+    "posterFrame": 69,
+    "poster": "/component-previews/badge-to-wordmark.png",
+    "preview": "/components/badge-to-wordmark/",
+    "tier": "pro",
+    "clip": "/component-previews/badge-to-wordmark.mp4",
+    "useCases": [
+      "Turn a successful verification into a brand sign-off"
+    ]
   }
 ]

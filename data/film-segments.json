@@ -2353,5 +2353,205 @@
         "note": "The closing emblem and wordmark are publisher identity artwork."
       }
     ]
+  },
+  "Z9k5oI3Paoc": {
+    "fps": 30,
+    "objective": "Business owners want people to find accurate information about their shop and products when they ask ChatGPT. The film invites owners to claim their business, shows how a listing and product data shape a shopper’s answer, and uses discovery metrics to show owners what to improve.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.03333333333333333,
+        "name": "White opening frame",
+        "decision": "Skip",
+        "note": "The first frame is blank. Start the title at frame one when the first line appears."
+      },
+      {
+        "start": 0.03333333333333333,
+        "end": 1.5333333333333334,
+        "name": "Orbiting Product Title",
+        "decision": "Built",
+        "note": "The lead lifts before the second line types in. Seven objects turn toward the words, bringing different kinds of shop into the announcement.",
+        "preview": "/components/orbiting-product-title/",
+        "pick": true,
+        "editorialUse": "Announce a marketplace with a ring of products",
+        "closestMatch": "Typed Title to Tool Row"
+      },
+      {
+        "start": 1.5,
+        "end": 3.4,
+        "name": "Rolling Name Insert",
+        "decision": "Built",
+        "note": "The title opens a slot for a moving list of businesses and closes around one shop. Use the shared title pose at the join.",
+        "preview": "/components/rolling-name-insert/",
+        "pick": true,
+        "editorialUse": "Spotlight one partner in a launch lineup",
+        "closestMatch": "Rolling Word Slot"
+      },
+      {
+        "start": 3.4,
+        "end": 5.1,
+        "name": "From name to business profile",
+        "decision": "Skip",
+        "note": "The selected name changes weight and crosses into the banner. Its position follows this specific listing and its contact rows. Keep that edit in the recording."
+      },
+      {
+        "start": 5.1,
+        "end": 8.166666666666666,
+        "name": "Business Listing to Claim Receipt",
+        "decision": "Built",
+        "note": "Follow the blue pointer as the listing lifts and the receipt takes its place. The badge checks off the claim before the ripple fades.",
+        "preview": "/components/business-listing-to-claim-receipt/",
+        "pick": true,
+        "editorialUse": "Verify ownership of a storefront or creator profile",
+        "closestMatch": "Checkout Confirmation Card"
+      },
+      {
+        "start": 8.166666666666666,
+        "end": 10.133333333333333,
+        "name": "Two Beat Typed Heading",
+        "decision": "Built",
+        "note": "The benefit lands in two word beats and an irregular typing burst. The following upward move belongs to the cut into settings.",
+        "preview": "/components/two-beat-typed-heading/",
+        "pick": true,
+        "editorialUse": "Introduce a benefit between product demonstrations",
+        "closestMatch": "Lift and Type Headline"
+      },
+      {
+        "start": 10.133333333333333,
+        "end": 13.866666666666667,
+        "name": "Contact and opening hours",
+        "decision": "Skip",
+        "note": "The heading lifts into a scroll through ordinary business fields. Keep the actual hours, phone and address in the product demo."
+      },
+      {
+        "start": 13.866666666666667,
+        "end": 16.1,
+        "name": "Choose a product file",
+        "decision": "Skip",
+        "note": "The pointer highlights an upload target. Keep the native control and file action in the recording."
+      },
+      {
+        "start": 16.1,
+        "end": 17.833333333333332,
+        "name": "Preview and scroll through products",
+        "decision": "Skip",
+        "note": "The table fills and scrolls through the feed. The distinct transformation starts once the three destination photos are in view."
+      },
+      {
+        "start": 17.833333333333332,
+        "end": 20.633333333333333,
+        "name": "Product Rows to Shelf",
+        "decision": "Built",
+        "note": "Follow each photo through the overlap after Confirm. The three rows become priced products on the public profile.",
+        "preview": "/components/product-rows-to-shelf/",
+        "pick": true,
+        "editorialUse": "Turn a feed preview into a customer-facing collection",
+        "closestMatch": "Product Collection Card Grid"
+      },
+      {
+        "start": 20.633333333333333,
+        "end": 22.766666666666666,
+        "name": "Answer customer questions",
+        "decision": "Skip",
+        "note": "The same two-line benefit treatment returns with longer copy. Change the heading and completion in Two Beat Typed Heading for this editorial role."
+      },
+      {
+        "start": 22.766666666666666,
+        "end": 26.0,
+        "name": "Publish the assistant",
+        "decision": "Skip",
+        "note": "Instructions, business context and a mobile preview explain what the shop supplies. The settings and publish control depend on this product."
+      },
+      {
+        "start": 26.0,
+        "end": 28.966666666666665,
+        "name": "Customer sends a question",
+        "decision": "Skip",
+        "note": "The shopper asks for a gift within a budget. Keep the real prompt, sending and wait state in the recording."
+      },
+      {
+        "start": 28.966666666666665,
+        "end": 31.1,
+        "name": "Shopping Answer Reveal",
+        "decision": "Built",
+        "note": "The question moves up as the answer opens space for two recommendations. The header and composer hold still. Stop before the store opens.",
+        "preview": "/components/shopping-answer-reveal/",
+        "pick": true,
+        "editorialUse": "Recommend a pair of products in a support conversation",
+        "closestMatch": "Answer Bubbles Over Focus Pull"
+      },
+      {
+        "start": 31.1,
+        "end": 32.4,
+        "name": "Open a product page",
+        "decision": "Skip",
+        "note": "The product site slides over the conversation in a native browser sheet. Retain the actual storefront and purchase controls in footage."
+      },
+      {
+        "start": 32.4,
+        "end": 34.333333333333336,
+        "name": "Introduce discovery",
+        "decision": "Skip",
+        "note": "Another benefit line uses the same word and character treatment. It introduces discovery without adding another text component."
+      },
+      {
+        "start": 34.333333333333336,
+        "end": 36.06666666666667,
+        "name": "Metric strip and camera pullback",
+        "decision": "Skip",
+        "note": "The three values appear above an empty report. The pullback positions this dashboard for the breakdown. Keep the camera move with the surrounding edit."
+      },
+      {
+        "start": 36.06666666666667,
+        "end": 37.46666666666667,
+        "name": "Discovery Topic Ring",
+        "decision": "Built",
+        "note": "The ring sweeps counterclockwise. Counts stay fixed as each percentage climbs, showing how people find the shop.",
+        "preview": "/components/discovery-topic-ring/",
+        "pick": true,
+        "editorialUse": "Explain which topics drive discovery",
+        "closestMatch": "Attribution Metrics Dashboard"
+      },
+      {
+        "start": 37.46666666666667,
+        "end": 38.7,
+        "name": "Chart to Profile Editor",
+        "decision": "Built",
+        "note": "The same ring moves left to make room for an editor. The legend reappears beneath it and one topic highlights beside the active field.",
+        "preview": "/components/chart-to-profile-editor/",
+        "pick": true,
+        "editorialUse": "Put the evidence beside the field it informs",
+        "closestMatch": "Dashboard to Scrolling Data Story"
+      },
+      {
+        "start": 38.7,
+        "end": 41.333333333333336,
+        "name": "Edit and save",
+        "decision": "Skip",
+        "note": "The owner adds a price detail and clicks Save. Use the actual copy and save interaction from the screen recording."
+      },
+      {
+        "start": 41.333333333333336,
+        "end": 45.8,
+        "name": "Product Arc to Verification Badge",
+        "decision": "Built",
+        "note": "Seven objects arc above the invitation. A dot becomes the verification badge as the last bag leaves. The badge turns, catches the light and settles.",
+        "preview": "/components/product-arc-to-verification-badge/",
+        "pick": true,
+        "editorialUse": "Invite different types of sellers to verify a business",
+        "closestMatch": "Orbiting Product Title"
+      },
+      {
+        "start": 45.8,
+        "end": 48.6,
+        "name": "Badge to Wordmark",
+        "decision": "Built",
+        "note": "The invitation clears as the same badge flips down into a dot. The colors step, the dot shifts left and the letters land out of order.",
+        "preview": "/components/badge-to-wordmark/",
+        "pick": true,
+        "editorialUse": "Turn a successful verification into a brand sign-off",
+        "closestMatch": "Symbol to Wordmark"
+      }
+    ]
   }
 }

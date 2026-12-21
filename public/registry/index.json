@@ -22,7 +22,8 @@
       ],
       "roles": [
         "Feature demo",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "motion": [
         "Cursor movement",
@@ -294,7 +295,8 @@
         "Text reveal"
       ],
       "roles": [
-        "Feature demo"
+        "Feature demo",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -428,7 +430,8 @@
       ],
       "roles": [
         "Feature demo",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -857,7 +860,8 @@
         "Scale"
       ],
       "roles": [
-        "Developer workflow"
+        "Developer workflow",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -1004,7 +1008,8 @@
         "Stagger"
       ],
       "roles": [
-        "Gallery showcase"
+        "Gallery showcase",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -1463,7 +1468,8 @@
       ],
       "roles": [
         "Opening title",
-        "Product reveal"
+        "Product reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -1563,7 +1569,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "motion": [
         "Slide"
@@ -1797,7 +1804,8 @@
         "Soft lighting"
       ],
       "roles": [
-        "Status feedback"
+        "Status feedback",
+        "Transition"
       ],
       "motion": [
         "Expand"
@@ -2000,7 +2008,8 @@
         "Panel reveal"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -2212,7 +2221,8 @@
       ],
       "roles": [
         "Feature demo",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/ai-prompt-and-response.8ec867a510021b6175d2.mp4",
@@ -2336,7 +2346,8 @@
         "Restrained"
       ],
       "roles": [
-        "Status feedback"
+        "Status feedback",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/deployment-status-card.e3696eaa6cf0dd04f01a.mp4",
@@ -2975,7 +2986,8 @@
         "Light UI"
       ],
       "roles": [
-        "Product reveal"
+        "Product reveal",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -3396,7 +3408,8 @@
         "Photographic"
       ],
       "roles": [
-        "Gallery showcase"
+        "Gallery showcase",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/image-gallery-focus.63134383e2be0a1bd1b0.mp4",
@@ -4462,7 +4475,8 @@
         "Photographic"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/thumbnail-to-fullscreen-transition.551bcd53dc3e31c0c79e.mp4",
@@ -4586,7 +4600,8 @@
         "Minimal"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/save-to-collection-animation.b3a961e66139bc61b847.mp4",
@@ -5464,7 +5479,8 @@
         "Panel reveal"
       ],
       "roles": [
-        "Developer workflow"
+        "Developer workflow",
+        "Transition"
       ],
       "format": "react",
       "edition": "Standalone adaptation",
@@ -7560,7 +7576,8 @@
         "Restrained"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/checkout-confirmation-card.a9de7a902d6578ba55c0.mp4",
@@ -7965,7 +7982,8 @@
         "Restrained"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/workspace-creation-dialog.630fd528807d141d39de.mp4",
@@ -8378,7 +8396,8 @@
         "Bold typography"
       ],
       "roles": [
-        "Product showcase"
+        "Product showcase",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/product-detail-zoom.e6dc0f9c7957d5b1f365.mp4",
@@ -8487,7 +8506,8 @@
         "Technical"
       ],
       "roles": [
-        "Proof point"
+        "Proof point",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/receipt-scan-animation.c4bfccf8b9ee3695d87c.mp4",
@@ -8765,7 +8785,8 @@
         "Pixel art"
       ],
       "roles": [
-        "Brand reveal"
+        "Brand reveal",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/3d-voxel-logo-assembly.b8ab855472fde7118a6c.mp4",
@@ -8928,7 +8949,8 @@
         "Wipe"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "edition": "Preset family",
@@ -9222,7 +9244,8 @@
         "Playful"
       ],
       "roles": [
-        "Section title"
+        "Section title",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -9551,7 +9574,8 @@
         "Color shift"
       ],
       "roles": [
-        "Product showcase"
+        "Product showcase",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source-themed primitive",
@@ -9841,7 +9865,8 @@
         "Gradient"
       ],
       "roles": [
-        "Problem statement"
+        "Problem statement",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/multistep-headline-reveal.e006bb45a4bd5f8bfa7f.mp4",
@@ -11383,7 +11408,8 @@
         "Dark background"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/codex-chat-submission.3425f63cebed44cecaec.mp4",
@@ -11474,7 +11500,8 @@
         "Photographic"
       ],
       "roles": [
-        "Developer workflow"
+        "Developer workflow",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -11825,7 +11852,8 @@
         "Photographic"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/media-library-navigation.f08dbc3969a72ecc6622.mp4",
@@ -12526,7 +12554,8 @@
         "Rotation"
       ],
       "roles": [
-        "Product reveal"
+        "Product reveal",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source-motion reconstruction",
@@ -14092,7 +14121,8 @@
         "Bold typography"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/bookkeeping-integration-title.b9c77f56d229662b2193.mp4",
@@ -15893,7 +15923,8 @@
         "Dashboard"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/prospect-detail-drawer.c23655841b009d2f08ce.mp4",
@@ -17129,7 +17160,8 @@
         "Light UI"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "useCases": [
@@ -19592,7 +19624,8 @@
         "Light UI"
       ],
       "roles": [
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/poster-design-prompt.325f9111bb331e8b510d.mp4",
@@ -19829,7 +19862,8 @@
         "Photographic"
       ],
       "roles": [
-        "Section title"
+        "Section title",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/sky-headline-sequence.ef3ed46b68eccaa457e2.mp4",
@@ -21240,7 +21274,8 @@
       ],
       "roles": [
         "Brand reveal",
-        "End card"
+        "End card",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/daily-usage-offer-to-logo.660211925c79acfa027a.mp4",
@@ -21445,7 +21480,8 @@
         "Highlight"
       ],
       "roles": [
-        "Explainer"
+        "Explainer",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source-motion reconstruction",
@@ -21880,7 +21916,8 @@
         "Minimal"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/pricing-chart-arrow-transition.13c94dc4fc3c797df2fa.mp4",
@@ -22528,7 +22565,8 @@
         "Pixel art"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "tier": "free",
       "clip": "https://media.betterframes.dev/component-previews/pixel-wipe-logo-reveal.2343615cb67b2ffbae4c.mp4",
@@ -22739,7 +22777,8 @@
         "Camera zoom"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "edition": "Standalone adaptation",
@@ -24316,7 +24355,8 @@
         "Scale"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "edition": "Source styling",
@@ -24604,7 +24644,8 @@
         "Panel reveal"
       ],
       "roles": [
-        "Product showcase"
+        "Product showcase",
+        "Transition"
       ],
       "format": "react",
       "fps": 30,
@@ -24638,7 +24679,8 @@
         "Line draw"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "fps": 30,
@@ -24673,7 +24715,8 @@
         "Scale"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "react",
       "fps": 30,
@@ -24771,7 +24814,8 @@
         "Slide"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -24859,7 +24903,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Loading state"
+        "Loading state",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -24925,7 +24970,8 @@
         "Layout transition"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -24992,7 +25038,8 @@
         "Typewriter"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -25118,7 +25165,8 @@
         "Expand"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -25291,7 +25339,8 @@
       ],
       "roles": [
         "Explainer",
-        "Workflow step"
+        "Workflow step",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -25431,7 +25480,8 @@
         "Expand"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -25567,7 +25617,8 @@
       ],
       "roles": [
         "Workflow step",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -25659,7 +25710,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Explainer"
+        "Explainer",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -26005,7 +26057,8 @@
         "Zoom"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -26129,7 +26182,8 @@
         "Icon sequence"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -26401,7 +26455,8 @@
       ],
       "roles": [
         "Feature demo",
-        "Explainer"
+        "Explainer",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -26829,7 +26884,8 @@
         "Color change"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 25,
@@ -27021,7 +27077,8 @@
         "Fade"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -27085,7 +27142,8 @@
         "Scale"
       ],
       "roles": [
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -27145,7 +27203,8 @@
         "Iris wipe"
       ],
       "roles": [
-        "Scene transition"
+        "Scene transition",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
@@ -27771,7 +27830,8 @@
         "Hold"
       ],
       "roles": [
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 59.94005994005994,
@@ -27840,7 +27900,8 @@
         "Point"
       ],
       "roles": [
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -28046,7 +28107,8 @@
         "Scale"
       ],
       "roles": [
-        "Scene"
+        "Scene",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -28492,7 +28554,8 @@
         "Check"
       ],
       "roles": [
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 60,
@@ -29313,7 +29376,8 @@
       "roles": [
         "Scene",
         "Site builder",
-        "Landing page"
+        "Landing page",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -29536,7 +29600,8 @@
         "CMS binding",
         "Page reveal",
         "Scene",
-        "Site builder"
+        "Site builder",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30050,7 +30115,8 @@
       ],
       "roles": [
         "Analytics dashboard",
-        "Scene"
+        "Scene",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30122,7 +30188,8 @@
       ],
       "roles": [
         "Chat answer",
-        "Overlay"
+        "Overlay",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30188,7 +30255,8 @@
       ],
       "roles": [
         "Feature reveal",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30321,7 +30389,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30414,7 +30483,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30592,7 +30662,8 @@
       ],
       "roles": [
         "Outro",
-        "Brand reveal"
+        "Brand reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30857,7 +30928,8 @@
       ],
       "roles": [
         "Workflow",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -30923,7 +30995,8 @@
       ],
       "roles": [
         "Feature reveal",
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "placeholderImages": true,
@@ -31059,7 +31132,8 @@
       ],
       "roles": [
         "Workflow",
-        "Data visualization"
+        "Data visualization",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -31191,7 +31265,8 @@
         "Send"
       ],
       "roles": [
-        "UI walkthrough"
+        "UI walkthrough",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31257,7 +31332,8 @@
       ],
       "roles": [
         "End card",
-        "Feature reveal"
+        "Feature reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31325,7 +31401,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Workflow"
+        "Workflow",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31392,7 +31469,8 @@
       ],
       "roles": [
         "UI walkthrough",
-        "Workflow"
+        "Workflow",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31522,7 +31600,8 @@
         "Push in"
       ],
       "roles": [
-        "Screen reveal"
+        "Screen reveal",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31590,7 +31669,8 @@
         "Pull back"
       ],
       "roles": [
-        "Keyboard gesture"
+        "Keyboard gesture",
+        "Transition"
       ],
       "format": "canvas",
       "placeholderImages": true,
@@ -31657,7 +31737,8 @@
         "Sign"
       ],
       "roles": [
-        "Email dictation"
+        "Email dictation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31723,7 +31804,8 @@
         "Draft"
       ],
       "roles": [
-        "In-line speech correction"
+        "In-line speech correction",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31789,7 +31871,8 @@
         "Reveal"
       ],
       "roles": [
-        "Structured dictation"
+        "Structured dictation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31855,7 +31938,8 @@
         "Sign off"
       ],
       "roles": [
-        "Closing title"
+        "Closing title",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 30,
@@ -31985,7 +32069,8 @@
         "Pop"
       ],
       "roles": [
-        "Release opener"
+        "Release opener",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -32177,7 +32262,8 @@
         "Total"
       ],
       "roles": [
-        "Worksheet generation"
+        "Worksheet generation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -32241,7 +32327,8 @@
         "Scroll"
       ],
       "roles": [
-        "Data storytelling"
+        "Data storytelling",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 24,
@@ -32371,7 +32458,8 @@
         "Pull"
       ],
       "roles": [
-        "Opening title"
+        "Opening title",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32434,7 +32522,8 @@
         "Confirm"
       ],
       "roles": [
-        "Permission selection"
+        "Permission selection",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32498,7 +32587,8 @@
         "Recalculate"
       ],
       "roles": [
-        "Receipt reconciliation"
+        "Receipt reconciliation",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32562,7 +32652,8 @@
         "Send"
       ],
       "roles": [
-        "Reviewed draft"
+        "Reviewed draft",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32626,7 +32717,8 @@
         "Pan"
       ],
       "roles": [
-        "Extension launch"
+        "Extension launch",
+        "Transition"
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
@@ -32700,6 +32792,639 @@
       "clip": "https://media.betterframes.dev/component-previews/invoice-amount-highlight.2cc03873a1c62d7cbc2f.mp4",
       "useCases": [
         "Circle an invoice total or draw attention to a number in a screen recording"
+      ]
+    },
+    {
+      "id": "orbiting-product-title",
+      "name": "Orbiting Product Title",
+      "type": "Title lift and icon fly-in",
+      "category": "Text & Titles",
+      "description": "A line lifts to make room for a typed completion. Seven objects sweep in from the edges and tuck behind the words.",
+      "tags": [
+        "title lift and icon fly-in",
+        "launch headline",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1,
+        "endFrame": 45,
+        "startSeconds": 0.03333333333333333,
+        "endSeconds": 1.5333333333333334,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 1,
+          "endFrame": 45,
+          "startSeconds": 0.03333333333333333,
+          "endSeconds": 1.5333333333333334,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Two-line title",
+        "Floating product cutouts"
+      ],
+      "motion": [
+        "Title lift",
+        "icon fly-in"
+      ],
+      "roles": [
+        "Title lift and icon fly-in"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 61,
+      "posterFrame": 32,
+      "poster": "https://media.betterframes.dev/component-previews/orbiting-product-title.0a239799bcb726eff68d.png",
+      "preview": "/components/orbiting-product-title/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/orbiting-product-title.66648fa99e116f2ad7fe.mp4",
+      "useCases": [
+        "Announce a marketplace with a ring of products"
+      ]
+    },
+    {
+      "id": "rolling-name-insert",
+      "name": "Rolling Name Insert",
+      "type": "Headline split and name roll",
+      "category": "Text & Titles",
+      "description": "Two lines part around a fast reel of names. The aperture closes around one selection.",
+      "tags": [
+        "headline split and name roll",
+        "launch headline",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 45,
+        "endFrame": 101,
+        "startSeconds": 1.5,
+        "endSeconds": 3.4,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 45,
+          "endFrame": 101,
+          "startSeconds": 1.5,
+          "endSeconds": 3.4,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Colored names",
+        "Masked list"
+      ],
+      "motion": [
+        "Headline split",
+        "name roll"
+      ],
+      "roles": [
+        "Headline split and name roll",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 76,
+      "posterFrame": 34,
+      "poster": "https://media.betterframes.dev/component-previews/rolling-name-insert.6ff2e6cc32079515d58b.png",
+      "preview": "/components/rolling-name-insert/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/rolling-name-insert.c5e63bec4c642477ab55.mp4",
+      "useCases": [
+        "Spotlight one partner in a launch lineup"
+      ]
+    },
+    {
+      "id": "business-listing-to-claim-receipt",
+      "name": "Business Listing to Claim Receipt",
+      "type": "Claim confirmation",
+      "category": "Product UI & Devices",
+      "description": "A pointer claims a listing. The card lifts into a receipt with a stamped check and a fading ripple.",
+      "tags": [
+        "claim confirmation",
+        "business profile",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 153,
+        "endFrame": 244,
+        "startSeconds": 5.1,
+        "endSeconds": 8.166666666666666,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 153,
+          "endFrame": 244,
+          "startSeconds": 5.1,
+          "endSeconds": 8.166666666666666,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Profile banner",
+        "Verification seal"
+      ],
+      "motion": [
+        "Claim confirmation"
+      ],
+      "roles": [
+        "Claim confirmation",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 92,
+      "posterFrame": 67,
+      "poster": "https://media.betterframes.dev/component-previews/business-listing-to-claim-receipt.8508b9db8411128857f6.png",
+      "preview": "/components/business-listing-to-claim-receipt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/business-listing-to-claim-receipt.547699ebeb3659a8c3e9.mp4",
+      "useCases": [
+        "Verify ownership of a storefront or creator profile"
+      ]
+    },
+    {
+      "id": "two-beat-typed-heading",
+      "name": "Two Beat Typed Heading",
+      "type": "Word reveal and typing",
+      "category": "Text & Titles",
+      "description": "Two word beats hold their positions before a fast, uneven typing burst finishes the second line.",
+      "tags": [
+        "word reveal and typing",
+        "launch headline",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 245,
+        "endFrame": 303,
+        "startSeconds": 8.166666666666666,
+        "endSeconds": 10.133333333333333,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 245,
+          "endFrame": 303,
+          "startSeconds": 8.166666666666666,
+          "endSeconds": 10.133333333333333,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Two fixed baselines",
+        "Bold type"
+      ],
+      "motion": [
+        "Word reveal",
+        "typing"
+      ],
+      "roles": [
+        "Word reveal and typing"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 59,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/two-beat-typed-heading.6d0811f3f6b864e89665.png",
+      "preview": "/components/two-beat-typed-heading/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/two-beat-typed-heading.c06b6355f793cd715fe0.mp4",
+      "useCases": [
+        "Introduce a benefit between product demonstrations"
+      ]
+    },
+    {
+      "id": "product-rows-to-shelf",
+      "name": "Product Rows to Shelf",
+      "type": "Thumbnail fan-out",
+      "category": "Product UI & Devices",
+      "description": "Confirm a table of products and watch the same photos move out of their rows into a priced storefront.",
+      "tags": [
+        "thumbnail fan-out",
+        "business profile",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 535,
+        "endFrame": 618,
+        "startSeconds": 17.833333333333332,
+        "endSeconds": 20.633333333333333,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 535,
+          "endFrame": 618,
+          "startSeconds": 17.833333333333332,
+          "endSeconds": 20.633333333333333,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Product table",
+        "Storefront header"
+      ],
+      "motion": [
+        "Thumbnail fan-out"
+      ],
+      "roles": [
+        "Thumbnail fan-out",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 84,
+      "posterFrame": 74,
+      "poster": "https://media.betterframes.dev/component-previews/product-rows-to-shelf.58d5aac8465e9fcf9db1.png",
+      "preview": "/components/product-rows-to-shelf/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/product-rows-to-shelf.3f8cd5511f109ba25e2f.mp4",
+      "useCases": [
+        "Turn a feed preview into a customer-facing collection"
+      ]
+    },
+    {
+      "id": "shopping-answer-reveal",
+      "name": "Shopping Answer Reveal",
+      "type": "Answer expansion",
+      "category": "Agents & Prompts",
+      "description": "The waiting label clears. The question moves up as an answer and two priced recommendations rise above the fixed composer.",
+      "tags": [
+        "answer expansion",
+        "business profile",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 869,
+        "endFrame": 932,
+        "startSeconds": 28.966666666666665,
+        "endSeconds": 31.1,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 869,
+          "endFrame": 932,
+          "startSeconds": 28.966666666666665,
+          "endSeconds": 31.1,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Mobile conversation",
+        "Product cards"
+      ],
+      "motion": [
+        "Answer expansion"
+      ],
+      "roles": [
+        "Answer expansion",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 64,
+      "posterFrame": 49,
+      "poster": "https://media.betterframes.dev/component-previews/shopping-answer-reveal.2f63f1c1a1fc66f417ec.png",
+      "preview": "/components/shopping-answer-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/shopping-answer-reveal.aa915d0400f071a972f3.mp4",
+      "useCases": [
+        "Recommend a pair of products in a support conversation"
+      ]
+    },
+    {
+      "id": "discovery-topic-ring",
+      "name": "Discovery Topic Ring",
+      "type": "Segmented chart sweep",
+      "category": "Data & Proof",
+      "description": "A ring grows counterclockwise under three metrics. The counts appear in sequence as the percentages climb alongside the arcs.",
+      "tags": [
+        "segmented chart sweep",
+        "business profile",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1082,
+        "endFrame": 1123,
+        "startSeconds": 36.06666666666667,
+        "endSeconds": 37.46666666666667,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 1082,
+          "endFrame": 1123,
+          "startSeconds": 36.06666666666667,
+          "endSeconds": 37.46666666666667,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Donut chart",
+        "Count table"
+      ],
+      "motion": [
+        "Segmented chart sweep"
+      ],
+      "roles": [
+        "Segmented chart sweep"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 45,
+      "posterFrame": 37,
+      "poster": "https://media.betterframes.dev/component-previews/discovery-topic-ring.f06981a875f15f93265c.png",
+      "preview": "/components/discovery-topic-ring/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/discovery-topic-ring.04503929f4d5efe5abc1.mp4",
+      "useCases": [
+        "Explain which topics drive discovery"
+      ]
+    },
+    {
+      "id": "chart-to-profile-editor",
+      "name": "Chart to Profile Editor",
+      "type": "Dashboard reflow",
+      "category": "Data & Proof",
+      "description": "The chart narrows while the editor slides in. The legend returns below the ring and highlights the topic to address.",
+      "tags": [
+        "dashboard reflow",
+        "business profile",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1124,
+        "endFrame": 1160,
+        "startSeconds": 37.46666666666667,
+        "endSeconds": 38.7,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 1124,
+          "endFrame": 1160,
+          "startSeconds": 37.46666666666667,
+          "endSeconds": 38.7,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Split panels",
+        "Selected topic"
+      ],
+      "motion": [
+        "Dashboard reflow"
+      ],
+      "roles": [
+        "Dashboard reflow",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 46,
+      "posterFrame": 35,
+      "poster": "https://media.betterframes.dev/component-previews/chart-to-profile-editor.35cc669550bdde38d3d0.png",
+      "preview": "/components/chart-to-profile-editor/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/chart-to-profile-editor.fa9a702c058c8cbd89fd.mp4",
+      "useCases": [
+        "Put the evidence beside the field it informs"
+      ]
+    },
+    {
+      "id": "product-arc-to-verification-badge",
+      "name": "Product Arc to Verification Badge",
+      "type": "Product arc and verification",
+      "category": "Text & Titles",
+      "description": "Seven products turn along a shallow arc above a call to action. A dot follows them, spins into a check badge and catches a glint.",
+      "tags": [
+        "verification",
+        "call to action",
+        "product carousel",
+        "confirmation",
+        "badge",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1240,
+        "endFrame": 1373,
+        "startSeconds": 41.333333333333336,
+        "endSeconds": 45.8,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 1240,
+          "endFrame": 1373,
+          "startSeconds": 41.333333333333336,
+          "endSeconds": 45.8,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Floating product cutouts",
+        "Two-line title",
+        "Dimensional badge"
+      ],
+      "motion": [
+        "Arc",
+        "Spin",
+        "Ripple",
+        "Glint"
+      ],
+      "roles": [
+        "Verification call to action",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 150,
+      "posterFrame": 59,
+      "poster": "https://media.betterframes.dev/component-previews/product-arc-to-verification-badge.36798500ceb66a8b0647.png",
+      "preview": "/components/product-arc-to-verification-badge/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/product-arc-to-verification-badge.3124602dc05189b1abda.mp4",
+      "useCases": [
+        "Invite different types of sellers to verify a business"
+      ]
+    },
+    {
+      "id": "badge-to-wordmark",
+      "name": "Badge to Wordmark",
+      "type": "Badge flip and wordmark reveal",
+      "category": "Logos & Identity",
+      "description": "A checked badge turns as it drops into a dot. The dot steps through a palette before the letters of a name pop into fixed positions.",
+      "tags": [
+        "end card",
+        "verification",
+        "badge flip",
+        "wordmark",
+        "logo reveal",
+        "pro"
+      ],
+      "source": {
+        "id": "Z9k5oI3Paoc",
+        "film": "Introducing Businesses in ChatGPT in beta",
+        "creator": "OpenAI",
+        "page": "/films/Z9k5oI3Paoc/",
+        "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+        "startFrame": 1374,
+        "endFrame": 1457,
+        "startSeconds": 45.8,
+        "endSeconds": 48.6,
+        "title": "Introducing Businesses in ChatGPT in beta",
+        "company": "OpenAI"
+      },
+      "sources": [
+        {
+          "id": "Z9k5oI3Paoc",
+          "film": "Introducing Businesses in ChatGPT in beta",
+          "creator": "OpenAI",
+          "page": "/films/Z9k5oI3Paoc/",
+          "video": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+          "startFrame": 1374,
+          "endFrame": 1457,
+          "startSeconds": 45.8,
+          "endSeconds": 48.6,
+          "title": "Introducing Businesses in ChatGPT in beta",
+          "company": "OpenAI"
+        }
+      ],
+      "appearance": [
+        "Dimensional badge",
+        "Centered wordmark"
+      ],
+      "motion": [
+        "Flip",
+        "Drop",
+        "Color steps",
+        "Letter reveal"
+      ],
+      "roles": [
+        "Brand sign-off",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 84,
+      "posterFrame": 69,
+      "poster": "https://media.betterframes.dev/component-previews/badge-to-wordmark.aeb49aebc02ec1945db8.png",
+      "preview": "/components/badge-to-wordmark/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/badge-to-wordmark.7f4a4353947ba5fd0de2.mp4",
+      "useCases": [
+        "Turn a successful verification into a brand sign-off"
       ]
     }
   ]
