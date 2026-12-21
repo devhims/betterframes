@@ -1,5 +1,6 @@
 'use client';
-interface Segment {start:number; end:number; name:string; note:string; preview?:string; pick?:boolean}
+import {readFilmHash, segmentHash} from '../lib/film-segment';
+interface Segment {start:number; end:number; name:string; note:string; layerId?:string; preview?:string; pick?:boolean}
 
 import {useEffect, useRef, useState} from 'react';
 import Link from 'next/link';
@@ -13,12 +14,29 @@ function stamp(seconds) {
 
 export default function FilmSegmentReview({film, review, src, onSelectTime, belowPlayer, details}) {
   const {fps, segments} = review;
+  const render = useRef<HTMLVideoElement | null>(null);
   const video = useRef<HTMLVideoElement | null>(null);
   const segmentLimit = useRef<Segment | null>(null);
   const pending = useRef<{time:number; play:boolean} | null>(null);
   const [selected, setSelected] = useState<Segment | null>(null);
   const [all, setAll] = useState(false);
   const picks = segments.filter(row => row.pick);
+  const [chapters, setChapters] = useState(false);
+  const sequences: Segment[] = review.sequences ?? [];
+  const rows = [...segments, ...sequences];
+
+  // Only rendered in the local footage player. Missing renders leave the source usable.
+  const [availableClip, setAvailableClip] = useState('');
+  const clip = selected?.layerId ? '/api/review-footage/' + film.id + '-' + selected.layerId + '.mp4' : '';
+  useEffect(() => {
+    if (!clip) return;
+    const controller = new AbortController();
+    fetch(clip, {method:'HEAD', signal:controller.signal})
+      .then(response => {
+        if (!controller.signal.aborted && response.ok && response.headers.get('content-type')?.startsWith('video/')) setAvailableClip(clip);
+      }).catch(() => {});
+    return () => controller.abort();
+  }, [clip]);
 
   function seek(time, play) {
     const el = video.current;
@@ -40,16 +58,15 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
 
   useEffect(() => {
     function restore() {
-      const hashTime = /^#t=(\d+(?:\.\d+)?)$/.exec(location.hash);
-      const time = hashTime ? Number(hashTime[1]) : 0;
-      const row = hashTime ? segments.find(item => Math.abs(item.start - time) < 0.000001) : null;
-      if (row && !row.pick) setAll(true);
+      const {time, row} = readFilmHash<Segment>(location.hash, rows);
+      setChapters(!!row && sequences.includes(row));
+      if (row && !row.pick && !sequences.includes(row)) setAll(true);
       show(row || null, time, false);
     }
     restore();
     window.addEventListener('hashchange', restore);
     return () => window.removeEventListener('hashchange', restore);
-  }, [segments]);
+  }, [review]);
 
   useEffect(() => {
     const el = video.current;
@@ -71,7 +88,7 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
   function choose(row) {
     const time = row?.start ?? 0;
     const url = new URL(location.href);
-    url.hash = row ? 't=' + time : '';
+    url.hash = row ? segmentHash(row, rows) : '';
     if (url.href !== location.href) history.pushState(history.state, '', url);
     onSelectTime(time);
     show(row, time, true);
@@ -81,6 +98,7 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
     <div className={styles.column}>
       <div className={styles.stage}>
         <div className="film-screen-frame" data-glass=""><video ref={video} src={src} controls playsInline preload="metadata" aria-label={film.title}
+          onPlay={() => render.current?.pause()}
           onLoadedMetadata={() => { if (pending.current) seek(pending.current.time, pending.current.play); }}
           onSeeking={event => {
             const row = segmentLimit.current;
@@ -96,6 +114,11 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
           </div>
           <button className="mk-btn sm ghost" onClick={() => choose(selected)} aria-label="Replay selected segment"><RotateCcw size={16}/> Replay</button>
         </div>}
+        {clip && availableClip === clip && <details key={clip} className={styles.render}>
+          <summary>Compare local render</summary>
+          <video ref={render} src={clip} controls muted playsInline preload="metadata" aria-label="Local render"
+            onPlay={() => video.current?.pause()}/>
+        </details>}
       </div>
       {belowPlayer}
     </div>
@@ -103,10 +126,11 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
       <aside data-glass="" className={styles.panel} aria-label="Review segments">
         <header><h2>Film segments</h2><button className="mk-btn sm ghost" onClick={() => choose(null)}><Film size={14}/> Full film</button></header>
         <div className={'mk-pill-tabs '+styles.filters} aria-label="Segment filter">
-          <button aria-pressed={!all} onClick={() => setAll(false)}>Shortlist <span>{picks.length}</span></button>
-          <button aria-pressed={all} onClick={() => setAll(true)}>All segments <span>{segments.length}</span></button>
+          <button aria-pressed={!chapters && !all} onClick={() => { setChapters(false); setAll(false); }}>Shortlist <span>{picks.length}</span></button>
+          <button aria-pressed={!chapters && all} onClick={() => { setChapters(false); setAll(true); }}>All segments <span>{segments.length}</span></button>
+          {sequences.length > 0 && <button aria-pressed={chapters} onClick={() => setChapters(true)}>Sequences <span>{sequences.length}</span></button>}
         </div>
-        <ul>{(all ? segments : picks).map(row => <li key={row.start}>
+        <ul>{(chapters ? sequences : all ? segments : picks).map(row => <li key={row.start + '-' + (row.preview || row.name)}>
           <button className={styles.row} aria-pressed={selected === row} onClick={() => choose(row)}>
             <span className={styles.meta}><time>{stamp(row.start)} – {stamp(row.end)}</time><span>{row.decision}</span></span>
             <span className={styles.name}>{row.name}<Play size={14} aria-hidden="true"/></span>

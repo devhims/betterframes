@@ -8,7 +8,9 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, Eye, Link2, MessageCircle, ThumbsUp } from 'lucide-react';
 import { Save } from './chrome';
+import FilmBreakdown from './film-breakdown';
 import FilmSegmentReview from './film-segment-review';
+import {readFilmHash} from '../lib/film-segment';
 import FilmComponentGallery from './film-component-gallery';
 import SourcePlayer from './source-player';
 import { dateLabel, filmPath } from '../lib/format';
@@ -16,6 +18,8 @@ import { dateLabel, filmPath } from '../lib/format';
 export default function FilmDetail({film,previous,next,components=[],alternateCuts=[],segmentReview=null}: {film: Film; previous?: Film; next?: Film; components?: FilmComponentCard[]; alternateCuts?: {page:string; title:string}[]; segmentReview?: SegmentReview | null}) {
   const [copied,setCopied]=useState('');
   const [start,setStart]=useState(0);
+  const [stop, setStop] = useState<number | null>(null);
+  const breakdown = segmentReview && 'sequences' in segmentReview ? segmentReview : null;
   const [reviewAvailable,setReviewAvailable]=useState<boolean | null>(null);
   const reviewSrc = '/api/review-footage/' + film.id + '.mp4';
   useEffect(() => {
@@ -31,10 +35,15 @@ export default function FilmDetail({film,previous,next,components=[],alternateCu
     return () => controller.abort();
   }, [segmentReview, reviewSrc]);
   useEffect(()=>{
-    const seek=()=>setStart(Number(/^#t=(\d+(?:\.\d+)?)$/.exec(location.hash)?.[1]||0));
+    const seek=()=>{
+      const rows = breakdown ? [...breakdown.segments, ...breakdown.sequences] : [];
+      const {time,row} = readFilmHash(location.hash, rows);
+      setStart(time);
+      setStop(row?.end ?? null);
+    };
     seek();window.addEventListener('hashchange',seek);
     return ()=>window.removeEventListener('hashchange',seek);
-  },[film.id]);
+  },[film.id, breakdown]);
   const watch=film.url ? film.url+(start?'&t='+Math.floor(start)+'s':'') : null;
   const recording='video' in film ? film.video : null;
   const related='related' in film ? film.related : [];
@@ -47,7 +56,8 @@ export default function FilmDetail({film,previous,next,components=[],alternateCu
       <div className="detail-actions">{watch && <a className="mk-btn primary" href={watch} target="_blank" rel="noreferrer">Watch on YouTube <ArrowUpRight size={15}/></a>}<Save film={film} full/><button className="mk-btn ghost" data-glass="" onClick={share}>{copied==='Copied'?<Check size={15}/>:<Link2 size={15}/>} {copied||'Copy link'}</button></div>
       {alternateCuts.map(cut => <p key={cut.page}><Link className="back" href={cut.page}>Watch the alternate cut · {cut.title} ↗</Link></p>)}
       {related.map(link => <p key={link.page}><Link className="back" href={link.page}>{link.title} →</Link></p>)}
-      <FilmComponentGallery items={components}/>
+      {breakdown && reviewAvailable === false && <FilmBreakdown review={breakdown}/>}
+      <FilmComponentGallery items={components} segments={segmentReview?.segments}/>
   </div>;
   const details = <aside className="facts" data-glass="warm"><h2>Film details</h2><dl>
       {film.company && <><dt>Company / brand</dt><dd>{film.ycCompanyUrl ? <a href={film.ycCompanyUrl} target="_blank" rel="noreferrer" aria-label={film.company+' on Y Combinator'}>{film.company} <ArrowUpRight size={13}/></a> : film.company}</dd></>}<dt>Original video title</dt><dd>{film.title}</dd>{film.channel && <><dt>Published by</dt><dd>{film.channelId?<a href={'https://www.youtube.com/channel/'+film.channelId} target="_blank" rel="noreferrer">{film.channel} <ArrowUpRight size={13}/></a>:film.channel}</dd></>}
@@ -63,7 +73,7 @@ export default function FilmDetail({film,previous,next,components=[],alternateCu
       : <div className="detail-grid"><div>
           <div className="film-screen-frame" data-glass=""><div className="screen">{segmentReview && reviewAvailable === null ? null : recording ?
             <SourcePlayer key={film.id} src={recording} title={film.product} poster={film.poster} clip={film.previewClip}/> : film.embeddable ?
-            <iframe title={film.title} src={'https://www.youtube-nocookie.com/embed/'+film.id+'?autoplay=1&mute=1&playsinline=1&rel=0&start='+Math.floor(start)} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen/> :
+            <iframe title={film.title} src={'https://www.youtube-nocookie.com/embed/'+film.id+'?autoplay=1&mute=1&playsinline=1&rel=0&start='+Math.floor(start)+(stop === null ? '' : '&end='+Math.ceil(stop))} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen/> :
             <a className="external-player" href={watch ?? undefined} target="_blank" rel="noreferrer">
               <img src={film.poster} alt={film.product+' film poster'}/>
               <span>Play full film on YouTube <ArrowUpRight size={14}/></span>
