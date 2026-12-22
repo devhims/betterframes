@@ -33879,13 +33879,14 @@
         "Transition"
       ],
       "format": "canvas",
+      "placeholderImages": true,
       "fps": 25,
       "frames": 82,
       "posterFrame": 65,
-      "poster": "https://media.betterframes.dev/component-previews/handset-claim-reveal.79f4253f825a71032380.png",
+      "poster": "https://media.betterframes.dev/component-previews/handset-claim-reveal.e90a4ef4138cb3b75034.png",
       "preview": "/components/handset-claim-reveal/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/handset-claim-reveal.242dd4770a2d161a8749.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/handset-claim-reveal.3d5a91d24dffb58516c5.mp4",
       "useCases": [
         "Move the product to one side and write a claim beside the live dashboard"
       ]
