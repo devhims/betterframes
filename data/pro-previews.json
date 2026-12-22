@@ -15324,6 +15324,7 @@
       "Transition"
     ],
     "format": "canvas",
+    "placeholderImages": true,
     "fps": 25,
     "frames": 110,
     "posterFrame": 75,
@@ -15340,7 +15341,7 @@
     "name": "Reflective Ribbon Field",
     "type": "Background",
     "category": "Backgrounds",
-    "description": "Carry blue and violet reflections behind successive device angles.",
+    "description": "Frame a floating subject with thin glass folds and a moving violet rim.",
     "tags": [
       "converse mobile",
       "ribbons",
@@ -15354,9 +15355,9 @@
       "page": "/films/VwxpmC4zhqo/",
       "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
       "startFrame": 465,
-      "endFrame": 589,
+      "endFrame": 526,
       "startSeconds": 18.6,
-      "endSeconds": 23.6,
+      "endSeconds": 21.08,
       "layerId": "reflective-ribbon-field",
       "title": "Converse Mobile",
       "company": "Converse Bank"
@@ -15369,9 +15370,9 @@
         "page": "/films/VwxpmC4zhqo/",
         "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
         "startFrame": 465,
-        "endFrame": 589,
+        "endFrame": 526,
         "startSeconds": 18.6,
-        "endSeconds": 23.6,
+        "endSeconds": 21.08,
         "layerId": "reflective-ribbon-field",
         "title": "Converse Mobile",
         "company": "Converse Bank"
@@ -15390,14 +15391,79 @@
     ],
     "format": "canvas",
     "fps": 25,
-    "frames": 125,
+    "frames": 62,
     "posterFrame": 49,
     "poster": "/component-previews/reflective-ribbon-field.png",
     "preview": "/components/reflective-ribbon-field/",
     "tier": "pro",
     "clip": "/component-previews/reflective-ribbon-field.mp4",
     "useCases": [
-      "Carry blue and violet reflections behind successive device angles"
+      "Frame a floating device with a sharp pair of moving glass folds"
+    ]
+  },
+  {
+    "id": "refracted-light-sweep",
+    "name": "Refracted Light Sweep",
+    "type": "Background",
+    "category": "Backgrounds",
+    "description": "Sweep a broad blue caustic and a streak of split light past a close-up.",
+    "tags": [
+      "converse mobile",
+      "refraction",
+      "light",
+      "pro"
+    ],
+    "source": {
+      "id": "VwxpmC4zhqo",
+      "film": "Converse Mobile",
+      "creator": "Converse Bank",
+      "page": "/films/VwxpmC4zhqo/",
+      "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+      "startFrame": 527,
+      "endFrame": 589,
+      "startSeconds": 21.08,
+      "endSeconds": 23.6,
+      "layerId": "refracted-light-sweep",
+      "title": "Converse Mobile",
+      "company": "Converse Bank"
+    },
+    "sources": [
+      {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 527,
+        "endFrame": 589,
+        "startSeconds": 21.08,
+        "endSeconds": 23.6,
+        "layerId": "refracted-light-sweep",
+        "title": "Converse Mobile",
+        "company": "Converse Bank"
+      }
+    ],
+    "appearance": [
+      "Editorial",
+      "Minimal"
+    ],
+    "motion": [
+      "Refraction",
+      "Light sweep"
+    ],
+    "roles": [
+      "Background"
+    ],
+    "format": "canvas",
+    "fps": 25,
+    "frames": 63,
+    "posterFrame": 26,
+    "poster": "/component-previews/refracted-light-sweep.png",
+    "preview": "/components/refracted-light-sweep/",
+    "tier": "pro",
+    "clip": "/component-previews/refracted-light-sweep.mp4",
+    "useCases": [
+      "Let a broad blue refraction move behind a close-up without crossing the text"
     ]
   },
   {

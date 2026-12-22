@@ -2637,11 +2637,11 @@
       },
       {
         "start": 18.6,
-        "end": 23.6,
+        "end": 21.08,
         "name": "Reflective Ribbon Field",
         "layerId": "reflective-ribbon-field",
         "decision": "Built",
-        "note": "Reflections continue moving across the cut from the full handset to its configuration screen.",
+        "note": "Sharp glass folds frame the full phone. The colored rim follows its contour.",
         "pick": true,
         "preview": "/components/reflective-ribbon-field/"
       },
@@ -2654,6 +2654,16 @@
         "note": "Useful Materials moves below the divider, Payments returns above it and the pointer visits Save.",
         "pick": true,
         "preview": "/components/exchange-visible-and-hidden-sections/"
+      },
+      {
+        "start": 21.08,
+        "end": 23.6,
+        "name": "Refracted Light Sweep",
+        "layerId": "refracted-light-sweep",
+        "decision": "Built",
+        "note": "The close-up cuts to a soft blue fold and a separate beam that sweeps out of focus.",
+        "pick": true,
+        "preview": "/components/refracted-light-sweep/"
       },
       {
         "start": 23.6,
@@ -2750,7 +2760,7 @@
         "end": 23.6,
         "name": "Two ways to customize",
         "layerId": "two-ways-to-customize",
-        "note": "Teach a gesture in close-up. Change the lighting and framing, then repeat the Save action after a different edit.",
+        "note": "Show the reorder, then cut from sharp glass folds to a softer streak of light for the close-up. Repeat the Save action after a different edit.",
         "decision": "Sequence"
       },
       {
