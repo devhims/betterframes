@@ -15656,6 +15656,7 @@
       "Transition"
     ],
     "format": "canvas",
+    "placeholderImages": true,
     "fps": 25,
     "frames": 54,
     "posterFrame": 41,

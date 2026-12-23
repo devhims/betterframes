@@ -33615,10 +33615,10 @@
       "fps": 25,
       "frames": 62,
       "posterFrame": 46,
-      "poster": "https://media.betterframes.dev/component-previews/dark-handset-reveal.8275e12ef2baa720cb84.png",
+      "poster": "https://media.betterframes.dev/component-previews/dark-handset-reveal.1304678c12677f6b070a.png",
       "preview": "/components/dark-handset-reveal/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/dark-handset-reveal.390a0bbde055eb1c029c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/dark-handset-reveal.b900bfac4a36ea6e7259.mp4",
       "useCases": [
         "Reveal the arrangement on a tilted dark phone as the sections settle"
       ]
@@ -34019,10 +34019,10 @@
       "fps": 25,
       "frames": 64,
       "posterFrame": 53,
-      "poster": "https://media.betterframes.dev/component-previews/people-and-messages-pullback.ee848b88a2615435ebfe.png",
+      "poster": "https://media.betterframes.dev/component-previews/people-and-messages-pullback.2f0364c7b5efa7aa1edb.png",
       "preview": "/components/people-and-messages-pullback/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/people-and-messages-pullback.13b5390a3e58f2f0af01.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/people-and-messages-pullback.7030b2839e60b41712b5.mp4",
       "useCases": [
         "Pull back from people to their messages and widgets around a benefit line"
       ]
@@ -34086,10 +34086,10 @@
       "fps": 25,
       "frames": 110,
       "posterFrame": 75,
-      "poster": "https://media.betterframes.dev/component-previews/personalized-phone-gallery.213d83de1c837c5d1821.png",
+      "poster": "https://media.betterframes.dev/component-previews/personalized-phone-gallery.987f1c6b19f4a85637bd.png",
       "preview": "/components/personalized-phone-gallery/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/personalized-phone-gallery.7f2d4a1b35f50a42a514.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/personalized-phone-gallery.88aaa96094afb52d19fe.mp4",
       "useCases": [
         "Push through light and dark phones to show one layout changing with its owner"
       ]
@@ -34350,10 +34350,10 @@
       "fps": 25,
       "frames": 38,
       "posterFrame": 29,
-      "poster": "https://media.betterframes.dev/component-previews/synchronized-theme-switch.b31d6f9dfd13bbc28b44.png",
+      "poster": "https://media.betterframes.dev/component-previews/synchronized-theme-switch.446fc4da211072f9183c.png",
       "preview": "/components/synchronized-theme-switch/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/synchronized-theme-switch.83b752ab953826946249.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/synchronized-theme-switch.c780a1e54bd09c47530b.mp4",
       "useCases": [
         "Switch the control, surrounding light and live dashboard from light to dark together"
       ]
@@ -34413,13 +34413,14 @@
         "Transition"
       ],
       "format": "canvas",
+      "placeholderImages": true,
       "fps": 25,
       "frames": 54,
       "posterFrame": 41,
-      "poster": "https://media.betterframes.dev/component-previews/three-beat-product-labels.2b68c3cc3a6749b47355.png",
+      "poster": "https://media.betterframes.dev/component-previews/three-beat-product-labels.ae561b09cc834285e428.png",
       "preview": "/components/three-beat-product-labels/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/three-beat-product-labels.02875e672a5ade36a6ce.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/three-beat-product-labels.37cac2875502b6340903.mp4",
       "useCases": [
         "Land spoken labels alongside a continuing interaction with editable frame cues"
       ]
