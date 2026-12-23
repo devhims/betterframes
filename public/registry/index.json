@@ -34342,7 +34342,7 @@
       "poster": "https://media.betterframes.dev/component-previews/inbox-to-draft-receipt.74186c76070a544c9e72.png",
       "preview": "/components/inbox-to-draft-receipt/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/inbox-to-draft-receipt.df9b616bb827b136dd37.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/inbox-to-draft-receipt.3456d46c72257e8658e8.mp4",
       "useCases": [
         "Follow an email notification into a reviewable record."
       ]
@@ -35124,7 +35124,7 @@
       "poster": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.e8e19f1de1a4e04bbbbe.png",
       "preview": "/components/scanned-invoice-to-reviewable-draft/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.3e86a2e276b7d18edbe1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.ed22e04b1e1b52b77546.mp4",
       "useCases": [
         "Show a paper invoice being read, then verify the document and amount in the recipient’s draft"
       ]

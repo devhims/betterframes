@@ -4806,8 +4806,8 @@
   "/component-previews/inbox-to-draft-receipt.mp4": {
     "fps": 30.0,
     "frames": 65,
-    "sha256": "df9b616bb827b136dd37d8ace54c11df514169beebc8e6f54f04feb92db58438",
-    "url": "https://media.betterframes.dev/component-previews/inbox-to-draft-receipt.df9b616bb827b136dd37.mp4"
+    "sha256": "3456d46c72257e8658e8e313b69a55c02fcf41f5e55ce1e1bd1ed3aa578d33a5",
+    "url": "https://media.betterframes.dev/component-previews/inbox-to-draft-receipt.3456d46c72257e8658e8.mp4"
   },
   "/component-previews/inbox-to-draft-receipt.png": {
     "sha256": "74186c76070a544c9e72518f25ffaa2dbcd646e94cb0b3fb4ab10a203b3e5b2d",
@@ -6178,8 +6178,8 @@
   "/component-previews/scanned-invoice-to-reviewable-draft.mp4": {
     "fps": 30.0,
     "frames": 283,
-    "sha256": "3e86a2e276b7d18edbe1e28230bd346e250f72282397a60964a088b9a1874aba",
-    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.3e86a2e276b7d18edbe1.mp4"
+    "sha256": "ed22e04b1e1b52b7754636751de086e6974c20ea29a1280f7578d0ae4070296a",
+    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.ed22e04b1e1b52b77546.mp4"
   },
   "/component-previews/scanned-invoice-to-reviewable-draft.png": {
     "sha256": "e8e19f1de1a4e04bbbbe9c21db1304033a8cde4672206d0383f954558065240e",
