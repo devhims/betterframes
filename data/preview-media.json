@@ -3113,6 +3113,16 @@
     "sha256": "5692db711ad2093a091f4bf08c2c4385bd34f01f1c76552e60eb20218b7b0cb7",
     "url": "https://media.betterframes.dev/component-previews/app-strip-to-add.5692db711ad2093a091f.png"
   },
+  "/component-previews/approval-route-to-dispatch-receipt.mp4": {
+    "fps": 30.0,
+    "frames": 172,
+    "sha256": "860839887bd82191dc47017294667f99fa88bdbcbe338d4ae9bb1efa381bad61",
+    "url": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.860839887bd82191dc47.mp4"
+  },
+  "/component-previews/approval-route-to-dispatch-receipt.png": {
+    "sha256": "a02568c0b75f03f653937d8aab01b1d6702dd3199ae3d8f8ed15f2d6a2667e6b",
+    "url": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.a02568c0b75f03f65393.png"
+  },
   "/component-previews/ascii-orbit-backdrop.mp4": {
     "fps": 30.0,
     "frames": 159,
@@ -4484,6 +4494,16 @@
   "/component-previews/four-point-star-flare.png": {
     "sha256": "a40c08d8a7d058d4cf920deec988fec9efc1c68eb1133f749eb75b4dd96c61e5",
     "url": "https://media.betterframes.dev/component-previews/four-point-star-flare.a40c08d8a7d058d4cf92.png"
+  },
+  "/component-previews/four-point-wipe-to-type-accent.mp4": {
+    "fps": 30.0,
+    "frames": 110,
+    "sha256": "16b2822d8041623ee34d2c1e63f4b28633ffcd505f0189a8394fdfd514f03513",
+    "url": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.16b2822d8041623ee34d.mp4"
+  },
+  "/component-previews/four-point-wipe-to-type-accent.png": {
+    "sha256": "aeb06266e14226b5ec2152999796960aa9ecaf8cd3998cd801f133bbc44f951b",
+    "url": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.aeb06266e14226b5ec21.png"
   },
   "/component-previews/free-trial-text-highlight.jpg": {
     "sha256": "48443b8eafee7d8b0c9f65d55885c463c48bd68797f3e198199b996df3fdd067",
@@ -5925,6 +5945,16 @@
     "sha256": "b3a961e66139bc61b847733a0924b283dc80d3447934fc6a1835ca323647edc6",
     "url": "https://media.betterframes.dev/component-previews/save-to-collection-animation.b3a961e66139bc61b847.mp4"
   },
+  "/component-previews/scanned-invoice-to-reviewable-draft.mp4": {
+    "fps": 30.0,
+    "frames": 283,
+    "sha256": "88b0719aa0d91a777287b86098db95cd6222a56afa49adec6b0a124bba1a2804",
+    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.88b0719aa0d91a777287.mp4"
+  },
+  "/component-previews/scanned-invoice-to-reviewable-draft.png": {
+    "sha256": "f88698de4e2b16c67bdaa2ea00ff50f480c39ad89e6436db6f701801b0120beb",
+    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.f88698de4e2b16c67bda.png"
+  },
   "/component-previews/scrolling-data-ruler-extended--full-sequence.mp4": {
     "fps": 29.97002997002997,
     "frames": 192,
@@ -5980,6 +6010,16 @@
   "/component-previews/security-scan-shield-reveal.png": {
     "sha256": "56000e3c510d5985be29e336630768c8e2d746d2f971807cc0da523805826f50",
     "url": "https://media.betterframes.dev/component-previews/security-scan-shield-reveal.56000e3c510d5985be29.png"
+  },
+  "/component-previews/selected-draft-to-payment-terms.mp4": {
+    "fps": 30.0,
+    "frames": 232,
+    "sha256": "499917ffd4cccdca88e5396022eecb33e53158f64c48531a63d89b20f19d8073",
+    "url": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.499917ffd4cccdca88e5.mp4"
+  },
+  "/component-previews/selected-draft-to-payment-terms.png": {
+    "sha256": "5f94ec91f712187098fcaf28361f5c93ec97c4e99fb4bf7835c5d46ca48c3ceb",
+    "url": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.5f94ec91f712187098fc.png"
   },
   "/component-previews/selected-verb-headline--collaborative.mp4": {
     "fps": 24.0,
@@ -12964,45 +13004,5 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
-  },
-  "/component-previews/approval-route-to-dispatch-receipt.mp4": {
-    "fps": 30.0,
-    "frames": 172,
-    "sha256": "43a3035d363f6d2ea5350be987da658e5b56caddefc17165e486bfe5a6d89445",
-    "url": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.43a3035d363f6d2ea535.mp4"
-  },
-  "/component-previews/approval-route-to-dispatch-receipt.png": {
-    "sha256": "adb8765de23a6e9c31b1721f75b44b56a02acfae7c57d387c2bafbf4f0edb9fd",
-    "url": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.adb8765de23a6e9c31b1.png"
-  },
-  "/component-previews/four-point-wipe-to-type-accent.mp4": {
-    "fps": 30.0,
-    "frames": 110,
-    "sha256": "99a26ee9d662d9e3bef3585dd93cb3f7dd450cc608f63f8041832a042cc45315",
-    "url": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.99a26ee9d662d9e3bef3.mp4"
-  },
-  "/component-previews/four-point-wipe-to-type-accent.png": {
-    "sha256": "e6ef0a6b8a28c014dcfa49f97a88231208e3f09febda54950d6d42ded2bab537",
-    "url": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.e6ef0a6b8a28c014dcfa.png"
-  },
-  "/component-previews/scanned-invoice-to-reviewable-draft.mp4": {
-    "fps": 30.0,
-    "frames": 283,
-    "sha256": "24d32e3132d37df8de7dd8ce94f09bae81ea4a179e660c9ee0cfc2d0beb3d119",
-    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.24d32e3132d37df8de7d.mp4"
-  },
-  "/component-previews/scanned-invoice-to-reviewable-draft.png": {
-    "sha256": "184c759bb9fca18a05e3e7ac5a3b2ba3304bc26515f37c26896f3498521acbb3",
-    "url": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.184c759bb9fca18a05e3.png"
-  },
-  "/component-previews/selected-draft-to-payment-terms.mp4": {
-    "fps": 30.0,
-    "frames": 232,
-    "sha256": "c475c29bc6b208071ed14bbb9c1382bd8d662c2bfb2ca2b1bd40f9b7a646408b",
-    "url": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.c475c29bc6b208071ed1.mp4"
-  },
-  "/component-previews/selected-draft-to-payment-terms.png": {
-    "sha256": "322676b47c6012372825b4d915e40d4123055c889c8edbd6cf7f2e9b3956ada4",
-    "url": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.322676b47c6012372825.png"
   }
 }

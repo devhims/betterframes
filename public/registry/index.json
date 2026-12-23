@@ -33481,13 +33481,14 @@
         "Approval chain"
       ],
       "format": "canvas",
+      "placeholderImages": true,
       "fps": 30,
       "frames": 172,
-      "posterFrame": 143,
-      "poster": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.adb8765de23a6e9c31b1.png",
+      "posterFrame": 149,
+      "poster": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.a02568c0b75f03f65393.png",
       "preview": "/components/approval-route-to-dispatch-receipt/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.43a3035d363f6d2ea535.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.860839887bd82191dc47.mp4",
       "useCases": [
         "Distinguish an invoice with all required approvals from a payment dispatched afterward"
       ]
@@ -33497,7 +33498,7 @@
       "name": "Four Point Wipe to Type Accent",
       "type": "Sparkle transition",
       "category": "Transitions & Effects",
-      "description": "A pointed lens grows over the outgoing plate, covers the frame at the cut, then contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
+      "description": "A pointed lens closes around the outgoing plate and contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
       "tags": [
         "sparkle transition",
         "editable content",
@@ -33550,10 +33551,10 @@
       "fps": 30,
       "frames": 110,
       "posterFrame": 73,
-      "poster": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.e6ef0a6b8a28c014dcfa.png",
+      "poster": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.aeb06266e14226b5ec21.png",
       "preview": "/components/four-point-wipe-to-type-accent/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.99a26ee9d662d9e3bef3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.16b2822d8041623ee34d.mp4",
       "useCases": [
         "Bridge two plates with a four-point shape that becomes the punctuation beside a new headline"
       ]
@@ -33563,7 +33564,7 @@
       "name": "Scanned Invoice to Reviewable Draft",
       "type": "Invoice extraction",
       "category": "Product UI & Devices",
-      "description": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. A subsequent draft receipt repeats its source filename, beneficiary, reference and currency. Incomplete line items withhold the ready state.",
+      "description": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. The inbox opens a draft receipt with its source filename, beneficiary and formatted amount. Incomplete line items withhold the ready state.",
       "tags": [
         "invoice extraction",
         "editable content",
@@ -33616,10 +33617,10 @@
       "fps": 30,
       "frames": 283,
       "posterFrame": 149,
-      "poster": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.184c759bb9fca18a05e3.png",
+      "poster": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.f88698de4e2b16c67bda.png",
       "preview": "/components/scanned-invoice-to-reviewable-draft/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.24d32e3132d37df8de7d.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.88b0719aa0d91a777287.mp4",
       "useCases": [
         "Show a paper invoice being read, then verify the document and amount in the recipient’s draft"
       ]
@@ -33682,10 +33683,10 @@
       "fps": 30,
       "frames": 232,
       "posterFrame": 162,
-      "poster": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.322676b47c6012372825.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.5f94ec91f712187098fc.png",
       "preview": "/components/selected-draft-to-payment-terms/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.c475c29bc6b208071ed1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.499917ffd4cccdca88e5.mp4",
       "useCases": [
         "Compare one selected bill against its date, transfer speed and fee instructions"
       ]

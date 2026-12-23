@@ -14724,9 +14724,10 @@
       "Approval chain"
     ],
     "format": "canvas",
+    "placeholderImages": true,
     "fps": 30,
     "frames": 172,
-    "posterFrame": 143,
+    "posterFrame": 149,
     "poster": "/component-previews/approval-route-to-dispatch-receipt.png",
     "preview": "/components/approval-route-to-dispatch-receipt/",
     "tier": "pro",
@@ -14740,7 +14741,7 @@
     "name": "Four Point Wipe to Type Accent",
     "type": "Sparkle transition",
     "category": "Transitions & Effects",
-    "description": "A pointed lens grows over the outgoing plate, covers the frame at the cut, then contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
+    "description": "A pointed lens closes around the outgoing plate and contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
     "tags": [
       "sparkle transition",
       "editable content",
@@ -14806,7 +14807,7 @@
     "name": "Scanned Invoice to Reviewable Draft",
     "type": "Invoice extraction",
     "category": "Product UI & Devices",
-    "description": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. A subsequent draft receipt repeats its source filename, beneficiary, reference and currency. Incomplete line items withhold the ready state.",
+    "description": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. The inbox opens a draft receipt with its source filename, beneficiary and formatted amount. Incomplete line items withhold the ready state.",
     "tags": [
       "invoice extraction",
       "editable content",
