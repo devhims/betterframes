@@ -2,6 +2,7 @@ import type {ComponentEntry, ReviewedFilm} from '../lib/catalog-types.ts';
 // Rebuild the paid portion from the public metadata export; Free entries are maintained in this checkout.
 import {existsSync} from 'node:fs';
 import previews from '../data/pro-previews.json' with {type:'json'};
+import reviews from '../data/film-segments.json' with {type:'json'};
 import recordedFilms from '../data/recorded-films.json' with {type:'json'};
 import brands from '../data/film-brands.json' with {type:'json'};
 import additional from '../data/additional-film-credits.json' with {type:'json'};
@@ -66,6 +67,8 @@ export function catalogComponents(existing, exported: ComponentEntry[] = preview
 }
 
 export function reviewedFilms(components) {
+  const chapters = new Map(Object.entries(reviews).map(([id, review]) =>
+    [id, new Set<string>('sequences' in review ? review.sequences.map(row => row.layerId) : [])] as const));
   const films = new Map<string,ReviewedFilm>(recordedFilms.map(film => {
     const id = film.id === '005' ? 'base44-superagent' : film.id;
     return [id, {...film, ...(id !== film.id && {id, catalogId:film.id}), components:[]}];
@@ -74,7 +77,8 @@ export function reviewedFilms(components) {
     for (const source of [...(item.sources ?? []), ...filmPresets(item).map(p => p.source)]) {
       if (!films.has(source.id)) films.set(source.id, {id:source.id, title:source.title,
         company:source.company, page:source.page, scope:'Source shot review', components:[]});
-      const ids = films.get(source.id)!.components;
+      const film = films.get(source.id)!;
+      const ids = chapters.get(source.id)?.has(item.id) ? (film.sequences ??= []) : film.components;
       if (!ids.includes(item.id)) ids.push(item.id);
     }
   }

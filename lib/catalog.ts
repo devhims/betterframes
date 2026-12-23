@@ -90,7 +90,9 @@ export type FilmComponentCard = Pick<ComponentEntry,'id' | 'name' | 'preview' | 
 };
 export function getFilmComponents(id: string) {
   const cards: FilmComponentCard[] = [];
+  const sequences = new Set((reviewedFilms as ReviewedFilm[]).find(film => film.id === id)?.sequences);
   for (const item of registry.components as ComponentEntry[]) {
+    if (sequences.has(item.id)) continue;
     const variant = filmPresets(item).find(p => p.source.id === id);
     if (variant) {
       cards.push({id:item.id, name:variant.name, preview:variant.preview, ...cardPoster(variant.poster),

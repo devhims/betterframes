@@ -2565,7 +2565,6 @@
         "note": "Violet light gathers at the lower edge, dims behind the symbol and swells under the next headline.",
         "preview": "/components/violet-horizon-bloom/",
         "layerId": "violet-horizon-bloom",
-        "pick": true,
         "editorialUse": "Carry a product launch through alternating dark and illuminated chapters.",
         "closestMatch": "Defocused Color Pools"
       },
@@ -2582,18 +2581,6 @@
         "closestMatch": "Typewriter Text with Caret"
       },
       {
-        "start": 0.0,
-        "end": 7.866666666666666,
-        "name": "Question to Assistant Introduction",
-        "decision": "Built · Transition",
-        "note": "A two-part question fills with sample forms. A moving lead word clears the stage for a spinning mark and expanding capability line.",
-        "preview": "/components/question-to-assistant-introduction/",
-        "layerId": "question-to-assistant-introduction",
-        "pick": true,
-        "editorialUse": "Introduce a product as the answer to a familiar frustration.",
-        "closestMatch": "Coding Plan Typewriter Title"
-      },
-      {
         "start": 1.0333333333333334,
         "end": 4.6,
         "name": "Orbiting Form Fragments",
@@ -2601,7 +2588,6 @@
         "note": "Contrasting payment fields enter at different depths around an open headline lane and spread apart on exit.",
         "preview": "/components/orbiting-form-fragments/",
         "layerId": "orbiting-form-fragments",
-        "pick": true,
         "editorialUse": "Surround a claim with editable evidence from several forms.",
         "closestMatch": "Receding Window Stack"
       },
@@ -2637,21 +2623,8 @@
         "note": "A traveling highlight moves the emphasis from a singular action to its larger alternative as the camera changes scale.",
         "preview": "/components/tracking-quantity-headline/",
         "layerId": "tracking-quantity-headline",
-        "pick": true,
         "editorialUse": "Contrast one item with a bulk workflow.",
         "closestMatch": "Masked Text Reveal"
-      },
-      {
-        "start": 7.866666666666666,
-        "end": 14.3,
-        "name": "Instruction to Attached File",
-        "decision": "Built · Transition",
-        "note": "A tracking instruction leads to a highlighted action, a document drop and the destination above the message.",
-        "preview": "/components/instruction-to-attached-file/",
-        "layerId": "instruction-to-attached-file",
-        "pick": true,
-        "editorialUse": "Demonstrate a forwarding shortcut.",
-        "closestMatch": "Campaign Attachment Composer"
       },
       {
         "start": 9.633333333333333,
@@ -2685,21 +2658,8 @@
         "note": "A short destination resolves in groups above the shrinking interface and lifts out as the camera pushes in.",
         "preview": "/components/destination-caption-lift/",
         "layerId": "destination-caption-lift",
-        "pick": true,
         "editorialUse": "Identify the destination of a transfer above a product view.",
         "closestMatch": "Masked Text Reveal"
-      },
-      {
-        "start": 13.866666666666667,
-        "end": 23.3,
-        "name": "Scanned Invoice to Reviewable Draft",
-        "decision": "Built · Transition",
-        "note": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. The inbox opens a draft receipt with its source filename, beneficiary and formatted amount. Incomplete line items withhold the ready state.",
-        "preview": "/components/scanned-invoice-to-reviewable-draft/",
-        "layerId": "scanned-invoice-to-reviewable-draft",
-        "pick": true,
-        "editorialUse": "Show a paper invoice being read, then verify the document and amount in the recipient’s draft",
-        "closestMatch": "Receipt Scan Animation"
       },
       {
         "start": 14.3,
@@ -2709,7 +2669,6 @@
         "note": "An editable sheet turns, approaches the lens and recedes on edge. It also accepts a replacement document image.",
         "preview": "/components/turning-document-push/",
         "layerId": "turning-document-push",
-        "pick": true,
         "editorialUse": "Bring a report or quote forward for inspection.",
         "closestMatch": "Source Files to Artifact Shelf"
       },
@@ -2721,7 +2680,6 @@
         "note": "Two lit phrases resolve on opposite sides of an open center and clear on the push.",
         "preview": "/components/split-caption-around-subject/",
         "layerId": "split-caption-around-subject",
-        "pick": true,
         "editorialUse": "Name an action and outcome around a device.",
         "closestMatch": "Masked Text Reveal"
       },
@@ -2745,7 +2703,6 @@
         "note": "A narrow highlight sharpens an intertitle from left to right before the line lifts away.",
         "preview": "/components/light-sweep-time-bridge/",
         "layerId": "light-sweep-time-bridge",
-        "pick": true,
         "editorialUse": "Compress an off-screen wait between two product states.",
         "closestMatch": "Neon Title Trace"
       },
@@ -2757,7 +2714,6 @@
         "note": "An angled inbox rises, marks the new draft and pushes into a checked receipt and its clickable action.",
         "preview": "/components/inbox-to-draft-receipt/",
         "layerId": "inbox-to-draft-receipt",
-        "pick": true,
         "editorialUse": "Follow an email notification into a reviewable record.",
         "closestMatch": "Payment Notification Stack"
       },
@@ -2771,18 +2727,6 @@
         "layerId": "four-point-glass-iris",
         "pick": true,
         "editorialUse": "Connect two shots through a traveling accent using two replacement images.",
-        "closestMatch": "Status Dot Iris"
-      },
-      {
-        "start": 23.3,
-        "end": 26.966666666666665,
-        "name": "Four Point Wipe to Type Accent",
-        "decision": "Built · Transition",
-        "note": "A pointed lens closes around the outgoing plate and contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
-        "preview": "/components/four-point-wipe-to-type-accent/",
-        "layerId": "four-point-wipe-to-type-accent",
-        "pick": true,
-        "editorialUse": "Bridge two plates with a four-point shape that becomes the punctuation beside a new headline",
         "closestMatch": "Status Dot Iris"
       },
       {
@@ -2810,18 +2754,6 @@
         "closestMatch": "Invoice Amount Highlight"
       },
       {
-        "start": 26.966666666666665,
-        "end": 34.7,
-        "name": "Selected Draft to Payment Terms",
-        "decision": "Built · Transition",
-        "note": "A draft row opens beside the corresponding invoice. Date, speed and fee allocation settle independently, and the chosen bill supplies the currency and total. An unknown invoice or invalid option cannot enter approval.",
-        "preview": "/components/selected-draft-to-payment-terms/",
-        "layerId": "selected-draft-to-payment-terms",
-        "pick": true,
-        "editorialUse": "Compare one selected bill against its date, transfer speed and fee instructions",
-        "closestMatch": "Stripe Payment Settings"
-      },
-      {
         "start": 29.766666666666666,
         "end": 30.133333333333333,
         "name": "Rising Light to Dark Wipe",
@@ -2829,7 +2761,6 @@
         "note": "A dark pool with a violet edge climbs across the lower frame and replaces a light shot.",
         "preview": "/components/rising-light-to-dark-wipe/",
         "layerId": "rising-light-to-dark-wipe",
-        "pick": true,
         "editorialUse": "Move from a light summary to a dark detail shot.",
         "closestMatch": "Status Dot Iris"
       },
@@ -2841,7 +2772,6 @@
         "note": "A tilted form rises beside its source document. The camera descends through the inputs without losing the reference.",
         "preview": "/components/document-beside-review-form/",
         "layerId": "document-beside-review-form",
-        "pick": true,
         "editorialUse": "Show a user checking an extracted form against its source.",
         "closestMatch": "App Connection Checklist"
       },
@@ -2853,7 +2783,6 @@
         "note": "A hand steps through three segmented rows. Timing, speed and cost change state independently.",
         "preview": "/components/segmented-choice-walkthrough/",
         "layerId": "segmented-choice-walkthrough",
-        "pick": true,
         "editorialUse": "Show a user configuring several delivery options.",
         "closestMatch": "Stripe Payment Settings"
       },
@@ -2865,21 +2794,8 @@
         "note": "The camera lands on the lower corner. A hand presses the glowing action before the panel lifts away.",
         "preview": "/components/glinting-submit-corner/",
         "layerId": "glinting-submit-corner",
-        "pick": true,
         "editorialUse": "End a configuration flow with a clear submission.",
         "closestMatch": "Code Mode Glow Switch"
-      },
-      {
-        "start": 34.7,
-        "end": 40.43333333333333,
-        "name": "Approval Route to Dispatch Receipt",
-        "decision": "Built · Transition",
-        "note": "Reviewers resolve individually for the selected invoice. An approval pill precedes a separate dispatch ring. Missing, declined or unrelated decisions keep the route visible. The final receipt shows the selected beneficiary and amount.",
-        "preview": "/components/approval-route-to-dispatch-receipt/",
-        "layerId": "approval-route-to-dispatch-receipt",
-        "pick": true,
-        "editorialUse": "Distinguish an invoice with all required approvals from a payment dispatched afterward",
-        "closestMatch": "Phased Task Checklist"
       },
       {
         "start": 35.166666666666664,
@@ -2901,7 +2817,6 @@
         "note": "Reviewer strips close into a single luminous capsule with a two-beat status message.",
         "preview": "/components/approval-strips-to-capsule/",
         "layerId": "approval-strips-to-capsule",
-        "pick": true,
         "editorialUse": "Turn a set of accepted checks into one result.",
         "closestMatch": "Phased Task Checklist"
       },
@@ -2913,7 +2828,6 @@
         "note": "The capsule opens into a tapered mint stroke, draws a check and lifts to admit a receipt.",
         "preview": "/components/tapered-ring-to-confirmation/",
         "layerId": "tapered-ring-to-confirmation",
-        "pick": true,
         "editorialUse": "Distinguish a submitted transfer from a completed transfer.",
         "closestMatch": "Security Scan Shield Reveal"
       },
@@ -2937,21 +2851,8 @@
         "note": "Pale mint reflections crossfade into two soft lilac pools behind the closing line.",
         "preview": "/components/mint-to-lilac-reflections/",
         "layerId": "mint-to-lilac-reflections",
-        "pick": true,
         "editorialUse": "Bridge the success palette into a brand palette.",
         "closestMatch": "Defocused Color Pools"
-      },
-      {
-        "start": 40.43333333333333,
-        "end": 47.1,
-        "name": "Benefits to Signature",
-        "decision": "Built · Transition",
-        "note": "A receipt exits into the visible benefits, repeated outlines, spinning signature and typed destination.",
-        "preview": "/components/benefits-to-signature/",
-        "layerId": "benefits-to-signature",
-        "pick": true,
-        "editorialUse": "Connect a demonstrated result to the closing brand and destination.",
-        "closestMatch": "Question & Wordmark End Card"
       },
       {
         "start": 40.63333333333333,
@@ -2973,7 +2874,6 @@
         "note": "Offset four-point outlines rotate and contract around a clear area for a headline.",
         "preview": "/components/rotating-sparkle-outlines/",
         "layerId": "rotating-sparkle-outlines",
-        "pick": true,
         "editorialUse": "Frame a final claim and focus attention on the center.",
         "closestMatch": "Ribbon Path Draw"
       },
@@ -2997,7 +2897,6 @@
         "note": "A compact dark pill grows to fit a typed address beneath a moving mint glint.",
         "preview": "/components/typing-site-pill/",
         "layerId": "typing-site-pill",
-        "pick": true,
         "editorialUse": "Add a closing web address beneath a logo.",
         "closestMatch": "CLI Install End Card"
       },
@@ -3007,6 +2906,143 @@
         "name": "Black tail",
         "decision": "Skip",
         "note": "26 frames of black padding. Preserve the delivery length in the edit. There is no separate animation."
+      }
+    ],
+    "objective": "Encourage finance teams to try iBanPay by showing how one forwarded invoice becomes a draft they can check against the original and approve before money moves.",
+    "sequences": [
+      {
+        "start": 0.0,
+        "end": 7.866666666666666,
+        "name": "Question to Assistant Introduction",
+        "decision": "Sequence",
+        "note": "A two-part question fills with sample forms. A moving lead word clears the stage for a spinning mark and expanding capability line.",
+        "preview": "/components/question-to-assistant-introduction/",
+        "layerId": "question-to-assistant-introduction",
+        "editorialUse": "Introduce a product as the answer to a familiar frustration.",
+        "closestMatch": "Coding Plan Typewriter Title",
+        "layers": [
+          "violet-horizon-bloom",
+          "two-pass-question-caret",
+          "orbiting-form-fragments",
+          "lead-word-to-turning-mark",
+          "traveling-rim-tagline"
+        ],
+        "editEndFrame": 236
+      },
+      {
+        "start": 7.866666666666666,
+        "end": 14.3,
+        "name": "Instruction to Attached File",
+        "decision": "Sequence",
+        "note": "A tracking instruction leads to a highlighted action, a document drop and the destination above the message.",
+        "preview": "/components/instruction-to-attached-file/",
+        "layerId": "instruction-to-attached-file",
+        "editorialUse": "Demonstrate a forwarding shortcut.",
+        "closestMatch": "Campaign Attachment Composer",
+        "layers": [
+          "violet-horizon-bloom",
+          "tracking-quantity-headline",
+          "luminous-action-to-toolbar",
+          "dragged-document-to-attachment",
+          "destination-caption-lift"
+        ],
+        "editEndFrame": 416
+      },
+      {
+        "start": 13.866666666666667,
+        "end": 23.3,
+        "name": "Scanned Invoice to Reviewable Draft",
+        "decision": "Sequence",
+        "note": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. The inbox opens a draft receipt with its source filename, beneficiary and formatted amount. Incomplete line items withhold the ready state.",
+        "preview": "/components/scanned-invoice-to-reviewable-draft/",
+        "layerId": "scanned-invoice-to-reviewable-draft",
+        "editorialUse": "Show a paper invoice being read, then verify the document and amount in the recipient’s draft",
+        "closestMatch": "Receipt Scan Animation",
+        "layers": [
+          "dragged-document-to-attachment",
+          "destination-caption-lift",
+          "turning-document-push",
+          "split-caption-around-subject",
+          "bracket-scan-and-field-locks",
+          "light-sweep-time-bridge",
+          "inbox-to-draft-receipt",
+          "four-point-glass-iris"
+        ],
+        "editEndFrame": 699
+      },
+      {
+        "start": 23.3,
+        "end": 26.966666666666665,
+        "name": "Four Point Wipe to Type Accent",
+        "decision": "Sequence",
+        "note": "A pointed lens closes around the outgoing plate and contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
+        "preview": "/components/four-point-wipe-to-type-accent/",
+        "layerId": "four-point-wipe-to-type-accent",
+        "editorialUse": "Bridge two plates with a four-point shape that becomes the punctuation beside a new headline",
+        "closestMatch": "Status Dot Iris",
+        "layers": [
+          "four-point-glass-iris",
+          "bouncing-accent-word-reveal"
+        ],
+        "editEndFrame": 809
+      },
+      {
+        "start": 26.966666666666665,
+        "end": 34.7,
+        "name": "Selected Draft to Payment Terms",
+        "decision": "Sequence",
+        "note": "A draft row opens beside the corresponding invoice. Date, speed and fee allocation settle independently, and the chosen bill supplies the currency and total. An unknown invoice or invalid option cannot enter approval.",
+        "preview": "/components/selected-draft-to-payment-terms/",
+        "layerId": "selected-draft-to-payment-terms",
+        "editorialUse": "Compare one selected bill against its date, transfer speed and fee instructions",
+        "closestMatch": "Stripe Payment Settings",
+        "layers": [
+          "dashboard-row-isolation",
+          "rising-light-to-dark-wipe",
+          "document-beside-review-form",
+          "segmented-choice-walkthrough",
+          "glinting-submit-corner"
+        ],
+        "editEndFrame": 1041
+      },
+      {
+        "start": 34.7,
+        "end": 40.43333333333333,
+        "name": "Approval Route to Dispatch Receipt",
+        "decision": "Sequence",
+        "note": "Reviewers resolve individually for the selected invoice. An approval pill precedes a separate dispatch ring. Missing, declined or unrelated decisions keep the route visible. The final receipt shows the selected beneficiary and amount.",
+        "preview": "/components/approval-route-to-dispatch-receipt/",
+        "layerId": "approval-route-to-dispatch-receipt",
+        "editorialUse": "Distinguish an invoice with all required approvals from a payment dispatched afterward",
+        "closestMatch": "Phased Task Checklist",
+        "layers": [
+          "glinting-submit-corner",
+          "staggered-reviewer-decisions",
+          "approval-strips-to-capsule",
+          "tapered-ring-to-confirmation",
+          "receipt-card-pullback"
+        ],
+        "editEndFrame": 1213
+      },
+      {
+        "start": 40.43333333333333,
+        "end": 47.1,
+        "name": "Benefits to Signature",
+        "decision": "Sequence",
+        "note": "A receipt exits into the visible benefits, repeated outlines, spinning signature and typed destination.",
+        "preview": "/components/benefits-to-signature/",
+        "layerId": "benefits-to-signature",
+        "editorialUse": "Connect a demonstrated result to the closing brand and destination.",
+        "closestMatch": "Question & Wordmark End Card",
+        "layers": [
+          "receipt-card-pullback",
+          "mint-to-lilac-reflections",
+          "contracting-benefit-lines",
+          "rotating-sparkle-outlines",
+          "nested-strokes-to-wordmark",
+          "typing-site-pill"
+        ],
+        "editEndFrame": 1413
       }
     ]
   }
