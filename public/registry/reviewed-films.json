@@ -247,6 +247,22 @@
     ]
   },
   {
+    "id": "XM7bvYF7Kyk",
+    "title": "Fireflies AI Talk Launch Video",
+    "company": "Fireflies AI",
+    "page": "/films/XM7bvYF7Kyk/",
+    "scope": "Source shot review",
+    "components": [
+      "expanding-window-reveal",
+      "pressed-key-to-listening-capsule",
+      "dictated-fragments-to-reply-draft",
+      "spoken-correction-to-chat-draft",
+      "spoken-ordinals-to-agenda-bullets",
+      "listening-capsule-signoff",
+      "live-transcript-overlay"
+    ]
+  },
+  {
     "id": "6aioEoCdBJw",
     "title": "Framer 3.0 with Agents, Branching, and a new Community",
     "company": "Framer",
@@ -254,6 +270,18 @@
     "scope": "Source shot review",
     "components": [
       "glowing-canvas-edge-reveal"
+    ]
+  },
+  {
+    "id": "56b9uHAcHYc",
+    "title": "Gemini in Chrome: Help right where you need it",
+    "company": "Google",
+    "page": "/films/56b9uHAcHYc/",
+    "scope": "Source shot review",
+    "components": [
+      "headline-action-insert",
+      "cinematic-typewriter",
+      "masked-headline-behind-card"
     ]
   },
   {
@@ -305,6 +333,36 @@
     ]
   },
   {
+    "id": "YUYeHMsqbmY",
+    "title": "Introducing Claude Meetings",
+    "company": "Anthropic",
+    "page": "/films/YUYeHMsqbmY/",
+    "scope": "Source shot review",
+    "components": [
+      "brainstorm-to-ranked-board",
+      "call-grid-admits-assistant",
+      "looping-stroke-status-mark",
+      "meeting-notes-to-workback-plan",
+      "voice-request-title"
+    ]
+  },
+  {
+    "id": "YewAJPawE7I",
+    "title": "Introducing Claude Whiteboards, Sheets, and Data",
+    "company": "Anthropic",
+    "page": "/films/YewAJPawE7I/",
+    "scope": "Source shot review",
+    "components": [
+      "selected-verb-headline",
+      "typed-title-to-tool-row",
+      "collaborative-title-assembly",
+      "illustrated-milestone-path",
+      "historical-rows-to-forecast-sheet",
+      "dashboard-to-scrolling-data-story",
+      "multiplayer-cursor-reactions"
+    ]
+  },
+  {
     "id": "FcSzZsEXDFk",
     "title": "Introducing Connectors",
     "company": "Replit",
@@ -323,6 +381,16 @@
     ]
   },
   {
+    "id": "79U_ON0fCdc",
+    "title": "Introducing Draft Mode for Midjourney V7",
+    "company": "Midjourney",
+    "page": "/films/79U_ON0fCdc/",
+    "scope": "Source shot review",
+    "components": [
+      "ascii-orbit-backdrop"
+    ]
+  },
+  {
     "id": "R1cF4T4lgI4",
     "title": "Introducing Notion 3.0: Agents",
     "company": "Notion",
@@ -330,6 +398,19 @@
     "scope": "Source shot review",
     "components": [
       "avatar-accessory-carousel"
+    ]
+  },
+  {
+    "id": "3_OfReqFY5c",
+    "title": "Introducing RC-20 Retro Color v2",
+    "company": "XLN Audio",
+    "page": "/films/3_OfReqFY5c/",
+    "scope": "Source shot review",
+    "components": [
+      "neon-title-trace",
+      "expanding-title-echoes",
+      "concentric-echo-rings",
+      "spectrum-track-backdrop"
     ]
   },
   {
@@ -344,6 +425,34 @@
       "reflective-version-number-reveal",
       "split-action-button-reveal",
       "timecoded-review-comment-pins"
+    ]
+  },
+  {
+    "id": "EPyyyB23NUU",
+    "title": "Introducing the GitHub Copilot coding agent",
+    "company": "GitHub",
+    "page": "/films/EPyyyB23NUU/",
+    "scope": "Source shot review",
+    "components": [
+      "banking-icon-with-particle-wake",
+      "staggered-icon-row-reveal",
+      "rolling-word-headline"
+    ]
+  },
+  {
+    "id": "yyvVUEPSCu0",
+    "title": "Introducing workspace agents in ChatGPT",
+    "company": "OpenAI",
+    "page": "/films/yyvVUEPSCu0/",
+    "scope": "Source shot review",
+    "components": [
+      "introducing-title",
+      "pointer-tag-headline",
+      "sliding-profile-strip",
+      "lift-and-type-headline",
+      "staggered-spinner-checklist",
+      "completion-check-closeup",
+      "accelerating-icon-roster"
     ]
   },
   {
@@ -408,6 +517,32 @@
       "gradient-brace-headline",
       "code-mode-glow-switch",
       "custom-domain-publish-card"
+    ]
+  },
+  {
+    "id": "GPUpvxQ-_NU",
+    "title": "MCP 2.0: Don't Just Build Fast. Build for What's Next.",
+    "company": "Webflow",
+    "page": "/films/GPUpvxQ-_NU/",
+    "scope": "Source shot review",
+    "components": [
+      "rising-release-title",
+      "two-line-title-in-selection-bounds",
+      "tilted-preview-card-rise",
+      "builder-opens-and-builds-nav",
+      "heading-types-in-element-selection",
+      "builder-pulls-back-to-finished-page",
+      "template-slots-take-bindings",
+      "cms-item-editor-fills-fields",
+      "bound-page-reveal",
+      "pricing-page-swing-in",
+      "change-digest-above-prompt",
+      "site-page-grid-pull-back",
+      "seo-panel-search-preview",
+      "team-thread-above-reply-box",
+      "prompt-composer-lands-and-types",
+      "analytics-dashboard-swing-in",
+      "answer-bubbles-over-focus-pull"
     ]
   },
   {
@@ -669,6 +804,20 @@
     ]
   },
   {
+    "id": "SaVTePqaPeM",
+    "title": "Tag @PostHog in Slack",
+    "company": "PostHog",
+    "page": "/films/SaVTePqaPeM/",
+    "scope": "Source shot review",
+    "components": [
+      "mention-picker-to-send",
+      "mention-verb-sendoff",
+      "reaction-to-review-receipt",
+      "threaded-request-correction",
+      "notification-focus-switch"
+    ]
+  },
+  {
     "id": "003",
     "title": "TasteGraph",
     "scope": "Film with extracted components",
@@ -769,6 +918,16 @@
     ]
   },
   {
+    "id": "EFLKCWqQ1mk",
+    "title": "What's New in Substance 3D Painter 11.1 | Adobe Substance 3D",
+    "company": "Adobe",
+    "page": "/films/EFLKCWqQ1mk/",
+    "scope": "Source shot review",
+    "components": [
+      "expanding-frame-label"
+    ]
+  },
+  {
     "id": "IZpDoqPaItM",
     "title": "Wix Harmony: The new way to create",
     "company": "Wix",
@@ -804,6 +963,24 @@
     ]
   },
   {
+    "id": "Gy1jSeSzAhk",
+    "title": "Your apps have moved into Claude",
+    "company": "Anthropic",
+    "page": "/films/Gy1jSeSzAhk/",
+    "scope": "Source shot review",
+    "components": [
+      "agent-progress-line",
+      "app-strip-to-add",
+      "dither-size-scrub",
+      "document-summary-and-status",
+      "revision-sheet-highlights",
+      "selected-verb-headline",
+      "symbol-to-wordmark",
+      "tile-to-workspace",
+      "workspace-carousel"
+    ]
+  },
+  {
     "id": "oIcP3BOvyeY",
     "title": "Your ideas, your apps—Base44",
     "company": "Base44",
@@ -830,6 +1007,40 @@
       "video-frame-extraction-demo",
       "diagram-evidence-split-view",
       "cli-install-end-card"
+    ]
+  },
+  {
+    "id": "IypXvHej9eY",
+    "title": "Claude for Chrome brings AI where you’re already working",
+    "company": "Anthropic",
+    "page": "/films/IypXvHej9eY/",
+    "scope": "Source shot review",
+    "components": [
+      "title-to-browser-sketch",
+      "site-permission-scope-picker",
+      "receipts-into-budget-rows",
+      "reviewed-ledger-to-sent-update",
+      "browser-extension-first-message",
+      "invoice-amount-highlight"
+    ]
+  },
+  {
+    "id": "Z9k5oI3Paoc",
+    "title": "Introducing Businesses in ChatGPT in beta",
+    "company": "OpenAI",
+    "page": "/films/Z9k5oI3Paoc/",
+    "scope": "Source shot review",
+    "components": [
+      "orbiting-product-title",
+      "rolling-name-insert",
+      "business-listing-to-claim-receipt",
+      "two-beat-typed-heading",
+      "product-rows-to-shelf",
+      "shopping-answer-reveal",
+      "discovery-topic-ring",
+      "chart-to-profile-editor",
+      "product-arc-to-verification-badge",
+      "badge-to-wordmark"
     ]
   }
 ]
