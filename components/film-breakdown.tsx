@@ -11,13 +11,18 @@ type Breakdown = {objective: string; sequences: Beat[]; segments: Beat[]};
 export default function FilmBreakdown({review}: {review: Breakdown}) {
   const [active, setActive] = useState<Beat | null>(null);
   const [chapters, setChapters] = useState(true);
-  const shots = review.segments.filter(row => row.pick);
+  const shots = review.segments.filter(row => row.layerId);
+  const picks = shots.filter(row => row.pick);
+  const [shortlist, setShortlist] = useState(false);
   const rows = [...review.segments, ...review.sequences];
   useEffect(() => {
     function select() {
       const {row} = readFilmHash(location.hash, [...review.segments, ...review.sequences]);
       setActive(row);
-      if (row) setChapters(review.sequences.includes(row));
+      if (row) {
+        setChapters(review.sequences.includes(row));
+        if (!row.pick) setShortlist(false);
+      }
     }
     select();
     window.addEventListener('hashchange', select);
@@ -28,9 +33,10 @@ export default function FilmBreakdown({review}: {review: Breakdown}) {
     <p>{review.objective}</p>
     <div className="mk-pill-tabs">
       <button aria-pressed={chapters} onClick={() => setChapters(true)}>Sequences <span>{review.sequences.length}</span></button>
-      <button aria-pressed={!chapters} onClick={() => setChapters(false)}>Components <span>{shots.length}</span></button>
+      <button aria-pressed={!chapters && !shortlist} onClick={() => {setChapters(false); setShortlist(false)}}>Components <span>{shots.length}</span></button>
+      <button aria-pressed={!chapters && shortlist} onClick={() => {setChapters(false); setShortlist(true)}}>Shortlist <span>{picks.length}</span></button>
     </div>
-    <ol>{(chapters ? review.sequences : shots).map(row => (
+    <ol>{(chapters ? review.sequences : shortlist ? picks : shots).map(row => (
       <li key={row.layerId}>
         <a href={segmentHash(row, rows)} aria-current={active === row ? 'true' : undefined}
           onClick={event => {

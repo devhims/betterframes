@@ -57,7 +57,7 @@ export default function FilmDetail({film,previous,next,components=[],alternateCu
       {alternateCuts.map(cut => <p key={cut.page}><Link className="back" href={cut.page}>Watch the alternate cut · {cut.title} ↗</Link></p>)}
       {related.map(link => <p key={link.page}><Link className="back" href={link.page}>{link.title} →</Link></p>)}
       {breakdown && reviewAvailable === false && <FilmBreakdown review={breakdown}/>}
-      <FilmComponentGallery items={components} segments={segmentReview?.segments}/>
+      <FilmComponentGallery items={components} segments={breakdown ? [...breakdown.segments, ...breakdown.sequences] : segmentReview?.segments}/>
   </div>;
   const details = <aside className="facts" data-glass="warm"><h2>Film details</h2><dl>
       {film.company && <><dt>Company / brand</dt><dd>{film.ycCompanyUrl ? <a href={film.ycCompanyUrl} target="_blank" rel="noreferrer" aria-label={film.company+' on Y Combinator'}>{film.company} <ArrowUpRight size={13}/></a> : film.company}</dd></>}<dt>Original video title</dt><dd>{film.title}</dd>{film.channel && <><dt>Published by</dt><dd>{film.channelId?<a href={'https://www.youtube.com/channel/'+film.channelId} target="_blank" rel="noreferrer">{film.channel} <ArrowUpRight size={13}/></a>:film.channel}</dd></>}

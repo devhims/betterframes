@@ -2575,7 +2575,6 @@
         "layerId": "traveling-light-wash",
         "decision": "Built",
         "note": "Follow the blue band behind both the controls and the app icon. It rises independently of the foreground.",
-        "pick": true,
         "preview": "/components/traveling-light-wash/"
       },
       {
@@ -2632,7 +2631,6 @@
         "layerId": "dark-handset-reveal",
         "decision": "Built",
         "note": "A tilted phone pulls away as the Payments panel floats into the stack.",
-        "pick": true,
         "preview": "/components/dark-handset-reveal/"
       },
       {
@@ -2642,7 +2640,6 @@
         "layerId": "reflective-ribbon-field",
         "decision": "Built",
         "note": "Sharp glass folds frame the full phone. The colored rim follows its contour.",
-        "pick": true,
         "preview": "/components/reflective-ribbon-field/"
       },
       {
@@ -2662,7 +2659,6 @@
         "layerId": "refracted-light-sweep",
         "decision": "Built",
         "note": "The close-up cuts to a soft blue fold and a separate beam that sweeps out of focus.",
-        "pick": true,
         "preview": "/components/refracted-light-sweep/"
       },
       {
@@ -2672,7 +2668,6 @@
         "layerId": "people-and-messages-pullback",
         "decision": "Built · Transition",
         "note": "The camera pulls back from one portrait to reveal people and messages around the benefit line.",
-        "pick": true,
         "preview": "/components/people-and-messages-pullback/"
       },
       {
@@ -2692,7 +2687,6 @@
         "layerId": "tilted-card-carousel",
         "decision": "Built · Transition",
         "note": "A card rises over a reflective spiral. The carousel exchanges it for another card as the angle changes.",
-        "pick": true,
         "preview": "/components/tilted-card-carousel/"
       },
       {
@@ -2702,7 +2696,6 @@
         "layerId": "three-beat-product-labels",
         "decision": "Built · Transition",
         "note": "Three labels hold for 15, 19 and 20 frames while the same transfer continues.",
-        "pick": true,
         "preview": "/components/three-beat-product-labels/"
       },
       {
@@ -2712,7 +2705,6 @@
         "layerId": "expanding-brand-statement",
         "decision": "Built · Transition",
         "note": "The brand shifts left as its claim expands into the space on the right.",
-        "pick": true,
         "preview": "/components/expanding-brand-statement/"
       },
       {
@@ -2732,7 +2724,6 @@
         "layerId": "download-and-confirm",
         "decision": "Built · Transition",
         "note": "The tap starts a progress ring. Watch the button change to Open before the cut.",
-        "pick": true,
         "preview": "/components/download-and-confirm/"
       },
       {
@@ -2753,7 +2744,14 @@
         "name": "From sameness to choice",
         "layerId": "from-sameness-to-choice",
         "note": "Start with repetition, isolate one product and return to a grid of distinct layouts. The first musical accent leads the icon by three frames.",
-        "decision": "Sequence"
+        "decision": "Sequence",
+        "layers": [
+          "traveling-light-wash",
+          "control-wall-headline",
+          "app-icon-to-handset",
+          "handset-claim-reveal",
+          "personalized-phone-gallery"
+        ]
       },
       {
         "start": 13.96,
@@ -2761,7 +2759,15 @@
         "name": "Two ways to customize",
         "layerId": "two-ways-to-customize",
         "note": "Show the reorder, then cut from sharp glass folds to a softer streak of light for the close-up. Repeat the Save action after a different edit.",
-        "decision": "Sequence"
+        "decision": "Sequence",
+        "layers": [
+          "setup",
+          "reorder-sections-and-save",
+          "reflective-ribbon-field",
+          "dark-handset-reveal",
+          "refracted-light-sweep",
+          "exchange-visible-and-hidden-sections"
+        ]
       },
       {
         "start": 23.6,
@@ -2769,7 +2775,13 @@
         "name": "Say less while the product proves more",
         "layerId": "let-the-product-speak",
         "note": "Leave room for the switch accent, move closer to the cards and time three short claims to a single continuous transfer.",
-        "decision": "Sequence"
+        "decision": "Sequence",
+        "layers": [
+          "people-and-messages-pullback",
+          "synchronized-theme-switch",
+          "tilted-card-carousel",
+          "three-beat-product-labels"
+        ]
       },
       {
         "start": 32,
@@ -2777,7 +2789,11 @@
         "name": "Claim followed by comparison",
         "layerId": "claim-and-comparison",
         "note": "Expand a short claim, then prove it with two different choices next to one unchanged layout.",
-        "decision": "Sequence"
+        "decision": "Sequence",
+        "layers": [
+          "expanding-brand-statement",
+          "independent-home-page-arrangements"
+        ]
       },
       {
         "start": 37.44,
@@ -2785,7 +2801,11 @@
         "name": "Action before signoff",
         "layerId": "action-before-signoff",
         "note": "Let the action finish before the brand appears. Hold the tagline through the musical decay.",
-        "decision": "Sequence"
+        "decision": "Sequence",
+        "layers": [
+          "download-and-confirm",
+          "trace-and-fill-lockup"
+        ]
       }
     ]
   }
