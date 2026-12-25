@@ -624,7 +624,6 @@
         "decision": "Built",
         "note": "A written request becomes a named strength slider that actually blends the before and after images.",
         "preview": "/components/prompt-to-restyle-strength/",
-        "pick": true,
         "editorialUse": "Show how strongly a treatment changes a photo used for a destination campaign",
         "closestMatch": "Image Variation Request"
       },
@@ -672,6 +671,8 @@
         "decision": "Skip",
         "note": "The closing red field and publisher mark finish the film."
       }
-    ]
+    ],
+    "objective": "Show image makers how to adjust a specific part of a photograph and inspect what changed.",
+    "editorialPattern": "Use a visible control to isolate the change, compare before and after, then reveal the editable layers."
   }
 }
