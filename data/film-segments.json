@@ -624,7 +624,6 @@
         "decision": "Built",
         "note": "The two-column shelf scrolls to a template. The pointer carries its duplicate onto the canvas before the final push.",
         "preview": "/components/template-shelf-extraction/",
-        "pick": true,
         "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
         "closestMatch": "Thumbnail to Fullscreen Transition"
       },
@@ -657,6 +656,8 @@
         "decision": "Skip",
         "note": "The posed gallery exterior, pedestrians and brand lockup conclude the film."
       }
-    ]
+    ],
+    "objective": "Show builders how to explore design directions before choosing a starting point for an app.",
+    "editorialPattern": "Use the painted reveal to introduce a range of directions and hold the chosen branch in place."
   }
 }
