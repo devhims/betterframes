@@ -683,7 +683,6 @@
         "decision": "Built",
         "note": "A shelf opens below the order and the total shifts down. Staggered pictures replace blanks before the checkout settles.",
         "preview": "/components/checkout-recommendation-insert/",
-        "pick": true,
         "editorialUse": "Demonstrate cross-selling print editions during checkout",
         "closestMatch": "Stacked Panel Reveal"
       },
@@ -710,6 +709,8 @@
         "decision": "Skip",
         "note": "The last line closes on a bespoke Wix Studio signature."
       }
-    ]
+    ],
+    "objective": "Show developers how a custom interaction becomes part of a live storefront.",
+    "editorialPattern": "Match the outline of a widget to its working version and show the result in the published product."
   }
 }
