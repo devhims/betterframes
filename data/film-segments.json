@@ -626,7 +626,6 @@
         "decision": "Built",
         "note": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names.",
         "preview": "/components/replace-one-instrument-layer/",
-        "pick": true,
         "editorialUse": "Audition a replacement voice while a second instrument layer retains its preset",
         "closestMatch": "Writing Persona Picker"
       },
@@ -688,6 +687,8 @@
         "decision": "Skip",
         "note": "The final mark belongs to the instrument publisher."
       }
-    ]
+    ],
+    "objective": "Introduce a playable sound palette through a change in timbre that musicians can follow on screen.",
+    "editorialPattern": "Connect movement through the tunnel to movement around the control, then hold long enough to read its state."
   }
 }

@@ -1781,11 +1781,8 @@
   "flickering-letters-into-spaced-credit": {
     "props": {
       "paper": "string",
-      "panel": "string",
       "ink": "string",
-      "muted": "string",
       "accent": "string",
-      "line": "string",
       "transparent": "boolean",
       "phrase": "string",
       "size": "number",
