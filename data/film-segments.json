@@ -2592,12 +2592,20 @@
         "start": 10.385375,
         "end": 13.26325,
         "name": "Photo Choice to Exposure",
-        "decision": "Built",
-        "note": "The selected variant expands before the floating exposure slider changes its pixels.",
+        "decision": "Needs refinement",
+        "note": "The selected variant expands before the floating exposure slider changes its pixels. The preview shows the previous version. Compare the revised motion near film frame 255 before release.",
         "preview": "/components/photo-choice-to-exposure/",
         "pick": true,
         "editorialUse": "Compare two grades of a portrait and brighten the one selected",
-        "closestMatch": "Live Hue Picker"
+        "closestMatch": "Live Hue Picker",
+        "motionReview": {
+          "sourceStartFrame": 249,
+          "sourceEndFrame": 317,
+          "comparedFrames": 69,
+          "largestChangeDifferenceFrame": 6,
+          "referencePeakFrame": 6,
+          "componentPeakFrame": 35
+        }
       },
       {
         "start": 13.26325,
@@ -2625,12 +2633,20 @@
         "start": 26.735041666666664,
         "end": 35.660624999999996,
         "name": "Two-Pass Poster Revision",
-        "decision": "Built",
-        "note": "The text and date update first. A separate request changes the image and the camera returns to the whole poster.",
+        "decision": "Needs refinement",
+        "note": "The text and date update first. A separate request changes the image and the camera returns to the whole poster. The preview shows the previous version. Compare the revised motion near film frame 847 before release.",
         "preview": "/components/two-pass-poster-revision/",
         "pick": true,
         "editorialUse": "Demonstrate revising the copy and hero image of an event poster independently",
-        "closestMatch": "Poster Design Prompt"
+        "closestMatch": "Poster Design Prompt",
+        "motionReview": {
+          "sourceStartFrame": 641,
+          "sourceEndFrame": 854,
+          "comparedFrames": 214,
+          "largestChangeDifferenceFrame": 206,
+          "referencePeakFrame": 175,
+          "componentPeakFrame": 175
+        }
       },
       {
         "start": 35.660624999999996,
@@ -2650,22 +2666,38 @@
         "start": 42.667624999999994,
         "end": 47.422374999999995,
         "name": "Document Merge Tray",
-        "decision": "Built",
-        "note": "Filenames arrive inside the drop zone, become separate thumbnails and change order before converging into one packet.",
+        "decision": "Needs refinement",
+        "note": "Filenames arrive inside the drop zone, become separate thumbnails and change order before converging into one packet. The preview shows the previous version. Compare the revised motion near film frame 1108 before release.",
         "preview": "/components/document-merge-tray/",
         "pick": true,
         "editorialUse": "Gather application pages and move the portfolio ahead of the reference letters",
-        "closestMatch": "Expanding File Tree"
+        "closestMatch": "Expanding File Tree",
+        "motionReview": {
+          "sourceStartFrame": 1023,
+          "sourceEndFrame": 1136,
+          "comparedFrames": 114,
+          "largestChangeDifferenceFrame": 85,
+          "referencePeakFrame": 84,
+          "componentPeakFrame": 84
+        }
       },
       {
         "start": 47.422374999999995,
         "end": 53.803749999999994,
         "name": "Inline Letter Edit",
-        "decision": "Built",
-        "note": "An edit request becomes a formatting palette. The actual recipient changes and the edited first page settles over its packet.",
+        "decision": "Needs refinement",
+        "note": "An edit request becomes a formatting palette. The actual recipient changes and the edited first page settles over its packet. The preview shows the previous version. Compare the revised motion near film frame 1255 before release.",
         "preview": "/components/inline-letter-edit/",
         "editorialUse": "Personalize a form letter while retaining its typesetting and surrounding pages",
-        "closestMatch": "Inline Calendar Popover"
+        "closestMatch": "Inline Calendar Popover",
+        "motionReview": {
+          "sourceStartFrame": 1137,
+          "sourceEndFrame": 1289,
+          "comparedFrames": 153,
+          "largestChangeDifferenceFrame": 118,
+          "referencePeakFrame": 117,
+          "componentPeakFrame": 117
+        }
       },
       {
         "start": 53.803749999999994,
