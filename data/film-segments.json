@@ -607,7 +607,6 @@
         "decision": "Built",
         "note": "A request opens over the canvas. The new control panel changes the fraction of real routes drawn between the supplied nodes.",
         "preview": "/components/request-to-prototype-controls/",
-        "pick": true,
         "editorialUse": "Show that adding a route-density control changes the rendered network",
         "closestMatch": "Live Hue Picker"
       },
@@ -675,7 +674,6 @@
         "decision": "Built",
         "note": "The menu stays fixed while the destination examples change. The final choice opens the implementation brief.",
         "preview": "/components/export-format-to-handoff/",
-        "pick": true,
         "editorialUse": "Explain how a team hands its approved design to a developer",
         "closestMatch": "Copy API Request Demo"
       },
@@ -694,6 +692,8 @@
         "decision": "Skip",
         "note": "The alternating wordmarks serve the product attribution."
       }
-    ]
+    ],
+    "objective": "Show designers how feedback on a working prototype turns into visible changes in the design.",
+    "editorialPattern": "Keep the comment attached to its target while the requested change appears, then interact with the revised control."
   }
 }
