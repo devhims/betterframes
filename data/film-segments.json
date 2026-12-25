@@ -768,7 +768,6 @@
         "decision": "Built",
         "note": "Each client retains its own workspace, source image and result. Three distinct sample layouts call the same local two-ink transform. Time-indexed authorized captures can instead show a real integration. The earlier existing-component trial recorded coverage gap. A gallery of examples does not show separate partner tools using the API, which is the source montage’s central proof.",
         "preview": "/components/shared-effect-across-client-workspaces/",
-        "pick": true,
         "editorialUse": "Prove that a single operation is available in several applications",
         "closestMatch": "Desktop Image Gallery"
       },
@@ -779,7 +778,6 @@
         "decision": "Built",
         "note": "One completed workspace pulls back into a mosaic of intact app windows. Each keeps its own tools, source, result and shared engine label. The earlier existing-component trial recorded partial reuse. The wall pulls back to a larger collection of outputs but does not establish individual application windows.",
         "preview": "/components/client-workspaces-to-mosaic/",
-        "pick": true,
         "editorialUse": "Move from one active integration into a view of every participating application",
         "closestMatch": "Website Gallery Zoom Out"
       },
@@ -792,6 +790,8 @@
         "preview": "/components/masked-text-reveal/",
         "pick": true
       }
-    ]
+    ],
+    "objective": "Help creative teams judge how a single set of references can generate distinct, controllable visual directions.",
+    "editorialPattern": "Track one reference into the generation step, split the outputs and pull back to show the branches together."
   }
 }
