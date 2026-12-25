@@ -640,7 +640,6 @@
         "decision": "Built",
         "note": "The request shows resources and permission scope before dispatch. The queue includes only requested jobs from the active session and keeps each job’s resource label and status. Declined or unresolved requests stay out of the queue.",
         "preview": "/components/scoped-approval-to-session-jobs/",
-        "pick": true,
         "editorialUse": "Show which tasks in a requested session actually appear after approval",
         "closestMatch": "App Connection Checklist"
       },
@@ -693,6 +692,8 @@
         "decision": "Skip",
         "note": "The final signature is publisher-specific."
       }
-    ]
+    ],
+    "objective": "Help researchers see how to check an analysis and revise its output without losing the evidence behind it.",
+    "editorialPattern": "Anchor the comment to a feature in the figure and keep the record accessible after the correction."
   }
 }

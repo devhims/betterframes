@@ -1831,7 +1831,6 @@
       "ink": "string",
       "muted": "string",
       "line": "string",
-      "accent": "string",
       "transparent": "boolean",
       "title": "string",
       "finding": "string",
