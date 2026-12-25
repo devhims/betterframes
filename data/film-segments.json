@@ -694,7 +694,6 @@
         "decision": "Built",
         "note": "A gliding camera descends past dishes at different heights and azimuths. The nearer braces cross the mast and expose the fittings on the far side. The earlier existing-component trial recorded partial reuse. The antenna hardware is readable. A single still magnifies existing dishes and cannot uncover new ones as the source camera descends.",
         "preview": "/components/descending-mast-detail/",
-        "pick": true,
         "editorialUse": "Show fittings attached to different sides and heights of a communications mast",
         "closestMatch": "Product Detail Zoom"
       },
@@ -707,6 +706,8 @@
         "preview": "/components/masked-text-reveal/",
         "pick": true
       }
-    ]
+    ],
+    "objective": "Show mapping teams how an overview of a surveyed area relates to specific features at ground level.",
+    "editorialPattern": "Keep the point of interest anchored as the camera descends and reveals local detail."
   }
 }
