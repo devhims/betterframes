@@ -2591,23 +2591,39 @@
         "start": 13.958333333333334,
         "end": 25.125,
         "name": "Figure to Reproducibility Record",
-        "decision": "Built",
-        "note": "A figure opens an inspection menu. Its plot remains visible alongside coordinates, measurement and run tabs. The separation in detector pixels is computed from the same two observations everywhere.",
+        "decision": "Needs refinement",
+        "note": "A figure opens an inspection menu. Its plot remains visible alongside coordinates, measurement and run tabs. The separation in detector pixels is computed from the same two observations everywhere. The preview shows the previous version. Compare the revised motion near film frame 429 before release.",
         "preview": "/components/figure-to-reproducibility-record/",
         "pick": true,
         "editorialUse": "Open the underlying observations and run record for a quantitative figure",
-        "closestMatch": "Source Files to Artifact Shelf"
+        "closestMatch": "Source Files to Artifact Shelf",
+        "motionReview": {
+          "sourceStartFrame": 335,
+          "sourceEndFrame": 602,
+          "comparedFrames": 268,
+          "largestChangeDifferenceFrame": 94,
+          "referencePeakFrame": 35,
+          "componentPeakFrame": 35
+        }
       },
       {
         "start": 25.125,
         "end": 36.0,
         "name": "Anchored Comment to Figure Revision",
-        "decision": "Built",
-        "note": "A comment opens at one selected point. After the revision status, the same label moves onto a high-contrast badge connected by a leader. The point and measured distance stay fixed.",
+        "decision": "Needs refinement",
+        "note": "A comment opens at one selected point. After the revision status, the same label moves onto a high-contrast badge connected by a leader. The point and measured distance stay fixed. The preview shows the previous version. Compare the revised motion near film frame 786 before release.",
         "preview": "/components/anchored-comment-to-figure-revision/",
         "pick": true,
         "editorialUse": "Move an obscured label on one observation while preserving the underlying measured pair",
-        "closestMatch": "Commented Image Replacement"
+        "closestMatch": "Commented Image Replacement",
+        "motionReview": {
+          "sourceStartFrame": 603,
+          "sourceEndFrame": 863,
+          "comparedFrames": 261,
+          "largestChangeDifferenceFrame": 183,
+          "referencePeakFrame": 119,
+          "componentPeakFrame": 183
+        }
       },
       {
         "start": 36.0,
@@ -2621,11 +2637,19 @@
         "start": 39.041666666666664,
         "end": 52.0,
         "name": "Scoped Approval to Session Jobs",
-        "decision": "Built",
-        "note": "The request shows resources and permission scope before dispatch. The queue includes only requested jobs from the active session and keeps each job’s resource label and status. Declined or unresolved requests stay out of the queue.",
+        "decision": "Needs refinement",
+        "note": "The request shows resources and permission scope before dispatch. The queue includes only requested jobs from the active session and keeps each job’s resource label and status. Declined or unresolved requests stay out of the queue. The preview shows the previous version. Compare the revised motion near film frame 1083 before release.",
         "preview": "/components/scoped-approval-to-session-jobs/",
         "editorialUse": "Show which tasks in a requested session actually appear after approval",
-        "closestMatch": "App Connection Checklist"
+        "closestMatch": "App Connection Checklist",
+        "motionReview": {
+          "sourceStartFrame": 937,
+          "sourceEndFrame": 1247,
+          "comparedFrames": 311,
+          "largestChangeDifferenceFrame": 146,
+          "referencePeakFrame": 146,
+          "componentPeakFrame": 146
+        }
       },
       {
         "start": 52.0,
@@ -2639,12 +2663,20 @@
         "start": 59.166666666666664,
         "end": 69.20833333333333,
         "name": "Reviewer Finding to Corrected Report",
-        "decision": "Built",
-        "note": "A reviewer flags one record. The before and after references are matched by ID, then the table and the paper use the same corrected source. Other methods keep their references.",
+        "decision": "Needs refinement",
+        "note": "A reviewer flags one record. The before and after references are matched by ID, then the table and the paper use the same corrected source. Other methods keep their references. The preview shows the previous version. Compare the revised motion near film frame 1655 before release.",
         "preview": "/components/reviewer-finding-to-corrected-report/",
         "pick": true,
         "editorialUse": "Trace one corrected bibliography entry into both a methods table and its report",
-        "closestMatch": "Research Ledger to Saved Report"
+        "closestMatch": "Research Ledger to Saved Report",
+        "motionReview": {
+          "sourceStartFrame": 1420,
+          "sourceEndFrame": 1660,
+          "comparedFrames": 241,
+          "largestChangeDifferenceFrame": 235,
+          "referencePeakFrame": 17,
+          "componentPeakFrame": 17
+        }
       },
       {
         "start": 69.20833333333333,
