@@ -2639,33 +2639,57 @@
         "start": 27.81945833333333,
         "end": 32.5325,
         "name": "Campaign Grid to Portrait Strip",
-        "decision": "Built",
-        "note": "Four tiles gather beside the claim, then separate into portrait crops around the selected artwork.",
+        "decision": "Needs refinement",
+        "note": "Four tiles gather beside the claim, then separate into portrait crops around the selected artwork. The preview shows the previous version. Compare the revised motion near film frame 724 before release.",
         "preview": "/components/campaign-grid-to-portrait-strip/",
         "pick": true,
         "editorialUse": "Expand a set of square trail campaign options into a browsable portrait row",
-        "closestMatch": "Image Gallery Focus"
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 667,
+          "sourceEndFrame": 779,
+          "comparedFrames": 113,
+          "largestChangeDifferenceFrame": 57,
+          "referencePeakFrame": 56,
+          "componentPeakFrame": 54
+        }
       },
       {
         "start": 32.5325,
         "end": 34.993291666666664,
         "name": "Fixed Artwork Locale Swap",
-        "decision": "Built",
-        "note": "The image stays fixed after the slide. Each locale replaces only its measured headline and language label.",
+        "decision": "Needs refinement",
+        "note": "The image stays fixed after the slide. Each locale replaces only its measured headline and language label. The preview shows the previous version. Compare the revised motion near film frame 789 before release.",
         "preview": "/components/fixed-artwork-locale-swap/",
         "pick": true,
         "editorialUse": "Show a regional poster in several languages with the product locked in position",
-        "closestMatch": "One Message Across Deck Themes"
+        "closestMatch": "One Message Across Deck Themes",
+        "motionReview": {
+          "sourceStartFrame": 780,
+          "sourceEndFrame": 838,
+          "comparedFrames": 59,
+          "largestChangeDifferenceFrame": 9,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 6
+        }
       },
       {
         "start": 34.993291666666664,
         "end": 40.582208333333334,
         "name": "Campaign Formats to Evidence",
-        "decision": "Built",
-        "note": "Portraits and banners reorganize into a consistent board. The chosen tile stays visible as the evidence sheet lifts off.",
+        "decision": "Needs refinement",
+        "note": "Portraits and banners reorganize into a consistent board. The chosen tile stays visible as the evidence sheet lifts off. The preview shows the previous version. Compare the revised motion near film frame 915 before release.",
         "preview": "/components/campaign-formats-to-evidence/",
         "editorialUse": "Trace the selected placement from a multi-format campaign into a review record",
-        "closestMatch": "Image Gallery Focus"
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 839,
+          "sourceEndFrame": 972,
+          "comparedFrames": 134,
+          "largestChangeDifferenceFrame": 76,
+          "referencePeakFrame": 7,
+          "componentPeakFrame": 76
+        }
       },
       {
         "start": 40.582208333333334,
@@ -2679,12 +2703,20 @@
         "start": 44.669624999999996,
         "end": 48.5485,
         "name": "Evidence Pair to Variant Wall",
-        "decision": "Built",
-        "note": "An editable performance table and the reviewed design appear side by side. A shared scroll introduces the next set of variants.",
+        "decision": "Needs refinement",
+        "note": "An editable performance table and the reviewed design appear side by side. A shared scroll introduces the next set of variants. The preview shows the previous version. Compare the revised motion near film frame 1123 before release.",
         "preview": "/components/evidence-pair-to-variant-wall/",
         "pick": true,
         "editorialUse": "Show how a campaign review leads to the next batch of editable creative",
-        "closestMatch": "Campaign Brief Composer"
+        "closestMatch": "Campaign Brief Composer",
+        "motionReview": {
+          "sourceStartFrame": 1071,
+          "sourceEndFrame": 1163,
+          "comparedFrames": 93,
+          "largestChangeDifferenceFrame": 52,
+          "referencePeakFrame": 52,
+          "componentPeakFrame": 70
+        }
       },
       {
         "start": 48.5485,
