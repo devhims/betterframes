@@ -32,12 +32,30 @@ export const component = {
   "posterFrame": 50
 };
 export const defaults={recipient:'Trey',headline:'Meeting with Trey',days:['May 14','May 15','May 16','May 17','May 18'],action:'Schedule',accent:'#3787bc'};
+// Keep empty lists and labels. Missing values and partial color edits use the sample value.
+function resolveEdits(options: Partial<typeof defaults>) {
+  const color = options?.accent;
+  return {
+    recipient: typeof options?.recipient === "string" ? options.recipient : defaults.recipient,
+    headline: typeof options?.headline === "string" ? options.headline : defaults.headline,
+    days: Array.isArray(options?.days) ? options.days.filter(item => typeof item === "string") : defaults.days,
+    action: typeof options?.action === "string" ? options.action : defaults.action,
+    accent: typeof color === "string" && (color.startsWith("#")
+      ? /^#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})$/i.test(color)
+      : globalThis.CSS?.supports("color", color)) ? color : defaults.accent,
+  };
+}
+
 export function draw(c: CanvasRenderingContext2D, t: number, options: Partial<typeof defaults> & { selectedDay?: string; timeLabel?: string } = {}){
-  const p={...defaults,...options},f=t*24,open=ease(f,24,31),zoom=1-.09*ease(f,25,42);
+  const p=resolveEdits(options),f=(Number.isFinite(t) ? t : 0)*24,open=ease(f,24,31),zoom=1-.09*ease(f,25,42);
   const days = p.days.slice(0, 7);
   const count = days.length;
   const width = 382 / Math.max(1, count);
-  const requested = days.indexOf(options.selectedDay ?? '');
+  // A changed recipient should not leave the original name on the invitation.
+  if (p.recipient !== defaults.recipient && options?.headline == null) {
+    p.headline = p.recipient ? 'Meeting with ' + p.recipient : 'Meeting';
+  }
+  const requested = days.indexOf(options?.selectedDay ?? '');
   const selected = requested >= 0 ? requested : Math.min(3, count - 1);
   const slotX = 147 + selected * width;
   // Keep the source gesture within the chosen column as its width changes.
@@ -54,8 +72,8 @@ export function draw(c: CanvasRenderingContext2D, t: number, options: Partial<ty
     if (count) {
       if (ease(f, 39, 53)) box(c, slotX, y + 137, width - 6, 17, 3, '#d7e7ef');
       line(c, slotX, y + 138, slotX, y + 154, p.accent, 2);
-      const dateLabel = originalWeek && options.selectedDay === undefined ? 'Mon, May 14 – 18' : days[selected];
-      text(c, dateLabel + '    ' + (options.timeLabel ?? '1:00 PM'), x + 13, y + 203, 9, '#676c70');
+      const dateLabel = originalWeek && options?.selectedDay === undefined ? 'Mon, May 14 – 18' : days[selected];
+      text(c, dateLabel + '    ' + (options?.timeLabel ?? '1:00 PM'), x + 13, y + 203, 9, '#676c70');
     }
     c.restore();}
   pointer(c,keys(f,[[0,121],[20,142],[35,237],[52, count ? pickX : 237], [80, count ? pickX + 43 : 237]]),keys(f,[[0,279],[20,230],[35,245],[52,230],[80,273]]),.9);c.restore();

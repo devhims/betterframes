@@ -40,9 +40,21 @@ function fileIcon(ctx, x, y, color) {
   ctx.stroke(icon); ctx.restore();
 }
 
+// Keep empty lists and labels. Missing values and partial color edits use the sample value.
+function resolveEdits(options: Partial<typeof defaults>) {
+  const color = options?.ink;
+  return {
+    heading: typeof options?.heading === "string" ? options.heading : defaults.heading,
+    files: Array.isArray(options?.files) ? options.files.filter(item => typeof item === "string") : defaults.files,
+    ink: typeof color === "string" && (color.startsWith("#")
+      ? /^#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})$/i.test(color)
+      : globalThis.CSS?.supports("color", color)) ? color : defaults.ink,
+  };
+}
+
 export function draw(ctx: CanvasRenderingContext2D, seconds: number, options: Partial<typeof defaults> = {}) {
-  const props = { ...defaults, ...options };
-  const f = seconds * component.fps;
+  const props = resolveEdits(options);
+  const f = (Number.isFinite(seconds) ? seconds : 0) * component.fps;
   ctx.fillStyle = '#eae7e0'; ctx.fillRect(0,0,640,360);
 
   const xs=[37,117,117,203,274,274,274,402];

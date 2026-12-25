@@ -109,12 +109,25 @@ var component = {
   "posterFrame": 50
 };
 var defaults = { recipient: "Trey", headline: "Meeting with Trey", days: ["May 14", "May 15", "May 16", "May 17", "May 18"], action: "Schedule", accent: "#3787bc" };
+function resolveEdits(options) {
+  const color = options?.accent;
+  return {
+    recipient: typeof options?.recipient === "string" ? options.recipient : defaults.recipient,
+    headline: typeof options?.headline === "string" ? options.headline : defaults.headline,
+    days: Array.isArray(options?.days) ? options.days.filter((item) => typeof item === "string") : defaults.days,
+    action: typeof options?.action === "string" ? options.action : defaults.action,
+    accent: typeof color === "string" && (color.startsWith("#") ? /^#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})$/i.test(color) : globalThis.CSS?.supports("color", color)) ? color : defaults.accent
+  };
+}
 function draw(c, t, options = {}) {
-  const p = { ...defaults, ...options }, f = t * 24, open = ease(f, 24, 31), zoom = 1 - 0.09 * ease(f, 25, 42);
+  const p = resolveEdits(options), f = (Number.isFinite(t) ? t : 0) * 24, open = ease(f, 24, 31), zoom = 1 - 0.09 * ease(f, 25, 42);
   const days = p.days.slice(0, 7);
   const count = days.length;
   const width = 382 / Math.max(1, count);
-  const requested = days.indexOf(options.selectedDay ?? "");
+  if (p.recipient !== defaults.recipient && options?.headline == null) {
+    p.headline = p.recipient ? "Meeting with " + p.recipient : "Meeting";
+  }
+  const requested = days.indexOf(options?.selectedDay ?? "");
   const selected = requested >= 0 ? requested : Math.min(3, count - 1);
   const slotX = 147 + selected * width;
   const pickX = slotX + width * (21.8 / 76.4);
@@ -165,8 +178,8 @@ function draw(c, t, options = {}) {
     if (count) {
       if (ease(f, 39, 53)) box(c, slotX, y + 137, width - 6, 17, 3, "#d7e7ef");
       line(c, slotX, y + 138, slotX, y + 154, p.accent, 2);
-      const dateLabel = originalWeek && options.selectedDay === void 0 ? "Mon, May 14 \u2013 18" : days[selected];
-      text(c, dateLabel + "    " + (options.timeLabel ?? "1:00 PM"), x + 13, y + 203, 9, "#676c70");
+      const dateLabel = originalWeek && options?.selectedDay === void 0 ? "Mon, May 14 \u2013 18" : days[selected];
+      text(c, dateLabel + "    " + (options?.timeLabel ?? "1:00 PM"), x + 13, y + 203, 9, "#676c70");
     }
     c.restore();
   }

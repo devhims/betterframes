@@ -40,13 +40,25 @@ export const defaults = {
   roles: ["Digital Marketing Specialist", "Senior Director, Brand Marketing", "VP of Marketing"],
   accent: "#b8a0e1",
 };
+// Keep empty lists and labels. Missing values and partial color edits use the sample value.
+function resolveEdits(options: Partial<typeof defaults>) {
+  const color = options?.accent;
+  return {
+    names: Array.isArray(options?.names) ? options.names.filter(item => typeof item === "string") : defaults.names,
+    roles: Array.isArray(options?.roles) ? options.roles.filter(item => typeof item === "string") : defaults.roles,
+    accent: typeof color === "string" && (color.startsWith("#")
+      ? /^#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})$/i.test(color)
+      : globalThis.CSS?.supports("color", color)) ? color : defaults.accent,
+  };
+}
+
 export function draw(
   c: CanvasRenderingContext2D,
   t: number,
   options: Partial<typeof defaults> & { caption?: string } = {},
 ) {
-  const p = { ...defaults, ...options },
-    f = t * 24,
+  const p = resolveEdits(options),
+    f = (Number.isFinite(t) ? t : 0) * 24,
     zoom = 1 + .11 * ease(f, 37, 53);
   const travel = keys(f, [[0, 0], [7, 0], [17, 1], [24, 1], [33, 2], [59, 2]]);
   const index = Math.min(travel, Math.max(0, p.names.length - 1));
@@ -112,7 +124,7 @@ export function draw(
     c.restore();
   });
   c.restore();
-  text(c, options.caption ?? 'Coming soon', 320, 342, 7, "#727785", "center");
+  text(c, options?.caption ?? 'Coming soon', 320, 342, 7, "#727785", "center");
 }
 
 export const { fps, frames } = component;
