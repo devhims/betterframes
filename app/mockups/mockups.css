@@ -1,10 +1,7 @@
-@import '../../components/mockups/primitives.css';
-
 /* Better Frames catalog, navigation and design studies. */
 
 .mk {
-  --sans: 'Geist Variable', system-ui, sans-serif;
-  --mono: 'Geist Mono Variable', ui-monospace, monospace;
+  --mono: 'Geist Mono Variable', 'Geist Mono Fallback', ui-monospace, monospace;
   --subtle: light-dark(#fafafa, #111111);
   --line-strong: light-dark(#d4d4d4, #3a3a3a);
   font-family: var(--sans);
@@ -380,6 +377,11 @@
 
 @media (max-width: 760px) {
   .e-hero h1 { font-size: 40px; }
+  /* Keep the homepage title on two lines as Geist replaces the system font.
+     Match the surrounding line heights to Geist so the grid stays in place. */
+  .lq-home .film-catalog-hero h1 { font-size: clamp(28px, (100vw - 36px) / 9.5, 40px); text-wrap: balance; }
+  .lq-home .catalog-counts { display: flex; line-height: 18px; }
+  .lq-home .e-cat-head h2, .lq-home .mk-film-meta, .lq-home .e-sub { line-height: 1.3; }
   .e-cat-head { align-items: stretch; flex-direction: column; }
   .e-tools { flex-wrap: wrap; }
   .e-menu { position: fixed; left: 12px; right: 12px; top: auto; bottom: 12px; width: auto; max-height: 75vh; overflow: auto; }
@@ -403,7 +405,7 @@
 /* Public pages share the catalog typography and its dark studio palette. */
 :root:has(.mk-live) {
   color-scheme: dark;
-  --body: 'Geist Variable', system-ui, sans-serif;
+  --body: var(--sans);
   --display: var(--body);
 }
 .mk-live { --body: var(--sans); --display: var(--sans); }
