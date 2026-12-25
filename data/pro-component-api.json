@@ -1782,9 +1782,6 @@
     "props": {
       "ground": "string",
       "paper": "string",
-      "ink": "string",
-      "muted": "string",
-      "line": "string",
       "accent": "string",
       "images": "{}",
       "transparent": "boolean",
@@ -1804,9 +1801,6 @@
     "props": {
       "ground": "string",
       "paper": "string",
-      "ink": "string",
-      "muted": "string",
-      "line": "string",
       "accent": "string",
       "images": "{}",
       "transparent": "boolean",
@@ -1829,7 +1823,6 @@
       "ground": "string",
       "paper": "string",
       "ink": "string",
-      "muted": "string",
       "line": "string",
       "accent": "string",
       "images": "{}",
@@ -1852,9 +1845,6 @@
     "props": {
       "ground": "string",
       "paper": "string",
-      "ink": "string",
-      "muted": "string",
-      "line": "string",
       "accent": "string",
       "images": "{}",
       "transparent": "boolean",

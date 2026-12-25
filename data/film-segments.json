@@ -653,7 +653,6 @@
         "decision": "Built",
         "note": "The mockups become a playable portrait sequence. The list of package IDs controls the shot order. Each shot pans across its actual packaging artwork. The brand and closing action sit within the portrait frame.",
         "preview": "/components/packaging-mockups-to-vertical-reel/",
-        "pick": true,
         "editorialUse": "Create a portrait product reel from the selected mockups and brand lockup",
         "closestMatch": "Website Showcase Grid"
       },
@@ -672,6 +671,8 @@
         "decision": "Skip",
         "note": "The last frames carry the publisher and product marks."
       }
-    ]
+    ],
+    "objective": "Show creative teams how one visual direction can carry from raw product photos to a coordinated campaign.",
+    "editorialPattern": "Retain the chosen mark as the photos turn into packaging, then change the format while the product stays recognizable."
   }
 }
