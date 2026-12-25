@@ -96,8 +96,17 @@ var component = {
   "posterFrame": 148
 };
 var defaults = { heading: "Paraphraser", styles: ["Academic", "Authentic", "Professional", "Streamlined", "Creative", "Simple"], document: "Solstice Inc. Annual Shareholder Mtg Notes", accent: "#15715d" };
+function resolveEdits(options) {
+  const color = options?.accent;
+  return {
+    heading: typeof options?.heading === "string" ? options.heading : defaults.heading,
+    styles: Array.isArray(options?.styles) ? options.styles.filter((item) => typeof item === "string") : defaults.styles,
+    document: typeof options?.document === "string" ? options.document : defaults.document,
+    accent: typeof color === "string" && (color.startsWith("#") ? /^#(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})$/i.test(color) : globalThis.CSS?.supports("color", color)) ? color : defaults.accent
+  };
+}
 function draw(c, t, options = {}) {
-  const p = { ...defaults, ...options }, f = t * 30, open = ease(f, 68, 94), pull = ease(f, 83, 121);
+  const p = resolveEdits(options), f = (Number.isFinite(t) ? t : 0) * 30, open = ease(f, 68, 94), pull = ease(f, 83, 121);
   wash(c, "#a9ceef", "#9d54dc");
   const right = 422 + 99 * pull, rail = right - 38, top = -380 + 387 * pull;
   box(c, -265, top, right + 265, 870, 10, "#fafbf9");
@@ -119,10 +128,13 @@ function draw(c, t, options = {}) {
   text(c, "\u25A7", x, dy, 18, p.accent);
   text(c, p.heading, x, dy + 27, 13, "#121818", "left", 650);
   ["Your writing style can change as you", "rewrite. Use the list below to adapt", "your sentences to a specific situation."].forEach((v, i) => text(c, v, x, dy + 52 + i * 11, 8, "#444"));
+  const styles = p.styles.slice(0, 7);
+  const requested = styles.indexOf(options?.selectedStyle ?? "");
+  const selected = requested >= 0 ? requested : Math.min(2, styles.length - 1);
   text(c, "Change writing style", x, dy + 101, 9, "#616563");
-  p.styles.slice(0, 7).forEach((v, i) => {
+  styles.forEach((v, i) => {
     const y = dy + 118 + i * 29;
-    box(c, x - 3, y - 9, 168, 24, 3, i === 2 && f > 135 ? "#e8e9e8" : "#fafafa");
+    box(c, x - 3, y - 9, 168, 24, 3, i === selected && f > 135 ? "#e8e9e8" : "#fafafa");
     text(c, v, x + 4, y + 3, 9, "#222", "left", 550);
   });
   c.restore();
@@ -133,7 +145,11 @@ function draw(c, t, options = {}) {
     text(c, v, rail + 14, y, 20, p.accent, "center", 650);
   });
   const pointerX = keys(f, [[0, 515], [45, rail + 20], [62, rail + 14], [102, rail - 86], [142, rail - 94]]);
-  pointer(c, pointerX, keys(f, [[0, 308], [49, iconY + 140], [112, 188], [145, 185]]), 0.67);
+  const gestureY = keys(f, [[0, 308], [49, iconY + 140], [112, 188], [145, 185]]);
+  const rowY = dy + 118 + selected * 29 + 3;
+  const followRow = selected >= 0 && (styles.length < 3 || options?.selectedStyle !== void 0);
+  const pointerY = gestureY + (followRow ? ease(f, 102, 135) * (rowY - gestureY) : 0);
+  pointer(c, pointerX, pointerY, 0.67);
 }
 export {
   component,
