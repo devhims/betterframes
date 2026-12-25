@@ -20,3 +20,18 @@ test('a refreshed Pro export adds new cuts, replaces old metadata and updates fi
   assert.deepEqual(reviewedFilms(result).find(film => film.id === sourceId)?.components,
     [original.id, newCut.id]);
 });
+
+test('catalog rebuilds preserve specific roles and add Transition once across releases', () => {
+  const entries = [
+    {id:'historical-rows-to-forecast-sheet', tier:'free', roles:['Spreadsheet reflow']},
+    {id:'older-handoff', tier:'free', roles:['Scene transition']},
+    {id:'still', tier:'free', roles:['Background']},
+  ];
+  const once = catalogComponents(entries, []);
+  const twice = catalogComponents(once, []);
+  assert.deepEqual(twice, once);
+  assert.deepEqual(once.map(item => item.roles), [
+    ['Spreadsheet reflow', 'Transition'], ['Scene transition', 'Transition'], ['Background'],
+  ]);
+  assert.deepEqual(entries[0].roles, ['Spreadsheet reflow']);
+});

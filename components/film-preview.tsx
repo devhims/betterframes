@@ -44,7 +44,9 @@ export function FilmPreviewMedia({film, eager = false, sizes, featured = false}:
   const card = film.cardPoster;
   const source = card ? card.base + '.' + card.widths.at(-1) + '.webp' : film.poster;
   const srcSet = card?.widths.map(width => card.base + '.' + width + '.webp ' + width + 'w').join(', ');
-  const poster = <img alt="" loading={eager || nearby ? 'eager' : 'lazy'} src={source} srcSet={srcSet} sizes={srcSet ? sizes : undefined}/>;
+  const poster = <img alt="" loading={eager || nearby ? 'eager' : 'lazy'}
+    fetchPriority={featured && eager ? 'high' : undefined}
+    src={source} srcSet={srcSet} sizes={srcSet ? sizes : undefined}/>;
   if (!playback) return <>{poster}{film.storyboard && <span className="board" style={{'--board':'url("'+film.storyboard+'")'}}/>}</>;
   return <span className="film-preview-media" data-preview-id={clip ? film.id : undefined}>
     {poster}
