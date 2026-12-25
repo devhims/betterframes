@@ -692,7 +692,6 @@
         "decision": "Built",
         "note": "A metric is selected inside the document. A margin note stays attached as the comment is written and posted with its author. The original target stays in place.",
         "preview": "/components/selected-metric-to-margin-comment/",
-        "pick": true,
         "editorialUse": "Discuss one numerical target while keeping the original metric in the document",
         "closestMatch": "Selected Sentence to Follow Up"
       },
@@ -711,6 +710,8 @@
         "decision": "Skip",
         "note": "The branded icon and wordmark close the film."
       }
-    ]
+    ],
+    "objective": "Show product managers how interview evidence can inform a draft and survive the review process.",
+    "editorialPattern": "Trace a finding back to its source, follow its proposed change and let the clean copy replace the marked draft."
   }
 }
