@@ -1782,7 +1782,6 @@
     "props": {
       "paper": "string",
       "ink": "string",
-      "line": "string",
       "accent": "string",
       "transparent": "boolean",
       "objects": "{ id: string; shape: string; x: number; y: number; w: number; h: number; color: string; }[]",
@@ -1815,7 +1814,6 @@
       "paper": "string",
       "ink": "string",
       "line": "string",
-      "accent": "string",
       "transparent": "boolean",
       "from": "number",
       "to": "number",
@@ -1833,7 +1831,6 @@
     "props": {
       "paper": "string",
       "ink": "string",
-      "line": "string",
       "accent": "string",
       "transparent": "boolean",
       "paths": "number[][][]",
@@ -1851,7 +1848,6 @@
   "single-pointer-to-tiled-canvas": {
     "props": {
       "paper": "string",
-      "ink": "string",
       "line": "string",
       "accent": "string",
       "transparent": "boolean",
@@ -1868,8 +1864,6 @@
     "props": {
       "paper": "string",
       "ink": "string",
-      "line": "string",
-      "accent": "string",
       "transparent": "boolean",
       "layers": "{ id: string; owner: string; shape: string; color: string; size: number; angle: number; }[]",
       "order": "string[]",
@@ -1885,8 +1879,6 @@
     "props": {
       "paper": "string",
       "ink": "string",
-      "line": "string",
-      "accent": "string",
       "transparent": "boolean",
       "design": "{ name: string; heading: string; fields: string[]; action: string; background: string; color: string; button: string; radius: number; gap: number; padding: number; }",
       "frame": "number",

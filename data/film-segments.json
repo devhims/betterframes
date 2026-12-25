@@ -599,7 +599,6 @@
         "decision": "Built",
         "note": "A pointer drags one corner while the opposite corner stays fixed. Shapes brighten only when completely enclosed. The selection count and corner handles match the drawn bounds.",
         "preview": "/components/drag-marquee-across-objects/",
-        "pick": true,
         "editorialUse": "Select only the vector objects enclosed by a dragged rectangle",
         "closestMatch": "Storyboard Selection List"
       },
@@ -686,7 +685,6 @@
         "decision": "Built",
         "note": "A pointer selects the vector and the view pushes toward its top corner. After pulling back, copies separate at equal distances with the same outline and selection bounds.",
         "preview": "/components/scale-and-duplicate-a-vector-mark/",
-        "pick": true,
         "editorialUse": "Show an editable packaging icon enlarged, then duplicated at the same proportions",
         "closestMatch": "Product Detail Zoom"
       },
@@ -721,6 +719,8 @@
         "decision": "Skip",
         "note": "The official logo and product URL form the closing brand signature."
       }
-    ]
+    ],
+    "objective": "Show designers and developers how collaboration on a shared canvas connects visual choices to working styles.",
+    "editorialPattern": "Use the same cursor motif for the collaboration reveal and the handoff from wireframe to styled interface."
   }
 }
