@@ -629,7 +629,6 @@
         "decision": "Built",
         "note": "Bent color contours cross and fold into one another behind the product. Two color inputs control the field, with a closed cycle for longer edits.",
         "preview": "/components/pastel-contour-wash/",
-        "pick": true,
         "editorialUse": "Keep an editable flowing color surface behind several device or gallery cuts",
         "closestMatch": "Defocused Color Pools"
       },
@@ -691,6 +690,8 @@
         "note": "Masked Text Reveal covers the final release and availability cards. Use the approved publisher mark.",
         "preview": "/components/masked-text-reveal/"
       }
-    ]
+    ],
+    "objective": "Show how the phone brings live information, personal photos and spoken ideas to the surface.",
+    "editorialPattern": "Move from scattered source material to one settled readout or note on the device."
   }
 }
