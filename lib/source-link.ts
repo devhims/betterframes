@@ -5,5 +5,7 @@ export function sourceTime(source, fps) {
 export function sourceLink(source, fps) {
   if (source.reference) return source.reference;
   const at = sourceTime(source, fps);
-  return at == null ? source.page : source.page + '#t=' + at;
+  if (at == null) return source.page;
+  const layer = source.layerId ? '&component=' + encodeURIComponent(source.layerId) : '';
+  return source.page + '#t=' + at + layer;
 }
