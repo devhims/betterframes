@@ -661,7 +661,6 @@
         "decision": "Built",
         "note": "A draft deck is addressed to a named channel. The sent attachment keeps its cover, owner and title. A meeting appears only when the deck and channel match its request.",
         "preview": "/components/approved-deck-to-selected-chat/",
-        "pick": true,
         "editorialUse": "Follow a private attachment into the chosen destination and its review appointment",
         "closestMatch": "Booking Notification Toast"
       },
@@ -680,6 +679,8 @@
         "decision": "Skip",
         "note": "The last seconds belong to the product and publisher marks."
       }
-    ]
+    ],
+    "objective": "Show teams how to turn scattered people and files into a shared project where review becomes assigned work.",
+    "editorialPattern": "Carry a specific slide from the workspace into review, then use the same comment to establish who acts next."
   }
 }
