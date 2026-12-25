@@ -680,7 +680,6 @@
         "decision": "Built",
         "note": "Portraits and banners reorganize into a consistent board. The chosen tile stays visible as the evidence sheet lifts off.",
         "preview": "/components/campaign-formats-to-evidence/",
-        "pick": true,
         "editorialUse": "Trace the selected placement from a multi-format campaign into a review record",
         "closestMatch": "Image Gallery Focus"
       },
@@ -724,6 +723,8 @@
         "decision": "Skip",
         "note": "The publisher wordmark holds on black."
       }
-    ]
+    ],
+    "objective": "Show campaign teams how one creative concept can be adapted for multiple placements and languages.",
+    "editorialPattern": "Pin the artwork during the language change, then expand the examples into an overview."
   }
 }
