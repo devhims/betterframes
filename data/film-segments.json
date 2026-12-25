@@ -594,7 +594,6 @@
         "decision": "Built",
         "note": "The raised tool keeps its symbol and casts a visible side face. The camera moves back to fit the longer rail.",
         "preview": "/components/lifted-glass-toolbar/",
-        "pick": true,
         "editorialUse": "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls",
         "closestMatch": "Perspective Device Tilt"
       },
@@ -630,7 +629,6 @@
         "decision": "Built",
         "note": "The selected card keeps its cover and title when the tilted deck gives way to the sidebar transport.",
         "preview": "/components/focus-deck-to-mini-player/",
-        "pick": true,
         "editorialUse": "Turn an audio collection into one compact now-playing control",
         "closestMatch": "Stacked Panel Reveal"
       },
@@ -678,6 +676,8 @@
         "decision": "Skip",
         "note": "The final brand lockup is placed on the original orb."
       }
-    ]
+    ],
+    "objective": "Show people how focus and breathing features fit into a browsing session.",
+    "editorialPattern": "Use the same visual rhythm to move from a selection into a guided exercise and back to the browser."
   }
 }
