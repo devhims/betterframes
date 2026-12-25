@@ -61,6 +61,7 @@ export interface ReviewedFilm {
   company?: string | null;
   scope: string;
   components: string[];
+  sequences?: string[];
   video?: string;
   seconds?: number;
   poster?: string;

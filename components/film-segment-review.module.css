@@ -1,4 +1,7 @@
 .column, .sidebar { min-width: 0; }
+.render {margin-top:12px;font-size:14px}
+.render summary {cursor:pointer;font-weight:600;margin-bottom:8px}
+.panel .filters {flex-wrap:wrap}
 .sidebar { display: grid; gap: 28px; align-content: start; }
 .stage {min-width:0}
 .stage video {display:block;width:100%;aspect-ratio:16/9;background:#09172d;border-radius:11px}

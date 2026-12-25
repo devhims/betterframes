@@ -3621,5 +3621,749 @@
     "dependencies": [],
     "fileCount": 4,
     "prepare": true
+  },
+  "violet-horizon-bloom": {
+    "props": {
+      "night": "string",
+      "glow": "string",
+      "accent": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "two-pass-question-caret": {
+    "props": {
+      "accent": "string",
+      "question": "string",
+      "followUp": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "question-to-assistant-introduction": {
+    "props": {
+      "accent": "string",
+      "question": "string",
+      "ink": "string",
+      "brand": "string",
+      "night": "string",
+      "lead": "string",
+      "glow": "string",
+      "muted": "string",
+      "followUp": "string",
+      "workspace": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "client": "string",
+      "capability": "string",
+      "screen": "CanvasImageSource | null",
+      "brandImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "orbiting-form-fragments": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "night": "string",
+      "muted": "string",
+      "workspace": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "client": "string",
+      "screen": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "lead-word-to-turning-mark": {
+    "props": {
+      "accent": "string",
+      "brand": "string",
+      "lead": "string",
+      "glow": "string",
+      "brandImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "traveling-rim-tagline": {
+    "props": {
+      "glow": "string",
+      "accent": "string",
+      "capability": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "tracking-quantity-headline": {
+    "props": {
+      "accent": "string",
+      "instruction": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "instruction-to-attached-file": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "night": "string",
+      "glow": "string",
+      "muted": "string",
+      "tools": "string",
+      "line": "string",
+      "instruction": "string",
+      "workspace": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "mailTitle": "string",
+      "addressLabel": "string",
+      "formatTools": "string",
+      "fileType": "string",
+      "fileSize": "string",
+      "address": "string",
+      "actionLabel": "string",
+      "screen": "CanvasImageSource | null",
+      "documentImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "luminous-action-to-toolbar": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "night": "string",
+      "glow": "string",
+      "muted": "string",
+      "tools": "string",
+      "line": "string",
+      "bright": "string",
+      "addressLabel": "string",
+      "formatTools": "string",
+      "address": "string",
+      "actionLabel": "string",
+      "screen": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "dragged-document-to-attachment": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "night": "string",
+      "glow": "string",
+      "muted": "string",
+      "tools": "string",
+      "line": "string",
+      "workspace": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "addressLabel": "string",
+      "formatTools": "string",
+      "fileType": "string",
+      "fileSize": "string",
+      "address": "string",
+      "actionLabel": "string",
+      "screen": "CanvasImageSource | null",
+      "documentImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "destination-caption-lift": {
+    "props": {
+      "glow": "string",
+      "accent": "string",
+      "mailTitle": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "scanned-invoice-to-reviewable-draft": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "columns": "string[]",
+      "images": "{}",
+      "night": "string",
+      "transparent": "boolean",
+      "action": "string",
+      "message": "string",
+      "glow": "string",
+      "muted": "string",
+      "tools": "string",
+      "line": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "recipient": "string",
+      "mailTitle": "string",
+      "addressLabel": "string",
+      "formatTools": "string",
+      "fileType": "string",
+      "fileSize": "string",
+      "address": "string",
+      "actionLabel": "string",
+      "notice": "string",
+      "pendingNotice": "string",
+      "pendingMessage": "string",
+      "pendingAction": "string",
+      "ready": "boolean",
+      "later": "string",
+      "scanIdLabel": "string",
+      "leftTitle": "string",
+      "rightTitle": "string",
+      "screen": "CanvasImageSource | null",
+      "inboxScreen": "CanvasImageSource | null",
+      "documentImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "turning-document-push": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "muted": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "documentImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "split-caption-around-subject": {
+    "props": {
+      "accent": "string",
+      "leftTitle": "string",
+      "rightTitle": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "bracket-scan-and-field-locks": {
+    "props": {
+      "glow": "string",
+      "accent": "string",
+      "fields": "number[][]",
+      "outline": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "light-sweep-time-bridge": {
+    "props": {
+      "accent": "string",
+      "later": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "inbox-to-draft-receipt": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "columns": "string[]",
+      "night": "string",
+      "action": "string",
+      "message": "string",
+      "glow": "string",
+      "muted": "string",
+      "tools": "string",
+      "line": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "recipient": "string",
+      "actionLabel": "string",
+      "notice": "string",
+      "pendingNotice": "string",
+      "pendingMessage": "string",
+      "pendingAction": "string",
+      "ready": "boolean",
+      "screen": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "four-point-glass-iris": {
+    "props": {
+      "accent": "string",
+      "edge": "string",
+      "ink": "string",
+      "columns": "string[]",
+      "background": "string",
+      "action": "string",
+      "outgoing": "string",
+      "message": "string",
+      "muted": "string",
+      "line": "string",
+      "sheet": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "foreground": "string",
+      "recipient": "string",
+      "notice": "string",
+      "pendingNotice": "string",
+      "pendingMessage": "string",
+      "pendingAction": "string",
+      "ready": "boolean",
+      "outBackground": "string",
+      "outgoingImage": "CanvasImageSource | null",
+      "incomingImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "four-point-wipe-to-type-accent": {
+    "props": {
+      "accent": "string",
+      "edge": "string",
+      "ink": "string",
+      "columns": "string[]",
+      "images": "{}",
+      "night": "string",
+      "heading": "string",
+      "background": "string",
+      "transparent": "boolean",
+      "action": "string",
+      "outgoing": "string",
+      "message": "string",
+      "glow": "string",
+      "muted": "string",
+      "line": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "foreground": "string",
+      "recipient": "string",
+      "notice": "string",
+      "pendingNotice": "string",
+      "pendingMessage": "string",
+      "pendingAction": "string",
+      "ready": "boolean",
+      "outBackground": "string",
+      "dashboardScreen": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "bouncing-accent-word-reveal": {
+    "props": {
+      "ink": "string",
+      "heading": "string",
+      "foreground": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "dashboard-row-isolation": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "night": "string",
+      "glow": "string",
+      "muted": "string",
+      "line": "string",
+      "selected": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "bright": "string",
+      "rowLabel": "string",
+      "invoices": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }[]",
+      "recipient": "string",
+      "screen": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "selected-draft-to-payment-terms": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "speed": "string",
+      "night": "string",
+      "heading": "string",
+      "transparent": "boolean",
+      "date": "string",
+      "glow": "string",
+      "muted": "string",
+      "timing": "string",
+      "line": "string",
+      "selected": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "bright": "string",
+      "buttonLabel": "string",
+      "rowLabel": "string",
+      "invoices": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }[]",
+      "recipient": "string",
+      "fees": "string",
+      "methods": "{ timing: string[]; speed: string[]; fees: string[]; }",
+      "choiceLabels": "string[]",
+      "optionLabels": "{}",
+      "submit": "boolean",
+      "dashboardScreen": "CanvasImageSource | null",
+      "reviewScreen": "CanvasImageSource | null",
+      "documentImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "rising-light-to-dark-wipe": {
+    "props": {
+      "night": "string",
+      "background": "string",
+      "glow": "string",
+      "outgoingImage": "CanvasImageSource | null",
+      "incomingImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "document-beside-review-form": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "speed": "string",
+      "night": "string",
+      "date": "string",
+      "glow": "string",
+      "muted": "string",
+      "timing": "string",
+      "line": "string",
+      "selected": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "bright": "string",
+      "buttonLabel": "string",
+      "invoices": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }[]",
+      "fees": "string",
+      "methods": "{ timing: string[]; speed: string[]; fees: string[]; }",
+      "choiceLabels": "string[]",
+      "optionLabels": "{}",
+      "submit": "boolean",
+      "screen": "CanvasImageSource | null",
+      "documentImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "segmented-choice-walkthrough": {
+    "props": {
+      "sheet": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "choiceLabels": "string[]",
+      "optionLabels": "{}",
+      "date": "string",
+      "timing": "string",
+      "speed": "string",
+      "fees": "string",
+      "methods": "{ timing: string[]; speed: string[]; fees: string[]; }",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "glinting-submit-corner": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "glow": "string",
+      "muted": "string",
+      "line": "string",
+      "sheet": "string",
+      "workspace": "string",
+      "bright": "string",
+      "buttonLabel": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "enabled": "boolean",
+      "documentImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "approval-route-to-dispatch-receipt": {
+    "props": {
+      "night": "string",
+      "glow": "string",
+      "sheet": "string",
+      "ink": "string",
+      "line": "string",
+      "accent": "string",
+      "bright": "string",
+      "transparent": "boolean",
+      "buttonLabel": "string",
+      "groupTitle": "string",
+      "stateTitle": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "reviewers": "{ id: string; name: string; role: string; }[]",
+      "required": "string[]",
+      "decisions": "{ reviewer: string; invoice: string; state: string; }[]",
+      "dispatched": "boolean",
+      "images": "{}",
+      "noun": "string",
+      "decisionLabel": "string",
+      "result": "string",
+      "confirmation": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "staggered-reviewer-decisions": {
+    "props": {
+      "sheet": "string",
+      "ink": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "reviewers": "{ id: string; name: string; role: string; }[]",
+      "required": "string[]",
+      "decisions": "{ reviewer: string; invoice: string; state: string; }[]",
+      "images": "{}",
+      "groupTitle": "string",
+      "stateTitle": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "approval-strips-to-capsule": {
+    "props": {
+      "glow": "string",
+      "sheet": "string",
+      "ink": "string",
+      "accent": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "reviewers": "{ id: string; name: string; role: string; }[]",
+      "required": "string[]",
+      "decisions": "{ reviewer: string; invoice: string; state: string; }[]",
+      "images": "{}",
+      "groupTitle": "string",
+      "stateTitle": "string",
+      "noun": "string",
+      "decisionLabel": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "tapered-ring-to-confirmation": {
+    "props": {
+      "glow": "string",
+      "accent": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "noun": "string",
+      "decisionLabel": "string",
+      "result": "string",
+      "confirmation": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "receipt-card-pullback": {
+    "props": {
+      "night": "string",
+      "result": "string",
+      "confirmation": "string",
+      "glow": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "outgoingImage": "CanvasImageSource | null",
+      "incomingImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "mint-to-lilac-reflections": {
+    "props": {
+      "mint": "string",
+      "lilac": "string",
+      "background": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "benefits-to-signature": {
+    "props": {
+      "first": "string",
+      "second": "string",
+      "accent": "string",
+      "ink": "string",
+      "brand": "string",
+      "night": "string",
+      "background": "string",
+      "result": "string",
+      "confirmation": "string",
+      "glow": "string",
+      "stroke": "string",
+      "mint": "string",
+      "bright": "string",
+      "invoice": "{ id: string; vendor: string; file: string; due: string; currency: string; client: string; billingAddress: string; city: string; summary: string; accountNumber: string; country: string; bankName: string; reference: string; address: string; contact: string; website: string; issued: string; lines: { name: string; quantity: number; unitMinor: number; }[]; }",
+      "lilac": "string",
+      "third": "string",
+      "website": "string",
+      "brandImage": "CanvasImageSource | null",
+      "outgoingImage": "CanvasImageSource | null",
+      "incomingImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "contracting-benefit-lines": {
+    "props": {
+      "ink": "string",
+      "accent": "string",
+      "bright": "string",
+      "first": "string",
+      "second": "string",
+      "third": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "rotating-sparkle-outlines": {
+    "props": {
+      "accent": "string",
+      "stroke": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "nested-strokes-to-wordmark": {
+    "props": {
+      "accent": "string",
+      "ink": "string",
+      "brand": "string",
+      "glow": "string",
+      "brandImage": "CanvasImageSource | null",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
+  },
+  "typing-site-pill": {
+    "props": {
+      "night": "string",
+      "bright": "string",
+      "website": "string",
+      "frame": "number",
+      "className": "string"
+    },
+    "dependencies": [],
+    "fileCount": 4,
+    "prepare": true
   }
 }

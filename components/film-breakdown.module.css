@@ -1,0 +1,15 @@
+.breakdown {margin-block:26px;min-width:0}
+.breakdown h2 {font-size:22px;letter-spacing:-.04em;margin:0}
+.breakdown p {font-size:14px;line-height:1.48;opacity:.77;margin:.35em 0 1em}
+.breakdown ol {list-style:none;margin:16px 0 0;padding:0}
+.breakdown li {border-top:1px solid var(--stroke)}
+.breakdown a {padding:14px 8px;display:grid;grid-template-columns:108px 1fr 20px;align-items:baseline;gap:12px;color:inherit;text-decoration:none}
+.breakdown a:hover,.breakdown a[aria-current] {background:var(--paper);box-shadow:inset 2px 0 currentColor}
+.breakdown time {font-size:12px;font-variant-numeric:tabular-nums}
+.breakdown strong {font-size:15px;letter-spacing:-.02em}
+.breakdown li p {font-size:13px;margin-bottom:0}
+@media(max-width:620px){
+  .breakdown a {grid-template-columns:1fr 18px;gap:5px}
+  .breakdown a div {grid-column:1}
+  .breakdown a svg {grid-column:2;grid-row:1}
+}

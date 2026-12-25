@@ -1,7 +1,7 @@
-type Segment = {start: number; preview?: string};
+type Segment = {start: number; preview?: string; layerId?: string};
 
 function componentId(row: Segment) {
-  return row.preview?.match(/^\/components\/([^/?]+)/)?.[1];
+  return row.layerId ?? row.preview?.match(/^\/components\/([^/?]+)/)?.[1];
 }
 
 // Foreground and background can share the same first frame. Keep old time links valid.

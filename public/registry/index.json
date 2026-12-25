@@ -33426,6 +33426,2423 @@
       "useCases": [
         "Turn a successful verification into a brand sign-off"
       ]
+    },
+    {
+      "id": "approval-route-to-dispatch-receipt",
+      "name": "Approval Route to Dispatch Receipt",
+      "type": "Approval chain",
+      "category": "Product UI & Devices",
+      "description": "Reviewers resolve individually for the selected invoice. An approval pill precedes a separate dispatch ring. Missing, declined or unrelated decisions keep the route visible. The final receipt shows the selected beneficiary and amount.",
+      "tags": [
+        "approval chain",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "layerId": "approval-route-to-dispatch-receipt",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 1041,
+        "endFrame": 1212,
+        "startSeconds": 34.7,
+        "endSeconds": 40.43333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "layerId": "approval-route-to-dispatch-receipt",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 1041,
+          "endFrame": 1212,
+          "startSeconds": 34.7,
+          "endSeconds": 40.43333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Approver roster",
+        "Approval pill",
+        "Dispatch ring"
+      ],
+      "motion": [
+        "Resolve",
+        "Approve",
+        "Dispatch"
+      ],
+      "roles": [
+        "Sequence",
+        "Transition",
+        "Approval chain"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 172,
+      "posterFrame": 149,
+      "poster": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.a02568c0b75f03f65393.png",
+      "preview": "/components/approval-route-to-dispatch-receipt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/approval-route-to-dispatch-receipt.860839887bd82191dc47.mp4",
+      "useCases": [
+        "Distinguish an invoice with all required approvals from a payment dispatched afterward"
+      ]
+    },
+    {
+      "id": "approval-strips-to-capsule",
+      "name": "Approval Strips to Capsule",
+      "type": "Status morph",
+      "category": "Product UI & Devices",
+      "description": "Reviewer strips close into a single luminous capsule with a two-beat status message.",
+      "tags": [
+        "status morph",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "approval-strips-to-capsule",
+        "startFrame": 1106,
+        "endFrame": 1140,
+        "startSeconds": 36.86666666666667,
+        "endSeconds": 38.03333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "approval-strips-to-capsule",
+          "startFrame": 1106,
+          "endFrame": 1140,
+          "startSeconds": 36.86666666666667,
+          "endSeconds": 38.03333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Status morph",
+        "Editable content"
+      ],
+      "motion": [
+        "Status morph"
+      ],
+      "roles": [
+        "Status morph",
+        "Transition"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 35,
+      "posterFrame": 21,
+      "poster": "https://media.betterframes.dev/component-previews/approval-strips-to-capsule.6cb3adfac10db06919f7.png",
+      "preview": "/components/approval-strips-to-capsule/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/approval-strips-to-capsule.84ba807a376543851048.mp4",
+      "useCases": [
+        "Turn a set of accepted checks into one result."
+      ]
+    },
+    {
+      "id": "benefits-to-signature",
+      "name": "Benefits to Signature",
+      "type": "Sequence",
+      "category": "Product UI & Devices",
+      "description": "A receipt exits into the visible benefits, repeated outlines, spinning signature and typed destination.",
+      "tags": [
+        "sequence",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "benefits-to-signature",
+        "startFrame": 1213,
+        "endFrame": 1412,
+        "startSeconds": 40.43333333333333,
+        "endSeconds": 47.1,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "benefits-to-signature",
+          "startFrame": 1213,
+          "endFrame": 1412,
+          "startSeconds": 40.43333333333333,
+          "endSeconds": 47.1,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Sequence",
+        "Editable content"
+      ],
+      "motion": [
+        "Sequence"
+      ],
+      "roles": [
+        "Sequence",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 200,
+      "posterFrame": 155,
+      "poster": "https://media.betterframes.dev/component-previews/benefits-to-signature.f53b2d14c3e81c3037b7.png",
+      "preview": "/components/benefits-to-signature/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/benefits-to-signature.6319a16ace9879a0ded7.mp4",
+      "useCases": [
+        "Connect a demonstrated result to the closing brand and destination."
+      ]
+    },
+    {
+      "id": "bouncing-accent-word-reveal",
+      "name": "Bouncing Accent Word Reveal",
+      "type": "Headline",
+      "category": "Text & Titles",
+      "description": "A moving sparkle rebounds above each word and becomes punctuation as the headline pans left.",
+      "tags": [
+        "headline",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "bouncing-accent-word-reveal",
+        "startFrame": 736,
+        "endFrame": 808,
+        "startSeconds": 24.533333333333335,
+        "endSeconds": 26.966666666666665,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "bouncing-accent-word-reveal",
+          "startFrame": 736,
+          "endFrame": 808,
+          "startSeconds": 24.533333333333335,
+          "endSeconds": 26.966666666666665,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Headline",
+        "Editable content"
+      ],
+      "motion": [
+        "Headline"
+      ],
+      "roles": [
+        "Headline",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 73,
+      "posterFrame": 37,
+      "poster": "https://media.betterframes.dev/component-previews/bouncing-accent-word-reveal.258e52c35a347bf43427.png",
+      "preview": "/components/bouncing-accent-word-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/bouncing-accent-word-reveal.3bf09b5eb315a5a9467c.mp4",
+      "useCases": [
+        "Introduce a short verification step between two scenes."
+      ]
+    },
+    {
+      "id": "bracket-scan-and-field-locks",
+      "name": "Bracket Scan and Field Locks",
+      "type": "Extraction",
+      "category": "Transitions & Effects",
+      "description": "Two scan corners lock onto a page. A moving band passes through the data and independent outlines pin the values.",
+      "tags": [
+        "extraction",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "bracket-scan-and-field-locks",
+        "startFrame": 506,
+        "endFrame": 594,
+        "startSeconds": 16.866666666666667,
+        "endSeconds": 19.833333333333332,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "bracket-scan-and-field-locks",
+          "startFrame": 506,
+          "endFrame": 594,
+          "startSeconds": 16.866666666666667,
+          "endSeconds": 19.833333333333332,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Extraction",
+        "Editable content"
+      ],
+      "motion": [
+        "Extraction"
+      ],
+      "roles": [
+        "Extraction",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 89,
+      "posterFrame": 34,
+      "poster": "https://media.betterframes.dev/component-previews/bracket-scan-and-field-locks.592d5ec49f326b7a45a5.png",
+      "preview": "/components/bracket-scan-and-field-locks/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/bracket-scan-and-field-locks.54cb971c4a54baeaf43e.mp4",
+      "useCases": [
+        "Track fields on another receipt or document using editable rectangles."
+      ]
+    },
+    {
+      "id": "contracting-benefit-lines",
+      "name": "Contracting Benefit Lines",
+      "type": "Closing claims",
+      "category": "Text & Titles",
+      "description": "A short benefit expands to two claims. The line contracts into the distance before a third claim lands.",
+      "tags": [
+        "closing claims",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "contracting-benefit-lines",
+        "startFrame": 1219,
+        "endFrame": 1314,
+        "startSeconds": 40.63333333333333,
+        "endSeconds": 43.833333333333336,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "contracting-benefit-lines",
+          "startFrame": 1219,
+          "endFrame": 1314,
+          "startSeconds": 40.63333333333333,
+          "endSeconds": 43.833333333333336,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Closing claims",
+        "Editable content"
+      ],
+      "motion": [
+        "Closing claims"
+      ],
+      "roles": [
+        "Closing claims",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 96,
+      "posterFrame": 34,
+      "poster": "https://media.betterframes.dev/component-previews/contracting-benefit-lines.ee21c1c96e7d99ef7762.png",
+      "preview": "/components/contracting-benefit-lines/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/contracting-benefit-lines.1c17c3a9304b1f914c1e.mp4",
+      "useCases": [
+        "Build from two immediate benefits to a final assurance."
+      ]
+    },
+    {
+      "id": "dashboard-row-isolation",
+      "name": "Dashboard Row Isolation",
+      "type": "Row selection",
+      "category": "Product UI & Devices",
+      "description": "A tilted dashboard approaches. A draft lifts free of its list, enlarges and exits above the frame.",
+      "tags": [
+        "row selection",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "dashboard-row-isolation",
+        "startFrame": 809,
+        "endFrame": 899,
+        "startSeconds": 26.966666666666665,
+        "endSeconds": 30,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "dashboard-row-isolation",
+          "startFrame": 809,
+          "endFrame": 899,
+          "startSeconds": 26.966666666666665,
+          "endSeconds": 30,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Row selection",
+        "Editable content"
+      ],
+      "motion": [
+        "Row selection"
+      ],
+      "roles": [
+        "Row selection",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 91,
+      "posterFrame": 64,
+      "poster": "https://media.betterframes.dev/component-previews/dashboard-row-isolation.64b01be3d85f5d2a6b03.png",
+      "preview": "/components/dashboard-row-isolation/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/dashboard-row-isolation.5365ce3a10b8cff0ef41.mp4",
+      "useCases": [
+        "Focus on one record before a detail view."
+      ]
+    },
+    {
+      "id": "destination-caption-lift",
+      "name": "Destination Caption Lift",
+      "type": "Caption",
+      "category": "Text & Titles",
+      "description": "A short destination resolves in groups above the shrinking interface and lifts out as the camera pushes in.",
+      "tags": [
+        "caption",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "destination-caption-lift",
+        "startFrame": 384,
+        "endFrame": 428,
+        "startSeconds": 12.8,
+        "endSeconds": 14.3,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "destination-caption-lift",
+          "startFrame": 384,
+          "endFrame": 428,
+          "startSeconds": 12.8,
+          "endSeconds": 14.3,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Caption",
+        "Editable content"
+      ],
+      "motion": [
+        "Caption"
+      ],
+      "roles": [
+        "Caption"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 45,
+      "posterFrame": 22,
+      "poster": "https://media.betterframes.dev/component-previews/destination-caption-lift.8e3ea892c31a080b7a28.png",
+      "preview": "/components/destination-caption-lift/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/destination-caption-lift.9640e1fca9623e86e179.mp4",
+      "useCases": [
+        "Identify the destination of a transfer above a product view."
+      ]
+    },
+    {
+      "id": "document-beside-review-form",
+      "name": "Document beside Review Form",
+      "type": "Comparison",
+      "category": "Product UI & Devices",
+      "description": "A tilted form rises beside its source document. The camera descends through the inputs without losing the reference.",
+      "tags": [
+        "comparison",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "document-beside-review-form",
+        "startFrame": 900,
+        "endFrame": 1003,
+        "startSeconds": 30,
+        "endSeconds": 33.46666666666667,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "document-beside-review-form",
+          "startFrame": 900,
+          "endFrame": 1003,
+          "startSeconds": 30,
+          "endSeconds": 33.46666666666667,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Comparison",
+        "Editable content"
+      ],
+      "motion": [
+        "Comparison"
+      ],
+      "roles": [
+        "Comparison",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 104,
+      "posterFrame": 29,
+      "poster": "https://media.betterframes.dev/component-previews/document-beside-review-form.481d1399da6ec8635090.png",
+      "preview": "/components/document-beside-review-form/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/document-beside-review-form.b96f6459dd8daf9ba984.mp4",
+      "useCases": [
+        "Show a user checking an extracted form against its source."
+      ]
+    },
+    {
+      "id": "dragged-document-to-attachment",
+      "name": "Dragged Document to Attachment",
+      "type": "File interaction",
+      "category": "Product UI & Devices",
+      "description": "A hand lifts a tilted document into a message. The sheet compresses into a file chip and the hand leaves.",
+      "tags": [
+        "file interaction",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "dragged-document-to-attachment",
+        "startFrame": 333,
+        "endFrame": 426,
+        "startSeconds": 11.1,
+        "endSeconds": 14.233333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "dragged-document-to-attachment",
+          "startFrame": 333,
+          "endFrame": 426,
+          "startSeconds": 11.1,
+          "endSeconds": 14.233333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "File interaction",
+        "Editable content"
+      ],
+      "motion": [
+        "File interaction"
+      ],
+      "roles": [
+        "File interaction",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 94,
+      "posterFrame": 30,
+      "poster": "https://media.betterframes.dev/component-previews/dragged-document-to-attachment.b0fcc62b732d5d9cb68a.png",
+      "preview": "/components/dragged-document-to-attachment/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/dragged-document-to-attachment.cd7d0e91f06c4c7f6054.mp4",
+      "useCases": [
+        "Demonstrate attaching a quote or estimate without showing a file picker."
+      ]
+    },
+    {
+      "id": "four-point-glass-iris",
+      "name": "Four Point Glass Iris",
+      "type": "Iris",
+      "category": "Transitions & Effects",
+      "description": "A mint and violet four-corner lens closes around one plate, reveals the next and exits as a glint.",
+      "tags": [
+        "iris",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "four-point-glass-iris",
+        "startFrame": 695,
+        "endFrame": 735,
+        "startSeconds": 23.166666666666668,
+        "endSeconds": 24.533333333333335,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "four-point-glass-iris",
+          "startFrame": 695,
+          "endFrame": 735,
+          "startSeconds": 23.166666666666668,
+          "endSeconds": 24.533333333333335,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Iris",
+        "Editable content"
+      ],
+      "motion": [
+        "Iris"
+      ],
+      "roles": [
+        "Iris",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 41,
+      "posterFrame": 18,
+      "poster": "https://media.betterframes.dev/component-previews/four-point-glass-iris.ff71a7172689cdf20ac8.png",
+      "preview": "/components/four-point-glass-iris/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/four-point-glass-iris.514fb89fbd1ef4af2975.mp4",
+      "useCases": [
+        "Connect two shots through a traveling accent using two replacement images."
+      ]
+    },
+    {
+      "id": "four-point-wipe-to-type-accent",
+      "name": "Four Point Wipe to Type Accent",
+      "type": "Sparkle transition",
+      "category": "Transitions & Effects",
+      "description": "A pointed lens closes around the outgoing plate and contracts into a rotating accent. It travels along an arc as the replacement heading resolves. Both plates and the lens colors can be changed.",
+      "tags": [
+        "sparkle transition",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "layerId": "four-point-wipe-to-type-accent",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 699,
+        "endFrame": 808,
+        "startSeconds": 23.3,
+        "endSeconds": 26.966666666666665,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "layerId": "four-point-wipe-to-type-accent",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 699,
+          "endFrame": 808,
+          "startSeconds": 23.3,
+          "endSeconds": 26.966666666666665,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Four-point lens",
+        "Traveling accent",
+        "Two plates"
+      ],
+      "motion": [
+        "Cover",
+        "Reveal",
+        "Arc",
+        "Settle"
+      ],
+      "roles": [
+        "Sequence",
+        "Transition",
+        "Sparkle transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 110,
+      "posterFrame": 73,
+      "poster": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.0733dcb885829f960e7d.png",
+      "preview": "/components/four-point-wipe-to-type-accent/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/four-point-wipe-to-type-accent.d3b1350315b4f97631f7.mp4",
+      "useCases": [
+        "Bridge two plates with a four-point shape that becomes the punctuation beside a new headline"
+      ]
+    },
+    {
+      "id": "glinting-submit-corner",
+      "name": "Glinting Submit Corner",
+      "type": "Action",
+      "category": "Product UI & Devices",
+      "description": "The camera lands on the lower corner. A hand presses the glowing action before the panel lifts away.",
+      "tags": [
+        "action",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "glinting-submit-corner",
+        "startFrame": 1004,
+        "endFrame": 1053,
+        "startSeconds": 33.46666666666667,
+        "endSeconds": 35.13333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "glinting-submit-corner",
+          "startFrame": 1004,
+          "endFrame": 1053,
+          "startSeconds": 33.46666666666667,
+          "endSeconds": 35.13333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Action",
+        "Editable content"
+      ],
+      "motion": [
+        "Action"
+      ],
+      "roles": [
+        "Action",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 50,
+      "posterFrame": 29,
+      "poster": "https://media.betterframes.dev/component-previews/glinting-submit-corner.e3e61a4baef49b679c5f.png",
+      "preview": "/components/glinting-submit-corner/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/glinting-submit-corner.90e2740e7294cbda0310.mp4",
+      "useCases": [
+        "End a configuration flow with a clear submission."
+      ]
+    },
+    {
+      "id": "inbox-to-draft-receipt",
+      "name": "Inbox to Draft Receipt",
+      "type": "Notification",
+      "category": "Product UI & Devices",
+      "description": "An angled inbox rises, marks the new draft and pushes into a checked receipt and its clickable action.",
+      "tags": [
+        "notification",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "inbox-to-draft-receipt",
+        "startFrame": 630,
+        "endFrame": 694,
+        "startSeconds": 21,
+        "endSeconds": 23.166666666666668,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "inbox-to-draft-receipt",
+          "startFrame": 630,
+          "endFrame": 694,
+          "startSeconds": 21,
+          "endSeconds": 23.166666666666668,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Notification",
+        "Editable content"
+      ],
+      "motion": [
+        "Notification"
+      ],
+      "roles": [
+        "Notification",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 65,
+      "posterFrame": 47,
+      "poster": "https://media.betterframes.dev/component-previews/inbox-to-draft-receipt.74186c76070a544c9e72.png",
+      "preview": "/components/inbox-to-draft-receipt/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/inbox-to-draft-receipt.3456d46c72257e8658e8.mp4",
+      "useCases": [
+        "Follow an email notification into a reviewable record."
+      ]
+    },
+    {
+      "id": "instruction-to-attached-file",
+      "name": "Instruction to Attached File",
+      "type": "Sequence",
+      "category": "Product UI & Devices",
+      "description": "A tracking instruction leads to a highlighted action, a document drop and the destination above the message.",
+      "tags": [
+        "sequence",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "instruction-to-attached-file",
+        "startFrame": 236,
+        "endFrame": 428,
+        "startSeconds": 7.866666666666666,
+        "endSeconds": 14.3,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "instruction-to-attached-file",
+          "startFrame": 236,
+          "endFrame": 428,
+          "startSeconds": 7.866666666666666,
+          "endSeconds": 14.3,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Sequence",
+        "Editable content"
+      ],
+      "motion": [
+        "Sequence"
+      ],
+      "roles": [
+        "Sequence",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 193,
+      "posterFrame": 157,
+      "poster": "https://media.betterframes.dev/component-previews/instruction-to-attached-file.329e85f1080ca1c843fc.png",
+      "preview": "/components/instruction-to-attached-file/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/instruction-to-attached-file.669cd0733a64e9dcfd71.mp4",
+      "useCases": [
+        "Demonstrate a forwarding shortcut."
+      ]
+    },
+    {
+      "id": "lead-word-to-turning-mark",
+      "name": "Lead Word to Turning Mark",
+      "type": "Logo reveal",
+      "category": "Logos & Identity",
+      "description": "A lit lead word exits right. A spinning nested mark and its wordmark slide in from the left and tuck upward.",
+      "tags": [
+        "logo reveal",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "lead-word-to-turning-mark",
+        "startFrame": 138,
+        "endFrame": 235,
+        "startSeconds": 4.6,
+        "endSeconds": 7.866666666666666,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "lead-word-to-turning-mark",
+          "startFrame": 138,
+          "endFrame": 235,
+          "startSeconds": 4.6,
+          "endSeconds": 7.866666666666666,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Logo reveal",
+        "Editable content"
+      ],
+      "motion": [
+        "Logo reveal"
+      ],
+      "roles": [
+        "Logo reveal",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 98,
+      "posterFrame": 55,
+      "poster": "https://media.betterframes.dev/component-previews/lead-word-to-turning-mark.49e4f24277862d145845.png",
+      "preview": "/components/lead-word-to-turning-mark/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/lead-word-to-turning-mark.d7a8601d98e3e152a950.mp4",
+      "useCases": [
+        "Introduce an assistant above a second line or product badge."
+      ]
+    },
+    {
+      "id": "light-sweep-time-bridge",
+      "name": "Light Sweep Time Bridge",
+      "type": "Intertitle",
+      "category": "Text & Titles",
+      "description": "A narrow highlight sharpens an intertitle from left to right before the line lifts away.",
+      "tags": [
+        "intertitle",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "light-sweep-time-bridge",
+        "startFrame": 595,
+        "endFrame": 629,
+        "startSeconds": 19.833333333333332,
+        "endSeconds": 21,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "light-sweep-time-bridge",
+          "startFrame": 595,
+          "endFrame": 629,
+          "startSeconds": 19.833333333333332,
+          "endSeconds": 21,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Intertitle",
+        "Editable content"
+      ],
+      "motion": [
+        "Intertitle"
+      ],
+      "roles": [
+        "Intertitle"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 35,
+      "posterFrame": 27,
+      "poster": "https://media.betterframes.dev/component-previews/light-sweep-time-bridge.54a81ec27054a1dd464e.png",
+      "preview": "/components/light-sweep-time-bridge/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/light-sweep-time-bridge.ee3247f9b296926a934a.mp4",
+      "useCases": [
+        "Compress an off-screen wait between two product states."
+      ]
+    },
+    {
+      "id": "luminous-action-to-toolbar",
+      "name": "Luminous Action to Toolbar",
+      "type": "Interface reveal",
+      "category": "Product UI & Devices",
+      "description": "A band of light passes across a large action. The lit area expands and the button becomes part of a toolbar.",
+      "tags": [
+        "interface reveal",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "luminous-action-to-toolbar",
+        "startFrame": 289,
+        "endFrame": 338,
+        "startSeconds": 9.633333333333333,
+        "endSeconds": 11.3,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "luminous-action-to-toolbar",
+          "startFrame": 289,
+          "endFrame": 338,
+          "startSeconds": 9.633333333333333,
+          "endSeconds": 11.3,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Interface reveal",
+        "Editable content"
+      ],
+      "motion": [
+        "Interface reveal"
+      ],
+      "roles": [
+        "Interface reveal",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 50,
+      "posterFrame": 16,
+      "poster": "https://media.betterframes.dev/component-previews/luminous-action-to-toolbar.a6f690422da6cfd5acac.png",
+      "preview": "/components/luminous-action-to-toolbar/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/luminous-action-to-toolbar.178498791e57764c1d97.mp4",
+      "useCases": [
+        "Introduce a key action before revealing the interface around it."
+      ]
+    },
+    {
+      "id": "mint-to-lilac-reflections",
+      "name": "Mint to Lilac Reflections",
+      "type": "Background",
+      "category": "Backgrounds",
+      "description": "Pale mint reflections crossfade into two soft lilac pools behind the closing line.",
+      "tags": [
+        "background",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "mint-to-lilac-reflections",
+        "startFrame": 1213,
+        "endFrame": 1412,
+        "startSeconds": 40.43333333333333,
+        "endSeconds": 47.1,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "mint-to-lilac-reflections",
+          "startFrame": 1213,
+          "endFrame": 1412,
+          "startSeconds": 40.43333333333333,
+          "endSeconds": 47.1,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Background",
+        "Editable content"
+      ],
+      "motion": [
+        "Background"
+      ],
+      "roles": [
+        "Background",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 200,
+      "posterFrame": 105,
+      "poster": "https://media.betterframes.dev/component-previews/mint-to-lilac-reflections.e996c685738446e6d2a9.png",
+      "preview": "/components/mint-to-lilac-reflections/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/mint-to-lilac-reflections.b7292536269a88b862aa.mp4",
+      "useCases": [
+        "Bridge the success palette into a brand palette."
+      ]
+    },
+    {
+      "id": "nested-strokes-to-wordmark",
+      "name": "Nested Strokes to Wordmark",
+      "type": "Logo reveal",
+      "category": "Logos & Identity",
+      "description": "Rotating strokes fold into a nested mark. The mark shifts aside as a replacement wordmark resolves letter by letter.",
+      "tags": [
+        "logo reveal",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "nested-strokes-to-wordmark",
+        "startFrame": 1315,
+        "endFrame": 1412,
+        "startSeconds": 43.833333333333336,
+        "endSeconds": 47.1,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "nested-strokes-to-wordmark",
+          "startFrame": 1315,
+          "endFrame": 1412,
+          "startSeconds": 43.833333333333336,
+          "endSeconds": 47.1,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Logo reveal",
+        "Editable content"
+      ],
+      "motion": [
+        "Logo reveal"
+      ],
+      "roles": [
+        "Logo reveal",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 98,
+      "posterFrame": 54,
+      "poster": "https://media.betterframes.dev/component-previews/nested-strokes-to-wordmark.a4a972902074500ceab2.png",
+      "preview": "/components/nested-strokes-to-wordmark/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/nested-strokes-to-wordmark.f8ea80685282928f7184.mp4",
+      "useCases": [
+        "Resolve an outline motif into a brand signature or supplied symbol."
+      ]
+    },
+    {
+      "id": "orbiting-form-fragments",
+      "name": "Orbiting Form Fragments",
+      "type": "Layout",
+      "category": "Product UI & Devices",
+      "description": "Contrasting payment fields enter at different depths around an open headline lane and spread apart on exit.",
+      "tags": [
+        "layout",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "orbiting-form-fragments",
+        "startFrame": 31,
+        "endFrame": 137,
+        "startSeconds": 1.0333333333333334,
+        "endSeconds": 4.6,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "orbiting-form-fragments",
+          "startFrame": 31,
+          "endFrame": 137,
+          "startSeconds": 1.0333333333333334,
+          "endSeconds": 4.6,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Layout",
+        "Editable content"
+      ],
+      "motion": [
+        "Layout"
+      ],
+      "roles": [
+        "Layout"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 107,
+      "posterFrame": 66,
+      "poster": "https://media.betterframes.dev/component-previews/orbiting-form-fragments.280465bf1559e32fffa2.png",
+      "preview": "/components/orbiting-form-fragments/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/orbiting-form-fragments.12cf7f7155a07e6eb22b.mp4",
+      "useCases": [
+        "Surround a claim with editable evidence from several forms."
+      ]
+    },
+    {
+      "id": "question-to-assistant-introduction",
+      "name": "Question to Assistant Introduction",
+      "type": "Sequence",
+      "category": "Product UI & Devices",
+      "description": "A two-part question fills with sample forms. A moving lead word clears the stage for a spinning mark and expanding capability line.",
+      "tags": [
+        "sequence",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "question-to-assistant-introduction",
+        "startFrame": 0,
+        "endFrame": 235,
+        "startSeconds": 0,
+        "endSeconds": 7.866666666666666,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "question-to-assistant-introduction",
+          "startFrame": 0,
+          "endFrame": 235,
+          "startSeconds": 0,
+          "endSeconds": 7.866666666666666,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Sequence",
+        "Editable content"
+      ],
+      "motion": [
+        "Sequence"
+      ],
+      "roles": [
+        "Sequence",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 236,
+      "posterFrame": 215,
+      "poster": "https://media.betterframes.dev/component-previews/question-to-assistant-introduction.fb8f4c9a6bbf32a0bbd1.png",
+      "preview": "/components/question-to-assistant-introduction/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/question-to-assistant-introduction.065002b13e4aef91ae58.mp4",
+      "useCases": [
+        "Introduce a product as the answer to a familiar frustration."
+      ]
+    },
+    {
+      "id": "receipt-card-pullback",
+      "name": "Receipt Card Pullback",
+      "type": "Card transition",
+      "category": "Transitions & Effects",
+      "description": "A full confirmation retreats into a rounded tile and accelerates upward to reveal the next plate.",
+      "tags": [
+        "card transition",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "receipt-card-pullback",
+        "startFrame": 1196,
+        "endFrame": 1219,
+        "startSeconds": 39.86666666666667,
+        "endSeconds": 40.666666666666664,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "receipt-card-pullback",
+          "startFrame": 1196,
+          "endFrame": 1219,
+          "startSeconds": 39.86666666666667,
+          "endSeconds": 40.666666666666664,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Card transition",
+        "Editable content"
+      ],
+      "motion": [
+        "Card transition"
+      ],
+      "roles": [
+        "Card transition",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 24,
+      "posterFrame": 12,
+      "poster": "https://media.betterframes.dev/component-previews/receipt-card-pullback.be8e116a1a14dc24d23e.png",
+      "preview": "/components/receipt-card-pullback/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/receipt-card-pullback.a4a515c7d93e3ca127e0.mp4",
+      "useCases": [
+        "Clear a completed task into a summary headline."
+      ]
+    },
+    {
+      "id": "rising-light-to-dark-wipe",
+      "name": "Rising Light to Dark Wipe",
+      "type": "Light transition",
+      "category": "Transitions & Effects",
+      "description": "A dark pool with a violet edge climbs across the lower frame and replaces a light shot.",
+      "tags": [
+        "light transition",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "rising-light-to-dark-wipe",
+        "startFrame": 893,
+        "endFrame": 903,
+        "startSeconds": 29.766666666666666,
+        "endSeconds": 30.133333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "rising-light-to-dark-wipe",
+          "startFrame": 893,
+          "endFrame": 903,
+          "startSeconds": 29.766666666666666,
+          "endSeconds": 30.133333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Light transition",
+        "Editable content"
+      ],
+      "motion": [
+        "Light transition"
+      ],
+      "roles": [
+        "Light transition",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 11,
+      "posterFrame": 6,
+      "poster": "https://media.betterframes.dev/component-previews/rising-light-to-dark-wipe.d5566edf54058b6c4508.png",
+      "preview": "/components/rising-light-to-dark-wipe/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/rising-light-to-dark-wipe.9a9c67e57887e8ce72ab.mp4",
+      "useCases": [
+        "Move from a light summary to a dark detail shot."
+      ]
+    },
+    {
+      "id": "rotating-sparkle-outlines",
+      "name": "Rotating Sparkle Outlines",
+      "type": "Line art",
+      "category": "Transitions & Effects",
+      "description": "Offset four-point outlines rotate and contract around a clear area for a headline.",
+      "tags": [
+        "line art",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "rotating-sparkle-outlines",
+        "startFrame": 1271,
+        "endFrame": 1314,
+        "startSeconds": 42.36666666666667,
+        "endSeconds": 43.833333333333336,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "rotating-sparkle-outlines",
+          "startFrame": 1271,
+          "endFrame": 1314,
+          "startSeconds": 42.36666666666667,
+          "endSeconds": 43.833333333333336,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Line art",
+        "Editable content"
+      ],
+      "motion": [
+        "Line art"
+      ],
+      "roles": [
+        "Line art"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 44,
+      "posterFrame": 33,
+      "poster": "https://media.betterframes.dev/component-previews/rotating-sparkle-outlines.327028c3b0ce79c3d6e6.png",
+      "preview": "/components/rotating-sparkle-outlines/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/rotating-sparkle-outlines.f62bf6efc6e168ce8c68.mp4",
+      "useCases": [
+        "Frame a final claim and focus attention on the center."
+      ]
+    },
+    {
+      "id": "scanned-invoice-to-reviewable-draft",
+      "name": "Scanned Invoice to Reviewable Draft",
+      "type": "Invoice extraction",
+      "category": "Product UI & Devices",
+      "description": "The invoice turns toward the camera. A scanning band highlights its reference, beneficiary, due date and computed total. The inbox opens a draft receipt with its source filename, beneficiary and formatted amount. Incomplete line items withhold the ready state.",
+      "tags": [
+        "invoice extraction",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "layerId": "scanned-invoice-to-reviewable-draft",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 416,
+        "endFrame": 698,
+        "startSeconds": 13.866666666666667,
+        "endSeconds": 23.3,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "layerId": "scanned-invoice-to-reviewable-draft",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 416,
+          "endFrame": 698,
+          "startSeconds": 13.866666666666667,
+          "endSeconds": 23.3,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Printed bill",
+        "Scan brackets",
+        "Draft receipt"
+      ],
+      "motion": [
+        "Approach",
+        "Scan",
+        "Extract",
+        "Notify"
+      ],
+      "roles": [
+        "Sequence",
+        "Transition",
+        "Invoice extraction"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 283,
+      "posterFrame": 149,
+      "poster": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.e8e19f1de1a4e04bbbbe.png",
+      "preview": "/components/scanned-invoice-to-reviewable-draft/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/scanned-invoice-to-reviewable-draft.ed22e04b1e1b52b77546.mp4",
+      "useCases": [
+        "Show a paper invoice being read, then verify the document and amount in the recipient’s draft"
+      ]
+    },
+    {
+      "id": "segmented-choice-walkthrough",
+      "name": "Segmented Choice Walkthrough",
+      "type": "Controls",
+      "category": "Product UI & Devices",
+      "description": "A hand steps through three segmented rows. Timing, speed and cost change state independently.",
+      "tags": [
+        "controls",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "segmented-choice-walkthrough",
+        "startFrame": 936,
+        "endFrame": 1001,
+        "startSeconds": 31.2,
+        "endSeconds": 33.4,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "segmented-choice-walkthrough",
+          "startFrame": 936,
+          "endFrame": 1001,
+          "startSeconds": 31.2,
+          "endSeconds": 33.4,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Controls",
+        "Editable content"
+      ],
+      "motion": [
+        "Controls"
+      ],
+      "roles": [
+        "Controls"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 66,
+      "posterFrame": 39,
+      "poster": "https://media.betterframes.dev/component-previews/segmented-choice-walkthrough.5a989f754f6241e36878.png",
+      "preview": "/components/segmented-choice-walkthrough/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/segmented-choice-walkthrough.1c423e234432203b4090.mp4",
+      "useCases": [
+        "Show a user configuring several delivery options."
+      ]
+    },
+    {
+      "id": "selected-draft-to-payment-terms",
+      "name": "Selected Draft to Payment Terms",
+      "type": "Draft review",
+      "category": "Product UI & Devices",
+      "description": "A draft row opens beside the corresponding invoice. Date, speed and fee allocation settle independently, and the chosen bill supplies the currency and total. An unknown invoice or invalid option cannot enter approval.",
+      "tags": [
+        "draft review",
+        "editable content",
+        "launch film",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "layerId": "selected-draft-to-payment-terms",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "startFrame": 809,
+        "endFrame": 1040,
+        "startSeconds": 26.966666666666665,
+        "endSeconds": 34.7,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "layerId": "selected-draft-to-payment-terms",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "startFrame": 809,
+          "endFrame": 1040,
+          "startSeconds": 26.966666666666665,
+          "endSeconds": 34.7,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Selected draft",
+        "Payment options",
+        "Source invoice"
+      ],
+      "motion": [
+        "Select",
+        "Compare",
+        "Configure",
+        "Submit"
+      ],
+      "roles": [
+        "Sequence",
+        "Transition",
+        "Draft review"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 232,
+      "posterFrame": 162,
+      "poster": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.c784cfc3557bbbe4d17f.png",
+      "preview": "/components/selected-draft-to-payment-terms/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/selected-draft-to-payment-terms.593253ef9fbdef9ec90b.mp4",
+      "useCases": [
+        "Compare one selected bill against its date, transfer speed and fee instructions"
+      ]
+    },
+    {
+      "id": "split-caption-around-subject",
+      "name": "Split Caption around Subject",
+      "type": "Split title",
+      "category": "Text & Titles",
+      "description": "Two lit phrases resolve on opposite sides of an open center and clear on the push.",
+      "tags": [
+        "split title",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "split-caption-around-subject",
+        "startFrame": 433,
+        "endFrame": 502,
+        "startSeconds": 14.433333333333334,
+        "endSeconds": 16.766666666666666,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "split-caption-around-subject",
+          "startFrame": 433,
+          "endFrame": 502,
+          "startSeconds": 14.433333333333334,
+          "endSeconds": 16.766666666666666,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Split title",
+        "Editable content"
+      ],
+      "motion": [
+        "Split title"
+      ],
+      "roles": [
+        "Split title"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 70,
+      "posterFrame": 39,
+      "poster": "https://media.betterframes.dev/component-previews/split-caption-around-subject.7f1472c862956ff362e9.png",
+      "preview": "/components/split-caption-around-subject/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/split-caption-around-subject.cf286d58bd47c7454c67.mp4",
+      "useCases": [
+        "Name an action and outcome around a device."
+      ]
+    },
+    {
+      "id": "staggered-reviewer-decisions",
+      "name": "Staggered Reviewer Decisions",
+      "type": "Approval list",
+      "category": "Product UI & Devices",
+      "description": "Portrait rows enter separately. Each spinner resolves to its own decision and the rows gather together.",
+      "tags": [
+        "approval list",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "staggered-reviewer-decisions",
+        "startFrame": 1055,
+        "endFrame": 1112,
+        "startSeconds": 35.166666666666664,
+        "endSeconds": 37.1,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "staggered-reviewer-decisions",
+          "startFrame": 1055,
+          "endFrame": 1112,
+          "startSeconds": 35.166666666666664,
+          "endSeconds": 37.1,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Approval list",
+        "Editable content"
+      ],
+      "motion": [
+        "Approval list"
+      ],
+      "roles": [
+        "Approval list",
+        "Transition"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 30,
+      "frames": 58,
+      "posterFrame": 47,
+      "poster": "https://media.betterframes.dev/component-previews/staggered-reviewer-decisions.531aeadab1f1a3dc86f0.png",
+      "preview": "/components/staggered-reviewer-decisions/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/staggered-reviewer-decisions.706c8932a9b6f0e063e6.mp4",
+      "useCases": [
+        "Show a two-person sign-off on a release."
+      ]
+    },
+    {
+      "id": "tapered-ring-to-confirmation",
+      "name": "Tapered Ring to Confirmation",
+      "type": "Success",
+      "category": "Product UI & Devices",
+      "description": "The capsule opens into a tapered mint stroke, draws a check and lifts to admit a receipt.",
+      "tags": [
+        "success",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "tapered-ring-to-confirmation",
+        "startFrame": 1141,
+        "endFrame": 1195,
+        "startSeconds": 38.03333333333333,
+        "endSeconds": 39.86666666666667,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "tapered-ring-to-confirmation",
+          "startFrame": 1141,
+          "endFrame": 1195,
+          "startSeconds": 38.03333333333333,
+          "endSeconds": 39.86666666666667,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Success",
+        "Editable content"
+      ],
+      "motion": [
+        "Success"
+      ],
+      "roles": [
+        "Success",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 55,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/tapered-ring-to-confirmation.f353599e083125ff6ece.png",
+      "preview": "/components/tapered-ring-to-confirmation/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tapered-ring-to-confirmation.b2fb367dde8c29f23236.mp4",
+      "useCases": [
+        "Distinguish a submitted transfer from a completed transfer."
+      ]
+    },
+    {
+      "id": "tracking-quantity-headline",
+      "name": "Tracking Quantity Headline",
+      "type": "Kinetic type",
+      "category": "Text & Titles",
+      "description": "A traveling highlight moves the emphasis from a singular action to its larger alternative as the camera changes scale.",
+      "tags": [
+        "kinetic type",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "tracking-quantity-headline",
+        "startFrame": 236,
+        "endFrame": 288,
+        "startSeconds": 7.866666666666666,
+        "endSeconds": 9.633333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "tracking-quantity-headline",
+          "startFrame": 236,
+          "endFrame": 288,
+          "startSeconds": 7.866666666666666,
+          "endSeconds": 9.633333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Kinetic type",
+        "Editable content"
+      ],
+      "motion": [
+        "Kinetic type"
+      ],
+      "roles": [
+        "Kinetic type",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 53,
+      "posterFrame": 41,
+      "poster": "https://media.betterframes.dev/component-previews/tracking-quantity-headline.14b55e8fd7cf16bc946a.png",
+      "preview": "/components/tracking-quantity-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tracking-quantity-headline.b3dd9cf419d750e1acbd.mp4",
+      "useCases": [
+        "Contrast one item with a bulk workflow."
+      ]
+    },
+    {
+      "id": "traveling-rim-tagline",
+      "name": "Traveling Rim Tagline",
+      "type": "Tagline",
+      "category": "Text & Titles",
+      "description": "A pinpoint sparkle starts an expanding phrase as the illuminated edge travels clockwise around its capsule.",
+      "tags": [
+        "tagline",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "traveling-rim-tagline",
+        "startFrame": 183,
+        "endFrame": 235,
+        "startSeconds": 6.1,
+        "endSeconds": 7.866666666666666,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "traveling-rim-tagline",
+          "startFrame": 183,
+          "endFrame": 235,
+          "startSeconds": 6.1,
+          "endSeconds": 7.866666666666666,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Tagline",
+        "Editable content"
+      ],
+      "motion": [
+        "Tagline"
+      ],
+      "roles": [
+        "Tagline"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 53,
+      "posterFrame": 39,
+      "poster": "https://media.betterframes.dev/component-previews/traveling-rim-tagline.39386f9bef3e63931c8e.png",
+      "preview": "/components/traveling-rim-tagline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/traveling-rim-tagline.de5a691cf14682711557.mp4",
+      "useCases": [
+        "Reveal an editable capability line under a product name."
+      ]
+    },
+    {
+      "id": "turning-document-push",
+      "name": "Turning Document Push",
+      "type": "Document",
+      "category": "Product UI & Devices",
+      "description": "An editable sheet turns, approaches the lens and recedes on edge. It also accepts a replacement document image.",
+      "tags": [
+        "document",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "turning-document-push",
+        "startFrame": 429,
+        "endFrame": 594,
+        "startSeconds": 14.3,
+        "endSeconds": 19.833333333333332,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "turning-document-push",
+          "startFrame": 429,
+          "endFrame": 594,
+          "startSeconds": 14.3,
+          "endSeconds": 19.833333333333332,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Document",
+        "Editable content"
+      ],
+      "motion": [
+        "Document"
+      ],
+      "roles": [
+        "Document"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 166,
+      "posterFrame": 48,
+      "poster": "https://media.betterframes.dev/component-previews/turning-document-push.72d0a544d444fb085fb7.png",
+      "preview": "/components/turning-document-push/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/turning-document-push.f0b1c7d56a44b117394d.mp4",
+      "useCases": [
+        "Bring a report or quote forward for inspection."
+      ]
+    },
+    {
+      "id": "two-pass-question-caret",
+      "name": "Two Pass Question Caret",
+      "type": "Typing",
+      "category": "Text & Titles",
+      "description": "A tight caret follows two phrases through a camera retreat, a hard reset and a final rush forward.",
+      "tags": [
+        "typing",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "two-pass-question-caret",
+        "startFrame": 0,
+        "endFrame": 137,
+        "startSeconds": 0,
+        "endSeconds": 4.6,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "two-pass-question-caret",
+          "startFrame": 0,
+          "endFrame": 137,
+          "startSeconds": 0,
+          "endSeconds": 4.6,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Typing",
+        "Editable content"
+      ],
+      "motion": [
+        "Typing"
+      ],
+      "roles": [
+        "Typing",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 138,
+      "posterFrame": 116,
+      "poster": "https://media.betterframes.dev/component-previews/two-pass-question-caret.ff78bc2ab047436512cc.png",
+      "preview": "/components/two-pass-question-caret/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/two-pass-question-caret.a5b8189a897e3bb6096a.mp4",
+      "useCases": [
+        "Ask a two-part onboarding question while the evidence gathers around it."
+      ]
+    },
+    {
+      "id": "typing-site-pill",
+      "name": "Typing Site Pill",
+      "type": "Call to action",
+      "category": "Product UI & Devices",
+      "description": "A compact dark pill grows to fit a typed address beneath a moving mint glint.",
+      "tags": [
+        "call to action",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "typing-site-pill",
+        "startFrame": 1341,
+        "endFrame": 1412,
+        "startSeconds": 44.7,
+        "endSeconds": 47.1,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "typing-site-pill",
+          "startFrame": 1341,
+          "endFrame": 1412,
+          "startSeconds": 44.7,
+          "endSeconds": 47.1,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Call to action",
+        "Editable content"
+      ],
+      "motion": [
+        "Call to action"
+      ],
+      "roles": [
+        "Call to action"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 72,
+      "posterFrame": 35,
+      "poster": "https://media.betterframes.dev/component-previews/typing-site-pill.128d4fbc27b932d9ba6e.png",
+      "preview": "/components/typing-site-pill/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/typing-site-pill.cd0467435258448403a5.mp4",
+      "useCases": [
+        "Add a closing web address beneath a logo."
+      ]
+    },
+    {
+      "id": "violet-horizon-bloom",
+      "name": "Violet Horizon Bloom",
+      "type": "Background",
+      "category": "Backgrounds",
+      "description": "Violet light gathers at the lower edge, dims behind the symbol and swells under the next headline.",
+      "tags": [
+        "background",
+        "launch film",
+        "editable content",
+        "pro"
+      ],
+      "source": {
+        "id": "wwIt5ZvROrs",
+        "film": "SaaS Demo Video Example for Fintech Companies",
+        "creator": "iBanFirst",
+        "page": "/films/wwIt5ZvROrs/",
+        "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+        "layerId": "violet-horizon-bloom",
+        "startFrame": 0,
+        "endFrame": 288,
+        "startSeconds": 0,
+        "endSeconds": 9.633333333333333,
+        "title": "SaaS Demo Video Example for Fintech Companies",
+        "company": "iBanFirst"
+      },
+      "sources": [
+        {
+          "id": "wwIt5ZvROrs",
+          "film": "SaaS Demo Video Example for Fintech Companies",
+          "creator": "iBanFirst",
+          "page": "/films/wwIt5ZvROrs/",
+          "video": "https://www.youtube.com/watch?v=wwIt5ZvROrs",
+          "layerId": "violet-horizon-bloom",
+          "startFrame": 0,
+          "endFrame": 288,
+          "startSeconds": 0,
+          "endSeconds": 9.633333333333333,
+          "title": "SaaS Demo Video Example for Fintech Companies",
+          "company": "iBanFirst"
+        }
+      ],
+      "appearance": [
+        "Background",
+        "Editable content"
+      ],
+      "motion": [
+        "Background"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 30,
+      "frames": 289,
+      "posterFrame": 19,
+      "poster": "https://media.betterframes.dev/component-previews/violet-horizon-bloom.cfb0e3cf03da71bdb807.png",
+      "preview": "/components/violet-horizon-bloom/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/violet-horizon-bloom.70f61c4f92549b156ce4.mp4",
+      "useCases": [
+        "Carry a product launch through alternating dark and illuminated chapters."
+      ]
     }
   ]
 }
