@@ -610,7 +610,6 @@
         "decision": "Built",
         "note": "Bands of spectral color curve in from the edges while the center remains available for text.",
         "preview": "/components/prismatic-study-margins/",
-        "pick": true,
         "editorialUse": "Carry a lesson title and a high-density worked example against a consistent animated field",
         "closestMatch": "Defocused Color Pools"
       },
@@ -667,7 +666,6 @@
         "decision": "Built",
         "note": "A broad explanation yields to the learner’s own context. The next message turns that context into a worked example and a new question.",
         "preview": "/components/topic-to-personal-example/",
-        "pick": true,
         "editorialUse": "Explain map scale through the learner’s own trip rather than a generic example",
         "closestMatch": "Quiz Answer to Teach-Back"
       },
@@ -678,6 +676,8 @@
         "decision": "Skip",
         "note": "The type and wordmark close on the publisher signature."
       }
-    ]
+    ],
+    "objective": "Show learners how a question can lead to a worked explanation and a check of their own understanding.",
+    "editorialPattern": "Use an example to demonstrate a step, then pause on a question that asks the learner to explain it."
   }
 }
