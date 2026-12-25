@@ -2561,22 +2561,38 @@
         "start": 0.0,
         "end": 1.8,
         "name": "Sequencer Character Tiles",
-        "decision": "Built",
-        "note": "Each panel settles from a different angle as individual switches illuminate into the editable glyph.",
+        "decision": "Needs refinement",
+        "note": "Each panel settles from a different angle as individual switches illuminate into the editable glyph. The preview shows the previous version. Compare the revised motion near film frame 38 before release.",
         "preview": "/components/sequencer-character-tiles/",
         "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
-        "closestMatch": "3D Sequencer Key Grid"
+        "closestMatch": "3D Sequencer Key Grid",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 107,
+          "comparedFrames": 108,
+          "largestChangeDifferenceFrame": 38,
+          "referencePeakFrame": 10,
+          "componentPeakFrame": 38
+        }
       },
       {
         "start": 1.8,
         "end": 7.533333333333333,
         "name": "Fluted Light Curtain",
-        "decision": "Built",
-        "note": "The pleats stay vertical while their dark triangular edges move around a clear center. The sampled orange passage loops continuously.",
+        "decision": "Needs refinement",
+        "note": "The pleats stay vertical while their dark triangular edges move around a clear center. The sampled orange passage loops continuously. The preview shows the previous version. Compare the revised motion near film frame 120 before release.",
         "preview": "/components/fluted-light-curtain/",
         "pick": true,
         "editorialUse": "Carry a stage lineup across several acts using a single moving background",
-        "closestMatch": "Spectrum Track Backdrop"
+        "closestMatch": "Spectrum Track Backdrop",
+        "motionReview": {
+          "sourceStartFrame": 108,
+          "sourceEndFrame": 451,
+          "comparedFrames": 344,
+          "largestChangeDifferenceFrame": 12,
+          "referencePeakFrame": 12,
+          "componentPeakFrame": 332
+        }
       },
       {
         "start": 1.85,
@@ -2621,12 +2637,20 @@
         "start": 28.45,
         "end": 39.75,
         "name": "Loop Recipe to Arrangement",
-        "decision": "Built",
-        "note": "A selected style populates the rack and its samples remain identifiable as they repeat on the playlist.",
+        "decision": "Needs refinement",
+        "note": "A selected style populates the rack and its samples remain identifiable as they repeat on the playlist. The preview shows the previous version. Compare the revised motion near film frame 1925 before release.",
         "preview": "/components/loop-recipe-to-arrangement/",
         "pick": true,
         "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
-        "closestMatch": "Multitrack Waveform Timeline"
+        "closestMatch": "Multitrack Waveform Timeline",
+        "motionReview": {
+          "sourceStartFrame": 1707,
+          "sourceEndFrame": 2384,
+          "comparedFrames": 678,
+          "largestChangeDifferenceFrame": 218,
+          "referencePeakFrame": 134,
+          "componentPeakFrame": 134
+        }
       },
       {
         "start": 39.75,
@@ -2640,22 +2664,38 @@
         "start": 41.18333333333333,
         "end": 45.36666666666667,
         "name": "Transient Envelope Audition",
-        "decision": "Built",
-        "note": "The scope’s peak height and decay respond to the two controls in succession.",
+        "decision": "Needs refinement",
+        "note": "The scope’s peak height and decay respond to the two controls in succession. The preview shows the previous version. Compare the revised motion near film frame 2721 before release.",
         "preview": "/components/transient-envelope-audition/",
         "pick": true,
         "editorialUse": "Teach the difference between raising the initial snap and lengthening the decay of a drum hit",
-        "closestMatch": "Audio Editor Tool Panel Transition"
+        "closestMatch": "Audio Editor Tool Panel Transition",
+        "motionReview": {
+          "sourceStartFrame": 2471,
+          "sourceEndFrame": 2721,
+          "comparedFrames": 251,
+          "largestChangeDifferenceFrame": 250,
+          "referencePeakFrame": 250,
+          "componentPeakFrame": 229
+        }
       },
       {
         "start": 41.21666666666667,
         "end": 45.233333333333334,
         "name": "Attack and Decay Caption",
-        "decision": "Built",
-        "note": "The first letters stretch upward from a fixed baseline. The second phrase gains tracking from the tail and settles back to normal spacing.",
+        "decision": "Needs refinement",
+        "note": "The first letters stretch upward from a fixed baseline. The second phrase gains tracking from the tail and settles back to normal spacing. The preview shows the previous version. Compare the revised motion near film frame 2711 before release.",
         "preview": "/components/attack-and-decay-caption/",
         "editorialUse": "Give a percussion lesson two visually distinct captions for onset and release",
-        "closestMatch": "Repeating Word Caption"
+        "closestMatch": "Repeating Word Caption",
+        "motionReview": {
+          "sourceStartFrame": 2473,
+          "sourceEndFrame": 2713,
+          "comparedFrames": 241,
+          "largestChangeDifferenceFrame": 238,
+          "referencePeakFrame": 102,
+          "componentPeakFrame": 102
+        }
       },
       {
         "start": 45.36666666666667,
@@ -2676,12 +2716,20 @@
         "start": 61.13333333333333,
         "end": 64.73333333333333,
         "name": "Chord Scan Piano Roll",
-        "decision": "Built",
-        "note": "The badge infers the chord from active MIDI notes as the playhead enters each group.",
+        "decision": "Needs refinement",
+        "note": "The badge infers the chord from active MIDI notes as the playhead enters each group. The preview shows the previous version. Compare the revised motion near film frame 3843 before release.",
         "preview": "/components/chord-scan-piano-roll/",
         "pick": true,
         "editorialUse": "Follow a reharmonized progression and identify each triad from its actual notes",
-        "closestMatch": "3D Note Grid Scan"
+        "closestMatch": "3D Note Grid Scan",
+        "motionReview": {
+          "sourceStartFrame": 3668,
+          "sourceEndFrame": 3883,
+          "comparedFrames": 216,
+          "largestChangeDifferenceFrame": 175,
+          "referencePeakFrame": 175,
+          "componentPeakFrame": 35
+        }
       },
       {
         "start": 64.73333333333333,
@@ -2695,12 +2743,20 @@
         "start": 68.16666666666667,
         "end": 71.91666666666667,
         "name": "Remix to Stem Lanes",
-        "decision": "Built",
-        "note": "The extraction dialog finishes before separated waveforms settle on a shared clock.",
+        "decision": "Needs refinement",
+        "note": "The extraction dialog finishes before separated waveforms settle on a shared clock. The preview shows the previous version. Compare the revised motion near film frame 4167 before release.",
         "preview": "/components/remix-to-stem-lanes/",
         "pick": true,
         "editorialUse": "Demonstrate offline separation of a field recording into independent tracks",
-        "closestMatch": "Multitrack Waveform Timeline"
+        "closestMatch": "Multitrack Waveform Timeline",
+        "motionReview": {
+          "sourceStartFrame": 4090,
+          "sourceEndFrame": 4314,
+          "comparedFrames": 225,
+          "largestChangeDifferenceFrame": 77,
+          "referencePeakFrame": 77,
+          "componentPeakFrame": 77
+        }
       },
       {
         "start": 71.91666666666667,
