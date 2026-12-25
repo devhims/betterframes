@@ -2583,12 +2583,20 @@
         "start": 8.583333333333334,
         "end": 19.916666666666668,
         "name": "Task Tile to Folder Brief",
-        "decision": "Built",
-        "note": "A task opens the editor, the folder picker interrupts it, and the chosen folder name returns inside the original brief.",
+        "decision": "Needs refinement",
+        "note": "A task opens the editor, the folder picker interrupts it, and the chosen folder name returns inside the original brief. The preview shows the previous version. Compare the revised motion near film frame 386 before release.",
         "preview": "/components/task-tile-to-folder-brief/",
         "pick": true,
         "editorialUse": "Scope a museum labeling task to the curator’s working folder",
-        "closestMatch": "Campaign Attachment Composer"
+        "closestMatch": "Campaign Attachment Composer",
+        "motionReview": {
+          "sourceStartFrame": 206,
+          "sourceEndFrame": 477,
+          "comparedFrames": 272,
+          "largestChangeDifferenceFrame": 180,
+          "referencePeakFrame": 149,
+          "componentPeakFrame": 189
+        }
       },
       {
         "start": 19.916666666666668,
@@ -2602,12 +2610,20 @@
         "start": 22.625,
         "end": 27.916666666666668,
         "name": "Clarification Row to Choice Card",
-        "decision": "Built",
-        "note": "The question keeps its position inside the expanding sheet. The pointer passes over numbered alternatives before the choice settles.",
+        "decision": "Needs refinement",
+        "note": "The question keeps its position inside the expanding sheet. The pointer passes over numbered alternatives before the choice settles. The preview shows the previous version. Compare the revised motion near film frame 555 before release.",
         "preview": "/components/clarification-row-to-choice-card/",
         "pick": true,
         "editorialUse": "Ask an editor to choose how much detail a publication should contain",
-        "closestMatch": "Unread Question Inbox Stack"
+        "closestMatch": "Unread Question Inbox Stack",
+        "motionReview": {
+          "sourceStartFrame": 543,
+          "sourceEndFrame": 669,
+          "comparedFrames": 127,
+          "largestChangeDifferenceFrame": 12,
+          "referencePeakFrame": 56,
+          "componentPeakFrame": 55
+        }
       },
       {
         "start": 27.916666666666668,
@@ -2621,12 +2637,20 @@
         "start": 30.625,
         "end": 45.625,
         "name": "Amend a Running Checklist",
-        "decision": "Built",
-        "note": "The completed rings survive the interruption. Additional steps insert before the final deliverable and renumber the list.",
+        "decision": "Needs refinement",
+        "note": "The completed rings survive the interruption. Additional steps insert before the final deliverable and renumber the list. The preview shows the previous version. Compare the revised motion near film frame 1094 before release.",
         "preview": "/components/amend-a-running-checklist/",
         "pick": true,
         "editorialUse": "Show a translation request extending the existing label-production plan",
-        "closestMatch": "Agent Campaign Plan Checklist"
+        "closestMatch": "Agent Campaign Plan Checklist",
+        "motionReview": {
+          "sourceStartFrame": 735,
+          "sourceEndFrame": 1094,
+          "comparedFrames": 360,
+          "largestChangeDifferenceFrame": 359,
+          "referencePeakFrame": 359,
+          "componentPeakFrame": 340
+        }
       },
       {
         "start": 45.625,
@@ -2639,11 +2663,19 @@
         "start": 47.375,
         "end": 57.375,
         "name": "Source Files to Artifact Shelf",
-        "decision": "Built",
-        "note": "Inputs populate first, outputs follow, and the name of the selected artifact appears in the full workspace.",
+        "decision": "Needs refinement",
+        "note": "Inputs populate first, outputs follow, and the name of the selected artifact appears in the full workspace. The preview shows the previous version. Compare the revised motion near film frame 1376 before release.",
         "preview": "/components/source-files-to-artifact-shelf/",
         "editorialUse": "Carry a generated gallery booklet from the output shelf into a readable document preview",
-        "closestMatch": "Folder Search Results"
+        "closestMatch": "Folder Search Results",
+        "motionReview": {
+          "sourceStartFrame": 1137,
+          "sourceEndFrame": 1376,
+          "comparedFrames": 240,
+          "largestChangeDifferenceFrame": 239,
+          "referencePeakFrame": 147,
+          "componentPeakFrame": 147
+        }
       },
       {
         "start": 57.375,
