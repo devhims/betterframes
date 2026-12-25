@@ -2576,12 +2576,20 @@
         "start": 5.8,
         "end": 8.966666666666667,
         "name": "Orbiting Asset Cloud Dispersal",
-        "decision": "Built",
-        "note": "Each asset occupies its own rotating depth position. Near objects grow and pass in front of the far layer as the sphere opens.",
+        "decision": "Needs refinement",
+        "note": "Each asset occupies its own rotating depth position. Near objects grow and pass in front of the far layer as the sphere opens. The preview shows the previous version. Compare the revised motion near film frame 177 before release.",
         "preview": "/components/orbiting-asset-cloud-dispersal/",
         "pick": true,
         "editorialUse": "Expand a library of related objects into a deep field of individual examples",
-        "closestMatch": "Orbiting Integration Icons"
+        "closestMatch": "Orbiting Integration Icons",
+        "motionReview": {
+          "sourceStartFrame": 174,
+          "sourceEndFrame": 268,
+          "comparedFrames": 95,
+          "largestChangeDifferenceFrame": 3,
+          "referencePeakFrame": 3,
+          "componentPeakFrame": 57
+        }
       },
       {
         "start": 8.966666666666667,
@@ -2595,12 +2603,20 @@
         "start": 15.3,
         "end": 21.4,
         "name": "Contact Strip to Concept Ring",
-        "decision": "Built",
-        "note": "Upright cards move from a line into a ring around a claim. The selected item leaves its orbit to fill the last shot.",
+        "decision": "Needs refinement",
+        "note": "Upright cards move from a line into a ring around a claim. The selected item leaves its orbit to fill the last shot. The preview shows the previous version. Compare the revised motion near film frame 575 before release.",
         "preview": "/components/contact-strip-to-concept-ring/",
         "pick": true,
         "editorialUse": "Explore a contact sheet and select one concept for development",
-        "closestMatch": "Image Gallery Focus"
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 459,
+          "sourceEndFrame": 641,
+          "comparedFrames": 183,
+          "largestChangeDifferenceFrame": 116,
+          "referencePeakFrame": 116,
+          "componentPeakFrame": 116
+        }
       },
       {
         "start": 21.4,
@@ -2622,22 +2638,38 @@
         "start": 26.066666666666666,
         "end": 30.233333333333334,
         "name": "Stepped Tint Tile Field",
-        "decision": "Built",
-        "note": "The stationary grid carries changing gradients while neighboring cells advance on different phases.",
+        "decision": "Needs refinement",
+        "note": "The stationary grid carries changing gradients while neighboring cells advance on different phases. The preview shows the previous version. Compare the revised motion near film frame 786 before release.",
         "preview": "/components/stepped-tint-tile-field/",
         "editorialUse": "Provide a looping block-gradient field behind a product demonstration",
-        "closestMatch": "Prismatic Study Margins"
+        "closestMatch": "Prismatic Study Margins",
+        "motionReview": {
+          "sourceStartFrame": 782,
+          "sourceEndFrame": 906,
+          "comparedFrames": 125,
+          "largestChangeDifferenceFrame": 4,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 4
+        }
       },
       {
         "start": 26.066666666666666,
         "end": 30.233333333333334,
         "name": "Clay to Painted Turntable",
-        "decision": "Built",
-        "note": "The same 3D geometry repeats its orbit for the material pass. Silhouette, occlusion and viewing angle follow the actual mesh.",
+        "decision": "Needs refinement",
+        "note": "The same 3D geometry repeats its orbit for the material pass. Silhouette, occlusion and viewing angle follow the actual mesh. The preview shows the previous version. Compare the revised motion near film frame 786 before release.",
         "preview": "/components/clay-to-painted-turntable/",
         "pick": true,
         "editorialUse": "Compare surface treatments at the same camera positions",
-        "closestMatch": "Preset Panel to Model Turntable"
+        "closestMatch": "Preset Panel to Model Turntable",
+        "motionReview": {
+          "sourceStartFrame": 782,
+          "sourceEndFrame": 906,
+          "comparedFrames": 125,
+          "largestChangeDifferenceFrame": 4,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 4
+        }
       },
       {
         "start": 30.233333333333334,
@@ -2705,12 +2737,20 @@
         "start": 55.833333333333336,
         "end": 62.833333333333336,
         "name": "Model Pullback to World Title",
-        "decision": "Built",
-        "note": "The same model stays on the ground as the camera retreats and the surrounding set appears. The final letters contain the moving view.",
+        "decision": "Needs refinement",
+        "note": "The same model stays on the ground as the camera retreats and the surrounding set appears. The final letters contain the moving view. The preview shows the previous version. Compare the revised motion near film frame 1884 before release.",
         "preview": "/components/model-pullback-to-world-title/",
         "pick": true,
         "editorialUse": "Reveal how a single model fits into a larger scene and carry the result into a title",
-        "closestMatch": "Image Gallery Focus"
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 1675,
+          "sourceEndFrame": 1884,
+          "comparedFrames": 210,
+          "largestChangeDifferenceFrame": 209,
+          "referencePeakFrame": 209,
+          "componentPeakFrame": 117
+        }
       },
       {
         "start": 62.833333333333336,

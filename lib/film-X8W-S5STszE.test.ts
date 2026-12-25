@@ -6,14 +6,19 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('X8W-S5STszE keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['X8W-S5STszE'];
-  const built = review.segments.filter((row) => 'decision' in row && row.decision === 'Built');
-  const picked = built.filter((row) => 'pick' in row && row.pick);
+  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
-  assert.ok(picked.length && picked.length < built.length);
+  assert.ok(picked.length && picked.length < candidates.length);
   const catalog = entries.filter((item) => item.source?.id === 'X8W-S5STszE');
-  assert.equal(built.length, 5);
-  assert.equal(new Set(built.map((row) => 'preview' in row && row.preview)).size, built.length);
-  for (const row of built) {
+  assert.equal(candidates.length, 5);
+  assert.equal(new Set(candidates.map((row) => 'preview' in row && row.preview)).size, candidates.length);
+  for (const row of candidates) {
+    assert.ok('motionReview' in row && row.motionReview);
+    const m = row.motionReview;
+    assert.ok(m.comparedFrames > 0 && m.comparedFrames <= m.sourceEndFrame - m.sourceStartFrame + 1);
+    assert.ok(m.largestChangeDifferenceFrame >= 0 && m.largestChangeDifferenceFrame < m.comparedFrames);
+    assert.equal(m.sourceStartFrame, Math.round(row.start * review.fps));
     assert.ok('preview' in row && row.preview);
     const entry = catalog.find((item) => item.preview === row.preview);
     assert.ok(entry, row.name);
