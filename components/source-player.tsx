@@ -8,7 +8,7 @@ export default function SourcePlayer({ src, poster, clip, title }: { src: string
     const el = video.current;
     if (!el) return;
     const seek = () => {
-      const match = /^#t=(\d+(?:\.\d+)?)$/.exec(location.hash);
+      const match = /^#t=(\d+(?:\.\d+)?)(?:&component=[a-z0-9-]+)?$/.exec(location.hash);
       if (match && el.readyState >= 1) el.currentTime = Math.min(el.duration, Number(match[1]));
     }
     seek();
