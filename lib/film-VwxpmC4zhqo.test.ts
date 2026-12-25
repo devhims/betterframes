@@ -1,3 +1,5 @@
+import media from '../data/preview-media.json' with {type:'json'};
+import previews from '../data/pro-previews.json' with {type:'json'};
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import reviews from '../data/film-segments.json' with {type:'json'};
@@ -21,6 +23,30 @@ test('VwxpmC4zhqo separates sequences, source links and a curated standalone sho
     assert.ok(chapter.layers.length > 1);
     for (const id of chapter.layers) {
       assert.ok(id === 'setup' || standalone.some(row => row.layerId === id), id);
+    }
+  }
+});
+
+test('VwxpmC4zhqo standalone and sequence media stay pinned to their own frame ranges', () => {
+  const review = reviews.VwxpmC4zhqo;
+  const catalog = previews.filter(item => item.source?.id === 'VwxpmC4zhqo');
+  const rows = [...review.segments.filter(row => row.preview), ...review.sequences];
+  const ids = new Set(rows.map(row => row.layerId));
+  assert.equal(ids.size, rows.length);
+  for (const id of ids) {
+    const movie = media['/component-previews/' + id + '.mp4'];
+    const poster = media['/component-previews/' + id + '.png'];
+    for (const asset of [movie, poster]) {
+      assert.ok(asset && asset.url.includes('/' + id + '.' + asset.sha256.slice(0, 20) + '.'), id);
+    }
+    const entry = catalog.find(item => item.id === id);
+    if (entry) {
+      assert.equal(movie.frames, entry.frames, id);
+      assert.ok(Math.abs(movie.fps - entry.fps) < 0.001, id);
+    } else {
+      const edit = review.sequences.find(row => row.layerId === id);
+      assert.ok(edit, id);
+      assert.ok(Math.abs((edit.end - edit.start) * movie.fps - movie.frames) < 0.51, id);
     }
   }
 });
