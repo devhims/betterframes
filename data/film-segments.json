@@ -2568,11 +2568,19 @@
         "start": 0.9666666666666667,
         "end": 4.466666666666667,
         "name": "Role Badges to Team Title",
-        "decision": "Built",
-        "note": "The badges separate from a center point, rise together and leave room for the underlined promise.",
+        "decision": "Needs refinement",
+        "note": "The badges separate from a center point, rise together and leave room for the underlined promise. The preview shows the previous version. Compare the revised motion near film frame 66 before release.",
         "preview": "/components/role-badges-to-team-title/",
         "editorialUse": "Introduce a crew of distinct specialists before revealing its promise",
-        "closestMatch": "Employee Role Photo Reveal"
+        "closestMatch": "Employee Role Photo Reveal",
+        "motionReview": {
+          "sourceStartFrame": 29,
+          "sourceEndFrame": 133,
+          "comparedFrames": 105,
+          "largestChangeDifferenceFrame": 37,
+          "referencePeakFrame": 36,
+          "componentPeakFrame": 36
+        }
       },
       {
         "start": 4.466666666666667,
@@ -2602,12 +2610,20 @@
         "start": 13.733333333333333,
         "end": 23.7,
         "name": "Transcript to Reviewed Notes",
-        "decision": "Built",
-        "note": "A wave docks beside the transcript, the review tab checks the material, and agreed notes replace the checklist.",
+        "decision": "Needs refinement",
+        "note": "A wave docks beside the transcript, the review tab checks the material, and agreed notes replace the checklist. The preview shows the previous version. Compare the revised motion near film frame 657 before release.",
         "preview": "/components/transcript-to-reviewed-notes/",
         "pick": true,
         "editorialUse": "Show an archive planning call becoming an agreed list of next steps",
-        "closestMatch": "Video Transcript Inspector"
+        "closestMatch": "Video Transcript Inspector",
+        "motionReview": {
+          "sourceStartFrame": 412,
+          "sourceEndFrame": 710,
+          "comparedFrames": 299,
+          "largestChangeDifferenceFrame": 245,
+          "referencePeakFrame": 245,
+          "componentPeakFrame": 24
+        }
       },
       {
         "start": 23.7,
@@ -2637,12 +2653,20 @@
         "start": 32.43333333333333,
         "end": 42.06666666666667,
         "name": "Source Tabs to Cited Answer",
-        "decision": "Built",
-        "note": "The answer stays in place while source tabs change the evidence rows.",
+        "decision": "Needs refinement",
+        "note": "The answer stays in place while source tabs change the evidence rows. The preview shows the previous version. Compare the revised motion near film frame 1140 before release.",
         "preview": "/components/source-tabs-to-cited-answer/",
         "pick": true,
         "editorialUse": "Trace a production answer across multiple repositories while keeping the question in view",
-        "closestMatch": "File Search Inspector"
+        "closestMatch": "File Search Inspector",
+        "motionReview": {
+          "sourceStartFrame": 973,
+          "sourceEndFrame": 1261,
+          "comparedFrames": 289,
+          "largestChangeDifferenceFrame": 167,
+          "referencePeakFrame": 167,
+          "componentPeakFrame": 53
+        }
       },
       {
         "start": 42.06666666666667,
@@ -2680,22 +2704,38 @@
         "start": 51.46666666666667,
         "end": 59.7,
         "name": "Research Ledger to Saved Report",
-        "decision": "Built",
-        "note": "Counts accumulate from editable evidence batches. The findings settle into the same titled report after Save.",
+        "decision": "Needs refinement",
+        "note": "Counts accumulate from editable evidence batches. The findings settle into the same titled report after Save. The preview shows the previous version. Compare the revised motion near film frame 1724 before release.",
         "preview": "/components/research-ledger-to-saved-report/",
         "pick": true,
         "editorialUse": "Show how the supporting collections add up before a field report gets saved",
-        "closestMatch": "Source Files to Artifact Shelf"
+        "closestMatch": "Source Files to Artifact Shelf",
+        "motionReview": {
+          "sourceStartFrame": 1544,
+          "sourceEndFrame": 1790,
+          "comparedFrames": 247,
+          "largestChangeDifferenceFrame": 180,
+          "referencePeakFrame": 179,
+          "componentPeakFrame": 178
+        }
       },
       {
         "start": 59.7,
         "end": 64.4,
         "name": "Group Invite to Member Stack",
-        "decision": "Built",
-        "note": "The invitation resolves into initials and an overflow count derived from the supplied group.",
+        "decision": "Needs refinement",
+        "note": "The invitation resolves into initials and an overflow count derived from the supplied group. The preview shows the previous version. Compare the revised motion near film frame 1808 before release.",
         "preview": "/components/group-invite-to-member-stack/",
         "editorialUse": "Invite field reviewers and verify who now has access to the report",
-        "closestMatch": "Collaborator Avatar Overflow"
+        "closestMatch": "Collaborator Avatar Overflow",
+        "motionReview": {
+          "sourceStartFrame": 1791,
+          "sourceEndFrame": 1931,
+          "comparedFrames": 141,
+          "largestChangeDifferenceFrame": 17,
+          "referencePeakFrame": 16,
+          "componentPeakFrame": 16
+        }
       },
       {
         "start": 64.4,
