@@ -604,7 +604,6 @@
         "decision": "Built",
         "note": "A range sweeps across the phrase. Clicking bold thickens the settled letters under the same selection.",
         "preview": "/components/selection-to-bold-toolbar/",
-        "pick": true,
         "editorialUse": "Demonstrate changing a quote’s weight while preserving its selection and baseline",
         "closestMatch": "Inline Letter Edit"
       },
@@ -688,7 +687,6 @@
         "decision": "Built",
         "note": "Each label pulls back to a distinct board. The editor changes a setting, collaborators type into a selection, and the metric grows.",
         "preview": "/components/feature-chapter-tile-boards/",
-        "pick": true,
         "editorialUse": "Introduce editing, collaboration and performance analytics as separate product chapters",
         "closestMatch": "Research Feature Card Grid"
       },
@@ -710,6 +708,8 @@
         "decision": "Skip",
         "note": "The closing mark assembles into the publisher’s wordmark and URL."
       }
-    ]
+    ],
+    "objective": "Show sales teams how to make a tailored presentation from a brief while keeping their visual identity consistent.",
+    "editorialPattern": "Hold the message constant across theme changes and track the chosen design into the slide rail."
   }
 }
