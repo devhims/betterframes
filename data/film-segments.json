@@ -2561,12 +2561,20 @@
         "start": 0.0,
         "end": 4.037366666666666,
         "name": "Chromatic Edge Wave",
-        "decision": "Built",
-        "note": "Two traveling edge bands replace the isolated bright-field shapes. The independent loop accepts both light colors.",
+        "decision": "Needs refinement",
+        "note": "Two traveling edge bands replace the isolated bright-field shapes. The independent loop accepts both light colors. The preview shows the previous version. Compare the revised motion near film frame 53 before release.",
         "preview": "/components/chromatic-edge-wave/",
         "pick": true,
         "editorialUse": "Frame an editorial title with shifting bands of colored light and an unobstructed dark center",
-        "closestMatch": "Prismatic Study Margins"
+        "closestMatch": "Prismatic Study Margins",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 120,
+          "comparedFrames": 121,
+          "largestChangeDifferenceFrame": 53,
+          "referencePeakFrame": 11,
+          "componentPeakFrame": 5
+        }
       },
       {
         "start": 4.037366666666666,
@@ -2580,12 +2588,20 @@
         "start": 5.839166666666666,
         "end": 10.076733333333333,
         "name": "Trading Day Dashboard Assembly",
-        "decision": "Built",
-        "note": "The receipt, total, photo, location and chart surround the loading state before arriving at their final dashboard positions.",
+        "decision": "Needs refinement",
+        "note": "The receipt, total, photo, location and chart surround the loading state before arriving at their final dashboard positions. The preview shows the previous version. Compare the revised motion near film frame 233 before release.",
         "preview": "/components/trading-day-dashboard-assembly/",
         "pick": true,
         "editorialUse": "Gather a shop’s sales, product and location into one daily report",
-        "closestMatch": "Attribution Metrics Dashboard"
+        "closestMatch": "Attribution Metrics Dashboard",
+        "motionReview": {
+          "sourceStartFrame": 175,
+          "sourceEndFrame": 301,
+          "comparedFrames": 127,
+          "largestChangeDifferenceFrame": 58,
+          "referencePeakFrame": 58,
+          "componentPeakFrame": 58
+        }
       },
       {
         "start": 10.076733333333333,
@@ -2615,22 +2631,38 @@
         "start": 24.257566666666666,
         "end": 27.193833333333334,
         "name": "Rotating Channel Placements",
-        "decision": "Built",
-        "note": "The placement and its channel rotate together. The same business name and address follow the active card.",
+        "decision": "Needs refinement",
+        "note": "The placement and its channel rotate together. The same business name and address follow the active card. The preview shows the previous version. Compare the revised motion near film frame 814 before release.",
         "preview": "/components/rotating-channel-placements/",
         "editorialUse": "Compare a shop’s single offer across video, map and search placements",
-        "closestMatch": "Team Directory Carousel"
+        "closestMatch": "Team Directory Carousel",
+        "motionReview": {
+          "sourceStartFrame": 727,
+          "sourceEndFrame": 814,
+          "comparedFrames": 88,
+          "largestChangeDifferenceFrame": 87,
+          "referencePeakFrame": 87,
+          "componentPeakFrame": 55
+        }
       },
       {
         "start": 27.193833333333334,
         "end": 32.49913333333333,
         "name": "Local Listing Rank Change",
-        "decision": "Built",
-        "note": "The selected business moves with its photo, address and identity. The overtaken result shifts down and the remaining neighbors keep their order.",
+        "decision": "Needs refinement",
+        "note": "The selected business moves with its photo, address and identity. The overtaken result shifts down and the remaining neighbors keep their order. The preview shows the previous version. Compare the revised motion near film frame 973 before release.",
         "preview": "/components/local-listing-rank-change/",
         "pick": true,
         "editorialUse": "Show which nearby result rises to first place while the other listings stay identifiable",
-        "closestMatch": "Searchable Command Palette"
+        "closestMatch": "Searchable Command Palette",
+        "motionReview": {
+          "sourceStartFrame": 815,
+          "sourceEndFrame": 973,
+          "comparedFrames": 159,
+          "largestChangeDifferenceFrame": 158,
+          "referencePeakFrame": 158,
+          "componentPeakFrame": 50
+        }
       },
       {
         "start": 32.49913333333333,
@@ -2644,12 +2676,20 @@
         "start": 34.367666666666665,
         "end": 36.903533333333336,
         "name": "Same Hour Across Two Days",
-        "decision": "Built",
-        "note": "The day changes while the selected hour holds. Tooltip and bar derive from the same input series and common scale.",
+        "decision": "Needs refinement",
+        "note": "The day changes while the selected hour holds. Tooltip and bar derive from the same input series and common scale. The preview shows the previous version. Compare the revised motion near film frame 1060 before release.",
         "preview": "/components/same-hour-across-two-days/",
         "pick": true,
         "editorialUse": "Compare collection traffic on two days at the same time of day",
-        "closestMatch": "Commented Bar to Line Chart"
+        "closestMatch": "Commented Bar to Line Chart",
+        "motionReview": {
+          "sourceStartFrame": 1030,
+          "sourceEndFrame": 1105,
+          "comparedFrames": 76,
+          "largestChangeDifferenceFrame": 30,
+          "referencePeakFrame": 30,
+          "componentPeakFrame": 30
+        }
       },
       {
         "start": 36.903533333333336,
@@ -2663,11 +2703,19 @@
         "start": 39.839800000000004,
         "end": 43.443400000000004,
         "name": "Story Ads to Handset Trio",
-        "decision": "Built",
-        "note": "Three loaded story proofs enter matching phones. The middle stays in front as the side devices spread and reactions rise.",
+        "decision": "Needs refinement",
+        "note": "Three loaded story proofs enter matching phones. The middle stays in front as the side devices spread and reactions rise. The preview shows the previous version. Compare the revised motion near film frame 1244 before release.",
         "preview": "/components/story-ads-to-handset-trio/",
         "editorialUse": "Turn three approved ad proofs into a social story presentation",
-        "closestMatch": "Wallpaper Rail Through Phone"
+        "closestMatch": "Wallpaper Rail Through Phone",
+        "motionReview": {
+          "sourceStartFrame": 1194,
+          "sourceEndFrame": 1301,
+          "comparedFrames": 108,
+          "largestChangeDifferenceFrame": 50,
+          "referencePeakFrame": 50,
+          "componentPeakFrame": 50
+        }
       },
       {
         "start": 43.443400000000004,
