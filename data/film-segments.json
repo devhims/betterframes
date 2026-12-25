@@ -680,7 +680,6 @@
         "decision": "Built",
         "note": "An edit request becomes a formatting palette. The actual recipient changes and the edited first page settles over its packet.",
         "preview": "/components/inline-letter-edit/",
-        "pick": true,
         "editorialUse": "Personalize a form letter while retaining its typesetting and surrounding pages",
         "closestMatch": "Inline Calendar Popover"
       },
@@ -698,6 +697,8 @@
         "decision": "Skip",
         "note": "The closing CTA and paired marks are specific to the release."
       }
-    ]
+    ],
+    "objective": "Show people how a conversation can lead directly to a revised image, poster or document.",
+    "editorialPattern": "Carry the selected asset into the editing surface, then compare two revisions in the same frame."
   }
 }
