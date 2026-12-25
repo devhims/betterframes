@@ -1,5 +1,6 @@
-import '@fontsource-variable/geist';
+import './fonts.css';
 import '@fontsource-variable/geist-mono';
+import localFont from 'next/font/local';
 import { Analytics } from '@vercel/analytics/next';
 import Script from 'next/script';
 import './globals.css';
@@ -7,6 +8,15 @@ import { initialThemeScript } from '../lib/theme';
 import { initialAuthScript } from '../lib/auth-hint';
 import BetterFramesShell from '../components/better-frames-shell';
 import './mockups/mockups.css';
+
+const geist = localFont({
+  src: '../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2',
+  weight: '100 900',
+  display: 'swap',
+  preload: true,
+  adjustFontFallback: false,
+  variable: '--font-geist',
+});
 
 export const metadata = {
   // Share images and links resolve against the live site.
@@ -16,7 +26,7 @@ export const metadata = {
 };
 export default function Layout({children}: {children: React.ReactNode}) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang="en" className={geist.variable} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{__html:initialThemeScript}}/><script dangerouslySetInnerHTML={{__html:initialAuthScript}}/>
         {/* Preview clips and component posters come from the media host. Open the connection before the first card asks. */}
         <link rel="preconnect" href="https://media.betterframes.dev"/></head>

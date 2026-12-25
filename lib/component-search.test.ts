@@ -119,3 +119,22 @@ test('legacy type labels reopen the combined filter', () => {
     assert.ok(components.filter(component => component.type === label).length >= 2);
   }
 });
+
+test('the Transition role spans layout, input, content and scene changes without absorbing every reveal', () => {
+  const results = search('', {role:'Transition'}).map(r => r.item.id);
+  for (const id of ['rolling-name-insert','business-listing-to-claim-receipt','product-rows-to-shelf',
+    'shopping-answer-reveal','chart-to-profile-editor','product-arc-to-verification-badge',
+    'badge-to-wordmark','historical-rows-to-forecast-sheet',
+    'badge-to-search-caret','tile-to-workspace','mosaic-pixel-transition']) {
+    assert.ok(results.includes(id), id);
+  }
+  for (const id of ['discovery-topic-ring','two-beat-typed-heading','flowing-ribbon-background']) {
+    assert.ok(!results.includes(id), id);
+  }
+  for (const item of components) {
+    if (item.roles.includes('Scene transition')) assert.ok(results.includes(item.id), item.id);
+    assert.equal(item.roles.filter(role => role === 'Transition').length, Number(results.includes(item.id)), item.id);
+  }
+  const filters = {role:'Transition', category:'Data & Proof', film:'Introducing Businesses in ChatGPT in beta'};
+  assert.deepEqual(search('chart', filters).map(r => r.item.id), ['chart-to-profile-editor']);
+});
