@@ -641,7 +641,6 @@
         "decision": "Built",
         "note": "The three portrait windows present different proofs. The middle window enlarges, opens a picker and changes the color of its image.",
         "preview": "/components/three-canvas-edit-inspector/",
-        "pick": true,
         "editorialUse": "Explain how a designer adjusts a cover palette while two neighboring treatments stay in view",
         "closestMatch": "Design Critique Split View"
       },
@@ -670,6 +669,8 @@
         "decision": "Skip",
         "note": "The footage holds on black after the moving field."
       }
-    ]
+    ],
+    "objective": "Show creative teams how a design can move through editing, feedback and revision without losing the original idea.",
+    "editorialPattern": "Pin a feature or proof while its surroundings change, then reveal the revision on the same canvas."
   }
 }
