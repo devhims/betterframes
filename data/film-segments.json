@@ -710,7 +710,6 @@
         "decision": "Built",
         "note": "Each panel and its matching background slide as a unit. Replacements can change the model geometry and each dial’s label and value.",
         "preview": "/components/preset-audition-strip/",
-        "pick": true,
         "editorialUse": "Walk through a custom preset pack with consistent framing for each patch",
         "closestMatch": "Team Directory Carousel"
       },
@@ -729,6 +728,8 @@
         "decision": "Skip",
         "note": "The publisher mark and blurred end-screen footage close the film."
       }
-    ]
+    ],
+    "objective": "Help musicians compare the instruments in a collection and connect a preset to the instrument they hear.",
+    "editorialPattern": "Carry one instrument out of the group for inspection before returning it to its place in the collection."
   }
 }
