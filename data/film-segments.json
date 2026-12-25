@@ -621,7 +621,6 @@
         "decision": "Built",
         "note": "The small chip opens into the forecast. Diagonal rain continues inside the expanded handset as it tilts.",
         "preview": "/components/weather-chip-to-forecast/",
-        "pick": true,
         "editorialUse": "Explain how a trail forecast expands from an unobtrusive weather chip",
         "closestMatch": "Inline Calendar Popover"
       },
@@ -690,6 +689,8 @@
         "decision": "Skip",
         "note": "The closing card uses an Opera-specific lockup and marketplace badge."
       }
-    ]
+    ],
+    "objective": "Show mobile users how to move from a personalized browser start screen to useful answers and organized tabs.",
+    "editorialPattern": "Keep the phone fixed while the content changes depth and switches layout."
   }
 }
