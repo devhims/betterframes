@@ -2568,12 +2568,20 @@
         "start": 1.2929583333333332,
         "end": 13.680333333333332,
         "name": "Two Pin Photo Relight",
-        "decision": "Built",
-        "note": "A color choice, distance scrub and second light pin each change the illumination of the photograph.",
+        "decision": "Needs refinement",
+        "note": "A color choice, distance scrub and second light pin each change the illumination of the photograph. The preview shows the previous version. Compare the revised motion near film frame 327 before release.",
         "preview": "/components/two-pin-photo-relight/",
         "pick": true,
         "editorialUse": "Demonstrate warm foreground and cool rim lighting on a landscape",
-        "closestMatch": "Photo Choice to Exposure"
+        "closestMatch": "Photo Choice to Exposure",
+        "motionReview": {
+          "sourceStartFrame": 31,
+          "sourceEndFrame": 327,
+          "comparedFrames": 297,
+          "largestChangeDifferenceFrame": 296,
+          "referencePeakFrame": 23,
+          "componentPeakFrame": 23
+        }
       },
       {
         "start": 13.680333333333332,
@@ -2587,12 +2595,20 @@
         "start": 13.847166666666666,
         "end": 19.728041666666666,
         "name": "Scrubbed Photo Comparison",
-        "decision": "Built",
-        "note": "The divider doubles back before clearing completely to the finished image.",
+        "decision": "Needs refinement",
+        "note": "The divider doubles back before clearing completely to the finished image. The preview shows the previous version. Compare the revised motion near film frame 472 before release.",
         "preview": "/components/scrubbed-photo-comparison/",
         "pick": true,
         "editorialUse": "Compare two editorial looks for a travel guide cover",
-        "closestMatch": "Image Gallery Focus"
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 332,
+          "sourceEndFrame": 472,
+          "comparedFrames": 141,
+          "largestChangeDifferenceFrame": 140,
+          "referencePeakFrame": 140,
+          "componentPeakFrame": 127
+        }
       },
       {
         "start": 19.728041666666666,
@@ -2605,11 +2621,19 @@
         "start": 19.76975,
         "end": 27.81945833333333,
         "name": "Prompt to Restyle Strength",
-        "decision": "Built",
-        "note": "A written request becomes a named strength slider that actually blends the before and after images.",
+        "decision": "Needs refinement",
+        "note": "A written request becomes a named strength slider that actually blends the before and after images. The preview shows the previous version. Compare the revised motion near film frame 666 before release.",
         "preview": "/components/prompt-to-restyle-strength/",
         "editorialUse": "Show how strongly a treatment changes a photo used for a destination campaign",
-        "closestMatch": "Image Variation Request"
+        "closestMatch": "Image Variation Request",
+        "motionReview": {
+          "sourceStartFrame": 474,
+          "sourceEndFrame": 666,
+          "comparedFrames": 193,
+          "largestChangeDifferenceFrame": 192,
+          "referencePeakFrame": 192,
+          "componentPeakFrame": 176
+        }
       },
       {
         "start": 27.81945833333333,
@@ -2622,12 +2646,20 @@
         "start": 27.902874999999998,
         "end": 38.58020833333333,
         "name": "Brush Away Related Elements",
-        "decision": "Built",
-        "note": "The brush marks the selected objects, then the removal clears their shadows and reflections together. The scope option can preserve the related elements.",
+        "decision": "Needs refinement",
+        "note": "The brush marks the selected objects, then the removal clears their shadows and reflections together. The scope option can preserve the related elements. The preview shows the previous version. Compare the revised motion near film frame 924 before release.",
         "preview": "/components/brush-away-related-elements/",
         "pick": true,
         "editorialUse": "Clean props and their reflections from a tabletop product shot",
-        "closestMatch": "Photo Choice to Exposure"
+        "closestMatch": "Photo Choice to Exposure",
+        "motionReview": {
+          "sourceStartFrame": 669,
+          "sourceEndFrame": 924,
+          "comparedFrames": 256,
+          "largestChangeDifferenceFrame": 255,
+          "referencePeakFrame": 95,
+          "componentPeakFrame": 1
+        }
       },
       {
         "start": 38.58020833333333,
@@ -2641,12 +2673,20 @@
         "start": 38.663624999999996,
         "end": 50.30025,
         "name": "Assisted Edit to Layer Stack",
-        "decision": "Built",
-        "note": "A switch back to manual editing exposes both image layers. A third independent color adjustment appears above them.",
+        "decision": "Needs refinement",
+        "note": "A switch back to manual editing exposes both image layers. A third independent color adjustment appears above them. The preview shows the previous version. Compare the revised motion near film frame 929 before release.",
         "preview": "/components/assisted-edit-to-layer-stack/",
         "pick": true,
         "editorialUse": "Show a generated fashion treatment remaining editable under a separate color layer",
-        "closestMatch": "Three Canvas Edit Inspector"
+        "closestMatch": "Three Canvas Edit Inspector",
+        "motionReview": {
+          "sourceStartFrame": 927,
+          "sourceEndFrame": 1205,
+          "comparedFrames": 279,
+          "largestChangeDifferenceFrame": 2,
+          "referencePeakFrame": 1,
+          "componentPeakFrame": 1
+        }
       },
       {
         "start": 50.30025,
