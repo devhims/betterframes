@@ -2569,12 +2569,20 @@
         "start": 1.0,
         "end": 3.0,
         "name": "Isolating Feature Tabs",
-        "decision": "Built",
-        "note": "The selected tab expands between its neighbors. The row shifts the selection to center, grows, and sheds the other labels.",
+        "decision": "Needs refinement",
+        "note": "The selected tab expands between its neighbors. The row shifts the selection to center, grows, and sheds the other labels. The preview shows the previous version. Compare the revised motion near film frame 25 before release.",
         "preview": "/components/isolating-feature-tabs/",
         "pick": true,
         "editorialUse": "Introduce a new broadcast option within an existing publishing menu",
-        "closestMatch": "Keyboard Word Carousel"
+        "closestMatch": "Keyboard Word Carousel",
+        "motionReview": {
+          "sourceStartFrame": 24,
+          "sourceEndFrame": 71,
+          "comparedFrames": 48,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 1,
+          "componentPeakFrame": 10
+        }
       },
       {
         "start": 3.0,
@@ -2604,12 +2612,20 @@
         "start": 13.833333333333334,
         "end": 21.25,
         "name": "Proof Strip to Revision",
-        "decision": "Built",
-        "note": "The attached image precedes the proof strip. A selected follow-up action opens one new proof beneath it.",
+        "decision": "Needs refinement",
+        "note": "The attached image precedes the proof strip. A selected follow-up action opens one new proof beneath it. The preview shows the previous version. Compare the revised motion near film frame 415 before release.",
         "preview": "/components/proof-strip-to-revision/",
         "pick": true,
         "editorialUse": "Walk an art director from a brief through three guide covers and one requested revision",
-        "closestMatch": "AI Image Generation Workflow"
+        "closestMatch": "AI Image Generation Workflow",
+        "motionReview": {
+          "sourceStartFrame": 332,
+          "sourceEndFrame": 509,
+          "comparedFrames": 178,
+          "largestChangeDifferenceFrame": 83,
+          "referencePeakFrame": 82,
+          "componentPeakFrame": 81
+        }
       },
       {
         "start": 21.25,
@@ -2622,11 +2638,19 @@
         "start": 27.833333333333332,
         "end": 33.833333333333336,
         "name": "Three Canvas Edit Inspector",
-        "decision": "Built",
-        "note": "The three portrait windows present different proofs. The middle window enlarges, opens a picker and changes the color of its image.",
+        "decision": "Needs refinement",
+        "note": "The three portrait windows present different proofs. The middle window enlarges, opens a picker and changes the color of its image. The preview shows the previous version. Compare the revised motion near film frame 672 before release.",
         "preview": "/components/three-canvas-edit-inspector/",
         "editorialUse": "Explain how a designer adjusts a cover palette while two neighboring treatments stay in view",
-        "closestMatch": "Design Critique Split View"
+        "closestMatch": "Design Critique Split View",
+        "motionReview": {
+          "sourceStartFrame": 668,
+          "sourceEndFrame": 811,
+          "comparedFrames": 144,
+          "largestChangeDifferenceFrame": 4,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 4
+        }
       },
       {
         "start": 33.833333333333336,
@@ -2639,12 +2663,20 @@
         "start": 33.875,
         "end": 41.625,
         "name": "Defocused Color Pools",
-        "decision": "Built",
-        "note": "Two broad pools trade places along the edges. The center alternately darkens and fills with light.",
+        "decision": "Needs refinement",
+        "note": "Two broad pools trade places along the edges. The center alternately darkens and fills with light. The preview shows the previous version. Compare the revised motion near film frame 892 before release.",
         "preview": "/components/defocused-color-pools/",
         "pick": true,
         "editorialUse": "Carry a festival date or sponsor card over slow, changing light",
-        "closestMatch": "Fabric Studio Background"
+        "closestMatch": "Fabric Studio Background",
+        "motionReview": {
+          "sourceStartFrame": 813,
+          "sourceEndFrame": 998,
+          "comparedFrames": 186,
+          "largestChangeDifferenceFrame": 79,
+          "referencePeakFrame": 79,
+          "componentPeakFrame": 130
+        }
       },
       {
         "start": 41.625,
