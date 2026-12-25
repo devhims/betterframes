@@ -12,13 +12,14 @@ export function loadCatalogFont(name: string) {
   const fonts = globalThis.document?.fonts ?? globalThis.fonts;
   if (!fonts || typeof FontFace === 'undefined') return Promise.resolve(false);
   // The standalone registry build embeds just the files the component uses.
-  const src = typeof __BF_FONT_ASSETS__ === 'undefined' ? spec.src : __BF_FONT_ASSETS__[spec.src];
+  const url = (file: string) => typeof __BF_FONT_ASSETS__ === 'undefined' ? file : __BF_FONT_ASSETS__[file];
   const [low,high] = spec.weights;
-  const face = new FontFace('BF '+name, 'url('+src+')', {
-    weight:low === high ? String(low) : low+' '+high,
+  // A static family ships one file per cut; the browser picks the nearest cut for each weight.
+  const faces: [string,string][] = spec.cuts ? spec.cuts.map(([file,weight]) => [file,String(weight)]) : [[spec.src,low === high ? String(low) : low+' '+high]];
+  const ready = Promise.all(faces.map(([file,weight]) => new FontFace('BF '+name, 'url('+url(file)+')', {
+    weight,
     ...(spec.opticalSize && {variationSettings:'"opsz" '+spec.opticalSize})
-  });
-  const ready = face.load().then(loaded => { fonts.add(loaded); return true; }).catch(() => {
+  }).load())).then(loaded => { loaded.forEach(face => fonts.add(face)); return true; }).catch(() => {
     loading.delete(name);
     return false;
   });
