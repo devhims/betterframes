@@ -2561,12 +2561,20 @@
         "start": 0.0,
         "end": 4.5,
         "name": "Canvas Pigment Reveal",
-        "decision": "Built",
-        "note": "Multiple wet-edged islands join across the outgoing title as the paper moves past the edge of the frame.",
+        "decision": "Needs refinement",
+        "note": "Multiple wet-edged islands join across the outgoing title as the paper moves past the edge of the frame. The preview shows the previous version. Compare the revised motion near film frame 99 before release.",
         "preview": "/components/canvas-pigment-reveal/",
         "pick": true,
         "editorialUse": "Introduce a collection on paper, then bloom through it into a full-frame field photograph",
-        "closestMatch": "Pixel Wipe Logo Reveal"
+        "closestMatch": "Pixel Wipe Logo Reveal",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 107,
+          "comparedFrames": 108,
+          "largestChangeDifferenceFrame": 99,
+          "referencePeakFrame": 99,
+          "componentPeakFrame": 78
+        }
       },
       {
         "start": 4.5,
@@ -2587,12 +2595,20 @@
         "start": 15.0,
         "end": 30.75,
         "name": "Design Direction Branches",
-        "decision": "Built",
-        "note": "The first choice recenters, changes into a new design and becomes the parent of a vertical layout stack.",
+        "decision": "Needs refinement",
+        "note": "The first choice recenters, changes into a new design and becomes the parent of a vertical layout stack. The preview shows the previous version. Compare the revised motion near film frame 730 before release.",
         "preview": "/components/design-direction-branches/",
         "pick": true,
         "editorialUse": "Show a client choosing a visual direction, then picking its editorial layout",
-        "closestMatch": "Branching Context Tree"
+        "closestMatch": "Branching Context Tree",
+        "motionReview": {
+          "sourceStartFrame": 360,
+          "sourceEndFrame": 737,
+          "comparedFrames": 378,
+          "largestChangeDifferenceFrame": 370,
+          "referencePeakFrame": 369,
+          "componentPeakFrame": 368
+        }
       },
       {
         "start": 30.75,
@@ -2605,11 +2621,19 @@
         "start": 33.833333333333336,
         "end": 39.0,
         "name": "Template Shelf Extraction",
-        "decision": "Built",
-        "note": "The two-column shelf scrolls to a template. The pointer carries its duplicate onto the canvas before the final push.",
+        "decision": "Needs refinement",
+        "note": "The two-column shelf scrolls to a template. The pointer carries its duplicate onto the canvas before the final push. The preview shows the previous version. Compare the revised motion near film frame 835 before release.",
         "preview": "/components/template-shelf-extraction/",
         "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
-        "closestMatch": "Thumbnail to Fullscreen Transition"
+        "closestMatch": "Thumbnail to Fullscreen Transition",
+        "motionReview": {
+          "sourceStartFrame": 812,
+          "sourceEndFrame": 935,
+          "comparedFrames": 124,
+          "largestChangeDifferenceFrame": 23,
+          "referencePeakFrame": 113,
+          "componentPeakFrame": 112
+        }
       },
       {
         "start": 39.0,
