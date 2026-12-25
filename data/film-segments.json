@@ -641,7 +641,6 @@
         "decision": "Built",
         "note": "The stationary grid carries changing gradients while neighboring cells advance on different phases.",
         "preview": "/components/stepped-tint-tile-field/",
-        "pick": true,
         "editorialUse": "Provide a looping block-gradient field behind a product demonstration",
         "closestMatch": "Prismatic Study Margins"
       },
@@ -736,6 +735,8 @@
         "decision": "Skip",
         "note": "Film-specific wordmark and closing address."
       }
-    ]
+    ],
+    "objective": "Show artists how a group of references can become a model they can inspect from multiple angles.",
+    "editorialPattern": "Circle the references around the subject, reveal the finished surface and keep the viewing axis continuous into the title."
   }
 }
