@@ -2561,12 +2561,20 @@
         "start": 0.0,
         "end": 1.9,
         "name": "Overhead Instrument Ring",
-        "decision": "Built",
-        "note": "The first keyboard stays anchored as the camera rises. The other instruments appear around the central caption and rotate in the overhead composition.",
+        "decision": "Needs refinement",
+        "note": "The first keyboard stays anchored as the camera rises. The other instruments appear around the central caption and rotate in the overhead composition. The preview shows the previous version. Compare the revised motion near film frame 40 before release.",
         "preview": "/components/overhead-instrument-ring/",
         "pick": true,
         "editorialUse": "Introduce a small instrument family by pulling from one playable model to the entire set",
-        "closestMatch": "3D Keyboard Announcement"
+        "closestMatch": "3D Keyboard Announcement",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 94,
+          "comparedFrames": 95,
+          "largestChangeDifferenceFrame": 40,
+          "referencePeakFrame": 12,
+          "componentPeakFrame": 40
+        }
       },
       {
         "start": 1.9,
@@ -2579,12 +2587,20 @@
         "start": 4.88,
         "end": 9.72,
         "name": "Stage to Color Collection Grid",
-        "decision": "Built",
-        "note": "Each dark studio photo becomes its corresponding model on a color field. The chosen cell fills the final frame.",
+        "decision": "Needs refinement",
+        "note": "Each dark studio photo becomes its corresponding model on a color field. The chosen cell fills the final frame. The preview shows the previous version. Compare the revised motion near film frame 271 before release.",
         "preview": "/components/stage-to-color-collection-grid/",
         "pick": true,
         "editorialUse": "Compare archival stage portraits with a new colored product collection",
-        "closestMatch": "Website Gallery Zoom Out"
+        "closestMatch": "Website Gallery Zoom Out",
+        "motionReview": {
+          "sourceStartFrame": 244,
+          "sourceEndFrame": 485,
+          "comparedFrames": 242,
+          "largestChangeDifferenceFrame": 27,
+          "referencePeakFrame": 27,
+          "componentPeakFrame": 236
+        }
       },
       {
         "start": 9.72,
@@ -2598,12 +2614,20 @@
         "start": 9.76,
         "end": 14.28,
         "name": "Preset Panel to Model Turntable",
-        "decision": "Built",
-        "note": "The preset interface gives way to the same model. The changing perspective exposes cabinet depth and moves the keyboard toward the lens.",
+        "decision": "Needs refinement",
+        "note": "The preset interface gives way to the same model. The changing perspective exposes cabinet depth and moves the keyboard toward the lens. The preview shows the previous version. Compare the revised motion near film frame 650 before release.",
         "preview": "/components/preset-panel-to-model-turntable/",
         "pick": true,
         "editorialUse": "Reveal the modeled shape of a vintage instrument from the same object on its preset card",
-        "closestMatch": "Low-Angle Keyboard Flyover"
+        "closestMatch": "Low-Angle Keyboard Flyover",
+        "motionReview": {
+          "sourceStartFrame": 488,
+          "sourceEndFrame": 713,
+          "comparedFrames": 226,
+          "largestChangeDifferenceFrame": 162,
+          "referencePeakFrame": 95,
+          "componentPeakFrame": 95
+        }
       },
       {
         "start": 14.28,
@@ -2691,11 +2715,19 @@
         "start": 68.7,
         "end": 75.52,
         "name": "Preset Audition Strip",
-        "decision": "Built",
-        "note": "Each panel and its matching background slide as a unit. Replacements can change the model geometry and each dial’s label and value.",
+        "decision": "Needs refinement",
+        "note": "Each panel and its matching background slide as a unit. Replacements can change the model geometry and each dial’s label and value. The preview shows the previous version. Compare the revised motion near film frame 3436 before release.",
         "preview": "/components/preset-audition-strip/",
         "editorialUse": "Walk through a custom preset pack with consistent framing for each patch",
-        "closestMatch": "Team Directory Carousel"
+        "closestMatch": "Team Directory Carousel",
+        "motionReview": {
+          "sourceStartFrame": 3435,
+          "sourceEndFrame": 3775,
+          "comparedFrames": 341,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 1,
+          "componentPeakFrame": 50
+        }
       },
       {
         "start": 75.52,
