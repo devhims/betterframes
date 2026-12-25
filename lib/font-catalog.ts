@@ -5,6 +5,7 @@ export const fontCatalog: {name:string; src:string; cuts?:[string,number][]; lic
   {...inter, name:'Inter Display', role:'Headlines', opticalSize:32, sampleWeight:500},
   {...inter, name:'Inter', role:'Interface text', opticalSize:14, sampleWeight:400},
   {...geist, name:'Geist', role:'Geometric sans', src:'/video2ctx/Geist.woff2', sampleWeight:500},
+  {name:'Montserrat', role:'Geometric headlines', src:'/fonts/montserrat/variable.woff2', license:'/fonts/montserrat/OFL.txt', weights:[100,900], sampleWeight:500},
   {name:'DM Sans', role:'Rounded sans', src:'/fonts/dmsans/variable.woff2', license:'/fonts/dmsans/OFL.txt', weights:[100,1000], sampleWeight:500},
   {name:'Bricolage Grotesque', role:'Expressive display', src:'/fonts/bricolagegrotesque/variable.woff2', license:'/fonts/bricolagegrotesque/OFL.txt', weights:[200,800], sampleWeight:700},
   {name:'Barlow Condensed', role:'Condensed headlines', src:'/fonts/barlowcondensed/600.woff2', license:'/fonts/barlowcondensed/OFL.txt', weights:[600,600], sampleWeight:600},

@@ -130,7 +130,7 @@
     "fps": 29.97002997002997,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 5.672333,
         "name": "Greeting and Briefing Composer",
         "decision": "Built · shortlist",
@@ -422,7 +422,7 @@
     "fps": 60,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 0.25,
         "name": "Opening W and orange marker",
         "decision": "Skip",
@@ -574,7 +574,7 @@
     "fps": 29.97002997002997,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 1.8018,
         "name": "Adobe opener",
         "decision": "Skip",
@@ -994,7 +994,7 @@
     "fps": 60,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 2.95,
         "name": "Introducing Title",
         "decision": "Built",
@@ -1233,7 +1233,7 @@
         "note": "The final word echoes behind the foreground copy."
       },
       {
-        "start": 23.0,
+        "start": 23,
         "end": 23.4,
         "name": "Echo controls closeup",
         "decision": "Skip",
@@ -1292,7 +1292,7 @@
         "editorialUse": "Hold a product roadmap title over a fan of colored lanes"
       },
       {
-        "start": 54.0,
+        "start": 54,
         "end": 56.6,
         "name": "Movable rack strips",
         "decision": "Skip",
@@ -1311,7 +1311,7 @@
     "fps": 30,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 3.533333333333333,
         "name": "Introducing Draft Mode",
         "decision": "Skip",
@@ -1319,13 +1319,13 @@
       },
       {
         "start": 3.533333333333333,
-        "end": 59.0,
+        "end": 59,
         "name": "Draft Mode gallery",
         "decision": "Product demo",
         "note": "The app adds pending batches and sharpens results as each request completes. Trim the original session to show the gallery in use."
       },
       {
-        "start": 59.0,
+        "start": 59,
         "end": 60.266666666666666,
         "name": "Gallery dissolve",
         "decision": "Context",
@@ -1348,7 +1348,7 @@
     "fps": 24,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 4.458333333333333,
         "name": "Rising Release Title",
         "decision": "Built",
@@ -1475,7 +1475,7 @@
       },
       {
         "start": 37.666666666666664,
-        "end": 41.0,
+        "end": 41,
         "name": "Prompt composer docking below the answer",
         "decision": "Reuse",
         "note": "The shared Prompt Composer Lands and Types component covers this opening docking below the answer."
@@ -1547,7 +1547,7 @@
       },
       {
         "start": 56.5,
-        "end": 60.0,
+        "end": 60,
         "name": "Prompt composer in the chat style",
         "decision": "Reuse",
         "note": "The shared Prompt Composer Lands and Types component covers this opening in the chat style."
@@ -1623,7 +1623,7 @@
     "fps": 24,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 11.25,
         "name": "App Strip to Add",
         "decision": "Built",
@@ -1667,7 +1667,7 @@
       },
       {
         "start": 23.583333333333332,
-        "end": 26.0,
+        "end": 26,
         "name": "Tile to Workspace · Open photo",
         "decision": "Built",
         "note": "The row slides to the next app. The badge peels back to reveal the photo and its request.",
@@ -1676,7 +1676,7 @@
         "closestMatch": "Design Review Prompt"
       },
       {
-        "start": 26.0,
+        "start": 26,
         "end": 28.416666666666668,
         "name": "Photo tool response",
         "decision": "Skip",
@@ -1781,7 +1781,7 @@
     "fps": 24,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 9.416666666666666,
         "name": "Call Grid Admits Assistant",
         "decision": "Built",
@@ -2105,7 +2105,7 @@
     "fps": 24,
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 5.291666666666667,
         "name": "Typed Title to Tool Row",
         "decision": "Built",
@@ -2359,7 +2359,7 @@
     "objective": "Business owners want people to find accurate information about their shop and products when they ask ChatGPT. The film invites owners to claim their business, shows how a listing and product data shape a shopper’s answer, and uses discovery metrics to show owners what to improve.",
     "segments": [
       {
-        "start": 0.0,
+        "start": 0,
         "end": 0.03333333333333333,
         "name": "White opening frame",
         "decision": "Skip",
@@ -2457,13 +2457,13 @@
       },
       {
         "start": 22.766666666666666,
-        "end": 26.0,
+        "end": 26,
         "name": "Publish the assistant",
         "decision": "Skip",
         "note": "Instructions, business context and a mobile preview explain what the shop supplies. The settings and publish control depend on this product."
       },
       {
-        "start": 26.0,
+        "start": 26,
         "end": 28.966666666666665,
         "name": "Customer sends a question",
         "decision": "Skip",
@@ -2551,6 +2551,261 @@
         "pick": true,
         "editorialUse": "Turn a successful verification into a brand sign-off",
         "closestMatch": "Symbol to Wordmark"
+      }
+    ]
+  },
+  "VwxpmC4zhqo": {
+    "fps": 25,
+    "objective": "Converse Mobile shows how people can make a banking app their own. Two ways to edit the same home screen lead into a comparison and a download prompt.",
+    "segments": [
+      {
+        "start": 0,
+        "end": 4.68,
+        "name": "Control Wall Headline",
+        "layerId": "control-wall-headline",
+        "decision": "Built",
+        "note": "A blurred warm edge writes the opening claim through a gap between repeated controls.",
+        "pick": true,
+        "preview": "/components/control-wall-headline/"
+      },
+      {
+        "start": 0,
+        "end": 6.28,
+        "name": "Traveling Light Wash",
+        "layerId": "traveling-light-wash",
+        "decision": "Built",
+        "note": "Follow the blue band behind both the controls and the app icon. It rises independently of the foreground.",
+        "preview": "/components/traveling-light-wash/"
+      },
+      {
+        "start": 4.68,
+        "end": 6.28,
+        "name": "App Icon to Handset",
+        "layerId": "app-icon-to-handset",
+        "decision": "Built · Transition",
+        "note": "The icon catches a highlight. The white phone grows behind it before the app appears.",
+        "pick": true,
+        "preview": "/components/app-icon-to-handset/"
+      },
+      {
+        "start": 6.28,
+        "end": 9.56,
+        "name": "Handset Claim Reveal",
+        "layerId": "handset-claim-reveal",
+        "decision": "Built · Transition",
+        "note": "A heading and two lines of copy arrive as the phone settles on the right.",
+        "pick": true,
+        "preview": "/components/handset-claim-reveal/"
+      },
+      {
+        "start": 9.56,
+        "end": 13.96,
+        "name": "Personalized Phone Gallery",
+        "layerId": "personalized-phone-gallery",
+        "decision": "Built · Transition",
+        "note": "The camera travels across the grid, pushes in on one phone and holds its frame as the owner changes.",
+        "pick": true,
+        "preview": "/components/personalized-phone-gallery/"
+      },
+      {
+        "start": 13.96,
+        "end": 16.04,
+        "name": "Configure Home Page",
+        "decision": "Setup",
+        "note": "The tap explains how the user enters the editor before the rows lift."
+      },
+      {
+        "start": 16.04,
+        "end": 18.6,
+        "name": "Reorder Sections and Save",
+        "layerId": "reorder-sections-and-save",
+        "decision": "Built · Transition",
+        "note": "Two rows lift in turn. Follow the touch point across the swap and up to Save.",
+        "pick": true,
+        "preview": "/components/reorder-sections-and-save/"
+      },
+      {
+        "start": 18.6,
+        "end": 21.08,
+        "name": "Dark Handset Reveal",
+        "layerId": "dark-handset-reveal",
+        "decision": "Built",
+        "note": "A tilted phone pulls away as the Payments panel floats into the stack.",
+        "preview": "/components/dark-handset-reveal/"
+      },
+      {
+        "start": 18.6,
+        "end": 21.08,
+        "name": "Reflective Ribbon Field",
+        "layerId": "reflective-ribbon-field",
+        "decision": "Built",
+        "note": "Sharp glass folds frame the full phone. The colored rim follows its contour.",
+        "preview": "/components/reflective-ribbon-field/"
+      },
+      {
+        "start": 21.08,
+        "end": 23.6,
+        "name": "Exchange Visible and Hidden Sections",
+        "layerId": "exchange-visible-and-hidden-sections",
+        "decision": "Built · Transition",
+        "note": "Useful Materials moves below the divider, Payments returns above it and the pointer visits Save.",
+        "pick": true,
+        "preview": "/components/exchange-visible-and-hidden-sections/"
+      },
+      {
+        "start": 21.08,
+        "end": 23.6,
+        "name": "Refracted Light Sweep",
+        "layerId": "refracted-light-sweep",
+        "decision": "Built",
+        "note": "The close-up cuts to a soft blue fold and a separate beam that sweeps out of focus.",
+        "preview": "/components/refracted-light-sweep/"
+      },
+      {
+        "start": 23.6,
+        "end": 26.16,
+        "name": "People and Messages Pullback",
+        "layerId": "people-and-messages-pullback",
+        "decision": "Built · Transition",
+        "note": "The camera pulls back from one portrait to reveal people and messages around the benefit line.",
+        "preview": "/components/people-and-messages-pullback/"
+      },
+      {
+        "start": 26.16,
+        "end": 27.68,
+        "name": "Synchronized Theme Switch",
+        "layerId": "synchronized-theme-switch",
+        "decision": "Built · Transition",
+        "note": "The switch changes the appearance of both the phone and the surrounding light on a musical accent.",
+        "pick": true,
+        "preview": "/components/synchronized-theme-switch/"
+      },
+      {
+        "start": 27.68,
+        "end": 29.84,
+        "name": "Tilted Card Carousel",
+        "layerId": "tilted-card-carousel",
+        "decision": "Built · Transition",
+        "note": "A card rises over a reflective spiral. The carousel exchanges it for another card as the angle changes.",
+        "preview": "/components/tilted-card-carousel/"
+      },
+      {
+        "start": 29.84,
+        "end": 32,
+        "name": "Three Beat Product Labels",
+        "layerId": "three-beat-product-labels",
+        "decision": "Built · Transition",
+        "note": "Three labels hold for 15, 19 and 20 frames while the same transfer continues.",
+        "preview": "/components/three-beat-product-labels/"
+      },
+      {
+        "start": 32,
+        "end": 34.2,
+        "name": "Expanding Brand Statement",
+        "layerId": "expanding-brand-statement",
+        "decision": "Built · Transition",
+        "note": "The brand shifts left as its claim expands into the space on the right.",
+        "preview": "/components/expanding-brand-statement/"
+      },
+      {
+        "start": 34.2,
+        "end": 37.44,
+        "name": "Independent Home Page Arrangements",
+        "layerId": "independent-home-page-arrangements",
+        "decision": "Built · Transition",
+        "note": "Exchange moves up on the left. Payments moves down in the center. The third layout stays fixed.",
+        "pick": true,
+        "preview": "/components/independent-home-page-arrangements/"
+      },
+      {
+        "start": 37.44,
+        "end": 40.08,
+        "name": "Download and Confirm",
+        "layerId": "download-and-confirm",
+        "decision": "Built · Transition",
+        "note": "The tap starts a progress ring. Watch the button change to Open before the cut.",
+        "preview": "/components/download-and-confirm/"
+      },
+      {
+        "start": 40.08,
+        "end": 44.04,
+        "name": "Trace and Fill Lockup",
+        "layerId": "trace-and-fill-lockup",
+        "decision": "Built",
+        "note": "Separate arcs draw the symbol above the wordmark and settle into a solid mark.",
+        "pick": true,
+        "preview": "/components/trace-and-fill-lockup/"
+      }
+    ],
+    "sequences": [
+      {
+        "start": 0,
+        "end": 13.96,
+        "name": "From sameness to choice",
+        "layerId": "from-sameness-to-choice",
+        "note": "Start with repetition, isolate one product and return to a grid of distinct layouts. The first musical accent leads the icon by three frames.",
+        "decision": "Sequence",
+        "layers": [
+          "traveling-light-wash",
+          "control-wall-headline",
+          "app-icon-to-handset",
+          "handset-claim-reveal",
+          "personalized-phone-gallery"
+        ]
+      },
+      {
+        "start": 13.96,
+        "end": 23.6,
+        "name": "Two ways to customize",
+        "layerId": "two-ways-to-customize",
+        "note": "Show the reorder, then cut from sharp glass folds to a softer streak of light for the close-up. Repeat the Save action after a different edit.",
+        "decision": "Sequence",
+        "layers": [
+          "setup",
+          "reorder-sections-and-save",
+          "reflective-ribbon-field",
+          "dark-handset-reveal",
+          "refracted-light-sweep",
+          "exchange-visible-and-hidden-sections"
+        ]
+      },
+      {
+        "start": 23.6,
+        "end": 32,
+        "name": "Say less while the product proves more",
+        "layerId": "let-the-product-speak",
+        "note": "Leave room for the switch accent, move closer to the cards and time three short claims to a single continuous transfer.",
+        "decision": "Sequence",
+        "layers": [
+          "people-and-messages-pullback",
+          "synchronized-theme-switch",
+          "tilted-card-carousel",
+          "three-beat-product-labels"
+        ]
+      },
+      {
+        "start": 32,
+        "end": 37.44,
+        "name": "Claim followed by comparison",
+        "layerId": "claim-and-comparison",
+        "note": "Expand a short claim, then prove it with two different choices next to one unchanged layout.",
+        "decision": "Sequence",
+        "layers": [
+          "expanding-brand-statement",
+          "independent-home-page-arrangements"
+        ]
+      },
+      {
+        "start": 37.44,
+        "end": 44.04,
+        "name": "Action before signoff",
+        "layerId": "action-before-signoff",
+        "note": "Let the action finish before the brand appears. Hold the tagline through the musical decay.",
+        "decision": "Sequence",
+        "layers": [
+          "download-and-confirm",
+          "trace-and-fill-lockup"
+        ]
       }
     ]
   }

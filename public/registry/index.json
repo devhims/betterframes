@@ -33426,6 +33426,1200 @@
       "useCases": [
         "Turn a successful verification into a brand sign-off"
       ]
+    },
+    {
+      "id": "app-icon-to-handset",
+      "name": "App Icon to Handset",
+      "type": "Product reveal",
+      "category": "Logos & Identity",
+      "description": "Introduce an app with a glint across its icon as a phone grows behind it.",
+      "tags": [
+        "converse mobile",
+        "intro",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 117,
+        "endFrame": 156,
+        "startSeconds": 4.68,
+        "endSeconds": 6.28,
+        "layerId": "app-icon-to-handset",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 117,
+          "endFrame": 156,
+          "startSeconds": 4.68,
+          "endSeconds": 6.28,
+          "layerId": "app-icon-to-handset",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Glint",
+        "Scale"
+      ],
+      "roles": [
+        "Product reveal",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 40,
+      "posterFrame": 27,
+      "poster": "https://media.betterframes.dev/component-previews/app-icon-to-handset.f1162cc42090b60cd59e.png",
+      "preview": "/components/app-icon-to-handset/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/app-icon-to-handset.38347e185958133b3f51.mp4",
+      "useCases": [
+        "Introduce an app with a glint across its icon as a phone grows behind it"
+      ]
+    },
+    {
+      "id": "control-wall-headline",
+      "name": "Control Wall Headline",
+      "type": "Opening title",
+      "category": "Text & Titles",
+      "description": "Set up a familiar problem with repeating controls around a sharpening sentence.",
+      "tags": [
+        "converse mobile",
+        "wall",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 0,
+        "endFrame": 116,
+        "startSeconds": 0,
+        "endSeconds": 4.68,
+        "layerId": "control-wall-headline",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 0,
+          "endFrame": 116,
+          "startSeconds": 0,
+          "endSeconds": 4.68,
+          "layerId": "control-wall-headline",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Staggered controls",
+        "Traveling blur"
+      ],
+      "roles": [
+        "Opening title"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 117,
+      "posterFrame": 47,
+      "poster": "https://media.betterframes.dev/component-previews/control-wall-headline.d52346c9be9ee62fba3f.png",
+      "preview": "/components/control-wall-headline/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/control-wall-headline.6c83ab7de705987d9c12.mp4",
+      "useCases": [
+        "Set up a familiar problem with repeating controls around a sharpening sentence"
+      ]
+    },
+    {
+      "id": "dark-handset-reveal",
+      "name": "Dark Handset Reveal",
+      "type": "Product showcase",
+      "category": "Product UI & Devices",
+      "description": "Reveal the arrangement on a tilted dark phone as the sections settle.",
+      "tags": [
+        "converse mobile",
+        "darkDevice",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 465,
+        "endFrame": 526,
+        "startSeconds": 18.6,
+        "endSeconds": 21.08,
+        "layerId": "dark-handset-reveal",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 465,
+          "endFrame": 526,
+          "startSeconds": 18.6,
+          "endSeconds": 21.08,
+          "layerId": "dark-handset-reveal",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Pullback",
+        "Tilt"
+      ],
+      "roles": [
+        "Product showcase"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 62,
+      "posterFrame": 46,
+      "poster": "https://media.betterframes.dev/component-previews/dark-handset-reveal.1304678c12677f6b070a.png",
+      "preview": "/components/dark-handset-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/dark-handset-reveal.b900bfac4a36ea6e7259.mp4",
+      "useCases": [
+        "Reveal the arrangement on a tilted dark phone as the sections settle"
+      ]
+    },
+    {
+      "id": "download-and-confirm",
+      "name": "Download and Confirm",
+      "type": "Call to action",
+      "category": "Product UI & Devices",
+      "description": "Turn Get into a progress ring and then an Open action in a store listing.",
+      "tags": [
+        "converse mobile",
+        "download",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 936,
+        "endFrame": 1001,
+        "startSeconds": 37.44,
+        "endSeconds": 40.08,
+        "layerId": "download-and-confirm",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 936,
+          "endFrame": 1001,
+          "startSeconds": 37.44,
+          "endSeconds": 40.08,
+          "layerId": "download-and-confirm",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Press",
+        "Progress",
+        "Confirm"
+      ],
+      "roles": [
+        "Call to action",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 66,
+      "posterFrame": 48,
+      "poster": "https://media.betterframes.dev/component-previews/download-and-confirm.c6b7154267018934b61b.png",
+      "preview": "/components/download-and-confirm/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/download-and-confirm.b3e1e55751f7f75c576d.mp4",
+      "useCases": [
+        "Turn Get into a progress ring and then an Open action in a store listing"
+      ]
+    },
+    {
+      "id": "exchange-visible-and-hidden-sections",
+      "name": "Exchange Visible and Hidden Sections",
+      "type": "Personalization",
+      "category": "Product UI & Devices",
+      "description": "Move a section below the divider, restore an alternative and tap Save.",
+      "tags": [
+        "converse mobile",
+        "exchange",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 527,
+        "endFrame": 589,
+        "startSeconds": 21.08,
+        "endSeconds": 23.6,
+        "layerId": "exchange-visible-and-hidden-sections",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 527,
+          "endFrame": 589,
+          "startSeconds": 21.08,
+          "endSeconds": 23.6,
+          "layerId": "exchange-visible-and-hidden-sections",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Hide",
+        "Restore",
+        "Save"
+      ],
+      "roles": [
+        "Personalization",
+        "Transition",
+        "Product proof"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 63,
+      "posterFrame": 51,
+      "poster": "https://media.betterframes.dev/component-previews/exchange-visible-and-hidden-sections.63337af6ce2e384972be.png",
+      "preview": "/components/exchange-visible-and-hidden-sections/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/exchange-visible-and-hidden-sections.878654312ea82862e030.mp4",
+      "useCases": [
+        "Move a section below the divider, restore an alternative and tap Save"
+      ]
+    },
+    {
+      "id": "expanding-brand-statement",
+      "name": "Expanding Brand Statement",
+      "type": "Section title",
+      "category": "Text & Titles",
+      "description": "Keep a bold lead and its expanding lighter completion centered together.",
+      "tags": [
+        "converse mobile",
+        "statement",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 800,
+        "endFrame": 854,
+        "startSeconds": 32,
+        "endSeconds": 34.2,
+        "layerId": "expanding-brand-statement",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 800,
+          "endFrame": 854,
+          "startSeconds": 32,
+          "endSeconds": 34.2,
+          "layerId": "expanding-brand-statement",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Type",
+        "Recenter"
+      ],
+      "roles": [
+        "Section title",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 55,
+      "posterFrame": 50,
+      "poster": "https://media.betterframes.dev/component-previews/expanding-brand-statement.a1be76f555efff5fab9d.png",
+      "preview": "/components/expanding-brand-statement/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/expanding-brand-statement.3bcb0d8acdc36580be27.mp4",
+      "useCases": [
+        "Keep a bold lead and its expanding lighter completion centered together"
+      ]
+    },
+    {
+      "id": "handset-claim-reveal",
+      "name": "Handset Claim Reveal",
+      "type": "Feature demo",
+      "category": "Product UI & Devices",
+      "description": "Move the product to one side and write a claim beside the live dashboard.",
+      "tags": [
+        "converse mobile",
+        "claim",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 157,
+        "endFrame": 238,
+        "startSeconds": 6.28,
+        "endSeconds": 9.56,
+        "layerId": "handset-claim-reveal",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 157,
+          "endFrame": 238,
+          "startSeconds": 6.28,
+          "endSeconds": 9.56,
+          "layerId": "handset-claim-reveal",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Slide",
+        "Text reveal"
+      ],
+      "roles": [
+        "Feature demo",
+        "Transition"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 82,
+      "posterFrame": 65,
+      "poster": "https://media.betterframes.dev/component-previews/handset-claim-reveal.5bf4645e76a1807d25f7.png",
+      "preview": "/components/handset-claim-reveal/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/handset-claim-reveal.cdbbaaccfd6673471ab0.mp4",
+      "useCases": [
+        "Move the product to one side and write a claim beside the live dashboard"
+      ]
+    },
+    {
+      "id": "independent-home-page-arrangements",
+      "name": "Independent Home Page Arrangements",
+      "type": "Personalization",
+      "category": "Product UI & Devices",
+      "description": "Follow two portraits moving different widgets in opposite directions beside a stable reference.",
+      "tags": [
+        "converse mobile",
+        "compare",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 855,
+        "endFrame": 935,
+        "startSeconds": 34.2,
+        "endSeconds": 37.44,
+        "layerId": "independent-home-page-arrangements",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 855,
+          "endFrame": 935,
+          "startSeconds": 34.2,
+          "endSeconds": 37.44,
+          "layerId": "independent-home-page-arrangements",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Lift",
+        "Swap",
+        "Compare"
+      ],
+      "roles": [
+        "Personalization",
+        "Transition",
+        "Product proof"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 81,
+      "posterFrame": 65,
+      "poster": "https://media.betterframes.dev/component-previews/independent-home-page-arrangements.e0b6b28da5b2211ce6fe.png",
+      "preview": "/components/independent-home-page-arrangements/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/independent-home-page-arrangements.a2509ffea499fa9c4c62.mp4",
+      "useCases": [
+        "Follow two portraits moving different widgets in opposite directions beside a stable reference"
+      ]
+    },
+    {
+      "id": "people-and-messages-pullback",
+      "name": "People and Messages Pullback",
+      "type": "Benefit headline",
+      "category": "Galleries & Layouts",
+      "description": "Pull back from people to their messages and widgets around a benefit line.",
+      "tags": [
+        "converse mobile",
+        "comfort",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 590,
+        "endFrame": 653,
+        "startSeconds": 23.6,
+        "endSeconds": 26.16,
+        "layerId": "people-and-messages-pullback",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 590,
+          "endFrame": 653,
+          "startSeconds": 23.6,
+          "endSeconds": 26.16,
+          "layerId": "people-and-messages-pullback",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Pullback",
+        "Text reveal"
+      ],
+      "roles": [
+        "Benefit headline",
+        "Transition"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 64,
+      "posterFrame": 53,
+      "poster": "https://media.betterframes.dev/component-previews/people-and-messages-pullback.2f0364c7b5efa7aa1edb.png",
+      "preview": "/components/people-and-messages-pullback/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/people-and-messages-pullback.7030b2839e60b41712b5.mp4",
+      "useCases": [
+        "Pull back from people to their messages and widgets around a benefit line"
+      ]
+    },
+    {
+      "id": "personalized-phone-gallery",
+      "name": "Personalized Phone Gallery",
+      "type": "Gallery showcase",
+      "category": "Galleries & Layouts",
+      "description": "Push through light and dark phones to show one layout changing with its owner.",
+      "tags": [
+        "converse mobile",
+        "gallery",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 239,
+        "endFrame": 348,
+        "startSeconds": 9.56,
+        "endSeconds": 13.96,
+        "layerId": "personalized-phone-gallery",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 239,
+          "endFrame": 348,
+          "startSeconds": 9.56,
+          "endSeconds": 13.96,
+          "layerId": "personalized-phone-gallery",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Light and dark"
+      ],
+      "motion": [
+        "Camera push",
+        "Profile swap"
+      ],
+      "roles": [
+        "Gallery showcase",
+        "Transition"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 110,
+      "posterFrame": 75,
+      "poster": "https://media.betterframes.dev/component-previews/personalized-phone-gallery.987f1c6b19f4a85637bd.png",
+      "preview": "/components/personalized-phone-gallery/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/personalized-phone-gallery.88aaa96094afb52d19fe.mp4",
+      "useCases": [
+        "Push through light and dark phones to show one layout changing with its owner"
+      ]
+    },
+    {
+      "id": "reflective-ribbon-field",
+      "name": "Reflective Ribbon Field",
+      "type": "Background",
+      "category": "Backgrounds",
+      "description": "Frame a floating subject with thin glass folds and a moving violet rim.",
+      "tags": [
+        "converse mobile",
+        "ribbons",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 465,
+        "endFrame": 526,
+        "startSeconds": 18.6,
+        "endSeconds": 21.08,
+        "layerId": "reflective-ribbon-field",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 465,
+          "endFrame": 526,
+          "startSeconds": 18.6,
+          "endSeconds": 21.08,
+          "layerId": "reflective-ribbon-field",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Reflection",
+        "Wave"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 62,
+      "posterFrame": 49,
+      "poster": "https://media.betterframes.dev/component-previews/reflective-ribbon-field.1f52d579b57978f38f2c.png",
+      "preview": "/components/reflective-ribbon-field/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/reflective-ribbon-field.216ade6eb73ee25ce270.mp4",
+      "useCases": [
+        "Frame a floating device with a sharp pair of moving glass folds"
+      ]
+    },
+    {
+      "id": "refracted-light-sweep",
+      "name": "Refracted Light Sweep",
+      "type": "Background",
+      "category": "Backgrounds",
+      "description": "Sweep a broad blue caustic and a streak of split light past a close-up.",
+      "tags": [
+        "converse mobile",
+        "refraction",
+        "light",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 527,
+        "endFrame": 589,
+        "startSeconds": 21.08,
+        "endSeconds": 23.6,
+        "layerId": "refracted-light-sweep",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 527,
+          "endFrame": 589,
+          "startSeconds": 21.08,
+          "endSeconds": 23.6,
+          "layerId": "refracted-light-sweep",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Refraction",
+        "Light sweep"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 63,
+      "posterFrame": 26,
+      "poster": "https://media.betterframes.dev/component-previews/refracted-light-sweep.04ca9e148eaaebc899b8.png",
+      "preview": "/components/refracted-light-sweep/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/refracted-light-sweep.a73d30edf1e9a4aa61a2.mp4",
+      "useCases": [
+        "Let a broad blue refraction move behind a close-up without crossing the text"
+      ]
+    },
+    {
+      "id": "reorder-sections-and-save",
+      "name": "Reorder Sections and Save",
+      "type": "Personalization",
+      "category": "Product UI & Devices",
+      "description": "Lift two rows separately, cross them, settle the new order and confirm it.",
+      "tags": [
+        "converse mobile",
+        "reorder",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 401,
+        "endFrame": 464,
+        "startSeconds": 16.04,
+        "endSeconds": 18.6,
+        "layerId": "reorder-sections-and-save",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 401,
+          "endFrame": 464,
+          "startSeconds": 16.04,
+          "endSeconds": 18.6,
+          "layerId": "reorder-sections-and-save",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Lift",
+        "Reorder",
+        "Save"
+      ],
+      "roles": [
+        "Personalization",
+        "Transition",
+        "Product proof"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 64,
+      "posterFrame": 47,
+      "poster": "https://media.betterframes.dev/component-previews/reorder-sections-and-save.f845844ad077ce2652c4.png",
+      "preview": "/components/reorder-sections-and-save/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/reorder-sections-and-save.4cb6c768a7cc601ba24e.mp4",
+      "useCases": [
+        "Lift two rows separately, cross them, settle the new order and confirm it"
+      ]
+    },
+    {
+      "id": "synchronized-theme-switch",
+      "name": "Synchronized Theme Switch",
+      "type": "Feature demo",
+      "category": "Product UI & Devices",
+      "description": "Switch the control, surrounding light and live dashboard from light to dark together.",
+      "tags": [
+        "converse mobile",
+        "toggle",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 654,
+        "endFrame": 691,
+        "startSeconds": 26.16,
+        "endSeconds": 27.68,
+        "layerId": "synchronized-theme-switch",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 654,
+          "endFrame": 691,
+          "startSeconds": 26.16,
+          "endSeconds": 27.68,
+          "layerId": "synchronized-theme-switch",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Light and dark"
+      ],
+      "motion": [
+        "Toggle",
+        "Light shift"
+      ],
+      "roles": [
+        "Feature demo",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 38,
+      "posterFrame": 29,
+      "poster": "https://media.betterframes.dev/component-previews/synchronized-theme-switch.446fc4da211072f9183c.png",
+      "preview": "/components/synchronized-theme-switch/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/synchronized-theme-switch.c780a1e54bd09c47530b.mp4",
+      "useCases": [
+        "Switch the control, surrounding light and live dashboard from light to dark together"
+      ]
+    },
+    {
+      "id": "three-beat-product-labels",
+      "name": "Three Beat Product Labels",
+      "type": "Feature demo",
+      "category": "Product UI & Devices",
+      "description": "Land spoken labels alongside a continuing interaction with editable frame cues.",
+      "tags": [
+        "converse mobile",
+        "words",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 746,
+        "endFrame": 799,
+        "startSeconds": 29.84,
+        "endSeconds": 32,
+        "layerId": "three-beat-product-labels",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 746,
+          "endFrame": 799,
+          "startSeconds": 29.84,
+          "endSeconds": 32,
+          "layerId": "three-beat-product-labels",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Word swap",
+        "Screen slide"
+      ],
+      "roles": [
+        "Feature demo",
+        "Transition"
+      ],
+      "format": "canvas",
+      "placeholderImages": true,
+      "fps": 25,
+      "frames": 54,
+      "posterFrame": 41,
+      "poster": "https://media.betterframes.dev/component-previews/three-beat-product-labels.a0684d5cd437a8ffb547.png",
+      "preview": "/components/three-beat-product-labels/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/three-beat-product-labels.61a1043ee3ff68be6c81.mp4",
+      "useCases": [
+        "Land spoken labels alongside a continuing interaction with editable frame cues"
+      ]
+    },
+    {
+      "id": "tilted-card-carousel",
+      "name": "Tilted Card Carousel",
+      "type": "Product showcase",
+      "category": "Product UI & Devices",
+      "description": "Lift a card above a tilted phone, then slide in a different card.",
+      "tags": [
+        "converse mobile",
+        "cards",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 692,
+        "endFrame": 745,
+        "startSeconds": 27.68,
+        "endSeconds": 29.84,
+        "layerId": "tilted-card-carousel",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 692,
+          "endFrame": 745,
+          "startSeconds": 27.68,
+          "endSeconds": 29.84,
+          "layerId": "tilted-card-carousel",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Mobile UI",
+        "Minimal"
+      ],
+      "motion": [
+        "Lift",
+        "Swipe"
+      ],
+      "roles": [
+        "Product showcase",
+        "Transition"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 54,
+      "posterFrame": 21,
+      "poster": "https://media.betterframes.dev/component-previews/tilted-card-carousel.7ebdd3ea29151bda928e.png",
+      "preview": "/components/tilted-card-carousel/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/tilted-card-carousel.6626f9cef1bbe0442c04.mp4",
+      "useCases": [
+        "Lift a card above a tilted phone, then slide in a different card"
+      ]
+    },
+    {
+      "id": "trace-and-fill-lockup",
+      "name": "Trace and Fill Lockup",
+      "type": "End card",
+      "category": "Logos & Identity",
+      "description": "Resolve colored strokes into a solid brand mark above a wordmark and tagline.",
+      "tags": [
+        "converse mobile",
+        "end",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 1002,
+        "endFrame": 1100,
+        "startSeconds": 40.08,
+        "endSeconds": 44.04,
+        "layerId": "trace-and-fill-lockup",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 1002,
+          "endFrame": 1100,
+          "startSeconds": 40.08,
+          "endSeconds": 44.04,
+          "layerId": "trace-and-fill-lockup",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Trace",
+        "Resolve"
+      ],
+      "roles": [
+        "End card"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 99,
+      "posterFrame": 68,
+      "poster": "https://media.betterframes.dev/component-previews/trace-and-fill-lockup.06ac1c1458f478a59c9e.png",
+      "preview": "/components/trace-and-fill-lockup/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/trace-and-fill-lockup.600eb2c2d2c5aaa2e873.mp4",
+      "useCases": [
+        "Resolve colored strokes into a solid brand mark above a wordmark and tagline"
+      ]
+    },
+    {
+      "id": "traveling-light-wash",
+      "name": "Traveling Light Wash",
+      "type": "Background",
+      "category": "Backgrounds",
+      "description": "Carry a moving band of cool light behind an opener and product reveal.",
+      "tags": [
+        "converse mobile",
+        "sweep",
+        "banking",
+        "pro"
+      ],
+      "source": {
+        "id": "VwxpmC4zhqo",
+        "film": "Converse Mobile",
+        "creator": "Converse Bank",
+        "page": "/films/VwxpmC4zhqo/",
+        "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+        "startFrame": 0,
+        "endFrame": 156,
+        "startSeconds": 0,
+        "endSeconds": 6.28,
+        "layerId": "traveling-light-wash",
+        "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+        "company": "Converse Bank"
+      },
+      "sources": [
+        {
+          "id": "VwxpmC4zhqo",
+          "film": "Converse Mobile",
+          "creator": "Converse Bank",
+          "page": "/films/VwxpmC4zhqo/",
+          "video": "https://www.youtube.com/watch?v=VwxpmC4zhqo",
+          "startFrame": 0,
+          "endFrame": 156,
+          "startSeconds": 0,
+          "endSeconds": 6.28,
+          "layerId": "traveling-light-wash",
+          "title": "Best Motion Graphics Product Launch Video for Banking App | ConversBank",
+          "company": "Converse Bank"
+        }
+      ],
+      "appearance": [
+        "Editorial",
+        "Minimal"
+      ],
+      "motion": [
+        "Drift",
+        "Light sweep"
+      ],
+      "roles": [
+        "Background"
+      ],
+      "format": "canvas",
+      "fps": 25,
+      "frames": 157,
+      "posterFrame": 55,
+      "poster": "https://media.betterframes.dev/component-previews/traveling-light-wash.0d167484e1b752ebce82.png",
+      "preview": "/components/traveling-light-wash/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/traveling-light-wash.f0fa40ac5b600d33527d.mp4",
+      "useCases": [
+        "Carry a moving band of cool light behind an opener and product reveal"
+      ]
     }
   ]
 }

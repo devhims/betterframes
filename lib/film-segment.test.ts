@@ -27,3 +27,14 @@ test('source credits preserve the selected layer without changing ordinary film 
   const rows=[{start:1.5,preview:'/components/wash/'},{start:1.5,preview:'/components/foreground/'}];
   assert.equal(readFilmHash(link.slice(link.indexOf('#')),rows).row,rows[1]);
 });
+
+test('review layers and sequences seek independently before a catalog preview exists', () => {
+  const rows = [
+    {start:0, layerId:'wall'},
+    {start:0, layerId:'wash'},
+    {start:0, layerId:'opening'},
+    {start:13.96, layerId:'customize'}
+  ];
+  for (const row of rows) assert.equal(readFilmHash(segmentHash(row,rows), rows).row, row);
+  assert.equal(readFilmHash('#t=0', rows).row, rows[0]);
+});
