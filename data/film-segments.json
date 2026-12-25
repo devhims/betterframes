@@ -2598,12 +2598,20 @@
         "start": 16.96,
         "end": 19.36,
         "name": "Bézier Letter Pullback",
-        "decision": "Built",
-        "note": "The two black handle ends control the crown of the O. The camera retreats until the O reads within the whole word.",
+        "decision": "Needs refinement",
+        "note": "The two black handle ends control the crown of the O. The camera retreats until the O reads within the whole word. The preview shows the previous version. Compare the revised motion near film frame 474 before release.",
         "preview": "/components/bezier-letter-pullback/",
         "pick": true,
         "editorialUse": "Demonstrate a vector tangent adjustment and reveal the larger title it belongs to",
-        "closestMatch": "Perspective Text Warp"
+        "closestMatch": "Perspective Text Warp",
+        "motionReview": {
+          "sourceStartFrame": 424,
+          "sourceEndFrame": 483,
+          "comparedFrames": 60,
+          "largestChangeDifferenceFrame": 50,
+          "referencePeakFrame": 46,
+          "componentPeakFrame": 6
+        }
       },
       {
         "start": 19.36,
@@ -2632,22 +2640,38 @@
         "start": 28.96,
         "end": 33.64,
         "name": "Artboard Word Chase",
-        "decision": "Built",
-        "note": "The camera leaves one readable word for the next across unequal boards. A pointer follows the reading direction.",
+        "decision": "Needs refinement",
+        "note": "The camera leaves one readable word for the next across unequal boards. A pointer follows the reading direction. The preview shows the previous version. Compare the revised motion near film frame 835 before release.",
         "preview": "/components/artboard-word-chase/",
         "pick": true,
         "editorialUse": "Write a short campaign idea across different-sized brand deliverables",
-        "closestMatch": "Website Showcase Grid"
+        "closestMatch": "Website Showcase Grid",
+        "motionReview": {
+          "sourceStartFrame": 724,
+          "sourceEndFrame": 840,
+          "comparedFrames": 117,
+          "largestChangeDifferenceFrame": 111,
+          "referencePeakFrame": 111,
+          "componentPeakFrame": 29
+        }
       },
       {
         "start": 33.4,
         "end": 37.2,
         "name": "Collaborator Artwork Review",
-        "decision": "Built",
-        "note": "Several pointers converge on actual art regions, make selections on the next proof and leave a note at the stack.",
+        "decision": "Needs refinement",
+        "note": "Several pointers converge on actual art regions, make selections on the next proof and leave a note at the stack. The preview shows the previous version. Compare the revised motion near film frame 863 before release.",
         "preview": "/components/collaborator-artwork-review/",
         "editorialUse": "Show collaborators marking up a graphic, reviewing its packaging and commenting on the proof",
-        "closestMatch": "Timecoded Review Comment Pins"
+        "closestMatch": "Timecoded Review Comment Pins",
+        "motionReview": {
+          "sourceStartFrame": 835,
+          "sourceEndFrame": 929,
+          "comparedFrames": 95,
+          "largestChangeDifferenceFrame": 28,
+          "referencePeakFrame": 28,
+          "componentPeakFrame": 68
+        }
       },
       {
         "start": 37.2,
@@ -2660,12 +2684,20 @@
         "start": 38.64,
         "end": 41.48,
         "name": "Blank Artboard to Template Wall",
-        "decision": "Built",
-        "note": "The selected blank canvas becomes the center of the template wall. The wall darkens and clears beneath a second headline.",
+        "decision": "Needs refinement",
+        "note": "The selected blank canvas becomes the center of the template wall. The wall darkens and clears beneath a second headline. The preview shows the previous version. Compare the revised motion near film frame 1000 before release.",
         "preview": "/components/blank-artboard-to-template-wall/",
         "pick": true,
         "editorialUse": "Contrast a blank project with a ready-made library of starting points",
-        "closestMatch": "Website Showcase Grid"
+        "closestMatch": "Website Showcase Grid",
+        "motionReview": {
+          "sourceStartFrame": 966,
+          "sourceEndFrame": 1036,
+          "comparedFrames": 71,
+          "largestChangeDifferenceFrame": 34,
+          "referencePeakFrame": 34,
+          "componentPeakFrame": 16
+        }
       },
       {
         "start": 41.48,
