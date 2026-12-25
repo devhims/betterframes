@@ -727,7 +727,6 @@
         "decision": "Built",
         "note": "The same question stays readable as the bubble cycles through swatches. The final choice anchors the bubble above the answer associated with that swatch.",
         "preview": "/components/message-color-cycle-and-reply/",
-        "pick": true,
         "editorialUse": "Show one message in several colors and reveal the reply for the chosen color",
         "closestMatch": "One Message Across Deck Themes"
       },
@@ -746,6 +745,8 @@
         "decision": "Skip",
         "note": "The publisher wordmark folds into its identity symbol."
       }
-    ]
+    ],
+    "objective": "Show people how a single assistant can handle an initial question, compare scenarios and take a focused follow-up.",
+    "editorialPattern": "Move from the mode choice to a worked example, then turn a selected sentence into the next question."
   }
 }
