@@ -2575,11 +2575,19 @@
         "start": 4.791666666666667,
         "end": 9.625,
         "name": "Lifted Glass Toolbar",
-        "decision": "Built",
-        "note": "The raised tool keeps its symbol and casts a visible side face. The camera moves back to fit the longer rail.",
+        "decision": "Needs refinement",
+        "note": "The raised tool keeps its symbol and casts a visible side face. The camera moves back to fit the longer rail. The preview shows the previous version. Compare the revised motion near film frame 118 before release.",
         "preview": "/components/lifted-glass-toolbar/",
         "editorialUse": "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls",
-        "closestMatch": "Perspective Device Tilt"
+        "closestMatch": "Perspective Device Tilt",
+        "motionReview": {
+          "sourceStartFrame": 115,
+          "sourceEndFrame": 230,
+          "comparedFrames": 116,
+          "largestChangeDifferenceFrame": 3,
+          "referencePeakFrame": 3,
+          "componentPeakFrame": 2
+        }
       },
       {
         "start": 9.625,
@@ -2592,12 +2600,20 @@
         "start": 9.75,
         "end": 19.375,
         "name": "Pearlescent Focus Field",
-        "decision": "Built",
-        "note": "A narrow iridescent skin shifts around a pale, mostly transparent interior. The camera and lettering in the source are left to the editor.",
+        "decision": "Needs refinement",
+        "note": "A narrow iridescent skin shifts around a pale, mostly transparent interior. The camera and lettering in the source are left to the editor. The preview shows the previous version. Compare the revised motion near film frame 250 before release.",
         "preview": "/components/pearlescent-focus-field/",
         "pick": true,
         "editorialUse": "Carry a short conference headline or album panel over a translucent drifting membrane",
-        "closestMatch": "Liquid Gradient Orb"
+        "closestMatch": "Liquid Gradient Orb",
+        "motionReview": {
+          "sourceStartFrame": 234,
+          "sourceEndFrame": 464,
+          "comparedFrames": 231,
+          "largestChangeDifferenceFrame": 16,
+          "referencePeakFrame": 16,
+          "componentPeakFrame": 10
+        }
       },
       {
         "start": 10.541666666666666,
@@ -2610,22 +2626,38 @@
         "start": 19.333333333333332,
         "end": 24.25,
         "name": "Focus Deck to Mini Player",
-        "decision": "Built",
-        "note": "The selected card keeps its cover and title when the tilted deck gives way to the sidebar transport.",
+        "decision": "Needs refinement",
+        "note": "The selected card keeps its cover and title when the tilted deck gives way to the sidebar transport. The preview shows the previous version. Compare the revised motion near film frame 473 before release.",
         "preview": "/components/focus-deck-to-mini-player/",
         "editorialUse": "Turn an audio collection into one compact now-playing control",
-        "closestMatch": "Stacked Panel Reveal"
+        "closestMatch": "Stacked Panel Reveal",
+        "motionReview": {
+          "sourceStartFrame": 464,
+          "sourceEndFrame": 581,
+          "comparedFrames": 118,
+          "largestChangeDifferenceFrame": 9,
+          "referencePeakFrame": 68,
+          "componentPeakFrame": 68
+        }
       },
       {
         "start": 23.416666666666668,
         "end": 27.416666666666668,
         "name": "Distributed Ripple Backdrop",
-        "decision": "Built",
-        "note": "Several separate origins emit thin rings at different times. Their placement leaves the center free for a title.",
+        "decision": "Needs refinement",
+        "note": "Several separate origins emit thin rings at different times. Their placement leaves the center free for a title. The preview shows the previous version. Compare the revised motion near film frame 575 before release.",
         "preview": "/components/distributed-ripple-backdrop/",
         "pick": true,
         "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
-        "closestMatch": "Ripple Text Reveal"
+        "closestMatch": "Ripple Text Reveal",
+        "motionReview": {
+          "sourceStartFrame": 562,
+          "sourceEndFrame": 657,
+          "comparedFrames": 96,
+          "largestChangeDifferenceFrame": 13,
+          "referencePeakFrame": 13,
+          "componentPeakFrame": 8
+        }
       },
       {
         "start": 27.291666666666668,
@@ -2638,12 +2670,20 @@
         "start": 31.5,
         "end": 41.958333333333336,
         "name": "Exercise Picker to Paced Arcs",
-        "decision": "Built",
-        "note": "The selected chip lifts from the picker. Fine circular highlights expand for the first instruction and recede for the second.",
+        "decision": "Needs refinement",
+        "note": "The selected chip lifts from the picker. Fine circular highlights expand for the first instruction and recede for the second. The preview shows the previous version. Compare the revised motion near film frame 797 before release.",
         "preview": "/components/exercise-picker-to-paced-arcs/",
         "pick": true,
         "editorialUse": "Select a workshop activity and cue the two phases of a timed group exercise",
-        "closestMatch": "Ripple Text Reveal"
+        "closestMatch": "Ripple Text Reveal",
+        "motionReview": {
+          "sourceStartFrame": 756,
+          "sourceEndFrame": 1006,
+          "comparedFrames": 251,
+          "largestChangeDifferenceFrame": 41,
+          "referencePeakFrame": 41,
+          "componentPeakFrame": 41
+        }
       },
       {
         "start": 41.958333333333336,
