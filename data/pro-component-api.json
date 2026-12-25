@@ -1847,11 +1847,7 @@
   "selected-swatch-to-tonal-scale": {
     "props": {
       "paper": "string",
-      "ink": "string",
       "muted": "string",
-      "card": "string",
-      "line": "string",
-      "accent": "string",
       "transparent": "boolean",
       "colors": "{ id: string; hex: string; }[]",
       "selected": "string",
@@ -1872,8 +1868,6 @@
       "ink": "string",
       "muted": "string",
       "card": "string",
-      "line": "string",
-      "accent": "string",
       "transparent": "boolean",
       "title": "string",
       "period": "string",

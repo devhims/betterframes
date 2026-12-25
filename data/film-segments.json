@@ -688,7 +688,6 @@
         "decision": "Built",
         "note": "The selected job shows its cost and available balance. Starting it leaves a badge on the workspace. Expanding the badge names the same service and app and gives the remaining time.",
         "preview": "/components/analysis-budget-to-activity-badge/",
-        "pick": true,
         "editorialUse": "Disclose how many minutes an analysis consumes and identify the service running it",
         "closestMatch": "Assistant Status Bubble"
       },
@@ -699,7 +698,6 @@
         "decision": "Built",
         "note": "A single mark spreads into adjoining equal-width segments. Each height follows its share of total usage. Matching legend colors and percentages explain the resulting steps before they dock into a report.",
         "preview": "/components/usage-line-to-share-steps/",
-        "pick": true,
         "editorialUse": "Turn one usage line into a breakdown of how much processing each service used",
         "closestMatch": "Platform Revenue Charts"
       },
@@ -718,6 +716,8 @@
         "decision": "Skip",
         "note": "The closing availability wording and publisher mark are specific to the release."
       }
-    ]
+    ],
+    "objective": "Show phone owners how appearance and everyday controls adapt to the way they use their device.",
+    "editorialPattern": "Match a selected control to its expanded result, then settle it back into the phone."
   }
 }
