@@ -1822,7 +1822,6 @@
       "surface": "string",
       "edge": "string",
       "ink": "string",
-      "muted": "string",
       "transparent": "boolean",
       "frame": "number",
       "className": "string"

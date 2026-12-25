@@ -715,7 +715,6 @@
         "decision": "Built",
         "note": "Preview activates, a catalog materializes and one record lifts into a paired detail. Key, title, accent and description come from that record.",
         "preview": "/components/preview-toggle-to-catalog-detail/",
-        "pick": true,
         "editorialUse": "Move from a source view to an inspectable catalog and keep the selected record identifiable",
         "closestMatch": "Code Mode Glow Switch"
       },
@@ -734,7 +733,6 @@
         "decision": "Built",
         "note": "A short mark expands to the benefit, changes to the chosen mode and turns edge-on before the workspace unfolds.",
         "preview": "/components/mode-chip-to-workspace/",
-        "pick": true,
         "editorialUse": "Turn a compact editing mode into the full product workspace with the correct greeting",
         "closestMatch": "Badge to Search Caret"
       },
@@ -745,6 +743,8 @@
         "decision": "Skip",
         "note": "The final static destination is specific to the launch."
       }
-    ]
+    ],
+    "objective": "Show how a writing suggestion in a conversation becomes a change to a document or prototype.",
+    "editorialPattern": "Hold the selected passage steady while the controls change, then reveal the updated preview."
   }
 }
