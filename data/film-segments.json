@@ -659,7 +659,6 @@
         "decision": "Built",
         "note": "Review cards arrive at different depths around a clear central line. The figure takes the accent as the headline types.",
         "preview": "/components/testimonial-margin-wall/",
-        "pick": true,
         "editorialUse": "Surround a membership milestone with selected customer quotes",
         "closestMatch": "Scrolling Social Comment Feed"
       },
@@ -670,6 +669,8 @@
         "decision": "Skip",
         "note": "The closing button and site name sit below the brand wordmark."
       }
-    ]
+    ],
+    "objective": "Show builders how a prompt becomes a working app and how to inspect the change between versions.",
+    "editorialPattern": "Open with the moving beacon, reveal the app in layers and compare the resulting states side by side."
   }
 }
