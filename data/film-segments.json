@@ -2561,23 +2561,39 @@
         "start": 0.0,
         "end": 15.833333333333334,
         "name": "Radial Filament Tunnel",
-        "decision": "Built",
-        "note": "Soft filaments travel around a dark opening. Short inner streaks and longer bent outer ridges share the same center. Two editable colors and a phase offset control the loop.",
+        "decision": "Needs refinement",
+        "note": "Soft filaments travel around a dark opening. Short inner streaks and longer bent outer ridges share the same center. Two editable colors and a phase offset control the loop. The preview shows the previous version. Compare the revised motion near film frame 302 before release.",
         "preview": "/components/radial-filament-tunnel/",
         "pick": true,
         "editorialUse": "Give a suspense cue or nocturnal exhibit one continuous field under several title changes",
-        "closestMatch": "Pearlescent Focus Field"
+        "closestMatch": "Pearlescent Focus Field",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 474,
+          "comparedFrames": 475,
+          "largestChangeDifferenceFrame": 302,
+          "referencePeakFrame": 302,
+          "componentPeakFrame": 117
+        }
       },
       {
         "start": 0.0,
         "end": 5.066666666666666,
         "name": "Flickering Letters into Spaced Credit",
-        "decision": "Built",
-        "note": "Individual letters briefly flicker in different positions, then settle into one tracked line. The center and the final reading position stay fixed with replacement copy.",
+        "decision": "Needs refinement",
+        "note": "Individual letters briefly flicker in different positions, then settle into one tracked line. The center and the final reading position stay fixed with replacement copy. The preview shows the previous version. Compare the revised motion near film frame 65 before release.",
         "preview": "/components/flickering-letters-into-spaced-credit/",
         "pick": true,
         "editorialUse": "Introduce an instrument maker or composer in a dark opening",
-        "closestMatch": "Masked Text Reveal"
+        "closestMatch": "Masked Text Reveal",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 151,
+          "comparedFrames": 152,
+          "largestChangeDifferenceFrame": 65,
+          "referencePeakFrame": 65,
+          "componentPeakFrame": 24
+        }
       },
       {
         "start": 5.066666666666666,
@@ -2607,11 +2623,19 @@
         "start": 20.466666666666665,
         "end": 24.4,
         "name": "Replace One Instrument Layer",
-        "decision": "Built",
-        "note": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names.",
+        "decision": "Needs refinement",
+        "note": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names. The preview shows the previous version. Compare the revised motion near film frame 730 before release.",
         "preview": "/components/replace-one-instrument-layer/",
         "editorialUse": "Audition a replacement voice while a second instrument layer retains its preset",
-        "closestMatch": "Writing Persona Picker"
+        "closestMatch": "Writing Persona Picker",
+        "motionReview": {
+          "sourceStartFrame": 614,
+          "sourceEndFrame": 731,
+          "comparedFrames": 118,
+          "largestChangeDifferenceFrame": 116,
+          "referencePeakFrame": 116,
+          "componentPeakFrame": 117
+        }
       },
       {
         "start": 24.4,
@@ -2625,12 +2649,20 @@
         "start": 26.733333333333334,
         "end": 31.066666666666666,
         "name": "Orbit Timbre Pad",
-        "decision": "Built",
-        "note": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function.",
+        "decision": "Needs refinement",
+        "note": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function. The preview shows the previous version. Compare the revised motion near film frame 811 before release.",
         "preview": "/components/orbit-timbre-pad/",
         "pick": true,
         "editorialUse": "Demonstrate the blend and harmonic brightness of two supplied synthetic voices",
-        "closestMatch": "Live Hue Picker"
+        "closestMatch": "Live Hue Picker",
+        "motionReview": {
+          "sourceStartFrame": 802,
+          "sourceEndFrame": 931,
+          "comparedFrames": 130,
+          "largestChangeDifferenceFrame": 9,
+          "referencePeakFrame": 9,
+          "componentPeakFrame": 9
+        }
       },
       {
         "start": 31.066666666666666,
