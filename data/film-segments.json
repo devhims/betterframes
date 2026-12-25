@@ -2569,11 +2569,19 @@
         "start": 4.041666666666667,
         "end": 12.166666666666666,
         "name": "Daylight Two Color Haze",
-        "decision": "Built",
-        "note": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap.",
+        "decision": "Needs refinement",
+        "note": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap. The preview shows the previous version. Compare the revised motion near film frame 147 before release.",
         "preview": "/components/daylight-two-color-haze/",
         "editorialUse": "Carry several titles and product controls across a bright, colored field",
-        "closestMatch": "Defocused Color Pools"
+        "closestMatch": "Defocused Color Pools",
+        "motionReview": {
+          "sourceStartFrame": 97,
+          "sourceEndFrame": 291,
+          "comparedFrames": 195,
+          "largestChangeDifferenceFrame": 50,
+          "referencePeakFrame": 50,
+          "componentPeakFrame": 50
+        }
       },
       {
         "start": 4.041666666666667,
@@ -2587,23 +2595,39 @@
         "start": 6.125,
         "end": 8.208333333333334,
         "name": "Split Photo Word to Pill",
-        "decision": "Built",
-        "note": "Two pieces of a name flank the photograph as the window pulls back. The picture contracts into a pill and the pieces converge into one readable name.",
+        "decision": "Needs refinement",
+        "note": "Two pieces of a name flank the photograph as the window pulls back. The picture contracts into a pill and the pieces converge into one readable name. The preview shows the previous version. Compare the revised motion near film frame 150 before release.",
         "preview": "/components/split-photo-word-to-pill/",
         "pick": true,
         "editorialUse": "Introduce a compound name around a hero image and finish on the joined name",
-        "closestMatch": "Inline Badge Reel"
+        "closestMatch": "Inline Badge Reel",
+        "motionReview": {
+          "sourceStartFrame": 147,
+          "sourceEndFrame": 196,
+          "comparedFrames": 50,
+          "largestChangeDifferenceFrame": 3,
+          "referencePeakFrame": 2,
+          "componentPeakFrame": 2
+        }
       },
       {
         "start": 8.208333333333334,
         "end": 12.166666666666666,
         "name": "Stopped Tracks to Continuing Line",
-        "decision": "Built",
-        "note": "Several tracks stop at individual red end marks. The highlighted line travels past their ends as the view follows it into the final claim.",
+        "decision": "Needs refinement",
+        "note": "Several tracks stop at individual red end marks. The highlighted line travels past their ends as the view follows it into the final claim. The preview shows the previous version. Compare the revised motion near film frame 229 before release.",
         "preview": "/components/stopped-tracks-to-continuing-line/",
         "pick": true,
         "editorialUse": "Show where several processes stop while one continues",
-        "closestMatch": "Cache Request Routing Diagram"
+        "closestMatch": "Cache Request Routing Diagram",
+        "motionReview": {
+          "sourceStartFrame": 197,
+          "sourceEndFrame": 291,
+          "comparedFrames": 95,
+          "largestChangeDifferenceFrame": 32,
+          "referencePeakFrame": 32,
+          "componentPeakFrame": 57
+        }
       },
       {
         "start": 12.166666666666666,
@@ -2616,33 +2640,57 @@
         "start": 13.041666666666666,
         "end": 17.166666666666668,
         "name": "Approval Button to Sent Phrase",
-        "decision": "Built",
-        "note": "A prepared message gives way to the action subject and an approval button. After the pointer presses it, the same subject becomes a completed phrase.",
+        "decision": "Needs refinement",
+        "note": "A prepared message gives way to the action subject and an approval button. After the pointer presses it, the same subject becomes a completed phrase. The preview shows the previous version. Compare the revised motion near film frame 384 before release.",
         "preview": "/components/approval-button-to-sent-phrase/",
         "pick": true,
         "editorialUse": "Turn a proposed action into a confirmed outcome after explicit approval",
-        "closestMatch": "Connection Approval Sequence"
+        "closestMatch": "Connection Approval Sequence",
+        "motionReview": {
+          "sourceStartFrame": 313,
+          "sourceEndFrame": 411,
+          "comparedFrames": 99,
+          "largestChangeDifferenceFrame": 71,
+          "referencePeakFrame": 38,
+          "componentPeakFrame": 38
+        }
       },
       {
         "start": 17.166666666666668,
         "end": 24.083333333333332,
         "name": "Meeting Context to Executed Task",
-        "decision": "Built",
-        "note": "A typed request receives a meeting context chip. The proposed task appears, gains a check, and is created only after the execution control is pressed.",
+        "decision": "Needs refinement",
+        "note": "A typed request receives a meeting context chip. The proposed task appears, gains a check, and is created only after the execution control is pressed. The preview shows the previous version. Compare the revised motion near film frame 431 before release.",
         "preview": "/components/meeting-context-to-executed-task/",
         "editorialUse": "Show how an action from a specific meeting becomes a checked task and a confirmed creation",
-        "closestMatch": "Meeting Notes to Workback Plan"
+        "closestMatch": "Meeting Notes to Workback Plan",
+        "motionReview": {
+          "sourceStartFrame": 412,
+          "sourceEndFrame": 577,
+          "comparedFrames": 166,
+          "largestChangeDifferenceFrame": 19,
+          "referencePeakFrame": 19,
+          "componentPeakFrame": 108
+        }
       },
       {
         "start": 24.083333333333332,
         "end": 30.5,
         "name": "Enabled Sources to Briefing Answer",
-        "decision": "Built",
-        "note": "Connectors are checked in order. After the request, the reply names the materials belonging to the enabled sources.",
+        "decision": "Needs refinement",
+        "note": "Connectors are checked in order. After the request, the reply names the materials belonging to the enabled sources. The preview shows the previous version. Compare the revised motion near film frame 651 before release.",
         "preview": "/components/enabled-sources-to-briefing-answer/",
         "pick": true,
         "editorialUse": "Demonstrate which enabled inputs support a requested briefing",
-        "closestMatch": "App Connection Checklist"
+        "closestMatch": "App Connection Checklist",
+        "motionReview": {
+          "sourceStartFrame": 578,
+          "sourceEndFrame": 731,
+          "comparedFrames": 154,
+          "largestChangeDifferenceFrame": 73,
+          "referencePeakFrame": 73,
+          "componentPeakFrame": 51
+        }
       },
       {
         "start": 30.5,
