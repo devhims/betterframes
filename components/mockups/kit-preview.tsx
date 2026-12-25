@@ -2,6 +2,7 @@
 // Rendered component previews for the /mockups explorations. They read the media manifest, so they stay
 // out of kit.tsx, which every page loads through the site shell.
 import * as Primitives from './primitives';
+import './primitives.css';
 import {catalogMedia} from '../../lib/preview-media.ts';
 import {componentBySlug} from '../../lib/mock-components';
 
