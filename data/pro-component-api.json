@@ -1795,7 +1795,6 @@
       "paper": "string",
       "ink": "string",
       "card": "string",
-      "accent": "string",
       "transparent": "boolean",
       "patches": "{ id: string; name: string; voices: { id: string; name: string; shape: string; color: string; hz: number; gain: number; }[]; }[]",
       "selected": "string",
@@ -1811,11 +1810,9 @@
   "horizon-stroke-title": {
     "props": {
       "paper": "string",
-      "ink": "string",
-      "card": "string",
-      "accent": "string",
       "transparent": "boolean",
       "word": "string",
+      "ink": "string",
       "landscape": "string",
       "images": "{}",
       "stroke": "number",
@@ -1847,15 +1844,13 @@
   },
   "turning-stone-caption": {
     "props": {
-      "paper": "string",
-      "ink": "string",
-      "card": "string",
-      "accent": "string",
       "transparent": "boolean",
+      "paper": "string",
       "shape": "string",
       "stoneColor": "string",
       "first": "string",
       "second": "string",
+      "ink": "string",
       "turn": "number",
       "frame": "number",
       "className": "string"

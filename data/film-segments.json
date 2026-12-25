@@ -615,7 +615,6 @@
         "decision": "Built",
         "note": "An extruded solid approaches and turns around its vertical axis. Its far face and inner opening change on screen while the first caption holds position and gives way to the second.",
         "preview": "/components/turning-stone-caption/",
-        "pick": true,
         "editorialUse": "Describe a material while its cutout and side faces turn behind stationary words",
         "closestMatch": "Product Detail Zoom"
       },
@@ -677,7 +676,6 @@
         "decision": "Built",
         "note": "An ensemble name is selected from a library. Its roster shows the names and individual sculptures from that preset. Selection timing is authored across the source edit between the two browser views.",
         "preview": "/components/ensemble-preset-to-voice-roster/",
-        "pick": true,
         "editorialUse": "Expose exactly which voices are in a selected ensemble preset",
         "closestMatch": "Replace One Instrument Layer"
       },
@@ -699,6 +697,8 @@
         "decision": "Skip",
         "note": "The official instrument publisher signature holds to the end."
       }
-    ]
+    ],
+    "objective": "Show musicians how separate voices combine into an ensemble they can shape and audition.",
+    "editorialPattern": "Let the individual voices move separately before the ensemble resolves into one identifiable form."
   }
 }
