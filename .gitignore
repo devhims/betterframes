@@ -14,6 +14,7 @@ out/
 /.agents/skills/video2components
 
 /public/component-previews/
+/public/featured-posters/
 # Review reports and frames belong under .private/film-reviews/.
 /data/reviews/
 /public/component-review/
