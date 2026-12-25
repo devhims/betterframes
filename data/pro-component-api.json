@@ -854,6 +854,8 @@
       "content": "{}",
       "images": "{}",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "lines": "string[]",
+      "errorLine": "number",
       "frame": "number",
       "fps": "number"
     },
@@ -867,6 +869,7 @@
       "content": "{}",
       "images": "{}",
       "brand": "{ background: string; surface: string; foreground: string; accent: string; fontFamily: string; }",
+      "rootLabel": "string",
       "frame": "number",
       "fps": "number"
     },
