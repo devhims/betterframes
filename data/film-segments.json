@@ -587,7 +587,6 @@
         "decision": "Built",
         "note": "The badges separate from a center point, rise together and leave room for the underlined promise.",
         "preview": "/components/role-badges-to-team-title/",
-        "pick": true,
         "editorialUse": "Introduce a crew of distinct specialists before revealing its promise",
         "closestMatch": "Employee Role Photo Reveal"
       },
@@ -711,7 +710,6 @@
         "decision": "Built",
         "note": "The invitation resolves into initials and an overflow count derived from the supplied group.",
         "preview": "/components/group-invite-to-member-stack/",
-        "pick": true,
         "editorialUse": "Invite field reviewers and verify who now has access to the report",
         "closestMatch": "Collaborator Avatar Overflow"
       },
@@ -746,6 +744,8 @@
         "decision": "Skip",
         "note": "A static destination and the publisher wordmark close the film."
       }
-    ]
+    ],
+    "objective": "Show teams how scattered sources and meeting notes can become answers they can verify and keep.",
+    "editorialPattern": "Follow the source into the answer and carry a citation or transcript excerpt into the saved record."
   }
 }
