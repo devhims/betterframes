@@ -1,4 +1,5 @@
 'use client';
+import {readFilmHash, segmentHash} from '../lib/film-segment';
 interface Segment {start:number; end:number; name:string; note:string; preview?:string; pick?:boolean}
 
 import {useEffect, useRef, useState} from 'react';
@@ -40,9 +41,7 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
 
   useEffect(() => {
     function restore() {
-      const hashTime = /^#t=(\d+(?:\.\d+)?)$/.exec(location.hash);
-      const time = hashTime ? Number(hashTime[1]) : 0;
-      const row = hashTime ? segments.find(item => Math.abs(item.start - time) < 0.000001) : null;
+      const {time, row} = readFilmHash<Segment>(location.hash, segments);
       if (row && !row.pick) setAll(true);
       show(row || null, time, false);
     }
@@ -71,7 +70,7 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
   function choose(row) {
     const time = row?.start ?? 0;
     const url = new URL(location.href);
-    url.hash = row ? 't=' + time : '';
+    url.hash = row ? segmentHash(row, segments) : '';
     if (url.href !== location.href) history.pushState(history.state, '', url);
     onSelectTime(time);
     show(row, time, true);
@@ -106,7 +105,7 @@ export default function FilmSegmentReview({film, review, src, onSelectTime, belo
           <button aria-pressed={!all} onClick={() => setAll(false)}>Shortlist <span>{picks.length}</span></button>
           <button aria-pressed={all} onClick={() => setAll(true)}>All segments <span>{segments.length}</span></button>
         </div>
-        <ul>{(all ? segments : picks).map(row => <li key={row.start}>
+        <ul>{(all ? segments : picks).map(row => <li key={row.start + '-' + (row.preview || row.name)}>
           <button className={styles.row} aria-pressed={selected === row} onClick={() => choose(row)}>
             <span className={styles.meta}><time>{stamp(row.start)} – {stamp(row.end)}</time><span>{row.decision}</span></span>
             <span className={styles.name}>{row.name}<Play size={14} aria-hidden="true"/></span>
