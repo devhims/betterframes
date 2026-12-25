@@ -662,7 +662,6 @@
         "decision": "Built",
         "note": "Several pointers converge on actual art regions, make selections on the next proof and leave a note at the stack.",
         "preview": "/components/collaborator-artwork-review/",
-        "pick": true,
         "editorialUse": "Show collaborators marking up a graphic, reviewing its packaging and commenting on the proof",
         "closestMatch": "Timecoded Review Comment Pins"
       },
@@ -691,6 +690,8 @@
         "decision": "Skip",
         "note": "The CTA clears to a close-up of the custom K before the complete wordmark holds."
       }
-    ]
+    ],
+    "objective": "Show designers how to move from precise vector work to an overview of an entire project.",
+    "editorialPattern": "Use one curve as a landmark, reveal the letter around it and pull back again to show the surrounding artboards."
   }
 }
