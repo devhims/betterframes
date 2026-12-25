@@ -1781,12 +1781,7 @@
   "folded-sphere-category-reel": {
     "props": {
       "page": "string",
-      "paper": "string",
       "ink": "string",
-      "muted": "string",
-      "line": "string",
-      "accent": "string",
-      "hot": "string",
       "transparent": "boolean",
       "items": "{ label: string; colors: string[]; }[]",
       "duration": "number",
@@ -1851,7 +1846,6 @@
       "muted": "string",
       "line": "string",
       "accent": "string",
-      "hot": "string",
       "transparent": "boolean",
       "images": "{}",
       "thread": "{ id: string; title: string; host: string; name: string; photo: string; }",

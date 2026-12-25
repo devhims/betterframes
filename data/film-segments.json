@@ -633,7 +633,6 @@
         "decision": "Built",
         "note": "The focused thread stays beside the assistant. Matching host replies are grouped under their topics. Foreign threads, other speakers and duplicate IDs are excluded. Each visible excerpt comes from the supplied discussion.",
         "preview": "/components/thread-host-replies-to-topic-digest/",
-        "pick": true,
         "editorialUse": "Keep the photographed host and source thread visible beside a summary of that host’s replies",
         "closestMatch": "Document Summary and Status"
       },
@@ -671,6 +670,8 @@
         "decision": "Skip",
         "note": "The constellation resolves into the source browser mark. The precise image and signature belong to that release."
       }
-    ]
+    ],
+    "objective": "Help people browsing across many tabs get a usable answer in context. A request becomes a walking route or opens the relevant chapter of a video.",
+    "editorialPattern": "Keep the question visible until the answer appears in the place where someone can use it."
   }
 }
