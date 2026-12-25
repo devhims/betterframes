@@ -2569,12 +2569,20 @@
         "start": 2.566666666666667,
         "end": 10.366666666666667,
         "name": "Wire Digits to Docked Readout",
-        "decision": "Built",
-        "note": "Two oversized single-stroke numerals roll. The group widens as more positions appear, gains stroke weight and docks on a small instrument with the supplied digits in the original order.",
+        "decision": "Needs refinement",
+        "note": "Two oversized single-stroke numerals roll. The group widens as more positions appear, gains stroke weight and docks on a small instrument with the supplied digits in the original order. The preview shows the previous version. Compare the revised motion near film frame 203 before release.",
         "preview": "/components/wire-digits-to-docked-readout/",
         "pick": true,
         "editorialUse": "Roll large wire numerals into a steady four-digit instrument reading",
-        "closestMatch": "Rolling Word Slot"
+        "closestMatch": "Rolling Word Slot",
+        "motionReview": {
+          "sourceStartFrame": 77,
+          "sourceEndFrame": 310,
+          "comparedFrames": 234,
+          "largestChangeDifferenceFrame": 126,
+          "referencePeakFrame": 71,
+          "componentPeakFrame": 126
+        }
       },
       {
         "start": 10.366666666666667,
@@ -2588,12 +2596,20 @@
         "start": 13.533333333333333,
         "end": 18.1,
         "name": "Selected Swatch to Tonal Scale",
-        "decision": "Built",
-        "note": "A chosen swatch expands from its place in the palette. Equal steps interpolate from light through that ink to dark. The middle then loses its hue as the neutral scale takes over.",
+        "decision": "Needs refinement",
+        "note": "A chosen swatch expands from its place in the palette. Equal steps interpolate from light through that ink to dark. The middle then loses its hue as the neutral scale takes over. The preview shows the previous version. Compare the revised motion near film frame 447 before release.",
         "preview": "/components/selected-swatch-to-tonal-scale/",
         "pick": true,
         "editorialUse": "Show how one chosen ink becomes a series of print tones and an equivalent neutral scale",
-        "closestMatch": "Live Hue Picker"
+        "closestMatch": "Live Hue Picker",
+        "motionReview": {
+          "sourceStartFrame": 406,
+          "sourceEndFrame": 542,
+          "comparedFrames": 137,
+          "largestChangeDifferenceFrame": 41,
+          "referencePeakFrame": 41,
+          "componentPeakFrame": 44
+        }
       },
       {
         "start": 18.1,
@@ -2623,23 +2639,39 @@
         "start": 27.766666666666666,
         "end": 34.9,
         "name": "Resize Controls into Quick Panel",
-        "decision": "Built",
-        "note": "Compact controls expand together, then take individually assigned sizes. Their glyphs, values and IDs travel into the selected slots as the surrounding panel appears.",
+        "decision": "Needs refinement",
+        "note": "Compact controls expand together, then take individually assigned sizes. Their glyphs, values and IDs travel into the selected slots as the surrounding panel appears. The preview shows the previous version. Compare the revised motion near film frame 1045 before release.",
         "preview": "/components/resize-controls-into-quick-panel/",
         "pick": true,
         "editorialUse": "Stage three instrument controls separately and carry their values into a compact panel",
-        "closestMatch": "Isolating Feature Tabs"
+        "closestMatch": "Isolating Feature Tabs",
+        "motionReview": {
+          "sourceStartFrame": 833,
+          "sourceEndFrame": 1046,
+          "comparedFrames": 214,
+          "largestChangeDifferenceFrame": 212,
+          "referencePeakFrame": 212,
+          "componentPeakFrame": 212
+        }
       },
       {
         "start": 34.9,
         "end": 39.2,
         "name": "Night Surface to Deeper Black",
-        "decision": "Built",
-        "note": "The main night control stays on while a second switch deepens the working surface. With the main setting off, the secondary switch stays inactive.",
+        "decision": "Needs refinement",
+        "note": "The main night control stays on while a second switch deepens the working surface. With the main setting off, the secondary switch stays inactive. The preview shows the previous version. Compare the revised motion near film frame 1173 before release.",
         "preview": "/components/night-surface-to-deeper-black/",
         "pick": true,
         "editorialUse": "Demonstrate a second darkness setting on an already dark instrument",
-        "closestMatch": "Code Mode Glow Switch"
+        "closestMatch": "Code Mode Glow Switch",
+        "motionReview": {
+          "sourceStartFrame": 1047,
+          "sourceEndFrame": 1175,
+          "comparedFrames": 129,
+          "largestChangeDifferenceFrame": 126,
+          "referencePeakFrame": 126,
+          "componentPeakFrame": 126
+        }
       },
       {
         "start": 39.2,
@@ -2669,21 +2701,37 @@
         "start": 51.7,
         "end": 58.8,
         "name": "Analysis Budget to Activity Badge",
-        "decision": "Built",
-        "note": "The selected job shows its cost and available balance. Starting it leaves a badge on the workspace. Expanding the badge names the same service and app and gives the remaining time.",
+        "decision": "Needs refinement",
+        "note": "The selected job shows its cost and available balance. Starting it leaves a badge on the workspace. Expanding the badge names the same service and app and gives the remaining time. The preview shows the previous version. Compare the revised motion near film frame 1718 before release.",
         "preview": "/components/analysis-budget-to-activity-badge/",
         "editorialUse": "Disclose how many minutes an analysis consumes and identify the service running it",
-        "closestMatch": "Assistant Status Bubble"
+        "closestMatch": "Assistant Status Bubble",
+        "motionReview": {
+          "sourceStartFrame": 1551,
+          "sourceEndFrame": 1763,
+          "comparedFrames": 213,
+          "largestChangeDifferenceFrame": 167,
+          "referencePeakFrame": 87,
+          "componentPeakFrame": 167
+        }
       },
       {
         "start": 58.8,
         "end": 62.4,
         "name": "Usage Line to Share Steps",
-        "decision": "Built",
-        "note": "A single mark spreads into adjoining equal-width segments. Each height follows its share of total usage. Matching legend colors and percentages explain the resulting steps before they dock into a report.",
+        "decision": "Needs refinement",
+        "note": "A single mark spreads into adjoining equal-width segments. Each height follows its share of total usage. Matching legend colors and percentages explain the resulting steps before they dock into a report. The preview shows the previous version. Compare the revised motion near film frame 1813 before release.",
         "preview": "/components/usage-line-to-share-steps/",
         "editorialUse": "Turn one usage line into a breakdown of how much processing each service used",
-        "closestMatch": "Platform Revenue Charts"
+        "closestMatch": "Platform Revenue Charts",
+        "motionReview": {
+          "sourceStartFrame": 1764,
+          "sourceEndFrame": 1871,
+          "comparedFrames": 108,
+          "largestChangeDifferenceFrame": 49,
+          "referencePeakFrame": 49,
+          "componentPeakFrame": 26
+        }
       },
       {
         "start": 62.4,
