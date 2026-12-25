@@ -664,7 +664,6 @@
         "decision": "Built",
         "note": "Thin decay spikes gradually round into pulses on the same grid. Each step retains its level. The moving dot and the amplitude of the original audition use the same phase, tempo and curve.",
         "preview": "/components/performer-spikes-to-rounded-pulses/",
-        "pick": true,
         "editorialUse": "Change the shape of a repeated rhythm while preserving its accents and tempo",
         "closestMatch": "Multitrack Waveform Timeline"
       },
@@ -683,7 +682,6 @@
         "decision": "Built",
         "note": "Depth-sorted triangular crystals turn around a common glowing core. Their tips foreshorten as they pass the camera. Needle count, length, palette, rotation and the centered title can all change independently.",
         "preview": "/components/radial-crystal-emblem/",
-        "pick": true,
         "editorialUse": "Set an original title inside a turning mass of faceted crystal needles",
         "closestMatch": "Turning Stone Caption"
       },
@@ -694,6 +692,8 @@
         "decision": "Skip",
         "note": "The end mark identifies the publisher."
       }
-    ]
+    ],
+    "objective": "Give sound designers a way to see how a small change to a source reshapes a playable instrument.",
+    "editorialPattern": "Start with a single contour, expose one adjustment and show the resulting behavior across the instrument."
   }
 }

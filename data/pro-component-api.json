@@ -1817,12 +1817,7 @@
   "radial-crystal-emblem": {
     "props": {
       "paper": "string",
-      "panel": "string",
       "ink": "string",
-      "muted": "string",
-      "line": "string",
-      "signal": "string",
-      "alt": "string",
       "transparent": "boolean",
       "title": "string",
       "cool": "string",
@@ -1843,7 +1838,6 @@
       "panel": "string",
       "ink": "string",
       "muted": "string",
-      "line": "string",
       "signal": "string",
       "alt": "string",
       "transparent": "boolean",
