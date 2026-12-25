@@ -41,6 +41,7 @@ const aliases: Record<string,string[]> = {
   'Proof point': ['evidence'],
   'Metric highlight': ['kpi', 'data driven'],
   'Background': ['backdrop'],
+  'Transition': ['handoff'],
   'Scene transition': ['handoff'],
   'Section title': ['intertitle'],
 };
