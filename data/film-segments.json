@@ -588,7 +588,6 @@
         "decision": "Built",
         "note": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap.",
         "preview": "/components/daylight-two-color-haze/",
-        "pick": true,
         "editorialUse": "Carry several titles and product controls across a bright, colored field",
         "closestMatch": "Defocused Color Pools"
       },
@@ -647,7 +646,6 @@
         "decision": "Built",
         "note": "A typed request receives a meeting context chip. The proposed task appears, gains a check, and is created only after the execution control is pressed.",
         "preview": "/components/meeting-context-to-executed-task/",
-        "pick": true,
         "editorialUse": "Show how an action from a specific meeting becomes a checked task and a confirmed creation",
         "closestMatch": "Meeting Notes to Workback Plan"
       },
@@ -701,6 +699,8 @@
         "note": "Masked Text Reveal covers the end-card text over the reusable field.",
         "preview": "/components/masked-text-reveal/"
       }
-    ]
+    ],
+    "objective": "Show busy teams how meeting context can turn into a concrete follow-up that someone approves and sends.",
+    "editorialPattern": "Let a continuing line bridge the cuts and end on the visible result of approval."
   }
 }
