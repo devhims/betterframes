@@ -634,7 +634,6 @@
         "decision": "Built",
         "note": "The placement and its channel rotate together. The same business name and address follow the active card.",
         "preview": "/components/rotating-channel-placements/",
-        "pick": true,
         "editorialUse": "Compare a shop’s single offer across video, map and search placements",
         "closestMatch": "Team Directory Carousel"
       },
@@ -683,7 +682,6 @@
         "decision": "Built",
         "note": "Three loaded story proofs enter matching phones. The middle stays in front as the side devices spread and reactions rise.",
         "preview": "/components/story-ads-to-handset-trio/",
-        "pick": true,
         "editorialUse": "Turn three approved ad proofs into a social story presentation",
         "closestMatch": "Wallpaper Rail Through Phone"
       },
@@ -710,6 +708,8 @@
         "decision": "Skip",
         "note": "The final brand mark holds on black."
       }
-    ]
+    ],
+    "objective": "Help teams connect their marketing activity to changes in reach, ranking and sales.",
+    "editorialPattern": "Match the reporting period across two views so a viewer can compare the results before the next channel appears."
   }
 }
