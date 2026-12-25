@@ -2576,12 +2576,20 @@
         "start": 6.12,
         "end": 11.88,
         "name": "Inverting Editor Choice",
-        "decision": "Built",
-        "note": "The seam enters from the right. Each button stays centered inside its moving pane before both themes invert.",
+        "decision": "Needs refinement",
+        "note": "The seam enters from the right. Each button stays centered inside its moving pane before both themes invert. The preview shows the previous version. Compare the revised motion near film frame 270 before release.",
         "preview": "/components/inverting-editor-choice/",
         "pick": true,
         "editorialUse": "Compare a desktop color editor with its browser edition",
-        "closestMatch": "Code Mode Glow Switch"
+        "closestMatch": "Code Mode Glow Switch",
+        "motionReview": {
+          "sourceStartFrame": 153,
+          "sourceEndFrame": 296,
+          "comparedFrames": 144,
+          "largestChangeDifferenceFrame": 117,
+          "referencePeakFrame": 117,
+          "componentPeakFrame": 117
+        }
       },
       {
         "start": 11.88,
@@ -2626,12 +2634,20 @@
         "start": 30.88,
         "end": 37.2,
         "name": "Widget Sketch to Live Meter",
-        "decision": "Built",
-        "note": "The brief expands into a sketch, then a floating code panel gives way to a functioning count and tracking dots.",
+        "decision": "Needs refinement",
+        "note": "The brief expands into a sketch, then a floating code panel gives way to a functioning count and tracking dots. The preview shows the previous version. Compare the revised motion near film frame 915 before release.",
         "preview": "/components/widget-sketch-to-live-meter/",
         "pick": true,
         "editorialUse": "Turn a workshop energy estimate into a live meter",
-        "closestMatch": "Gradient Line Chart Counter"
+        "closestMatch": "Gradient Line Chart Counter",
+        "motionReview": {
+          "sourceStartFrame": 772,
+          "sourceEndFrame": 929,
+          "comparedFrames": 158,
+          "largestChangeDifferenceFrame": 143,
+          "referencePeakFrame": 143,
+          "componentPeakFrame": 115
+        }
       },
       {
         "start": 37.2,
@@ -2653,22 +2669,38 @@
         "start": 45.8,
         "end": 47.56,
         "name": "Publish Product to Storefront",
-        "decision": "Built",
-        "note": "The draft photo reappears in the first storefront slot while the neighboring products shift.",
+        "decision": "Needs refinement",
+        "note": "The draft photo reappears in the first storefront slot while the neighboring products shift. The preview shows the previous version. Compare the revised motion near film frame 1160 before release.",
         "preview": "/components/publish-product-to-storefront/",
         "pick": true,
         "editorialUse": "Show a newly published field guide entering a bookstore collection",
-        "closestMatch": "Storefront Concept Gallery"
+        "closestMatch": "Storefront Concept Gallery",
+        "motionReview": {
+          "sourceStartFrame": 1145,
+          "sourceEndFrame": 1188,
+          "comparedFrames": 44,
+          "largestChangeDifferenceFrame": 15,
+          "referencePeakFrame": 15,
+          "componentPeakFrame": 15
+        }
       },
       {
         "start": 47.56,
         "end": 51.32,
         "name": "Checkout Recommendation Insert",
-        "decision": "Built",
-        "note": "A shelf opens below the order and the total shifts down. Staggered pictures replace blanks before the checkout settles.",
+        "decision": "Needs refinement",
+        "note": "A shelf opens below the order and the total shifts down. Staggered pictures replace blanks before the checkout settles. The preview shows the previous version. Compare the revised motion near film frame 1212 before release.",
         "preview": "/components/checkout-recommendation-insert/",
         "editorialUse": "Demonstrate cross-selling print editions during checkout",
-        "closestMatch": "Stacked Panel Reveal"
+        "closestMatch": "Stacked Panel Reveal",
+        "motionReview": {
+          "sourceStartFrame": 1189,
+          "sourceEndFrame": 1282,
+          "comparedFrames": 94,
+          "largestChangeDifferenceFrame": 23,
+          "referencePeakFrame": 61,
+          "componentPeakFrame": 60
+        }
       },
       {
         "start": 51.32,
