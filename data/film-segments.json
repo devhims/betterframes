@@ -2579,12 +2579,20 @@
         "start": 6.9,
         "end": 10.5,
         "name": "Gathered Particle Shell",
-        "decision": "Built",
-        "note": "Scattered dots assemble on a camera-projected sphere. Their apparent sizes, overlap and colors change as they rotate, then the shape holds beside the headline. The earlier existing-component trial recorded partial reuse. Small rings provide a blue circular silhouette. They stay on one plane while the source particles assemble and turn as a volume.",
+        "decision": "Needs refinement",
+        "note": "Scattered dots assemble on a camera-projected sphere. Their apparent sizes, overlap and colors change as they rotate, then the shape holds beside the headline. The earlier existing-component trial recorded partial reuse. Small rings provide a blue circular silhouette. They stay on one plane while the source particles assemble and turn as a volume. The preview shows the previous version. Compare the revised motion near film frame 314 before release.",
         "preview": "/components/gathered-particle-shell/",
         "pick": true,
         "editorialUse": "Form a rotating volumetric mark from scattered points",
-        "closestMatch": "Distributed Ripple Backdrop"
+        "closestMatch": "Distributed Ripple Backdrop",
+        "motionReview": {
+          "sourceStartFrame": 207,
+          "sourceEndFrame": 314,
+          "comparedFrames": 108,
+          "largestChangeDifferenceFrame": 107,
+          "referencePeakFrame": 107,
+          "componentPeakFrame": 28
+        }
       },
       {
         "name": "Power your creative platforms",
@@ -2680,23 +2688,39 @@
         "start": 35.46666666666667,
         "end": 38.833333333333336,
         "name": "Reference Cards into Generation Node",
-        "decision": "Built",
-        "note": "Each named image keeps its card. Only references included by ID connect to the node and appear in its input summary. The earlier existing-component trial recorded partial reuse. Labeled branches connect the inputs to the model. Their images and the generation settings do not travel into that node.",
+        "decision": "Needs refinement",
+        "note": "Each named image keeps its card. Only references included by ID connect to the node and appear in its input summary. The earlier existing-component trial recorded partial reuse. Labeled branches connect the inputs to the model. Their images and the generation settings do not travel into that node. The preview shows the previous version. Compare the revised motion near film frame 1106 before release.",
         "preview": "/components/reference-cards-into-generation-node/",
         "pick": true,
         "editorialUse": "Identify which source assets enter a particular generation step",
-        "closestMatch": "Context Node Graph"
+        "closestMatch": "Context Node Graph",
+        "motionReview": {
+          "sourceStartFrame": 1064,
+          "sourceEndFrame": 1164,
+          "comparedFrames": 101,
+          "largestChangeDifferenceFrame": 42,
+          "referencePeakFrame": 34,
+          "componentPeakFrame": 42
+        }
       },
       {
         "start": 38.833333333333336,
         "end": 41.36666666666667,
         "name": "Shared Prompt to Paired Variants",
-        "decision": "Built",
-        "note": "The labeled generation node sends branches to its own result cards. Outputs from a different node are filtered out. The earlier existing-component trial recorded partial reuse. Scene variants appear together, but their connection to the producing prompt disappears across the cut.",
+        "decision": "Needs refinement",
+        "note": "The labeled generation node sends branches to its own result cards. Outputs from a different node are filtered out. The earlier existing-component trial recorded partial reuse. Scene variants appear together, but their connection to the producing prompt disappears across the cut. The preview shows the previous version. Compare the revised motion near film frame 1214 before release.",
         "preview": "/components/shared-prompt-to-paired-variants/",
         "pick": true,
         "editorialUse": "Show which two alternatives came from the same brief",
-        "closestMatch": "Image Variation Request"
+        "closestMatch": "Image Variation Request",
+        "motionReview": {
+          "sourceStartFrame": 1165,
+          "sourceEndFrame": 1240,
+          "comparedFrames": 76,
+          "largestChangeDifferenceFrame": 49,
+          "referencePeakFrame": 51,
+          "componentPeakFrame": 52
+        }
       },
       {
         "name": "Direct a change of light",
@@ -2720,12 +2744,20 @@
         "start": 46.36666666666667,
         "end": 50.833333333333336,
         "name": "Branching Storyboard Pullback",
-        "decision": "Built",
-        "note": "The original shot gets smaller as its children and grandchildren resolve around it. Image nodes are positioned and connected by parent ID. The earlier existing-component trial recorded partial reuse. The graph and board demonstrate branching output, but the gallery images do not sit on the individual wire endpoints.",
+        "decision": "Needs refinement",
+        "note": "The original shot gets smaller as its children and grandchildren resolve around it. Image nodes are positioned and connected by parent ID. The earlier existing-component trial recorded partial reuse. The graph and board demonstrate branching output, but the gallery images do not sit on the individual wire endpoints. The preview shows the previous version. Compare the revised motion near film frame 1454 before release.",
         "preview": "/components/branching-storyboard-pullback/",
         "pick": true,
         "editorialUse": "Show how one shot becomes a family of related production variants",
-        "closestMatch": "Website Gallery Zoom Out"
+        "closestMatch": "Website Gallery Zoom Out",
+        "motionReview": {
+          "sourceStartFrame": 1391,
+          "sourceEndFrame": 1524,
+          "comparedFrames": 134,
+          "largestChangeDifferenceFrame": 63,
+          "referencePeakFrame": 64,
+          "componentPeakFrame": 65
+        }
       },
       {
         "name": "Build with full control",
@@ -2749,21 +2781,37 @@
         "start": 54.833333333333336,
         "end": 57.9,
         "name": "Shared Effect across Client Workspaces",
-        "decision": "Built",
-        "note": "Each client retains its own workspace, source image and result. Three distinct sample layouts call the same local two-ink transform. Time-indexed authorized captures can instead show a real integration. The earlier existing-component trial recorded coverage gap. A gallery of examples does not show separate partner tools using the API, which is the source montage’s central proof.",
+        "decision": "Needs refinement",
+        "note": "Each client retains its own workspace, source image and result. Three distinct sample layouts call the same local two-ink transform. Time-indexed authorized captures can instead show a real integration. The earlier existing-component trial recorded coverage gap. A gallery of examples does not show separate partner tools using the API, which is the source montage’s central proof. The preview shows the previous version. Compare the revised motion near film frame 1726 before release.",
         "preview": "/components/shared-effect-across-client-workspaces/",
         "editorialUse": "Prove that a single operation is available in several applications",
-        "closestMatch": "Desktop Image Gallery"
+        "closestMatch": "Desktop Image Gallery",
+        "motionReview": {
+          "sourceStartFrame": 1645,
+          "sourceEndFrame": 1736,
+          "comparedFrames": 92,
+          "largestChangeDifferenceFrame": 81,
+          "referencePeakFrame": 81,
+          "componentPeakFrame": 69
+        }
       },
       {
         "start": 57.9,
         "end": 59.06666666666667,
         "name": "Client Workspaces to Mosaic",
-        "decision": "Built",
-        "note": "One completed workspace pulls back into a mosaic of intact app windows. Each keeps its own tools, source, result and shared engine label. The earlier existing-component trial recorded partial reuse. The wall pulls back to a larger collection of outputs but does not establish individual application windows.",
+        "decision": "Needs refinement",
+        "note": "One completed workspace pulls back into a mosaic of intact app windows. Each keeps its own tools, source, result and shared engine label. The earlier existing-component trial recorded partial reuse. The wall pulls back to a larger collection of outputs but does not establish individual application windows. The preview shows the previous version. Compare the revised motion near film frame 1748 before release.",
         "preview": "/components/client-workspaces-to-mosaic/",
         "editorialUse": "Move from one active integration into a view of every participating application",
-        "closestMatch": "Website Gallery Zoom Out"
+        "closestMatch": "Website Gallery Zoom Out",
+        "motionReview": {
+          "sourceStartFrame": 1737,
+          "sourceEndFrame": 1771,
+          "comparedFrames": 35,
+          "largestChangeDifferenceFrame": 11,
+          "referencePeakFrame": 11,
+          "componentPeakFrame": 10
+        }
       },
       {
         "name": "Build with UNI-1.1 and API destination",
