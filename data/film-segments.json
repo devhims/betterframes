@@ -659,7 +659,6 @@
         "decision": "Built",
         "note": "The catalog travels behind a stationary voucher. The issuer and balance retain their placement as product photographs and names pass behind them.",
         "preview": "/components/fixed-voucher-over-scrolling-catalog/",
-        "pick": true,
         "editorialUse": "Show where a benefit applies while its value stays visible",
         "closestMatch": "Purchase Receipt Stack"
       },
@@ -697,7 +696,6 @@
         "decision": "Built",
         "note": "Words accumulate above a moving two-color amplitude trace. Supply mono samples, their sample rate and an offset to make the trace follow an actual recording.",
         "preview": "/components/phrase-with-moving-audio-envelope/",
-        "pick": true,
         "editorialUse": "Give a spoken or musical phrase a waveform driven by replacement audio",
         "closestMatch": "Call Label to Voice Waveform"
       },
@@ -732,6 +730,8 @@
         "decision": "Skip",
         "note": "The final company identity is specific to the original publisher."
       }
-    ]
+    ],
+    "objective": "Explain to musicians how a subscription builds access to tools and what happens to credit when they pause.",
+    "editorialPattern": "Keep the credit amount in view as the catalog moves, then show the balance after the choice."
   }
 }
