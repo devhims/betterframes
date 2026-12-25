@@ -2592,12 +2592,20 @@
         "start": 16.15,
         "end": 22.3,
         "name": "Finding to Linked Interview Notes",
-        "decision": "Built",
-        "note": "A citation beside one finding opens a note reader. The author, source and quotation change together as the editor advances through evidence for that finding.",
+        "decision": "Needs refinement",
+        "note": "A citation beside one finding opens a note reader. The author, source and quotation change together as the editor advances through evidence for that finding. The preview shows the previous version. Compare the revised motion near film frame 999 before release.",
         "preview": "/components/finding-to-linked-interview-notes/",
         "pick": true,
         "editorialUse": "Trace a research conclusion to several attributed interview notes",
-        "closestMatch": "Research Ledger to Saved Report"
+        "closestMatch": "Research Ledger to Saved Report",
+        "motionReview": {
+          "sourceStartFrame": 969,
+          "sourceEndFrame": 1337,
+          "comparedFrames": 369,
+          "largestChangeDifferenceFrame": 30,
+          "referencePeakFrame": 30,
+          "componentPeakFrame": 165
+        }
       },
       {
         "start": 22.3,
@@ -2619,12 +2627,20 @@
         "start": 34.7,
         "end": 45.7,
         "name": "Workflow Stages to Draft Review",
-        "decision": "Built",
-        "note": "Stage names advance through the same progress bar. The resulting draft opens alongside the final stage and the reviewer can approve or request changes.",
+        "decision": "Needs refinement",
+        "note": "Stage names advance through the same progress bar. The resulting draft opens alongside the final stage and the reviewer can approve or request changes. The preview shows the previous version. Compare the revised motion near film frame 2660 before release.",
         "preview": "/components/workflow-stages-to-draft-review/",
         "pick": true,
         "editorialUse": "Show a staged planning request that stops at an inspectable artifact for human review",
-        "closestMatch": "Document Summary and Status"
+        "closestMatch": "Document Summary and Status",
+        "motionReview": {
+          "sourceStartFrame": 2082,
+          "sourceEndFrame": 2741,
+          "comparedFrames": 660,
+          "largestChangeDifferenceFrame": 578,
+          "referencePeakFrame": 566,
+          "componentPeakFrame": 432
+        }
       },
       {
         "start": 45.7,
@@ -2654,12 +2670,20 @@
         "start": 61.833333333333336,
         "end": 66.26666666666667,
         "name": "Batch Changes into Clean Copy",
-        "decision": "Built",
-        "note": "A review counter moves among proposed changes. Each replacement is tied to its line ID. Accepting clears the highlights and retains the new words. Rejecting restores the earlier text.",
+        "decision": "Needs refinement",
+        "note": "A review counter moves among proposed changes. Each replacement is tied to its line ID. Accepting clears the highlights and retains the new words. Rejecting restores the earlier text. The preview shows the previous version. Compare the revised motion near film frame 3787 before release.",
         "preview": "/components/batch-changes-into-clean-copy/",
         "pick": true,
         "editorialUse": "Review proposed wording across a handbook, then accept or reject the batch",
-        "closestMatch": "Selected Sentence to Follow Up"
+        "closestMatch": "Selected Sentence to Follow Up",
+        "motionReview": {
+          "sourceStartFrame": 3710,
+          "sourceEndFrame": 3975,
+          "comparedFrames": 266,
+          "largestChangeDifferenceFrame": 77,
+          "referencePeakFrame": 199,
+          "componentPeakFrame": 77
+        }
       },
       {
         "start": 66.26666666666667,
@@ -2673,11 +2697,19 @@
         "start": 69.83333333333333,
         "end": 76.98333333333333,
         "name": "Selected Metric to Margin Comment",
-        "decision": "Built",
-        "note": "A metric is selected inside the document. A margin note stays attached as the comment is written and posted with its author. The original target stays in place.",
+        "decision": "Needs refinement",
+        "note": "A metric is selected inside the document. A margin note stays attached as the comment is written and posted with its author. The original target stays in place. The preview shows the previous version. Compare the revised motion near film frame 4600 before release.",
         "preview": "/components/selected-metric-to-margin-comment/",
         "editorialUse": "Discuss one numerical target while keeping the original metric in the document",
-        "closestMatch": "Selected Sentence to Follow Up"
+        "closestMatch": "Selected Sentence to Follow Up",
+        "motionReview": {
+          "sourceStartFrame": 4190,
+          "sourceEndFrame": 4618,
+          "comparedFrames": 429,
+          "largestChangeDifferenceFrame": 410,
+          "referencePeakFrame": 410,
+          "componentPeakFrame": 235
+        }
       },
       {
         "start": 76.98333333333333,
