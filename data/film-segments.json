@@ -580,7 +580,6 @@
         "decision": "Built",
         "note": "Each panel settles from a different angle as individual switches illuminate into the editable glyph.",
         "preview": "/components/sequencer-character-tiles/",
-        "pick": true,
         "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
         "closestMatch": "3D Sequencer Key Grid"
       },
@@ -671,7 +670,6 @@
         "decision": "Built",
         "note": "The first letters stretch upward from a fixed baseline. The second phrase gains tracking from the tail and settles back to normal spacing.",
         "preview": "/components/attack-and-decay-caption/",
-        "pick": true,
         "editorialUse": "Give a percussion lesson two visually distinct captions for onset and release",
         "closestMatch": "Repeating Word Caption"
       },
@@ -727,6 +725,8 @@
         "decision": "Skip",
         "note": "The final product signature, marketing copy and update invitation sit on the recurring fluted backdrop."
       }
-    ]
+    ],
+    "objective": "Show producers how rhythm, tone and arrangement controls shape an idea into a finished session.",
+    "editorialPattern": "Use a short musical unit as the time reference for scanning, adjusting and revealing the arrangement."
   }
 }
