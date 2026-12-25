@@ -23,6 +23,11 @@ const sorts = { views: 'Most viewed', date: 'Newest', length: 'Shortest', name: 
 const rowsPerBatch = 4;
 const listBatch = 16;
 
+// The single-column homepage has 18px gutters and 10px of glass inside each card.
+const mobilePoster = '(max-width: 760px) calc(100vw - 56px)';
+const cardSizes = mobilePoster + ', (max-width: 1100px) calc((100vw - 96px) / 3 - 20px), (max-width: 1320px) calc(25vw - 48px), 282px';
+const featuredSizes = mobilePoster + ', (max-width: 1100px) calc((100vw - 96px) * 2 / 3 - 4px), (max-width: 1320px) calc(50vw - 60px), 600px';
+
 function useColumns(homepage: boolean) {
   const [cols, setCols] = useState(4);
   useEffect(() => {
@@ -53,10 +58,10 @@ function PartChips({ film, byslug, active, onPick, limit = 2 }) {
   </div>;
 }
 
-function Card({ film, byslug, saved, toggle, built, onPick, glass, showParts }) {
+function Card({ film, byslug, saved, toggle, built, onPick, glass, showParts, homepage }) {
   return <article className="mk-film e-card" data-glass-card="" data-glass={glass ? '' : undefined}>
     <div className="e-thumb">
-      <IntentLink href={filmPath(film)} aria-label={`Open ${film.product}`}><Poster film={film}/><span className="e-play"><Play size={14} fill="currentColor"/></span></IntentLink>
+      <IntentLink href={filmPath(film)} aria-label={`Open ${film.product}`}><Poster film={film} sizes={homepage ? cardSizes : undefined}/><span className="e-play"><Play size={14} fill="currentColor"/></span></IntentLink>
       <SaveButton film={film} saved={saved} toggle={toggle}/>
     </div>
     <div className="mk-film-meta"><h3><IntentLink href={filmPath(film)}>{film.product}</IntentLink></h3>{film.views != null && <span>{compact(film.views)} views</span>}</div>
@@ -66,11 +71,11 @@ function Card({ film, byslug, saved, toggle, built, onPick, glass, showParts }) 
 }
 
 // The film of the week leads the grid as a 2×2 card, so the catalog starts right under the hero.
-function Featured({ film, byslug, saved, toggle, onPick, glass, estimated, showParts }) {
+function Featured({ film, byslug, saved, toggle, onPick, glass, estimated, showParts, homepage }) {
   return <article className="e-feat" data-glass-card="" data-glass={glass ? 'warm' : undefined}>
     <div className="e-thumb">
       <IntentLink href={filmPath(film)} aria-label={`Open ${film.product}, the film of the week`}>
-        <Poster film={film} playing eager sizes="(max-width: 760px) 100vw, (max-width: 1100px) 66vw, 50vw"/>
+        <Poster film={film} playing eager sizes={homepage ? featuredSizes : "(max-width: 760px) 100vw, (max-width: 1100px) 66vw, 50vw"}/>
         <span className="e-feat-tag"><span className="dot"/>Film of the week</span>
       </IntentLink>
       <SaveButton film={film} saved={saved} toggle={toggle}/>
@@ -217,7 +222,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
   const toCatalog = () => catalog.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   const pick = slug => setBuilt(b => b.includes(slug) ? b.filter(s => s !== slug) : [...b, slug]);
   const top = [...components].sort((a, b) => b.films - a.films).slice(0, 3);
-  const props = { byslug, saved, toggle, built, onPick: pick, showParts: !homepage };
+  const props = { byslug, saved, toggle, built, onPick: pick, homepage, showParts: !homepage };
   // The full placeholder needs about 400px of screen width; narrower phones get the short one instead of a cut-off one.
   const [narrow, setNarrow] = useState(false);
   useEffect(() => {
@@ -243,7 +248,7 @@ export default function HomeE({ films, components, glass = false, homepage = fal
     {homepage && <CatalogSearchTool films={films} companies={companies} componentsBySlug={byslug} applyFilters={applySearch}/>}
     <section className="d-hero e-hero film-catalog-hero" data-glass-tiles={glass && homepage ? '' : undefined}>
       <span className="mk-eyebrow catalog-counts"><span>{films.length} launch films</span><span className="dot" aria-hidden="true"/>
-        {homepage ? <Link href="/components/">{componentCount} installable components</Link> : <span>{componentCount} installable components</span>}</span>
+        {homepage ? <IntentLink href="/components/">{componentCount} installable components</IntentLink> : <span>{componentCount} installable components</span>}</span>
       <h1>Learn motion from the best launch films.</h1>
       <p>Watch how great products launch, then install the motion behind them.</p>
       <form {...g} className="d-search e-search" onSubmit={e => { e.preventDefault(); toCatalog(); }}>
