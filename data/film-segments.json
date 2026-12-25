@@ -570,6 +570,1990 @@
       }
     ]
   },
+  "EFLKCWqQ1mk": {
+    "fps": 29.97002997002997,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.8018,
+        "name": "Adobe opener",
+        "decision": "Skip",
+        "note": "The opening square resolves into the publisher’s custom mark."
+      },
+      {
+        "start": 1.8018,
+        "end": 5.372033333333333,
+        "name": "Release title on the diorama",
+        "decision": "Context",
+        "note": "The release title sits over a finished dragon diorama."
+      },
+      {
+        "start": 5.372033333333333,
+        "end": 12.512500000000001,
+        "name": "Finished scene and chest detail",
+        "decision": "Skip",
+        "note": "The model, light and material assets carry this camera walkthrough."
+      },
+      {
+        "start": 12.512500000000001,
+        "end": 12.979633333333334,
+        "name": "Painter viewport",
+        "decision": "Skip",
+        "note": "The interface establishes the chest and selected material."
+      },
+      {
+        "start": 12.979633333333334,
+        "end": 19.8198,
+        "name": "Expanding Frame Label",
+        "decision": "Built",
+        "note": "A small red square opens into a hollow frame. The letters slide into place in sequence.",
+        "preview": "/components/expanding-frame-label/",
+        "pick": true,
+        "editorialUse": "Label a tutorial chapter over a recording"
+      },
+      {
+        "start": 14.481133333333334,
+        "end": 19.8198,
+        "name": "Follow a mesh contour",
+        "decision": "Product demo",
+        "note": "The artist draws along the model and changes the ribbon material. Preserve the viewport recording under the label."
+      },
+      {
+        "start": 19.8198,
+        "end": 25.959266666666668,
+        "name": "Fabric edges",
+        "decision": "Product demo",
+        "note": "The ribbon follows another mesh edge. Keep the model and material response together."
+      },
+      {
+        "start": 25.959266666666668,
+        "end": 29.4294,
+        "name": "Expanding Frame Label · Ribbon Assets",
+        "decision": "Reuse",
+        "note": "The same Expanding Frame Label with the words Ribbon Assets (textInset 3). Keep the material shelf as footage.",
+        "preview": "/components/expanding-frame-label/",
+        "pick": true
+      },
+      {
+        "start": 29.4294,
+        "end": 29.9299,
+        "name": "Asset picker",
+        "decision": "Skip",
+        "note": "The editor selects the decorative stamp."
+      },
+      {
+        "start": 29.9299,
+        "end": 35.76906666666667,
+        "name": "Expanding Frame Label · Fill Symmetry",
+        "decision": "Built preset",
+        "note": "The red square opens around two staggered lines. The underlying material placement stays in the footage.",
+        "preview": "/components/expanding-frame-label/?preset=two-lines",
+        "pick": true
+      },
+      {
+        "start": 30.497133333333334,
+        "end": 36.036,
+        "name": "Symmetry controls",
+        "decision": "Product demo",
+        "note": "The viewport mirrors the selected motif while the artist moves and rotates it."
+      },
+      {
+        "start": 36.036,
+        "end": 40.974266666666665,
+        "name": "Chest turntable",
+        "decision": "Skip",
+        "note": "The turntable demonstrates this model’s finished surfaces."
+      },
+      {
+        "start": 40.974266666666665,
+        "end": 44.97826666666667,
+        "name": "Expanding Frame Label · Physical Displacement",
+        "decision": "Reuse",
+        "note": "The same Expanding Frame Label with the words Physical / Displacement on two lines (textInset 5). It holds over terrain until the dissolve.",
+        "preview": "/components/expanding-frame-label/",
+        "pick": true
+      },
+      {
+        "start": 44.97826666666667,
+        "end": 49.71633333333333,
+        "name": "Displacement settings",
+        "decision": "Product demo",
+        "note": "The artist adjusts the terrain material in the viewport."
+      },
+      {
+        "start": 49.71633333333333,
+        "end": 56.956900000000005,
+        "name": "Terrain turntable and final scene",
+        "decision": "Skip",
+        "note": "The orbit returns to the completed dragon environment."
+      },
+      {
+        "start": 56.956900000000005,
+        "end": 58.89216666666667,
+        "name": "Closing wordmark",
+        "decision": "Skip",
+        "note": "The red square resolves into Adobe’s custom wordmark."
+      }
+    ]
+  },
+  "EPyyyB23NUU": {
+    "fps": 59.94005994005994,
+    "segments": [
+      {
+        "start": 0,
+        "end": 3.2032,
+        "name": "GitHub Copilot Icon with Particle Wake",
+        "decision": "Built",
+        "note": "The violet GitHub Copilot icon rises into view, banks and sweeps up to the right, leaving a curved trail of cyan particles. Replace the icon, colors or flight path.",
+        "preview": "/components/banking-icon-with-particle-wake/",
+        "pick": true,
+        "editorialUse": "Introduce a product icon before a headline",
+        "closestMatch": "Mascot Card Orbit"
+      },
+      {
+        "start": 2.85285,
+        "end": 5.121783333333333,
+        "name": "Editor agent headline",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short editor introduction.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 5.121783333333333,
+        "end": 8.892216666666666,
+        "name": "Diagram and code generation",
+        "decision": "Product demo",
+        "note": "The editor zooms into a prompt and returns to show generated code. Keep the recorded workspace."
+      },
+      {
+        "start": 8.892216666666666,
+        "end": 11.044366666666667,
+        "name": "Favorite IDE headline",
+        "decision": "Supporting typography",
+        "note": "The line rises in reading order. Its last words are still fading as the first icons arrive."
+      },
+      {
+        "start": 10.9109,
+        "end": 12.645966666666666,
+        "name": "Staggered Icon Row Reveal",
+        "decision": "Built",
+        "note": "Icons rise into a centered row in groups of three, three and two, then lift away from left to right. Change the artwork, grouping, spacing or timing, or hold the completed row.",
+        "preview": "/components/staggered-icon-row-reveal/",
+        "pick": true,
+        "editorialUse": "Introduce supported editors in small groups before the next headline",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 12.645966666666666,
+        "end": 14.898216666666666,
+        "name": "Beyond the editor headline",
+        "decision": "Supporting typography",
+        "note": "After the row clears, a new line rises word by word on the same dark background."
+      },
+      {
+        "start": 14.898216666666666,
+        "end": 19.803116666666668,
+        "name": "Draft request and discussion",
+        "decision": "Product demo",
+        "note": "The user requests a draft, finds it in the list and opens the conversation."
+      },
+      {
+        "start": 19.803116666666668,
+        "end": 21.97195,
+        "name": "Delegate issues title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short chapter question.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 21.97195,
+        "end": 27.560866666666666,
+        "name": "Issue selection and assignment",
+        "decision": "Product demo",
+        "note": "The pointer selects issues and chooses an assignee from the menu."
+      },
+      {
+        "start": 27.560866666666666,
+        "end": 30.013316666666668,
+        "name": "Rolling Word Headline",
+        "decision": "Built",
+        "note": "The opening phrase rises and stays in place while plans, builds and tests roll upward in turn. The last word holds through the cut.",
+        "preview": "/components/rolling-word-headline/",
+        "pick": true,
+        "editorialUse": "Cycle through what a product does while keeping its name in place",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 30.013316666666668,
+        "end": 34.801433333333335,
+        "name": "Build checklist and review introduction",
+        "decision": "Product demo",
+        "note": "The pull request shows tasks completing before the review title."
+      },
+      {
+        "start": 34.801433333333335,
+        "end": 42.67596666666667,
+        "name": "Review and merge",
+        "decision": "Product demo",
+        "note": "The user opens the changed files, submits feedback and checks the merge result."
+      },
+      {
+        "start": 42.67596666666667,
+        "end": 46.89685,
+        "name": "Agent release claim and return flight",
+        "decision": "Context",
+        "note": "The icon returns after the headline. The opening flight is the standalone example."
+      },
+      {
+        "start": 46.89685,
+        "end": 50.2502,
+        "name": "Publisher and product signature",
+        "decision": "Skip",
+        "note": "The closing wordmark and site identify the source release."
+      }
+    ]
+  },
+  "56b9uHAcHYc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0,
+        "end": 7,
+        "name": "Browser on rails",
+        "decision": "Skip",
+        "note": "The toy train and browser mark establish this film’s recurring visual metaphor."
+      },
+      {
+        "start": 7,
+        "end": 10,
+        "name": "Browser toolbar to side panel",
+        "decision": "Skip",
+        "note": "The pointer opens a branded browser control before the greeting."
+      },
+      {
+        "start": 10,
+        "end": 13.7,
+        "name": "Open the assistant",
+        "decision": "Product demo",
+        "note": "The browser panel opens on the current page and offers a list of suggested questions."
+      },
+      {
+        "start": 13.7,
+        "end": 17.466666666666665,
+        "name": "Cinematic Typewriter",
+        "decision": "Built",
+        "note": "The camera pushes into the field and tracks the caret as the question grows.",
+        "preview": "/components/cinematic-typewriter/",
+        "pick": true,
+        "editorialUse": "Track the caret as someone types a question"
+      },
+      {
+        "start": 17.466666666666665,
+        "end": 19.633333333333333,
+        "name": "Greeting and Briefing Composer",
+        "decision": "Reuse",
+        "note": "The sent request moves into the conversation. Reuse the existing composer for this transition.",
+        "preview": "/components/greeting-and-briefing-composer/"
+      },
+      {
+        "start": 19.633333333333333,
+        "end": 22.033333333333335,
+        "name": "Masked Headline Behind Card",
+        "decision": "Built",
+        "note": "The first word rises from behind a shrinking chat card. The next word enters from below and slides behind the expanding card.",
+        "preview": "/components/masked-headline-behind-card/",
+        "pick": true,
+        "editorialUse": "Reveal a benefit above a product screenshot"
+      },
+      {
+        "start": 22.033333333333335,
+        "end": 26,
+        "name": "Recall previous interests",
+        "decision": "Product demo",
+        "note": "The chat shows interests from a previous session. Keep this specific answer with the browser recording."
+      },
+      {
+        "start": 26,
+        "end": 29.5,
+        "name": "Train and project document",
+        "decision": "Skip",
+        "note": "The carriage returns between demos. The live document supplies the context for the next request."
+      },
+      {
+        "start": 29.5,
+        "end": 29.9,
+        "name": "Attach tabs",
+        "decision": "Product demo",
+        "note": "The browser adds project documents to the prompt."
+      },
+      {
+        "start": 29.9,
+        "end": 35.2,
+        "name": "Cinematic Typewriter · Zoom Out",
+        "decision": "Built preset",
+        "note": "Pull back from the first few words to show the composer expanding as the request wraps onto three lines.",
+        "preview": "/components/cinematic-typewriter/?preset=zoom-out",
+        "pick": true
+      },
+      {
+        "start": 35.2,
+        "end": 39.9,
+        "name": "Generate the draft",
+        "decision": "Product demo",
+        "note": "The chat turns the request into an email with recipients and a subject."
+      },
+      {
+        "start": 39.9,
+        "end": 43.53333333333333,
+        "name": "Headline Action Insert · Draft",
+        "decision": "Built preset",
+        "note": "The panel contracts between two lines of type. The header changes, a Send pill rises into view and recipient details replace it after confirmation.",
+        "preview": "/components/headline-action-insert/?preset=draft",
+        "pick": true
+      },
+      {
+        "start": 39.9,
+        "end": 43.53333333333333,
+        "name": "Still blue gradient",
+        "decision": "Context",
+        "note": "The draft summary sits on a still white-to-pale-blue gradient (#cfdff9)."
+      },
+      {
+        "start": 43.53333333333333,
+        "end": 49.666666666666664,
+        "name": "Train and photo booth invitation",
+        "decision": "Skip",
+        "note": "The invitation and shopping example provide content for the next request."
+      },
+      {
+        "start": 49.666666666666664,
+        "end": 54.03333333333333,
+        "name": "Request a shared invitation",
+        "decision": "Product demo",
+        "note": "The composer sends an instruction with the invitation attached."
+      },
+      {
+        "start": 54.03333333333333,
+        "end": 56.56666666666667,
+        "name": "Headline Action Insert · Task started",
+        "decision": "Built preset",
+        "note": "The status strip shrinks as the words arrive above and below it.",
+        "preview": "/components/headline-action-insert/?preset=status",
+        "pick": true
+      },
+      {
+        "start": 56.56666666666667,
+        "end": 61.266666666666666,
+        "name": "Task history in the side panel",
+        "decision": "Product demo",
+        "note": "The browser lists the steps taken on the invitation. Keep the recorded result with the request."
+      },
+      {
+        "start": 61.266666666666666,
+        "end": 65.36666666666666,
+        "name": "Headline Action Insert",
+        "decision": "Built",
+        "note": "Two lines move apart. A dot expands past the final button width, settles and receives a click. The preview shows the overlay on a mint background.",
+        "preview": "/components/headline-action-insert/",
+        "pick": true,
+        "editorialUse": "Part a two-line invitation to reveal a registration button"
+      },
+      {
+        "start": 65.36666666666666,
+        "end": 67.36666666666666,
+        "name": "Return to the train",
+        "decision": "Context",
+        "note": "The full scene returns between the two titles."
+      },
+      {
+        "start": 67.36666666666666,
+        "end": 69.6,
+        "name": "Headline Action Insert · Trust",
+        "decision": "Built preset",
+        "note": "A shield settles between the two lines.",
+        "preview": "/components/headline-action-insert/?preset=trust",
+        "pick": true
+      },
+      {
+        "start": 67.36666666666666,
+        "end": 69.6,
+        "name": "Still green gradient",
+        "decision": "Context",
+        "note": "The trust claim sits on a still white-to-mint gradient (#ccecd1)."
+      },
+      {
+        "start": 69.6,
+        "end": 74.93333333333334,
+        "name": "Train and closing call to action",
+        "decision": "Skip",
+        "note": "The final line and browser-mark carriage resolve the opening motif. The moving background is the same staged product shot."
+      }
+    ]
+  },
+  "yyvVUEPSCu0": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.95,
+        "name": "Introducing Title",
+        "decision": "Built",
+        "note": "Introducing types in before the larger two-line name. The pointer curves up to the last letter and settles with a slight press.",
+        "preview": "/components/introducing-title/",
+        "pick": true,
+        "editorialUse": "Introduce a product before revealing its name and platform"
+      },
+      {
+        "start": 2.95,
+        "end": 5.666666666666667,
+        "name": "Pointer Tag Headline",
+        "decision": "Built",
+        "note": "The plus moves above the growing phrase, settles upright and shrinks under the click.",
+        "preview": "/components/pointer-tag-headline/",
+        "pick": true,
+        "editorialUse": "Call out a new collaborator with a pointer and an expanding invitation"
+      },
+      {
+        "start": 5.666666666666667,
+        "end": 7.85,
+        "name": "Sliding Profile Strip",
+        "decision": "Built",
+        "note": "Profile cards slow for reading, then accelerate. The default folded sky is still. Disable the backdrop to place the cards over footage.",
+        "preview": "/components/sliding-profile-strip/",
+        "pick": true,
+        "editorialUse": "Introduce a team by moving equally sized profile cards across the screen"
+      },
+      {
+        "start": 7.85,
+        "end": 10.283333333333333,
+        "name": "Lift and Type Headline",
+        "decision": "Built",
+        "note": "The first line lifts before the second line finishes typing.",
+        "preview": "/components/lift-and-type-headline/",
+        "pick": true,
+        "editorialUse": "Complete a claim by typing a second line beneath it"
+      },
+      {
+        "start": 10.283333333333333,
+        "end": 17.4,
+        "name": "Builder and brief",
+        "decision": "Product demo",
+        "note": "The user opens the builder and types a request. Keep the product session as footage."
+      },
+      {
+        "start": 17.4,
+        "end": 26.066666666666666,
+        "name": "Configure the agent profile",
+        "decision": "Product demo",
+        "note": "Keep the builder recording. The task label follows the pointer between controls and collapses into it before creation."
+      },
+      {
+        "start": 26.066666666666666,
+        "end": 27.75,
+        "name": "Create button",
+        "decision": "Product demo",
+        "note": "The user presses the button to create the configured agent."
+      },
+      {
+        "start": 27.75,
+        "end": 30.766666666666666,
+        "name": "Lift and Type Headline · Tools and context",
+        "decision": "Built preset",
+        "note": "Lead words arrive in sequence. The line lifts as the completion slides into place.",
+        "preview": "/components/lift-and-type-headline/?preset=tools",
+        "pick": true
+      },
+      {
+        "start": 30.766666666666666,
+        "end": 38.06666666666667,
+        "name": "Request and activity",
+        "decision": "Product demo",
+        "note": "The app sends a brief and reports the tools it uses."
+      },
+      {
+        "start": 38.06666666666667,
+        "end": 41.35,
+        "name": "Staggered Spinner Checklist",
+        "decision": "Built",
+        "note": "Spinners arrive in sequence. The arcs close and turn into checks from top to bottom.",
+        "preview": "/components/staggered-spinner-checklist/",
+        "pick": true,
+        "editorialUse": "Confirm the steps of a deployment or export in quick succession"
+      },
+      {
+        "start": 41.35,
+        "end": 42.85,
+        "name": "Completion Check Closeup",
+        "decision": "Built",
+        "note": "The ring closes beside “Done.” and turns green. The white check rotates upright as the result settles.",
+        "preview": "/components/completion-check-closeup/",
+        "pick": true,
+        "editorialUse": "Resolve an upload or sign-up with an enlarged spinning indicator and check"
+      },
+      {
+        "start": 42.85,
+        "end": 45.71666666666667,
+        "name": "Lift and Type Headline · Moving 24/7",
+        "decision": "Built preset",
+        "note": "The first line builds word by word, then lifts for the 24/7 claim.",
+        "preview": "/components/lift-and-type-headline/?preset=always",
+        "pick": true
+      },
+      {
+        "start": 45.71666666666667,
+        "end": 51.916666666666664,
+        "name": "Channel and linked issue",
+        "decision": "Product demo",
+        "note": "Keep the actual question, linked issue and answer in the channel recording."
+      },
+      {
+        "start": 51.916666666666664,
+        "end": 54.43333333333333,
+        "name": "Lift and Type Headline · Work done",
+        "decision": "Built preset",
+        "note": "The same lift introduces the short work claim.",
+        "preview": "/components/lift-and-type-headline/?preset=work",
+        "pick": true
+      },
+      {
+        "start": 54.43333333333333,
+        "end": 54.5,
+        "name": "Roster entrance",
+        "decision": "Context",
+        "note": "The first icon enters before the column settles."
+      },
+      {
+        "start": 54.5,
+        "end": 59.78333333333333,
+        "name": "Accelerating Icon Roster",
+        "decision": "Built",
+        "note": "Icon and label pairs settle at reading speed, then accelerate past the top.",
+        "preview": "/components/accelerating-icon-roster/",
+        "pick": true,
+        "editorialUse": "Introduce a team's service menu before rolling through its full range"
+      },
+      {
+        "start": 59.78333333333333,
+        "end": 65.18333333333334,
+        "name": "Lift and Type Headline · Team promise",
+        "decision": "Built preset",
+        "note": "A short introduction gives way to the headline. The verbs accumulate in three groups.",
+        "preview": "/components/lift-and-type-headline/?preset=promise",
+        "pick": true
+      },
+      {
+        "start": 65.18333333333334,
+        "end": 70.01666666666667,
+        "name": "Mark and availability",
+        "decision": "Skip",
+        "note": "The closing dot and custom brand mark lead into a product-specific availability notice."
+      }
+    ]
+  },
+  "3_OfReqFY5c": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0,
+        "end": 3.04,
+        "name": "Neon Title Trace",
+        "decision": "Built",
+        "note": "Sparks grow into a complete glowing outline. Cut on the flare to continue with the expanding echoes.",
+        "preview": "/components/neon-title-trace/",
+        "pick": true,
+        "editorialUse": "Draw a product name in sparks before a reveal"
+      },
+      {
+        "start": 3.04,
+        "end": 6.28,
+        "name": "Expanding Title Echoes",
+        "decision": "Built",
+        "note": "Successive colored outlines expand around a readable central title.",
+        "preview": "/components/expanding-title-echoes/",
+        "pick": true,
+        "editorialUse": "Send successive outlines of a release number toward the viewer"
+      },
+      {
+        "start": 6.28,
+        "end": 10.72,
+        "name": "Rack and palette headline",
+        "decision": "Context",
+        "note": "The rack enters over the opening graphics."
+      },
+      {
+        "start": 10.72,
+        "end": 12.64,
+        "name": "Stacked product claim",
+        "decision": "Context",
+        "note": "The copy lights up next to the product."
+      },
+      {
+        "start": 12.64,
+        "end": 12.72,
+        "name": "Caption pause",
+        "decision": "Context",
+        "note": "The rack stays in view as the first caption clears."
+      },
+      {
+        "start": 12.72,
+        "end": 14.84,
+        "name": "Second product claim",
+        "decision": "Context",
+        "note": "Another line-by-line reveal accompanies the rack."
+      },
+      {
+        "start": 14.84,
+        "end": 15.04,
+        "name": "Rack closeup",
+        "decision": "Context",
+        "note": "The control panel moves closer before the next caption."
+      },
+      {
+        "start": 15.04,
+        "end": 15.52,
+        "name": "Echo controls",
+        "decision": "Context",
+        "note": "Faint arcs carry over as the echo controls move into view."
+      },
+      {
+        "start": 15.52,
+        "end": 19.12,
+        "name": "Concentric Echo Rings",
+        "decision": "Built",
+        "note": "Blue and amber circles spread out on the left as green pulses rise on the right. The circles continue behind the rack and caption in the original shot.",
+        "preview": "/components/concentric-echo-rings/",
+        "pick": true,
+        "editorialUse": "Send pulses of colored light behind an audio product reveal"
+      },
+      {
+        "start": 19.12,
+        "end": 23,
+        "name": "Color worth repeating",
+        "decision": "Context",
+        "note": "The final word echoes behind the foreground copy."
+      },
+      {
+        "start": 23.0,
+        "end": 23.4,
+        "name": "Echo controls closeup",
+        "decision": "Skip",
+        "note": "The close crop illustrates a specific feedback control on this audio plug-in."
+      },
+      {
+        "start": 23.4,
+        "end": 27.28,
+        "name": "Centered feature text",
+        "decision": "Context",
+        "note": "Two lines of copy introduce the next control."
+      },
+      {
+        "start": 27.28,
+        "end": 28.16,
+        "name": "Feedback closeup",
+        "decision": "Skip",
+        "note": "The close crop illustrates a specific feedback control on this audio plug-in."
+      },
+      {
+        "start": 28.16,
+        "end": 31.88,
+        "name": "Grain controls",
+        "decision": "Product demo",
+        "note": "The plugin controls demonstrate the grain setting."
+      },
+      {
+        "start": 31.88,
+        "end": 39.84,
+        "name": "Codec demonstration",
+        "decision": "Context",
+        "note": "The demo breaks up the footage to illustrate the codec controls."
+      },
+      {
+        "start": 39.84,
+        "end": 48.16,
+        "name": "Varispeed and added modules",
+        "decision": "Skip",
+        "note": "The moving rack, frequency variables and custom control faces describe specific plug-in modules."
+      },
+      {
+        "start": 48.16,
+        "end": 54,
+        "name": "Feature list",
+        "decision": "Context",
+        "note": "Names of features roll by above the moving tracks."
+      },
+      {
+        "start": 49.28,
+        "end": 56.28,
+        "name": "Spectrum Track Backdrop",
+        "decision": "Built",
+        "note": "Colored lanes sweep into a tight bend and catch a flare. The background is complete from frame one.",
+        "preview": "/components/spectrum-track-backdrop/",
+        "pick": true,
+        "editorialUse": "Hold a product roadmap title over a fan of colored lanes"
+      },
+      {
+        "start": 54.0,
+        "end": 56.6,
+        "name": "Movable rack strips",
+        "decision": "Skip",
+        "note": "The screen moves the actual rack modules to demonstrate the new product behavior."
+      },
+      {
+        "start": 56.6,
+        "end": 69.92,
+        "name": "End card",
+        "decision": "Context",
+        "note": "The diagonal bands hold nearly still beneath the product name."
+      }
+    ]
+  },
+  "79U_ON0fCdc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.533333333333333,
+        "name": "Introducing Draft Mode",
+        "decision": "Skip",
+        "note": "A static italic teaser cuts directly to a two-line title. Neither card animates."
+      },
+      {
+        "start": 3.533333333333333,
+        "end": 59.0,
+        "name": "Draft Mode gallery",
+        "decision": "Product demo",
+        "note": "The app adds pending batches and sharpens results as each request completes. Trim the original session to show the gallery in use."
+      },
+      {
+        "start": 59.0,
+        "end": 60.266666666666666,
+        "name": "Gallery dissolve",
+        "decision": "Context",
+        "note": "The gallery fades into the ASCII field and the Midjourney wordmark appears."
+      },
+      {
+        "start": 60.266666666666666,
+        "end": 63.8,
+        "name": "ASCII Orbit Backdrop",
+        "decision": "Built",
+        "note": "Short lowercase words flicker across a deep blue field cut by fine scan lines. Narrow elliptical orbits part the text around a clear title box. The film adds its own dissolve and wordmark.",
+        "preview": "/components/ascii-orbit-backdrop/",
+        "pick": true,
+        "editorialUse": "Carry a short studio or tool wordmark over a shifting typographic field",
+        "closestMatch": "Signal Dot Field Headline"
+      }
+    ]
+  },
+  "GPUpvxQ-_NU": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.458333333333333,
+        "name": "Rising Release Title",
+        "decision": "Built",
+        "note": "The Webflow mark assembles in blue, shrinks and rises. The release title lifts word by word, expands and holds before the cut.",
+        "preview": "/components/rising-release-title/",
+        "pick": true,
+        "editorialUse": "Open a version announcement with a logo and a rising product name"
+      },
+      {
+        "start": 4.458333333333333,
+        "end": 6.541666666666667,
+        "name": "Two Line Title in Selection Bounds",
+        "decision": "Built",
+        "note": "The first word sharpens out of a blur inside a square hairline selection box. A second line arrives in a frosted box that softens the line above, then a blue chip and a glow at its lower right light up as the caption builds word by word.",
+        "preview": "/components/two-line-title-in-selection-bounds/",
+        "pick": true,
+        "editorialUse": "Open a chapter with a title that sharpens inside selection boxes, then lights its second line with a chip and glow",
+        "closestMatch": "Masked Text Reveal"
+      },
+      {
+        "start": 6.541666666666667,
+        "end": 8.041666666666666,
+        "name": "Tilted Preview Card Rise",
+        "decision": "Built",
+        "note": "A tilted design card rises out of a blur in 3D in front of a ghosted title and settles at its angle, under the chapter caption and badges. The film's prompt box then lands on top of it, so the card is an overlay that holds still for one.",
+        "preview": "/components/tilted-preview-card-rise/",
+        "pick": true,
+        "editorialUse": "Raise a tilted design preview card out of a blur to set up a build request",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 7.541666666666667,
+        "end": 12.125,
+        "name": "Prompt composer over the design card",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening over the design card."
+      },
+      {
+        "start": 12.125,
+        "end": 15.416666666666666,
+        "name": "Builder Opens and Builds the Nav",
+        "decision": "Built",
+        "note": "A hard cut into the site builder under a grey wash, a second cut as the hero lands, then a decelerating push toward the style panel. Under the Navbar selection the nav builds item by item, and a whip pan comes to rest on the logo.",
+        "preview": "/components/builder-opens-and-builds-nav/",
+        "pick": true,
+        "editorialUse": "Cut into a site builder and push in while the navigation builds under its selection",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 15.416666666666666,
+        "end": 17.916666666666668,
+        "name": "Heading Types in an Element Selection",
+        "decision": "Built",
+        "note": "The H1 chip and box land and the heading types itself with a caret. The camera glides down to a paragraph that types, then a green Signup Form box whose field and button rise in. It ends on the pose the next component starts from.",
+        "preview": "/components/heading-types-in-element-selection/",
+        "pick": true,
+        "editorialUse": "Type a heading, paragraph and form into place under element selection chips",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 17.916666666666668,
+        "end": 20.791666666666668,
+        "name": "Builder Pulls Back to the Finished Page",
+        "decision": "Built",
+        "note": "A decelerating pull-back from the form to the whole builder. A card is selected and turns into place, then the chrome slides away and the finished landing page settles full frame.",
+        "preview": "/components/builder-pulls-back-to-finished-page/",
+        "pick": true,
+        "editorialUse": "Pull back from the builder and settle on the finished landing page",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 20.791666666666668,
+        "end": 22.625,
+        "name": "Brand chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment repeats with a different qualifier."
+      },
+      {
+        "start": 22.625,
+        "end": 27.125,
+        "name": "Prompt composer with an attached file",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening with an attached file."
+      },
+      {
+        "start": 27.125,
+        "end": 28.5,
+        "name": "Template Slots Take Bindings",
+        "decision": "Built",
+        "note": "A hard cut to the builder, pushing in on a 3D tilt. The template's heading and paragraph slots pop in hatched grey, then turn into dashed binding outlines with a chip, and the image slot follows.",
+        "preview": "/components/template-slots-take-bindings/",
+        "pick": true,
+        "editorialUse": "Turn a template page's placeholder slots into dashed data bindings",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 28.5,
+        "end": 32.75,
+        "name": "CMS Item Editor Fills Its Fields",
+        "decision": "Built",
+        "note": "A CMS item editor fades in on the tilted builder and flies forward as the builder recedes. The bound heading and subtitle type with blue focus outlines, image fields slide in with Replace and Delete, and it pulls back into the builder.",
+        "preview": "/components/cms-item-editor-fills-fields/",
+        "pick": true,
+        "editorialUse": "Fill a collection item's fields and images in a floating CMS editor",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 32.75,
+        "end": 35.333333333333336,
+        "name": "Bound Page Reveal",
+        "decision": "Built",
+        "note": "At the cut the outgoing editor blurs away before anything rises. Then the bound page's light heading, subline, chips and phone-on-a-boulder arrive and settle. Which record fields fill the page comes from the bindings.",
+        "preview": "/components/bound-page-reveal/",
+        "pick": true,
+        "editorialUse": "Reveal a page whose heading, copy and button come from the bound record",
+        "closestMatch": "Source Files to Artifact Shelf"
+      },
+      {
+        "start": 35.333333333333336,
+        "end": 37.666666666666664,
+        "name": "Control chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment carries the site-history chapter."
+      },
+      {
+        "start": 37.666666666666664,
+        "end": 41.0,
+        "name": "Prompt composer docking below the answer",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening docking below the answer."
+      },
+      {
+        "start": 41,
+        "end": 42.333333333333336,
+        "name": "Pricing Page Swings In and Settles",
+        "decision": "Built",
+        "note": "The pricing page is fully opaque within four frames, rolled and pitched, and settles flat while scaling down. A zoom-out brings the nav in, then a focus pull softens the page so an answer can sit on it.",
+        "preview": "/components/pricing-page-swing-in/",
+        "pick": true,
+        "editorialUse": "Swing a pricing page into view in perspective and settle it behind an answer",
+        "closestMatch": "Agent Tool Activity Log"
+      },
+      {
+        "start": 42.333333333333336,
+        "end": 45.958333333333336,
+        "name": "Change Digest Rises Above the Prompt",
+        "decision": "Built",
+        "note": "It opens on the docked prompt, exactly where the composer's dock exit ends. Answer lines rise above it with check icons and bold names, one for each change to that page inside the date window. Older lines ghost, and a closing line ends the stack.",
+        "preview": "/components/change-digest-above-prompt/",
+        "pick": true,
+        "editorialUse": "Stack the changes made to a page in a date window above the prompt that asked for them",
+        "closestMatch": "Agent Tool Activity Log"
+      },
+      {
+        "start": 45.958333333333336,
+        "end": 47.916666666666664,
+        "name": "Search visibility chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment introduces the search scene."
+      },
+      {
+        "start": 47.916666666666664,
+        "end": 52.166666666666664,
+        "name": "Prompt composer lifting away before the page grid",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening lifting away before the page grid."
+      },
+      {
+        "start": 52.166666666666664,
+        "end": 53.291666666666664,
+        "name": "Pull Back Over a Grid of Site Pages",
+        "decision": "Built",
+        "note": "A 2 x 2 grid of readable site pages arrives from a blur at about 1.8x and pulls back with deceleration, then holds.",
+        "preview": "/components/site-page-grid-pull-back/",
+        "pick": true,
+        "editorialUse": "Pull back over a grid of a site's pages to show the whole site at once",
+        "closestMatch": "Website Showcase Grid"
+      },
+      {
+        "start": 53.291666666666664,
+        "end": 54.916666666666664,
+        "name": "SEO Panel Updates Its Search Preview",
+        "decision": "Built",
+        "note": "A shadowed SEO panel slides in front of a fanned deck of copies over the dimmed page grid. The title tag and meta description are erased and retyped, and the white search preview follows.",
+        "preview": "/components/seo-panel-search-preview/",
+        "pick": true,
+        "editorialUse": "Retype a page's title tag and meta description while its search result preview updates",
+        "closestMatch": "Website Showcase Grid"
+      },
+      {
+        "start": 54.916666666666664,
+        "end": 56.5,
+        "name": "Collaboration chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment introduces the team request."
+      },
+      {
+        "start": 56.5,
+        "end": 60.0,
+        "name": "Prompt composer in the chat style",
+        "decision": "Reuse",
+        "note": "The shared Prompt Composer Lands and Types component covers this opening in the chat style."
+      },
+      {
+        "start": 60,
+        "end": 66.375,
+        "name": "Team Thread Rises Above a Reply Box",
+        "decision": "Built",
+        "note": "The editor falls into a heavy blur as a frosted reply box docks at the bottom. The page's matching comments rise one by one with avatar, author, time and wrapped text, the bot replies, and a follow-up types.",
+        "preview": "/components/team-thread-above-reply-box/",
+        "pick": true,
+        "editorialUse": "Bring a page's matching comments into a team chat thread above a reply box",
+        "closestMatch": "Document Summary and Status"
+      },
+      {
+        "start": 66.375,
+        "end": 68.375,
+        "name": "Performance chapter",
+        "decision": "Reuse",
+        "note": "The opening title treatment leads into the performance question."
+      },
+      {
+        "start": 68.375,
+        "end": 72.20833333333333,
+        "name": "Prompt Composer Lands and Types",
+        "decision": "Built",
+        "note": "The white composer scales in with a slight overshoot over a ghosted title, and its send button warms from a waveform to the arrow as the request types. Variants: lift away, dock below, chat toolbar, attached file. It stands in for the film's six chapter openings.",
+        "preview": "/components/prompt-composer-lands-and-types/",
+        "pick": true,
+        "editorialUse": "Land a prompt over a dimmed chapter title and type the request before the product answers",
+        "closestMatch": "Prompt to Layered App"
+      },
+      {
+        "start": 71.5,
+        "end": 74.66666666666667,
+        "name": "Analytics Dashboard Swing In",
+        "decision": "Built",
+        "note": "The dashboard swings up tilted while totals count up and the area chart morphs into the data. The camera pulls back as the side cards slide in, and it holds sharp on the pose the answer bubbles open on.",
+        "preview": "/components/analytics-dashboard-swing-in/",
+        "pick": true,
+        "editorialUse": "Swing an analytics dashboard into view as totals count up and the period chart draws",
+        "closestMatch": "Analytics Dashboard Reveal"
+      },
+      {
+        "start": 74.04166666666667,
+        "end": 79.58333333333333,
+        "name": "Answer Bubbles Over Focus Pull",
+        "decision": "Built",
+        "note": "It opens on the settled dashboard, pushes in and pulls focus, then white bubbles rise as dark frosted glass and clear to white, handing over one to the next. The first states the period-over-period change worked out from the data.",
+        "preview": "/components/answer-bubbles-over-focus-pull/",
+        "pick": true,
+        "editorialUse": "Answer a performance question in bubbles over a blurred dashboard, with the change worked out from the data",
+        "closestMatch": "Analytics Dashboard Reveal"
+      },
+      {
+        "start": 79.58333333333333,
+        "end": 82.08333333333333,
+        "name": "Closing chapter line",
+        "decision": "Reuse",
+        "note": "The two-line selection bounds treatment closes the feature chapters with a different phrase."
+      },
+      {
+        "start": 82.08333333333333,
+        "end": 86.58333333333333,
+        "name": "Publisher lockup",
+        "decision": "Skip",
+        "note": "The final animation resolves to the publisher wordmark."
+      }
+    ]
+  },
+  "Gy1jSeSzAhk": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 11.25,
+        "name": "App Strip to Add",
+        "decision": "Built",
+        "note": "The integration strip bends into an orbit. A click scatters fine marks and the chosen tile grows through the button.",
+        "preview": "/components/app-strip-to-add/",
+        "pick": true,
+        "editorialUse": "Demonstrate connecting one tool from a collection of available integrations",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 11.25,
+        "end": 13.541666666666666,
+        "name": "Tile to Workspace",
+        "decision": "Built",
+        "note": "The selected badge slides away as the document and conversation open behind it.",
+        "preview": "/components/tile-to-workspace/",
+        "pick": true,
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 13.541666666666666,
+        "end": 22.375,
+        "name": "Document Summary and Status",
+        "decision": "Built",
+        "note": "A request becomes a live summary. The author caret wraps across lines, existing fields move down and the reviewer selects a status.",
+        "preview": "/components/document-summary-and-status/",
+        "pick": true,
+        "editorialUse": "Show an assistant inserting a project summary before a reviewer changes the document status",
+        "closestMatch": "Connection Approval Sequence"
+      },
+      {
+        "start": 22.375,
+        "end": 23.583333333333332,
+        "name": "Tile to Workspace · Return to strip",
+        "decision": "Built",
+        "note": "The document folds shut behind the service badge as the neighboring tiles arrive.",
+        "preview": "/components/tile-to-workspace/?preset=return",
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 23.583333333333332,
+        "end": 26.0,
+        "name": "Tile to Workspace · Open photo",
+        "decision": "Built",
+        "note": "The row slides to the next app. The badge peels back to reveal the photo and its request.",
+        "preview": "/components/tile-to-workspace/?preset=photo",
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Design Review Prompt"
+      },
+      {
+        "start": 26.0,
+        "end": 28.416666666666668,
+        "name": "Photo tool response",
+        "decision": "Skip",
+        "note": "The upload and tool-specific reply explain this photograph. The handoff into the effect controls begins in the next cut."
+      },
+      {
+        "start": 28.416666666666668,
+        "end": 31.875,
+        "name": "Dither Size Scrub",
+        "decision": "Built",
+        "note": "The reply cuts to the editor. The pointer stays on the slider as the print resolves from size 14 to 2.",
+        "preview": "/components/dither-size-scrub/",
+        "pick": true,
+        "editorialUse": "Show how dot spacing changes the finish of a portrait or print proof",
+        "closestMatch": "Live Hue Picker"
+      },
+      {
+        "start": 31.875,
+        "end": 34.75,
+        "name": "Workspace Carousel",
+        "decision": "Built",
+        "note": "The editor pulls back, slides past the incoming workspace and gives the drawing the full frame.",
+        "preview": "/components/workspace-carousel/",
+        "pick": true,
+        "editorialUse": "Pull back from one editor, slide to another and push in on the new document",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 34.75,
+        "end": 36.083333333333336,
+        "name": "Workplace plan hold",
+        "decision": "Skip",
+        "note": "The existing preview stays open for reading. The next reusable action begins when the view cuts to the composer."
+      },
+      {
+        "start": 36.083333333333336,
+        "end": 41.041666666666664,
+        "name": "Document Summary and Status · Multiline request",
+        "decision": "Built",
+        "note": "The composer grows upward as the request wraps, then the camera drops away from the field.",
+        "preview": "/components/document-summary-and-status/?preset=multiline",
+        "editorialUse": "Show an assistant inserting a project summary before a reviewer changes the document status",
+        "closestMatch": "Launch Monitoring Prompt"
+      },
+      {
+        "start": 41.041666666666664,
+        "end": 43.875,
+        "name": "Agent Progress Line",
+        "decision": "Built",
+        "note": "A status line drops in beside a four-dot spinner. Progress updates replace one another under a passing shimmer while the elapsed timer counts up.",
+        "preview": "/components/agent-progress-line/",
+        "pick": true,
+        "editorialUse": "Show an agent working through a task with short status updates and an elapsed timer",
+        "closestMatch": "Assistant Status Bubble"
+      },
+      {
+        "start": 43.875,
+        "end": 47.708333333333336,
+        "name": "Revision Sheet Highlights",
+        "decision": "Built",
+        "note": "An isometric drawing opens beside the chat. Yellow revisions appear with the room schedule and a written change report.",
+        "preview": "/components/revision-sheet-highlights/",
+        "pick": true,
+        "editorialUse": "Present a board proof with the revised regions and a corresponding list of changes",
+        "closestMatch": "Timecoded Review Comment Pins"
+      },
+      {
+        "start": 47.708333333333336,
+        "end": 52.291666666666664,
+        "name": "Tile to Workspace · Fold sheet and sweep",
+        "decision": "Built",
+        "note": "The annotated sheet folds into its service tile. The strip accelerates left and overlaps the headline for ten frames.",
+        "preview": "/components/tile-to-workspace/?preset=sheet",
+        "editorialUse": "Open a service icon into a live workspace and fold the workspace back into an app strip",
+        "closestMatch": "Orbiting Integration Icons"
+      },
+      {
+        "start": 51.875,
+        "end": 56.666666666666664,
+        "name": "Selected Verb Headline",
+        "decision": "Built",
+        "note": "The verbs roll within the selection while the suffix holds still. The pointer leaves, then the sentence erases in reading order.",
+        "preview": "/components/selected-verb-headline/",
+        "pick": true,
+        "editorialUse": "Cycle through audience actions while keeping the rest of a campaign headline readable",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 56.666666666666664,
+        "end": 60.125,
+        "name": "Symbol to Wordmark",
+        "decision": "Built",
+        "note": "The dot grows into a symbol and opens space for the name. The preview trims 29 frames of the closing hold.",
+        "preview": "/components/symbol-to-wordmark/",
+        "pick": true,
+        "editorialUse": "Grow a brand symbol and slide it aside to reveal a centered wordmark",
+        "closestMatch": "Rising Release Title"
+      }
+    ]
+  },
+  "YUYeHMsqbmY": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.416666666666666,
+        "name": "Call Grid Admits Assistant",
+        "decision": "Built",
+        "note": "Live-camera and avatar tiles change positions as the call grows. The newest tile becomes a close-up greeting.",
+        "preview": "/components/call-grid-admits-assistant/",
+        "pick": true,
+        "editorialUse": "Introduce a travel assistant into an existing planning call",
+        "closestMatch": "Team Directory Carousel"
+      },
+      {
+        "start": 9.416666666666666,
+        "end": 14.791666666666666,
+        "name": "Voice Request Title",
+        "decision": "Built",
+        "note": "A spoken request types into a card while its waveform settles into four dots. A reply snaps in opposite the title before the camera pushes in.",
+        "preview": "/components/voice-request-title/",
+        "pick": true,
+        "editorialUse": "Introduce a voice assistant by pairing a spoken request with the answer it generates",
+        "closestMatch": "Unread Question Inbox Stack"
+      },
+      {
+        "start": 14.791666666666666,
+        "end": 17.625,
+        "name": "Looping Stroke Status Mark",
+        "decision": "Built",
+        "note": "Inside the assistant’s tile, a looping stroke keeps travelling across the disc while the status changes. The stroke wipes away and a pixelated circle opens into the board.",
+        "preview": "/components/looping-stroke-status-mark/",
+        "pick": true,
+        "editorialUse": "Show a workshop tool preparing a board before its contents appear",
+        "closestMatch": "Call Label to Voice Waveform"
+      },
+      {
+        "start": 17.625,
+        "end": 18.416666666666668,
+        "name": "Board headline arrival",
+        "decision": "Skip",
+        "note": "The disc becomes the assistant’s cursor while the board headline sets. Brainstorm to Ranked Board opens on the finished headline."
+      },
+      {
+        "start": 18.416666666666668,
+        "end": 39.25,
+        "name": "Brainstorm to Ranked Board",
+        "decision": "Built",
+        "note": "Collaborator pointers cross the board as notes arrive. A spoken request and an organizing indicator lead into the ranked columns and voting.",
+        "preview": "/components/brainstorm-to-ranked-board/",
+        "pick": true,
+        "editorialUse": "Turn workshop ideas into ranked columns while preserving the identity of individual notes",
+        "closestMatch": "Automated Kanban Triage"
+      },
+      {
+        "start": 29.541666666666668,
+        "end": 31.541666666666668,
+        "name": "Sorting status close-up",
+        "decision": "Reuse",
+        "note": "Brainstorm to Ranked Board includes this shot: the assistant tile from Looping Stroke Status Mark, with the stroke drawing on before it loops.",
+        "preview": "/components/looping-stroke-status-mark/"
+      },
+      {
+        "start": 39.25,
+        "end": 47.375,
+        "name": "Meeting chat and decision",
+        "decision": "Reuse",
+        "note": "Scrolling Social Comment Feed covers successive short replies on the dark background.",
+        "preview": "/components/scrolling-social-comment-feed/"
+      },
+      {
+        "start": 47.375,
+        "end": 52.041666666666664,
+        "name": "Meeting Notes to Workback Plan",
+        "decision": "Built",
+        "note": "An assistant cursor types the next-steps heading and a glowing card opens beneath it. Task lengths, start dates, owners and dependency elbows come from the replacement data.",
+        "preview": "/components/meeting-notes-to-workback-plan/",
+        "pick": true,
+        "editorialUse": "Translate a survey meeting recap into an owner-by-owner two-week field schedule",
+        "closestMatch": "Checks to Timeline"
+      },
+      {
+        "start": 52.041666666666664,
+        "end": 59.083333333333336,
+        "name": "Selected verb closing headline",
+        "decision": "Reuse",
+        "note": "The collaborator preset of Selected Verb Headline adds a named selection, four timed verbs and a second cursor with typing dots.",
+        "preview": "https://media.betterframes.dev/component-previews/selected-verb-headline--collaborator.d31d3f69ae8a750bec2b.mp4"
+      },
+      {
+        "start": 59.083333333333336,
+        "end": 62.541666666666664,
+        "name": "Brand signature",
+        "decision": "Skip",
+        "note": "The final mark and word are the product lockup."
+      }
+    ]
+  },
+  "SaVTePqaPeM": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0,
+        "end": 4.833333333333333,
+        "name": "Mention Picker to Send",
+        "decision": "Built",
+        "note": "The roster filters against the typed handle. The selected name moves into the message as a highlighted token.",
+        "preview": "/components/mention-picker-to-send/",
+        "pick": true,
+        "editorialUse": "Show a project coordinator selecting the right specialist before sending a request",
+        "closestMatch": "App Launcher Search Results"
+      },
+      {
+        "start": 4.833333333333333,
+        "end": 9.566666666666666,
+        "name": "Posted request and list attachment",
+        "decision": "Skip",
+        "note": "Keep the posted request and attachment in the product recording."
+      },
+      {
+        "start": 9.566666666666666,
+        "end": 21.633333333333333,
+        "name": "Threaded Request Correction",
+        "decision": "Built",
+        "note": "The reply count brings a working thread in beside the parent. The second participant changes the request before the assistant seeks approval.",
+        "preview": "/components/threaded-request-correction/",
+        "pick": true,
+        "editorialUse": "Explain how a curator can correct a labeling brief inside an active thread",
+        "closestMatch": "Agent Onboarding Chat"
+      },
+      {
+        "start": 21.633333333333333,
+        "end": 31.7,
+        "name": "Follow-up task and results message",
+        "decision": "Skip",
+        "note": "The follow-up and results are ordinary product interactions. Keep them in the recording."
+      },
+      {
+        "start": 31.7,
+        "end": 39.3,
+        "name": "Reaction to Review Receipt",
+        "decision": "Built",
+        "note": "The reaction count persists across the cutaway to the review, the scroll to its checks, and the return to chat.",
+        "preview": "/components/reaction-to-review-receipt/",
+        "pick": true,
+        "editorialUse": "Take a viewer from a teammate’s reaction to a checked production proof and back to the same conversation",
+        "closestMatch": "Creative Approval Card"
+      },
+      {
+        "start": 39.3,
+        "end": 39.63333333333333,
+        "name": "Workspace hold",
+        "decision": "Skip",
+        "note": "The existing workspace holds before the pullback."
+      },
+      {
+        "start": 39.63333333333333,
+        "end": 41.4,
+        "name": "Notification Focus Switch",
+        "decision": "Built",
+        "note": "The camera pulls back as a badged icon rises. A second view slides in before the camera pushes toward the next detail.",
+        "preview": "/components/notification-focus-switch/",
+        "pick": true,
+        "editorialUse": "Switch from a project recording to a design review when a notification arrives",
+        "closestMatch": "Workspace Carousel"
+      },
+      {
+        "start": 41.4,
+        "end": 50.9,
+        "name": "Further examples in message threads",
+        "decision": "Skip",
+        "note": "Keep these examples in the recording. Their value comes from the individual requests and results."
+      },
+      {
+        "start": 50.9,
+        "end": 58.166666666666664,
+        "name": "Mention Verb Sendoff",
+        "decision": "Built",
+        "note": "A second mention search locks in the recipient. Verbs turn over beside the token until a click clears the composer and reveals the garden.",
+        "preview": "/components/mention-verb-sendoff/",
+        "pick": true,
+        "editorialUse": "Close a gallery film by cycling through tasks its assistant can perform",
+        "closestMatch": "Accelerating Phrase Headline"
+      },
+      {
+        "start": 58.166666666666664,
+        "end": 58.5,
+        "name": "Garden hold",
+        "decision": "Skip",
+        "note": "Hold the existing garden after the composer clears."
+      }
+    ]
+  },
+  "XM7bvYF7Kyk": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0,
+        "end": 5.266666666666667,
+        "name": "Expanding Window Reveal",
+        "decision": "Built",
+        "note": "The rounded aperture races ahead of the slow desktop push. Replace the chat footage and both moves remain.",
+        "preview": "/components/expanding-window-reveal/",
+        "pick": true,
+        "editorialUse": "Reveal a desktop recording through a rounded aperture that grows faster than the screen inside it",
+        "closestMatch": "Thumbnail to Fullscreen Transition"
+      },
+      {
+        "start": 5.266666666666667,
+        "end": 6.933333333333334,
+        "name": "Editing a reply",
+        "decision": "Skip",
+        "note": "The cursor moves inside a captured email. The cut and deletion carry the story. Keep the recording."
+      },
+      {
+        "start": 6.933333333333334,
+        "end": 7.933333333333334,
+        "name": "Asking for help",
+        "decision": "Skip",
+        "note": "The question depends on the specific assistant thread. The switch is a straight cut."
+      },
+      {
+        "start": 7.933333333333334,
+        "end": 8.833333333333334,
+        "name": "Rewriting the message",
+        "decision": "Skip",
+        "note": "The long paragraph replaces the short reply in a hard cut. Record the actual text edit."
+      },
+      {
+        "start": 8.833333333333334,
+        "end": 9.966666666666667,
+        "name": "Returning to the assistant",
+        "decision": "Skip",
+        "note": "An ordinary follow-up in the same thread. Preserve the capture and its cursor."
+      },
+      {
+        "start": 9.966666666666667,
+        "end": 11.566666666666666,
+        "name": "Waiting on the empty email",
+        "decision": "Skip",
+        "note": "The hold depends on the missing reply. Only the insertion point blinks."
+      },
+      {
+        "start": 11.566666666666666,
+        "end": 12.833333333333334,
+        "name": "Why?",
+        "decision": "Skip",
+        "note": "A short opacity fade on a centered question. Its purpose comes from the narration and pause."
+      },
+      {
+        "start": 12.833333333333334,
+        "end": 16.566666666666666,
+        "name": "Pressed Key to Listening Capsule",
+        "decision": "Built",
+        "note": "The shortcut and mail split apart. The camera dives past Send to four dots, then the live waveform. The last 25 frames overlap the next shot.",
+        "preview": "/components/pressed-key-to-listening-capsule/",
+        "pick": true,
+        "editorialUse": "Show a single physical shortcut arming a separate listening indicator",
+        "closestMatch": "Hold to Record a Field Memo"
+      },
+      {
+        "start": 15.733333333333333,
+        "end": 22.1,
+        "name": "Raw Speech to Polished Writing",
+        "decision": "Built",
+        "note": "Read the hesitation in the transcript, then watch only the polished reply appear. Supply an independent draft or omit the greeting and signature.",
+        "preview": "/components/dictated-fragments-to-reply-draft/",
+        "pick": true,
+        "editorialUse": "Turn a hesitant voice note into a polished email or unsigned update",
+        "closestMatch": "Context to Draft"
+      },
+      {
+        "start": 22.1,
+        "end": 28.233333333333334,
+        "name": "Spoken Self-Correction",
+        "decision": "Built",
+        "note": "Both proposals appear in the transcript. Only the revision reaches the composer. Change the suffix to correct a quantity or destination.",
+        "preview": "/components/spoken-correction-to-chat-draft/",
+        "pick": true,
+        "editorialUse": "Correct a destination or quantity mid-sentence and keep only the revision in the draft",
+        "closestMatch": "Inline Letter Edit"
+      },
+      {
+        "start": 22.433333333333334,
+        "end": 28.1,
+        "name": "Live Transcript Overlay",
+        "decision": "Built",
+        "note": "Watch the transcript below the chat, then the change from waveform to dots. The standalone overlay centers these elements at twice the size. Set y to 670 and scale to 1 for the original placement.",
+        "preview": "/components/live-transcript-overlay/",
+        "pick": true,
+        "editorialUse": "Show speech becoming text over a recording of a scheduling app or code editor",
+        "closestMatch": "Voice Request Title"
+      },
+      {
+        "start": 28.233333333333334,
+        "end": 38.86666666666667,
+        "name": "Speech to Structured Content",
+        "decision": "Built",
+        "note": "The spoken ordinals disappear as the heading and items arrive. Try numbered steps or a checklist with a different stagger.",
+        "preview": "/components/spoken-ordinals-to-agenda-bullets/",
+        "pick": true,
+        "editorialUse": "Turn a spoken plan into bullets, numbered steps or a checklist",
+        "closestMatch": "Phased Task Checklist"
+      },
+      {
+        "start": 38.86666666666667,
+        "end": 39.06666666666667,
+        "name": "Dissolve into plum",
+        "decision": "Skip",
+        "note": "Six frames dissolve the document into the closing title. Use a standard crossfade."
+      },
+      {
+        "start": 39.06666666666667,
+        "end": 46.5,
+        "name": "Listening Capsule Signoff",
+        "decision": "Built",
+        "note": "The waveform slides to recenter three lines of different widths. Words leave in sequence and the small offer badge fades in last.",
+        "preview": "/components/listening-capsule-signoff/",
+        "pick": true,
+        "editorialUse": "Carry a voice indicator through a product name, promise and closing line",
+        "closestMatch": "Word-by-Word Headline Reveal"
+      }
+    ]
+  },
+  "YewAJPawE7I": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.291666666666667,
+        "name": "Typed Title to Tool Row",
+        "decision": "Built",
+        "note": "The ring grows two short strokes, then a third. Follow the marks as they clear from right to left while the next heading enters.",
+        "preview": "/components/typed-title-to-tool-row/",
+        "pick": true,
+        "editorialUse": "Turn a product name into a row of the tools included in a release"
+      },
+      {
+        "start": 5.083333333333333,
+        "end": 9.833333333333334,
+        "name": "Collaborative Title Assembly",
+        "decision": "Built",
+        "note": "Two angled selections straighten into one title. A teammate replies and moves above it.",
+        "preview": "/components/collaborative-title-assembly/",
+        "pick": true,
+        "editorialUse": "Show two teammates assembling a chapter title together"
+      },
+      {
+        "start": 9.833333333333334,
+        "end": 14.916666666666666,
+        "name": "Ask for a launch timeline",
+        "decision": "Skip",
+        "note": "Keep the cursor, command menu and request together as a recording of the actual whiteboard workflow."
+      },
+      {
+        "start": 14.916666666666666,
+        "end": 22.458333333333332,
+        "name": "Illustrated Milestone Path",
+        "decision": "Built",
+        "note": "Follow the pointer as it draws the schedule. The pullback reveals the illustrated steps and collaborators.",
+        "preview": "/components/illustrated-milestone-path/",
+        "pick": true,
+        "editorialUse": "Lay out the steps of a print launch on a shared timeline"
+      },
+      {
+        "start": 22.458333333333332,
+        "end": 23.958333333333332,
+        "name": "Introduce the spreadsheet",
+        "decision": "Skip",
+        "note": "The outgoing board slides away to reveal a chapter title. Keep this short transition in the edit."
+      },
+      {
+        "start": 23.958333333333332,
+        "end": 27.291666666666668,
+        "name": "Request a forecast from historical data",
+        "decision": "Skip",
+        "note": "Record the real request and reply so viewers can see which source tab to reference."
+      },
+      {
+        "start": 27.291666666666668,
+        "end": 32.541666666666664,
+        "name": "Historical Rows to Forecast Sheet",
+        "decision": "Built",
+        "note": "Watch the reading indicator in the chat. The sheet slides across, the formula types in and values count up in a wave as two reviewers move between cells.",
+        "preview": "/components/historical-rows-to-forecast-sheet/",
+        "pick": true,
+        "editorialUse": "Project next season’s orders from past sales and individual growth rates"
+      },
+      {
+        "start": 32.541666666666664,
+        "end": 33.875,
+        "name": "Introduce the data chapter",
+        "decision": "Skip",
+        "note": "A second lateral handoff carries the worksheet into the sharing chapter."
+      },
+      {
+        "start": 33.875,
+        "end": 36.75,
+        "name": "Populate a dashboard",
+        "decision": "Skip",
+        "note": "Keep the live dashboard recording and its real data. The next component takes over at the design action."
+      },
+      {
+        "start": 36.75,
+        "end": 44.25,
+        "name": "Dashboard to Scrolling Data Story",
+        "decision": "Built",
+        "note": "Follow the format choice into the cover, then scroll from edition rankings to the cumulative comparison.",
+        "preview": "/components/dashboard-to-scrolling-data-story/",
+        "pick": true,
+        "editorialUse": "Turn a dashboard into a report that explains the leading edition and the change in sales"
+      },
+      {
+        "start": 44.25,
+        "end": 46.083333333333336,
+        "name": "Invite teammates and publish",
+        "decision": "Skip",
+        "note": "Keep the actual permission choices and publish confirmation in the product recording."
+      },
+      {
+        "start": 46.083333333333336,
+        "end": 48.125,
+        "name": "Fly through connected tools",
+        "decision": "Candidate",
+        "note": "A depth pass through a field of logos could introduce another ecosystem. The flying marks need their own motion review."
+      },
+      {
+        "start": 48.125,
+        "end": 54.458333333333336,
+        "name": "Collaborative Verb Headline",
+        "decision": "Built",
+        "note": "Plan, Build, Share and Work replace one another under a selection. The original pointer leaves as teammates arrive. This is a preset of Selected Verb Headline.",
+        "preview": "/components/selected-verb-headline/?preset=collaborative",
+        "pick": true,
+        "editorialUse": "Turn a sequence of product benefits into one closing promise."
+      },
+      {
+        "start": 51.916666666666664,
+        "end": 54.458333333333336,
+        "name": "Multiplayer Cursor Reactions",
+        "decision": "Built",
+        "note": "Four teammates add reactions over any headline or recording. Start this layer 91 frames after the collaborative headline at 24 fps to match the exit.",
+        "preview": "/components/multiplayer-cursor-reactions/",
+        "pick": true,
+        "editorialUse": "Show teammates responding to a shared decision."
+      },
+      {
+        "start": 54.458333333333336,
+        "end": 57.75,
+        "name": "Publisher sign-off",
+        "decision": "Skip",
+        "note": "The publisher’s own logo and wordmark close the film."
+      }
+    ]
+  },
+  "IypXvHej9eY": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0,
+        "end": 6.006,
+        "name": "Title to Browser Sketch",
+        "decision": "Built",
+        "note": "Three words lift into place. A pen draws the screen and pointer, then pulls the browser into the shot. Watch the small extension mark appear as the pointer leaves.",
+        "preview": "/components/title-to-browser-sketch/",
+        "pick": true,
+        "editorialUse": "Introduce a browser tool and lead directly into its demo",
+        "closestMatch": "Masked Text Reveal"
+      },
+      {
+        "start": 6.006,
+        "end": 11.011,
+        "name": "Browser Extension First Message",
+        "decision": "Built",
+        "note": "The pointer clicks a toolbar icon. The document slides aside, the camera follows the panel and the first request appears in one bubble.",
+        "preview": "/components/browser-extension-first-message/",
+        "pick": true,
+        "editorialUse": "Open a browser assistant beside a document and show the first request",
+        "closestMatch": "AI Prompt and Response"
+      },
+      {
+        "start": 11.011,
+        "end": 15.640624999999998,
+        "name": "Assistant acknowledges the brief",
+        "decision": "Reuse",
+        "note": "The response and first action follow the request. AI Prompt and Response covers this exchange.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 15.640624999999998,
+        "end": 20.02,
+        "name": "Read a document and summarize missing evidence",
+        "decision": "Reuse",
+        "note": "Document Summary and Status covers the visible read and source notes.",
+        "preview": "https://media.betterframes.dev/component-previews/document-summary-and-status.02f2ff86ad76db35c3c7.mp4"
+      },
+      {
+        "start": 20.02,
+        "end": 24.065708333333333,
+        "name": "Site Permission Scope Picker",
+        "decision": "Built",
+        "note": "The activity marker lifts as the permission card slides up. Ink circles the scope before the hand presses it. The browser pulls back as the card drops.",
+        "preview": "/components/site-permission-scope-picker/",
+        "pick": true,
+        "editorialUse": "Show which site and duration a reader authorizes before another workspace opens",
+        "closestMatch": "Connection Approval Sequence"
+      },
+      {
+        "start": 24.065708333333333,
+        "end": 34.576208333333334,
+        "name": "Search the inbox and open the matching invoice",
+        "decision": "Skip",
+        "note": "Keep the actual inbox query, search results and invoice navigation together so viewers can follow the evidence."
+      },
+      {
+        "start": 34.576208333333334,
+        "end": 35.702333333333335,
+        "name": "Invoice Amount Highlight",
+        "decision": "Built",
+        "note": "Ink circles the total. Use the editable invoice or place the pen stroke over your own recording. The cut back to the assistant belongs to the edit.",
+        "preview": "/components/invoice-amount-highlight/",
+        "pick": true,
+        "editorialUse": "Circle an invoice total or draw attention to a number in a screen recording",
+        "closestMatch": "Itemized Expense Receipt"
+      },
+      {
+        "start": 35.702333333333335,
+        "end": 42.00029166666667,
+        "name": "Receipts into Budget Rows",
+        "decision": "Built",
+        "note": "The assistant opens the sheet. Two missing costs fill in and a pen circles the updated balance. The standalone preview holds the result for an extra half second.",
+        "preview": "/components/receipts-into-budget-rows/",
+        "pick": true,
+        "editorialUse": "Carry amounts from vendor receipts to the right missing costs and calculate a remaining balance",
+        "closestMatch": "Research Ledger to Saved Report"
+      },
+      {
+        "start": 42.00029166666667,
+        "end": 46.671625,
+        "name": "Return from the cost sheet to draft a summary",
+        "decision": "Skip",
+        "note": "The camera pulls back to the assistant and the browser returns to mail. Keep this navigation in the edit."
+      },
+      {
+        "start": 46.671625,
+        "end": 57.39066666666666,
+        "name": "Reviewed Ledger to Sent Update",
+        "decision": "Built",
+        "note": "The composer rises over the inbox. Ink follows the address, subject and pasted paragraphs. A hand reviews the figures and presses Send. An incomplete or unapproved draft stays open.",
+        "preview": "/components/reviewed-ledger-to-sent-update/",
+        "pick": true,
+        "editorialUse": "Turn a reconciled event budget into a reviewed message for the organizing team",
+        "closestMatch": "Context to Draft"
+      },
+      {
+        "start": 57.39066666666666,
+        "end": 60.518791666666665,
+        "name": "See the returned inbox and completion",
+        "decision": "Skip",
+        "note": "The returned inbox and the completion message confirm this particular action. Keep them with the recording."
+      },
+      {
+        "start": 60.518791666666665,
+        "end": 74.074,
+        "name": "Reveal three browser safeguards",
+        "decision": "Skip",
+        "note": "The three illustrated safeguards explain this extension’s specific controls. Keep the illustrations and their labels in the film."
+      },
+      {
+        "start": 74.074,
+        "end": 78.91216666666666,
+        "name": "Publisher signature",
+        "decision": "Skip",
+        "note": "The closing emblem and wordmark are publisher identity artwork."
+      }
+    ]
+  },
+  "Z9k5oI3Paoc": {
+    "fps": 30,
+    "objective": "Business owners want people to find accurate information about their shop and products when they ask ChatGPT. The film invites owners to claim their business, shows how a listing and product data shape a shopper’s answer, and uses discovery metrics to show owners what to improve.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 0.03333333333333333,
+        "name": "White opening frame",
+        "decision": "Skip",
+        "note": "The first frame is blank. Start the title at frame one when the first line appears."
+      },
+      {
+        "start": 0.03333333333333333,
+        "end": 1.5333333333333334,
+        "name": "Orbiting Product Title",
+        "decision": "Built",
+        "note": "The lead lifts before the second line types in. Seven objects turn toward the words, bringing different kinds of shop into the announcement.",
+        "preview": "/components/orbiting-product-title/",
+        "pick": true,
+        "editorialUse": "Announce a marketplace with a ring of products",
+        "closestMatch": "Typed Title to Tool Row"
+      },
+      {
+        "start": 1.5,
+        "end": 3.4,
+        "name": "Rolling Name Insert",
+        "decision": "Built",
+        "note": "The title opens a slot for a moving list of businesses and closes around one shop. Use the shared title pose at the join.",
+        "preview": "/components/rolling-name-insert/",
+        "pick": true,
+        "editorialUse": "Spotlight one partner in a launch lineup",
+        "closestMatch": "Rolling Word Slot"
+      },
+      {
+        "start": 3.4,
+        "end": 5.1,
+        "name": "From name to business profile",
+        "decision": "Skip",
+        "note": "The selected name changes weight and crosses into the banner. Its position follows this specific listing and its contact rows. Keep that edit in the recording."
+      },
+      {
+        "start": 5.1,
+        "end": 8.166666666666666,
+        "name": "Business Listing to Claim Receipt",
+        "decision": "Built",
+        "note": "Follow the blue pointer as the listing lifts and the receipt takes its place. The badge checks off the claim before the ripple fades.",
+        "preview": "/components/business-listing-to-claim-receipt/",
+        "pick": true,
+        "editorialUse": "Verify ownership of a storefront or creator profile",
+        "closestMatch": "Checkout Confirmation Card"
+      },
+      {
+        "start": 8.166666666666666,
+        "end": 10.133333333333333,
+        "name": "Two Beat Typed Heading",
+        "decision": "Built",
+        "note": "The benefit lands in two word beats and an irregular typing burst. The following upward move belongs to the cut into settings.",
+        "preview": "/components/two-beat-typed-heading/",
+        "pick": true,
+        "editorialUse": "Introduce a benefit between product demonstrations",
+        "closestMatch": "Lift and Type Headline"
+      },
+      {
+        "start": 10.133333333333333,
+        "end": 13.866666666666667,
+        "name": "Contact and opening hours",
+        "decision": "Skip",
+        "note": "The heading lifts into a scroll through ordinary business fields. Keep the actual hours, phone and address in the product demo."
+      },
+      {
+        "start": 13.866666666666667,
+        "end": 16.1,
+        "name": "Choose a product file",
+        "decision": "Skip",
+        "note": "The pointer highlights an upload target. Keep the native control and file action in the recording."
+      },
+      {
+        "start": 16.1,
+        "end": 17.833333333333332,
+        "name": "Preview and scroll through products",
+        "decision": "Skip",
+        "note": "The table fills and scrolls through the feed. The distinct transformation starts once the three destination photos are in view."
+      },
+      {
+        "start": 17.833333333333332,
+        "end": 20.633333333333333,
+        "name": "Product Rows to Shelf",
+        "decision": "Built",
+        "note": "Follow each photo through the overlap after Confirm. The three rows become priced products on the public profile.",
+        "preview": "/components/product-rows-to-shelf/",
+        "pick": true,
+        "editorialUse": "Turn a feed preview into a customer-facing collection",
+        "closestMatch": "Product Collection Card Grid"
+      },
+      {
+        "start": 20.633333333333333,
+        "end": 22.766666666666666,
+        "name": "Answer customer questions",
+        "decision": "Skip",
+        "note": "The same two-line benefit treatment returns with longer copy. Change the heading and completion in Two Beat Typed Heading for this editorial role."
+      },
+      {
+        "start": 22.766666666666666,
+        "end": 26.0,
+        "name": "Publish the assistant",
+        "decision": "Skip",
+        "note": "Instructions, business context and a mobile preview explain what the shop supplies. The settings and publish control depend on this product."
+      },
+      {
+        "start": 26.0,
+        "end": 28.966666666666665,
+        "name": "Customer sends a question",
+        "decision": "Skip",
+        "note": "The shopper asks for a gift within a budget. Keep the real prompt, sending and wait state in the recording."
+      },
+      {
+        "start": 28.966666666666665,
+        "end": 31.1,
+        "name": "Shopping Answer Reveal",
+        "decision": "Built",
+        "note": "The question moves up as the answer opens space for two recommendations. The header and composer hold still. Stop before the store opens.",
+        "preview": "/components/shopping-answer-reveal/",
+        "pick": true,
+        "editorialUse": "Recommend a pair of products in a support conversation",
+        "closestMatch": "Answer Bubbles Over Focus Pull"
+      },
+      {
+        "start": 31.1,
+        "end": 32.4,
+        "name": "Open a product page",
+        "decision": "Skip",
+        "note": "The product site slides over the conversation in a native browser sheet. Retain the actual storefront and purchase controls in footage."
+      },
+      {
+        "start": 32.4,
+        "end": 34.333333333333336,
+        "name": "Introduce discovery",
+        "decision": "Skip",
+        "note": "Another benefit line uses the same word and character treatment. It introduces discovery without adding another text component."
+      },
+      {
+        "start": 34.333333333333336,
+        "end": 36.06666666666667,
+        "name": "Metric strip and camera pullback",
+        "decision": "Skip",
+        "note": "The three values appear above an empty report. The pullback positions this dashboard for the breakdown. Keep the camera move with the surrounding edit."
+      },
+      {
+        "start": 36.06666666666667,
+        "end": 37.46666666666667,
+        "name": "Discovery Topic Ring",
+        "decision": "Built",
+        "note": "The ring sweeps counterclockwise. Counts stay fixed as each percentage climbs, showing how people find the shop.",
+        "preview": "/components/discovery-topic-ring/",
+        "pick": true,
+        "editorialUse": "Explain which topics drive discovery",
+        "closestMatch": "Attribution Metrics Dashboard"
+      },
+      {
+        "start": 37.46666666666667,
+        "end": 38.7,
+        "name": "Chart to Profile Editor",
+        "decision": "Built",
+        "note": "The same ring moves left to make room for an editor. The legend reappears beneath it and one topic highlights beside the active field.",
+        "preview": "/components/chart-to-profile-editor/",
+        "pick": true,
+        "editorialUse": "Put the evidence beside the field it informs",
+        "closestMatch": "Dashboard to Scrolling Data Story"
+      },
+      {
+        "start": 38.7,
+        "end": 41.333333333333336,
+        "name": "Edit and save",
+        "decision": "Skip",
+        "note": "The owner adds a price detail and clicks Save. Use the actual copy and save interaction from the screen recording."
+      },
+      {
+        "start": 41.333333333333336,
+        "end": 45.8,
+        "name": "Product Arc to Verification Badge",
+        "decision": "Built",
+        "note": "Seven objects arc above the invitation. A dot becomes the verification badge as the last bag leaves. The badge turns, catches the light and settles.",
+        "preview": "/components/product-arc-to-verification-badge/",
+        "pick": true,
+        "editorialUse": "Invite different types of sellers to verify a business",
+        "closestMatch": "Orbiting Product Title"
+      },
+      {
+        "start": 45.8,
+        "end": 48.6,
+        "name": "Badge to Wordmark",
+        "decision": "Built",
+        "note": "The invitation clears as the same badge flips down into a dot. The colors step, the dot shifts left and the letters land out of order.",
+        "preview": "/components/badge-to-wordmark/",
+        "pick": true,
+        "editorialUse": "Turn a successful verification into a brand sign-off",
+        "closestMatch": "Symbol to Wordmark"
+      }
+    ]
+  },
   "YeldJ4UezDQ": {
     "fps": 25,
     "segments": [
