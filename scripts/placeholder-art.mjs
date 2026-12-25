@@ -73,15 +73,13 @@ const GROUP_URL = 'var assetUrl = (value, base, group) => value.replace(/(?<![\\
 const GROUP_BASE = 'props.assetBase || "/film-assets"';
 
 // Cinematic renderers resolve names against /video2ctx unless an asset base is passed.
-const CINEMATIC = `function cinematicAssetUrl(original, assetBase) {
-  if (original.startsWith("/video2ctx/") && assetBase) return assetBase + original.slice("/video2ctx".length);
-  return original.startsWith("/") || /^https?:/.test(original) ? original : \`\${assetBase || "/video2ctx"}/\${original}\`;
-}`;
+// Released bundles have both the older HTTP-only check and the newer image-URL
+// check. Match the shared resolver in either revision, including numbered copies.
+const cinematicResolver = /function cinematicAssetUrl(\d*)\(original, assetBase\) \{\n  if \(original\.startsWith\("\/video2ctx\/"\) && assetBase\)[^\n]*\n  return original\.startsWith\("\/"\) \|\| [^\n]*\n\}/g;
 
 export function placeholderArt(content, artwork) {
   let out = content;
-  // The bundler may include the helper more than once, renaming later copies (cinematicAssetUrl2).
-  const cinematic = new RegExp(CINEMATIC.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace('function cinematicAssetUrl\\(', 'function cinematicAssetUrl(\\d*)\\('), 'g');
+  const cinematic = new RegExp(cinematicResolver);
   if (cinematic.test(out)) {
     const files = {};
     for (const path of new Set([...Object.keys(artwork.sizes), ...Object.keys(artwork.embeds.paths)])) {
@@ -97,7 +95,7 @@ export function placeholderArt(content, artwork) {
       first = false;
       return shared + 'function cinematicAssetUrl' + suffix + '(original, assetBase) {\n'
         + '  const file = original.replace(/^\\/video2ctx\\//, "");\n'
-        + '  if (/^(?:https?|data):/.test(original)) return original;\n'
+        + '  if (/^(?:https?|data|blob):/i.test(original)) return original;\n'
         + '  if (assetBase) return assetBase.replace(/\\/$/, "") + "/" + file.replace(/^\\//, "");\n'
         + '  return cinematicArt[file] ?? (original.startsWith("/") ? original : placeholderImage(file, ...(cinematicSizes[file] || [1600, 900])));\n'
         + '}';
