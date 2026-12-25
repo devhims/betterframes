@@ -2569,12 +2569,20 @@
         "start": 4.958333333333333,
         "end": 13.875,
         "name": "City Route Globe",
-        "decision": "Built",
-        "note": "Points and arcs rotate on a projected geographic sphere. Routes on the far side are occluded, and individual pulses move along visible arcs.",
+        "decision": "Needs refinement",
+        "note": "Points and arcs rotate on a projected geographic sphere. Routes on the far side are occluded, and individual pulses move along visible arcs. The preview shows the previous version. Compare the revised motion near film frame 281 before release.",
         "preview": "/components/city-route-globe/",
         "pick": true,
         "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
-        "closestMatch": "Orbiting Integration Icons"
+        "closestMatch": "Orbiting Integration Icons",
+        "motionReview": {
+          "sourceStartFrame": 119,
+          "sourceEndFrame": 332,
+          "comparedFrames": 214,
+          "largestChangeDifferenceFrame": 162,
+          "referencePeakFrame": 163,
+          "componentPeakFrame": 163
+        }
       },
       {
         "start": 8.791666666666666,
@@ -2588,11 +2596,19 @@
         "start": 13.875,
         "end": 26.666666666666668,
         "name": "Request to Prototype Controls",
-        "decision": "Built",
-        "note": "A request opens over the canvas. The new control panel changes the fraction of real routes drawn between the supplied nodes.",
+        "decision": "Needs refinement",
+        "note": "A request opens over the canvas. The new control panel changes the fraction of real routes drawn between the supplied nodes. The preview shows the previous version. Compare the revised motion near film frame 428 before release.",
         "preview": "/components/request-to-prototype-controls/",
         "editorialUse": "Show that adding a route-density control changes the rendered network",
-        "closestMatch": "Live Hue Picker"
+        "closestMatch": "Live Hue Picker",
+        "motionReview": {
+          "sourceStartFrame": 333,
+          "sourceEndFrame": 639,
+          "comparedFrames": 307,
+          "largestChangeDifferenceFrame": 95,
+          "referencePeakFrame": 173,
+          "componentPeakFrame": 173
+        }
       },
       {
         "start": 26.666666666666668,
@@ -2606,12 +2622,20 @@
         "start": 37.75,
         "end": 45.916666666666664,
         "name": "Comment to Theme Toggle",
-        "decision": "Built",
-        "note": "The choice of swatch precedes the anchored edit request. The requested switch appears in the same panel and changes both surfaces.",
+        "decision": "Needs refinement",
+        "note": "The choice of swatch precedes the anchored edit request. The requested switch appears in the same panel and changes both surfaces. The preview shows the previous version. Compare the revised motion near film frame 1076 before release.",
         "preview": "/components/comment-to-theme-toggle/",
         "pick": true,
         "editorialUse": "Demonstrate a designer requesting an evening setting and then applying it",
-        "closestMatch": "Code Mode Glow Switch"
+        "closestMatch": "Code Mode Glow Switch",
+        "motionReview": {
+          "sourceStartFrame": 906,
+          "sourceEndFrame": 1101,
+          "comparedFrames": 196,
+          "largestChangeDifferenceFrame": 170,
+          "referencePeakFrame": 170,
+          "componentPeakFrame": 170
+        }
       },
       {
         "start": 45.916666666666664,
@@ -2625,12 +2649,20 @@
         "start": 47.333333333333336,
         "end": 52.916666666666664,
         "name": "Commented Image Replacement",
-        "decision": "Built",
-        "note": "The outline attaches to the image while the text column stays in place. A short progress strip precedes the replacement.",
+        "decision": "Needs refinement",
+        "note": "The outline attaches to the image while the text column stays in place. A short progress strip precedes the replacement. The preview shows the previous version. Compare the revised motion near film frame 1265 before release.",
         "preview": "/components/commented-image-replacement/",
         "pick": true,
         "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
-        "closestMatch": "Design Annotation Board"
+        "closestMatch": "Design Annotation Board",
+        "motionReview": {
+          "sourceStartFrame": 1136,
+          "sourceEndFrame": 1269,
+          "comparedFrames": 134,
+          "largestChangeDifferenceFrame": 129,
+          "referencePeakFrame": 129,
+          "componentPeakFrame": 62
+        }
       },
       {
         "start": 52.916666666666664,
@@ -2644,22 +2676,38 @@
         "start": 59.0,
         "end": 64.375,
         "name": "Commented Bar to Line Chart",
-        "decision": "Built",
-        "note": "Each bar collapses at its own value, then the line follows the same points. The scale handles a signed replacement dataset.",
+        "decision": "Needs refinement",
+        "note": "Each bar collapses at its own value, then the line follows the same points. The scale handles a signed replacement dataset. The preview shows the previous version. Compare the revised motion near film frame 1464 before release.",
         "preview": "/components/commented-bar-to-line-chart/",
         "pick": true,
         "editorialUse": "Change a performance chart into a trend without losing any signed data values",
-        "closestMatch": "Gradient Line Chart Counter"
+        "closestMatch": "Gradient Line Chart Counter",
+        "motionReview": {
+          "sourceStartFrame": 1416,
+          "sourceEndFrame": 1544,
+          "comparedFrames": 129,
+          "largestChangeDifferenceFrame": 48,
+          "referencePeakFrame": 48,
+          "componentPeakFrame": 74
+        }
       },
       {
         "start": 64.375,
         "end": 70.25,
         "name": "Export Format to Handoff",
-        "decision": "Built",
-        "note": "The menu stays fixed while the destination examples change. The final choice opens the implementation brief.",
+        "decision": "Needs refinement",
+        "note": "The menu stays fixed while the destination examples change. The final choice opens the implementation brief. The preview shows the previous version. Compare the revised motion near film frame 1654 before release.",
         "preview": "/components/export-format-to-handoff/",
         "editorialUse": "Explain how a team hands its approved design to a developer",
-        "closestMatch": "Copy API Request Demo"
+        "closestMatch": "Copy API Request Demo",
+        "motionReview": {
+          "sourceStartFrame": 1545,
+          "sourceEndFrame": 1685,
+          "comparedFrames": 141,
+          "largestChangeDifferenceFrame": 109,
+          "referencePeakFrame": 108,
+          "componentPeakFrame": 85
+        }
       },
       {
         "start": 70.25,
