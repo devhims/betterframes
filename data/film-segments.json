@@ -634,7 +634,6 @@
         "decision": "Built",
         "note": "A hold control grows, dims the workspace and shows the measured voice envelope and elapsed time. The finished memo stays on the restored workspace. The sample preview includes an original recording.",
         "preview": "/components/hold-to-record-a-field-memo/",
-        "pick": true,
         "editorialUse": "Record a named field observation over the current workspace and return the memo there",
         "closestMatch": "Call Label to Voice Waveform"
       },
@@ -688,7 +687,6 @@
         "decision": "Built",
         "note": "The selected reminder receives a check and departs. The rows below move up with their original times. The first remaining reminder receives the due color.",
         "preview": "/components/completed-reminder-to-next-due/",
-        "pick": true,
         "editorialUse": "Check a reminder and see the next scheduled item advance into the priority position",
         "closestMatch": "Phased Task Checklist"
       },
@@ -699,6 +697,8 @@
         "decision": "Skip",
         "note": "The ending identifies specific devices and the publisher."
       }
-    ]
+    ],
+    "objective": "Show how a passing thought or saved image becomes something a phone owner can find and act on.",
+    "editorialPattern": "Keep the saved object recognizable from the capture pulse through filing and the next action."
   }
 }
