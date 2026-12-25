@@ -2592,12 +2592,20 @@
         "start": 10.791666666666666,
         "end": 13.875,
         "name": "Product Name Reel and Preview",
-        "decision": "Built",
-        "note": "Names roll through a fixed reading position. The card beside the reel shows the item occupying that position.",
+        "decision": "Needs refinement",
+        "note": "Names roll through a fixed reading position. The card beside the reel shows the item occupying that position. The preview shows the previous version. Compare the revised motion near film frame 312 before release.",
         "preview": "/components/product-name-reel-and-preview/",
         "pick": true,
         "editorialUse": "Browse a collection by name while the active item remains visible",
-        "closestMatch": "Preset Audition Strip"
+        "closestMatch": "Preset Audition Strip",
+        "motionReview": {
+          "sourceStartFrame": 259,
+          "sourceEndFrame": 332,
+          "comparedFrames": 74,
+          "largestChangeDifferenceFrame": 53,
+          "referencePeakFrame": 43,
+          "componentPeakFrame": 43
+        }
       },
       {
         "start": 13.875,
@@ -2611,12 +2619,20 @@
         "start": 16.0,
         "end": 19.958333333333332,
         "name": "Release Cards Gather into Cart",
-        "decision": "Built",
-        "note": "Product cards surround successive statements, then converge on the collection icon. The last statement stays in place once the cards disappear.",
+        "decision": "Needs refinement",
+        "note": "Product cards surround successive statements, then converge on the collection icon. The last statement stays in place once the cards disappear. The preview shows the previous version. Compare the revised motion near film frame 450 before release.",
         "preview": "/components/release-cards-gather-into-cart/",
         "pick": true,
         "editorialUse": "Announce new items arriving in a shared collection",
-        "closestMatch": "Image Gallery Focus"
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 384,
+          "sourceEndFrame": 478,
+          "comparedFrames": 95,
+          "largestChangeDifferenceFrame": 66,
+          "referencePeakFrame": 65,
+          "componentPeakFrame": 56
+        }
       },
       {
         "start": 19.958333333333332,
@@ -2629,22 +2645,38 @@
         "start": 25.5,
         "end": 30.083333333333332,
         "name": "Completed Periods to Reward Voucher",
-        "decision": "Built",
-        "note": "Ticks accumulate in a grid, then contract into a voucher whose amount counts up. The tile count, period label, issuer and amount are editable.",
+        "decision": "Needs refinement",
+        "note": "Ticks accumulate in a grid, then contract into a voucher whose amount counts up. The tile count, period label, issuer and amount are editable. The preview shows the previous version. Compare the revised motion near film frame 721 before release.",
         "preview": "/components/completed-periods-to-reward-voucher/",
         "pick": true,
         "editorialUse": "Explain how a fixed number of qualifying periods earns a specified reward",
-        "closestMatch": "App Connection Checklist"
+        "closestMatch": "App Connection Checklist",
+        "motionReview": {
+          "sourceStartFrame": 612,
+          "sourceEndFrame": 721,
+          "comparedFrames": 110,
+          "largestChangeDifferenceFrame": 109,
+          "referencePeakFrame": 109,
+          "componentPeakFrame": 57
+        }
       },
       {
         "start": 30.083333333333332,
         "end": 32.083333333333336,
         "name": "Fixed Voucher over Scrolling Catalog",
-        "decision": "Built",
-        "note": "The catalog travels behind a stationary voucher. The issuer and balance retain their placement as product photographs and names pass behind them.",
+        "decision": "Needs refinement",
+        "note": "The catalog travels behind a stationary voucher. The issuer and balance retain their placement as product photographs and names pass behind them. The preview shows the previous version. Compare the revised motion near film frame 723 before release.",
         "preview": "/components/fixed-voucher-over-scrolling-catalog/",
         "editorialUse": "Show where a benefit applies while its value stays visible",
-        "closestMatch": "Purchase Receipt Stack"
+        "closestMatch": "Purchase Receipt Stack",
+        "motionReview": {
+          "sourceStartFrame": 722,
+          "sourceEndFrame": 769,
+          "comparedFrames": 48,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 2,
+          "componentPeakFrame": 10
+        }
       },
       {
         "start": 32.083333333333336,
@@ -2658,12 +2690,20 @@
         "start": 34.958333333333336,
         "end": 45.5,
         "name": "Tool Purchase Pause and Credit",
-        "decision": "Built",
-        "note": "The pointer picks a marked item in the rail. Its selected color stays through the pause and the subsequent voucher balances.",
+        "decision": "Needs refinement",
+        "note": "The pointer picks a marked item in the rail. Its selected color stays through the pause and the subsequent voucher balances. The preview shows the previous version. Compare the revised motion near film frame 1048 before release.",
         "preview": "/components/tool-purchase-pause-and-credit/",
         "pick": true,
         "editorialUse": "Carry an individually selected item through a pause and an accumulating benefit",
-        "closestMatch": "Preset Audition Strip"
+        "closestMatch": "Preset Audition Strip",
+        "motionReview": {
+          "sourceStartFrame": 839,
+          "sourceEndFrame": 1091,
+          "comparedFrames": 253,
+          "largestChangeDifferenceFrame": 209,
+          "referencePeakFrame": 135,
+          "componentPeakFrame": 135
+        }
       },
       {
         "start": 45.5,
@@ -2677,11 +2717,19 @@
         "start": 48.5,
         "end": 50.291666666666664,
         "name": "Phrase with Moving Audio Envelope",
-        "decision": "Built",
-        "note": "Words accumulate above a moving two-color amplitude trace. Supply mono samples, their sample rate and an offset to make the trace follow an actual recording.",
+        "decision": "Needs refinement",
+        "note": "Words accumulate above a moving two-color amplitude trace. Supply mono samples, their sample rate and an offset to make the trace follow an actual recording. The preview shows the previous version. Compare the revised motion near film frame 1170 before release.",
         "preview": "/components/phrase-with-moving-audio-envelope/",
         "editorialUse": "Give a spoken or musical phrase a waveform driven by replacement audio",
-        "closestMatch": "Call Label to Voice Waveform"
+        "closestMatch": "Call Label to Voice Waveform",
+        "motionReview": {
+          "sourceStartFrame": 1164,
+          "sourceEndFrame": 1206,
+          "comparedFrames": 43,
+          "largestChangeDifferenceFrame": 6,
+          "referencePeakFrame": 11,
+          "componentPeakFrame": 11
+        }
       },
       {
         "start": 50.291666666666664,
