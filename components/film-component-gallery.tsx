@@ -2,6 +2,7 @@
 import {useState} from 'react';
 import Link from 'next/link';
 import {ArrowUpRight, Play} from 'lucide-react';
+import {filmHash} from '../lib/film-segment';
 import ComponentTier from './component-tier';
 
 function sourceStamp(seconds) {
@@ -15,7 +16,7 @@ function Thumbnail({item}) {
   return <img src={item.poster} srcSet={srcSet} sizes={srcSet ? '160px' : undefined} alt="" loading="lazy"/>;
 }
 
-export default function FilmComponentGallery({items}) {
+export default function FilmComponentGallery({items, segments}) {
   const [active, setActive] = useState<string | null>(null);
   if (!items.length) return null;
   return <section className="film-gallery" aria-labelledby="film-components">
@@ -37,12 +38,12 @@ export default function FilmComponentGallery({items}) {
           ? <Link href={item.sourcePage + '#t=' + item.at} aria-label={'See ' + item.name + ' at ' + sourceStamp(item.at) + ' in the alternate cut'}>
               Alternate cut · {sourceStamp(item.at)}</Link>
           // A plain hash link, so the browser fires the hashchange the player seeks on.
-          : <a href={'#t=' + item.at} aria-label={'See ' + item.name + ' at ' + sourceStamp(item.at) + ' in the film'}
+          : <a href={filmHash(item.at, item.id, segments)} aria-label={'See ' + item.name + ' at ' + sourceStamp(item.at) + ' in the film'}
               onClick={event => {
                 if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
                 setActive(null);
                 document.querySelector('.film-screen-frame, [aria-label="Film segment review"]')?.scrollIntoView({block:'center'});
-                if (location.hash === '#t=' + item.at) window.dispatchEvent(new Event('hashchange'));
+                if (location.hash === event.currentTarget.hash) window.dispatchEvent(new Event('hashchange'));
               }}>{sourceStamp(item.at)}</a>)}
       </div>
     </li>)}</ul>
