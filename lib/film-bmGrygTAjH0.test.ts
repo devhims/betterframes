@@ -74,11 +74,12 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/distributed-ripple-backdrop/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 75);
+    assert.equal(row.motionReview.componentPeakFrame, 13);
     assert.equal(row.motionReview.referencePeakFrame, 13);
-    assert.equal(media['/component-previews/distributed-ripple-backdrop.mp4'].sha256, '7b20b40d8907b8f6aafb5511b0e0beac7aebbd41cebc3a3f9b96d2f781722107');
-    assert.equal(media['/component-previews/distributed-ripple-backdrop.png'].sha256, 'd5cc8779869ce962b30da21358ea9dd2b52b6345b0acf307d7082cfc7aa5f0eb');
-    assert.equal(row.note, "Five independent ripple centers brighten and recede. The right-hand ring opens into an arc and closes again. The field reverses after the film interval.");
+    assert.equal(media['/component-previews/distributed-ripple-backdrop.mp4'].sha256, 'fecf3ded5b9284298bf1b5296fb0fcc490c63014fd9eccdea1e25878fb1a8c7a');
+    assert.equal(media['/component-previews/distributed-ripple-backdrop.png'].sha256, 'd3d19e0fb55c375adb440d069f8b423d09398c422c9a379c6c91498e846a5a34');
+    assert.ok(row.motionReview.revisedMotionGap < 0.285);
+    assert.equal(row.note, "The ripple centers brighten and recede at different rates. The right-hand arc closes as the circles fade. The field reverses for longer edits.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/exercise-picker-to-paced-arcs/');

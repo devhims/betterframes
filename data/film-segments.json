@@ -2660,7 +2660,7 @@
         "end": 27.416666666666668,
         "name": "Distributed Ripple Backdrop",
         "decision": "Built",
-        "note": "Five independent ripple centers brighten and recede. The right-hand ring opens into an arc and closes again. The field reverses after the film interval.",
+        "note": "The ripple centers brighten and recede at different rates. The right-hand arc closes as the circles fade. The field reverses for longer edits.",
         "preview": "/components/distributed-ripple-backdrop/",
         "pick": true,
         "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
@@ -2670,13 +2670,13 @@
           "sourceEndFrame": 657,
           "comparedFrames": 96,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 13,
+          "largestChangeDifferenceFrame": 18,
           "referencePeakFrame": 13,
-          "componentPeakFrame": 75,
+          "componentPeakFrame": 13,
           "baselineMotionGap": 0.413,
-          "previousMotionGap": 0.388,
-          "revisedMotionGap": 0.391,
-          "largestMotionGap": 1.2
+          "previousMotionGap": 0.391,
+          "revisedMotionGap": 0.157,
+          "largestMotionGap": 0.5
         }
       },
       {
