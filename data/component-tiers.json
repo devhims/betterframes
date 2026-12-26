@@ -493,5 +493,9 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "checkout-recommendation-insert": "pro",
+  "inverting-editor-choice": "pro",
+  "publish-product-to-storefront": "pro",
+  "widget-sketch-to-live-meter": "pro"
 }

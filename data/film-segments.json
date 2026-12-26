@@ -2553,5 +2553,200 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "KpMiT2cSqUI": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.04,
+        "name": "Laptop and workspace pullback",
+        "decision": "Reuse",
+        "note": "3D Laptop Product Reveal and Website Gallery Zoom Out cover the opening device and editor array.",
+        "preview": "/components/3d-laptop-product-reveal/"
+      },
+      {
+        "start": 4.04,
+        "end": 6.12,
+        "name": "Studio icon tile",
+        "decision": "Skip",
+        "note": "The center tile holds the product mark and then cuts away."
+      },
+      {
+        "start": 6.12,
+        "end": 11.88,
+        "name": "Inverting Editor Choice",
+        "decision": "Built",
+        "note": "The split and inversion align to frames 76 and 117. The typed line remains distinct from the editor surface.",
+        "preview": "/components/inverting-editor-choice/",
+        "pick": true,
+        "editorialUse": "Compare a desktop color editor with its browser edition",
+        "closestMatch": "Code Mode Glow Switch",
+        "motionReview": {
+          "sourceStartFrame": 153,
+          "sourceEndFrame": 296,
+          "comparedFrames": 144,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 116,
+          "referencePeakFrame": 117,
+          "componentPeakFrame": 117,
+          "baselineMotionGap": 4.91,
+          "previousMotionGap": 0.759,
+          "revisedMotionGap": 0.758,
+          "largestMotionGap": 5.9
+        }
+      },
+      {
+        "start": 11.88,
+        "end": 13.12,
+        "name": "Free-standing monitor",
+        "decision": "Reuse",
+        "note": "3D Laptop Product Reveal provides an editable device framing.",
+        "preview": "/components/3d-laptop-product-reveal/"
+      },
+      {
+        "start": 13.12,
+        "end": 17.28,
+        "name": "Light and dark selector and palette",
+        "decision": "Reuse",
+        "note": "Code Mode Glow Switch and Live Hue Picker cover the selected mode and its palette.",
+        "preview": "/components/code-mode-glow-switch/"
+      },
+      {
+        "start": 17.28,
+        "end": 20.0,
+        "name": "Night design preview",
+        "decision": "Skip",
+        "note": "The showcase follows a product-specific website and its embedded product animation."
+      },
+      {
+        "start": 20.0,
+        "end": 28.68,
+        "name": "Assistant requests a code correction",
+        "decision": "Reuse",
+        "note": "Codex Chat Submission and Animated Code Editor cover the prompt and returning code.",
+        "preview": "/components/codex-chat-submission/"
+      },
+      {
+        "start": 28.68,
+        "end": 30.88,
+        "name": "Widget overview",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out covers the grid of application modules.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 30.88,
+        "end": 37.2,
+        "name": "Widget Sketch to Live Meter",
+        "decision": "Built",
+        "note": "The meter follows the original shape and switches from the sketch to the dark live view through frames 115 and 143.",
+        "preview": "/components/widget-sketch-to-live-meter/",
+        "pick": true,
+        "editorialUse": "Turn a workshop energy estimate into a live meter",
+        "closestMatch": "Gradient Line Chart Counter",
+        "motionReview": {
+          "sourceStartFrame": 772,
+          "sourceEndFrame": 929,
+          "comparedFrames": 158,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 95,
+          "referencePeakFrame": 143,
+          "componentPeakFrame": 143,
+          "baselineMotionGap": 2.367,
+          "previousMotionGap": 2.249,
+          "revisedMotionGap": 1.424,
+          "largestMotionGap": 25.8
+        }
+      },
+      {
+        "start": 37.2,
+        "end": 40.88,
+        "name": "Meter style variations and theme deck",
+        "decision": "Reuse",
+        "note": "The new meter accepts different colors and quantities. Website Gallery Zoom Out handles the theme contact sheet.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 40.88,
+        "end": 45.8,
+        "name": "Booking forms and table montage",
+        "decision": "Reuse",
+        "note": "Calendar Booking Blocks Reveal and Feedback Dashboard Reveal cover the scheduling and record examples.",
+        "preview": "/components/calendar-booking-blocks-reveal/"
+      },
+      {
+        "start": 45.8,
+        "end": 47.56,
+        "name": "Publish Product to Storefront",
+        "decision": "Built",
+        "note": "The item remains linked to its storefront image as the project publishes. The main transition lands on frame 15.",
+        "preview": "/components/publish-product-to-storefront/",
+        "pick": true,
+        "editorialUse": "Show a newly published field guide entering a bookstore collection",
+        "closestMatch": "Storefront Concept Gallery",
+        "motionReview": {
+          "sourceStartFrame": 1145,
+          "sourceEndFrame": 1188,
+          "comparedFrames": 44,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 43,
+          "referencePeakFrame": 15,
+          "componentPeakFrame": 15,
+          "baselineMotionGap": 1.567,
+          "previousMotionGap": 1.027,
+          "revisedMotionGap": 0.595,
+          "largestMotionGap": 3.6
+        }
+      },
+      {
+        "start": 47.56,
+        "end": 51.32,
+        "name": "Checkout Recommendation Insert",
+        "decision": "Built",
+        "note": "The checkout panel fills the right half. Its order rows and recommendations scroll independently of the code on the left.",
+        "preview": "/components/checkout-recommendation-insert/",
+        "editorialUse": "Demonstrate cross-selling print editions during checkout",
+        "closestMatch": "Stacked Panel Reveal",
+        "motionReview": {
+          "sourceStartFrame": 1189,
+          "sourceEndFrame": 1282,
+          "comparedFrames": 94,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 20,
+          "referencePeakFrame": 61,
+          "componentPeakFrame": 22,
+          "baselineMotionGap": 1.82,
+          "previousMotionGap": 1.489,
+          "revisedMotionGap": 1.43,
+          "largestMotionGap": 4.1
+        }
+      },
+      {
+        "start": 51.32,
+        "end": 55.48,
+        "name": "Site preview and analytics panes",
+        "decision": "Reuse",
+        "note": "Design Critique Split View and Analytics Dashboard Reveal cover the preview and report pairing.",
+        "preview": "/components/design-critique-split-view/"
+      },
+      {
+        "start": 55.48,
+        "end": 57.52,
+        "name": "Customer sites grid",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out already holds independently replaceable projects.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 57.52,
+        "end": 63.8,
+        "name": "Final line and brand lockup",
+        "decision": "Skip",
+        "note": "The last line closes on a bespoke Wix Studio signature."
+      }
+    ],
+    "objective": "Show developers how a custom interaction becomes part of a live storefront.",
+    "editorialPattern": "Match the outline of a widget to its working version and show the result in the published product."
   }
 }
