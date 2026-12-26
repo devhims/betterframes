@@ -2585,7 +2585,7 @@
         "end": 10.8,
         "name": "Wallpaper Rail Through Phone",
         "decision": "Built",
-        "note": "The three wallpaper sweeps follow the measured interior edge to within one stage unit over the checked crossings. Replacement art retains the terminal handset zoom. A long title wraps over three lines. Wallpaper imagery, edge softness and rim angle are approximate.",
+        "note": "The rail tracks the phone wallpaper. A local shade behind the title and shortcuts preserves the image through the swipe.",
         "preview": "/components/wallpaper-rail-through-phone/",
         "pick": true,
         "editorialUse": "Preview three trail guide themes without losing the live home-screen controls",
@@ -2599,9 +2599,9 @@
           "referencePeakFrame": 101,
           "componentPeakFrame": 75,
           "baselineMotionGap": 4.953,
-          "previousMotionGap": 4.518,
-          "revisedMotionGap": 2.487,
-          "largestMotionGap": 19.6
+          "previousMotionGap": 2.487,
+          "revisedMotionGap": 2.449,
+          "largestMotionGap": 18.5
         }
       },
       {

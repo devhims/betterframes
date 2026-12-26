@@ -48,8 +48,9 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 75);
     assert.equal(row.motionReview.referencePeakFrame, 101);
-    assert.equal(media['/component-previews/wallpaper-rail-through-phone.mp4'].sha256, '973497e529f72b4a40a7d90f83d9091c177fc408c9a9fe407cef22c8d8052cc2');
-    assert.equal(media['/component-previews/wallpaper-rail-through-phone.png'].sha256, '2c80a75f638e8bbfdbaaef7069253276582c728de42acd45b98af90f0e4a57c1');
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.mp4'].sha256, '618065a6d334ae36f9fd00af555ae015a62d8c30fffae090fe5906e200770d53');
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.png'].sha256, '7b8b83b0df98cff7d073e8701c2299aa32354973221a13969303c682ddf651a7');
+    assert.equal(row.note, "The rail tracks the phone wallpaper. A local shade behind the title and shortcuts preserves the image through the swipe.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/weather-chip-to-forecast/');
