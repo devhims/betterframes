@@ -2553,5 +2553,187 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "idtMsa_1yNk": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.833333333333333,
+        "name": "Cinematic researcher and publisher lockup",
+        "decision": "Skip",
+        "note": "The opening depends on the photographed researcher and publisher signature."
+      },
+      {
+        "start": 4.833333333333333,
+        "end": 8.125,
+        "name": "Release name and role",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short centered captions.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 8.125,
+        "end": 12.25,
+        "name": "Researcher seen through an instrument",
+        "decision": "Skip",
+        "note": "The live-action footage establishes the human subject of this release."
+      },
+      {
+        "start": 12.25,
+        "end": 13.958333333333334,
+        "name": "Reproducible artifacts heading",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the two-line claim.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 13.958333333333334,
+        "end": 25.125,
+        "name": "Figure to Reproducibility Record",
+        "decision": "Built",
+        "note": "A pointer selects the inspection action. The record stays visible through the pan, with editable tabs, scrolling rows and a fourth detail view.",
+        "preview": "/components/figure-to-reproducibility-record/",
+        "pick": true,
+        "editorialUse": "Open the underlying observations and run record for a quantitative figure",
+        "closestMatch": "Source Files to Artifact Shelf",
+        "motionReview": {
+          "sourceStartFrame": 335,
+          "sourceEndFrame": 602,
+          "comparedFrames": 268,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 94,
+          "referencePeakFrame": 35,
+          "componentPeakFrame": 35,
+          "baselineMotionGap": 1.594,
+          "previousMotionGap": 1.048,
+          "revisedMotionGap": 1.264,
+          "largestMotionGap": 31.1,
+          "deliveryFrames": 268
+        }
+      },
+      {
+        "start": 25.125,
+        "end": 36.0,
+        "name": "Anchored Comment to Figure Revision",
+        "decision": "Built",
+        "note": "A pin leads into the comment, the panel closes before processing, and the outlined revision switches back to the original and returns.",
+        "preview": "/components/anchored-comment-to-figure-revision/",
+        "pick": true,
+        "editorialUse": "Move an obscured label on one observation while preserving the underlying measured pair",
+        "closestMatch": "Commented Image Replacement",
+        "motionReview": {
+          "sourceStartFrame": 603,
+          "sourceEndFrame": 863,
+          "comparedFrames": 261,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 119,
+          "referencePeakFrame": 119,
+          "componentPeakFrame": 119,
+          "baselineMotionGap": 2.099,
+          "previousMotionGap": 0.941,
+          "revisedMotionGap": 0.937,
+          "largestMotionGap": 40.5,
+          "deliveryFrames": 261
+        }
+      },
+      {
+        "start": 36.0,
+        "end": 39.041666666666664,
+        "name": "Compute-management chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short chapter heading.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 39.041666666666664,
+        "end": 52.0,
+        "name": "Scoped Approval to Session Jobs",
+        "decision": "Built",
+        "note": "Choose the scope before approval. The card exits upward, the job details open and the session log changes into a list.",
+        "preview": "/components/scoped-approval-to-session-jobs/",
+        "editorialUse": "Show which tasks in a requested session actually appear after approval",
+        "closestMatch": "App Connection Checklist",
+        "motionReview": {
+          "sourceStartFrame": 937,
+          "sourceEndFrame": 1247,
+          "comparedFrames": 311,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 223,
+          "referencePeakFrame": 146,
+          "componentPeakFrame": 146,
+          "baselineMotionGap": 2.084,
+          "previousMotionGap": 0.681,
+          "revisedMotionGap": 1.21,
+          "largestMotionGap": 54.6,
+          "deliveryFrames": 311
+        }
+      },
+      {
+        "start": 52.0,
+        "end": 59.166666666666664,
+        "name": "Literature request and parallel research stages",
+        "decision": "Reuse",
+        "note": "Campaign Brief Composer supplies the request. Agent Campaign Plan Checklist supplies staged progress with replacement research tasks.",
+        "preview": "/components/campaign-brief-composer/"
+      },
+      {
+        "start": 59.166666666666664,
+        "end": 69.20833333333333,
+        "name": "Reviewer Finding to Corrected Report",
+        "decision": "Built",
+        "note": "The finding expands with a reason and a reviewer picker before the report splits into two views.",
+        "preview": "/components/reviewer-finding-to-corrected-report/",
+        "pick": true,
+        "editorialUse": "Trace one corrected bibliography entry into both a methods table and its report",
+        "closestMatch": "Research Ledger to Saved Report",
+        "motionReview": {
+          "sourceStartFrame": 1420,
+          "sourceEndFrame": 1660,
+          "comparedFrames": 241,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 57,
+          "referencePeakFrame": 17,
+          "componentPeakFrame": 17,
+          "baselineMotionGap": 3.774,
+          "previousMotionGap": 1.675,
+          "revisedMotionGap": 1.641,
+          "largestMotionGap": 18.2,
+          "deliveryFrames": 241
+        }
+      },
+      {
+        "start": 69.20833333333333,
+        "end": 74.25,
+        "name": "Less time on repeated tasks",
+        "decision": "Reuse",
+        "note": "Accelerating Phrase Headline supplies the fixed lead and changing completion, with slower pacing.",
+        "preview": "/components/accelerating-phrase-headline/"
+      },
+      {
+        "start": 74.25,
+        "end": 78.41666666666667,
+        "name": "Research team returns",
+        "decision": "Skip",
+        "note": "The closing live-action shots return to the film’s researchers."
+      },
+      {
+        "start": 78.41666666666667,
+        "end": 82.5,
+        "name": "Availability line",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the release wording.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 82.5,
+        "end": 86.0,
+        "name": "Publisher end mark",
+        "decision": "Skip",
+        "note": "The final signature is publisher-specific."
+      }
+    ],
+    "objective": "Help researchers see how to check an analysis and revise its output without losing the evidence behind it.",
+    "editorialPattern": "Anchor the comment to a feature in the figure and keep the record accessible after the correction."
   }
 }

@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/anchored-comment-to-figure-revision.mp4": {
+    "fps": 24.0,
+    "frames": 261,
+    "sha256": "8661167d5a7e0cbe1ef41fee2b70a06675c731c19eb853de212a189d5f07f21f",
+    "url": "https://media.betterframes.dev/component-previews/anchored-comment-to-figure-revision.8661167d5a7e0cbe1ef4.mp4"
+  },
+  "/component-previews/anchored-comment-to-figure-revision.png": {
+    "sha256": "1baa3f22672ee51116b2c66e881a448e4d608330a86dd9c745bcf373bd6c8224",
+    "url": "https://media.betterframes.dev/component-previews/anchored-comment-to-figure-revision.1baa3f22672ee51116b2.png"
+  },
+  "/component-previews/figure-to-reproducibility-record.mp4": {
+    "fps": 24.0,
+    "frames": 268,
+    "sha256": "3836d3be82e2d303972e5849874b4b2054c9de418239c1bd7bfbf3c6a997314f",
+    "url": "https://media.betterframes.dev/component-previews/figure-to-reproducibility-record.3836d3be82e2d303972e.mp4"
+  },
+  "/component-previews/figure-to-reproducibility-record.png": {
+    "sha256": "5e8cabedb0815ce1773c5584351cbcaabe38168d23c0d0b1d3291456418e919a",
+    "url": "https://media.betterframes.dev/component-previews/figure-to-reproducibility-record.5e8cabedb0815ce1773c.png"
+  },
+  "/component-previews/reviewer-finding-to-corrected-report.mp4": {
+    "fps": 24.0,
+    "frames": 241,
+    "sha256": "7b5f4ceee5b444e0b1eaadac80dca28062a6ad9ae3ab86c8706b81f7720a6fb2",
+    "url": "https://media.betterframes.dev/component-previews/reviewer-finding-to-corrected-report.7b5f4ceee5b444e0b1ea.mp4"
+  },
+  "/component-previews/reviewer-finding-to-corrected-report.png": {
+    "sha256": "f40971b2bc048ebe4b728117453baeecf107e437045306bd8902fb4157862a8a",
+    "url": "https://media.betterframes.dev/component-previews/reviewer-finding-to-corrected-report.f40971b2bc048ebe4b72.png"
+  },
+  "/component-previews/scoped-approval-to-session-jobs.mp4": {
+    "fps": 24.0,
+    "frames": 311,
+    "sha256": "2caecfbc9b76be3ae5c866243f57ebc56aa0170b49dd93da8c8243ee1b85164c",
+    "url": "https://media.betterframes.dev/component-previews/scoped-approval-to-session-jobs.2caecfbc9b76be3ae5c8.mp4"
+  },
+  "/component-previews/scoped-approval-to-session-jobs.png": {
+    "sha256": "4ea44e54c5c06b9c72f4fab1b691146712f4508c1cead12a150fedaff4a87c07",
+    "url": "https://media.betterframes.dev/component-previews/scoped-approval-to-session-jobs.4ea44e54c5c06b9c72f4.png"
   }
 }
