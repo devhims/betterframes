@@ -2617,8 +2617,8 @@
         "start": 31.998633333333334,
         "end": 46.29625,
         "name": "Coedit a Live Review Deck",
-        "decision": "Needs refinement",
-        "note": "Named collaborators edit the cover and a selected chart series. The navigator, value labels and bar lengths read the same revised data. An unknown editor or series leaves the slide in its current state. The preview shows the previous version. Check the new render against film frame 2435 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The cover, tracker and forecast share live data and scroll inside stationary editor chrome. Both 857-frame encodes have continuous timestamps. The cursor labels clear the headings and tick marks. The example content, small toolbar details and type differ from the film.",
         "preview": "/components/coedit-a-live-review-deck/",
         "pick": true,
         "editorialUse": "Track who changes the cover and who updates a plotted value in the same slide deck",
@@ -2628,13 +2628,13 @@
           "sourceEndFrame": 2774,
           "comparedFrames": 857,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 517,
+          "largestChangeDifferenceFrame": 108,
           "referencePeakFrame": 108,
-          "componentPeakFrame": 108,
+          "componentPeakFrame": 29,
           "baselineMotionGap": 0.497,
-          "previousMotionGap": 0.504,
-          "revisedMotionGap": 0.421,
-          "largestMotionGap": 8.7
+          "previousMotionGap": 0.421,
+          "revisedMotionGap": 0.137,
+          "largestMotionGap": 1.7
         }
       },
       {

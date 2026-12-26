@@ -33497,7 +33497,7 @@
       "name": "Coedit a Live Review Deck",
       "type": "Collaborative slide editing",
       "category": "Product UI & Devices",
-      "description": "Named collaborators edit the cover and a selected chart series. The navigator, value labels and bar lengths read the same revised data. An unknown editor or series leaves the slide in its current state.",
+      "description": "Named collaborators edit a cover, a tracking table and a forecast. The navigator, totals and projected lines use the same revised data. An unknown editor or series leaves the slide in its current state.",
       "tags": [
         "collaborative slide editing",
         "collaboration",
@@ -33549,10 +33549,10 @@
       "fps": 59.94005994005994,
       "frames": 857,
       "posterFrame": 581,
-      "poster": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.00de1ba5db05ee1eb470.png",
+      "poster": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.3409fe4a7bd59b430c57.png",
       "preview": "/components/coedit-a-live-review-deck/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.7689ebb9437ff793801b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.c0e00ebda2dd2bd39471.mp4",
       "useCases": [
         "Track who changes the cover and who updates a plotted value in the same slide deck"
       ]

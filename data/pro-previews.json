@@ -14740,7 +14740,7 @@
     "name": "Coedit a Live Review Deck",
     "type": "Collaborative slide editing",
     "category": "Product UI & Devices",
-    "description": "Named collaborators edit the cover and a selected chart series. The navigator, value labels and bar lengths read the same revised data. An unknown editor or series leaves the slide in its current state.",
+    "description": "Named collaborators edit a cover, a tracking table and a forecast. The navigator, totals and projected lines use the same revised data. An unknown editor or series leaves the slide in its current state.",
     "tags": [
       "collaborative slide editing",
       "collaboration",
