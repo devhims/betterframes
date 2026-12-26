@@ -493,5 +493,11 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "city-route-globe": "pro",
+  "comment-to-theme-toggle": "pro",
+  "commented-bar-to-line-chart": "pro",
+  "commented-image-replacement": "pro",
+  "export-format-to-handoff": "pro",
+  "request-to-prototype-controls": "pro"
 }

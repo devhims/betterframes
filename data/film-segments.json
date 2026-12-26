@@ -2553,5 +2553,209 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "t_LBECIQQqs": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.958333333333333,
+        "name": "Design mode and composer",
+        "decision": "Reuse",
+        "note": "Image Generation Prompt Input covers opening the composer and typing the initial request.",
+        "preview": "/components/image-generation-prompt-input/"
+      },
+      {
+        "start": 4.958333333333333,
+        "end": 13.875,
+        "name": "City Route Globe",
+        "decision": "Built",
+        "note": "The moving route layer uses projected land samples, curved routes and traveling pulses. It omits the foreground prompt and reverses after the source interval.",
+        "preview": "/components/city-route-globe/",
+        "pick": true,
+        "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
+        "closestMatch": "Orbiting Integration Icons",
+        "motionReview": {
+          "sourceStartFrame": 119,
+          "sourceEndFrame": 332,
+          "comparedFrames": 214,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 163,
+          "referencePeakFrame": 163,
+          "componentPeakFrame": 158,
+          "baselineMotionGap": 3.247,
+          "previousMotionGap": 3.188,
+          "revisedMotionGap": 2.892,
+          "largestMotionGap": 35.5
+        }
+      },
+      {
+        "start": 8.791666666666666,
+        "end": 13.875,
+        "name": "Prompt contracts to work status",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation and Assistant Status Bubble cover the foreground over the independent globe.",
+        "preview": "/components/prompt-submit-confirmation/"
+      },
+      {
+        "start": 13.875,
+        "end": 26.666666666666668,
+        "name": "Request to Prototype Controls",
+        "decision": "Built",
+        "note": "The request becomes live controls while the completed build steps remain readable.",
+        "preview": "/components/request-to-prototype-controls/",
+        "editorialUse": "Show that adding a route-density control changes the rendered network",
+        "closestMatch": "Live Hue Picker",
+        "motionReview": {
+          "sourceStartFrame": 333,
+          "sourceEndFrame": 639,
+          "comparedFrames": 307,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 95,
+          "referencePeakFrame": 173,
+          "componentPeakFrame": 173,
+          "baselineMotionGap": 4.755,
+          "previousMotionGap": 3.569,
+          "revisedMotionGap": 3.567,
+          "largestMotionGap": 47.0
+        }
+      },
+      {
+        "start": 26.666666666666668,
+        "end": 37.75,
+        "name": "Project wall to meditation prototype",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out covers the camera handoff. Agent Campaign Plan Checklist covers the intermediate implementation progress.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 37.75,
+        "end": 45.916666666666664,
+        "name": "Comment to Theme Toggle",
+        "decision": "Built",
+        "note": "The comment, palette and dark result now follow the phone framing. The supporting controls use an example project.",
+        "preview": "/components/comment-to-theme-toggle/",
+        "pick": true,
+        "editorialUse": "Demonstrate a designer requesting an evening setting and then applying it",
+        "closestMatch": "Code Mode Glow Switch",
+        "motionReview": {
+          "sourceStartFrame": 906,
+          "sourceEndFrame": 1101,
+          "comparedFrames": 196,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 42,
+          "referencePeakFrame": 170,
+          "componentPeakFrame": 170,
+          "baselineMotionGap": 3.849,
+          "previousMotionGap": 3.034,
+          "revisedMotionGap": 2.722,
+          "largestMotionGap": 19.7
+        }
+      },
+      {
+        "start": 45.916666666666664,
+        "end": 47.333333333333336,
+        "name": "Project wall and retreat layout",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out provides the project-wall transition into another brief.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 47.333333333333336,
+        "end": 52.916666666666664,
+        "name": "Commented Image Replacement",
+        "decision": "Built",
+        "note": "The image change stays behind its review thread. The request field retains its contrast through the zoom.",
+        "preview": "/components/commented-image-replacement/",
+        "pick": true,
+        "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
+        "closestMatch": "Design Annotation Board",
+        "motionReview": {
+          "sourceStartFrame": 1136,
+          "sourceEndFrame": 1269,
+          "comparedFrames": 134,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 62,
+          "referencePeakFrame": 129,
+          "componentPeakFrame": 62,
+          "baselineMotionGap": 6.961,
+          "previousMotionGap": 5.392,
+          "revisedMotionGap": 5.389,
+          "largestMotionGap": 22.3
+        }
+      },
+      {
+        "start": 52.916666666666664,
+        "end": 59.0,
+        "name": "Local heading controls and text revision",
+        "decision": "Reuse",
+        "note": "Live Hue Picker and Inline Letter Edit cover changing the highlighted heading and editing copy.",
+        "preview": "/components/live-hue-picker/"
+      },
+      {
+        "start": 59.0,
+        "end": 64.375,
+        "name": "Commented Bar to Line Chart",
+        "decision": "Built",
+        "note": "The bar-to-line change stays anchored to the comment. The inactive composer text is darker against the canvas.",
+        "preview": "/components/commented-bar-to-line-chart/",
+        "pick": true,
+        "editorialUse": "Change a performance chart into a trend without losing any signed data values",
+        "closestMatch": "Gradient Line Chart Counter",
+        "motionReview": {
+          "sourceStartFrame": 1416,
+          "sourceEndFrame": 1544,
+          "comparedFrames": 129,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 48,
+          "referencePeakFrame": 48,
+          "componentPeakFrame": 47,
+          "baselineMotionGap": 5.843,
+          "previousMotionGap": 4.014,
+          "revisedMotionGap": 4.014,
+          "largestMotionGap": 51.7
+        }
+      },
+      {
+        "start": 64.375,
+        "end": 70.25,
+        "name": "Export Format to Handoff",
+        "decision": "Built",
+        "note": "The export menu stays aligned to the selected work. The prompt remains distinct from its surrounding paper.",
+        "preview": "/components/export-format-to-handoff/",
+        "editorialUse": "Explain how a team hands its approved design to a developer",
+        "closestMatch": "Copy API Request Demo",
+        "motionReview": {
+          "sourceStartFrame": 1545,
+          "sourceEndFrame": 1685,
+          "comparedFrames": 141,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 109,
+          "referencePeakFrame": 108,
+          "componentPeakFrame": 108,
+          "baselineMotionGap": 7.182,
+          "previousMotionGap": 5.865,
+          "revisedMotionGap": 5.865,
+          "largestMotionGap": 51.8
+        }
+      },
+      {
+        "start": 70.25,
+        "end": 73.33333333333333,
+        "name": "Projects recede into gallery",
+        "decision": "Reuse",
+        "note": "Website Gallery Zoom Out can end with multiple unrelated project canvases.",
+        "preview": "/components/website-gallery-zoom-out/"
+      },
+      {
+        "start": 73.33333333333333,
+        "end": 81.5,
+        "name": "Design and parent-brand signatures",
+        "decision": "Skip",
+        "note": "The alternating wordmarks serve the product attribution."
+      }
+    ],
+    "objective": "Show designers how feedback on a working prototype turns into visible changes in the design.",
+    "editorialPattern": "Keep the comment attached to its target while the requested change appears, then interact with the revised control."
   }
 }
