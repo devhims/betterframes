@@ -2592,8 +2592,8 @@
         "start": 10.385375,
         "end": 13.26325,
         "name": "Photo Choice to Exposure",
-        "decision": "Needs refinement",
-        "note": "The selected variant expands before the floating exposure slider changes its pixels. The preview shows the previous version. Check the new render against film frame 255 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The proposed photographs move back into the editor and the chosen picture expands into the exposure tool. The supplied image remains editable.",
         "preview": "/components/photo-choice-to-exposure/",
         "pick": true,
         "editorialUse": "Compare two grades of a portrait and brighten the one selected",
@@ -2603,13 +2603,13 @@
           "sourceEndFrame": 317,
           "comparedFrames": 69,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 6,
+          "largestChangeDifferenceFrame": 67,
           "referencePeakFrame": 6,
-          "componentPeakFrame": 34,
+          "componentPeakFrame": 6,
           "baselineMotionGap": 6.2,
-          "previousMotionGap": 5.871,
-          "revisedMotionGap": 5.469,
-          "largestMotionGap": 33.8
+          "previousMotionGap": 5.469,
+          "revisedMotionGap": 2.541,
+          "largestMotionGap": 16.1
         }
       },
       {
@@ -2638,8 +2638,8 @@
         "start": 26.735041666666664,
         "end": 35.660624999999996,
         "name": "Two-Pass Poster Revision",
-        "decision": "Needs refinement",
-        "note": "The text and date update first. A separate request changes the image and the camera returns to the whole poster. The preview shows the previous version. Check the new render against film frame 847 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The caption changes before the picture. A red flash marks the second edit on frame 175. The new project is visible through the pullback.",
         "preview": "/components/two-pass-poster-revision/",
         "pick": true,
         "editorialUse": "Demonstrate revising the copy and hero image of an event poster independently",
@@ -2649,13 +2649,13 @@
           "sourceEndFrame": 854,
           "comparedFrames": 214,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 206,
+          "largestChangeDifferenceFrame": 175,
           "referencePeakFrame": 175,
-          "componentPeakFrame": 175,
+          "componentPeakFrame": 102,
           "baselineMotionGap": 2.711,
-          "previousMotionGap": 2.533,
-          "revisedMotionGap": 2.377,
-          "largestMotionGap": 21.9
+          "previousMotionGap": 2.377,
+          "revisedMotionGap": 1.506,
+          "largestMotionGap": 19.4
         }
       },
       {
@@ -2676,8 +2676,8 @@
         "start": 42.667624999999994,
         "end": 47.422374999999995,
         "name": "Document Merge Tray",
-        "decision": "Needs refinement",
-        "note": "Filenames arrive inside the drop zone, become separate thumbnails and change order before converging into one packet. The preview shows the previous version. Check the new render against film frame 1107 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selected files move into the tray before the combined document appears. The editor chrome and preview pages are illustrative.",
         "preview": "/components/document-merge-tray/",
         "pick": true,
         "editorialUse": "Gather application pages and move the portfolio ahead of the reference letters",
@@ -2687,21 +2687,21 @@
           "sourceEndFrame": 1136,
           "comparedFrames": 114,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 84,
+          "largestChangeDifferenceFrame": 38,
           "referencePeakFrame": 84,
-          "componentPeakFrame": 100,
+          "componentPeakFrame": 97,
           "baselineMotionGap": 2.349,
-          "previousMotionGap": 2.645,
-          "revisedMotionGap": 2.245,
-          "largestMotionGap": 7.9
+          "previousMotionGap": 2.245,
+          "revisedMotionGap": 1.658,
+          "largestMotionGap": 7.3
         }
       },
       {
         "start": 47.422374999999995,
         "end": 53.803749999999994,
         "name": "Inline Letter Edit",
-        "decision": "Needs refinement",
-        "note": "An edit request becomes a formatting palette. The actual recipient changes and the edited first page settles over its packet. The preview shows the previous version. Check the new render against film frame 1255 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The initial sheet opens into a two-part heading, inline controls and a revised letter. The example uses different type and copy.",
         "preview": "/components/inline-letter-edit/",
         "editorialUse": "Personalize a form letter while retaining its typesetting and surrounding pages",
         "closestMatch": "Inline Calendar Popover",
@@ -2710,13 +2710,13 @@
           "sourceEndFrame": 1289,
           "comparedFrames": 153,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 118,
+          "largestChangeDifferenceFrame": 149,
           "referencePeakFrame": 117,
           "componentPeakFrame": 117,
           "baselineMotionGap": 4.507,
-          "previousMotionGap": 3.715,
-          "revisedMotionGap": 3.61,
-          "largestMotionGap": 34.4
+          "previousMotionGap": 3.61,
+          "revisedMotionGap": 3.178,
+          "largestMotionGap": 22.9
         }
       },
       {

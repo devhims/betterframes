@@ -33484,12 +33484,12 @@
       ],
       "format": "canvas",
       "fps": 23.976023976023978,
-      "frames": 119,
+      "frames": 114,
       "posterFrame": 78,
-      "poster": "https://media.betterframes.dev/component-previews/document-merge-tray.cecc4d1be76a2301fc7f.png",
+      "poster": "https://media.betterframes.dev/component-previews/document-merge-tray.b2d74f5977a5b6ed2615.png",
       "preview": "/components/document-merge-tray/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/document-merge-tray.7a08855bf4df6c9ca12c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/document-merge-tray.5f3734a281479ab7286d.mp4",
       "useCases": [
         "Gather application pages and move the portfolio ahead of the reference letters"
       ]
@@ -33553,10 +33553,10 @@
       "fps": 23.976023976023978,
       "frames": 153,
       "posterFrame": 99,
-      "poster": "https://media.betterframes.dev/component-previews/inline-letter-edit.ca3282f466a93186c971.png",
+      "poster": "https://media.betterframes.dev/component-previews/inline-letter-edit.eba0d727d9fb1586fca8.png",
       "preview": "/components/inline-letter-edit/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/inline-letter-edit.ce3745c738d9e5f644d0.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/inline-letter-edit.b450cdbfae771bcccedd.mp4",
       "useCases": [
         "Personalize a form letter while retaining its typesetting and surrounding pages"
       ]
@@ -33618,12 +33618,12 @@
       "format": "canvas",
       "placeholderImages": true,
       "fps": 23.976023976023978,
-      "frames": 78,
+      "frames": 69,
       "posterFrame": 50,
-      "poster": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.1fdfae027756d887cc82.png",
+      "poster": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.fa27f2936ae38358e190.png",
       "preview": "/components/photo-choice-to-exposure/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.af9d5957ce901b6e1145.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.013f043307c415389978.mp4",
       "useCases": [
         "Compare two grades of a portrait and brighten the one selected"
       ]
@@ -33688,10 +33688,10 @@
       "fps": 23.976023976023978,
       "frames": 214,
       "posterFrame": 177,
-      "poster": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.47910ba7a06cdafc52d4.png",
+      "poster": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.1980912f7c3231f031dc.png",
       "preview": "/components/two-pass-poster-revision/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.438fb20517af3e38fdf2.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.002917a2d46c5a9b1b1e.mp4",
       "useCases": [
         "Demonstrate revising the copy and hero image of an event poster independently"
       ]
