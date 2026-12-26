@@ -2568,8 +2568,8 @@
         "start": 0.9666666666666667,
         "end": 4.466666666666667,
         "name": "Role Badges to Team Title",
-        "decision": "Needs refinement",
-        "note": "The badges separate from a center point, rise together and leave room for the underlined promise. The preview shows the previous version. Check the new render against film frame 65 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Five sample badges lift as the two-line headline enters at frame 35. The underline follows the final word.",
         "preview": "/components/role-badges-to-team-title/",
         "editorialUse": "Introduce a crew of distinct specialists before revealing its promise",
         "closestMatch": "Employee Role Photo Reveal",
@@ -2580,11 +2580,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 36,
           "referencePeakFrame": 36,
-          "componentPeakFrame": 38,
+          "componentPeakFrame": 35,
           "baselineMotionGap": 0.657,
-          "previousMotionGap": 1.417,
-          "revisedMotionGap": 0.539,
-          "largestMotionGap": 10.3
+          "previousMotionGap": 0.539,
+          "revisedMotionGap": 0.537,
+          "largestMotionGap": 11.9
         }
       },
       {
@@ -2615,8 +2615,8 @@
         "start": 13.733333333333333,
         "end": 23.7,
         "name": "Transcript to Reviewed Notes",
-        "decision": "Needs refinement",
-        "note": "A wave docks beside the transcript, the review tab checks the material, and agreed notes replace the checklist. The preview shows the previous version. Check the new render against film frame 657 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The audio envelope leads into the transcript and note review. The report replaces the close view on frame 245.",
         "preview": "/components/transcript-to-reviewed-notes/",
         "pick": true,
         "editorialUse": "Show an archive planning call becoming an agreed list of next steps",
@@ -2626,13 +2626,13 @@
           "sourceEndFrame": 710,
           "comparedFrames": 299,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 245,
+          "largestChangeDifferenceFrame": 35,
           "referencePeakFrame": 245,
-          "componentPeakFrame": 23,
+          "componentPeakFrame": 245,
           "baselineMotionGap": 1.382,
-          "previousMotionGap": 1.374,
-          "revisedMotionGap": 1.324,
-          "largestMotionGap": 12.3
+          "previousMotionGap": 1.324,
+          "revisedMotionGap": 1.091,
+          "largestMotionGap": 10.0
         }
       },
       {
@@ -2663,8 +2663,8 @@
         "start": 32.43333333333333,
         "end": 42.06666666666667,
         "name": "Source Tabs to Cited Answer",
-        "decision": "Needs refinement",
-        "note": "The answer stays in place while source tabs change the evidence rows. The preview shows the previous version. Check the new render against film frame 1144 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The search is visible through frame 58. Switching source tabs changes the evidence under the same answer.",
         "preview": "/components/source-tabs-to-cited-answer/",
         "pick": true,
         "editorialUse": "Trace a production answer across multiple repositories while keeping the question in view",
@@ -2674,13 +2674,13 @@
           "sourceEndFrame": 1261,
           "comparedFrames": 289,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 171,
+          "largestChangeDifferenceFrame": 59,
           "referencePeakFrame": 167,
-          "componentPeakFrame": 168,
+          "componentPeakFrame": 172,
           "baselineMotionGap": 1.196,
-          "previousMotionGap": 1.458,
-          "revisedMotionGap": 0.923,
-          "largestMotionGap": 9.6
+          "previousMotionGap": 0.923,
+          "revisedMotionGap": 0.607,
+          "largestMotionGap": 8.9
         }
       },
       {
@@ -2719,8 +2719,8 @@
         "start": 51.46666666666667,
         "end": 59.7,
         "name": "Research Ledger to Saved Report",
-        "decision": "Needs refinement",
-        "note": "Counts accumulate from editable evidence batches. The findings settle into the same titled report after Save. The preview shows the previous version. Check the new render against film frame 1765 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The ledger and evidence rows scroll into the report. Its strongest motion lands within one frame of the source.",
         "preview": "/components/research-ledger-to-saved-report/",
         "pick": true,
         "editorialUse": "Show how the supporting collections add up before a field report gets saved",
@@ -2730,21 +2730,21 @@
           "sourceEndFrame": 1790,
           "comparedFrames": 247,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 221,
+          "largestChangeDifferenceFrame": 162,
           "referencePeakFrame": 179,
-          "componentPeakFrame": 181,
+          "componentPeakFrame": 178,
           "baselineMotionGap": 3.07,
-          "previousMotionGap": 2.763,
-          "revisedMotionGap": 2.657,
-          "largestMotionGap": 18.7
+          "previousMotionGap": 2.657,
+          "revisedMotionGap": 1.552,
+          "largestMotionGap": 9.8
         }
       },
       {
         "start": 59.7,
         "end": 64.4,
         "name": "Group Invite to Member Stack",
-        "decision": "Needs refinement",
-        "note": "The invitation resolves into initials and an overflow count derived from the supplied group. The preview shows the previous version. Check the new render against film frame 1808 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The view moves from the report to the share control. The group resolves to a row of member initials after the invite.",
         "preview": "/components/group-invite-to-member-stack/",
         "editorialUse": "Invite field reviewers and verify who now has access to the report",
         "closestMatch": "Collaborator Avatar Overflow",
@@ -2753,13 +2753,13 @@
           "sourceEndFrame": 1931,
           "comparedFrames": 141,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 17,
+          "largestChangeDifferenceFrame": 115,
           "referencePeakFrame": 16,
-          "componentPeakFrame": 15,
+          "componentPeakFrame": 14,
           "baselineMotionGap": 1.394,
-          "previousMotionGap": 1.364,
-          "revisedMotionGap": 1.311,
-          "largestMotionGap": 12.1
+          "previousMotionGap": 1.311,
+          "revisedMotionGap": 0.576,
+          "largestMotionGap": 4.9
         }
       },
       {
