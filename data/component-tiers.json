@@ -493,5 +493,11 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "analysis-budget-to-activity-badge": "pro",
+  "night-surface-to-deeper-black": "pro",
+  "resize-controls-into-quick-panel": "pro",
+  "selected-swatch-to-tonal-scale": "pro",
+  "usage-line-to-share-steps": "pro",
+  "wire-digits-to-docked-readout": "pro"
 }
