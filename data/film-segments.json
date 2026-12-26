@@ -2562,7 +2562,7 @@
         "end": 1.8,
         "name": "Sequencer Character Tiles",
         "decision": "Built",
-        "note": "Two independently moving pad grids build the editable readout with stepped illumination.",
+        "note": "Two moving grids build the readout with stepped illumination. Lit and unlit pads keep distinct values with a custom palette.",
         "preview": "/components/sequencer-character-tiles/",
         "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
         "closestMatch": "3D Sequencer Key Grid",
@@ -2575,7 +2575,7 @@
           "referencePeakFrame": 10,
           "componentPeakFrame": 107,
           "baselineMotionGap": 1.543,
-          "previousMotionGap": 0.749,
+          "previousMotionGap": 0.944,
           "revisedMotionGap": 0.944,
           "largestMotionGap": 3.4
         }
@@ -2648,7 +2648,7 @@
         "end": 39.75,
         "name": "Loop Recipe to Arrangement",
         "decision": "Built",
-        "note": "The recipe menu arrives on frame 134 and the rack on 218, followed by the staggered track change.",
+        "note": "The menu arrives on frame 134 and the rack on frame 218. Track names retain contrast over the selected palette.",
         "preview": "/components/loop-recipe-to-arrangement/",
         "pick": true,
         "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
@@ -2662,7 +2662,7 @@
           "referencePeakFrame": 134,
           "componentPeakFrame": 134,
           "baselineMotionGap": 0.499,
-          "previousMotionGap": 0.421,
+          "previousMotionGap": 0.458,
           "revisedMotionGap": 0.458,
           "largestMotionGap": 11.6
         }
@@ -2742,7 +2742,7 @@
         "end": 64.73333333333333,
         "name": "Chord Scan Piano Roll",
         "decision": "Built",
-        "note": "The right-hand piano roll now scans the note groups independently on frames 65, 120 and 175.",
+        "note": "The right-hand roll scans the note groups on frames 65, 120 and 175. Note colors adapt to the roll surface.",
         "preview": "/components/chord-scan-piano-roll/",
         "pick": true,
         "editorialUse": "Follow a reharmonized progression and identify each triad from its actual notes",
@@ -2756,7 +2756,7 @@
           "referencePeakFrame": 175,
           "componentPeakFrame": 65,
           "baselineMotionGap": 0.242,
-          "previousMotionGap": 0.136,
+          "previousMotionGap": 0.093,
           "revisedMotionGap": 0.093,
           "largestMotionGap": 0.7
         }
@@ -2774,7 +2774,7 @@
         "end": 71.91666666666667,
         "name": "Remix to Stem Lanes",
         "decision": "Built",
-        "note": "Stem lanes enter at frame 77 and clear to the right. The example waveforms are synthetic.",
+        "note": "The stems enter on frame 77 and disperse to the right. Replacement wave colors are checked against the lane while the default keeps its red.",
         "preview": "/components/remix-to-stem-lanes/",
         "pick": true,
         "editorialUse": "Demonstrate offline separation of a field recording into independent tracks",
@@ -2788,7 +2788,7 @@
           "referencePeakFrame": 77,
           "componentPeakFrame": 219,
           "baselineMotionGap": 0.356,
-          "previousMotionGap": 0.302,
+          "previousMotionGap": 0.328,
           "revisedMotionGap": 0.328,
           "largestMotionGap": 4.0
         }
