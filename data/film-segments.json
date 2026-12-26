@@ -2577,7 +2577,7 @@
         "end": 8.966666666666667,
         "name": "Orbiting Asset Cloud Dispersal",
         "decision": "Needs refinement",
-        "note": "Each asset occupies its own rotating depth position. Near objects grow and pass in front of the far layer as the sphere opens. The preview shows the previous version. Compare the revised motion near film frame 177 before release.",
+        "note": "Each asset occupies its own rotating depth position. Near objects grow and pass in front of the far layer as the sphere opens. The preview shows the previous version. Check the new render against film frame 177 and its neighbors before release.",
         "preview": "/components/orbiting-asset-cloud-dispersal/",
         "pick": true,
         "editorialUse": "Expand a library of related objects into a deep field of individual examples",
@@ -2586,9 +2586,14 @@
           "sourceStartFrame": 174,
           "sourceEndFrame": 268,
           "comparedFrames": 95,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 3,
           "referencePeakFrame": 3,
-          "componentPeakFrame": 57
+          "componentPeakFrame": 57,
+          "baselineMotionGap": 16.325,
+          "previousMotionGap": 14.495,
+          "revisedMotionGap": 14.565,
+          "largestMotionGap": 57.9
         }
       },
       {
@@ -2604,7 +2609,7 @@
         "end": 21.4,
         "name": "Contact Strip to Concept Ring",
         "decision": "Needs refinement",
-        "note": "Upright cards move from a line into a ring around a claim. The selected item leaves its orbit to fill the last shot. The preview shows the previous version. Compare the revised motion near film frame 575 before release.",
+        "note": "Upright cards move from a line into a ring around a claim. The selected item leaves its orbit to fill the last shot. The preview shows the previous version. Check the new render against film frame 575 and its neighbors before release.",
         "preview": "/components/contact-strip-to-concept-ring/",
         "pick": true,
         "editorialUse": "Explore a contact sheet and select one concept for development",
@@ -2613,9 +2618,14 @@
           "sourceStartFrame": 459,
           "sourceEndFrame": 641,
           "comparedFrames": 183,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 116,
           "referencePeakFrame": 116,
-          "componentPeakFrame": 116
+          "componentPeakFrame": 116,
+          "baselineMotionGap": 8.024,
+          "previousMotionGap": 7.111,
+          "revisedMotionGap": 7.144,
+          "largestMotionGap": 116.2
         }
       },
       {
@@ -2639,7 +2649,7 @@
         "end": 30.233333333333334,
         "name": "Stepped Tint Tile Field",
         "decision": "Needs refinement",
-        "note": "The stationary grid carries changing gradients while neighboring cells advance on different phases. The preview shows the previous version. Compare the revised motion near film frame 786 before release.",
+        "note": "The stationary grid carries changing gradients while neighboring cells advance on different phases. The preview shows the previous version. Check the new render against film frame 848 and its neighbors before release.",
         "preview": "/components/stepped-tint-tile-field/",
         "editorialUse": "Provide a looping block-gradient field behind a product demonstration",
         "closestMatch": "Prismatic Study Margins",
@@ -2647,9 +2657,14 @@
           "sourceStartFrame": 782,
           "sourceEndFrame": 906,
           "comparedFrames": 125,
-          "largestChangeDifferenceFrame": 4,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 66,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 4
+          "componentPeakFrame": 6,
+          "baselineMotionGap": 2.481,
+          "previousMotionGap": 3.012,
+          "revisedMotionGap": 2.464,
+          "largestMotionGap": 15.2
         }
       },
       {
@@ -2657,7 +2672,7 @@
         "end": 30.233333333333334,
         "name": "Clay to Painted Turntable",
         "decision": "Needs refinement",
-        "note": "The same 3D geometry repeats its orbit for the material pass. Silhouette, occlusion and viewing angle follow the actual mesh. The preview shows the previous version. Compare the revised motion near film frame 786 before release.",
+        "note": "The same 3D geometry repeats its orbit for the material pass. Silhouette, occlusion and viewing angle follow the actual mesh. The preview shows the previous version. Check the new render against film frame 784 and its neighbors before release.",
         "preview": "/components/clay-to-painted-turntable/",
         "pick": true,
         "editorialUse": "Compare surface treatments at the same camera positions",
@@ -2666,9 +2681,14 @@
           "sourceStartFrame": 782,
           "sourceEndFrame": 906,
           "comparedFrames": 125,
-          "largestChangeDifferenceFrame": 4,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 2,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 4
+          "componentPeakFrame": 2,
+          "baselineMotionGap": 3.039,
+          "previousMotionGap": 3.395,
+          "revisedMotionGap": 2.702,
+          "largestMotionGap": 23.5
         }
       },
       {
@@ -2738,7 +2758,7 @@
         "end": 62.833333333333336,
         "name": "Model Pullback to World Title",
         "decision": "Needs refinement",
-        "note": "The same model stays on the ground as the camera retreats and the surrounding set appears. The final letters contain the moving view. The preview shows the previous version. Compare the revised motion near film frame 1884 before release.",
+        "note": "The same model stays on the ground as the camera retreats and the surrounding set appears. The final letters contain the moving view. The preview shows the previous version. Check the new render against film frame 1884 and its neighbors before release.",
         "preview": "/components/model-pullback-to-world-title/",
         "pick": true,
         "editorialUse": "Reveal how a single model fits into a larger scene and carry the result into a title",
@@ -2747,9 +2767,14 @@
           "sourceStartFrame": 1675,
           "sourceEndFrame": 1884,
           "comparedFrames": 210,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 209,
           "referencePeakFrame": 209,
-          "componentPeakFrame": 117
+          "componentPeakFrame": 116,
+          "baselineMotionGap": 10.132,
+          "previousMotionGap": 10.194,
+          "revisedMotionGap": 9.244,
+          "largestMotionGap": 36.1
         }
       },
       {
