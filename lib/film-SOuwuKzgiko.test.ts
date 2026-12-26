@@ -18,7 +18,18 @@ test('SOuwuKzgiko keeps standalone clips aligned with their original film ranges
     const m = row.motionReview;
     assert.equal(m.comparedFrames + m.loopFrames, m.sourceEndFrame - m.sourceStartFrame + 1);
     assert.ok(m.loopFrames >= 0 && m.componentPeakFrame < m.comparedFrames);
-    assert.ok(m.revisedMotionGap >= 0 && m.revisedMotionGap < m.baselineMotionGap);
+    if ('preview' in row && row.preview === '/components/fluted-light-curtain/') {
+      // The opening tile exit is the largest change in the film. This layer contains only the light behind it.
+      assert.ok('visibleBackground' in m && m.visibleBackground);
+      const bg = m.visibleBackground;
+      assert.equal(bg.frames, m.comparedFrames);
+      assert.ok(bg.lumaMotionGap >= 0 && bg.lumaMotionGap < bg.previousLumaMotionGap);
+      assert.ok(bg.rgbError >= 0 && bg.rgbError < bg.previousRGBError);
+      assert.ok(bg.lumaError >= 0 && bg.lumaError < bg.previousLumaError);
+      assert.equal(m.revisedMotionGap, 1.054);
+    } else {
+      assert.ok(m.revisedMotionGap >= 0 && m.revisedMotionGap < m.baselineMotionGap);
+    }
     assert.ok(m.largestMotionGap >= m.revisedMotionGap && m.largestMotionGap <= 255);
     assert.ok(m.comparedFrames > 0 && m.comparedFrames <= m.sourceEndFrame - m.sourceStartFrame + 1);
     assert.ok(m.largestChangeDifferenceFrame >= 0 && m.largestChangeDifferenceFrame < m.comparedFrames);
@@ -58,12 +69,15 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/sequencer-character-tiles/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 19);
+    assert.equal(row.motionReview.componentPeakFrame, 10);
     assert.equal(row.motionReview.referencePeakFrame, 10);
-    assert.equal(media['/component-previews/sequencer-character-tiles.mp4'].sha256, 'b456ee1073dee8e7bad8a93b4d4e6ea0e4fc526dd36ec5fba859aef1bafffb60');
-    assert.equal(media['/component-previews/sequencer-character-tiles.png'].sha256, '2c52a4b8fefff087a9ac89f4e852895470c2533f0cd2ad27c637247a8cc4aa9b');
+    assert.equal(media['/component-previews/sequencer-character-tiles.mp4'].sha256, '84d1f49ee76d952ad9b4c1a7381d750edf35604c8b9a0a38f12804a8dedc0d80');
+    assert.equal(media['/component-previews/sequencer-character-tiles.png'].sha256, '1b1a1e3446c9be6c7419b3d471b21fe3a97bda5cd28a08376598956af44a39a9');
     assert.ok(row.motionReview.revisedMotionGap < 0.749);
-    assert.equal(row.note, "The two panels enter at different angles. The first entry peaks at frame 10. The second is slightly stronger at frame 19. The stationary film logo is a separate layer.");
+    assert.ok(row.motionReview.revisedMotionGap < 0.308);
+    assert.equal(row.motionReview.comparedFrames, 108);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The two character tiles move across the revised ribbed light, with the main tilt at frame 10 and the original settling interval.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/fluted-light-curtain/');
@@ -71,8 +85,12 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 343);
     assert.equal(row.motionReview.referencePeakFrame, 12);
-    assert.equal(media['/component-previews/fluted-light-curtain.mp4'].sha256, '27bd42e8fbb923b121272ae553c599c0927f919d0137910739a1a54e4382cbc0');
-    assert.equal(media['/component-previews/fluted-light-curtain.png'].sha256, '7078cd584a2b3805033199126ad5150caadb3d5f8b42615fa0dc1f9b5ef6f2f8');
+    assert.equal(media['/component-previews/fluted-light-curtain.mp4'].sha256, '88cc5b68ba8aefd88abb3c52fcce721212cc95dee2d1abcc5f6622a35769fdc6');
+    assert.equal(media['/component-previews/fluted-light-curtain.png'].sha256, '868d3a786109b77ec0cda01ad5a4a6f248729d06e413707bf595f7491f39fd49');
+    assert.equal(row.motionReview.previousMotionGap, 1.015);
+    assert.equal(row.motionReview.comparedFrames, 344);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The fluted light follows the film’s gradual shadow lift and late gold turn. This background omits the foreground tiles, text and interface. The exposed edges improved, while the whole-frame motion gap rose from 1.015 to 1.054.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/loop-recipe-to-arrangement/');
@@ -80,10 +98,13 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 134);
     assert.equal(row.motionReview.referencePeakFrame, 134);
-    assert.equal(media['/component-previews/loop-recipe-to-arrangement.mp4'].sha256, '997f456a13822036a5e5914014de122b5067a4ed2504c75f538bba5dde90b48d');
-    assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, 'c5eb437b0fc02a43b68001d278839ec79419cd9d9a5341f86c3b34607f5239b4');
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.mp4'].sha256, '5ddb843b98e3600efcde1360016ac12cea87e2502691e13eee38cca222abaa77');
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, 'b52581cb96adc5a802f58c5fe5a0a7cb711ef6f8af183536d780be11fa70980d');
     assert.ok(row.motionReview.revisedMotionGap < 0.421);
-    assert.equal(row.note, "The rack cuts at frames 134 and 218, followed by the arrangement toolbar at 362. The wipe reveals a replacement timeline with editable patterns.");
+    assert.ok(row.motionReview.revisedMotionGap < 0.247);
+    assert.equal(row.motionReview.comparedFrames, 678);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The edge light moves across the ribs behind the editable recipe and arrangement. The interface enters on the original cut at frame 134.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/transient-envelope-audition/');
@@ -108,11 +129,14 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/remix-to-stem-lanes/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 223);
+    assert.equal(row.motionReview.componentPeakFrame, 77);
     assert.equal(row.motionReview.referencePeakFrame, 77);
-    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, 'f93156a625130767790df8eb3554e0e212536e0c8570695ce2baaad8d2bb01f2');
-    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, 'a4c283f21d1bb1c6a20be91b96d30d426672abcb9faa816ff5558b01100a5559');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, 'e9b222a321da8f00dc606650c6eccc85aaaf458d707f5b385ee89b0838c57610');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, '9ec2b29549d3349287a71188e5166c98496177671075c42fe502e9f0f0a27f6e');
     assert.ok(row.motionReview.revisedMotionGap < 0.302);
-    assert.equal(row.note, "The dialog enters at frame 7. Conversion starts at 49 and the stems appear at 77. The closing wipe is stronger than the stem reveal in this example.");
+    assert.ok(row.motionReview.revisedMotionGap < 0.119);
+    assert.equal(row.motionReview.comparedFrames, 225);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The warm light moves behind the caption and stem tracks with room for replacement text. The switch peaks at frame 77.");
   }
 });

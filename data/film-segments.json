@@ -2562,7 +2562,7 @@
         "end": 1.8,
         "name": "Sequencer Character Tiles",
         "decision": "Built",
-        "note": "The two panels enter at different angles. The first entry peaks at frame 10. The second is slightly stronger at frame 19. The stationary film logo is a separate layer.",
+        "note": "The two character tiles move across the revised ribbed light, with the main tilt at frame 10 and the original settling interval.",
         "preview": "/components/sequencer-character-tiles/",
         "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
         "closestMatch": "3D Sequencer Key Grid",
@@ -2571,13 +2571,13 @@
           "sourceEndFrame": 107,
           "comparedFrames": 108,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 104,
+          "largestChangeDifferenceFrame": 32,
           "referencePeakFrame": 10,
-          "componentPeakFrame": 19,
+          "componentPeakFrame": 10,
           "baselineMotionGap": 1.543,
-          "previousMotionGap": 0.944,
-          "revisedMotionGap": 0.308,
-          "largestMotionGap": 1.2
+          "previousMotionGap": 0.308,
+          "revisedMotionGap": 0.296,
+          "largestMotionGap": 1.1
         }
       },
       {
@@ -2585,7 +2585,7 @@
         "end": 7.533333333333333,
         "name": "Fluted Light Curtain",
         "decision": "Built",
-        "note": "The corner folds and moving illumination warm across the original interval. The field reverses for longer edits.",
+        "note": "The fluted light follows the film’s gradual shadow lift and late gold turn. This background omits the foreground tiles, text and interface. The exposed edges improved, while the whole-frame motion gap rose from 1.015 to 1.054.",
         "preview": "/components/fluted-light-curtain/",
         "pick": true,
         "editorialUse": "Carry a stage lineup across several acts using a single moving background",
@@ -2599,9 +2599,19 @@
           "referencePeakFrame": 12,
           "componentPeakFrame": 343,
           "baselineMotionGap": 1.036,
-          "previousMotionGap": 1.016,
-          "revisedMotionGap": 1.015,
-          "largestMotionGap": 12.3
+          "previousMotionGap": 1.015,
+          "revisedMotionGap": 1.054,
+          "largestMotionGap": 12.5,
+          "visibleBackground": {
+            "frames": 344,
+            "region": "Uncovered edges at 320x180, excluding tiles, titles and interface panels. Masks change at frames 24, 194 and 325.",
+            "previousRGBError": 38.8339,
+            "rgbError": 9.2961,
+            "previousLumaError": 35.4512,
+            "lumaError": 7.4289,
+            "previousLumaMotionGap": 0.2049,
+            "lumaMotionGap": 0.1107
+          }
         }
       },
       {
@@ -2648,7 +2658,7 @@
         "end": 39.75,
         "name": "Loop Recipe to Arrangement",
         "decision": "Built",
-        "note": "The rack cuts at frames 134 and 218, followed by the arrangement toolbar at 362. The wipe reveals a replacement timeline with editable patterns.",
+        "note": "The edge light moves across the ribs behind the editable recipe and arrangement. The interface enters on the original cut at frame 134.",
         "preview": "/components/loop-recipe-to-arrangement/",
         "pick": true,
         "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
@@ -2658,13 +2668,13 @@
           "sourceEndFrame": 2384,
           "comparedFrames": 678,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 134,
+          "largestChangeDifferenceFrame": 135,
           "referencePeakFrame": 134,
           "componentPeakFrame": 134,
           "baselineMotionGap": 0.499,
-          "previousMotionGap": 0.458,
-          "revisedMotionGap": 0.247,
-          "largestMotionGap": 3.3
+          "previousMotionGap": 0.247,
+          "revisedMotionGap": 0.228,
+          "largestMotionGap": 3.1
         }
       },
       {
@@ -2774,7 +2784,7 @@
         "end": 71.91666666666667,
         "name": "Remix to Stem Lanes",
         "decision": "Built",
-        "note": "The dialog enters at frame 7. Conversion starts at 49 and the stems appear at 77. The closing wipe is stronger than the stem reveal in this example.",
+        "note": "The warm light moves behind the caption and stem tracks with room for replacement text. The switch peaks at frame 77.",
         "preview": "/components/remix-to-stem-lanes/",
         "pick": true,
         "editorialUse": "Demonstrate offline separation of a field recording into independent tracks",
@@ -2784,13 +2794,13 @@
           "sourceEndFrame": 4314,
           "comparedFrames": 225,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 223,
+          "largestChangeDifferenceFrame": 213,
           "referencePeakFrame": 77,
-          "componentPeakFrame": 223,
+          "componentPeakFrame": 77,
           "baselineMotionGap": 0.356,
-          "previousMotionGap": 0.328,
-          "revisedMotionGap": 0.119,
-          "largestMotionGap": 2.7
+          "previousMotionGap": 0.119,
+          "revisedMotionGap": 0.099,
+          "largestMotionGap": 1.2
         }
       },
       {
