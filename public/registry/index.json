@@ -33483,10 +33483,10 @@
       "fps": 30,
       "frames": 213,
       "posterFrame": 158,
-      "poster": "https://media.betterframes.dev/component-previews/analysis-budget-to-activity-badge.49d044bed49454f812a4.png",
+      "poster": "https://media.betterframes.dev/component-previews/analysis-budget-to-activity-badge.d2e75459a094d11adbbb.png",
       "preview": "/components/analysis-budget-to-activity-badge/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/analysis-budget-to-activity-badge.8b7e19e87d3086aa92a2.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/analysis-budget-to-activity-badge.bdab81889ea8da5808a2.mp4",
       "useCases": [
         "Disclose how many minutes an analysis consumes and identify the service running it"
       ]
@@ -33547,10 +33547,10 @@
       "fps": 30,
       "frames": 129,
       "posterFrame": 77,
-      "poster": "https://media.betterframes.dev/component-previews/night-surface-to-deeper-black.1a04f438a51a8588f3f2.png",
+      "poster": "https://media.betterframes.dev/component-previews/night-surface-to-deeper-black.6ec0d47d98510e92fe22.png",
       "preview": "/components/night-surface-to-deeper-black/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/night-surface-to-deeper-black.c76747c8509be5e5fcbd.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/night-surface-to-deeper-black.a9865c5b5d45d7abd449.mp4",
       "useCases": [
         "Demonstrate a second darkness setting on an already dark instrument"
       ]
@@ -33611,10 +33611,10 @@
       "fps": 30,
       "frames": 214,
       "posterFrame": 164,
-      "poster": "https://media.betterframes.dev/component-previews/resize-controls-into-quick-panel.23c9edbcc841e98331f0.png",
+      "poster": "https://media.betterframes.dev/component-previews/resize-controls-into-quick-panel.0d80e92be58dac8998bc.png",
       "preview": "/components/resize-controls-into-quick-panel/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/resize-controls-into-quick-panel.88bb9fd35f9727301773.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/resize-controls-into-quick-panel.27cd2ac393e62116ea39.mp4",
       "useCases": [
         "Stage three instrument controls separately and carry their values into a compact panel"
       ]
@@ -33675,10 +33675,10 @@
       "fps": 30,
       "frames": 137,
       "posterFrame": 81,
-      "poster": "https://media.betterframes.dev/component-previews/selected-swatch-to-tonal-scale.743456eb4748e005310d.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-swatch-to-tonal-scale.3e5a07da47fa609f3c0e.png",
       "preview": "/components/selected-swatch-to-tonal-scale/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-swatch-to-tonal-scale.710c68a370dc1096e029.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-swatch-to-tonal-scale.0bb249ee3a540bf05e86.mp4",
       "useCases": [
         "Show how one chosen ink becomes a series of print tones and an equivalent neutral scale"
       ]
@@ -33739,10 +33739,10 @@
       "fps": 30,
       "frames": 108,
       "posterFrame": 70,
-      "poster": "https://media.betterframes.dev/component-previews/usage-line-to-share-steps.986829bec06efa228d7a.png",
+      "poster": "https://media.betterframes.dev/component-previews/usage-line-to-share-steps.f8acb2c6442dbc40df50.png",
       "preview": "/components/usage-line-to-share-steps/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/usage-line-to-share-steps.21aebee516937e967ee7.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/usage-line-to-share-steps.a84ef446fa9975f93fef.mp4",
       "useCases": [
         "Turn one usage line into a breakdown of how much processing each service used"
       ]
@@ -33803,10 +33803,10 @@
       "fps": 30,
       "frames": 234,
       "posterFrame": 102,
-      "poster": "https://media.betterframes.dev/component-previews/wire-digits-to-docked-readout.4478e6c0ac087a1e11f5.png",
+      "poster": "https://media.betterframes.dev/component-previews/wire-digits-to-docked-readout.b1f8261118601f9de037.png",
       "preview": "/components/wire-digits-to-docked-readout/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/wire-digits-to-docked-readout.18c16c4303c9c6521e3a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/wire-digits-to-docked-readout.4e34cf798b82888cfeb5.mp4",
       "useCases": [
         "Roll large wire numerals into a steady four-digit instrument reading"
       ]
