@@ -48,8 +48,10 @@ test('verified previews use the reviewed encodes and film timing for daylight-tw
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 26);
     assert.equal(row.motionReview.referencePeakFrame, 50);
-    assert.equal(media['/component-previews/daylight-two-color-haze.mp4'].sha256, 'a3dcbbc672b7f4573d2df19af0195161ef53c607667a6e96fa69d412139f6199');
+    assert.equal(media['/component-previews/daylight-two-color-haze.mp4'].sha256, '52dac642bed4fdfc191a46c8deedcdeea4a10929e107174aa9caafd800be0b96');
     assert.equal(media['/component-previews/daylight-two-color-haze.png'].sha256, '249f8bde83523ffd861bd4a2204cd4d1c1764aeed8ca38f77046520ca6073801');
+    assert.ok(row.motionReview.revisedMotionGap < 2.767);
+    assert.equal(row.note, "The light begins contracting before frame 26 and drifts through the second transition at 100. The field reverses beyond the 195-frame shot. Covered regions are inferred.");
   }
   {
     const row = reviews['bkC265GDMKw'].segments.find(r => 'preview' in r && r.preview === '/components/split-photo-word-to-pill/');
@@ -67,8 +69,10 @@ test('verified previews use the reviewed encodes and film timing for daylight-tw
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 32);
     assert.equal(row.motionReview.referencePeakFrame, 32);
-    assert.equal(media['/component-previews/stopped-tracks-to-continuing-line.mp4'].sha256, '2930f8ced2f0131224833ec48f3feb9a1b35e167e4018100b64a84a55b482ebe');
-    assert.equal(media['/component-previews/stopped-tracks-to-continuing-line.png'].sha256, '852be18e4aa03059b36c64956c1157e81022523769fc7a4554be1f25cb1a546c');
+    assert.equal(media['/component-previews/stopped-tracks-to-continuing-line.mp4'].sha256, '5c714f860cdc5494bbaec5b1be22d7ffb2689eae66f1fea7b7c6da999feeb0d0');
+    assert.equal(media['/component-previews/stopped-tracks-to-continuing-line.png'].sha256, 'debed956bb8f7890836568517e087379de6884d51b71569d68189fe13d7573ac');
+    assert.ok(row.motionReview.revisedMotionGap < 0.82);
+    assert.equal(row.note, "The camera tracks the converging lines. The stop flares at frame 32, then the blue line carries the closing phrase across the frame.");
   }
   {
     const row = reviews['bkC265GDMKw'].segments.find(r => 'preview' in r && r.preview === '/components/approval-button-to-sent-phrase/');

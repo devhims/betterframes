@@ -12978,8 +12978,8 @@
   "/component-previews/daylight-two-color-haze.mp4": {
     "fps": 24.0,
     "frames": 195,
-    "sha256": "a3dcbbc672b7f4573d2df19af0195161ef53c607667a6e96fa69d412139f6199",
-    "url": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.a3dcbbc672b7f4573d2d.mp4"
+    "sha256": "52dac642bed4fdfc191a46c8deedcdeea4a10929e107174aa9caafd800be0b96",
+    "url": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.52dac642bed4fdfc191a.mp4"
   },
   "/component-previews/daylight-two-color-haze.png": {
     "sha256": "249f8bde83523ffd861bd4a2204cd4d1c1764aeed8ca38f77046520ca6073801",
@@ -13018,11 +13018,11 @@
   "/component-previews/stopped-tracks-to-continuing-line.mp4": {
     "fps": 24.0,
     "frames": 95,
-    "sha256": "2930f8ced2f0131224833ec48f3feb9a1b35e167e4018100b64a84a55b482ebe",
-    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.2930f8ced2f013122483.mp4"
+    "sha256": "5c714f860cdc5494bbaec5b1be22d7ffb2689eae66f1fea7b7c6da999feeb0d0",
+    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.5c714f860cdc5494bbae.mp4"
   },
   "/component-previews/stopped-tracks-to-continuing-line.png": {
-    "sha256": "852be18e4aa03059b36c64956c1157e81022523769fc7a4554be1f25cb1a546c",
-    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.852be18e4aa03059b36c.png"
+    "sha256": "debed956bb8f7890836568517e087379de6884d51b71569d68189fe13d7573ac",
+    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.debed956bb8f78908365.png"
   }
 }

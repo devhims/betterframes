@@ -2570,7 +2570,7 @@
         "end": 12.166666666666666,
         "name": "Daylight Two Color Haze",
         "decision": "Built",
-        "note": "Four light pools follow the exposed background through the cuts at frames 26 and 100. The 195-frame passage reverses for longer edits. Covered regions are inferred.",
+        "note": "The light begins contracting before frame 26 and drifts through the second transition at 100. The field reverses beyond the 195-frame shot. Covered regions are inferred.",
         "preview": "/components/daylight-two-color-haze/",
         "editorialUse": "Carry several titles and product controls across a bright, colored field",
         "closestMatch": "Defocused Color Pools",
@@ -2583,9 +2583,9 @@
           "referencePeakFrame": 50,
           "componentPeakFrame": 26,
           "baselineMotionGap": 2.903,
-          "previousMotionGap": 2.767,
-          "revisedMotionGap": 2.814,
-          "largestMotionGap": 87.9
+          "previousMotionGap": 2.814,
+          "revisedMotionGap": 2.633,
+          "largestMotionGap": 87.6
         }
       },
       {
@@ -2625,7 +2625,7 @@
         "end": 12.166666666666666,
         "name": "Stopped Tracks to Continuing Line",
         "decision": "Built",
-        "note": "The green curve and lower track frame the opening words. The stop lands at frame 32 and the closing phrase completes at 70. The halo and flare are drawn approximations.",
+        "note": "The camera tracks the converging lines. The stop flares at frame 32, then the blue line carries the closing phrase across the frame.",
         "preview": "/components/stopped-tracks-to-continuing-line/",
         "pick": true,
         "editorialUse": "Show where several processes stop while one continues",
@@ -2639,9 +2639,9 @@
           "referencePeakFrame": 32,
           "componentPeakFrame": 32,
           "baselineMotionGap": 1.466,
-          "previousMotionGap": 0.82,
-          "revisedMotionGap": 0.957,
-          "largestMotionGap": 4.6
+          "previousMotionGap": 0.957,
+          "revisedMotionGap": 0.435,
+          "largestMotionGap": 2.1
         }
       },
       {
