@@ -2718,7 +2718,7 @@
         "end": 41.36666666666667,
         "name": "Shared Prompt to Paired Variants",
         "decision": "Needs refinement",
-        "note": "The labeled generation node sends branches to its own result cards. Outputs from a different node are filtered out. The earlier existing-component trial recorded partial reuse. Scene variants appear together, but their connection to the producing prompt disappears across the cut. The preview shows the previous version. Check the new render against film frame 1188 and its neighbors before release.",
+        "note": "The labeled generation node sends branches to its own result cards. Outputs from a different node are filtered out. The earlier existing-component trial recorded partial reuse. Scene variants appear together, but their connection to the producing prompt disappears across the cut. The preview shows the previous version. Check the new render against film frame 1216 and its neighbors before release.",
         "preview": "/components/shared-prompt-to-paired-variants/",
         "pick": true,
         "editorialUse": "Show which two alternatives came from the same brief",
@@ -2728,13 +2728,13 @@
           "sourceEndFrame": 1240,
           "comparedFrames": 76,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 23,
+          "largestChangeDifferenceFrame": 51,
           "referencePeakFrame": 51,
-          "componentPeakFrame": 52,
+          "componentPeakFrame": 46,
           "baselineMotionGap": 2.563,
           "previousMotionGap": 1.142,
-          "revisedMotionGap": 2.179,
-          "largestMotionGap": 4.9
+          "revisedMotionGap": 1.102,
+          "largestMotionGap": 3.0
         }
       },
       {
@@ -2816,8 +2816,8 @@
           "componentPeakFrame": 69,
           "baselineMotionGap": 11.294,
           "previousMotionGap": 8.951,
-          "revisedMotionGap": 8.956,
-          "largestMotionGap": 103.6
+          "revisedMotionGap": 8.951,
+          "largestMotionGap": 103.8
         }
       },
       {
