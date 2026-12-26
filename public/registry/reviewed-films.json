@@ -159,6 +159,21 @@
     ]
   },
   {
+    "id": "IypXvHej9eY",
+    "title": "Claude for Chrome brings AI where you’re already working",
+    "company": "Anthropic",
+    "page": "/films/IypXvHej9eY/",
+    "scope": "Source shot review",
+    "components": [
+      "title-to-browser-sketch",
+      "site-permission-scope-picker",
+      "receipts-into-budget-rows",
+      "reviewed-ledger-to-sent-update",
+      "browser-extension-first-message",
+      "invoice-amount-highlight"
+    ]
+  },
+  {
     "id": "XVTMHdcTcuk",
     "title": "Creative Freedom",
     "company": "Affinity",
@@ -330,6 +345,25 @@
       "status-dot-iris",
       "symbol-turn-end-card",
       "vertical-headline-handoff"
+    ]
+  },
+  {
+    "id": "Z9k5oI3Paoc",
+    "title": "Introducing Businesses in ChatGPT in beta",
+    "company": "OpenAI",
+    "page": "/films/Z9k5oI3Paoc/",
+    "scope": "Source shot review",
+    "components": [
+      "orbiting-product-title",
+      "rolling-name-insert",
+      "business-listing-to-claim-receipt",
+      "two-beat-typed-heading",
+      "product-rows-to-shelf",
+      "shopping-answer-reveal",
+      "discovery-topic-ring",
+      "chart-to-profile-editor",
+      "product-arc-to-verification-badge",
+      "badge-to-wordmark"
     ]
   },
   {
@@ -831,6 +865,21 @@
     ]
   },
   {
+    "id": "bXG-bS0PpJY",
+    "title": "The Kilohearts Subscription – Your Ultimate Sound Design Toolkit for $9.99/Month Subscribe-to-Own",
+    "company": "Kilohearts",
+    "page": "/films/bXG-bS0PpJY/",
+    "scope": "Source shot review",
+    "components": [
+      "completed-periods-to-reward-voucher",
+      "fixed-voucher-over-scrolling-catalog",
+      "phrase-with-moving-audio-envelope",
+      "product-name-reel-and-preview",
+      "release-cards-gather-into-cart",
+      "tool-purchase-pause-and-credit"
+    ]
+  },
+  {
     "id": "QoI7QEvAljo",
     "title": "Transform Robotic Text Into Natural Writing With Grammarly’s Humanizer",
     "company": "Grammarly",
@@ -994,40 +1043,6 @@
       "video-frame-extraction-demo",
       "diagram-evidence-split-view",
       "cli-install-end-card"
-    ]
-  },
-  {
-    "id": "IypXvHej9eY",
-    "title": "Claude for Chrome brings AI where you’re already working",
-    "company": "Anthropic",
-    "page": "/films/IypXvHej9eY/",
-    "scope": "Source shot review",
-    "components": [
-      "title-to-browser-sketch",
-      "site-permission-scope-picker",
-      "receipts-into-budget-rows",
-      "reviewed-ledger-to-sent-update",
-      "browser-extension-first-message",
-      "invoice-amount-highlight"
-    ]
-  },
-  {
-    "id": "Z9k5oI3Paoc",
-    "title": "Introducing Businesses in ChatGPT in beta",
-    "company": "OpenAI",
-    "page": "/films/Z9k5oI3Paoc/",
-    "scope": "Source shot review",
-    "components": [
-      "orbiting-product-title",
-      "rolling-name-insert",
-      "business-listing-to-claim-receipt",
-      "two-beat-typed-heading",
-      "product-rows-to-shelf",
-      "shopping-answer-reveal",
-      "discovery-topic-ring",
-      "chart-to-profile-editor",
-      "product-arc-to-verification-badge",
-      "badge-to-wordmark"
     ]
   }
 ]
