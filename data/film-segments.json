@@ -2553,5 +2553,249 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "TSWIZnsTTUw": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 6.0,
+        "name": "Globe and rulers open the design canvas",
+        "decision": "Reuse",
+        "note": "Looping Stroke Status Mark supplies the wireframe opening with a supplied vector. The registration guides belong to the source drawing.",
+        "preview": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.657e78bd338942862cf7.mp4"
+      },
+      {
+        "start": 6.0,
+        "end": 10.95,
+        "name": "Single Pointer to Tiled Canvas",
+        "decision": "Built",
+        "note": "The grid opens at frame 102, leans into the camera move and expands around the central pointer. Both pointer colors carry into the next clip. Peripheral tile spacing is approximate.",
+        "preview": "/components/single-pointer-to-tiled-canvas/",
+        "pick": true,
+        "editorialUse": "Introduce multiple participants by turning a single workspace pointer into a field of cursors",
+        "closestMatch": "Cursor Tracking Zoom",
+        "motionReview": {
+          "sourceStartFrame": 360,
+          "sourceEndFrame": 656,
+          "comparedFrames": 297,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 283,
+          "referencePeakFrame": 290,
+          "componentPeakFrame": 289,
+          "baselineMotionGap": 1.097,
+          "previousMotionGap": 0.695,
+          "revisedMotionGap": 0.679,
+          "largestMotionGap": 5.5
+        }
+      },
+      {
+        "start": 10.95,
+        "end": 12.716666666666667,
+        "name": "Drag Marquee Across Objects",
+        "decision": "Built",
+        "note": "The selection opens vertically at frame 34, then sweeps right with staggered object arrivals. Round handles and the cut to the wheel at frame 103 were rechecked against the next shot.",
+        "preview": "/components/drag-marquee-across-objects/",
+        "editorialUse": "Select only the vector objects enclosed by a dragged rectangle",
+        "closestMatch": "Storyboard Selection List",
+        "motionReview": {
+          "sourceStartFrame": 657,
+          "sourceEndFrame": 762,
+          "comparedFrames": 106,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 103,
+          "referencePeakFrame": 103,
+          "componentPeakFrame": 103,
+          "baselineMotionGap": 1.501,
+          "previousMotionGap": 1.094,
+          "revisedMotionGap": 0.303,
+          "largestMotionGap": 3.3
+        }
+      },
+      {
+        "start": 12.716666666666667,
+        "end": 15.133333333333333,
+        "name": "Hue Wheel to Linked Swatches",
+        "decision": "Built",
+        "note": "The linked palette opens from a compact group and cuts to the pointer targets at frame 119. Swatches and hex values follow their wheel angles. The hue path differs slightly.",
+        "preview": "/components/hue-wheel-to-linked-swatches/",
+        "pick": true,
+        "editorialUse": "Show a color family changing together while its hue offsets stay fixed",
+        "closestMatch": "Live Hue Picker",
+        "motionReview": {
+          "sourceStartFrame": 763,
+          "sourceEndFrame": 907,
+          "comparedFrames": 145,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 119,
+          "referencePeakFrame": 119,
+          "componentPeakFrame": 119,
+          "baselineMotionGap": 0.671,
+          "previousMotionGap": 0.428,
+          "revisedMotionGap": 0.129,
+          "largestMotionGap": 3.2
+        }
+      },
+      {
+        "start": 15.133333333333333,
+        "end": 18.966666666666665,
+        "name": "Collaborator selections gather",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons supplies a gathered set of selections. Supply the original contributor pointers for a literal product demo.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 18.966666666666665,
+        "end": 31.35,
+        "name": "Four Cursors Split a Glass Membrane",
+        "decision": "Built",
+        "note": "The membrane stretches into close-ups, splits into four drifting droplets and reveals the pencil mark. The dark cut lands on frame 695. Rim thickness and box rotation remain approximations.",
+        "preview": "/components/four-cursors-split-a-glass-membrane/",
+        "pick": true,
+        "editorialUse": "Turn one shared design surface into four separate outputs as contributors pull apart",
+        "closestMatch": "Liquid Gradient Orb",
+        "motionReview": {
+          "sourceStartFrame": 1138,
+          "sourceEndFrame": 1880,
+          "comparedFrames": 743,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 590,
+          "referencePeakFrame": 695,
+          "componentPeakFrame": 695,
+          "baselineMotionGap": 1.296,
+          "previousMotionGap": 0.851,
+          "revisedMotionGap": 0.401,
+          "largestMotionGap": 13.4
+        }
+      },
+      {
+        "start": 31.35,
+        "end": 33.166666666666664,
+        "name": "Central manufacturer symbol",
+        "decision": "Reuse",
+        "note": "Looping Stroke Status Mark supplies a supplied mark reveal. Use authorized artwork for the Penpot symbol.",
+        "preview": "https://media.betterframes.dev/component-previews/looping-stroke-status-mark.657e78bd338942862cf7.mp4"
+      },
+      {
+        "start": 33.166666666666664,
+        "end": 37.1,
+        "name": "Two Collaborators Form a Symbol",
+        "decision": "Built",
+        "note": "Opposite-colored pointers bring the square and circle together. The editor switches to white at frame 213. The expanding shape turns through the upper edge. Editor details are illustrative.",
+        "preview": "/components/two-collaborators-form-a-symbol/",
+        "pick": true,
+        "editorialUse": "Combine a designer’s base shape and an illustrator’s foreground into one shared mark",
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 1990,
+          "sourceEndFrame": 2225,
+          "comparedFrames": 236,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 26,
+          "referencePeakFrame": 213,
+          "componentPeakFrame": 213,
+          "baselineMotionGap": 2.243,
+          "previousMotionGap": 1.199,
+          "revisedMotionGap": 0.749,
+          "largestMotionGap": 6.6
+        }
+      },
+      {
+        "start": 37.1,
+        "end": 41.983333333333334,
+        "name": "Design elements become a graphic tunnel",
+        "decision": "Reuse",
+        "note": "Thumbnail to Fullscreen Transition supplies a push through a selected graphic. The dense illustrated passage uses bespoke artwork.",
+        "preview": "/components/thumbnail-to-fullscreen-transition/"
+      },
+      {
+        "start": 41.983333333333334,
+        "end": 49.166666666666664,
+        "name": "Wireframe to Styled Form and CSS",
+        "decision": "Built",
+        "note": "The wireframe changes to a layered form on frame 182. The spheres pan off to the left, followed by light streaks and the generated CSS. Replacement CSS was tested for legibility. The opening drawing and sample fields are original.",
+        "preview": "/components/wireframe-to-styled-form-and-css/",
+        "pick": true,
+        "editorialUse": "Trace a form from layout sketch through its styled state into readable implementation values",
+        "closestMatch": "Animated Code Editor",
+        "motionReview": {
+          "sourceStartFrame": 2519,
+          "sourceEndFrame": 2949,
+          "comparedFrames": 431,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 15,
+          "referencePeakFrame": 182,
+          "componentPeakFrame": 182,
+          "baselineMotionGap": 4.752,
+          "previousMotionGap": 4.393,
+          "revisedMotionGap": 2.201,
+          "largestMotionGap": 42.7
+        }
+      },
+      {
+        "start": 49.166666666666664,
+        "end": 54.333333333333336,
+        "name": "Design token and file collection",
+        "decision": "Reuse",
+        "note": "Stage to Color Collection Grid supplies a grid of custom tokens and Website Showcase Grid supplies the grouped tiles.",
+        "preview": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.2e92f39221f9e21848d8.mp4"
+      },
+      {
+        "start": 54.333333333333336,
+        "end": 62.916666666666664,
+        "name": "Scale and Duplicate a Vector Mark",
+        "decision": "Built",
+        "note": "The pointer picks up the pencil from the left, then the view cuts at frames 233, 297 and 372. The three copies separate as the camera pulls back. The mark uses editable paths.",
+        "preview": "/components/scale-and-duplicate-a-vector-mark/",
+        "editorialUse": "Show an editable packaging icon enlarged, then duplicated at the same proportions",
+        "closestMatch": "Product Detail Zoom",
+        "motionReview": {
+          "sourceStartFrame": 3260,
+          "sourceEndFrame": 3774,
+          "comparedFrames": 515,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 372,
+          "referencePeakFrame": 372,
+          "componentPeakFrame": 372,
+          "baselineMotionGap": 1.688,
+          "previousMotionGap": 1.124,
+          "revisedMotionGap": 0.334,
+          "largestMotionGap": 8.1
+        }
+      },
+      {
+        "start": 62.916666666666664,
+        "end": 66.16666666666667,
+        "name": "Brand resolves behind the glass figures",
+        "decision": "Reuse",
+        "note": "Four Cursors Split a Glass Membrane supplies the glass separation. Use approved brand artwork for the manufacturer name.",
+        "preview": "/components/four-cursors-split-a-glass-membrane/"
+      },
+      {
+        "start": 66.16666666666667,
+        "end": 73.18333333333334,
+        "name": "Open design and ownership statements",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies both centered statements.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 73.18333333333334,
+        "end": 76.16666666666667,
+        "name": "Switch and invitation",
+        "decision": "Reuse",
+        "note": "Code Mode Glow Switch supplies the switch gesture. Replace its copy with the supplied call to action.",
+        "preview": "/components/code-mode-glow-switch/"
+      },
+      {
+        "start": 76.16666666666667,
+        "end": 80.85,
+        "name": "Brand and selected destination",
+        "decision": "Skip",
+        "note": "The official logo and product URL form the closing brand signature."
+      }
+    ],
+    "objective": "Show designers and developers how collaboration on a shared canvas connects visual choices to working styles.",
+    "editorialPattern": "Use the same cursor motif for the collaboration reveal and the handoff from wireframe to styled interface."
   }
 }

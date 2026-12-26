@@ -12964,5 +12964,75 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/drag-marquee-across-objects.mp4": {
+    "fps": 60.0,
+    "frames": 106,
+    "sha256": "4d222628521d6493227c2dfadd771164785b0453ad38bbbfb02e3030a2f6ee0e",
+    "url": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.4d222628521d6493227c.mp4"
+  },
+  "/component-previews/drag-marquee-across-objects.png": {
+    "sha256": "5d7f430951b5eec1bf7b42031b0c3b9a9abb9c10ec82e586e8dc55ba5183ce57",
+    "url": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.5d7f430951b5eec1bf7b.png"
+  },
+  "/component-previews/four-cursors-split-a-glass-membrane.mp4": {
+    "fps": 60.0,
+    "frames": 743,
+    "sha256": "5c412e78b511eb3d3b082b416ec446f8acaa77377651f03cc27bc83d3c779b87",
+    "url": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.5c412e78b511eb3d3b08.mp4"
+  },
+  "/component-previews/four-cursors-split-a-glass-membrane.png": {
+    "sha256": "7b5a727579c23247823c5379de6840fcd92f0fafb2a6012ab0f80b3766c062cc",
+    "url": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.7b5a727579c23247823c.png"
+  },
+  "/component-previews/hue-wheel-to-linked-swatches.mp4": {
+    "fps": 60.0,
+    "frames": 145,
+    "sha256": "c62fc8a03bb27e0666e62d394bc3b2da4560a080e59d998dde8e0baf989d7275",
+    "url": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.c62fc8a03bb27e0666e6.mp4"
+  },
+  "/component-previews/hue-wheel-to-linked-swatches.png": {
+    "sha256": "6a2f1e37c3d1b1535beb09b18a23c2410d76a07299e5b4b8f73f949a223a0f97",
+    "url": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.6a2f1e37c3d1b1535beb.png"
+  },
+  "/component-previews/scale-and-duplicate-a-vector-mark.mp4": {
+    "fps": 60.0,
+    "frames": 515,
+    "sha256": "65940887bc20ee816fefa0fd48c993f4da217696b7483454c71b187776c04d3e",
+    "url": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.65940887bc20ee816fef.mp4"
+  },
+  "/component-previews/scale-and-duplicate-a-vector-mark.png": {
+    "sha256": "93f98a640730eb29ddb9f9015ba68b6da544fabafee057144985329fbb1aa1dc",
+    "url": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.93f98a640730eb29ddb9.png"
+  },
+  "/component-previews/single-pointer-to-tiled-canvas.mp4": {
+    "fps": 60.0,
+    "frames": 297,
+    "sha256": "e32023f4ba8324c0c8878f31ffeec5e716816b8e65e03880d089429072a88ea8",
+    "url": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.e32023f4ba8324c0c887.mp4"
+  },
+  "/component-previews/single-pointer-to-tiled-canvas.png": {
+    "sha256": "40d3acab5e66fae35860d180d98bff041fb479698b118d17171e80f488068726",
+    "url": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.40d3acab5e66fae35860.png"
+  },
+  "/component-previews/two-collaborators-form-a-symbol.mp4": {
+    "fps": 60.0,
+    "frames": 236,
+    "sha256": "2059250ac9b7d39c394b3cac30022fd83439eed2e1ec931f1de32b555672f8fb",
+    "url": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.2059250ac9b7d39c394b.mp4"
+  },
+  "/component-previews/two-collaborators-form-a-symbol.png": {
+    "sha256": "78644be36d2d9818dc574f9d0cf43c309f0cc2d92e8e5fa919ffdb3fcb487ba4",
+    "url": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.78644be36d2d9818dc57.png"
+  },
+  "/component-previews/wireframe-to-styled-form-and-css.mp4": {
+    "fps": 60.0,
+    "frames": 431,
+    "sha256": "bf2c68b6459cca7fb41e0af96f22977c04f48f2e8aca18717e1f1b9583459a58",
+    "url": "https://media.betterframes.dev/component-previews/wireframe-to-styled-form-and-css.bf2c68b6459cca7fb41e.mp4"
+  },
+  "/component-previews/wireframe-to-styled-form-and-css.png": {
+    "sha256": "fd1cb6fee139aa75d5710a891af95779b226bd08efb64eef3ea737783f809195",
+    "url": "https://media.betterframes.dev/component-previews/wireframe-to-styled-form-and-css.fd1cb6fee139aa75d571.png"
   }
 }
