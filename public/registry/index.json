@@ -33611,12 +33611,12 @@
       ],
       "format": "canvas",
       "fps": 60,
-      "frames": 344,
+      "frames": 686,
       "posterFrame": 63,
       "poster": "https://media.betterframes.dev/component-previews/fluted-light-curtain.868d3a786109b77ec0cd.png",
       "preview": "/components/fluted-light-curtain/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/fluted-light-curtain.88cc5b68ba8aefd88abb.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/fluted-light-curtain.3b5933d9654571f0aa63.mp4",
       "useCases": [
         "Carry a stage lineup across several acts using a single moving background"
       ]
@@ -33742,10 +33742,10 @@
       "fps": 60,
       "frames": 225,
       "posterFrame": 188,
-      "poster": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.9ec2b29549d3349287a7.png",
+      "poster": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.4f4bd74aa67440993e91.png",
       "preview": "/components/remix-to-stem-lanes/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.e9b222a321da8f00dc60.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.17f0dab4d93952ec4e34.mp4",
       "useCases": [
         "Demonstrate offline separation of a field recording into independent tracks"
       ]

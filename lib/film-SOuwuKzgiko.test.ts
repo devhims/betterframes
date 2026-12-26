@@ -75,22 +75,27 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(media['/component-previews/sequencer-character-tiles.png'].sha256, '1b1a1e3446c9be6c7419b3d471b21fe3a97bda5cd28a08376598956af44a39a9');
     assert.ok(row.motionReview.revisedMotionGap < 0.749);
     assert.ok(row.motionReview.revisedMotionGap < 0.308);
+    assert.equal(row.motionReview.previousMotionGap, 0.296);
     assert.equal(row.motionReview.comparedFrames, 108);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The two character tiles move across the revised ribbed light, with the main tilt at frame 10 and the original settling interval.");
+    assert.equal(row.motionReview.deliveryFrames, 108);
+    assert.equal(row.motionReview.revisedMotionGap, 0.296);
+    assert.equal(row.note, "Use the shared curtain renderer behind the sequencer tiles.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/fluted-light-curtain/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 343);
+    assert.equal(row.motionReview.componentPeakFrame, 336);
     assert.equal(row.motionReview.referencePeakFrame, 12);
-    assert.equal(media['/component-previews/fluted-light-curtain.mp4'].sha256, '88cc5b68ba8aefd88abb3c52fcce721212cc95dee2d1abcc5f6622a35769fdc6');
+    assert.equal(media['/component-previews/fluted-light-curtain.mp4'].sha256, '3b5933d9654571f0aa6376a4ca287a497d6e35132d7ed6cc4c88d87131595781');
     assert.equal(media['/component-previews/fluted-light-curtain.png'].sha256, '868d3a786109b77ec0cda01ad5a4a6f248729d06e413707bf595f7491f39fd49');
-    assert.equal(row.motionReview.previousMotionGap, 1.015);
+    assert.equal(row.motionReview.previousMotionGap, 1.054);
     assert.equal(row.motionReview.comparedFrames, 344);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The fluted light follows the film’s gradual shadow lift and late gold turn. This background omits the foreground tiles, text and interface. The exposed edges improved, while the whole-frame motion gap rose from 1.015 to 1.054.");
+    assert.equal(row.motionReview.deliveryFrames, 686);
+    assert.equal(row.motionReview.revisedMotionGap, 1.054);
+    assert.equal(row.note, "Complete the 686-frame sweep, adjust upper-corner shadows and derive the secondary light from replacement colors.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/loop-recipe-to-arrangement/');
@@ -102,9 +107,12 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, 'b52581cb96adc5a802f58c5fe5a0a7cb711ef6f8af183536d780be11fa70980d');
     assert.ok(row.motionReview.revisedMotionGap < 0.421);
     assert.ok(row.motionReview.revisedMotionGap < 0.247);
+    assert.equal(row.motionReview.previousMotionGap, 0.228);
     assert.equal(row.motionReview.comparedFrames, 678);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The edge light moves across the ribs behind the editable recipe and arrangement. The interface enters on the original cut at frame 134.");
+    assert.equal(row.motionReview.deliveryFrames, 678);
+    assert.equal(row.motionReview.revisedMotionGap, 0.228);
+    assert.equal(row.note, "Carry the revised glass shading through the arrangement transition.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/transient-envelope-audition/');
@@ -131,12 +139,15 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 77);
     assert.equal(row.motionReview.referencePeakFrame, 77);
-    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, 'e9b222a321da8f00dc606650c6eccc85aaaf458d707f5b385ee89b0838c57610');
-    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, '9ec2b29549d3349287a71188e5166c98496177671075c42fe502e9f0f0a27f6e');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, '17f0dab4d93952ec4e3415a8c39128001b1666bf2d825881af3e0f55a96778f9');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, '4f4bd74aa67440993e91c03bab380861fce94ff818f0f5ee04de4bf041081a96');
     assert.ok(row.motionReview.revisedMotionGap < 0.302);
     assert.ok(row.motionReview.revisedMotionGap < 0.119);
+    assert.equal(row.motionReview.previousMotionGap, 0.099);
     assert.equal(row.motionReview.comparedFrames, 225);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The warm light moves behind the caption and stem tracks with room for replacement text. The switch peaks at frame 77.");
+    assert.equal(row.motionReview.deliveryFrames, 225);
+    assert.equal(row.motionReview.revisedMotionGap, 0.097);
+    assert.equal(row.note, "Hold the title through frame 212, preserve the backdrop through the fade and show every selected track in the progress dialog.");
   }
 });
