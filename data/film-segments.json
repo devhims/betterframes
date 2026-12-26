@@ -2648,7 +2648,7 @@
         "end": 43.916666666666664,
         "name": "Descending Courtyard Pass",
         "decision": "Built",
-        "note": "The approach now advances steadily through the courtyard, with additional wings and window detail.",
+        "note": "A stepped tower now anchors the approach. The editable study adds rows of windows, pitched roofs, courts, trees and cast shadows. Camera speed stays steady through the descent. The architecture and terrain remain stylized.",
         "preview": "/components/descending-courtyard-pass/",
         "pick": true,
         "editorialUse": "Carry a regional survey into an oblique inspection of the same courtyard",
@@ -2662,9 +2662,9 @@
           "referencePeakFrame": 166,
           "componentPeakFrame": 1,
           "baselineMotionGap": 1.755,
-          "previousMotionGap": 1.059,
-          "revisedMotionGap": 1.553,
-          "largestMotionGap": 4.9,
+          "previousMotionGap": 1.553,
+          "revisedMotionGap": 1.112,
+          "largestMotionGap": 3.1,
           "deliveryFrames": 185
         }
       },

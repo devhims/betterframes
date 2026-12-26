@@ -78,14 +78,14 @@ test('verified previews use the reviewed encodes and film timing for world-ancho
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 1);
     assert.equal(row.motionReview.referencePeakFrame, 166);
-    assert.equal(media['/component-previews/descending-courtyard-pass.mp4'].sha256, 'cb26afbcc1bc26de9f41c93e082a1a57e4c49ca59d3f855b0f6c5527f409f8a1');
-    assert.equal(media['/component-previews/descending-courtyard-pass.png'].sha256, '9d2681f7bde27825def7e06c85dd7fe65ab6213b9a0d66b047208b85da8d1e5b');
-    assert.equal(row.motionReview.previousMotionGap, 1.059);
+    assert.equal(media['/component-previews/descending-courtyard-pass.mp4'].sha256, '863e1ed68bdae1a9c75489d9b2bedff8fbebb917a84f75d52c70d008fa88c318');
+    assert.equal(media['/component-previews/descending-courtyard-pass.png'].sha256, '1d0dbad3cb9c15082aded65226692cea89cb55e40abd46a49cdd3b89f4482b32');
+    assert.equal(row.motionReview.previousMotionGap, 1.553);
     assert.equal(row.motionReview.comparedFrames, 185);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 185);
-    assert.equal(row.motionReview.revisedMotionGap, 1.553);
-    assert.equal(row.note, "The approach now advances steadily through the courtyard, with additional wings and window detail.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.112);
+    assert.equal(row.note, "A stepped tower now anchors the approach. The editable study adds rows of windows, pitched roofs, courts, trees and cast shadows. Camera speed stays steady through the descent. The architecture and terrain remain stylized.");
   }
   {
     const row = reviews['Yb538H1YWWk'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/descending-mast-detail/');
