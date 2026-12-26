@@ -33545,12 +33545,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 56,
+      "frames": 48,
       "posterFrame": 35,
-      "poster": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a3e22ea1b276df952fdc.png",
+      "poster": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.af8860a5a3e30bbbb895.png",
       "preview": "/components/isolating-feature-tabs/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a06728a3d5e2e01df97d.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.7a60e64048a8b0e21471.mp4",
       "useCases": [
         "Introduce a new broadcast option within an existing publishing menu"
       ]

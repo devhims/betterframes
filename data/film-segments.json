@@ -2569,8 +2569,8 @@
         "start": 1.0,
         "end": 3.0,
         "name": "Isolating Feature Tabs",
-        "decision": "Needs refinement",
-        "note": "The selected tab expands between its neighbors. The row shifts the selection to center, grows, and sheds the other labels. The preview shows the previous version. Check the new render against film frame 25 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The tab opens on frame 9, enlarges on frame 16 and outlasts the neighboring labels. Both text sets and the first three frames of the opening fade were rechecked. The glint and gradient shape are approximate.",
         "preview": "/components/isolating-feature-tabs/",
         "pick": true,
         "editorialUse": "Introduce a new broadcast option within an existing publishing menu",
@@ -2582,11 +2582,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 1,
           "referencePeakFrame": 1,
-          "componentPeakFrame": 10,
+          "componentPeakFrame": 1,
           "baselineMotionGap": 2.324,
-          "previousMotionGap": 2.199,
-          "revisedMotionGap": 2.155,
-          "largestMotionGap": 33.3
+          "previousMotionGap": 2.155,
+          "revisedMotionGap": 0.955,
+          "largestMotionGap": 10.7
         }
       },
       {

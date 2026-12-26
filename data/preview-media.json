@@ -12977,13 +12977,13 @@
   },
   "/component-previews/isolating-feature-tabs.mp4": {
     "fps": 24.0,
-    "frames": 56,
-    "sha256": "a06728a3d5e2e01df97d9fa2a79f6d824cc7462928ca36eacd65c1bfc47e5971",
-    "url": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a06728a3d5e2e01df97d.mp4"
+    "frames": 48,
+    "sha256": "7a60e64048a8b0e21471326b92955f5f8d1730779bcbfa5ebb729f92de0016b8",
+    "url": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.7a60e64048a8b0e21471.mp4"
   },
   "/component-previews/isolating-feature-tabs.png": {
-    "sha256": "a3e22ea1b276df952fdcc8e2dfaae37fd0793569c1b8e3f921f28e7a4880fbe1",
-    "url": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a3e22ea1b276df952fdc.png"
+    "sha256": "af8860a5a3e30bbbb895b35942c00b59df9e920cec6892e3bfd1ca588f7aaf1f",
+    "url": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.af8860a5a3e30bbbb895.png"
   },
   "/component-previews/proof-strip-to-revision.mp4": {
     "fps": 24.0,

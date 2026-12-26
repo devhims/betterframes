@@ -14788,7 +14788,7 @@
     ],
     "format": "canvas",
     "fps": 24,
-    "frames": 56,
+    "frames": 48,
     "posterFrame": 35,
     "poster": "/component-previews/isolating-feature-tabs.png",
     "preview": "/components/isolating-feature-tabs/",
