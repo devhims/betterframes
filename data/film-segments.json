@@ -2553,5 +2553,239 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "X8W-S5STszE": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "name": "Opening cover",
+        "decision": "Skip",
+        "note": "Static presenter title and product signature."
+      },
+      {
+        "start": 1.0,
+        "end": 5.8,
+        "name": "Introduce the agent",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal handles the opening type over a colored field. Orbiting Integration Icons handles the software marks.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 5.8,
+        "end": 8.966666666666667,
+        "name": "Orbiting Asset Cloud Dispersal",
+        "decision": "Built",
+        "note": "The example assets now cluster around the opening flash before expanding into separate orbits.",
+        "preview": "/components/orbiting-asset-cloud-dispersal/",
+        "pick": true,
+        "editorialUse": "Expand a library of related objects into a deep field of individual examples",
+        "closestMatch": "Orbiting Integration Icons",
+        "motionReview": {
+          "sourceStartFrame": 174,
+          "sourceEndFrame": 268,
+          "comparedFrames": 95,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 3,
+          "referencePeakFrame": 3,
+          "componentPeakFrame": 36,
+          "baselineMotionGap": 16.325,
+          "previousMotionGap": 14.495,
+          "revisedMotionGap": 6.161,
+          "largestMotionGap": 43.3
+        }
+      },
+      {
+        "start": 8.966666666666667,
+        "end": 15.3,
+        "name": "Describe an idea in the title",
+        "decision": "Reuse",
+        "note": "Headline Action Insert places a replaceable miniature prompt inside a larger statement.",
+        "preview": "https://media.betterframes.dev/component-previews/headline-action-insert.92f19addcd65a86cbb99.mp4"
+      },
+      {
+        "start": 15.3,
+        "end": 21.4,
+        "name": "Contact Strip to Concept Ring",
+        "decision": "Built",
+        "note": "The strip expands into a ring and brightens on frame 116. The title color adapts as the selected model moves forward.",
+        "preview": "/components/contact-strip-to-concept-ring/",
+        "pick": true,
+        "editorialUse": "Explore a contact sheet and select one concept for development",
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 459,
+          "sourceEndFrame": 641,
+          "comparedFrames": 183,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 116,
+          "referencePeakFrame": 116,
+          "componentPeakFrame": 116,
+          "baselineMotionGap": 8.024,
+          "previousMotionGap": 5.404,
+          "revisedMotionGap": 5.405,
+          "largestMotionGap": 40.9
+        }
+      },
+      {
+        "start": 21.4,
+        "end": 22.6,
+        "name": "Announce the 2D to 3D step",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the typographic chapter card.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 22.6,
+        "end": 26.066666666666666,
+        "name": "Resolve a concept choice in the assistant",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus shows the selection. Agent Tool Activity Log can supply the staged processing rows.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 26.066666666666666,
+        "end": 30.233333333333334,
+        "name": "Stepped Tint Tile Field",
+        "decision": "Built",
+        "note": "Five vertical strips scroll independently and settle by frame 67. The opening wash is smoother than the original. The foreground model and title are separate from this background.",
+        "preview": "/components/stepped-tint-tile-field/",
+        "editorialUse": "Provide a looping block-gradient field behind a product demonstration",
+        "closestMatch": "Prismatic Study Margins",
+        "motionReview": {
+          "sourceStartFrame": 782,
+          "sourceEndFrame": 906,
+          "comparedFrames": 125,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 66,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 4,
+          "baselineMotionGap": 2.481,
+          "previousMotionGap": 2.464,
+          "revisedMotionGap": 1.896,
+          "largestMotionGap": 13.8
+        }
+      },
+      {
+        "start": 26.066666666666666,
+        "end": 30.233333333333334,
+        "name": "Clay to Painted Turntable",
+        "decision": "Built",
+        "note": "The spinner blends into the pink turntable. Caption contrast adjusts to the edited background and the model keeps its position through the material change.",
+        "preview": "/components/clay-to-painted-turntable/",
+        "pick": true,
+        "editorialUse": "Compare surface treatments at the same camera positions",
+        "closestMatch": "Preset Panel to Model Turntable",
+        "motionReview": {
+          "sourceStartFrame": 782,
+          "sourceEndFrame": 906,
+          "comparedFrames": 125,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 4,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 6,
+          "baselineMotionGap": 3.039,
+          "previousMotionGap": 2.005,
+          "revisedMotionGap": 2.025,
+          "largestMotionGap": 11.3
+        }
+      },
+      {
+        "start": 30.233333333333334,
+        "end": 31.833333333333332,
+        "name": "Hold it in your hand chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short action statement.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 31.833333333333332,
+        "end": 33.86666666666667,
+        "name": "Identify the printable model",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus supplies the selected model preview beside the response.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 33.86666666666667,
+        "end": 36.1,
+        "name": "Bring the model through the monitor",
+        "decision": "Skip",
+        "note": "A hand and a physical prop cross the monitor edge. The proof needs filmed interaction."
+      },
+      {
+        "start": 36.1,
+        "end": 39.833333333333336,
+        "name": "Turn the physical sample",
+        "decision": "Reuse",
+        "note": "Preset Panel to Model Turntable covers an object orbit. A production film still needs a camera take to prove a tangible object.",
+        "preview": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.bbb132affbb622d29be4.mp4"
+      },
+      {
+        "start": 39.833333333333336,
+        "end": 41.03333333333333,
+        "name": "Open the game chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal handles this chapter card.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 41.03333333333333,
+        "end": 47.3,
+        "name": "Select a workspace preset and preview the model",
+        "decision": "Reuse",
+        "note": "Preset Panel to Model Turntable represents a preset selection followed by a rotating preview.",
+        "preview": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.bbb132affbb622d29be4.mp4"
+      },
+      {
+        "start": 47.3,
+        "end": 52.8,
+        "name": "Play through the game",
+        "decision": "Skip",
+        "note": "The source uses specific game footage. Original licensed gameplay would be needed for that claim."
+      },
+      {
+        "start": 52.8,
+        "end": 55.833333333333336,
+        "name": "Introduce the world in a title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal handles the opening statement.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 55.833333333333336,
+        "end": 62.833333333333336,
+        "name": "Model Pullback to World Title",
+        "decision": "Built",
+        "note": "The camera backs away across the grid. The title mask appears over frames 178–186 and the final tint arrives on 209.",
+        "preview": "/components/model-pullback-to-world-title/",
+        "pick": true,
+        "editorialUse": "Reveal how a single model fits into a larger scene and carry the result into a title",
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 1675,
+          "sourceEndFrame": 1884,
+          "comparedFrames": 210,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 131,
+          "referencePeakFrame": 209,
+          "componentPeakFrame": 209,
+          "baselineMotionGap": 10.132,
+          "previousMotionGap": 9.244,
+          "revisedMotionGap": 7.704,
+          "largestMotionGap": 23.5
+        }
+      },
+      {
+        "start": 62.833333333333336,
+        "end": 65.0,
+        "name": "Close on the publisher mark",
+        "decision": "Skip",
+        "note": "Film-specific wordmark and closing address."
+      }
+    ],
+    "objective": "Show artists how a group of references can become a model they can inspect from multiple angles.",
+    "editorialPattern": "Circle the references around the subject, reveal the finished surface and keep the viewing axis continuous into the title."
   }
 }
