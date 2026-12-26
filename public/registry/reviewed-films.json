@@ -159,6 +159,21 @@
     ]
   },
   {
+    "id": "IypXvHej9eY",
+    "title": "Claude for Chrome brings AI where you’re already working",
+    "company": "Anthropic",
+    "page": "/films/IypXvHej9eY/",
+    "scope": "Source shot review",
+    "components": [
+      "title-to-browser-sketch",
+      "site-permission-scope-picker",
+      "receipts-into-budget-rows",
+      "reviewed-ledger-to-sent-update",
+      "browser-extension-first-message",
+      "invoice-amount-highlight"
+    ]
+  },
+  {
     "id": "XVTMHdcTcuk",
     "title": "Creative Freedom",
     "company": "Affinity",
@@ -333,6 +348,25 @@
     ]
   },
   {
+    "id": "Z9k5oI3Paoc",
+    "title": "Introducing Businesses in ChatGPT in beta",
+    "company": "OpenAI",
+    "page": "/films/Z9k5oI3Paoc/",
+    "scope": "Source shot review",
+    "components": [
+      "orbiting-product-title",
+      "rolling-name-insert",
+      "business-listing-to-claim-receipt",
+      "two-beat-typed-heading",
+      "product-rows-to-shelf",
+      "shopping-answer-reveal",
+      "discovery-topic-ring",
+      "chart-to-profile-editor",
+      "product-arc-to-verification-badge",
+      "badge-to-wordmark"
+    ]
+  },
+  {
     "id": "YUYeHMsqbmY",
     "title": "Introducing Claude Meetings",
     "company": "Anthropic",
@@ -437,6 +471,21 @@
       "banking-icon-with-particle-wake",
       "staggered-icon-row-reveal",
       "rolling-word-headline"
+    ]
+  },
+  {
+    "id": "vK-hX1ScTUs",
+    "title": "Introducing the Uni-1.1 API: Intelligence You Can Direct. Aesthetics You Can Ship.",
+    "company": "Luma",
+    "page": "/films/vK-hX1ScTUs/",
+    "scope": "Source shot review",
+    "components": [
+      "branching-storyboard-pullback",
+      "client-workspaces-to-mosaic",
+      "gathered-particle-shell",
+      "reference-cards-into-generation-node",
+      "shared-effect-across-client-workspaces",
+      "shared-prompt-to-paired-variants"
     ]
   },
   {
@@ -994,40 +1043,6 @@
       "video-frame-extraction-demo",
       "diagram-evidence-split-view",
       "cli-install-end-card"
-    ]
-  },
-  {
-    "id": "IypXvHej9eY",
-    "title": "Claude for Chrome brings AI where you’re already working",
-    "company": "Anthropic",
-    "page": "/films/IypXvHej9eY/",
-    "scope": "Source shot review",
-    "components": [
-      "title-to-browser-sketch",
-      "site-permission-scope-picker",
-      "receipts-into-budget-rows",
-      "reviewed-ledger-to-sent-update",
-      "browser-extension-first-message",
-      "invoice-amount-highlight"
-    ]
-  },
-  {
-    "id": "Z9k5oI3Paoc",
-    "title": "Introducing Businesses in ChatGPT in beta",
-    "company": "OpenAI",
-    "page": "/films/Z9k5oI3Paoc/",
-    "scope": "Source shot review",
-    "components": [
-      "orbiting-product-title",
-      "rolling-name-insert",
-      "business-listing-to-claim-receipt",
-      "two-beat-typed-heading",
-      "product-rows-to-shelf",
-      "shopping-answer-reveal",
-      "discovery-topic-ring",
-      "chart-to-profile-editor",
-      "product-arc-to-verification-badge",
-      "badge-to-wordmark"
     ]
   }
 ]
