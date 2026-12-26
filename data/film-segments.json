@@ -2570,7 +2570,7 @@
         "end": 6.52,
         "name": "Photo Swarm to Falling Slivers",
         "decision": "Needs refinement",
-        "note": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover the destination. The preview shows the previous version. Compare the revised motion near film frame 153 before release.",
+        "note": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover the destination. The preview shows the previous version. Check the new render against film frame 153 and its neighbors before release.",
         "preview": "/components/photo-swarm-to-falling-slivers/",
         "pick": true,
         "editorialUse": "Turn a collection of survey locations into one destination image",
@@ -2579,9 +2579,14 @@
           "sourceStartFrame": 36,
           "sourceEndFrame": 162,
           "comparedFrames": 127,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 117,
           "referencePeakFrame": 117,
-          "componentPeakFrame": 102
+          "componentPeakFrame": 110,
+          "baselineMotionGap": 47.258,
+          "previousMotionGap": 45.429,
+          "revisedMotionGap": 44.476,
+          "largestMotionGap": 95.8
         }
       },
       {
@@ -2597,7 +2602,7 @@
         "end": 22.84,
         "name": "Instrument Digits to Live Readings",
         "decision": "Needs refinement",
-        "note": "A block-digit clock changes value and ink while the device comes closer. Compact status labels replace the clock in the same face. The preview shows the previous version. Compare the revised motion near film frame 449 before release.",
+        "note": "A block-digit clock changes value and ink while the device comes closer. Compact status labels replace the clock in the same face. The preview shows the previous version. Check the new render against film frame 449 and its neighbors before release.",
         "preview": "/components/instrument-digits-to-live-readings/",
         "pick": true,
         "editorialUse": "Turn a digital instrument face into several labeled readings",
@@ -2606,9 +2611,14 @@
           "sourceStartFrame": 353,
           "sourceEndFrame": 570,
           "comparedFrames": 218,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 96,
           "referencePeakFrame": 28,
-          "componentPeakFrame": 14
+          "componentPeakFrame": 217,
+          "baselineMotionGap": 0.893,
+          "previousMotionGap": 1.012,
+          "revisedMotionGap": 0.641,
+          "largestMotionGap": 8.4
         }
       },
       {
@@ -2616,7 +2626,7 @@
         "end": 30.6,
         "name": "Widget Layers to Device Face",
         "decision": "Needs refinement",
-        "note": "The device tilts into an oblique view. Readouts and controls lift to different heights over the photo plate, then return to their matching slots as the device faces forward. The preview shows the previous version. Compare the revised motion near film frame 599 before release.",
+        "note": "The device tilts into an oblique view. Readouts and controls lift to different heights over the photo plate, then return to their matching slots as the device faces forward. The preview shows the previous version. Check the new render against film frame 592 and its neighbors before release.",
         "preview": "/components/widget-layers-to-device-face/",
         "pick": true,
         "editorialUse": "Separate the image, readouts and controls of a device before showing their assembled arrangement",
@@ -2625,9 +2635,14 @@
           "sourceStartFrame": 571,
           "sourceEndFrame": 764,
           "comparedFrames": 194,
-          "largestChangeDifferenceFrame": 28,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 21,
           "referencePeakFrame": 29,
-          "componentPeakFrame": 19
+          "componentPeakFrame": 18,
+          "baselineMotionGap": 2.429,
+          "previousMotionGap": 2.247,
+          "revisedMotionGap": 2.005,
+          "largestMotionGap": 8.6
         }
       },
       {
@@ -2635,7 +2650,7 @@
         "end": 44.0,
         "name": "Pastel Contour Wash",
         "decision": "Needs refinement",
-        "note": "Bent color contours cross and fold into one another behind the product. Two color inputs control the field, with a closed cycle for longer edits. The preview shows the previous version. Compare the revised motion near film frame 934 before release.",
+        "note": "Bent color contours cross and fold into one another behind the product. Two color inputs control the field, with a closed cycle for longer edits. The preview shows the previous version. Check the new render against film frame 934 and its neighbors before release.",
         "preview": "/components/pastel-contour-wash/",
         "editorialUse": "Keep an editable flowing color surface behind several device or gallery cuts",
         "closestMatch": "Defocused Color Pools",
@@ -2643,9 +2658,14 @@
           "sourceStartFrame": 616,
           "sourceEndFrame": 1099,
           "comparedFrames": 484,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 318,
           "referencePeakFrame": 318,
-          "componentPeakFrame": 163
+          "componentPeakFrame": 163,
+          "baselineMotionGap": 2.176,
+          "previousMotionGap": 2.154,
+          "revisedMotionGap": 2.154,
+          "largestMotionGap": 15.6
         }
       },
       {
@@ -2677,7 +2697,7 @@
         "end": 56.08,
         "name": "Spoken Fragments to Clean Note",
         "decision": "Needs refinement",
-        "note": "Short spoken fragments accumulate over a keyboard. Retained phrases are joined into a single note while explicitly marked hesitations drop out. The preview shows the previous version. Compare the revised motion near film frame 1372 before release.",
+        "note": "Short spoken fragments accumulate over a keyboard. Retained phrases are joined into a single note while explicitly marked hesitations drop out. The preview shows the previous version. Check the new render against film frame 1382 and its neighbors before release.",
         "preview": "/components/spoken-fragments-to-clean-note/",
         "pick": true,
         "editorialUse": "Show a note taking shape from spoken phrases with hesitations removed",
@@ -2686,9 +2706,14 @@
           "sourceStartFrame": 1250,
           "sourceEndFrame": 1401,
           "comparedFrames": 152,
-          "largestChangeDifferenceFrame": 122,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 132,
           "referencePeakFrame": 134,
-          "componentPeakFrame": 122
+          "componentPeakFrame": 133,
+          "baselineMotionGap": 0.478,
+          "previousMotionGap": 1.244,
+          "revisedMotionGap": 0.465,
+          "largestMotionGap": 7.4
         }
       },
       {
