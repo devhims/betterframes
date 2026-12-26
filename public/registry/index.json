@@ -33487,7 +33487,7 @@
       "poster": "https://media.betterframes.dev/component-previews/approved-deck-to-selected-chat.0f986aa31ac637e2d7b4.png",
       "preview": "/components/approved-deck-to-selected-chat/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/approved-deck-to-selected-chat.20a83615c6186afaeed4.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/approved-deck-to-selected-chat.f4e11407b94a00e42cb9.mp4",
       "useCases": [
         "Follow a private attachment into the chosen destination and its review appointment"
       ]
@@ -33552,7 +33552,7 @@
       "poster": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.2e2cc6ca7db455e74513.png",
       "preview": "/components/coedit-a-live-review-deck/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.f15b87a1bd48c532bd0a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.dee69a7a0b6362c137cb.mp4",
       "useCases": [
         "Track who changes the cover and who updates a plotted value in the same slide deck"
       ]
@@ -33615,10 +33615,10 @@
       "fps": 59.94005994005994,
       "frames": 959,
       "posterFrame": 905,
-      "poster": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.7a68271422b5bc9169d6.png",
+      "poster": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.6d0edc4999fe9dccaf66.png",
       "preview": "/components/members-and-sources-to-shared-workspace/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.30c938cedaf0e369970a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.0189a5969f93ed044905.mp4",
       "useCases": [
         "Create a named room with the same selected people, agent and source material shown in setup"
       ]
@@ -33683,7 +33683,7 @@
       "poster": "https://media.betterframes.dev/component-previews/mention-agent-to-assigned-comment-review.7d9bcabb48680593da9b.png",
       "preview": "/components/mention-agent-to-assigned-comment-review/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mention-agent-to-assigned-comment-review.bb727212850b7e133787.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mention-agent-to-assigned-comment-review.8b2e684843ac2acadbf4.mp4",
       "useCases": [
         "Turn an agent mention into the outstanding comments for one person in the selected documents"
       ]

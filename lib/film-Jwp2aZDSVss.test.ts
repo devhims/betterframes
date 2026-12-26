@@ -48,9 +48,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 29);
     assert.equal(row.motionReview.referencePeakFrame, 108);
-    assert.equal(media['/component-previews/coedit-a-live-review-deck.mp4'].sha256, 'f15b87a1bd48c532bd0a709d6c84149b39d0951027d5c34a398ab605175c5b27');
+    assert.equal(media['/component-previews/coedit-a-live-review-deck.mp4'].sha256, 'dee69a7a0b6362c137cb134e009cb6801b46e04a27b9a3e3f0fc8efc69525ed2');
     assert.equal(media['/component-previews/coedit-a-live-review-deck.png'].sha256, '2e2cc6ca7db455e74513c538c57ec90f92dd38d2f966c6ec982035cc786df6ca');
-    assert.equal(row.note, "The cover, tracker and forecast move in order. Table selections and action labels adapt to the colors beneath them.");
+    assert.equal(row.motionReview.previousMotionGap, 0.139);
+    assert.equal(row.motionReview.comparedFrames, 857);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 857);
+    assert.equal(row.motionReview.revisedMotionGap, 0.136);
+    assert.equal(row.note, "Select, delete and retype the editable heading word. The caption moves below the title before the deck scrolls.");
   }
 });
 
@@ -61,8 +66,14 @@ test('verified previews use the reviewed encodes and film timing for members-and
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 722);
     assert.equal(row.motionReview.referencePeakFrame, 316);
-    assert.equal(media['/component-previews/members-and-sources-to-shared-workspace.mp4'].sha256, '30c938cedaf0e369970abed3f3b74b0638e6a43e0ccc348bd41714e842876cfd');
-    assert.equal(media['/component-previews/members-and-sources-to-shared-workspace.png'].sha256, '7a68271422b5bc9169d6afbc3ed307fd68fad2328c4bf26729ea2d90172f69a2');
+    assert.equal(media['/component-previews/members-and-sources-to-shared-workspace.mp4'].sha256, '0189a5969f93ed0449056cf40362a065a4f1adb5ffabfd8ef0cc270675bf9a88');
+    assert.equal(media['/component-previews/members-and-sources-to-shared-workspace.png'].sha256, '6d0edc4999fe9dccaf66b5ccfe033736121d824d800d69801f7556499552f651');
+    assert.equal(row.motionReview.previousMotionGap, 0.385);
+    assert.equal(row.motionReview.comparedFrames, 959);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 959);
+    assert.equal(row.motionReview.revisedMotionGap, 0.389);
+    assert.equal(row.note, "Type the workspace name after the zoom. Source chips use their own titles, the picker has a selected tab and search row, and the created workspace shows cursor activity.");
   }
   {
     const row = reviews['Jwp2aZDSVss'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/mention-agent-to-assigned-comment-review/');
@@ -70,8 +81,14 @@ test('verified previews use the reviewed encodes and film timing for members-and
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 485);
     assert.equal(row.motionReview.referencePeakFrame, 137);
-    assert.equal(media['/component-previews/mention-agent-to-assigned-comment-review.mp4'].sha256, 'bb727212850b7e133787dc8486267aad5f9cb1b37ab37dc18e7967e29fa3109c');
+    assert.equal(media['/component-previews/mention-agent-to-assigned-comment-review.mp4'].sha256, '8b2e684843ac2acadbf4efccf2ce5541c9ab5aee488d369b6d91b5caa1ec846f');
     assert.equal(media['/component-previews/mention-agent-to-assigned-comment-review.png'].sha256, '7d9bcabb48680593da9b4d4c6b076b846a606d063d0390f1021799c1b3f0bc2a');
+    assert.equal(row.motionReview.previousMotionGap, 0.074);
+    assert.equal(row.motionReview.comparedFrames, 486);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 486);
+    assert.equal(row.motionReview.revisedMotionGap, 0.091);
+    assert.equal(row.note, "Ease the prompt shrink, contrast the agent badge against the background and wrap the longer delegated request.");
   }
   {
     const row = reviews['Jwp2aZDSVss'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/approved-deck-to-selected-chat/');
@@ -79,7 +96,13 @@ test('verified previews use the reviewed encodes and film timing for members-and
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 95);
     assert.equal(row.motionReview.referencePeakFrame, 463);
-    assert.equal(media['/component-previews/approved-deck-to-selected-chat.mp4'].sha256, '20a83615c6186afaeed42bf9778a6d6820082545df1c6b7894d1ff9704d872d4');
+    assert.equal(media['/component-previews/approved-deck-to-selected-chat.mp4'].sha256, 'f4e11407b94a00e42cb9e125363b199f89777915605b009ec48d5d84e8bad10b');
     assert.equal(media['/component-previews/approved-deck-to-selected-chat.png'].sha256, '0f986aa31ac637e2d7b46f0bb8a8070c7c934f23acbb4cb36bf9fadd4064be21');
+    assert.equal(row.motionReview.previousMotionGap, 0.171);
+    assert.equal(row.motionReview.comparedFrames, 857);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 857);
+    assert.equal(row.motionReview.revisedMotionGap, 0.163);
+    assert.equal(row.note, "Keep the scheduling reply pending until the result cut. The sender and measured mention stay inside the chat window.");
   }
 });

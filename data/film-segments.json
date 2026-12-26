@@ -2586,7 +2586,7 @@
         "end": 29.996633333333335,
         "name": "Members and Sources to Shared Workspace",
         "decision": "Built",
-        "note": "The member list and sources share the workspace entrance. The final labels keep clear of the shifting panel.",
+        "note": "Type the workspace name after the zoom. Source chips use their own titles, the picker has a selected tab and search row, and the created workspace shows cursor activity.",
         "preview": "/components/members-and-sources-to-shared-workspace/",
         "pick": true,
         "editorialUse": "Create a named room with the same selected people, agent and source material shown in setup",
@@ -2600,9 +2600,10 @@
           "referencePeakFrame": 316,
           "componentPeakFrame": 722,
           "baselineMotionGap": 0.53,
-          "previousMotionGap": 0.43,
-          "revisedMotionGap": 0.385,
-          "largestMotionGap": 7.8
+          "previousMotionGap": 0.385,
+          "revisedMotionGap": 0.389,
+          "largestMotionGap": 7.2,
+          "deliveryFrames": 959
         }
       },
       {
@@ -2618,7 +2619,7 @@
         "end": 46.29625,
         "name": "Coedit a Live Review Deck",
         "decision": "Built",
-        "note": "The cover, tracker and forecast move in order. Table selections and action labels adapt to the colors beneath them.",
+        "note": "Select, delete and retype the editable heading word. The caption moves below the title before the deck scrolls.",
         "preview": "/components/coedit-a-live-review-deck/",
         "pick": true,
         "editorialUse": "Track who changes the cover and who updates a plotted value in the same slide deck",
@@ -2632,9 +2633,10 @@
           "referencePeakFrame": 108,
           "componentPeakFrame": 29,
           "baselineMotionGap": 0.497,
-          "previousMotionGap": 0.137,
-          "revisedMotionGap": 0.139,
-          "largestMotionGap": 1.7
+          "previousMotionGap": 0.139,
+          "revisedMotionGap": 0.136,
+          "largestMotionGap": 1.7,
+          "deliveryFrames": 857
         }
       },
       {
@@ -2650,7 +2652,7 @@
         "end": 55.90585,
         "name": "Mention Agent to Assigned Comment Review",
         "decision": "Built",
-        "note": "The mention becomes an assigned comment as the review moves into the workspace.",
+        "note": "Ease the prompt shrink, contrast the agent badge against the background and wrap the longer delegated request.",
         "preview": "/components/mention-agent-to-assigned-comment-review/",
         "pick": true,
         "editorialUse": "Turn an agent mention into the outstanding comments for one person in the selected documents",
@@ -2664,9 +2666,10 @@
           "referencePeakFrame": 137,
           "componentPeakFrame": 485,
           "baselineMotionGap": 0.13,
-          "previousMotionGap": 0.109,
-          "revisedMotionGap": 0.074,
-          "largestMotionGap": 1.8
+          "previousMotionGap": 0.074,
+          "revisedMotionGap": 0.091,
+          "largestMotionGap": 5.3,
+          "deliveryFrames": 486
         }
       },
       {
@@ -2682,7 +2685,7 @@
         "end": 71.90516666666667,
         "name": "Approved Deck to Selected Chat",
         "decision": "Built",
-        "note": "The selected conversation and approved slides remain linked through the deck scroll and closing transition.",
+        "note": "Keep the scheduling reply pending until the result cut. The sender and measured mention stay inside the chat window.",
         "preview": "/components/approved-deck-to-selected-chat/",
         "editorialUse": "Follow a private attachment into the chosen destination and its review appointment",
         "closestMatch": "Booking Notification Toast",
@@ -2695,9 +2698,10 @@
           "referencePeakFrame": 463,
           "componentPeakFrame": 95,
           "baselineMotionGap": 0.277,
-          "previousMotionGap": 0.194,
-          "revisedMotionGap": 0.171,
-          "largestMotionGap": 5.7
+          "previousMotionGap": 0.171,
+          "revisedMotionGap": 0.163,
+          "largestMotionGap": 5.7,
+          "deliveryFrames": 857
         }
       },
       {
