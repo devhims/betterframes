@@ -2562,7 +2562,7 @@
         "end": 5.8,
         "name": "Choice List to Unified Mode",
         "decision": "Needs refinement",
-        "note": "A compact choice expands into its alternatives. The full list contracts into one new mode and the confirmation lands afterward. The preview shows the previous version. Compare the revised motion near film frame 85 before release.",
+        "note": "A compact choice expands into its alternatives. The full list contracts into one new mode and the confirmation lands afterward. The preview shows the previous version. Check the new render against film frame 80 and its neighbors before release.",
         "preview": "/components/choice-list-to-unified-mode/",
         "pick": true,
         "editorialUse": "Introduce a single product that replaces several specialized modes",
@@ -2571,9 +2571,14 @@
           "sourceStartFrame": 0,
           "sourceEndFrame": 173,
           "comparedFrames": 174,
-          "largestChangeDifferenceFrame": 85,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 80,
           "referencePeakFrame": 110,
-          "componentPeakFrame": 85
+          "componentPeakFrame": 104,
+          "baselineMotionGap": 0.247,
+          "previousMotionGap": 0.189,
+          "revisedMotionGap": 0.183,
+          "largestMotionGap": 2.8
         }
       },
       {
@@ -2597,7 +2602,7 @@
         "end": 23.7,
         "name": "Traveling Highlight Status Phrases",
         "decision": "Needs refinement",
-        "note": "A moving band of dark ink passes across each phrase. One stage travels off to the right while the next arrives from the left. The preview shows the previous version. Compare the revised motion near film frame 627 before release.",
+        "note": "A moving band of dark ink passes across each phrase. One stage travels off to the right while the next arrives from the left. The preview shows the previous version. Check the new render against film frame 627 and its neighbors before release.",
         "preview": "/components/traveling-highlight-status-phrases/",
         "pick": true,
         "editorialUse": "Show changing work stages while an analysis is running",
@@ -2606,9 +2611,14 @@
           "sourceStartFrame": 574,
           "sourceEndFrame": 710,
           "comparedFrames": 137,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 53,
           "referencePeakFrame": 136,
-          "componentPeakFrame": 53
+          "componentPeakFrame": 53,
+          "baselineMotionGap": 0.441,
+          "previousMotionGap": 0.42,
+          "revisedMotionGap": 0.435,
+          "largestMotionGap": 2.2
         }
       },
       {
@@ -2616,7 +2626,7 @@
         "end": 28.033333333333335,
         "name": "Assumptions to Scenario Lines",
         "decision": "Needs refinement",
-        "note": "The assumptions scroll away to reveal the plot. Colored scenarios draw separately against the same axes, with each label tied to its series. The preview shows the previous version. Compare the revised motion near film frame 742 before release.",
+        "note": "The assumptions scroll away to reveal the plot. Colored scenarios draw separately against the same axes, with each label tied to its series. The preview shows the previous version. Check the new render against film frame 737 and its neighbors before release.",
         "preview": "/components/assumptions-to-scenario-lines/",
         "pick": true,
         "editorialUse": "Reveal how multiple simulations diverge over a shared set of periods",
@@ -2625,9 +2635,14 @@
           "sourceStartFrame": 711,
           "sourceEndFrame": 840,
           "comparedFrames": 130,
-          "largestChangeDifferenceFrame": 31,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 26,
           "referencePeakFrame": 30,
-          "componentPeakFrame": 30
+          "componentPeakFrame": 29,
+          "baselineMotionGap": 2.071,
+          "previousMotionGap": 2.374,
+          "revisedMotionGap": 2.051,
+          "largestMotionGap": 11.5
         }
       },
       {
@@ -2714,7 +2729,7 @@
         "end": 75.26666666666667,
         "name": "Selected Sentence to Follow Up",
         "decision": "Needs refinement",
-        "note": "The selection grows across one sentence. A contextual action attaches that same sentence to a follow-up field before the new question is entered. The preview shows the previous version. Compare the revised motion near film frame 2145 before release.",
+        "note": "The selection grows across one sentence. A contextual action attaches that same sentence to a follow-up field before the new question is entered. The preview shows the previous version. Check the new render against film frame 2146 and its neighbors before release.",
         "preview": "/components/selected-sentence-to-follow-up/",
         "pick": true,
         "editorialUse": "Ask a question about the exact sentence selected in a draft",
@@ -2723,9 +2738,14 @@
           "sourceStartFrame": 2114,
           "sourceEndFrame": 2257,
           "comparedFrames": 144,
-          "largestChangeDifferenceFrame": 31,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 32,
           "referencePeakFrame": 32,
-          "componentPeakFrame": 32
+          "componentPeakFrame": 69,
+          "baselineMotionGap": 2.665,
+          "previousMotionGap": 2.63,
+          "revisedMotionGap": 2.617,
+          "largestMotionGap": 17.8
         }
       },
       {
@@ -2741,7 +2761,7 @@
         "end": 81.03333333333333,
         "name": "Message Color Cycle and Reply",
         "decision": "Needs refinement",
-        "note": "The same question stays readable as the bubble cycles through swatches. The final choice anchors the bubble above the answer associated with that swatch. The preview shows the previous version. Compare the revised motion near film frame 2376 before release.",
+        "note": "The same question stays readable as the bubble cycles through swatches. The final choice anchors the bubble above the answer associated with that swatch. The preview shows the previous version. Check the new render against film frame 2375 and its neighbors before release.",
         "preview": "/components/message-color-cycle-and-reply/",
         "editorialUse": "Show one message in several colors and reveal the reply for the chosen color",
         "closestMatch": "One Message Across Deck Themes",
@@ -2749,9 +2769,14 @@
           "sourceStartFrame": 2316,
           "sourceEndFrame": 2430,
           "comparedFrames": 115,
-          "largestChangeDifferenceFrame": 60,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 59,
           "referencePeakFrame": 59,
-          "componentPeakFrame": 59
+          "componentPeakFrame": 60,
+          "baselineMotionGap": 0.626,
+          "previousMotionGap": 0.281,
+          "revisedMotionGap": 0.239,
+          "largestMotionGap": 2.5
         }
       },
       {

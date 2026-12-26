@@ -16,6 +16,10 @@ test('boJG84Jcf-4 keeps standalone clips aligned with their original film ranges
   for (const row of candidates) {
     assert.ok('motionReview' in row && row.motionReview);
     const m = row.motionReview;
+    assert.equal(m.comparedFrames + m.loopFrames, m.sourceEndFrame - m.sourceStartFrame + 1);
+    assert.ok(m.loopFrames >= 0 && m.componentPeakFrame < m.comparedFrames);
+    assert.ok(m.revisedMotionGap >= 0 && m.revisedMotionGap < m.baselineMotionGap);
+    assert.ok(m.largestMotionGap >= m.revisedMotionGap && m.largestMotionGap <= 255);
     assert.ok(m.comparedFrames > 0 && m.comparedFrames <= m.sourceEndFrame - m.sourceStartFrame + 1);
     assert.ok(m.largestChangeDifferenceFrame >= 0 && m.largestChangeDifferenceFrame < m.comparedFrames);
     assert.equal(m.sourceStartFrame, Math.round(row.start * review.fps));
