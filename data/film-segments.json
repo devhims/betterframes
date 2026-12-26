@@ -2586,7 +2586,7 @@
         "end": 21.8,
         "name": "Capture Pulse to Saved Poster",
         "decision": "Needs refinement",
-        "note": "A dotted pulse expands into poster art. The artwork contracts into a rounded crop, returns inside a camera card, flashes and remains visible with a saved receipt. The preview shows the previous version. Compare the revised motion near film frame 475 before release.",
+        "note": "A dotted pulse expands into poster art. The artwork contracts into a rounded crop, returns inside a camera card, flashes and remains visible with a saved receipt. The preview shows the previous version. Check the new render against film frame 475 and its neighbors before release.",
         "preview": "/components/capture-pulse-to-saved-poster/",
         "pick": true,
         "editorialUse": "Capture a botanical event announcement and retain the same artwork on its saved card",
@@ -2595,9 +2595,14 @@
           "sourceStartFrame": 390,
           "sourceEndFrame": 653,
           "comparedFrames": 264,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 85,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 4
+          "componentPeakFrame": 4,
+          "baselineMotionGap": 5.032,
+          "previousMotionGap": 3.299,
+          "revisedMotionGap": 3.163,
+          "largestMotionGap": 71.7
         }
       },
       {
@@ -2613,7 +2618,7 @@
         "end": 30.133333333333333,
         "name": "Saved Capture to Named Collection",
         "decision": "Needs refinement",
-        "note": "The capture moves up as the destination is typed. A collection chip and check confirm the ID supplied by the editor. The preview shows the previous version. Compare the revised motion near film frame 832 before release.",
+        "note": "The capture moves up as the destination is typed. A collection chip and check confirm the ID supplied by the editor. The preview shows the previous version. Check the new render against film frame 832 and its neighbors before release.",
         "preview": "/components/saved-capture-to-named-collection/",
         "pick": true,
         "editorialUse": "File a captured poster into a user-selected collection",
@@ -2622,9 +2627,14 @@
           "sourceStartFrame": 708,
           "sourceEndFrame": 903,
           "comparedFrames": 196,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 124,
           "referencePeakFrame": 123,
-          "componentPeakFrame": 123
+          "componentPeakFrame": 126,
+          "baselineMotionGap": 4.871,
+          "previousMotionGap": 3.798,
+          "revisedMotionGap": 3.621,
+          "largestMotionGap": 28.1
         }
       },
       {
@@ -2632,7 +2642,7 @@
         "end": 45.166666666666664,
         "name": "Hold to Record a Field Memo",
         "decision": "Needs refinement",
-        "note": "A hold control grows, dims the workspace and shows the measured voice envelope and elapsed time. The finished memo stays on the restored workspace. The sample preview includes an original recording. The preview shows the previous version. Compare the revised motion near film frame 1207 before release.",
+        "note": "A hold control grows, dims the workspace and shows the measured voice envelope and elapsed time. The finished memo stays on the restored workspace. The sample preview includes an original recording. The preview shows the previous version. Check the new render against film frame 1208 and its neighbors before release.",
         "preview": "/components/hold-to-record-a-field-memo/",
         "editorialUse": "Record a named field observation over the current workspace and return the memo there",
         "closestMatch": "Call Label to Voice Waveform",
@@ -2640,9 +2650,14 @@
           "sourceStartFrame": 904,
           "sourceEndFrame": 1354,
           "comparedFrames": 451,
-          "largestChangeDifferenceFrame": 303,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 304,
           "referencePeakFrame": 150,
-          "componentPeakFrame": 303
+          "componentPeakFrame": 304,
+          "baselineMotionGap": 1.813,
+          "previousMotionGap": 1.771,
+          "revisedMotionGap": 1.759,
+          "largestMotionGap": 111.2
         }
       },
       {
@@ -2674,7 +2689,7 @@
         "end": 70.33333333333333,
         "name": "Saved Poster to Event Checklist",
         "decision": "Needs refinement",
-        "note": "The selected poster travels from the collection to a detail panel. Its title, date, venue, artwork and checklist come from one event record. The preview shows the previous version. Compare the revised motion near film frame 2003 before release.",
+        "note": "The selected poster travels from the collection to a detail panel. Its title, date, venue, artwork and checklist come from one event record. The preview shows the previous version. Check the new render against film frame 2003 and its neighbors before release.",
         "preview": "/components/saved-poster-to-event-checklist/",
         "pick": true,
         "editorialUse": "Open an event from a collection and show the tasks that belong to that event",
@@ -2683,9 +2698,14 @@
           "sourceStartFrame": 1905,
           "sourceEndFrame": 2109,
           "comparedFrames": 205,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 98,
           "referencePeakFrame": 98,
-          "componentPeakFrame": 121
+          "componentPeakFrame": 127,
+          "baselineMotionGap": 0.518,
+          "previousMotionGap": 0.454,
+          "revisedMotionGap": 0.445,
+          "largestMotionGap": 6.2
         }
       },
       {
@@ -2701,7 +2721,7 @@
         "end": 79.5,
         "name": "Completed Reminder to Next Due",
         "decision": "Needs refinement",
-        "note": "The selected reminder receives a check and departs. The rows below move up with their original times. The first remaining reminder receives the due color. The preview shows the previous version. Compare the revised motion near film frame 2259 before release.",
+        "note": "The selected reminder receives a check and departs. The rows below move up with their original times. The first remaining reminder receives the due color. The preview shows the previous version. Check the new render against film frame 2259 and its neighbors before release.",
         "preview": "/components/completed-reminder-to-next-due/",
         "editorialUse": "Check a reminder and see the next scheduled item advance into the priority position",
         "closestMatch": "Phased Task Checklist",
@@ -2709,9 +2729,14 @@
           "sourceStartFrame": 2241,
           "sourceEndFrame": 2384,
           "comparedFrames": 144,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 18,
           "referencePeakFrame": 17,
-          "componentPeakFrame": 17
+          "componentPeakFrame": 17,
+          "baselineMotionGap": 3.326,
+          "previousMotionGap": 3.058,
+          "revisedMotionGap": 3.032,
+          "largestMotionGap": 20.2
         }
       },
       {
