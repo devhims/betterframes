@@ -69,8 +69,9 @@ test('verified previews use the reviewed encodes and film timing for orbiting-as
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 116);
     assert.equal(row.motionReview.referencePeakFrame, 116);
-    assert.equal(media['/component-previews/contact-strip-to-concept-ring.mp4'].sha256, 'cec29d5fa063667c4fa81ddfa729bea5c907c7511acd3f6cfb7c7550468ed34d');
+    assert.equal(media['/component-previews/contact-strip-to-concept-ring.mp4'].sha256, '8cca3b810fac3e9b9782d5d8bf2335d234a71d463e5c86e70d48cbeb3a898e45');
     assert.equal(media['/component-previews/contact-strip-to-concept-ring.png'].sha256, 'def20d46662d6d5e9ed6f973a5bb3bd78a53991edd960e1655de401d1ed3ce1c');
+    assert.equal(row.note, "The strip expands into a ring and brightens on frame 116. The title color adapts as the selected model moves forward.");
   }
   {
     const row = reviews['X8W-S5STszE'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/clay-to-painted-turntable/');
@@ -78,8 +79,9 @@ test('verified previews use the reviewed encodes and film timing for orbiting-as
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 6);
     assert.equal(row.motionReview.referencePeakFrame, 4);
-    assert.equal(media['/component-previews/clay-to-painted-turntable.mp4'].sha256, '0e03d08b0164882d843f1bb631e1d190ec438c0ead9979b9103a0d58024db2e6');
-    assert.equal(media['/component-previews/clay-to-painted-turntable.png'].sha256, '52ad2da429608fab770f27db849c70c1ad26a116f6281fce05e85ec363f11d01');
+    assert.equal(media['/component-previews/clay-to-painted-turntable.mp4'].sha256, '1c6863c8719fbd2dac524ad454fa96e71e790c7b844f2b06202af13f042b56cf');
+    assert.equal(media['/component-previews/clay-to-painted-turntable.png'].sha256, '6641f8e8e00a91d51560cadc84df69b69e9af0efc5aedcdcce7dac8ddac2d1a1');
+    assert.equal(row.note, "The spinner blends into the pink turntable. Caption contrast adjusts to the edited background and the model keeps its position through the material change.");
   }
   {
     const row = reviews['X8W-S5STszE'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/model-pullback-to-world-title/');

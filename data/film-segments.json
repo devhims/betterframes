@@ -2609,7 +2609,7 @@
         "end": 21.4,
         "name": "Contact Strip to Concept Ring",
         "decision": "Built",
-        "note": "The contact strip curves into a ring, brightens on frame 116 and resolves into the chosen model.",
+        "note": "The strip expands into a ring and brightens on frame 116. The title color adapts as the selected model moves forward.",
         "preview": "/components/contact-strip-to-concept-ring/",
         "pick": true,
         "editorialUse": "Explore a contact sheet and select one concept for development",
@@ -2623,8 +2623,8 @@
           "referencePeakFrame": 116,
           "componentPeakFrame": 116,
           "baselineMotionGap": 8.024,
-          "previousMotionGap": 7.075,
-          "revisedMotionGap": 5.404,
+          "previousMotionGap": 5.404,
+          "revisedMotionGap": 5.405,
           "largestMotionGap": 40.9
         }
       },
@@ -2672,7 +2672,7 @@
         "end": 30.233333333333334,
         "name": "Clay to Painted Turntable",
         "decision": "Built",
-        "note": "The opening spinner crosses a green wash into a pink turntable, then the same model gains its finish.",
+        "note": "The spinner blends into the pink turntable. Caption contrast adjusts to the edited background and the model keeps its position through the material change.",
         "preview": "/components/clay-to-painted-turntable/",
         "pick": true,
         "editorialUse": "Compare surface treatments at the same camera positions",
@@ -2686,8 +2686,8 @@
           "referencePeakFrame": 4,
           "componentPeakFrame": 6,
           "baselineMotionGap": 3.039,
-          "previousMotionGap": 2.702,
-          "revisedMotionGap": 2.005,
+          "previousMotionGap": 2.005,
+          "revisedMotionGap": 2.025,
           "largestMotionGap": 11.3
         }
       },
