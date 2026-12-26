@@ -12964,5 +12964,55 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/clay-to-painted-turntable.mp4": {
+    "fps": 30.0,
+    "frames": 125,
+    "sha256": "7f56eccc08b05d8b6cd38c599d105c63c6c08b7575c4e0160670ca7c3d43dd0d",
+    "url": "https://media.betterframes.dev/component-previews/clay-to-painted-turntable.7f56eccc08b05d8b6cd3.mp4"
+  },
+  "/component-previews/clay-to-painted-turntable.png": {
+    "sha256": "4b58f28ff329e7613b4f08588ab0c07bb436807e5da5734d8c77a6bebb9de403",
+    "url": "https://media.betterframes.dev/component-previews/clay-to-painted-turntable.4b58f28ff329e7613b4f.png"
+  },
+  "/component-previews/contact-strip-to-concept-ring.mp4": {
+    "fps": 30.0,
+    "frames": 183,
+    "sha256": "289ee45a69c8a236b8f509cbb589f1222c98aa727ef600ae9612ce0c8a4190e2",
+    "url": "https://media.betterframes.dev/component-previews/contact-strip-to-concept-ring.289ee45a69c8a236b8f5.mp4"
+  },
+  "/component-previews/contact-strip-to-concept-ring.png": {
+    "sha256": "9b959c091b842358e048a221e44207b30356722fd832a438083b85d0dc5bfeac",
+    "url": "https://media.betterframes.dev/component-previews/contact-strip-to-concept-ring.9b959c091b842358e048.png"
+  },
+  "/component-previews/model-pullback-to-world-title.mp4": {
+    "fps": 30.0,
+    "frames": 210,
+    "sha256": "834effb28534725af398e5ada862334a68e0dfeadc8190db11a5b441faf7ba82",
+    "url": "https://media.betterframes.dev/component-previews/model-pullback-to-world-title.834effb28534725af398.mp4"
+  },
+  "/component-previews/model-pullback-to-world-title.png": {
+    "sha256": "3898a43f1fe4f20097d345b3a00be17c30d5e9e416585015ae5fdf399a9dc45a",
+    "url": "https://media.betterframes.dev/component-previews/model-pullback-to-world-title.3898a43f1fe4f20097d3.png"
+  },
+  "/component-previews/orbiting-asset-cloud-dispersal.mp4": {
+    "fps": 30.0,
+    "frames": 95,
+    "sha256": "4a14bf4b5945ef6fc9f3835c42967cb53d40ba4f62fc3f47e010ffbfafc7bd90",
+    "url": "https://media.betterframes.dev/component-previews/orbiting-asset-cloud-dispersal.4a14bf4b5945ef6fc9f3.mp4"
+  },
+  "/component-previews/orbiting-asset-cloud-dispersal.png": {
+    "sha256": "f02b939934d3ec6f91aece9e3b54fbabd57f9e8def1a309a10fc11c107227ce2",
+    "url": "https://media.betterframes.dev/component-previews/orbiting-asset-cloud-dispersal.f02b939934d3ec6f91ae.png"
+  },
+  "/component-previews/stepped-tint-tile-field.mp4": {
+    "fps": 30.0,
+    "frames": 125,
+    "sha256": "63b6631301817bbf880124324b0131a0bc10a4a396ece741cecbcdde5a419ed1",
+    "url": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.63b6631301817bbf8801.mp4"
+  },
+  "/component-previews/stepped-tint-tile-field.png": {
+    "sha256": "ef80413aa440621ce588701f4a40ac2599132dce0d8e31b77742847748e6292a",
+    "url": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.ef80413aa440621ce588.png"
   }
 }
