@@ -50,6 +50,7 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.motionReview.referencePeakFrame, 12);
     assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '6837d68fe9b3fb0176cd1b0a8c40a2511ae7ce04ba06a81d1f61bab82519c20c');
     assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, '65632705bdb20f27989f9422b6e51cd4b60457cbe24325942e9b7707385cace9');
+    assert.equal(row.note, "The light follows the keyboard into the overhead ring. Center text remains distinct from the warm floor.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/stage-to-color-collection-grid/');
@@ -66,8 +67,9 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 95);
     assert.equal(row.motionReview.referencePeakFrame, 95);
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, 'ec282f29558047762d8a0ab574120d2f5f51ec3eadcec53fa9c876df7970b361');
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, '869dcb2913ba089198d0eefe44c0787c3414aaa21895b99d1403d9cc3757668b');
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, 'eeec3ae30a9e250617feb41420ffa2c5d3e6c56a522ad7f4ca4182167bb2d329');
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, '339c0819924504e3b6c1b087eb7ec0c7fc654dfeebe47e60513b0ed276c69640');
+    assert.equal(row.note, "The model enlarges out of the selector. The label retains its edge against moving textures.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/preset-audition-strip/');
@@ -75,7 +77,8 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 7);
     assert.equal(row.motionReview.referencePeakFrame, 1);
-    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, 'bc7378e82d2a4d127c804e262339a9e5764502011eaf705bab633c30da795b1d');
-    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, 'c7cf8cfaa10654efcc8a4a262f411c590df2bde2432eb27568b35552948f22ab');
+    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, 'b45be7e9c023e73f57407f10558fa11fbe6046020bd641e772135f4ac756e7b2');
+    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, 'b23144b8de4371f60cf78eebae6b8be6ae4874c120dd9315689e3c8974fd33c3');
+    assert.equal(row.note, "The audition moves across the preset strip with local contrast behind the captions.");
   }
 });

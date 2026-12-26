@@ -2562,7 +2562,7 @@
         "end": 1.9,
         "name": "Overhead Instrument Ring",
         "decision": "Built",
-        "note": "The opening instrument is lit separately as the overhead ring spreads out.",
+        "note": "The light follows the keyboard into the overhead ring. Center text remains distinct from the warm floor.",
         "preview": "/components/overhead-instrument-ring/",
         "pick": true,
         "editorialUse": "Introduce a small instrument family by pulling from one playable model to the entire set",
@@ -2576,7 +2576,7 @@
           "referencePeakFrame": 12,
           "componentPeakFrame": 9,
           "baselineMotionGap": 6.256,
-          "previousMotionGap": 5.039,
+          "previousMotionGap": 4.155,
           "revisedMotionGap": 4.155,
           "largestMotionGap": 31.7
         }
@@ -2625,7 +2625,7 @@
         "end": 14.28,
         "name": "Preset Panel to Model Turntable",
         "decision": "Built",
-        "note": "The keyboard enlarges out of its preset surface before turning in depth.",
+        "note": "The model enlarges out of the selector. The label retains its edge against moving textures.",
         "preview": "/components/preset-panel-to-model-turntable/",
         "pick": true,
         "editorialUse": "Reveal the modeled shape of a vintage instrument from the same object on its preset card",
@@ -2639,8 +2639,8 @@
           "referencePeakFrame": 95,
           "componentPeakFrame": 95,
           "baselineMotionGap": 4.335,
-          "previousMotionGap": 3.662,
-          "revisedMotionGap": 3.426,
+          "previousMotionGap": 3.426,
+          "revisedMotionGap": 3.437,
           "largestMotionGap": 16.4
         }
       },
@@ -2731,7 +2731,7 @@
         "end": 75.52,
         "name": "Preset Audition Strip",
         "decision": "Built",
-        "note": "The audition travels across the instrument strip and settles on the selected preset.",
+        "note": "The audition moves across the preset strip with local contrast behind the captions.",
         "preview": "/components/preset-audition-strip/",
         "editorialUse": "Walk through a custom preset pack with consistent framing for each patch",
         "closestMatch": "Team Directory Carousel",
@@ -2744,7 +2744,7 @@
           "referencePeakFrame": 1,
           "componentPeakFrame": 7,
           "baselineMotionGap": 3.162,
-          "previousMotionGap": 2.882,
+          "previousMotionGap": 2.369,
           "revisedMotionGap": 2.369,
           "largestMotionGap": 13.9
         }

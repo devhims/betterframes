@@ -33547,10 +33547,10 @@
       "fps": 50,
       "frames": 341,
       "posterFrame": 139,
-      "poster": "https://media.betterframes.dev/component-previews/preset-audition-strip.c7cf8cfaa10654efcc8a.png",
+      "poster": "https://media.betterframes.dev/component-previews/preset-audition-strip.b23144b8de4371f60cf7.png",
       "preview": "/components/preset-audition-strip/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/preset-audition-strip.bc7378e82d2a4d127c80.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/preset-audition-strip.b45be7e9c023e73f5740.mp4",
       "useCases": [
         "Walk through a custom preset pack with consistent framing for each patch"
       ]
@@ -33612,10 +33612,10 @@
       "fps": 50,
       "frames": 226,
       "posterFrame": 159,
-      "poster": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.869dcb2913ba089198d0.png",
+      "poster": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.339c0819924504e3b6c1.png",
       "preview": "/components/preset-panel-to-model-turntable/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.ec282f29558047762d8a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.eeec3ae30a9e250617fe.mp4",
       "useCases": [
         "Reveal the modeled shape of a vintage instrument from the same object on its preset card"
       ]
