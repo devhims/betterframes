@@ -2562,7 +2562,7 @@
         "end": 5.8,
         "name": "Choice List to Unified Mode",
         "decision": "Built",
-        "note": "Eight choices enter in groups from frame 35. The list collapses at frame 110 and the confirmation appears at frame 129. The two outer labels remain legible during the brief expansion.",
+        "note": "The opening holds the shorter six-row step. The closing check draws in two frames.",
         "preview": "/components/choice-list-to-unified-mode/",
         "pick": true,
         "editorialUse": "Introduce a single product that replaces several specialized modes",
@@ -2576,9 +2576,10 @@
           "referencePeakFrame": 110,
           "componentPeakFrame": 110,
           "baselineMotionGap": 0.247,
-          "previousMotionGap": 0.183,
+          "previousMotionGap": 0.036,
           "revisedMotionGap": 0.036,
-          "largestMotionGap": 1.0
+          "largestMotionGap": 1.1,
+          "deliveryFrames": 174
         }
       },
       {
@@ -2602,7 +2603,7 @@
         "end": 23.7,
         "name": "Traveling Highlight Status Phrases",
         "decision": "Built",
-        "note": "A soft moving mask separates consecutive phrases as the highlight sweeps across them. The following report is outside this component.",
+        "note": "The wider highlight follows each phrase through the two soft wipes.",
         "preview": "/components/traveling-highlight-status-phrases/",
         "pick": true,
         "editorialUse": "Show changing work stages while an analysis is running",
@@ -2614,11 +2615,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 136,
           "referencePeakFrame": 136,
-          "componentPeakFrame": 72,
+          "componentPeakFrame": 87,
           "baselineMotionGap": 0.441,
-          "previousMotionGap": 0.42,
-          "revisedMotionGap": 0.055,
-          "largestMotionGap": 0.4
+          "previousMotionGap": 0.055,
+          "revisedMotionGap": 0.078,
+          "largestMotionGap": 0.5,
+          "deliveryFrames": 137
         }
       },
       {
@@ -2626,7 +2628,7 @@
         "end": 28.033333333333335,
         "name": "Assumptions to Scenario Lines",
         "decision": "Built",
-        "note": "Assumptions scroll into a chart with editable scales and a separate stroke for each series. The scroll peaks within two frames of the source.",
+        "note": "The document scrolls earlier and the second chart line waits for the first. Each label appears with its series.",
         "preview": "/components/assumptions-to-scenario-lines/",
         "pick": true,
         "editorialUse": "Reveal how multiple simulations diverge over a shared set of periods",
@@ -2636,13 +2638,14 @@
           "sourceEndFrame": 840,
           "comparedFrames": 130,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 29,
+          "largestChangeDifferenceFrame": 30,
           "referencePeakFrame": 30,
-          "componentPeakFrame": 32,
+          "componentPeakFrame": 23,
           "baselineMotionGap": 2.071,
-          "previousMotionGap": 2.051,
-          "revisedMotionGap": 1.804,
-          "largestMotionGap": 18.1
+          "previousMotionGap": 1.804,
+          "revisedMotionGap": 1.88,
+          "largestMotionGap": 11.8,
+          "deliveryFrames": 130
         }
       },
       {
@@ -2729,7 +2732,7 @@
         "end": 75.26666666666667,
         "name": "Selected Sentence to Follow Up",
         "decision": "Built",
-        "note": "The selection now stays on the report as the view moves closer. The excerpt carries into the composer without losing the surrounding lines.",
+        "note": "The paragraph scrolls before the camera moves in. The attached quotation stays with the follow-up.",
         "preview": "/components/selected-sentence-to-follow-up/",
         "pick": true,
         "editorialUse": "Ask a question about the exact sentence selected in a draft",
@@ -2741,11 +2744,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 32,
           "referencePeakFrame": 32,
-          "componentPeakFrame": 26,
+          "componentPeakFrame": 5,
           "baselineMotionGap": 2.665,
-          "previousMotionGap": 2.617,
-          "revisedMotionGap": 2.419,
-          "largestMotionGap": 16.1
+          "previousMotionGap": 2.419,
+          "revisedMotionGap": 1.542,
+          "largestMotionGap": 14.5,
+          "deliveryFrames": 144
         }
       },
       {
@@ -2761,7 +2765,7 @@
         "end": 81.03333333333333,
         "name": "Message Color Cycle and Reply",
         "decision": "Built",
-        "note": "The question changes color in steps. The reply opens at frame 58, with the strongest layout change on frame 59. Longer replies reflow within the column.",
+        "note": "The final sentence streams in after the bubble settles. The actions clear its last line.",
         "preview": "/components/message-color-cycle-and-reply/",
         "editorialUse": "Show one message in several colors and reveal the reply for the chosen color",
         "closestMatch": "One Message Across Deck Themes",
@@ -2774,9 +2778,10 @@
           "referencePeakFrame": 59,
           "componentPeakFrame": 59,
           "baselineMotionGap": 0.626,
-          "previousMotionGap": 0.29,
-          "revisedMotionGap": 0.054,
-          "largestMotionGap": 0.7
+          "previousMotionGap": 0.054,
+          "revisedMotionGap": 0.056,
+          "largestMotionGap": 0.6,
+          "deliveryFrames": 115
         }
       },
       {

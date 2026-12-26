@@ -33482,10 +33482,10 @@
       "fps": 30,
       "frames": 130,
       "posterFrame": 110,
-      "poster": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.d08d5e85a32838452a21.png",
+      "poster": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.eec2ec080fc4488b4f67.png",
       "preview": "/components/assumptions-to-scenario-lines/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.b04ed3d1105aa3625c08.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.12f0599fa1779e1fbf66.mp4",
       "useCases": [
         "Reveal how multiple simulations diverge over a shared set of periods"
       ]
@@ -33548,7 +33548,7 @@
       "poster": "https://media.betterframes.dev/component-previews/choice-list-to-unified-mode.97bca1edfa15ed8433b3.png",
       "preview": "/components/choice-list-to-unified-mode/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/choice-list-to-unified-mode.58fb8e246e846bc07322.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/choice-list-to-unified-mode.0e8316e4f9e54e809cee.mp4",
       "useCases": [
         "Introduce a single product that replaces several specialized modes"
       ]
@@ -33608,10 +33608,10 @@
       "fps": 30,
       "frames": 115,
       "posterFrame": 90,
-      "poster": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.a54ca5556951b3425b40.png",
+      "poster": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.732cfb3ef602e66957c8.png",
       "preview": "/components/message-color-cycle-and-reply/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.77b4362cba21cee7ff6e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.6c52cd4015c4ffa97621.mp4",
       "useCases": [
         "Show one message in several colors and reveal the reply for the chosen color"
       ]
@@ -33672,10 +33672,10 @@
       "fps": 30,
       "frames": 144,
       "posterFrame": 109,
-      "poster": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.9724872b41f9cabf2e92.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.8d62b3b6eb3505456408.png",
       "preview": "/components/selected-sentence-to-follow-up/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.05047ff8435b08ecfbd1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.d1dbdbb0f85c8d8a9005.mp4",
       "useCases": [
         "Ask a question about the exact sentence selected in a draft"
       ]
@@ -33735,10 +33735,10 @@
       "fps": 30,
       "frames": 137,
       "posterFrame": 79,
-      "poster": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.b908e99014356ae1bd05.png",
+      "poster": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.3908b921fad94ee90e28.png",
       "preview": "/components/traveling-highlight-status-phrases/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.63d8fb5ca7b7d6dd77d7.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.325be3b91346df7f39a7.mp4",
       "useCases": [
         "Show changing work stages while an analysis is running"
       ]
