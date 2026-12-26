@@ -2615,8 +2615,8 @@
         "start": 22.625,
         "end": 27.916666666666668,
         "name": "Clarification Row to Choice Card",
-        "decision": "Needs refinement",
-        "note": "The question keeps its position inside the expanding sheet. The pointer passes over numbered alternatives before the choice settles. The preview shows the previous version. Check the new render against film frame 555 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The floating question expands to reveal the options in stages. The pointer highlights four rows before settling on the selected answer. The type and cursor glow are approximate.",
         "preview": "/components/clarification-row-to-choice-card/",
         "pick": true,
         "editorialUse": "Ask an editor to choose how much detail a publication should contain",
@@ -2626,13 +2626,13 @@
           "sourceEndFrame": 669,
           "comparedFrames": 127,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 12,
+          "largestChangeDifferenceFrame": 6,
           "referencePeakFrame": 56,
           "componentPeakFrame": 56,
           "baselineMotionGap": 0.711,
-          "previousMotionGap": 0.419,
-          "revisedMotionGap": 0.373,
-          "largestMotionGap": 4.1
+          "previousMotionGap": 0.373,
+          "revisedMotionGap": 0.08,
+          "largestMotionGap": 0.7
         }
       },
       {
