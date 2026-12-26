@@ -493,5 +493,9 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "anchored-comment-to-figure-revision": "pro",
+  "figure-to-reproducibility-record": "pro",
+  "reviewer-finding-to-corrected-report": "pro",
+  "scoped-approval-to-session-jobs": "pro"
 }
