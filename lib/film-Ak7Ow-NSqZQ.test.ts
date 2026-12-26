@@ -60,8 +60,9 @@ test('verified previews use the reviewed encodes and film timing for proof-strip
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 82);
     assert.equal(row.motionReview.referencePeakFrame, 82);
-    assert.equal(media['/component-previews/proof-strip-to-revision.mp4'].sha256, 'ed1d74fd3ffaf440e41f2eb8e44536894a13ac65867715ff879eae44e78d5fbf');
-    assert.equal(media['/component-previews/proof-strip-to-revision.png'].sha256, '316f6b28f9f2576c6224eca286ca578923bf08d07bb94482b2f0f0609c06ea56');
+    assert.equal(media['/component-previews/proof-strip-to-revision.mp4'].sha256, '3dd45cd904c3ef6a0f8b79ab1c75ab6794999f4eee4d755ead43c3e6a4b5c661');
+    assert.equal(media['/component-previews/proof-strip-to-revision.png'].sha256, '4e2c790697f983fb7d150263f491825f7cdfe8e8a9ac5dbeef6fca5d4ed79c47');
+    assert.equal(row.note, "The proof strip scrolls from the request into the revision at frame 82. Conversation text now adapts to the tinted paper.");
   }
   {
     const row = reviews['Ak7Ow-NSqZQ'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/three-canvas-edit-inspector/');
