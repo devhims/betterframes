@@ -2570,7 +2570,7 @@
         "end": 7.257249999999999,
         "name": "Orbital Beacon Handoff",
         "decision": "Built",
-        "note": "The radial controls tighten around a moving beacon. The frame 84 handoff leads to the title with a replaceable initial.",
+        "note": "Aligned the orbital path, label spacing and handoff into the title, with an editable intro.",
         "preview": "/components/orbital-beacon-handoff/",
         "pick": true,
         "editorialUse": "Introduce a data service by converging eight capabilities on its emblem",
@@ -2584,9 +2584,10 @@
           "referencePeakFrame": 84,
           "componentPeakFrame": 84,
           "baselineMotionGap": 3.786,
-          "previousMotionGap": 3.293,
-          "revisedMotionGap": 2.766,
-          "largestMotionGap": 18.1
+          "previousMotionGap": 2.766,
+          "revisedMotionGap": 2.543,
+          "largestMotionGap": 17.8,
+          "deliveryFrames": 118
         }
       },
       {
@@ -2601,7 +2602,7 @@
         "end": 15.098416666666665,
         "name": "Version Panel Comparison",
         "decision": "Built",
-        "note": "The two versions remain separate during the comparison. The upper card lifts away before the remaining version moves up.",
+        "note": "Adjusted the panel entrances, sidebar, action target and final camera move.",
         "preview": "/components/version-panel-comparison/",
         "pick": true,
         "editorialUse": "Compare how two releases handle the same booking request",
@@ -2611,13 +2612,14 @@
           "sourceEndFrame": 361,
           "comparedFrames": 148,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 134,
+          "largestChangeDifferenceFrame": 33,
           "referencePeakFrame": 138,
-          "componentPeakFrame": 23,
+          "componentPeakFrame": 25,
           "baselineMotionGap": 2.063,
-          "previousMotionGap": 1.884,
-          "revisedMotionGap": 1.417,
-          "largestMotionGap": 9.0
+          "previousMotionGap": 1.417,
+          "revisedMotionGap": 1.523,
+          "largestMotionGap": 6.5,
+          "deliveryFrames": 148
         }
       },
       {
@@ -2656,7 +2658,7 @@
         "end": 39.24754166666666,
         "name": "Prompt to Layered App",
         "decision": "Built",
-        "note": "The prompt resolves into a rendered phone and separates into projected layers. The surrounding cards lead to the next shot. Depth is approximated.",
+        "note": "Raised the ring contrast and adjusted prompt size, layer pitch and the handoff to the review cards.",
         "preview": "/components/prompt-to-layered-app/",
         "pick": true,
         "editorialUse": "Turn a request for a mobility dashboard into its first screen and reveal its underlying layers",
@@ -2668,11 +2670,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 12,
           "referencePeakFrame": 207,
-          "componentPeakFrame": 209,
+          "componentPeakFrame": 208,
           "baselineMotionGap": 2.911,
-          "previousMotionGap": 2.815,
-          "revisedMotionGap": 2.681,
-          "largestMotionGap": 13.9
+          "previousMotionGap": 2.681,
+          "revisedMotionGap": 2.299,
+          "largestMotionGap": 12.2,
+          "deliveryFrames": 213
         }
       },
       {
@@ -2680,7 +2683,7 @@
         "end": 43.29325,
         "name": "Testimonial Margin Wall",
         "decision": "Built",
-        "note": "The type stays centered between moving panels. The neutral lettering responds to the selected background.",
+        "note": "Changed the card scale and spacing around the typed claim.",
         "preview": "/components/testimonial-margin-wall/",
         "editorialUse": "Surround a membership milestone with selected customer quotes",
         "closestMatch": "Scrolling Social Comment Feed",
@@ -2694,8 +2697,9 @@
           "componentPeakFrame": 6,
           "baselineMotionGap": 1.574,
           "previousMotionGap": 0.926,
-          "revisedMotionGap": 0.926,
-          "largestMotionGap": 10.9
+          "revisedMotionGap": 0.902,
+          "largestMotionGap": 10.2,
+          "deliveryFrames": 100
         }
       },
       {
