@@ -2639,8 +2639,8 @@
         "start": 30.88,
         "end": 37.2,
         "name": "Widget Sketch to Live Meter",
-        "decision": "Needs refinement",
-        "note": "The brief expands into a sketch, then a floating code panel gives way to a functioning count and tracking dots. The preview shows the previous version. Check the new render against film frame 915 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The meter follows the original shape and switches from the sketch to the dark live view through frames 115 and 143.",
         "preview": "/components/widget-sketch-to-live-meter/",
         "pick": true,
         "editorialUse": "Turn a workshop energy estimate into a live meter",
@@ -2650,13 +2650,13 @@
           "sourceEndFrame": 929,
           "comparedFrames": 158,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 143,
+          "largestChangeDifferenceFrame": 95,
           "referencePeakFrame": 143,
-          "componentPeakFrame": 95,
+          "componentPeakFrame": 143,
           "baselineMotionGap": 2.367,
-          "previousMotionGap": 2.36,
-          "revisedMotionGap": 2.249,
-          "largestMotionGap": 56.5
+          "previousMotionGap": 2.249,
+          "revisedMotionGap": 1.424,
+          "largestMotionGap": 25.8
         }
       },
       {
@@ -2679,8 +2679,8 @@
         "start": 45.8,
         "end": 47.56,
         "name": "Publish Product to Storefront",
-        "decision": "Needs refinement",
-        "note": "The draft photo reappears in the first storefront slot while the neighboring products shift. The preview shows the previous version. Check the new render against film frame 1160 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The item remains linked to its storefront image as the project publishes. The main transition lands on frame 15.",
         "preview": "/components/publish-product-to-storefront/",
         "pick": true,
         "editorialUse": "Show a newly published field guide entering a bookstore collection",
@@ -2690,21 +2690,21 @@
           "sourceEndFrame": 1188,
           "comparedFrames": 44,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 15,
+          "largestChangeDifferenceFrame": 43,
           "referencePeakFrame": 15,
           "componentPeakFrame": 15,
           "baselineMotionGap": 1.567,
-          "previousMotionGap": 1.088,
-          "revisedMotionGap": 1.027,
-          "largestMotionGap": 6.1
+          "previousMotionGap": 1.027,
+          "revisedMotionGap": 0.595,
+          "largestMotionGap": 3.6
         }
       },
       {
         "start": 47.56,
         "end": 51.32,
         "name": "Checkout Recommendation Insert",
-        "decision": "Needs refinement",
-        "note": "A shelf opens below the order and the total shifts down. Staggered pictures replace blanks before the checkout settles. The preview shows the previous version. Check the new render against film frame 1250 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The checkout panel fills the right half. Its order rows and recommendations scroll independently of the code on the left.",
         "preview": "/components/checkout-recommendation-insert/",
         "editorialUse": "Demonstrate cross-selling print editions during checkout",
         "closestMatch": "Stacked Panel Reveal",
@@ -2713,13 +2713,13 @@
           "sourceEndFrame": 1282,
           "comparedFrames": 94,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 61,
+          "largestChangeDifferenceFrame": 20,
           "referencePeakFrame": 61,
-          "componentPeakFrame": 24,
+          "componentPeakFrame": 22,
           "baselineMotionGap": 1.82,
-          "previousMotionGap": 1.757,
-          "revisedMotionGap": 1.489,
-          "largestMotionGap": 5.1
+          "previousMotionGap": 1.489,
+          "revisedMotionGap": 1.43,
+          "largestMotionGap": 4.1
         }
       },
       {

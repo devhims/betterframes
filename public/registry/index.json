@@ -33486,10 +33486,10 @@
       "fps": 25,
       "frames": 94,
       "posterFrame": 74,
-      "poster": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.254250671a453d70e2c8.png",
+      "poster": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.858aec22360d51a011ff.png",
       "preview": "/components/checkout-recommendation-insert/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.71b0d4faa632b13c9d3c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.63ae7f2617c6ce396697.mp4",
       "useCases": [
         "Demonstrate cross-selling print editions during checkout"
       ]
@@ -33615,12 +33615,12 @@
       "format": "canvas",
       "placeholderImages": true,
       "fps": 25,
-      "frames": 56,
+      "frames": 44,
       "posterFrame": 38,
-      "poster": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.78db2d1c278f6d717148.png",
+      "poster": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.a7ad3a16e98d658fc722.png",
       "preview": "/components/publish-product-to-storefront/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.cca42f68cfe77eb61212.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.67e9a8aa754145065ed3.mp4",
       "useCases": [
         "Show a newly published field guide entering a bookstore collection"
       ]
@@ -33682,10 +33682,10 @@
       "fps": 25,
       "frames": 158,
       "posterFrame": 140,
-      "poster": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.3bf1117c5ccef6ef56e7.png",
+      "poster": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.8179c52a6657d415d6c4.png",
       "preview": "/components/widget-sketch-to-live-meter/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.596ce0428f3de4700b3f.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.c962925f134353c98618.mp4",
       "useCases": [
         "Turn a workshop energy estimate into a live meter"
       ]

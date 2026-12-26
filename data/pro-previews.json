@@ -14858,7 +14858,7 @@
     "format": "canvas",
     "placeholderImages": true,
     "fps": 25,
-    "frames": 56,
+    "frames": 44,
     "posterFrame": 38,
     "poster": "/component-previews/publish-product-to-storefront.png",
     "preview": "/components/publish-product-to-storefront/",
