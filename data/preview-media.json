@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/orbital-beacon-handoff.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 118,
+    "sha256": "035957c7a35e4eaecb9a5b6e94460030c828653411663646a1d6dc91cde59d5b",
+    "url": "https://media.betterframes.dev/component-previews/orbital-beacon-handoff.035957c7a35e4eaecb9a.mp4"
+  },
+  "/component-previews/orbital-beacon-handoff.png": {
+    "sha256": "da21880fb5ab54638a4ce2ec6ec93d58d79b013397ec92d330a2619da051298d",
+    "url": "https://media.betterframes.dev/component-previews/orbital-beacon-handoff.da21880fb5ab54638a4c.png"
+  },
+  "/component-previews/prompt-to-layered-app.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 213,
+    "sha256": "9b258d27fb711780bd7196ee1c8ef778d5f2df07bfd33613a84c55e614d7ea4a",
+    "url": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.9b258d27fb711780bd71.mp4"
+  },
+  "/component-previews/prompt-to-layered-app.png": {
+    "sha256": "cfcb90a9c9958cb969b9f0dd1f7473c7ce3a01e521fcb0e38e7186a39ed23490",
+    "url": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.cfcb90a9c9958cb969b9.png"
+  },
+  "/component-previews/testimonial-margin-wall.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 100,
+    "sha256": "c5483abf57b93409b3b273afe2b0cbaa8e8e74501d9fb6972e78004f5df22f37",
+    "url": "https://media.betterframes.dev/component-previews/testimonial-margin-wall.c5483abf57b93409b3b2.mp4"
+  },
+  "/component-previews/testimonial-margin-wall.png": {
+    "sha256": "879dacf94374ed626d8af8d0686caccce2dee091f2ad5e359dd2ccdbef7f9c8f",
+    "url": "https://media.betterframes.dev/component-previews/testimonial-margin-wall.879dacf94374ed626d8a.png"
+  },
+  "/component-previews/version-panel-comparison.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 148,
+    "sha256": "ad83b087c70932f0a61699f6148f7c06627c44c3c280b3a43471ebbfd7735af0",
+    "url": "https://media.betterframes.dev/component-previews/version-panel-comparison.ad83b087c70932f0a616.mp4"
+  },
+  "/component-previews/version-panel-comparison.png": {
+    "sha256": "e34e1133239990149d796ee3427a9adb41da78180b2bb8d993b9b34925fd54b5",
+    "url": "https://media.betterframes.dev/component-previews/version-panel-comparison.e34e1133239990149d79.png"
   }
 }

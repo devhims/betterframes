@@ -2553,5 +2553,160 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "1IQUY2QXpjg": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.3356666666666666,
+        "name": "Opening promise and globe",
+        "decision": "Reuse",
+        "note": "Mascot Card Orbit covers labels travelling around a central subject. The brief globe and campaign line belong to the introduction.",
+        "preview": "/components/mascot-card-orbit/"
+      },
+      {
+        "start": 2.3356666666666666,
+        "end": 7.257249999999999,
+        "name": "Orbital Beacon Handoff",
+        "decision": "Built",
+        "note": "The radial controls tighten around a moving beacon. The frame 84 handoff leads to the title with a replaceable initial.",
+        "preview": "/components/orbital-beacon-handoff/",
+        "pick": true,
+        "editorialUse": "Introduce a data service by converging eight capabilities on its emblem",
+        "closestMatch": "Connection Ring Reveal",
+        "motionReview": {
+          "sourceStartFrame": 56,
+          "sourceEndFrame": 173,
+          "comparedFrames": 118,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 84,
+          "referencePeakFrame": 84,
+          "componentPeakFrame": 84,
+          "baselineMotionGap": 3.786,
+          "previousMotionGap": 3.293,
+          "revisedMotionGap": 2.766,
+          "largestMotionGap": 18.1
+        }
+      },
+      {
+        "start": 7.257249999999999,
+        "end": 8.925583333333332,
+        "name": "Agent version wordmark",
+        "decision": "Skip",
+        "note": "Settled release lockup after the moving mark arrives."
+      },
+      {
+        "start": 8.925583333333332,
+        "end": 15.098416666666665,
+        "name": "Version Panel Comparison",
+        "decision": "Built",
+        "note": "The two versions remain separate during the comparison. The upper card lifts away before the remaining version moves up.",
+        "preview": "/components/version-panel-comparison/",
+        "pick": true,
+        "editorialUse": "Compare how two releases handle the same booking request",
+        "closestMatch": "Stacked Panel Reveal",
+        "motionReview": {
+          "sourceStartFrame": 214,
+          "sourceEndFrame": 361,
+          "comparedFrames": 148,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 134,
+          "referencePeakFrame": 138,
+          "componentPeakFrame": 23,
+          "baselineMotionGap": 2.063,
+          "previousMotionGap": 1.884,
+          "revisedMotionGap": 1.417,
+          "largestMotionGap": 9.0
+        }
+      },
+      {
+        "start": 15.098416666666665,
+        "end": 19.93658333333333,
+        "name": "Agent completes grouped tasks",
+        "decision": "Reuse",
+        "note": "Phased Task Checklist covers the checked and upcoming groups. The sweep behind the conversation repeats the orbital beacon motif.",
+        "preview": "/components/phased-task-checklist/"
+      },
+      {
+        "start": 19.93658333333333,
+        "end": 21.93858333333333,
+        "name": "Progress analytics prompt",
+        "decision": "Reuse",
+        "note": "Design Review Prompt covers the compact composer and submission.",
+        "preview": "/components/design-review-prompt/"
+      },
+      {
+        "start": 21.93858333333333,
+        "end": 26.067708333333332,
+        "name": "Analytics dashboard and detail crops",
+        "decision": "Reuse",
+        "note": "Platform Revenue Charts covers the dashboard overview. The closeups are specific to the generated example.",
+        "preview": "/components/platform-revenue-charts/"
+      },
+      {
+        "start": 26.067708333333332,
+        "end": 30.363666666666663,
+        "name": "Workspace and phone chat",
+        "decision": "Skip",
+        "note": "The editor, project and mobile conversation show a particular app in use."
+      },
+      {
+        "start": 30.363666666666663,
+        "end": 39.24754166666666,
+        "name": "Prompt to Layered App",
+        "decision": "Built",
+        "note": "The prompt resolves into a rendered phone and separates into projected layers. The surrounding cards lead to the next shot. Depth is approximated.",
+        "preview": "/components/prompt-to-layered-app/",
+        "pick": true,
+        "editorialUse": "Turn a request for a mobility dashboard into its first screen and reveal its underlying layers",
+        "closestMatch": "Perspective Device Tilt",
+        "motionReview": {
+          "sourceStartFrame": 728,
+          "sourceEndFrame": 940,
+          "comparedFrames": 213,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 12,
+          "referencePeakFrame": 207,
+          "componentPeakFrame": 209,
+          "baselineMotionGap": 2.911,
+          "previousMotionGap": 2.815,
+          "revisedMotionGap": 2.681,
+          "largestMotionGap": 13.9
+        }
+      },
+      {
+        "start": 39.122416666666666,
+        "end": 43.29325,
+        "name": "Testimonial Margin Wall",
+        "decision": "Built",
+        "note": "The type stays centered between moving panels. The neutral lettering responds to the selected background.",
+        "preview": "/components/testimonial-margin-wall/",
+        "editorialUse": "Surround a membership milestone with selected customer quotes",
+        "closestMatch": "Scrolling Social Comment Feed",
+        "motionReview": {
+          "sourceStartFrame": 938,
+          "sourceEndFrame": 1037,
+          "comparedFrames": 100,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 5,
+          "componentPeakFrame": 6,
+          "baselineMotionGap": 1.574,
+          "previousMotionGap": 0.926,
+          "revisedMotionGap": 0.926,
+          "largestMotionGap": 10.9
+        }
+      },
+      {
+        "start": 43.29325,
+        "end": 49.21583333333333,
+        "name": "Replit end card",
+        "decision": "Skip",
+        "note": "The closing button and site name sit below the brand wordmark."
+      }
+    ],
+    "objective": "Show builders how a prompt becomes a working app and how to inspect the change between versions.",
+    "editorialPattern": "Open with the moving beacon, reveal the app in layers and compare the resulting states side by side."
   }
 }
