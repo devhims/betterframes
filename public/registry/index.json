@@ -33610,10 +33610,10 @@
       "fps": 24,
       "frames": 43,
       "posterFrame": 28,
-      "poster": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.5c5fec80841d6c6086ae.png",
+      "poster": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.9a26c2f400202a812ef7.png",
       "preview": "/components/phrase-with-moving-audio-envelope/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.94ac9fb9618f6164b80d.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.17435cbb1c19e23c588b.mp4",
       "useCases": [
         "Give a spoken or musical phrase a waveform driven by replacement audio"
       ]

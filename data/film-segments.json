@@ -2742,8 +2742,8 @@
         "start": 48.5,
         "end": 50.291666666666664,
         "name": "Phrase with Moving Audio Envelope",
-        "decision": "Needs refinement",
-        "note": "Words accumulate above a moving two-color amplitude trace. Supply mono samples, their sample rate and an offset to make the trace follow an actual recording. The preview shows the previous version. Check the new render against film frame 1166 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The waveform enters from the left and settles below the accumulating words. The strongest movement lands on frame 11. The demo pulses differ in height and shape from the film.",
         "preview": "/components/phrase-with-moving-audio-envelope/",
         "editorialUse": "Give a spoken or musical phrase a waveform driven by replacement audio",
         "closestMatch": "Call Label to Voice Waveform",
@@ -2752,13 +2752,13 @@
           "sourceEndFrame": 1206,
           "comparedFrames": 43,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 2,
+          "largestChangeDifferenceFrame": 19,
           "referencePeakFrame": 11,
-          "componentPeakFrame": 17,
+          "componentPeakFrame": 11,
           "baselineMotionGap": 1.084,
-          "previousMotionGap": 2.169,
-          "revisedMotionGap": 0.886,
-          "largestMotionGap": 2.8
+          "previousMotionGap": 0.886,
+          "revisedMotionGap": 0.703,
+          "largestMotionGap": 2.2
         }
       },
       {

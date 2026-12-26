@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('bXG-bS0PpJY keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['bXG-bS0PpJY'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,17 @@ test('bXG-bS0PpJY keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing', () => {
+  {
+    const row = reviews['bXG-bS0PpJY'].segments.find(r => 'preview' in r && r.preview === '/components/phrase-with-moving-audio-envelope/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 11);
+    assert.equal(row.motionReview.referencePeakFrame, 11);
+    assert.equal(media['/component-previews/phrase-with-moving-audio-envelope.mp4'].sha256, '17435cbb1c19e23c588b1e5d566cbd8b88e6736a06e5148bdc83a065bd75c349');
+    assert.equal(media['/component-previews/phrase-with-moving-audio-envelope.png'].sha256, '9a26c2f400202a812ef79d0fe4e19e38a545d8e9472c72697ba63de8ee798a3f');
   }
 });
