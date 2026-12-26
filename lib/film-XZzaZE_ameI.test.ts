@@ -78,14 +78,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 222);
     assert.equal(row.motionReview.referencePeakFrame, 222);
-    assert.equal(media['/component-previews/floating-answer-to-itinerary.mp4'].sha256, '03e85e8ed1f523f260a03406f1bdc70ff5b41fa5d2eb280d500647cc3ed44679');
+    assert.equal(media['/component-previews/floating-answer-to-itinerary.mp4'].sha256, '0d960189e7d19e61f6374cdf5943e5695abcc3316b0b7451702e8a3544f8346b');
     assert.equal(media['/component-previews/floating-answer-to-itinerary.png'].sha256, 'e2830845ba30dab6293b86ebf4755dc3c2f14958f4f9c881f45eaa85692c362a');
-    assert.equal(row.motionReview.previousMotionGap, 0.501);
+    assert.equal(row.motionReview.previousMotionGap, 0.49);
     assert.equal(row.motionReview.comparedFrames, 286);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 286);
     assert.equal(row.motionReview.revisedMotionGap, 0.49);
-    assert.equal(row.note, "Adjusted question typing and restored the composer and handset controls.");
+    assert.equal(row.note, "Restored handset controls, retimed question entry and made the send arrow adapt to the button color. The decoded contrast check covers three points during the hold.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/tab-list-grid-and-history/');

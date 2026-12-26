@@ -2648,7 +2648,7 @@
         "end": 28.44,
         "name": "Floating Answer to Itinerary",
         "decision": "Built",
-        "note": "Adjusted question typing and restored the composer and handset controls.",
+        "note": "Restored handset controls, retimed question entry and made the send arrow adapt to the button color. The decoded contrast check covers three points during the hold.",
         "preview": "/components/floating-answer-to-itinerary/",
         "pick": true,
         "editorialUse": "Turn a reader’s general question into an ordered visit schedule",
@@ -2662,7 +2662,7 @@
           "referencePeakFrame": 222,
           "componentPeakFrame": 222,
           "baselineMotionGap": 1.673,
-          "previousMotionGap": 0.501,
+          "previousMotionGap": 0.49,
           "revisedMotionGap": 0.49,
           "largestMotionGap": 8.8,
           "deliveryFrames": 286
