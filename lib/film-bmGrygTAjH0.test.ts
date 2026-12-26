@@ -68,6 +68,7 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.motionReview.referencePeakFrame, 68);
     assert.equal(media['/component-previews/focus-deck-to-mini-player.mp4'].sha256, 'c836c5e125a1acc8aac270994b4eaa325fb5cb61c15b0d114241d3c53e7cfcaa');
     assert.equal(media['/component-previews/focus-deck-to-mini-player.png'].sha256, 'ca38b4a05e45387341bdd0901db13b82c8634222371b3efb226fff59f1064c1a');
+    assert.equal(row.note, "The focus surface collapses into a player with the timer contrast adjusted against the smaller panel.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/distributed-ripple-backdrop/');
@@ -82,9 +83,10 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/exercise-picker-to-paced-arcs/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 49);
+    assert.equal(row.motionReview.componentPeakFrame, 146);
     assert.equal(row.motionReview.referencePeakFrame, 41);
-    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.mp4'].sha256, 'e78d8ce32c3df89acbed0ab77f256e1f172c3b8148763cb366e1825615028eba');
-    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.png'].sha256, '780e42302eb4a9c46726b182ab72e2e4dfd10106708b149cefaf4176ed9014bc');
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.mp4'].sha256, '3ec05c0c174cc71e25c87f9496babb0a3a728f3b7b2b0100842df5b5f0ba8efb');
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.png'].sha256, '37e9eaed2abef22e253861174cb699380e58bdb721fca344420ebdeefb9544ea');
+    assert.equal(row.note, "The picker opens into timed arcs. Local shading keeps the instruction legible while the wash moves.");
   }
 });

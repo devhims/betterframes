@@ -2637,7 +2637,7 @@
         "end": 24.25,
         "name": "Focus Deck to Mini Player",
         "decision": "Built",
-        "note": "The angled deck enters on frame 9 and the selected item becomes the mini player on frame 68. The cover art follows the selected track.",
+        "note": "The focus surface collapses into a player with the timer contrast adjusted against the smaller panel.",
         "preview": "/components/focus-deck-to-mini-player/",
         "editorialUse": "Turn an audio collection into one compact now-playing control",
         "closestMatch": "Stacked Panel Reveal",
@@ -2650,7 +2650,7 @@
           "referencePeakFrame": 68,
           "componentPeakFrame": 9,
           "baselineMotionGap": 0.704,
-          "previousMotionGap": 0.667,
+          "previousMotionGap": 0.384,
           "revisedMotionGap": 0.384,
           "largestMotionGap": 1.4
         }
@@ -2691,7 +2691,7 @@
         "end": 41.958333333333336,
         "name": "Exercise Picker to Paced Arcs",
         "decision": "Built",
-        "note": "The selected exercise lifts from the rail and gives way to the breathing arcs. The card art and icons are examples.",
+        "note": "The picker opens into timed arcs. Local shading keeps the instruction legible while the wash moves.",
         "preview": "/components/exercise-picker-to-paced-arcs/",
         "pick": true,
         "editorialUse": "Select a workshop activity and cue the two phases of a timed group exercise",
@@ -2703,10 +2703,10 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 41,
           "referencePeakFrame": 41,
-          "componentPeakFrame": 49,
+          "componentPeakFrame": 146,
           "baselineMotionGap": 0.708,
-          "previousMotionGap": 0.622,
-          "revisedMotionGap": 0.527,
+          "previousMotionGap": 0.527,
+          "revisedMotionGap": 0.549,
           "largestMotionGap": 11.4
         }
       },
