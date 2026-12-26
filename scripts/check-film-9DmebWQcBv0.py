@@ -29,6 +29,37 @@ def check(cue, frames):
             values.append(float(np.linalg.norm(np.diff(a.mean(0),axis=0),axis=1).max()))
         elif kind=='mean':
             values.append(float(a[:,:,cue['channel']].mean()))
+        elif kind=='backtrack':
+            # Compare every sampled position with the most advanced prior
+            # position. Several small reversed steps accumulate into one fault.
+            positions=[]
+            for frame in crops:
+                hits=np.flatnonzero((frame.min(2)>cue['threshold']).mean(0)>.17)
+                if not hits.size: break
+                positions.append(int(hits[-1]))
+            if len(positions)!=len(crops):
+                values=[None]
+            else:
+                direction=cue['direction']
+                if direction not in [-1,1]: raise ValueError('Invalid direction')
+                travel=direction*np.array(positions)
+                values=[float((np.maximum.accumulate(travel)-travel).max())]
+            break
+        elif kind=='brightness':
+            values.append(float(a.mean()))
+        elif kind=='bandDip':
+            # Local trough relative to equally sized strips on both sides.
+            top,center,bottom=np.split(a,3,axis=0)
+            values.append(max(0.,float((top.mean()+bottom.mean())/2-center.mean())))
+        elif kind=='change':
+            factor=cue.get('areaFactor',1)
+            if not isinstance(factor,int) or factor<1 or w%factor or h%factor:
+                raise ValueError('areaFactor must divide both dimensions')
+            if factor>1:
+                crops=[a.reshape(h//factor,factor,w//factor,factor,3).mean((1,3)) for a in crops]
+            for first,second in zip(crops,crops[1:]):
+                values.append(float(abs(first-second).mean()))
+            break
         elif kind=='wrap':
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
@@ -62,24 +93,199 @@ if __name__ == '__main__':
     parser.add_argument('directory', type=Path)
     folder = parser.parse_args().directory
     cues = json.loads(r'''{
+  "flickering-letters-into-spaced-credit": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 48",
+      "frames": [
+        48
+      ],
+      "rect": [
+        1320,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        11.397
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 55",
+      "frames": [
+        55
+      ],
+      "rect": [
+        360,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        15.033
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "orbit-timbre-pad": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 20",
+      "frames": [
+        20
+      ],
+      "rect": [
+        1200,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        37.337
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 44",
+      "frames": [
+        44
+      ],
+      "rect": [
+        1200,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        37.775
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 87",
+      "frames": [
+        87
+      ],
+      "rect": [
+        1200,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        38.098
+      ],
+      "tolerance": 1.2
+    }
+  ],
   "radial-filament-tunnel": [
     {
-      "name": "full cycle",
-      "kind": "wrap",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 163",
       "frames": [
-        0,
-        590
+        163
+      ],
+      "rect": [
+        840,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        15.487
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 344",
+      "frames": [
+        344
+      ],
+      "rect": [
+        120,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        83.148
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 470",
+      "frames": [
+        470
       ],
       "rect": [
         0,
-        0,
-        1920,
-        1080
+        360,
+        120,
+        90
       ],
       "target": [
-        0
+        83.89
       ],
-      "tolerance": 2
+      "tolerance": 1.2
+    }
+  ],
+  "replace-one-instrument-layer": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 39",
+      "frames": [
+        39
+      ],
+      "rect": [
+        1800,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        98.206
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 46",
+      "frames": [
+        46
+      ],
+      "rect": [
+        1800,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        99.359
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 107",
+      "frames": [
+        107
+      ],
+      "rect": [
+        1800,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        106.27
+      ],
+      "tolerance": 1.2
     }
   ]
 }''')

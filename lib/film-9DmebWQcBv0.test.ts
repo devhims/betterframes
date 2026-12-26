@@ -48,8 +48,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 108);
     assert.equal(row.motionReview.referencePeakFrame, 65);
-    assert.equal(media['/component-previews/flickering-letters-into-spaced-credit.mp4'].sha256, '31ca3f270641882b49e9ffd5d708fdb833e32821789cba28dad29449969d3091');
-    assert.equal(media['/component-previews/flickering-letters-into-spaced-credit.png'].sha256, '575a579851e3c45f1326e60a65e0c31dbbe6933ffda2436fd04da96e5e35d76b');
+    assert.equal(media['/component-previews/flickering-letters-into-spaced-credit.mp4'].sha256, 'e63678a52600986f18b9b3f3ca96279c07a39a00dda65025ce49459d7e7172da');
+    assert.equal(media['/component-previews/flickering-letters-into-spaced-credit.png'].sha256, 'fecf874790b79ca944b3616a591a305267f99cad65658365a27281617836e559');
+    assert.equal(row.motionReview.previousMotionGap, 0.132);
+    assert.equal(row.motionReview.comparedFrames, 152);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 152);
+    assert.equal(row.motionReview.revisedMotionGap, 0.132);
+    assert.equal(row.note, "Watch the first flickering letters at frame 19 and the gaps resolving near frame 61.");
   }
 });
 
@@ -60,14 +66,14 @@ test('verified previews use the reviewed encodes and film timing for radial-fila
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 116);
     assert.equal(row.motionReview.referencePeakFrame, 302);
-    assert.equal(media['/component-previews/radial-filament-tunnel.mp4'].sha256, '7e4560595663a8de28ac3013df175579a53ec8d0a15ac27f7907b6485f06740d');
-    assert.equal(media['/component-previews/radial-filament-tunnel.png'].sha256, 'ae0ca99172ba53b7435ea328ce31bc393ee20b08bb37cf4b106151f7863bb3f8');
+    assert.equal(media['/component-previews/radial-filament-tunnel.mp4'].sha256, '80df6d67e4ddf8dc1d28b5d3b0a3c75a6a724c81281a2e0ad8967351923b4873');
+    assert.equal(media['/component-previews/radial-filament-tunnel.png'].sha256, 'a878802fdd6ad933fbbd9bb35918a07003abd5d7466d56f81a86d849d6430699');
     assert.equal(row.motionReview.previousMotionGap, 0.126);
     assert.equal(row.motionReview.comparedFrames, 475);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 591);
-    assert.equal(row.motionReview.revisedMotionGap, 0.126);
-    assert.equal(row.note, "Keep the original 475-frame opening and fade the rotating filaments back to black over the continuation.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.107);
+    assert.equal(row.note, "Brighter, sparser streaks surround the dark centre. The left light enters late and the film interval continues into a closing fade.");
   }
   {
     const row = reviews['9DmebWQcBv0'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/replace-one-instrument-layer/');
@@ -75,8 +81,14 @@ test('verified previews use the reviewed encodes and film timing for radial-fila
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 116);
     assert.equal(row.motionReview.referencePeakFrame, 116);
-    assert.equal(media['/component-previews/replace-one-instrument-layer.mp4'].sha256, '9efe6deee2d5a106a991f0ac24e6d6826cedbe8f897497455c8ae2cf20cf89e1');
-    assert.equal(media['/component-previews/replace-one-instrument-layer.png'].sha256, '1503c5743a65e7f70f45a2d73c84dfe05dca72e5d1d44cd742a88cd8710978e5');
+    assert.equal(media['/component-previews/replace-one-instrument-layer.mp4'].sha256, 'f240df6026aaf1de5a157cc5d066a287f919fc18efde6277ad1c931ecfa377a4');
+    assert.equal(media['/component-previews/replace-one-instrument-layer.png'].sha256, '5dee953d59340ff25afdf6544b3a5562a54e644b9a4ce14a43106a4e7a9a5368');
+    assert.equal(row.motionReview.previousMotionGap, 0.128);
+    assert.equal(row.motionReview.comparedFrames, 118);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 118);
+    assert.equal(row.motionReview.revisedMotionGap, 0.096);
+    assert.equal(row.note, "The pointer reaches the chosen cell at frame 30. Its highlight persists until the title cut.");
   }
   {
     const row = reviews['9DmebWQcBv0'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/orbit-timbre-pad/');
@@ -84,7 +96,13 @@ test('verified previews use the reviewed encodes and film timing for radial-fila
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 9);
     assert.equal(row.motionReview.referencePeakFrame, 9);
-    assert.equal(media['/component-previews/orbit-timbre-pad.mp4'].sha256, 'd72f35f22175ff6edda36db90f9fafa022aad687c0b9a5513e69a26fa229eb75');
-    assert.equal(media['/component-previews/orbit-timbre-pad.png'].sha256, '90f1e2a6b0e670916364b08aa3dd88411fe50f9ddb75f93a489f6c305051c0b3');
+    assert.equal(media['/component-previews/orbit-timbre-pad.mp4'].sha256, 'b6b1dcabe62d1135f77c0f5047d59c4bff5c921a2d421273593b5bdede94caee');
+    assert.equal(media['/component-previews/orbit-timbre-pad.png'].sha256, '91b15f40024ef111e9d27012cd52e3302289a2d7abf86c4ce7c8ea1b0f27c5af');
+    assert.equal(row.motionReview.previousMotionGap, 0.498);
+    assert.equal(row.motionReview.comparedFrames, 130);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 130);
+    assert.equal(row.motionReview.revisedMotionGap, 0.562);
+    assert.equal(row.note, "The readout sits below the pad. Branches converge at the base of the editable glow.");
   }
 });

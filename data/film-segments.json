@@ -2562,7 +2562,7 @@
         "end": 15.833333333333334,
         "name": "Radial Filament Tunnel",
         "decision": "Built",
-        "note": "Keep the original 475-frame opening and fade the rotating filaments back to black over the continuation.",
+        "note": "Brighter, sparser streaks surround the dark centre. The left light enters late and the film interval continues into a closing fade.",
         "preview": "/components/radial-filament-tunnel/",
         "pick": true,
         "editorialUse": "Give a suspense cue or nocturnal exhibit one continuous field under several title changes",
@@ -2577,8 +2577,8 @@
           "componentPeakFrame": 116,
           "baselineMotionGap": 0.208,
           "previousMotionGap": 0.126,
-          "revisedMotionGap": 0.126,
-          "largestMotionGap": 2.4,
+          "revisedMotionGap": 0.107,
+          "largestMotionGap": 2.2,
           "deliveryFrames": 591
         }
       },
@@ -2587,7 +2587,7 @@
         "end": 5.066666666666666,
         "name": "Flickering Letters into Spaced Credit",
         "decision": "Built",
-        "note": "Individual letters resolve from a soft flicker to a spaced credit before a six-percent pullback. The early flicker is dimmer at frame 31. This preview isolates the type from the separate filament background.",
+        "note": "Watch the first flickering letters at frame 19 and the gaps resolving near frame 61.",
         "preview": "/components/flickering-letters-into-spaced-credit/",
         "pick": true,
         "editorialUse": "Introduce an instrument maker or composer in a dark opening",
@@ -2601,9 +2601,10 @@
           "referencePeakFrame": 65,
           "componentPeakFrame": 108,
           "baselineMotionGap": 0.239,
-          "previousMotionGap": 0.156,
+          "previousMotionGap": 0.132,
           "revisedMotionGap": 0.132,
-          "largestMotionGap": 0.7
+          "largestMotionGap": 0.7,
+          "deliveryFrames": 152
         }
       },
       {
@@ -2635,7 +2636,7 @@
         "end": 24.4,
         "name": "Replace One Instrument Layer",
         "decision": "Built",
-        "note": "The instrument panel keeps its tilt and scale through the layer change and exits into the title.",
+        "note": "The pointer reaches the chosen cell at frame 30. Its highlight persists until the title cut.",
         "preview": "/components/replace-one-instrument-layer/",
         "editorialUse": "Audition a replacement voice while a second instrument layer retains its preset",
         "closestMatch": "Writing Persona Picker",
@@ -2648,9 +2649,10 @@
           "referencePeakFrame": 116,
           "componentPeakFrame": 116,
           "baselineMotionGap": 0.428,
-          "previousMotionGap": 0.347,
-          "revisedMotionGap": 0.128,
-          "largestMotionGap": 3.5
+          "previousMotionGap": 0.128,
+          "revisedMotionGap": 0.096,
+          "largestMotionGap": 5.9,
+          "deliveryFrames": 118
         }
       },
       {
@@ -2666,7 +2668,7 @@
         "end": 31.066666666666666,
         "name": "Orbit Timbre Pad",
         "decision": "Built",
-        "note": "The edit into the orbital pad lands on frame nine. The control now follows the moving texture through the turn.",
+        "note": "The readout sits below the pad. Branches converge at the base of the editable glow.",
         "preview": "/components/orbit-timbre-pad/",
         "pick": true,
         "editorialUse": "Demonstrate the blend and harmonic brightness of two supplied synthetic voices",
@@ -2680,9 +2682,10 @@
           "referencePeakFrame": 9,
           "componentPeakFrame": 9,
           "baselineMotionGap": 1.472,
-          "previousMotionGap": 1.295,
-          "revisedMotionGap": 0.498,
-          "largestMotionGap": 7.5
+          "previousMotionGap": 0.498,
+          "revisedMotionGap": 0.562,
+          "largestMotionGap": 14.2,
+          "deliveryFrames": 130
         }
       },
       {
