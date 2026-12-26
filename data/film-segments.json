@@ -2562,7 +2562,7 @@
         "end": 4.5,
         "name": "Canvas Pigment Reveal",
         "decision": "Built",
-        "note": "A landscape surrounds the easel as pigment spreads across the paper. The Canvas and WebGPU paths use the same seeds, grain and wet edge.",
+        "note": "A feathered paper edge protects the title while the photo emerges through the pigment.",
         "preview": "/components/canvas-pigment-reveal/",
         "pick": true,
         "editorialUse": "Introduce a collection on paper, then bloom through it into a full-frame field photograph",
@@ -2576,8 +2576,8 @@
           "referencePeakFrame": 99,
           "componentPeakFrame": 96,
           "baselineMotionGap": 3.44,
-          "previousMotionGap": 2.882,
-          "revisedMotionGap": 1.936,
+          "previousMotionGap": 1.936,
+          "revisedMotionGap": 1.944,
           "largestMotionGap": 15.6
         }
       },
@@ -2632,7 +2632,7 @@
         "end": 39.0,
         "name": "Template Shelf Extraction",
         "decision": "Built",
-        "note": "The moving template grid narrows to the chosen project. The selected image takes over at frame 113.",
+        "note": "The selected shelf card lifts out of the group with clearer titles against the colored examples.",
         "preview": "/components/template-shelf-extraction/",
         "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
         "closestMatch": "Thumbnail to Fullscreen Transition",
@@ -2641,13 +2641,13 @@
           "sourceEndFrame": 935,
           "comparedFrames": 124,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 13,
+          "largestChangeDifferenceFrame": 1,
           "referencePeakFrame": 113,
           "componentPeakFrame": 113,
           "baselineMotionGap": 8.636,
-          "previousMotionGap": 8.113,
-          "revisedMotionGap": 7.142,
-          "largestMotionGap": 20.3
+          "previousMotionGap": 7.142,
+          "revisedMotionGap": 7.064,
+          "largestMotionGap": 20.0
         }
       },
       {
