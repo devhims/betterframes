@@ -46,10 +46,16 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/chromatic-edge-wave/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 10);
+    assert.equal(row.motionReview.componentPeakFrame, 118);
     assert.equal(row.motionReview.referencePeakFrame, 11);
-    assert.equal(media['/component-previews/chromatic-edge-wave.mp4'].sha256, 'f1bf0c5cade44c29323f318286daa0e8b044ec2af354cb3a0f0a660b842e4e75');
-    assert.equal(media['/component-previews/chromatic-edge-wave.png'].sha256, '9b3fe567ccda4922c5fcd4b9d1262a110cb6f2cbc79112876db167d54f591bd5');
+    assert.equal(media['/component-previews/chromatic-edge-wave.mp4'].sha256, 'b047f8e82e7abd2bce06d7e48f01166797bdb2f711d0f793a026b3d31b2442c4');
+    assert.equal(media['/component-previews/chromatic-edge-wave.png'].sha256, '6d07bda37eba53d17e889217d713a023d377515e308585bf956f32fd654c797a');
+    assert.equal(row.motionReview.previousMotionGap, 2.569);
+    assert.equal(row.motionReview.comparedFrames, 121);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 121);
+    assert.equal(row.motionReview.revisedMotionGap, 3.583);
+    assert.equal(row.note, "Rebuilt the corner lighting with separate edge strengths, a clear center and a warm transition to pink.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/trading-day-dashboard-assembly/');
@@ -57,9 +63,14 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 58);
     assert.equal(row.motionReview.referencePeakFrame, 58);
-    assert.equal(media['/component-previews/trading-day-dashboard-assembly.mp4'].sha256, '50bb25eaabab09addf0f6bd3780bb78ac1c8b3bfcce4ef9370aad96c1591bcd4');
-    assert.equal(media['/component-previews/trading-day-dashboard-assembly.png'].sha256, 'df2996835ca6c205872daeee60f5030a72213103b2f02d56377d89700f706f2c');
-    assert.equal(row.note, "The scattered cards assemble on the film cut. The report values remain readable over the supplied panel color.");
+    assert.equal(media['/component-previews/trading-day-dashboard-assembly.mp4'].sha256, '4d6af5035d293954bf6e2140f4d5ddb25dba7680a1eae00d3ec478bb1f45eae2');
+    assert.equal(media['/component-previews/trading-day-dashboard-assembly.png'].sha256, '0b44f315502cfb39735ff5a3b45fccc5dd0250572e76c86fd533a3c6acb1a47d');
+    assert.equal(row.motionReview.previousMotionGap, 1.811);
+    assert.equal(row.motionReview.comparedFrames, 127);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 127);
+    assert.equal(row.motionReview.revisedMotionGap, 2.86);
+    assert.equal(row.note, "Drifted the loose cards, extended the count through assembly and added summary values and a product strip.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/rotating-channel-placements/');
@@ -67,19 +78,29 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 23);
     assert.equal(row.motionReview.referencePeakFrame, 87);
-    assert.equal(media['/component-previews/rotating-channel-placements.mp4'].sha256, '11ac1634da9e4b3a8336ccdf6b9ac31f3115aae2af20f40dc0f980325cab8981');
-    assert.equal(media['/component-previews/rotating-channel-placements.png'].sha256, '190ae672072989eb35ee05e4b0ca3a59627ef34fb8acb89193f2a19bd75049bd');
-    assert.equal(row.note, "The channel surfaces rotate into view. Labels adapt to the local cards even when the surrounding colors change.");
+    assert.equal(media['/component-previews/rotating-channel-placements.mp4'].sha256, '27471cdf33625702723b22406d99a89e2c0faccea47357c99329cf166a3be62b');
+    assert.equal(media['/component-previews/rotating-channel-placements.png'].sha256, '952c78100577445e5e2d9fde00e2d010ee4410e6fa7a1723131929d97e304c7a');
+    assert.equal(row.motionReview.previousMotionGap, 2.873);
+    assert.equal(row.motionReview.comparedFrames, 88);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 88);
+    assert.equal(row.motionReview.revisedMotionGap, 2.147);
+    assert.equal(row.note, "Kept phones overlapping during the two swaps and added a broad rising arc behind them.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/local-listing-rank-change/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 156);
+    assert.equal(row.motionReview.componentPeakFrame, 97);
     assert.equal(row.motionReview.referencePeakFrame, 158);
-    assert.equal(media['/component-previews/local-listing-rank-change.mp4'].sha256, 'a9f0a16ebb1aa305a377868fb8842e7a08d091ebecc3accfb9b1c8f6581bf189');
-    assert.equal(media['/component-previews/local-listing-rank-change.png'].sha256, '82a3f61832f240d7620ac813787eaedaa5d20413f7dd9406a446fd1cbaa3cd54');
-    assert.equal(row.note, "The selected result moves into position while the row labels adapt to the list surface.");
+    assert.equal(media['/component-previews/local-listing-rank-change.mp4'].sha256, '01e79c84e8b32c178f09cfa80fa4583974e99760de3df35f93e7779d27613bc3');
+    assert.equal(media['/component-previews/local-listing-rank-change.png'].sha256, '2edbfefc40767983db0a0b99389dfe8a142cf13fc316b7e91a1e7c766c16731c');
+    assert.equal(row.motionReview.previousMotionGap, 2.512);
+    assert.equal(row.motionReview.comparedFrames, 159);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 159);
+    assert.equal(row.motionReview.revisedMotionGap, 2.56);
+    assert.equal(row.note, "Tilted the moving list and lifted the selected result above the reordering rows with a border, rating and action.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/same-hour-across-two-days/');
@@ -87,9 +108,14 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 30);
     assert.equal(row.motionReview.referencePeakFrame, 30);
-    assert.equal(media['/component-previews/same-hour-across-two-days.mp4'].sha256, '7315100ed15856e03d7cc756317b748ad219c3eca63a182fee0fd97f269e9c38');
-    assert.equal(media['/component-previews/same-hour-across-two-days.png'].sha256, 'f6d7319b4d62c62fb283096ef823048f34547df76780bbdaab429414b4919a7e');
-    assert.equal(row.note, "The same day and hour travel into the close-up. The numbers adapt to the selected panel.");
+    assert.equal(media['/component-previews/same-hour-across-two-days.mp4'].sha256, '55bbc3514cba18753ae34a0c057cab0b740c9e28990647264fcd37d041732c4b');
+    assert.equal(media['/component-previews/same-hour-across-two-days.png'].sha256, 'fbb15bd31156df35542f3a8ac3eeda9399239bb3ec94d818debb3937b2d0e52b');
+    assert.equal(row.motionReview.previousMotionGap, 3.636);
+    assert.equal(row.motionReview.comparedFrames, 76);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 76);
+    assert.equal(row.motionReview.revisedMotionGap, 3.614);
+    assert.equal(row.note, "Sped up the opening, pulled back during the second day and kept the hour labels and outer bars in view.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/story-ads-to-handset-trio/');
@@ -97,7 +123,13 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 50);
     assert.equal(row.motionReview.referencePeakFrame, 50);
-    assert.equal(media['/component-previews/story-ads-to-handset-trio.mp4'].sha256, 'fdd5fa2571694e50cb5f15b0b4f12ac979f40c78fe6454f897e8fba3972f8760');
-    assert.equal(media['/component-previews/story-ads-to-handset-trio.png'].sha256, '452922bccdb83eb7b35de723ec4abbd85fec3eb1eac8b623bfbf479c4b182d77');
+    assert.equal(media['/component-previews/story-ads-to-handset-trio.mp4'].sha256, '9be5d7fa8ddc31a75dd1fb560aa07d4def272d18da26783bc796c809a9bb5bb9');
+    assert.equal(media['/component-previews/story-ads-to-handset-trio.png'].sha256, 'b613000d2e932c701fe45a08fb863b7e8c9f03a446f99f00773e53bcd401ebaa');
+    assert.equal(row.motionReview.previousMotionGap, 4.068);
+    assert.equal(row.motionReview.comparedFrames, 108);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 108);
+    assert.equal(row.motionReview.revisedMotionGap, 3.637);
+    assert.equal(row.note, "Added light along the developing cards, kept the center phone in frame at the cut and angled the side phones.");
   }
 });

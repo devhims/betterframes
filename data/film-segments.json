@@ -2562,7 +2562,7 @@
         "end": 4.037366666666666,
         "name": "Chromatic Edge Wave",
         "decision": "Built",
-        "note": "The upper and lower light waves now crest separately. The ends meet for sustained playback.",
+        "note": "Rebuilt the corner lighting with separate edge strengths, a clear center and a warm transition to pink.",
         "preview": "/components/chromatic-edge-wave/",
         "pick": true,
         "editorialUse": "Frame an editorial title with shifting bands of colored light and an unobstructed dark center",
@@ -2574,11 +2574,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 53,
           "referencePeakFrame": 11,
-          "componentPeakFrame": 10,
+          "componentPeakFrame": 118,
           "baselineMotionGap": 3.894,
-          "previousMotionGap": 3.878,
-          "revisedMotionGap": 2.569,
-          "largestMotionGap": 20.8
+          "previousMotionGap": 2.569,
+          "revisedMotionGap": 3.583,
+          "largestMotionGap": 20.9,
+          "deliveryFrames": 121
         }
       },
       {
@@ -2594,7 +2595,7 @@
         "end": 10.076733333333333,
         "name": "Trading Day Dashboard Assembly",
         "decision": "Built",
-        "note": "The scattered cards assemble on the film cut. The report values remain readable over the supplied panel color.",
+        "note": "Drifted the loose cards, extended the count through assembly and added summary values and a product strip.",
         "preview": "/components/trading-day-dashboard-assembly/",
         "pick": true,
         "editorialUse": "Gather a shop’s sales, product and location into one daily report",
@@ -2604,13 +2605,14 @@
           "sourceEndFrame": 301,
           "comparedFrames": 127,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 57,
+          "largestChangeDifferenceFrame": 126,
           "referencePeakFrame": 58,
           "componentPeakFrame": 58,
           "baselineMotionGap": 4.353,
           "previousMotionGap": 1.811,
-          "revisedMotionGap": 1.811,
-          "largestMotionGap": 14.9
+          "revisedMotionGap": 2.86,
+          "largestMotionGap": 25.8,
+          "deliveryFrames": 127
         }
       },
       {
@@ -2642,7 +2644,7 @@
         "end": 27.193833333333334,
         "name": "Rotating Channel Placements",
         "decision": "Built",
-        "note": "The channel surfaces rotate into view. Labels adapt to the local cards even when the surrounding colors change.",
+        "note": "Kept phones overlapping during the two swaps and added a broad rising arc behind them.",
         "preview": "/components/rotating-channel-placements/",
         "editorialUse": "Compare a shop’s single offer across video, map and search placements",
         "closestMatch": "Team Directory Carousel",
@@ -2651,13 +2653,14 @@
           "sourceEndFrame": 814,
           "comparedFrames": 88,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 23,
+          "largestChangeDifferenceFrame": 87,
           "referencePeakFrame": 87,
           "componentPeakFrame": 23,
           "baselineMotionGap": 8.37,
           "previousMotionGap": 2.873,
-          "revisedMotionGap": 2.873,
-          "largestMotionGap": 12.8
+          "revisedMotionGap": 2.147,
+          "largestMotionGap": 14.3,
+          "deliveryFrames": 88
         }
       },
       {
@@ -2665,7 +2668,7 @@
         "end": 32.49913333333333,
         "name": "Local Listing Rank Change",
         "decision": "Built",
-        "note": "The selected result moves into position while the row labels adapt to the list surface.",
+        "note": "Tilted the moving list and lifted the selected result above the reordering rows with a border, rating and action.",
         "preview": "/components/local-listing-rank-change/",
         "pick": true,
         "editorialUse": "Show which nearby result rises to first place while the other listings stay identifiable",
@@ -2675,13 +2678,14 @@
           "sourceEndFrame": 973,
           "comparedFrames": 159,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 147,
+          "largestChangeDifferenceFrame": 148,
           "referencePeakFrame": 158,
-          "componentPeakFrame": 156,
+          "componentPeakFrame": 97,
           "baselineMotionGap": 5.254,
           "previousMotionGap": 2.512,
-          "revisedMotionGap": 2.512,
-          "largestMotionGap": 8.6
+          "revisedMotionGap": 2.56,
+          "largestMotionGap": 7.7,
+          "deliveryFrames": 159
         }
       },
       {
@@ -2697,7 +2701,7 @@
         "end": 36.903533333333336,
         "name": "Same Hour Across Two Days",
         "decision": "Built",
-        "note": "The same day and hour travel into the close-up. The numbers adapt to the selected panel.",
+        "note": "Sped up the opening, pulled back during the second day and kept the hour labels and outer bars in view.",
         "preview": "/components/same-hour-across-two-days/",
         "pick": true,
         "editorialUse": "Compare collection traffic on two days at the same time of day",
@@ -2707,13 +2711,14 @@
           "sourceEndFrame": 1105,
           "comparedFrames": 76,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 1,
+          "largestChangeDifferenceFrame": 75,
           "referencePeakFrame": 30,
           "componentPeakFrame": 30,
           "baselineMotionGap": 6.605,
           "previousMotionGap": 3.636,
-          "revisedMotionGap": 3.636,
-          "largestMotionGap": 21.7
+          "revisedMotionGap": 3.614,
+          "largestMotionGap": 20.2,
+          "deliveryFrames": 76
         }
       },
       {
@@ -2729,7 +2734,7 @@
         "end": 43.443400000000004,
         "name": "Story Ads to Handset Trio",
         "decision": "Built",
-        "note": "The creative strip gives way to the leading handset before the other devices join.",
+        "note": "Added light along the developing cards, kept the center phone in frame at the cut and angled the side phones.",
         "preview": "/components/story-ads-to-handset-trio/",
         "editorialUse": "Turn three approved ad proofs into a social story presentation",
         "closestMatch": "Wallpaper Rail Through Phone",
@@ -2742,9 +2747,10 @@
           "referencePeakFrame": 50,
           "componentPeakFrame": 50,
           "baselineMotionGap": 5.135,
-          "previousMotionGap": 4.269,
-          "revisedMotionGap": 4.068,
-          "largestMotionGap": 18.9
+          "previousMotionGap": 4.068,
+          "revisedMotionGap": 3.637,
+          "largestMotionGap": 21.6,
+          "deliveryFrames": 108
         }
       },
       {
