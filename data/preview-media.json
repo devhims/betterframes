@@ -12967,9 +12967,9 @@
   },
   "/component-previews/distributed-ripple-backdrop.mp4": {
     "fps": 24.0,
-    "frames": 96,
-    "sha256": "4240415c64fed46320023f9d559841b1ad63947d9ef322d9c13761cfb0c05101",
-    "url": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.4240415c64fed4632002.mp4"
+    "frames": 120,
+    "sha256": "6cc2b0713f3a9f5cdffc457d06472be5523f7e311125d61daf600d6ffa3da63d",
+    "url": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.6cc2b0713f3a9f5cdffc.mp4"
   },
   "/component-previews/distributed-ripple-backdrop.png": {
     "sha256": "f12c1765d7856073970cc721e4fb843605ac735fa0080dacfdeb926772e4aaf7",
@@ -13007,9 +13007,9 @@
   },
   "/component-previews/pearlescent-focus-field.mp4": {
     "fps": 24.0,
-    "frames": 231,
-    "sha256": "69be7e2172f3ac898a1f1012128a69b281a7d012afd9a9860dac63afa5ab184f",
-    "url": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.69be7e2172f3ac898a1f.mp4"
+    "frames": 304,
+    "sha256": "c887c966f9d6a2e19abcdd586d2a79b820d099be5ecc4f6c5adea3921b7bcd40",
+    "url": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.c887c966f9d6a2e19abc.mp4"
   },
   "/component-previews/pearlescent-focus-field.png": {
     "sha256": "09ed3337b2f8dfcf5e3b1accea80bdfa4163f4324b205b20f2509ccf8061de23",

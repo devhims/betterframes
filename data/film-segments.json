@@ -2606,7 +2606,7 @@
         "end": 19.375,
         "name": "Pearlescent Focus Field",
         "decision": "Built",
-        "note": "The blue gradient cuts to the pearl on frame 16. Its illuminated rim flexes past the top edge, then continues along a 288-frame path. The toolbar and headline are separate.",
+        "note": "Continue the pearl orbit beyond the film cut and ease back into the blue opening plate.",
         "preview": "/components/pearlescent-focus-field/",
         "pick": true,
         "editorialUse": "Carry a short conference headline or album panel over a translucent drifting membrane",
@@ -2620,9 +2620,10 @@
           "referencePeakFrame": 16,
           "componentPeakFrame": 16,
           "baselineMotionGap": 0.484,
-          "previousMotionGap": 0.416,
+          "previousMotionGap": 0.141,
           "revisedMotionGap": 0.141,
-          "largestMotionGap": 3.4
+          "largestMotionGap": 3.4,
+          "deliveryFrames": 304
         }
       },
       {
@@ -2660,7 +2661,7 @@
         "end": 27.416666666666668,
         "name": "Distributed Ripple Backdrop",
         "decision": "Built",
-        "note": "The expanding rings follow the moving lens boundary and fade at different rates. The field completes a 120-frame cycle without reversing after the 96-frame shot.",
+        "note": "Deliver a complete 120-frame ripple cycle, including the return beyond the 96-frame shot.",
         "preview": "/components/distributed-ripple-backdrop/",
         "pick": true,
         "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
@@ -2674,9 +2675,10 @@
           "referencePeakFrame": 13,
           "componentPeakFrame": 14,
           "baselineMotionGap": 0.413,
-          "previousMotionGap": 0.157,
+          "previousMotionGap": 0.099,
           "revisedMotionGap": 0.099,
-          "largestMotionGap": 0.4
+          "largestMotionGap": 0.4,
+          "deliveryFrames": 120
         }
       },
       {

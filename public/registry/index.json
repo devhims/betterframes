@@ -33482,12 +33482,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 96,
+      "frames": 120,
       "posterFrame": 53,
       "poster": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.f12c1765d7856073970c.png",
       "preview": "/components/distributed-ripple-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.4240415c64fed4632002.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.6cc2b0713f3a9f5cdffc.mp4",
       "useCases": [
         "Keep a podcast title legible while several listening points emit independent pulses"
       ]
@@ -33749,12 +33749,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 231,
+      "frames": 304,
       "posterFrame": 110,
       "poster": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.09ed3337b2f8dfcf5e3b.png",
       "preview": "/components/pearlescent-focus-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.69be7e2172f3ac898a1f.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.c887c966f9d6a2e19abc.mp4",
       "useCases": [
         "Carry a short conference headline or album panel over a translucent drifting membrane"
       ]
