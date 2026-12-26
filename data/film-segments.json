@@ -2640,7 +2640,7 @@
         "end": 32.5325,
         "name": "Campaign Grid to Portrait Strip",
         "decision": "Built",
-        "note": "The campaign tiles pull apart into a portrait strip with replaceable subjects.",
+        "note": "Kept the selected tile under the pointer through frame 67, then grew it into a portrait and brought it into focus.",
         "preview": "/components/campaign-grid-to-portrait-strip/",
         "pick": true,
         "editorialUse": "Expand a set of square trail campaign options into a browsable portrait row",
@@ -2652,11 +2652,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 56,
           "referencePeakFrame": 56,
-          "componentPeakFrame": 55,
+          "componentPeakFrame": 47,
           "baselineMotionGap": 7.096,
-          "previousMotionGap": 4.582,
-          "revisedMotionGap": 3.696,
-          "largestMotionGap": 28.9
+          "previousMotionGap": 3.696,
+          "revisedMotionGap": 8.587,
+          "largestMotionGap": 52.9,
+          "deliveryFrames": 113
         }
       },
       {
@@ -2664,7 +2665,7 @@
         "end": 34.993291666666664,
         "name": "Fixed Artwork Locale Swap",
         "decision": "Built",
-        "note": "Product artwork remains anchored through the changes of language.",
+        "note": "Added six timed locale examples, a shaded area inside the artwork and a typed headline.",
         "preview": "/components/fixed-artwork-locale-swap/",
         "pick": true,
         "editorialUse": "Show a regional poster in several languages with the product locked in position",
@@ -2678,9 +2679,10 @@
           "referencePeakFrame": 4,
           "componentPeakFrame": 1,
           "baselineMotionGap": 2.702,
-          "previousMotionGap": 2.262,
-          "revisedMotionGap": 1.872,
-          "largestMotionGap": 14.0
+          "previousMotionGap": 1.872,
+          "revisedMotionGap": 1.705,
+          "largestMotionGap": 13.3,
+          "deliveryFrames": 59
         }
       },
       {
@@ -2688,7 +2690,7 @@
         "end": 40.582208333333334,
         "name": "Campaign Formats to Evidence",
         "decision": "Built",
-        "note": "The format handoff now retains the outgoing artwork into the evidence cut.",
+        "note": "Separated the moving columns, added a second review label and pulled the evidence panel out with the pointer.",
         "preview": "/components/campaign-formats-to-evidence/",
         "editorialUse": "Trace the selected placement from a multi-format campaign into a review record",
         "closestMatch": "Image Gallery Focus",
@@ -2697,13 +2699,14 @@
           "sourceEndFrame": 972,
           "comparedFrames": 134,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 5,
+          "largestChangeDifferenceFrame": 62,
           "referencePeakFrame": 7,
-          "componentPeakFrame": 5,
+          "componentPeakFrame": 62,
           "baselineMotionGap": 1.812,
-          "previousMotionGap": 1.714,
-          "revisedMotionGap": 1.485,
-          "largestMotionGap": 11.1
+          "previousMotionGap": 1.485,
+          "revisedMotionGap": 2.133,
+          "largestMotionGap": 14.2,
+          "deliveryFrames": 134
         }
       },
       {
@@ -2719,7 +2722,7 @@
         "end": 48.5485,
         "name": "Evidence Pair to Variant Wall",
         "decision": "Built",
-        "note": "The evidence cards and variant wall have separate reveal beats, with the block reveal on frame 52.",
+        "note": "Placed the two cards on their cut frames, wrote the summary in words and staggered the mixed-height variant tiles.",
         "preview": "/components/evidence-pair-to-variant-wall/",
         "pick": true,
         "editorialUse": "Show how a campaign review leads to the next batch of editable creative",
@@ -2729,13 +2732,14 @@
           "sourceEndFrame": 1163,
           "comparedFrames": 93,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 68,
+          "largestChangeDifferenceFrame": 67,
           "referencePeakFrame": 52,
           "componentPeakFrame": 52,
           "baselineMotionGap": 6.576,
-          "previousMotionGap": 3.707,
-          "revisedMotionGap": 2.12,
-          "largestMotionGap": 23.6
+          "previousMotionGap": 2.12,
+          "revisedMotionGap": 1.685,
+          "largestMotionGap": 19.5,
+          "deliveryFrames": 93
         }
       },
       {
