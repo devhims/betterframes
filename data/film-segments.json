@@ -2569,7 +2569,7 @@
         "end": 13.680333333333332,
         "name": "Two Pin Photo Relight",
         "decision": "Needs refinement",
-        "note": "A color choice, distance scrub and second light pin each change the illumination of the photograph. The preview shows the previous version. Compare the revised motion near film frame 327 before release.",
+        "note": "A color choice, distance scrub and second light pin each change the illumination of the photograph. The preview shows the previous version. Check the new render against film frame 327 and its neighbors before release.",
         "preview": "/components/two-pin-photo-relight/",
         "pick": true,
         "editorialUse": "Demonstrate warm foreground and cool rim lighting on a landscape",
@@ -2578,9 +2578,14 @@
           "sourceStartFrame": 31,
           "sourceEndFrame": 327,
           "comparedFrames": 297,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 296,
           "referencePeakFrame": 23,
-          "componentPeakFrame": 23
+          "componentPeakFrame": 22,
+          "baselineMotionGap": 2.825,
+          "previousMotionGap": 2.602,
+          "revisedMotionGap": 2.57,
+          "largestMotionGap": 21.2
         }
       },
       {
@@ -2596,7 +2601,7 @@
         "end": 19.728041666666666,
         "name": "Scrubbed Photo Comparison",
         "decision": "Needs refinement",
-        "note": "The divider doubles back before clearing completely to the finished image. The preview shows the previous version. Compare the revised motion near film frame 472 before release.",
+        "note": "The divider doubles back before clearing completely to the finished image. The preview shows the previous version. Check the new render against film frame 472 and its neighbors before release.",
         "preview": "/components/scrubbed-photo-comparison/",
         "pick": true,
         "editorialUse": "Compare two editorial looks for a travel guide cover",
@@ -2605,9 +2610,14 @@
           "sourceStartFrame": 332,
           "sourceEndFrame": 472,
           "comparedFrames": 141,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 140,
           "referencePeakFrame": 140,
-          "componentPeakFrame": 127
+          "componentPeakFrame": 138,
+          "baselineMotionGap": 3.029,
+          "previousMotionGap": 3.579,
+          "revisedMotionGap": 2.58,
+          "largestMotionGap": 12.9
         }
       },
       {
@@ -2622,7 +2632,7 @@
         "end": 27.81945833333333,
         "name": "Prompt to Restyle Strength",
         "decision": "Needs refinement",
-        "note": "A written request becomes a named strength slider that actually blends the before and after images. The preview shows the previous version. Compare the revised motion near film frame 666 before release.",
+        "note": "A written request becomes a named strength slider that actually blends the before and after images. The preview shows the previous version. Check the new render against film frame 666 and its neighbors before release.",
         "preview": "/components/prompt-to-restyle-strength/",
         "editorialUse": "Show how strongly a treatment changes a photo used for a destination campaign",
         "closestMatch": "Image Variation Request",
@@ -2630,9 +2640,14 @@
           "sourceStartFrame": 474,
           "sourceEndFrame": 666,
           "comparedFrames": 193,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 192,
           "referencePeakFrame": 192,
-          "componentPeakFrame": 176
+          "componentPeakFrame": 11,
+          "baselineMotionGap": 1.763,
+          "previousMotionGap": 1.732,
+          "revisedMotionGap": 1.676,
+          "largestMotionGap": 15.4
         }
       },
       {
@@ -2647,7 +2662,7 @@
         "end": 38.58020833333333,
         "name": "Brush Away Related Elements",
         "decision": "Needs refinement",
-        "note": "The brush marks the selected objects, then the removal clears their shadows and reflections together. The scope option can preserve the related elements. The preview shows the previous version. Compare the revised motion near film frame 924 before release.",
+        "note": "The brush marks the selected objects, then the removal clears their shadows and reflections together. The scope option can preserve the related elements. The preview shows the previous version. Check the new render against film frame 924 and its neighbors before release.",
         "preview": "/components/brush-away-related-elements/",
         "pick": true,
         "editorialUse": "Clean props and their reflections from a tabletop product shot",
@@ -2656,9 +2671,14 @@
           "sourceStartFrame": 669,
           "sourceEndFrame": 924,
           "comparedFrames": 256,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 255,
           "referencePeakFrame": 95,
-          "componentPeakFrame": 1
+          "componentPeakFrame": 1,
+          "baselineMotionGap": 5.086,
+          "previousMotionGap": 4.245,
+          "revisedMotionGap": 4.231,
+          "largestMotionGap": 43.3
         }
       },
       {
@@ -2674,7 +2694,7 @@
         "end": 50.30025,
         "name": "Assisted Edit to Layer Stack",
         "decision": "Needs refinement",
-        "note": "A switch back to manual editing exposes both image layers. A third independent color adjustment appears above them. The preview shows the previous version. Compare the revised motion near film frame 929 before release.",
+        "note": "A switch back to manual editing exposes both image layers. A third independent color adjustment appears above them. The preview shows the previous version. Check the new render against film frame 930 and its neighbors before release.",
         "preview": "/components/assisted-edit-to-layer-stack/",
         "pick": true,
         "editorialUse": "Show a generated fashion treatment remaining editable under a separate color layer",
@@ -2683,9 +2703,14 @@
           "sourceStartFrame": 927,
           "sourceEndFrame": 1205,
           "comparedFrames": 279,
-          "largestChangeDifferenceFrame": 2,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 3,
           "referencePeakFrame": 1,
-          "componentPeakFrame": 1
+          "componentPeakFrame": 1,
+          "baselineMotionGap": 2.033,
+          "previousMotionGap": 1.989,
+          "revisedMotionGap": 1.906,
+          "largestMotionGap": 26.6
         }
       },
       {
