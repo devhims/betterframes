@@ -202,52 +202,52 @@ if __name__ == '__main__':
   "photo-swarm-to-falling-slivers": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 31",
+      "name": "Reviewed detail at frame 25",
       "frames": [
-        31
+        25
+      ],
+      "rect": [
+        0,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        129.246
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 83",
+      "frames": [
+        83
+      ],
+      "rect": [
+        960,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        187.711
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 114",
+      "frames": [
+        114
       ],
       "rect": [
         1680,
-        540,
+        720,
         120,
         90
       ],
       "target": [
-        10.119
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 44",
-      "frames": [
-        44
-      ],
-      "rect": [
-        840,
-        0,
-        120,
-        90
-      ],
-      "target": [
-        25.922
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 121",
-      "frames": [
-        121
-      ],
-      "rect": [
-        1200,
-        450,
-        120,
-        90
-      ],
-      "target": [
-        28.75
+        226.691
       ],
       "tolerance": 1.2
     }

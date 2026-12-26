@@ -46,16 +46,16 @@ test('verified previews use the reviewed encodes and film timing for photo-swarm
     const row = reviews['aYoWAJz8LFw'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/photo-swarm-to-falling-slivers/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 120);
+    assert.equal(row.motionReview.componentPeakFrame, 101);
     assert.equal(row.motionReview.referencePeakFrame, 117);
-    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.mp4'].sha256, 'eb5971ae0b765185d6d021f7078dadbdea5cb863a2a19069901202d1a4c7d0fa');
-    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.png'].sha256, 'f0fdf1ceb13f5cbc06bcba6232a5976236aea52387f568423f52473903df1268');
-    assert.equal(row.motionReview.previousMotionGap, 22.863);
+    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.mp4'].sha256, 'd7d2b83d76e38bc3290867075cb613a5976be1290ffd8259ee83d350f5690799');
+    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.png'].sha256, 'b9169b00381d87e6f58bf3407395b2287a7d3a0876026b13bf3ed11aff1dd80d');
+    assert.equal(row.motionReview.previousMotionGap, 24.399);
     assert.equal(row.motionReview.comparedFrames, 127);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 127);
-    assert.equal(row.motionReview.revisedMotionGap, 24.399);
-    assert.equal(row.note, "The opening phrase repeats. Photo pixels stretch into narrow falling slices as the field clears.");
+    assert.equal(row.motionReview.revisedMotionGap, 11.089);
+    assert.equal(row.note, "The repeated phrase fills the frame. Photo pixels and print borders stretch together as the field breaks into falling slices.");
   }
   {
     const row = reviews['aYoWAJz8LFw'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/instrument-digits-to-live-readings/');
