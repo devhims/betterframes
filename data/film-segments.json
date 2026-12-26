@@ -2569,7 +2569,7 @@
         "end": 13.680333333333332,
         "name": "Two Pin Photo Relight",
         "decision": "Built",
-        "note": "The first pin changes the lighting at frame 23. The second light reaches the upper sky by frame 215. The lighting uses image luminance to estimate light response.",
+        "note": "Coupled the second pin to the light and pointer through the drag, and retimed the color picker and pullback.",
         "preview": "/components/two-pin-photo-relight/",
         "pick": true,
         "editorialUse": "Demonstrate warm foreground and cool rim lighting on a landscape",
@@ -2583,9 +2583,10 @@
           "referencePeakFrame": 23,
           "componentPeakFrame": 23,
           "baselineMotionGap": 2.825,
-          "previousMotionGap": 2.57,
-          "revisedMotionGap": 2.006,
-          "largestMotionGap": 19.1
+          "previousMotionGap": 2.006,
+          "revisedMotionGap": 1.821,
+          "largestMotionGap": 19.1,
+          "deliveryFrames": 297
         }
       },
       {
@@ -2601,7 +2602,7 @@
         "end": 19.728041666666666,
         "name": "Scrubbed Photo Comparison",
         "decision": "Built",
-        "note": "The camera pulls back before the divider crosses. The handle adapts to its accent color. Supply wide photos to avoid extending the sides.",
+        "note": "Used the same full-frame cover crop on both photos, removed the stretched border strips and outlined the divider.",
         "preview": "/components/scrubbed-photo-comparison/",
         "pick": true,
         "editorialUse": "Compare two editorial looks for a travel guide cover",
@@ -2616,8 +2617,9 @@
           "componentPeakFrame": 139,
           "baselineMotionGap": 3.029,
           "previousMotionGap": 1.846,
-          "revisedMotionGap": 1.846,
-          "largestMotionGap": 18.8
+          "revisedMotionGap": 1.378,
+          "largestMotionGap": 17.1,
+          "deliveryFrames": 141
         }
       },
       {
@@ -2632,7 +2634,7 @@
         "end": 27.81945833333333,
         "name": "Prompt to Restyle Strength",
         "decision": "Built",
-        "note": "The car appears by frame 4. The prompt, toolbar and slider precede the night treatment, which remains on screen through the final pan.",
+        "note": "Opened the composer sooner, separated the lighting and night treatment, moved the slider earlier and held the crop.",
         "preview": "/components/prompt-to-restyle-strength/",
         "editorialUse": "Show how strongly a treatment changes a photo used for a destination campaign",
         "closestMatch": "Image Variation Request",
@@ -2641,13 +2643,14 @@
           "sourceEndFrame": 666,
           "comparedFrames": 193,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 5,
+          "largestChangeDifferenceFrame": 184,
           "referencePeakFrame": 192,
-          "componentPeakFrame": 191,
+          "componentPeakFrame": 186,
           "baselineMotionGap": 1.763,
-          "previousMotionGap": 1.676,
-          "revisedMotionGap": 1.569,
-          "largestMotionGap": 11.4
+          "previousMotionGap": 1.569,
+          "revisedMotionGap": 1.99,
+          "largestMotionGap": 12.4,
+          "deliveryFrames": 193
         }
       },
       {
@@ -2662,7 +2665,7 @@
         "end": 38.58020833333333,
         "name": "Brush Away Related Elements",
         "decision": "Built",
-        "note": "The brush follows each supplied object, starting on the first at frame 95. Reflections disappear with the objects when enabled. The object shapes differ from the film.",
+        "note": "Kept the photograph beyond the edge during the close-up, extended the stem masks and cleared the selected objects at frame 217.",
         "preview": "/components/brush-away-related-elements/",
         "pick": true,
         "editorialUse": "Clean props and their reflections from a tabletop product shot",
@@ -2676,9 +2679,10 @@
           "referencePeakFrame": 95,
           "componentPeakFrame": 95,
           "baselineMotionGap": 5.086,
-          "previousMotionGap": 4.231,
-          "revisedMotionGap": 2.652,
-          "largestMotionGap": 26.1
+          "previousMotionGap": 2.652,
+          "revisedMotionGap": 2.426,
+          "largestMotionGap": 26.1,
+          "deliveryFrames": 256
         }
       },
       {
@@ -2694,7 +2698,7 @@
         "end": 50.30025,
         "name": "Assisted Edit to Layer Stack",
         "decision": "Built",
-        "note": "The portrait opens on flowers and pulls back to the prompt. The applied treatment stays in the layer stack during manual adjustments. The portrait is sample artwork.",
+        "note": "Dragged the adjustment layer with the pointer, timed the color change to the drop and restored the full-frame exit.",
         "preview": "/components/assisted-edit-to-layer-stack/",
         "pick": true,
         "editorialUse": "Show a generated fashion treatment remaining editable under a separate color layer",
@@ -2704,13 +2708,14 @@
           "sourceEndFrame": 1205,
           "comparedFrames": 279,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 3,
+          "largestChangeDifferenceFrame": 5,
           "referencePeakFrame": 1,
-          "componentPeakFrame": 3,
+          "componentPeakFrame": 5,
           "baselineMotionGap": 2.033,
-          "previousMotionGap": 1.906,
-          "revisedMotionGap": 1.545,
-          "largestMotionGap": 25.2
+          "previousMotionGap": 1.545,
+          "revisedMotionGap": 1.54,
+          "largestMotionGap": 18.4,
+          "deliveryFrames": 279
         }
       },
       {
