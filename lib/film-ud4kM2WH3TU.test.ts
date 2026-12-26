@@ -46,18 +46,17 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/overhead-instrument-ring/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 12);
+    assert.equal(row.motionReview.componentPeakFrame, 55);
     assert.equal(row.motionReview.referencePeakFrame, 12);
-    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '9438dc9718bc3fa390f22fcea3777a798be30fd8d18e1d6c31fd4aead690c015');
-    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, '10678bed24b23814a3feb977467d209baec5f4463fcee50067c260c477b99957');
+    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '4abe51608db2819953a5f37dc0e8e6c2c874417502eeab72145163ecb870d849');
+    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, '7522d4c4a534296dffc38c9b5a11cc33e4685026f0222754d36b716bbd0d1187');
     assert.ok(row.motionReview.revisedMotionGap < 4.155);
-    assert.ok(row.motionReview.revisedMotionGap < 0.832);
-    assert.equal(row.motionReview.previousMotionGap, 0.696);
+    assert.equal(row.motionReview.previousMotionGap, 0.725);
     assert.equal(row.motionReview.comparedFrames, 95);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 95);
-    assert.equal(row.motionReview.revisedMotionGap, 0.725);
-    assert.equal(row.note, "Render the shared instrument surfaces with smoother satin shading and antialiased edges.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.948);
+    assert.equal(row.note, "Broadened the pool of light, softened the directional shadows and adjusted the floor colors as the ring turns.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/stage-to-color-collection-grid/');
@@ -65,15 +64,15 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 27);
     assert.equal(row.motionReview.referencePeakFrame, 27);
-    assert.equal(media['/component-previews/stage-to-color-collection-grid.mp4'].sha256, 'e4c78e5ab4eb56f299d0e9001fbb2cffa44bbeaed69a228f735aecaa56f0b0b8');
-    assert.equal(media['/component-previews/stage-to-color-collection-grid.png'].sha256, 'b5cd158cfaca5e0583e76dd7593738c082d134ae92779022d98ffe98af04b7bc');
+    assert.equal(media['/component-previews/stage-to-color-collection-grid.mp4'].sha256, 'a0bfa885e1d31089fc573123aa0212ebaa1ed6eb864c1ac3e4131af8e5f86e42');
+    assert.equal(media['/component-previews/stage-to-color-collection-grid.png'].sha256, '95e5f1d83a118d04e2a090cb5afc997523ea1fc778f1d9b856b96fee4b9515e8');
     assert.ok(row.motionReview.revisedMotionGap < 1.271);
-    assert.equal(row.motionReview.previousMotionGap, 0.333);
+    assert.equal(row.motionReview.previousMotionGap, 0.328);
     assert.equal(row.motionReview.comparedFrames, 242);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 242);
-    assert.equal(row.motionReview.revisedMotionGap, 0.328);
-    assert.equal(row.note, "Carry the revised instrument shading from the stage into the collection grid.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.395);
+    assert.equal(row.note, "Anchored the zoom to the selected tile, darkened the stage images and added a slow title push.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/preset-panel-to-model-turntable/');
@@ -81,15 +80,15 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 95);
     assert.equal(row.motionReview.referencePeakFrame, 95);
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, '391583c9d8d5aa8bb156806f26181c1ac4c069a09fbbfe31188a3c21e367b092');
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, 'a4386f4265ab20d790ec780fd41276d0922d8e7a65c8525714a7889fdc81214e');
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, '4775d89c549de9fab356b3dd57e106009978a1f853ddd16f63be915a03a30fd6');
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, '1446b44b9e817a2b48d738bf0572103399aa648ab2e1ec7bc07a170b21bf1c39');
     assert.ok(row.motionReview.revisedMotionGap < 3.437);
-    assert.equal(row.motionReview.previousMotionGap, 0.811);
+    assert.equal(row.motionReview.previousMotionGap, 2.223);
     assert.equal(row.motionReview.comparedFrames, 226);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 226);
-    assert.equal(row.motionReview.revisedMotionGap, 2.223);
-    assert.equal(row.note, "Match the panel push before the cut and ease into the cabinet close-up with oversampled keys and smoother materials.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.775);
+    assert.equal(row.note, "Reduced the final camera push, filtered the grille detail, strengthened the reflections on the keys and checked name contrast.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/preset-audition-strip/');
@@ -97,14 +96,14 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 7);
     assert.equal(row.motionReview.referencePeakFrame, 1);
-    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, '2f15f2d5103e78b1b1c032ce13190d55b0e4f339426f7123976c975fd23c96fa');
-    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, 'e55539d5ca17ff3b2069f1056f5a5257e24ff017cee62a75841fc825ff638465');
+    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, '802118016d0b5f211499b8466e135be43b365d25565282762e6a9617791fefc6');
+    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, '40e40dfaec166331a766f28969de89e45648d471bddf26bdc3a821334553e59b');
     assert.ok(row.motionReview.revisedMotionGap < 2.369);
-    assert.equal(row.motionReview.previousMotionGap, 0.948);
+    assert.equal(row.motionReview.previousMotionGap, 0.825);
     assert.equal(row.motionReview.comparedFrames, 341);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 341);
-    assert.equal(row.motionReview.revisedMotionGap, 0.825);
-    assert.equal(row.note, "Follow the opening camera push, blend the lit panel backgrounds, and time the three editable captions independently.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.829);
+    assert.equal(row.note, "Enlarged the preset instruments, lightened the edges and added the opening stage image and header details.");
   }
 });

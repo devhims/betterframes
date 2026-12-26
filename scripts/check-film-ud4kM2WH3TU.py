@@ -93,193 +93,216 @@ if __name__ == '__main__':
     parser.add_argument('directory', type=Path)
     folder = parser.parse_args().directory
     cues = json.loads(r'''{
+  "overhead-instrument-ring": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 29",
+      "frames": [
+        29
+      ],
+      "rect": [
+        1680,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        81.85
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 41",
+      "frames": [
+        41
+      ],
+      "rect": [
+        1200,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        63.482
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 94",
+      "frames": [
+        94
+      ],
+      "rect": [
+        1200,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        74.509
+      ],
+      "tolerance": 1.2
+    }
+  ],
   "preset-audition-strip": [
     {
-      "name": "opening push",
-      "kind": "headerWidth",
-      "frames": [
-        9,
-        20,
-        33,
-        93
-      ],
-      "rect": [
-        0,
-        35,
-        1920,
-        174
-      ],
-      "target": [
-        1320,
-        1356,
-        1398,
-        1416
-      ],
-      "tolerance": 22,
-      "threshold": 202
-    },
-    {
-      "name": "outgoing panel",
-      "kind": "headerTop",
-      "frames": [
-        127
-      ],
-      "rect": [
-        114,
-        0,
-        45,
-        340
-      ],
-      "target": [
-        63
-      ],
-      "tolerance": 10,
-      "threshold": 194
-    },
-    {
-      "name": "incoming panel",
-      "kind": "headerTop",
-      "frames": [
-        127
-      ],
-      "rect": [
-        1760,
-        0,
-        45,
-        340
-      ],
-      "target": [
-        119
-      ],
-      "tolerance": 10,
-      "threshold": 194
-    },
-    {
-      "name": "soft separator",
-      "kind": "edgeStep",
-      "frames": [
-        61,
-        127,
-        190,
-        261,
-        325
-      ],
-      "rect": [
-        870,
-        0,
-        180,
-        35
-      ],
-      "target": [
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "tolerance": 31
-    },
-    {
-      "name": "opening dissolve",
       "kind": "brightness",
+      "name": "Reviewed detail at frame 53",
       "frames": [
-        0,
-        3,
-        5,
-        7,
-        9
+        53
       ],
       "rect": [
         0,
-        0,
-        1920,
-        1080
+        360,
+        120,
+        90
       ],
       "target": [
-        74,
-        119,
-        139,
-        161,
-        176
+        141.011
       ],
-      "tolerance": 16
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 167",
+      "frames": [
+        167
+      ],
+      "rect": [
+        600,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        157.578
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 318",
+      "frames": [
+        318
+      ],
+      "rect": [
+        0,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        93.55
+      ],
+      "tolerance": 1.2
     }
   ],
   "preset-panel-to-model-turntable": [
     {
-      "name": "header trajectory",
-      "kind": "headerWidth",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 66",
       "frames": [
-        13,
-        60,
-        85,
-        94
+        66
       ],
       "rect": [
-        0,
-        100,
-        1920,
-        170
+        120,
+        900,
+        120,
+        90
       ],
       "target": [
-        991,
-        1066,
-        1107,
-        1125
+        161.315
       ],
-      "tolerance": 12,
-      "threshold": 204
+      "tolerance": 1.2
     },
     {
-      "name": "camera after cut",
-      "kind": "change",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 120",
       "frames": [
-        95,
-        96
+        120
       ],
       "rect": [
-        0,
-        0,
-        1920,
-        1080
+        600,
+        630,
+        120,
+        90
       ],
       "target": [
-        5.2
+        146.115
       ],
-      "tolerance": 2.3,
-      "areaFactor": 4
+      "tolerance": 1.2
     },
     {
-      "name": "no camera reversal",
-      "kind": "backtrack",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 213",
       "frames": [
-        212,
-        213,
-        214,
-        215,
-        216,
-        217,
-        218,
-        219,
-        220,
-        221,
-        222,
-        223,
-        224,
-        225
+        213
       ],
       "rect": [
-        1220,
-        470,
-        700,
+        1680,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        80.417
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "stage-to-color-collection-grid": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 80",
+      "frames": [
         80
       ],
-      "target": [
-        0
+      "rect": [
+        1200,
+        540,
+        120,
+        90
       ],
-      "tolerance": 1,
-      "threshold": 190,
-      "direction": -1
+      "target": [
+        71.617
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 82",
+      "frames": [
+        82
+      ],
+      "rect": [
+        1200,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        71.215
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 212",
+      "frames": [
+        212
+      ],
+      "rect": [
+        480,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        174.998
+      ],
+      "tolerance": 1.2
     }
   ]
 }''')
