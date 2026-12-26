@@ -2593,7 +2593,7 @@
         "end": 13.875,
         "name": "Product Name Reel and Preview",
         "decision": "Built",
-        "note": "The selected product changes with its preview, with contrast adjusted against the supplied reel background.",
+        "note": "The reel snaps to individual names and holds the selected product in view.",
         "preview": "/components/product-name-reel-and-preview/",
         "pick": true,
         "editorialUse": "Browse a collection by name while the active item remains visible",
@@ -2603,13 +2603,14 @@
           "sourceEndFrame": 332,
           "comparedFrames": 74,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 61,
+          "largestChangeDifferenceFrame": 29,
           "referencePeakFrame": 43,
-          "componentPeakFrame": 60,
+          "componentPeakFrame": 72,
           "baselineMotionGap": 1.349,
-          "previousMotionGap": 1.168,
-          "revisedMotionGap": 0.992,
-          "largestMotionGap": 5.1
+          "previousMotionGap": 0.992,
+          "revisedMotionGap": 0.957,
+          "largestMotionGap": 4.6,
+          "deliveryFrames": 74
         }
       },
       {
@@ -2625,7 +2626,7 @@
         "end": 19.958333333333332,
         "name": "Release Cards Gather into Cart",
         "decision": "Built",
-        "note": "The release cards converge on the cart after the text changes. Replaced heading colors are checked against the supplied surface.",
+        "note": "Each caption writes on separately. Cards stay visible until reaching the reacting cart.",
         "preview": "/components/release-cards-gather-into-cart/",
         "pick": true,
         "editorialUse": "Announce new items arriving in a shared collection",
@@ -2635,13 +2636,14 @@
           "sourceEndFrame": 478,
           "comparedFrames": 95,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 7,
+          "largestChangeDifferenceFrame": 63,
           "referencePeakFrame": 65,
-          "componentPeakFrame": 65,
+          "componentPeakFrame": 63,
           "baselineMotionGap": 1.922,
-          "previousMotionGap": 1.751,
-          "revisedMotionGap": 1.285,
-          "largestMotionGap": 8.0
+          "previousMotionGap": 1.285,
+          "revisedMotionGap": 1.697,
+          "largestMotionGap": 10.9,
+          "deliveryFrames": 95
         }
       },
       {
@@ -2656,7 +2658,7 @@
         "end": 30.083333333333332,
         "name": "Completed Periods to Reward Voucher",
         "decision": "Built",
-        "note": "Completed checks collapse into a voucher, with the first catalog rows arriving underneath over frames 106–109.",
+        "note": "Checked tiles scale into place and stay solid during the collapse. The amount counts up as the voucher lands.",
         "preview": "/components/completed-periods-to-reward-voucher/",
         "pick": true,
         "editorialUse": "Explain how a fixed number of qualifying periods earns a specified reward",
@@ -2670,9 +2672,10 @@
           "referencePeakFrame": 109,
           "componentPeakFrame": 109,
           "baselineMotionGap": 1.214,
-          "previousMotionGap": 1.106,
-          "revisedMotionGap": 0.552,
-          "largestMotionGap": 12.6
+          "previousMotionGap": 0.552,
+          "revisedMotionGap": 0.538,
+          "largestMotionGap": 10.8,
+          "deliveryFrames": 110
         }
       },
       {
@@ -2680,7 +2683,7 @@
         "end": 32.083333333333336,
         "name": "Fixed Voucher over Scrolling Catalog",
         "decision": "Built",
-        "note": "The same editable rows continue rising behind the pinned credit. Labels adapt to the row color.",
+        "note": "The catalogue starts quickly and drifts behind the lower voucher. Each product can carry a price and description.",
         "preview": "/components/fixed-voucher-over-scrolling-catalog/",
         "editorialUse": "Show where a benefit applies while its value stays visible",
         "closestMatch": "Purchase Receipt Stack",
@@ -2691,11 +2694,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 2,
           "referencePeakFrame": 2,
-          "componentPeakFrame": 2,
+          "componentPeakFrame": 1,
           "baselineMotionGap": 8.469,
-          "previousMotionGap": 7.843,
-          "revisedMotionGap": 3.587,
-          "largestMotionGap": 23.4
+          "previousMotionGap": 3.587,
+          "revisedMotionGap": 3.576,
+          "largestMotionGap": 22.6,
+          "deliveryFrames": 48
         }
       },
       {
@@ -2711,7 +2715,7 @@
         "end": 45.5,
         "name": "Tool Purchase Pause and Credit",
         "decision": "Built",
-        "note": "The purchase strip pauses with the selected tool before showing its credit. The heading stays readable during dimming.",
+        "note": "The selected tool enters a scan-line pause. The symbol clears before the voucher lands over the defocused page.",
         "preview": "/components/tool-purchase-pause-and-credit/",
         "pick": true,
         "editorialUse": "Carry an individually selected item through a pause and an accumulating benefit",
@@ -2725,9 +2729,10 @@
           "referencePeakFrame": 135,
           "componentPeakFrame": 135,
           "baselineMotionGap": 1.383,
-          "previousMotionGap": 1.07,
-          "revisedMotionGap": 0.675,
-          "largestMotionGap": 6.3
+          "previousMotionGap": 0.675,
+          "revisedMotionGap": 0.701,
+          "largestMotionGap": 6.2,
+          "deliveryFrames": 253
         }
       },
       {
@@ -2743,7 +2748,7 @@
         "end": 50.291666666666664,
         "name": "Phrase with Moving Audio Envelope",
         "decision": "Built",
-        "note": "The waveform enters from the left and settles below the accumulating words. The strongest movement lands on frame 11. The demo pulses differ in height and shape from the film.",
+        "note": "The phrase follows a filled waveform with a burst near frame 18. The default is synthetic and supplied samples drive their own peaks.",
         "preview": "/components/phrase-with-moving-audio-envelope/",
         "editorialUse": "Give a spoken or musical phrase a waveform driven by replacement audio",
         "closestMatch": "Call Label to Voice Waveform",
@@ -2752,13 +2757,14 @@
           "sourceEndFrame": 1206,
           "comparedFrames": 43,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 19,
+          "largestChangeDifferenceFrame": 11,
           "referencePeakFrame": 11,
-          "componentPeakFrame": 11,
+          "componentPeakFrame": 14,
           "baselineMotionGap": 1.084,
-          "previousMotionGap": 0.886,
-          "revisedMotionGap": 0.703,
-          "largestMotionGap": 2.2
+          "previousMotionGap": 0.703,
+          "revisedMotionGap": 0.648,
+          "largestMotionGap": 2.2,
+          "deliveryFrames": 43
         }
       },
       {

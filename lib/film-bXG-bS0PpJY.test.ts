@@ -46,10 +46,16 @@ test('verified previews use the reviewed encodes and film timing', () => {
     const row = reviews['bXG-bS0PpJY'].segments.find(r => 'preview' in r && r.preview === '/components/phrase-with-moving-audio-envelope/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 11);
+    assert.equal(row.motionReview.componentPeakFrame, 14);
     assert.equal(row.motionReview.referencePeakFrame, 11);
-    assert.equal(media['/component-previews/phrase-with-moving-audio-envelope.mp4'].sha256, '17435cbb1c19e23c588b1e5d566cbd8b88e6736a06e5148bdc83a065bd75c349');
-    assert.equal(media['/component-previews/phrase-with-moving-audio-envelope.png'].sha256, '9a26c2f400202a812ef79d0fe4e19e38a545d8e9472c72697ba63de8ee798a3f');
+    assert.equal(media['/component-previews/phrase-with-moving-audio-envelope.mp4'].sha256, 'ee153d8686ac559970d8e146c0bbb054b8962be006738f340ed920919b16be4b');
+    assert.equal(media['/component-previews/phrase-with-moving-audio-envelope.png'].sha256, 'b6fe635af6a8626fac28f378edbf57c656b94306adcf3dcfb55504dbb572c745');
+    assert.equal(row.motionReview.previousMotionGap, 0.703);
+    assert.equal(row.motionReview.comparedFrames, 43);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 43);
+    assert.equal(row.motionReview.revisedMotionGap, 0.648);
+    assert.equal(row.note, "The phrase follows a filled waveform with a burst near frame 18. The default is synthetic and supplied samples drive their own peaks.");
   }
 });
 
@@ -58,19 +64,31 @@ test('verified previews use the reviewed encodes and film timing for product-nam
     const row = reviews['bXG-bS0PpJY'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/product-name-reel-and-preview/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 60);
+    assert.equal(row.motionReview.componentPeakFrame, 72);
     assert.equal(row.motionReview.referencePeakFrame, 43);
-    assert.equal(media['/component-previews/product-name-reel-and-preview.mp4'].sha256, '74895f61818e32d6aef29330ff6a34560181b3621dd834a54a93bf72f2817536');
-    assert.equal(media['/component-previews/product-name-reel-and-preview.png'].sha256, '03e76b42881c6ec07f83d3c294c44222342cc56bb695313692e92ede2b0e7f7d');
+    assert.equal(media['/component-previews/product-name-reel-and-preview.mp4'].sha256, 'c0b9a68d06d880dbba91c8b7f3dcd448e8edeeb15d0878dfdadcf40fe574bd50');
+    assert.equal(media['/component-previews/product-name-reel-and-preview.png'].sha256, '2f380c6bddeabe6f6eb8f9af20910ee132a14b444caa7ea30bf53ce154f9c3c1');
+    assert.equal(row.motionReview.previousMotionGap, 0.992);
+    assert.equal(row.motionReview.comparedFrames, 74);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 74);
+    assert.equal(row.motionReview.revisedMotionGap, 0.957);
+    assert.equal(row.note, "The reel snaps to individual names and holds the selected product in view.");
   }
   {
     const row = reviews['bXG-bS0PpJY'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/release-cards-gather-into-cart/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 65);
+    assert.equal(row.motionReview.componentPeakFrame, 63);
     assert.equal(row.motionReview.referencePeakFrame, 65);
-    assert.equal(media['/component-previews/release-cards-gather-into-cart.mp4'].sha256, 'b45194707f9528bd9bc407cec682af790147026ec6d568657710d85d13e1bc14');
-    assert.equal(media['/component-previews/release-cards-gather-into-cart.png'].sha256, 'a38461a016081c7d6183a3f27a4b17b85d2976417b87166f55e560840463b924');
+    assert.equal(media['/component-previews/release-cards-gather-into-cart.mp4'].sha256, '4b4df8e1449117849b9e1acaf1a9e184f33d7ca834204fcb056df1acf94e69c7');
+    assert.equal(media['/component-previews/release-cards-gather-into-cart.png'].sha256, 'a58949df3d1d044fc707fa11347dd0eab8b8112e3a65f2ebc84e54f792f4e074');
+    assert.equal(row.motionReview.previousMotionGap, 1.285);
+    assert.equal(row.motionReview.comparedFrames, 95);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 95);
+    assert.equal(row.motionReview.revisedMotionGap, 1.697);
+    assert.equal(row.note, "Each caption writes on separately. Cards stay visible until reaching the reacting cart.");
   }
   {
     const row = reviews['bXG-bS0PpJY'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/completed-periods-to-reward-voucher/');
@@ -78,17 +96,29 @@ test('verified previews use the reviewed encodes and film timing for product-nam
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 109);
     assert.equal(row.motionReview.referencePeakFrame, 109);
-    assert.equal(media['/component-previews/completed-periods-to-reward-voucher.mp4'].sha256, '355bd4989b82a7fddf39535ff967c85cf9473cfee310b75447c4274571e13b92');
-    assert.equal(media['/component-previews/completed-periods-to-reward-voucher.png'].sha256, 'd9b9e7f0f1decc383410df693e6cbbacda789410e6d5b08d6f0ba9393fc4fbfa');
+    assert.equal(media['/component-previews/completed-periods-to-reward-voucher.mp4'].sha256, '25200dd95e9500be04a9ef21edacbc7cb485f75e8e7962ad17748c1244277225');
+    assert.equal(media['/component-previews/completed-periods-to-reward-voucher.png'].sha256, 'bce4a703e81e12e10a24d8b9e3b57231babcb4bc164f3d1be1e15552b3a7663a');
+    assert.equal(row.motionReview.previousMotionGap, 0.552);
+    assert.equal(row.motionReview.comparedFrames, 110);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 110);
+    assert.equal(row.motionReview.revisedMotionGap, 0.538);
+    assert.equal(row.note, "Checked tiles scale into place and stay solid during the collapse. The amount counts up as the voucher lands.");
   }
   {
     const row = reviews['bXG-bS0PpJY'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/fixed-voucher-over-scrolling-catalog/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 2);
+    assert.equal(row.motionReview.componentPeakFrame, 1);
     assert.equal(row.motionReview.referencePeakFrame, 2);
-    assert.equal(media['/component-previews/fixed-voucher-over-scrolling-catalog.mp4'].sha256, '95b78773078ddbf01d3ba9191acb7d5433b4fc9e99e3e59f459a0979abc51602');
-    assert.equal(media['/component-previews/fixed-voucher-over-scrolling-catalog.png'].sha256, '3a4ece4d6a58725ba602c7fdfc34650b9548b204852b53d5a5ede8671ea589b8');
+    assert.equal(media['/component-previews/fixed-voucher-over-scrolling-catalog.mp4'].sha256, '7f3bb88c6c5ceeb32f32278193bd7cdea2b18373a8a4c22dd30251d27c34d611');
+    assert.equal(media['/component-previews/fixed-voucher-over-scrolling-catalog.png'].sha256, '0f7d5c30a15e2d2ffa6570fc8e8cf4263921854b8ed4c80d2df8d32caa4f1aaa');
+    assert.equal(row.motionReview.previousMotionGap, 3.587);
+    assert.equal(row.motionReview.comparedFrames, 48);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 48);
+    assert.equal(row.motionReview.revisedMotionGap, 3.576);
+    assert.equal(row.note, "The catalogue starts quickly and drifts behind the lower voucher. Each product can carry a price and description.");
   }
   {
     const row = reviews['bXG-bS0PpJY'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/tool-purchase-pause-and-credit/');
@@ -96,7 +126,13 @@ test('verified previews use the reviewed encodes and film timing for product-nam
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 135);
     assert.equal(row.motionReview.referencePeakFrame, 135);
-    assert.equal(media['/component-previews/tool-purchase-pause-and-credit.mp4'].sha256, '0e1ef8eff540a9be07b91654e62d9d729b0f76d21db63e59f7e24371378c0940');
-    assert.equal(media['/component-previews/tool-purchase-pause-and-credit.png'].sha256, '55ce6184e5300cc65e2886dfa391eaa6a22362b475685e20a4916713d5a5f5f1');
+    assert.equal(media['/component-previews/tool-purchase-pause-and-credit.mp4'].sha256, 'e979db1f43aad0557f52f8e361065c5e5715d1ab78758b0b3b83f89d1f8c7176');
+    assert.equal(media['/component-previews/tool-purchase-pause-and-credit.png'].sha256, '2b3a88892a5787aaf298efcc4aec695407be96591985b0ef3473be531dc73723');
+    assert.equal(row.motionReview.previousMotionGap, 0.675);
+    assert.equal(row.motionReview.comparedFrames, 253);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 253);
+    assert.equal(row.motionReview.revisedMotionGap, 0.701);
+    assert.equal(row.note, "The selected tool enters a scan-line pause. The symbol clears before the voucher lands over the defocused page.");
   }
 });
