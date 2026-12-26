@@ -46,16 +46,16 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/chromatic-edge-wave/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 118);
+    assert.equal(row.motionReview.componentPeakFrame, 87);
     assert.equal(row.motionReview.referencePeakFrame, 11);
-    assert.equal(media['/component-previews/chromatic-edge-wave.mp4'].sha256, 'b047f8e82e7abd2bce06d7e48f01166797bdb2f711d0f793a026b3d31b2442c4');
-    assert.equal(media['/component-previews/chromatic-edge-wave.png'].sha256, '6d07bda37eba53d17e889217d713a023d377515e308585bf956f32fd654c797a');
-    assert.equal(row.motionReview.previousMotionGap, 2.569);
+    assert.equal(media['/component-previews/chromatic-edge-wave.mp4'].sha256, 'd8e953cf6ce17a2cf60ceeb2506a4e32601843b183dbf28827f2a23f1ea9b106');
+    assert.equal(media['/component-previews/chromatic-edge-wave.png'].sha256, 'ca4e365054316a635ff8552accf0958a23978372154192fd692a0d69cefae757');
+    assert.equal(row.motionReview.previousMotionGap, 3.583);
     assert.equal(row.motionReview.comparedFrames, 121);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.motionReview.deliveryFrames, 121);
-    assert.equal(row.motionReview.revisedMotionGap, 3.583);
-    assert.equal(row.note, "Rebuilt the corner lighting with separate edge strengths, a clear center and a warm transition to pink.");
+    assert.equal(row.motionReview.deliveryFrames, 157);
+    assert.equal(row.motionReview.revisedMotionGap, 2.6);
+    assert.equal(row.note, "Light travels from the upper left around a clear center, then sweeps into the lower right. The warm corner stays lit through the film cut at frame 120 and eases back to black over 36 additional frames.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/trading-day-dashboard-assembly/');

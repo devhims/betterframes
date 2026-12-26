@@ -2562,7 +2562,7 @@
         "end": 4.037366666666666,
         "name": "Chromatic Edge Wave",
         "decision": "Built",
-        "note": "Rebuilt the corner lighting with separate edge strengths, a clear center and a warm transition to pink.",
+        "note": "Light travels from the upper left around a clear center, then sweeps into the lower right. The warm corner stays lit through the film cut at frame 120 and eases back to black over 36 additional frames.",
         "preview": "/components/chromatic-edge-wave/",
         "pick": true,
         "editorialUse": "Frame an editorial title with shifting bands of colored light and an unobstructed dark center",
@@ -2574,12 +2574,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 53,
           "referencePeakFrame": 11,
-          "componentPeakFrame": 118,
+          "componentPeakFrame": 87,
           "baselineMotionGap": 3.894,
-          "previousMotionGap": 2.569,
-          "revisedMotionGap": 3.583,
-          "largestMotionGap": 20.9,
-          "deliveryFrames": 121
+          "previousMotionGap": 3.583,
+          "revisedMotionGap": 2.6,
+          "largestMotionGap": 19.6,
+          "deliveryFrames": 157
         }
       },
       {

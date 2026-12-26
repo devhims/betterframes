@@ -33480,12 +33480,12 @@
       ],
       "format": "canvas",
       "fps": 29.97002997002997,
-      "frames": 121,
+      "frames": 157,
       "posterFrame": 49,
-      "poster": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.6d07bda37eba53d17e88.png",
+      "poster": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.ca4e365054316a635ff8.png",
       "preview": "/components/chromatic-edge-wave/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.b047f8e82e7abd2bce06.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.d8e953cf6ce17a2cf60c.mp4",
       "useCases": [
         "Frame an editorial title with shifting bands of colored light and an unobstructed dark center"
       ]
