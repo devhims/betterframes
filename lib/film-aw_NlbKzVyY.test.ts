@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('aw_NlbKzVyY keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['aw_NlbKzVyY'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,35 @@ test('aw_NlbKzVyY keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing for canvas-pigment-reveal', () => {
+  {
+    const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/canvas-pigment-reveal/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 96);
+    assert.equal(row.motionReview.referencePeakFrame, 99);
+    assert.equal(media['/component-previews/canvas-pigment-reveal.mp4'].sha256, '49def8f5e342b7165866e9a453080875e08ad6217042c2ec00c1aef37f255d6a');
+    assert.equal(media['/component-previews/canvas-pigment-reveal.png'].sha256, 'd7e9d277298741145980e51a7b6dd30e09aff889adfa0231d1b7ef9328aeab64');
+  }
+  {
+    const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/design-direction-branches/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 369);
+    assert.equal(row.motionReview.referencePeakFrame, 369);
+    assert.equal(media['/component-previews/design-direction-branches.mp4'].sha256, '0d7f0bd4ed3c0b48f84e36af83c44b48b4e1aa62e6713010c317dd166c64f1bd');
+    assert.equal(media['/component-previews/design-direction-branches.png'].sha256, '5e9c731f32b1785f680d6d480776ade170219ca669764fc10535cf4824b32e50');
+  }
+  {
+    const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/template-shelf-extraction/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 113);
+    assert.equal(row.motionReview.referencePeakFrame, 113);
+    assert.equal(media['/component-previews/template-shelf-extraction.mp4'].sha256, '091dc22c9d76a7dea34bccbb9b9bb1ec33c03511cd0a27ff9c9b75f66e596705');
+    assert.equal(media['/component-previews/template-shelf-extraction.png'].sha256, '0aff6823be1b7ccd782150fc5600651a80eb0f0a9965504304e61549538dffff');
   }
 });

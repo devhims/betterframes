@@ -2561,8 +2561,8 @@
         "start": 0.0,
         "end": 4.5,
         "name": "Canvas Pigment Reveal",
-        "decision": "Needs refinement",
-        "note": "Multiple wet-edged islands join across the outgoing title as the paper moves past the edge of the frame. The preview shows the previous version. Check the new render against film frame 99 and its neighbors before release.",
+        "decision": "Built",
+        "note": "A landscape surrounds the easel as pigment spreads across the paper. The Canvas and WebGPU paths use the same seeds, grain and wet edge.",
         "preview": "/components/canvas-pigment-reveal/",
         "pick": true,
         "editorialUse": "Introduce a collection on paper, then bloom through it into a full-frame field photograph",
@@ -2572,13 +2572,13 @@
           "sourceEndFrame": 107,
           "comparedFrames": 108,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 99,
+          "largestChangeDifferenceFrame": 95,
           "referencePeakFrame": 99,
-          "componentPeakFrame": 78,
+          "componentPeakFrame": 96,
           "baselineMotionGap": 3.44,
-          "previousMotionGap": 2.886,
-          "revisedMotionGap": 2.882,
-          "largestMotionGap": 10.5
+          "previousMotionGap": 2.882,
+          "revisedMotionGap": 1.936,
+          "largestMotionGap": 15.6
         }
       },
       {
@@ -2600,8 +2600,8 @@
         "start": 15.0,
         "end": 30.75,
         "name": "Design Direction Branches",
-        "decision": "Needs refinement",
-        "note": "The first choice recenters, changes into a new design and becomes the parent of a vertical layout stack. The preview shows the previous version. Check the new render against film frame 730 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The project fans into alternate directions before the chosen design fills the view. The final transition lands at frame 369.",
         "preview": "/components/design-direction-branches/",
         "pick": true,
         "editorialUse": "Show a client choosing a visual direction, then picking its editorial layout",
@@ -2611,13 +2611,13 @@
           "sourceEndFrame": 737,
           "comparedFrames": 378,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 370,
+          "largestChangeDifferenceFrame": 375,
           "referencePeakFrame": 369,
-          "componentPeakFrame": 368,
+          "componentPeakFrame": 369,
           "baselineMotionGap": 4.36,
-          "previousMotionGap": 4.061,
-          "revisedMotionGap": 3.974,
-          "largestMotionGap": 40.3
+          "previousMotionGap": 3.974,
+          "revisedMotionGap": 3.983,
+          "largestMotionGap": 20.9
         }
       },
       {
@@ -2631,8 +2631,8 @@
         "start": 33.833333333333336,
         "end": 39.0,
         "name": "Template Shelf Extraction",
-        "decision": "Needs refinement",
-        "note": "The two-column shelf scrolls to a template. The pointer carries its duplicate onto the canvas before the final push. The preview shows the previous version. Check the new render against film frame 835 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The moving template grid narrows to the chosen project. The selected image takes over at frame 113.",
         "preview": "/components/template-shelf-extraction/",
         "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
         "closestMatch": "Thumbnail to Fullscreen Transition",
@@ -2641,13 +2641,13 @@
           "sourceEndFrame": 935,
           "comparedFrames": 124,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 23,
+          "largestChangeDifferenceFrame": 13,
           "referencePeakFrame": 113,
-          "componentPeakFrame": 116,
+          "componentPeakFrame": 113,
           "baselineMotionGap": 8.636,
-          "previousMotionGap": 8.334,
-          "revisedMotionGap": 8.113,
-          "largestMotionGap": 27.0
+          "previousMotionGap": 8.113,
+          "revisedMotionGap": 7.142,
+          "largestMotionGap": 20.3
         }
       },
       {
