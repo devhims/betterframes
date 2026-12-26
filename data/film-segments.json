@@ -2747,11 +2747,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 137,
           "referencePeakFrame": 137,
-          "componentPeakFrame": 141,
+          "componentPeakFrame": 139,
           "baselineMotionGap": 4.193,
           "previousMotionGap": 3.175,
-          "revisedMotionGap": 3.308,
-          "largestMotionGap": 17.7
+          "revisedMotionGap": 3.175,
+          "largestMotionGap": 22.7
         }
       },
       {
@@ -2767,7 +2767,7 @@
         "end": 57.06666666666667,
         "name": "Mode Chip to Workspace",
         "decision": "Needs refinement",
-        "note": "A short mark expands to the benefit, changes to the chosen mode and turns edge-on before the workspace unfolds. The preview shows the previous version. Check the new render against film frame 1649 and its neighbors before release.",
+        "note": "A short mark expands to the benefit, changes to the chosen mode and turns edge-on before the workspace unfolds. The preview shows the previous version. Check the new render against film frame 1648 and its neighbors before release.",
         "preview": "/components/mode-chip-to-workspace/",
         "editorialUse": "Turn a compact editing mode into the full product workspace with the correct greeting",
         "closestMatch": "Badge to Search Caret",
@@ -2776,13 +2776,13 @@
           "sourceEndFrame": 1711,
           "comparedFrames": 161,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 98,
+          "largestChangeDifferenceFrame": 97,
           "referencePeakFrame": 96,
           "componentPeakFrame": 96,
           "baselineMotionGap": 1.066,
           "previousMotionGap": 0.677,
-          "revisedMotionGap": 0.69,
-          "largestMotionGap": 5.7
+          "revisedMotionGap": 0.677,
+          "largestMotionGap": 7.3
         }
       },
       {
