@@ -14928,7 +14928,7 @@
     "name": "Traveling Highlight Status Phrases",
     "type": "Status type",
     "category": "Kinetic Typography",
-    "description": "A moving band of dark ink passes across each phrase. One stage travels off to the right while the next arrives from the left.",
+    "description": "A moving band of dark ink passes across each phrase. A soft moving mask clears the old phrase and reveals its replacement from the left.",
     "tags": [
       "status type",
       "launch film",

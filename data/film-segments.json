@@ -2601,8 +2601,8 @@
         "start": 19.133333333333333,
         "end": 23.7,
         "name": "Traveling Highlight Status Phrases",
-        "decision": "Needs refinement",
-        "note": "A moving band of dark ink passes across each phrase. One stage travels off to the right while the next arrives from the left. The preview shows the previous version. Check the new render against film frame 627 and its neighbors before release.",
+        "decision": "Built",
+        "note": "A soft moving mask separates consecutive phrases as the highlight sweeps across them. The following report is outside this component.",
         "preview": "/components/traveling-highlight-status-phrases/",
         "pick": true,
         "editorialUse": "Show changing work stages while an analysis is running",
@@ -2612,21 +2612,21 @@
           "sourceEndFrame": 710,
           "comparedFrames": 137,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 53,
+          "largestChangeDifferenceFrame": 136,
           "referencePeakFrame": 136,
-          "componentPeakFrame": 53,
+          "componentPeakFrame": 72,
           "baselineMotionGap": 0.441,
           "previousMotionGap": 0.42,
-          "revisedMotionGap": 0.42,
-          "largestMotionGap": 2.1
+          "revisedMotionGap": 0.055,
+          "largestMotionGap": 0.4
         }
       },
       {
         "start": 23.7,
         "end": 28.033333333333335,
         "name": "Assumptions to Scenario Lines",
-        "decision": "Needs refinement",
-        "note": "The assumptions scroll away to reveal the plot. Colored scenarios draw separately against the same axes, with each label tied to its series. The preview shows the previous version. Check the new render against film frame 737 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Assumptions scroll into a chart with editable scales and a separate stroke for each series. The scroll peaks within two frames of the source.",
         "preview": "/components/assumptions-to-scenario-lines/",
         "pick": true,
         "editorialUse": "Reveal how multiple simulations diverge over a shared set of periods",
@@ -2636,13 +2636,13 @@
           "sourceEndFrame": 840,
           "comparedFrames": 130,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 26,
+          "largestChangeDifferenceFrame": 29,
           "referencePeakFrame": 30,
-          "componentPeakFrame": 29,
+          "componentPeakFrame": 32,
           "baselineMotionGap": 2.071,
-          "previousMotionGap": 2.374,
-          "revisedMotionGap": 2.051,
-          "largestMotionGap": 11.5
+          "previousMotionGap": 2.051,
+          "revisedMotionGap": 1.804,
+          "largestMotionGap": 18.1
         }
       },
       {
@@ -2728,8 +2728,8 @@
         "start": 70.46666666666667,
         "end": 75.26666666666667,
         "name": "Selected Sentence to Follow Up",
-        "decision": "Needs refinement",
-        "note": "The selection grows across one sentence. A contextual action attaches that same sentence to a follow-up field before the new question is entered. The preview shows the previous version. Check the new render against film frame 2146 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selection now stays on the report as the view moves closer. The excerpt carries into the composer without losing the surrounding lines.",
         "preview": "/components/selected-sentence-to-follow-up/",
         "pick": true,
         "editorialUse": "Ask a question about the exact sentence selected in a draft",
@@ -2741,11 +2741,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 32,
           "referencePeakFrame": 32,
-          "componentPeakFrame": 69,
+          "componentPeakFrame": 26,
           "baselineMotionGap": 2.665,
-          "previousMotionGap": 2.63,
-          "revisedMotionGap": 2.617,
-          "largestMotionGap": 17.8
+          "previousMotionGap": 2.617,
+          "revisedMotionGap": 2.419,
+          "largestMotionGap": 16.1
         }
       },
       {
@@ -2760,8 +2760,8 @@
         "start": 77.2,
         "end": 81.03333333333333,
         "name": "Message Color Cycle and Reply",
-        "decision": "Needs refinement",
-        "note": "The same question stays readable as the bubble cycles through swatches. The final choice anchors the bubble above the answer associated with that swatch. The preview shows the previous version. Check the new render against film frame 2375 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Seven fills advance through the question. The reply enters on frame 58, with six actions visible by frame 74. The wrapping follows the supplied text.",
         "preview": "/components/message-color-cycle-and-reply/",
         "editorialUse": "Show one message in several colors and reveal the reply for the chosen color",
         "closestMatch": "One Message Across Deck Themes",
@@ -2770,13 +2770,13 @@
           "sourceEndFrame": 2430,
           "comparedFrames": 115,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 59,
+          "largestChangeDifferenceFrame": 61,
           "referencePeakFrame": 59,
           "componentPeakFrame": 60,
           "baselineMotionGap": 0.626,
-          "previousMotionGap": 0.281,
-          "revisedMotionGap": 0.239,
-          "largestMotionGap": 2.5
+          "previousMotionGap": 0.239,
+          "revisedMotionGap": 0.29,
+          "largestMotionGap": 2.4
         }
       },
       {

@@ -33482,10 +33482,10 @@
       "fps": 30,
       "frames": 130,
       "posterFrame": 110,
-      "poster": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.aceea1834b1db5d1aeb5.png",
+      "poster": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.d08d5e85a32838452a21.png",
       "preview": "/components/assumptions-to-scenario-lines/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.1f85315bf24e274bff3c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.b04ed3d1105aa3625c08.mp4",
       "useCases": [
         "Reveal how multiple simulations diverge over a shared set of periods"
       ]
@@ -33608,10 +33608,10 @@
       "fps": 30,
       "frames": 115,
       "posterFrame": 90,
-      "poster": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.490a25b52ee4209fb0cf.png",
+      "poster": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.92e3fae1c5242dcd344a.png",
       "preview": "/components/message-color-cycle-and-reply/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.67f6275b4caaa1edc91c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.1c2c69ae1bf9c88a1aad.mp4",
       "useCases": [
         "Show one message in several colors and reveal the reply for the chosen color"
       ]
@@ -33672,10 +33672,10 @@
       "fps": 30,
       "frames": 144,
       "posterFrame": 109,
-      "poster": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.4da1789bc691a78139fa.png",
+      "poster": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.9724872b41f9cabf2e92.png",
       "preview": "/components/selected-sentence-to-follow-up/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.51351bdd7347d1ee5f80.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.05047ff8435b08ecfbd1.mp4",
       "useCases": [
         "Ask a question about the exact sentence selected in a draft"
       ]
@@ -33685,7 +33685,7 @@
       "name": "Traveling Highlight Status Phrases",
       "type": "Status type",
       "category": "Kinetic Typography",
-      "description": "A moving band of dark ink passes across each phrase. One stage travels off to the right while the next arrives from the left.",
+      "description": "A moving band of dark ink passes across each phrase. A soft moving mask clears the old phrase and reveals its replacement from the left.",
       "tags": [
         "status type",
         "launch film",
@@ -33735,10 +33735,10 @@
       "fps": 30,
       "frames": 137,
       "posterFrame": 79,
-      "poster": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.56e965f3188d4f058c36.png",
+      "poster": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.b908e99014356ae1bd05.png",
       "preview": "/components/traveling-highlight-status-phrases/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.3a0dd0ea419d3fc34af6.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.63d8fb5ca7b7d6dd77d7.mp4",
       "useCases": [
         "Show changing work stages while an analysis is running"
       ]
