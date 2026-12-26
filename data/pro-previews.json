@@ -14739,7 +14739,7 @@
     "name": "Prismatic Study Margins",
     "type": "Animated background",
     "category": "Backgrounds",
-    "description": "Soft spectral shapes drift in the corners of a bright field. A wide clear center leaves room for chapter type and tall lesson windows.",
+    "description": "A long green sweep passes through the left edge while amber ribbons tilt on the right over a 789-frame cycle. A wide clear center leaves room for chapter type and tall lesson windows.",
     "tags": [
       "prismatic border",
       "study background",
@@ -14788,7 +14788,7 @@
     ],
     "format": "canvas",
     "fps": 30,
-    "frames": 180,
+    "frames": 789,
     "posterFrame": 67,
     "poster": "/component-previews/prismatic-study-margins.png",
     "preview": "/components/prismatic-study-margins/",

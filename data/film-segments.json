@@ -2618,22 +2618,22 @@
         "end": 31.433333333333334,
         "name": "Prismatic Study Margins",
         "decision": "Built",
-        "note": "A six-second cycle carries the refracted green and amber edges through the worksheet. Both exposed margins were compared through the 789-frame interval. The long green sweep repeats sooner than in the film.",
+        "note": "The full 789-frame shot now carries a single green sweep across the left margin from frame 386 through 583. Amber refractions travel independently on the right, then ease back into the loop.",
         "preview": "/components/prismatic-study-margins/",
         "editorialUse": "Carry a lesson title and a high-density worked example against a consistent animated field",
         "closestMatch": "Defocused Color Pools",
         "motionReview": {
           "sourceStartFrame": 154,
           "sourceEndFrame": 942,
-          "comparedFrames": 180,
-          "loopFrames": 609,
+          "comparedFrames": 789,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 59,
           "referencePeakFrame": 59,
-          "componentPeakFrame": 60,
+          "componentPeakFrame": 781,
           "baselineMotionGap": 0.668,
-          "previousMotionGap": 0.658,
-          "revisedMotionGap": 0.654,
-          "largestMotionGap": 55.2
+          "previousMotionGap": 0.654,
+          "revisedMotionGap": 0.645,
+          "largestMotionGap": 55.3
         }
       },
       {
