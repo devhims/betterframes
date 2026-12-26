@@ -2593,7 +2593,7 @@
         "end": 13.26325,
         "name": "Photo Choice to Exposure",
         "decision": "Built",
-        "note": "The proposed photographs move back into the editor and the chosen picture expands into the exposure tool. The supplied image remains editable.",
+        "note": "Adjusted the selected crop and slider travel, clearing the control as the confirmation arrives.",
         "preview": "/components/photo-choice-to-exposure/",
         "pick": true,
         "editorialUse": "Compare two grades of a portrait and brighten the one selected",
@@ -2607,9 +2607,10 @@
           "referencePeakFrame": 6,
           "componentPeakFrame": 6,
           "baselineMotionGap": 6.2,
-          "previousMotionGap": 5.469,
-          "revisedMotionGap": 2.541,
-          "largestMotionGap": 16.1
+          "previousMotionGap": 2.541,
+          "revisedMotionGap": 2.425,
+          "largestMotionGap": 10.8,
+          "deliveryFrames": 69
         }
       },
       {
@@ -2639,7 +2640,7 @@
         "end": 35.660624999999996,
         "name": "Two-Pass Poster Revision",
         "decision": "Built",
-        "note": "The caption changes before the picture. A red flash marks the second edit on frame 175. The new project is visible through the pullback.",
+        "note": "Changed the headline scale, photo push-in, flash timing and confirmation size.",
         "preview": "/components/two-pass-poster-revision/",
         "pick": true,
         "editorialUse": "Demonstrate revising the copy and hero image of an event poster independently",
@@ -2653,9 +2654,10 @@
           "referencePeakFrame": 175,
           "componentPeakFrame": 102,
           "baselineMotionGap": 2.711,
-          "previousMotionGap": 2.377,
-          "revisedMotionGap": 1.506,
-          "largestMotionGap": 19.4
+          "previousMotionGap": 1.506,
+          "revisedMotionGap": 1.497,
+          "largestMotionGap": 19.4,
+          "deliveryFrames": 214
         }
       },
       {
@@ -2677,7 +2679,7 @@
         "end": 47.422374999999995,
         "name": "Document Merge Tray",
         "decision": "Built",
-        "note": "The selected files move into the tray before the combined document appears. The editor chrome and preview pages are illustrative.",
+        "note": "Adjusted the sheet lift and camera, keeping the complete reordered tray visible through the last frame.",
         "preview": "/components/document-merge-tray/",
         "pick": true,
         "editorialUse": "Gather application pages and move the portfolio ahead of the reference letters",
@@ -2687,13 +2689,14 @@
           "sourceEndFrame": 1136,
           "comparedFrames": 114,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 38,
+          "largestChangeDifferenceFrame": 104,
           "referencePeakFrame": 84,
-          "componentPeakFrame": 97,
+          "componentPeakFrame": 85,
           "baselineMotionGap": 2.349,
-          "previousMotionGap": 2.245,
-          "revisedMotionGap": 1.658,
-          "largestMotionGap": 7.3
+          "previousMotionGap": 1.658,
+          "revisedMotionGap": 2.663,
+          "largestMotionGap": 12.4,
+          "deliveryFrames": 114
         }
       },
       {
@@ -2701,7 +2704,7 @@
         "end": 53.803749999999994,
         "name": "Inline Letter Edit",
         "decision": "Built",
-        "note": "The initial sheet opens into a two-part heading, inline controls and a revised letter. The example uses different type and copy.",
+        "note": "Matched the formatting toolbar entrance and spread the letter pages during the pullback.",
         "preview": "/components/inline-letter-edit/",
         "editorialUse": "Personalize a form letter while retaining its typesetting and surrounding pages",
         "closestMatch": "Inline Calendar Popover",
@@ -2714,9 +2717,10 @@
           "referencePeakFrame": 117,
           "componentPeakFrame": 117,
           "baselineMotionGap": 4.507,
-          "previousMotionGap": 3.61,
-          "revisedMotionGap": 3.178,
-          "largestMotionGap": 22.9
+          "previousMotionGap": 3.178,
+          "revisedMotionGap": 3.162,
+          "largestMotionGap": 21.2,
+          "deliveryFrames": 153
         }
       },
       {
