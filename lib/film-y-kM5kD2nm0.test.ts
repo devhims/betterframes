@@ -50,6 +50,7 @@ test('verified previews use the reviewed encodes and film timing for role-badges
     assert.equal(row.motionReview.referencePeakFrame, 36);
     assert.equal(media['/component-previews/role-badges-to-team-title.mp4'].sha256, '240d76ac0f3819c024586d5d0b476190e0e9f2640f7aafd48563e2ceede4d02b');
     assert.equal(media['/component-previews/role-badges-to-team-title.png'].sha256, '86e1b688c7ea799a98f4384d1dc3cf49370a5f2254d41fa5f6da6a30639b8712');
+    assert.equal(row.note, "The badges collect above the team title. Replacement title colors adapt to the landing background.");
   }
   {
     const row = reviews['y-kM5kD2nm0'].segments.find(r => 'preview' in r && r.preview === '/components/transcript-to-reviewed-notes/');
@@ -84,7 +85,8 @@ test('verified previews use the reviewed encodes and film timing for role-badges
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 14);
     assert.equal(row.motionReview.referencePeakFrame, 16);
-    assert.equal(media['/component-previews/group-invite-to-member-stack.mp4'].sha256, 'e2d60a41e82b4d18e028870a2ecddf0e72b7f02fa23eee8905d75f2e550d7a30');
-    assert.equal(media['/component-previews/group-invite-to-member-stack.png'].sha256, '38069533c66c81db1e0513350e502a173dc0dc93d1947550dcc693a163ce9397');
+    assert.equal(media['/component-previews/group-invite-to-member-stack.mp4'].sha256, 'b8fcd01cad11d015641f4bc666e0c6166f4502e407eb3e66d443df8d94404aa6');
+    assert.equal(media['/component-previews/group-invite-to-member-stack.png'].sha256, 'a76a5c7b86147fc5c9f596141393b67d95fd042b4d2974a833e844e669d406ad');
+    assert.equal(row.note, "The invite target and overflow control stay within the document during the zoom into the member list.");
   }
 });

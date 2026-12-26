@@ -2569,7 +2569,7 @@
         "end": 4.466666666666667,
         "name": "Role Badges to Team Title",
         "decision": "Built",
-        "note": "Five sample badges lift as the two-line headline enters at frame 35. The underline follows the final word.",
+        "note": "The badges collect above the team title. Replacement title colors adapt to the landing background.",
         "preview": "/components/role-badges-to-team-title/",
         "editorialUse": "Introduce a crew of distinct specialists before revealing its promise",
         "closestMatch": "Employee Role Photo Reveal",
@@ -2582,7 +2582,7 @@
           "referencePeakFrame": 36,
           "componentPeakFrame": 35,
           "baselineMotionGap": 0.657,
-          "previousMotionGap": 0.539,
+          "previousMotionGap": 0.537,
           "revisedMotionGap": 0.537,
           "largestMotionGap": 11.9
         }
@@ -2744,7 +2744,7 @@
         "end": 64.4,
         "name": "Group Invite to Member Stack",
         "decision": "Built",
-        "note": "The view moves from the report to the share control. The group resolves to a row of member initials after the invite.",
+        "note": "The invite target and overflow control stay within the document during the zoom into the member list.",
         "preview": "/components/group-invite-to-member-stack/",
         "editorialUse": "Invite field reviewers and verify who now has access to the report",
         "closestMatch": "Collaborator Avatar Overflow",
@@ -2757,7 +2757,7 @@
           "referencePeakFrame": 16,
           "componentPeakFrame": 14,
           "baselineMotionGap": 1.394,
-          "previousMotionGap": 1.311,
+          "previousMotionGap": 0.576,
           "revisedMotionGap": 0.576,
           "largestMotionGap": 4.9
         }
