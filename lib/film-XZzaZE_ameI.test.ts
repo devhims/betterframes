@@ -48,9 +48,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 75);
     assert.equal(row.motionReview.referencePeakFrame, 101);
-    assert.equal(media['/component-previews/wallpaper-rail-through-phone.mp4'].sha256, '618065a6d334ae36f9fd00af555ae015a62d8c30fffae090fe5906e200770d53');
-    assert.equal(media['/component-previews/wallpaper-rail-through-phone.png'].sha256, '7b8b83b0df98cff7d073e8701c2299aa32354973221a13969303c682ddf651a7');
-    assert.equal(row.note, "The rail tracks the phone wallpaper. A local shade behind the title and shortcuts preserves the image through the swipe.");
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.mp4'].sha256, 'de6906912dc860d3c33cfbe6875e2764f34fa9a1e69ba83229d0d569dff8bbf6');
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.png'].sha256, '239b0cb93f799e05df5c5a869d086ff120c4248f7fca29c8212d39afe24b1b87');
+    assert.equal(row.motionReview.previousMotionGap, 2.449);
+    assert.equal(row.motionReview.comparedFrames, 127);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 127);
+    assert.equal(row.motionReview.revisedMotionGap, 2.821);
+    assert.equal(row.note, "Raised backdrop resolution, softened the wallpaper wash and aligned the rail with the handset.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/weather-chip-to-forecast/');
@@ -58,8 +63,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 91);
     assert.equal(row.motionReview.referencePeakFrame, 91);
-    assert.equal(media['/component-previews/weather-chip-to-forecast.mp4'].sha256, '68390fd6c5bf0b4df6ca566e3bd2e8715c608ae8cae13f26cec8b3d6f4dc1a8d');
-    assert.equal(media['/component-previews/weather-chip-to-forecast.png'].sha256, 'c98878147f749222ae8f8905c4403de0baf71671d3cf30035f99d6fc4a55bc17');
+    assert.equal(media['/component-previews/weather-chip-to-forecast.mp4'].sha256, '60bcf57543b93f2b61fd59e436776fb396598a5efeb9a71ff523e6aee19e39a6');
+    assert.equal(media['/component-previews/weather-chip-to-forecast.png'].sha256, '870ca3d01d96bb6b3655b6900ecf2fdc44091343bb504ddfecdd41a93110ae5a');
+    assert.equal(row.motionReview.previousMotionGap, 0.703);
+    assert.equal(row.motionReview.comparedFrames, 105);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 105);
+    assert.equal(row.motionReview.revisedMotionGap, 0.781);
+    assert.equal(row.note, "Restored navigation controls and adjusted forecast typography and opening timing.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/floating-answer-to-itinerary/');
@@ -67,8 +78,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 222);
     assert.equal(row.motionReview.referencePeakFrame, 222);
-    assert.equal(media['/component-previews/floating-answer-to-itinerary.mp4'].sha256, 'b33c65a673dfe5adfaf36aa1da3d57104950fc9accdead6bf4167262af76b5ee');
+    assert.equal(media['/component-previews/floating-answer-to-itinerary.mp4'].sha256, '03e85e8ed1f523f260a03406f1bdc70ff5b41fa5d2eb280d500647cc3ed44679');
     assert.equal(media['/component-previews/floating-answer-to-itinerary.png'].sha256, 'e2830845ba30dab6293b86ebf4755dc3c2f14958f4f9c881f45eaa85692c362a');
+    assert.equal(row.motionReview.previousMotionGap, 0.501);
+    assert.equal(row.motionReview.comparedFrames, 286);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 286);
+    assert.equal(row.motionReview.revisedMotionGap, 0.49);
+    assert.equal(row.note, "Adjusted question typing and restored the composer and handset controls.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/tab-list-grid-and-history/');
@@ -76,7 +93,13 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 114);
     assert.equal(row.motionReview.referencePeakFrame, 114);
-    assert.equal(media['/component-previews/tab-list-grid-and-history.mp4'].sha256, 'c77bf82d3869f178f5230ca8f502b1ae3959f32189583c390bf5c10c102e916d');
+    assert.equal(media['/component-previews/tab-list-grid-and-history.mp4'].sha256, '6bc21ea4445ee20e72f24b75d494886ed4322fc654fa78c5c760c3ed9d489b1a');
     assert.equal(media['/component-previews/tab-list-grid-and-history.png'].sha256, '424453f557a15e51e3f7897482cba835c08f38b7dee21404fadc2474671d90df');
+    assert.equal(row.motionReview.previousMotionGap, 0.95);
+    assert.equal(row.motionReview.comparedFrames, 116);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 116);
+    assert.equal(row.motionReview.revisedMotionGap, 0.87);
+    assert.equal(row.note, "Retimed the transitions to the grid and history, with the toolbar visible during the tap.");
   }
 });
