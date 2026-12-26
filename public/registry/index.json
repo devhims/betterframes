@@ -33608,10 +33608,10 @@
       "fps": 30,
       "frames": 115,
       "posterFrame": 90,
-      "poster": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.92e3fae1c5242dcd344a.png",
+      "poster": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.a54ca5556951b3425b40.png",
       "preview": "/components/message-color-cycle-and-reply/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.1c2c69ae1bf9c88a1aad.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.77b4362cba21cee7ff6e.mp4",
       "useCases": [
         "Show one message in several colors and reveal the reply for the chosen color"
       ]

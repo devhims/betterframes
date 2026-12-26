@@ -85,9 +85,11 @@ test('verified previews use the reviewed encodes and film timing for traveling-h
     const row = reviews['boJG84Jcf-4'].segments.find(r => 'preview' in r && r.preview === '/components/message-color-cycle-and-reply/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 60);
+    assert.equal(row.motionReview.componentPeakFrame, 59);
     assert.equal(row.motionReview.referencePeakFrame, 59);
-    assert.equal(media['/component-previews/message-color-cycle-and-reply.mp4'].sha256, '1c2c69ae1bf9c88a1aad0ffad6092883904cecde4f3019e1beff05918bfb4859');
-    assert.equal(media['/component-previews/message-color-cycle-and-reply.png'].sha256, '92e3fae1c5242dcd344ad4008461ff8add914bc12a150a353f2956620b3d1698');
+    assert.equal(media['/component-previews/message-color-cycle-and-reply.mp4'].sha256, '77b4362cba21cee7ff6e9ea4e86a74d7bc5036cecd0381301c5367c32a858f86');
+    assert.equal(media['/component-previews/message-color-cycle-and-reply.png'].sha256, 'a54ca5556951b3425b40ce6268c7aa66d054abd700ce54c785d6bb6d53d83271');
+    assert.ok(row.motionReview.revisedMotionGap < 0.239);
+    assert.equal(row.note, "The question changes color in steps. The reply opens at frame 58, with the strongest layout change on frame 59. Longer replies reflow within the column.");
   }
 });

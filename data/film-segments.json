@@ -2761,7 +2761,7 @@
         "end": 81.03333333333333,
         "name": "Message Color Cycle and Reply",
         "decision": "Built",
-        "note": "Seven fills advance through the question. The reply enters on frame 58, with six actions visible by frame 74. The wrapping follows the supplied text.",
+        "note": "The question changes color in steps. The reply opens at frame 58, with the strongest layout change on frame 59. Longer replies reflow within the column.",
         "preview": "/components/message-color-cycle-and-reply/",
         "editorialUse": "Show one message in several colors and reveal the reply for the chosen color",
         "closestMatch": "One Message Across Deck Themes",
@@ -2770,13 +2770,13 @@
           "sourceEndFrame": 2430,
           "comparedFrames": 115,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 61,
+          "largestChangeDifferenceFrame": 63,
           "referencePeakFrame": 59,
-          "componentPeakFrame": 60,
+          "componentPeakFrame": 59,
           "baselineMotionGap": 0.626,
-          "previousMotionGap": 0.239,
-          "revisedMotionGap": 0.29,
-          "largestMotionGap": 2.4
+          "previousMotionGap": 0.29,
+          "revisedMotionGap": 0.054,
+          "largestMotionGap": 0.7
         }
       },
       {
