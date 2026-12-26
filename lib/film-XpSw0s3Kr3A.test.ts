@@ -77,6 +77,7 @@ test('verified previews use the reviewed encodes and film timing for wire-digits
     assert.equal(row.motionReview.referencePeakFrame, 126);
     assert.equal(media['/component-previews/night-surface-to-deeper-black.mp4'].sha256, 'a9865c5b5d45d7abd4493f11215be51c698e7a49808743f1705aafdfadee4291');
     assert.equal(media['/component-previews/night-surface-to-deeper-black.png'].sha256, '6ec0d47d98510e92fe2266fbda62ba4aae5fd26d67f972c4afc60d195dd58967');
+    assert.equal(row.note, "The settings surface dims into the darker display. The mode label responds to the mixed switch color.");
   }
   {
     const row = reviews['XpSw0s3Kr3A'].segments.find(r => 'preview' in r && r.preview === '/components/analysis-budget-to-activity-badge/');

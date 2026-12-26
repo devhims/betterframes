@@ -2674,7 +2674,7 @@
         "end": 39.2,
         "name": "Night Surface to Deeper Black",
         "decision": "Built",
-        "note": "The two controls retain independent states. The dark surface gives way to the patterned settings display, then the home view.",
+        "note": "The settings surface dims into the darker display. The mode label responds to the mixed switch color.",
         "preview": "/components/night-surface-to-deeper-black/",
         "pick": true,
         "editorialUse": "Demonstrate a second darkness setting on an already dark instrument",
@@ -2688,7 +2688,7 @@
           "referencePeakFrame": 126,
           "componentPeakFrame": 123,
           "baselineMotionGap": 4.247,
-          "previousMotionGap": 1.435,
+          "previousMotionGap": 0.646,
           "revisedMotionGap": 0.646,
           "largestMotionGap": 4.6
         }
