@@ -48,13 +48,16 @@ test('verified previews use the reviewed encodes and film timing for daylight-tw
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 26);
     assert.equal(row.motionReview.referencePeakFrame, 50);
-    assert.equal(media['/component-previews/daylight-two-color-haze.mp4'].sha256, 'ecc5f39dece0f1ad8558697e261b89376dd6c26aad4438e416836564a9a45786');
+    assert.equal(media['/component-previews/daylight-two-color-haze.mp4'].sha256, '3a2f0e3992c2f088880a15ca7fdf7d51885653cf9ecafa0131d975290c341ee3');
     assert.equal(media['/component-previews/daylight-two-color-haze.png'].sha256, '0ff77cd5de6a896cc4f564da0077000b7e51277f5e4fc6f1a68349a210112ab0');
     assert.ok(row.motionReview.revisedMotionGap < 2.767);
     assert.ok(row.motionReview.revisedMotionGap < 2.633);
+    assert.equal(row.motionReview.previousMotionGap, 2.609);
     assert.equal(row.motionReview.comparedFrames, 195);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "Watch the blue and rose pools contract under the opening, then separate at frame 26. The light follows a second arc after the 195-frame shot and completes a continuous 388-frame cycle.");
+    assert.equal(row.motionReview.deliveryFrames, 388);
+    assert.equal(row.motionReview.revisedMotionGap, 2.609);
+    assert.equal(row.note, "Complete the full 388-frame light path after the 195-frame shot, with independent warm and cool pools.");
   }
   {
     const row = reviews['bkC265GDMKw'].segments.find(r => 'preview' in r && r.preview === '/components/split-photo-word-to-pill/');
