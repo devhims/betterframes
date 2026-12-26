@@ -2553,5 +2553,231 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "sFP0JFVk6vs": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.84,
+        "name": "Introductory phrase and deck title",
+        "decision": "Reuse",
+        "note": "Selected Verb Headline supplies a selected phrase within a headline. Its replacement can be supplied as the deck title.",
+        "preview": "https://media.betterframes.dev/component-previews/selected-verb-headline.846e8756ba1e9ca07306.mp4"
+      },
+      {
+        "start": 0.12,
+        "end": 3.32,
+        "name": "Drifting purple light",
+        "decision": "Reuse",
+        "note": "Defocused Color Pools supplies a soft independent background for the title and later cards.",
+        "preview": "https://media.betterframes.dev/component-previews/defocused-color-pools.2199642e444b67117374.mp4"
+      },
+      {
+        "start": 2.84,
+        "end": 4.16,
+        "name": "Rapid slide strip",
+        "decision": "Reuse",
+        "note": "Diagonal Media Gallery covers the movement through designed pages before the close-up.",
+        "preview": "/components/diagonal-media-gallery/"
+      },
+      {
+        "start": 4.16,
+        "end": 7.04,
+        "name": "Selection to Bold Toolbar",
+        "decision": "Built",
+        "note": "Adjusted the opening drift, held the selection after bolding and accelerated the exit over the cropped paragraph.",
+        "preview": "/components/selection-to-bold-toolbar/",
+        "editorialUse": "Demonstrate changing a quote’s weight while preserving its selection and baseline",
+        "closestMatch": "Inline Letter Edit",
+        "motionReview": {
+          "sourceStartFrame": 104,
+          "sourceEndFrame": 175,
+          "comparedFrames": 72,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 40,
+          "referencePeakFrame": 40,
+          "componentPeakFrame": 2,
+          "baselineMotionGap": 2.369,
+          "previousMotionGap": 1.777,
+          "revisedMotionGap": 1.294,
+          "largestMotionGap": 9.7,
+          "deliveryFrames": 72
+        }
+      },
+      {
+        "start": 7.04,
+        "end": 10.32,
+        "name": "Brand Swatch Coordinate Grid",
+        "decision": "Built",
+        "note": "Assigned coordinate-free colors to distinct cells, derived the arcs from the palette and increased code contrast.",
+        "preview": "/components/brand-swatch-coordinate-grid/",
+        "pick": true,
+        "editorialUse": "Reveal a fashion label’s palette at selected positions on a transparent grid",
+        "closestMatch": "Research Feature Card Grid",
+        "motionReview": {
+          "sourceStartFrame": 176,
+          "sourceEndFrame": 257,
+          "comparedFrames": 82,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 4,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 4,
+          "baselineMotionGap": 4.341,
+          "previousMotionGap": 2.213,
+          "revisedMotionGap": 2.449,
+          "largestMotionGap": 31.1,
+          "deliveryFrames": 82
+        }
+      },
+      {
+        "start": 7.24,
+        "end": 10.32,
+        "name": "Color field behind the swatches",
+        "decision": "Reuse",
+        "note": "Defocused Color Pools can supply the moving violet and pink light underneath the separate swatch grid.",
+        "preview": "https://media.betterframes.dev/component-previews/defocused-color-pools.2199642e444b67117374.mp4"
+      },
+      {
+        "start": 10.32,
+        "end": 15.12,
+        "name": "Ready to share slides and wordmark",
+        "decision": "Reuse",
+        "note": "Stacked Panel Reveal covers the sideways exchange of pages. The final slide carries the product signature.",
+        "preview": "/components/stacked-panel-reveal/"
+      },
+      {
+        "start": 15.12,
+        "end": 23.64,
+        "name": "Brief to Branded Slide Rail",
+        "decision": "Built",
+        "note": "Changed the opening from a prompt to an expanding mark and centered the pullback on the slide rail.",
+        "preview": "/components/brief-to-branded-slide-rail/",
+        "pick": true,
+        "editorialUse": "Turn a field-equipment brief into an identifiable branded slide deck",
+        "closestMatch": "Campaign Attachment Composer",
+        "motionReview": {
+          "sourceStartFrame": 378,
+          "sourceEndFrame": 590,
+          "comparedFrames": 213,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 60,
+          "referencePeakFrame": 60,
+          "componentPeakFrame": 60,
+          "baselineMotionGap": 3.754,
+          "previousMotionGap": 2.222,
+          "revisedMotionGap": 2.488,
+          "largestMotionGap": 32.8,
+          "deliveryFrames": 213
+        }
+      },
+      {
+        "start": 23.64,
+        "end": 25.76,
+        "name": "Rewrite the slide headline",
+        "decision": "Reuse",
+        "note": "Inline Letter Edit covers the replacement of selected text. The right-hand request supplies the new subject.",
+        "preview": "https://media.betterframes.dev/component-previews/inline-letter-edit.ce3745c738d9e5f644d0.mp4"
+      },
+      {
+        "start": 25.76,
+        "end": 28.08,
+        "name": "Replace the location photo",
+        "decision": "Reuse",
+        "note": "Commented Image Replacement covers a written image request and its selected replacement.",
+        "preview": "https://media.betterframes.dev/component-previews/commented-image-replacement.0a651b41a687cc219d81.mp4"
+      },
+      {
+        "start": 28.08,
+        "end": 36.72,
+        "name": "Account Brief to Personalized Deck",
+        "decision": "Built",
+        "note": "Moved the file icons with the pointer and built the presentation as a growing stack of eight slides.",
+        "preview": "/components/account-brief-to-personalized-deck/",
+        "pick": true,
+        "editorialUse": "Adapt one sales story to the current account and contact",
+        "closestMatch": "Brief to Branded Slide Rail",
+        "motionReview": {
+          "sourceStartFrame": 702,
+          "sourceEndFrame": 917,
+          "comparedFrames": 216,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 191,
+          "referencePeakFrame": 163,
+          "componentPeakFrame": 177,
+          "baselineMotionGap": 3.538,
+          "previousMotionGap": 2.293,
+          "revisedMotionGap": 3.247,
+          "largestMotionGap": 51.2,
+          "deliveryFrames": 216
+        }
+      },
+      {
+        "start": 36.72,
+        "end": 42.4,
+        "name": "Follow-up email from a finished deck",
+        "decision": "Reuse",
+        "note": "Morning Agent Reply can reveal the requested follow-up message in the side panel.",
+        "preview": "/components/morning-agent-reply/"
+      },
+      {
+        "start": 42.4,
+        "end": 51.88,
+        "name": "Feature Chapter Tile Boards",
+        "decision": "Built",
+        "note": "Moved solid groups of panels into place, added slight camera drift and exposed the panel labels.",
+        "preview": "/components/feature-chapter-tile-boards/",
+        "editorialUse": "Introduce editing, collaboration and performance analytics as separate product chapters",
+        "closestMatch": "Research Feature Card Grid",
+        "motionReview": {
+          "sourceStartFrame": 1060,
+          "sourceEndFrame": 1296,
+          "comparedFrames": 237,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 188,
+          "referencePeakFrame": 159,
+          "componentPeakFrame": 159,
+          "baselineMotionGap": 10.479,
+          "previousMotionGap": 7.351,
+          "revisedMotionGap": 8.375,
+          "largestMotionGap": 59.1,
+          "deliveryFrames": 237
+        }
+      },
+      {
+        "start": 51.88,
+        "end": 58.32,
+        "name": "One Message Across Deck Themes",
+        "decision": "Built",
+        "note": "Delayed typing until the composer opens, spread the grid move out and restored the four theme cuts and final push.",
+        "preview": "/components/one-message-across-deck-themes/",
+        "pick": true,
+        "editorialUse": "Present a single event pitch in multiple visual identities",
+        "closestMatch": "Website Gallery Zoom Out",
+        "motionReview": {
+          "sourceStartFrame": 1297,
+          "sourceEndFrame": 1457,
+          "comparedFrames": 161,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 96,
+          "referencePeakFrame": 132,
+          "componentPeakFrame": 132,
+          "baselineMotionGap": 4.181,
+          "previousMotionGap": 2.361,
+          "revisedMotionGap": 1.764,
+          "largestMotionGap": 12.6,
+          "deliveryFrames": 161
+        }
+      },
+      {
+        "start": 58.32,
+        "end": 64.04,
+        "name": "Pitch closing signature",
+        "decision": "Skip",
+        "note": "The closing mark assembles into the publisher’s wordmark and URL."
+      }
+    ],
+    "objective": "Show sales teams how to make a tailored presentation from a brief while keeping their visual identity consistent.",
+    "editorialPattern": "Hold the message constant across theme changes and track the chosen design into the slide rail."
   }
 }
