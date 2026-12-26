@@ -107,15 +107,15 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        168.408
+        16.0
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 50",
+      "name": "Reviewed detail at frame 51",
       "frames": [
-        50
+        51
       ],
       "rect": [
         1200,
@@ -124,24 +124,24 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        160.096
+        16.005
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 112",
+      "name": "Reviewed detail at frame 109",
       "frames": [
-        112
+        109
       ],
       "rect": [
-        360,
-        180,
+        840,
+        450,
         120,
         90
       ],
       "target": [
-        118.592
+        17.831
       ],
       "tolerance": 1.2
     }

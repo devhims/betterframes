@@ -94,16 +94,16 @@ test('verified previews use the reviewed encodes and film timing for reference-c
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/branching-storyboard-pullback/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 74);
+    assert.equal(row.motionReview.componentPeakFrame, 66);
     assert.equal(row.motionReview.referencePeakFrame, 64);
-    assert.equal(media['/component-previews/branching-storyboard-pullback.mp4'].sha256, '9000637b0238e9ca48aec6914f373cd58ad1d3d74376221ce8f16de9f512de6f');
-    assert.equal(media['/component-previews/branching-storyboard-pullback.png'].sha256, '6c2d05bbabc10cc084f79424fd428676c2208c4fb563485806117c8745d62e50');
-    assert.equal(row.motionReview.previousMotionGap, 1.338);
+    assert.equal(media['/component-previews/branching-storyboard-pullback.mp4'].sha256, '710ea37bcb8073e4dab6d3a116ca3274bc82ac26c2a55f037390db9612732b8a');
+    assert.equal(media['/component-previews/branching-storyboard-pullback.png'].sha256, 'ea3e557958cf3490f7d595a107c3003e3f386752edc681f17c1ea523b490d797');
+    assert.equal(row.motionReview.previousMotionGap, 3.478);
     assert.equal(row.motionReview.comparedFrames, 134);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 134);
-    assert.equal(row.motionReview.revisedMotionGap, 3.478);
-    assert.equal(row.note, "Smaller cards branch from the root. The last column feeds a rotating ring as the board retreats.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.742);
+    assert.equal(row.note, "Retimed the storyboard columns, reduced the card brightness and brought the final branches together at a rotating ring of dots. The shade and ring color are editable.");
   }
   {
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/shared-effect-across-client-workspaces/');
