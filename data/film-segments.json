@@ -2660,7 +2660,7 @@
         "end": 27.416666666666668,
         "name": "Distributed Ripple Backdrop",
         "decision": "Built",
-        "note": "Independent moving rings grow around a quiet center. This layer excludes the media player and reverses at the end for longer edits.",
+        "note": "Five independent ripple centers brighten and recede. The right-hand ring opens into an arc and closes again. The field reverses after the film interval.",
         "preview": "/components/distributed-ripple-backdrop/",
         "pick": true,
         "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
@@ -2672,10 +2672,10 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 13,
           "referencePeakFrame": 13,
-          "componentPeakFrame": 89,
+          "componentPeakFrame": 75,
           "baselineMotionGap": 0.413,
-          "previousMotionGap": 0.285,
-          "revisedMotionGap": 0.388,
+          "previousMotionGap": 0.388,
+          "revisedMotionGap": 0.391,
           "largestMotionGap": 1.2
         }
       },
