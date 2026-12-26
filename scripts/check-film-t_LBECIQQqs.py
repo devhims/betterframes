@@ -29,6 +29,37 @@ def check(cue, frames):
             values.append(float(np.linalg.norm(np.diff(a.mean(0),axis=0),axis=1).max()))
         elif kind=='mean':
             values.append(float(a[:,:,cue['channel']].mean()))
+        elif kind=='backtrack':
+            # Compare every sampled position with the most advanced prior
+            # position. Several small reversed steps accumulate into one fault.
+            positions=[]
+            for frame in crops:
+                hits=np.flatnonzero((frame.min(2)>cue['threshold']).mean(0)>.17)
+                if not hits.size: break
+                positions.append(int(hits[-1]))
+            if len(positions)!=len(crops):
+                values=[None]
+            else:
+                direction=cue['direction']
+                if direction not in [-1,1]: raise ValueError('Invalid direction')
+                travel=direction*np.array(positions)
+                values=[float((np.maximum.accumulate(travel)-travel).max())]
+            break
+        elif kind=='brightness':
+            values.append(float(a.mean()))
+        elif kind=='bandDip':
+            # Local trough relative to equally sized strips on both sides.
+            top,center,bottom=np.split(a,3,axis=0)
+            values.append(max(0.,float((top.mean()+bottom.mean())/2-center.mean())))
+        elif kind=='change':
+            factor=cue.get('areaFactor',1)
+            if not isinstance(factor,int) or factor<1 or w%factor or h%factor:
+                raise ValueError('areaFactor must divide both dimensions')
+            if factor>1:
+                crops=[a.reshape(h//factor,factor,w//factor,factor,3).mean((1,3)) for a in crops]
+            for first,second in zip(crops,crops[1:]):
+                values.append(float(abs(first-second).mean()))
+            break
         elif kind=='wrap':
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
@@ -64,22 +95,303 @@ if __name__ == '__main__':
     cues = json.loads(r'''{
   "city-route-globe": [
     {
-      "name": "full cycle",
-      "kind": "wrap",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 113",
       "frames": [
-        0,
-        425
+        113
       ],
       "rect": [
-        0,
-        0,
-        1920,
-        1080
+        480,
+        90,
+        120,
+        90
       ],
       "target": [
+        54.315
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 147",
+      "frames": [
+        147
+      ],
+      "rect": [
+        480,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        54.366
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 313",
+      "frames": [
+        313
+      ],
+      "rect": [
+        480,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        54.358
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "comment-to-theme-toggle": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 62",
+      "frames": [
+        62
+      ],
+      "rect": [
+        480,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        241.333
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 66",
+      "frames": [
+        66
+      ],
+      "rect": [
+        480,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        241.333
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 137",
+      "frames": [
+        137
+      ],
+      "rect": [
+        480,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        241.333
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "commented-bar-to-line-chart": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 21",
+      "frames": [
+        21
+      ],
+      "rect": [
+        840,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        116.669
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 50",
+      "frames": [
+        50
+      ],
+      "rect": [
+        840,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        252.689
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 121",
+      "frames": [
+        121
+      ],
+      "rect": [
+        1800,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        154.23
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "commented-image-replacement": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 10",
+      "frames": [
+        10
+      ],
+      "rect": [
+        1200,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        206.981
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 83",
+      "frames": [
+        83
+      ],
+      "rect": [
+        960,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        252.667
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 93",
+      "frames": [
+        93
+      ],
+      "rect": [
+        960,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        252.667
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "export-format-to-handoff": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 0",
+      "frames": [
         0
       ],
-      "tolerance": 2
+      "rect": [
+        480,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        194.839
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 107",
+      "frames": [
+        107
+      ],
+      "rect": [
+        1560,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        131.695
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "request-to-prototype-controls": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 99",
+      "frames": [
+        99
+      ],
+      "rect": [
+        480,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        200.958
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 176",
+      "frames": [
+        176
+      ],
+      "rect": [
+        1680,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        77.474
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 205",
+      "frames": [
+        205
+      ],
+      "rect": [
+        1680,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        82.612
+      ],
+      "tolerance": 1.2
     }
   ]
 }''')

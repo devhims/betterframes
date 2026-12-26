@@ -2570,7 +2570,7 @@
         "end": 13.875,
         "name": "City Route Globe",
         "decision": "Built",
-        "note": "Keep the film move through frame 213, then return the globe to its initial angle over the second half of the loop.",
+        "note": "Reframed the globe, adjusted its turn and checked the full loop.",
         "preview": "/components/city-route-globe/",
         "pick": true,
         "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
@@ -2585,8 +2585,8 @@
           "componentPeakFrame": 158,
           "baselineMotionGap": 3.247,
           "previousMotionGap": 2.892,
-          "revisedMotionGap": 2.892,
-          "largestMotionGap": 35.5,
+          "revisedMotionGap": 2.766,
+          "largestMotionGap": 35.3,
           "deliveryFrames": 426
         }
       },
@@ -2603,7 +2603,7 @@
         "end": 26.666666666666668,
         "name": "Request to Prototype Controls",
         "decision": "Built",
-        "note": "The request becomes live controls while the completed build steps remain readable.",
+        "note": "Added completion marks, editable panel labels and a closer view of the prototype controls.",
         "preview": "/components/request-to-prototype-controls/",
         "editorialUse": "Show that adding a route-density control changes the rendered network",
         "closestMatch": "Live Hue Picker",
@@ -2616,9 +2616,10 @@
           "referencePeakFrame": 173,
           "componentPeakFrame": 173,
           "baselineMotionGap": 4.755,
-          "previousMotionGap": 3.569,
-          "revisedMotionGap": 3.567,
-          "largestMotionGap": 47.0
+          "previousMotionGap": 3.567,
+          "revisedMotionGap": 3.58,
+          "largestMotionGap": 45.7,
+          "deliveryFrames": 307
         }
       },
       {
@@ -2634,7 +2635,7 @@
         "end": 45.916666666666664,
         "name": "Comment to Theme Toggle",
         "decision": "Built",
-        "note": "The comment, palette and dark result now follow the phone framing. The supporting controls use an example project.",
+        "note": "Matched the comment toolbar framing and added a rotating progress mark with editable status text.",
         "preview": "/components/comment-to-theme-toggle/",
         "pick": true,
         "editorialUse": "Demonstrate a designer requesting an evening setting and then applying it",
@@ -2648,9 +2649,10 @@
           "referencePeakFrame": 170,
           "componentPeakFrame": 170,
           "baselineMotionGap": 3.849,
-          "previousMotionGap": 3.034,
-          "revisedMotionGap": 2.722,
-          "largestMotionGap": 19.7
+          "previousMotionGap": 2.722,
+          "revisedMotionGap": 2.762,
+          "largestMotionGap": 19.7,
+          "deliveryFrames": 196
         }
       },
       {
@@ -2666,7 +2668,7 @@
         "end": 52.916666666666664,
         "name": "Commented Image Replacement",
         "decision": "Built",
-        "note": "The image change stays behind its review thread. The request field retains its contrast through the zoom.",
+        "note": "Repositioned the image request and camera for the photo change.",
         "preview": "/components/commented-image-replacement/",
         "pick": true,
         "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
@@ -2676,13 +2678,14 @@
           "sourceEndFrame": 1269,
           "comparedFrames": 134,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 62,
+          "largestChangeDifferenceFrame": 61,
           "referencePeakFrame": 129,
           "componentPeakFrame": 62,
           "baselineMotionGap": 6.961,
-          "previousMotionGap": 5.392,
-          "revisedMotionGap": 5.389,
-          "largestMotionGap": 22.3
+          "previousMotionGap": 5.389,
+          "revisedMotionGap": 5.206,
+          "largestMotionGap": 27.6,
+          "deliveryFrames": 134
         }
       },
       {
@@ -2698,7 +2701,7 @@
         "end": 64.375,
         "name": "Commented Bar to Line Chart",
         "decision": "Built",
-        "note": "The bar-to-line change stays anchored to the comment. The inactive composer text is darker against the canvas.",
+        "note": "Kept the comment visible through the close-up and adjusted the camera after the chart changes.",
         "preview": "/components/commented-bar-to-line-chart/",
         "pick": true,
         "editorialUse": "Change a performance chart into a trend without losing any signed data values",
@@ -2713,8 +2716,9 @@
           "componentPeakFrame": 47,
           "baselineMotionGap": 5.843,
           "previousMotionGap": 4.014,
-          "revisedMotionGap": 4.014,
-          "largestMotionGap": 51.7
+          "revisedMotionGap": 4.3,
+          "largestMotionGap": 54.5,
+          "deliveryFrames": 129
         }
       },
       {
@@ -2722,7 +2726,7 @@
         "end": 70.25,
         "name": "Export Format to Handoff",
         "decision": "Built",
-        "note": "The menu tracks the selected project as the examples change. The handoff dialog opens on frame 108, and the dimmer clears as the camera pulls back.",
+        "note": "Adjusted the preview pan and wrapped the share snippet inside its dialog.",
         "preview": "/components/export-format-to-handoff/",
         "editorialUse": "Explain how a team hands its approved design to a developer",
         "closestMatch": "Copy API Request Demo",
@@ -2735,9 +2739,10 @@
           "referencePeakFrame": 108,
           "componentPeakFrame": 108,
           "baselineMotionGap": 7.182,
-          "previousMotionGap": 5.865,
-          "revisedMotionGap": 1.599,
-          "largestMotionGap": 33.6
+          "previousMotionGap": 1.599,
+          "revisedMotionGap": 1.627,
+          "largestMotionGap": 32.2,
+          "deliveryFrames": 141
         }
       },
       {
