@@ -493,5 +493,10 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "group-invite-to-member-stack": "pro",
+  "research-ledger-to-saved-report": "pro",
+  "role-badges-to-team-title": "pro",
+  "source-tabs-to-cited-answer": "pro",
+  "transcript-to-reviewed-notes": "pro"
 }
