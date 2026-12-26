@@ -48,43 +48,73 @@ test('verified previews use the reviewed encodes and film timing for photo-swarm
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 120);
     assert.equal(row.motionReview.referencePeakFrame, 117);
-    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.mp4'].sha256, '77edf0bcd8add6ed317a61ad7f1677171a08b17f4cecc3c89d0f0b6c81565462');
-    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.png'].sha256, 'f2584a63f7eb7957179bfbc1961a295f47918ee5181544c3608e14f61bb6d0c1');
+    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.mp4'].sha256, 'eb5971ae0b765185d6d021f7078dadbdea5cb863a2a19069901202d1a4c7d0fa');
+    assert.equal(media['/component-previews/photo-swarm-to-falling-slivers.png'].sha256, 'f0fdf1ceb13f5cbc06bcba6232a5976236aea52387f568423f52473903df1268');
+    assert.equal(row.motionReview.previousMotionGap, 22.863);
+    assert.equal(row.motionReview.comparedFrames, 127);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 127);
+    assert.equal(row.motionReview.revisedMotionGap, 24.399);
+    assert.equal(row.note, "The opening phrase repeats. Photo pixels stretch into narrow falling slices as the field clears.");
   }
   {
     const row = reviews['aYoWAJz8LFw'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/instrument-digits-to-live-readings/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 28);
+    assert.equal(row.motionReview.componentPeakFrame, 96);
     assert.equal(row.motionReview.referencePeakFrame, 28);
-    assert.equal(media['/component-previews/instrument-digits-to-live-readings.mp4'].sha256, '50755bbb2f3586aaae29514812aafb7b2051daec5b3702e4b6578519fecaf027');
-    assert.equal(media['/component-previews/instrument-digits-to-live-readings.png'].sha256, '4fb82fc8affe7c6641033106ca5b808df85984f607f123df289810aa65e5a035');
+    assert.equal(media['/component-previews/instrument-digits-to-live-readings.mp4'].sha256, 'c8be3811eed3eac267d0f1061994d3f2841cb8d0ddc44dead1fb7f802805ff83');
+    assert.equal(media['/component-previews/instrument-digits-to-live-readings.png'].sha256, '3ebe6cc45485da8f4e42065129315a6f6e3c1bc14f9951228f462def3b24ee0d');
+    assert.equal(row.motionReview.previousMotionGap, 0.579);
+    assert.equal(row.motionReview.comparedFrames, 218);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 218);
+    assert.equal(row.motionReview.revisedMotionGap, 0.586);
+    assert.equal(row.note, "Digits clear before the ground cuts at frame 96. Individual readings cycle through editable updates.");
   }
   {
     const row = reviews['aYoWAJz8LFw'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/widget-layers-to-device-face/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 26);
+    assert.equal(row.motionReview.componentPeakFrame, 29);
     assert.equal(row.motionReview.referencePeakFrame, 29);
-    assert.equal(media['/component-previews/widget-layers-to-device-face.mp4'].sha256, '6fe512ae570987b1c26b3ebc491fb5b4ed5569c9e538785ce2c15441dd98381f');
-    assert.equal(media['/component-previews/widget-layers-to-device-face.png'].sha256, 'fb5b53541ffd670cccc556f14508b0b3aab1860bc9345272ba285922d0f008b9');
+    assert.equal(media['/component-previews/widget-layers-to-device-face.mp4'].sha256, '61ef5a91ec0cf5148174993498530087c7ab3a0c1e27e6a1ac46d8480a4a589d');
+    assert.equal(media['/component-previews/widget-layers-to-device-face.png'].sha256, '5fb3e982f8a0b791617bbbeef2dd338f1c740a9b84f420a3426ad8861e6509c6');
+    assert.equal(row.motionReview.previousMotionGap, 1.331);
+    assert.equal(row.motionReview.comparedFrames, 194);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 194);
+    assert.equal(row.motionReview.revisedMotionGap, 1.19);
+    assert.equal(row.note, "The title travels with the photo. Outlined layers separate before folding back into the device.");
   }
   {
     const row = reviews['aYoWAJz8LFw'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/pastel-contour-wash/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 25);
+    assert.equal(row.motionReview.componentPeakFrame, 100);
     assert.equal(row.motionReview.referencePeakFrame, 318);
-    assert.equal(media['/component-previews/pastel-contour-wash.mp4'].sha256, '86a717794f8e4792ad6a45061dd878fe3ba321436590d87b992af8f3c9c4a1f1');
-    assert.equal(media['/component-previews/pastel-contour-wash.png'].sha256, 'bbb872350a833e2679dbf76f86ed89a7a2791c7160784c955ff669361c078463');
+    assert.equal(media['/component-previews/pastel-contour-wash.mp4'].sha256, '1966a2fa1b203287d8df219f57fb43d2cf8ab959703087a6256ed01110a5c168');
+    assert.equal(media['/component-previews/pastel-contour-wash.png'].sha256, '837fafa7eaa52b3a6f3fbc51bc53010e1b24d10182d5da33234300627cb8c3f3');
+    assert.equal(row.motionReview.previousMotionGap, 1.888);
+    assert.equal(row.motionReview.comparedFrames, 484);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 484);
+    assert.equal(row.motionReview.revisedMotionGap, 1.824);
+    assert.equal(row.note, "A blue and copper marble stage gives way to travelling contours. Inspect the two faster moves and the return to blue.");
   }
   {
     const row = reviews['aYoWAJz8LFw'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/spoken-fragments-to-clean-note/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 135);
+    assert.equal(row.motionReview.componentPeakFrame, 132);
     assert.equal(row.motionReview.referencePeakFrame, 134);
-    assert.equal(media['/component-previews/spoken-fragments-to-clean-note.mp4'].sha256, 'a7d79f74857e18c30b781b775b5949b08ac4ac3a366b9dfe6755ceac3356e223');
-    assert.equal(media['/component-previews/spoken-fragments-to-clean-note.png'].sha256, '2900fa52d07efe6ff4f9908764c96a7297a5bd2cbd552415a3479bd78e1cc279');
+    assert.equal(media['/component-previews/spoken-fragments-to-clean-note.mp4'].sha256, '613f7d13474ca24a8ca8500ba65625a007232c4087eba4d156e5e25fda21784f');
+    assert.equal(media['/component-previews/spoken-fragments-to-clean-note.png'].sha256, 'b200a7cb62b0f46039a37ad6e3774c26cb7c528c09f7a76c1c55b094e3710ea3');
+    assert.equal(row.motionReview.previousMotionGap, 0.277);
+    assert.equal(row.motionReview.comparedFrames, 152);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 152);
+    assert.equal(row.motionReview.revisedMotionGap, 0.468);
+    assert.equal(row.note, "Fragments type and rise, then the finished note wipes in from the right and the keyboard slides away.");
   }
 });
