@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('XZzaZE_ameI keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['XZzaZE_ameI'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,44 @@ test('XZzaZE_ameI keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing', () => {
+  {
+    const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/wallpaper-rail-through-phone/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 75);
+    assert.equal(row.motionReview.referencePeakFrame, 101);
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.mp4'].sha256, '973497e529f72b4a40a7d90f83d9091c177fc408c9a9fe407cef22c8d8052cc2');
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.png'].sha256, '2c80a75f638e8bbfdbaaef7069253276582c728de42acd45b98af90f0e4a57c1');
+  }
+  {
+    const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/weather-chip-to-forecast/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 91);
+    assert.equal(row.motionReview.referencePeakFrame, 91);
+    assert.equal(media['/component-previews/weather-chip-to-forecast.mp4'].sha256, '68390fd6c5bf0b4df6ca566e3bd2e8715c608ae8cae13f26cec8b3d6f4dc1a8d');
+    assert.equal(media['/component-previews/weather-chip-to-forecast.png'].sha256, 'c98878147f749222ae8f8905c4403de0baf71671d3cf30035f99d6fc4a55bc17');
+  }
+  {
+    const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/floating-answer-to-itinerary/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 222);
+    assert.equal(row.motionReview.referencePeakFrame, 222);
+    assert.equal(media['/component-previews/floating-answer-to-itinerary.mp4'].sha256, 'b33c65a673dfe5adfaf36aa1da3d57104950fc9accdead6bf4167262af76b5ee');
+    assert.equal(media['/component-previews/floating-answer-to-itinerary.png'].sha256, 'e2830845ba30dab6293b86ebf4755dc3c2f14958f4f9c881f45eaa85692c362a');
+  }
+  {
+    const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/tab-list-grid-and-history/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 114);
+    assert.equal(row.motionReview.referencePeakFrame, 114);
+    assert.equal(media['/component-previews/tab-list-grid-and-history.mp4'].sha256, 'c77bf82d3869f178f5230ca8f502b1ae3959f32189583c390bf5c10c102e916d');
+    assert.equal(media['/component-previews/tab-list-grid-and-history.png'].sha256, '424453f557a15e51e3f7897482cba835c08f38b7dee21404fadc2474671d90df');
   }
 });

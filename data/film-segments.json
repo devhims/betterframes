@@ -2584,8 +2584,8 @@
         "start": 5.72,
         "end": 10.8,
         "name": "Wallpaper Rail Through Phone",
-        "decision": "Needs refinement",
-        "note": "The frame stays centered while the rail moves behind it. The selected skin also supplies the blurred surrounding color. The preview shows the previous version. Check the new render against film frame 247 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The three wallpaper sweeps follow the measured interior edge to within one stage unit over the checked crossings. Replacement art retains the terminal handset zoom. A long title wraps over three lines. Wallpaper imagery, edge softness and rim angle are approximate.",
         "preview": "/components/wallpaper-rail-through-phone/",
         "pick": true,
         "editorialUse": "Preview three trail guide themes without losing the live home-screen controls",
@@ -2595,13 +2595,13 @@
           "sourceEndFrame": 269,
           "comparedFrames": 127,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 104,
+          "largestChangeDifferenceFrame": 75,
           "referencePeakFrame": 101,
-          "componentPeakFrame": 48,
+          "componentPeakFrame": 75,
           "baselineMotionGap": 4.953,
-          "previousMotionGap": 4.812,
-          "revisedMotionGap": 4.518,
-          "largestMotionGap": 19.0
+          "previousMotionGap": 4.518,
+          "revisedMotionGap": 2.487,
+          "largestMotionGap": 19.6
         }
       },
       {
@@ -2615,8 +2615,8 @@
         "start": 10.88,
         "end": 15.08,
         "name": "Weather Chip to Forecast",
-        "decision": "Needs refinement",
-        "note": "The small chip opens into the forecast. Diagonal rain continues inside the expanded handset as it tilts. The preview shows the previous version. Check the new render against film frame 361 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The forecast dissolves in over frames 17–19 and tilts into the title at frame 91. The hourly row, advisory and replacement title were rechecked. The garden illustration and icons differ from the source.",
         "preview": "/components/weather-chip-to-forecast/",
         "editorialUse": "Explain how a trail forecast expands from an unobtrusive weather chip",
         "closestMatch": "Inline Calendar Popover",
@@ -2625,13 +2625,13 @@
           "sourceEndFrame": 376,
           "comparedFrames": 105,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 89,
+          "largestChangeDifferenceFrame": 19,
           "referencePeakFrame": 91,
           "componentPeakFrame": 91,
           "baselineMotionGap": 1.897,
           "previousMotionGap": 1.592,
-          "revisedMotionGap": 1.592,
-          "largestMotionGap": 9.6
+          "revisedMotionGap": 0.703,
+          "largestMotionGap": 5.9
         }
       },
       {
@@ -2645,8 +2645,8 @@
         "start": 17.0,
         "end": 28.44,
         "name": "Floating Answer to Itinerary",
-        "decision": "Needs refinement",
-        "note": "The first question moves above its answer. The follow-up takes the top position when the structured list arrives. The preview shows the previous version. Check the new render against film frame 647 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The first answer arrives at frame 143. The follow-up rises alone before the list appears on frame 222. The phone returns on frame 271. Both text sets were checked for overlap. The keyboard and sample itinerary differ from the film.",
         "preview": "/components/floating-answer-to-itinerary/",
         "pick": true,
         "editorialUse": "Turn a reader’s general question into an ordered visit schedule",
@@ -2656,13 +2656,13 @@
           "sourceEndFrame": 710,
           "comparedFrames": 286,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 222,
+          "largestChangeDifferenceFrame": 25,
           "referencePeakFrame": 222,
-          "componentPeakFrame": 278,
+          "componentPeakFrame": 222,
           "baselineMotionGap": 1.673,
-          "previousMotionGap": 1.571,
-          "revisedMotionGap": 1.473,
-          "largestMotionGap": 28.9
+          "previousMotionGap": 1.473,
+          "revisedMotionGap": 0.501,
+          "largestMotionGap": 8.8
         }
       },
       {
@@ -2684,8 +2684,8 @@
         "start": 37.32,
         "end": 41.96,
         "name": "Tab List, Grid and History",
-        "decision": "Needs refinement",
-        "note": "The same colored tab labels move from one list into two thumbnail columns. History opens over the visible grid. The preview shows the previous version. Check the new render against film frame 957 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The handset opens the tab list on frame 24, rearranges six pages into a grid, then reveals history. The title arrives on frame 114. The fast settle is slightly wider than the film and thumbnails use example content.",
         "preview": "/components/tab-list-grid-and-history/",
         "pick": true,
         "editorialUse": "Show how a mobile reference library switches from titles to previews and recovers recent pages",
@@ -2695,13 +2695,13 @@
           "sourceEndFrame": 1048,
           "comparedFrames": 116,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 24,
+          "largestChangeDifferenceFrame": 23,
           "referencePeakFrame": 114,
           "componentPeakFrame": 114,
           "baselineMotionGap": 1.717,
-          "previousMotionGap": 1.569,
-          "revisedMotionGap": 1.565,
-          "largestMotionGap": 16.7
+          "previousMotionGap": 1.565,
+          "revisedMotionGap": 0.95,
+          "largestMotionGap": 10.1
         }
       },
       {
