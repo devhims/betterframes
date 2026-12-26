@@ -2569,7 +2569,7 @@
         "end": 4.466666666666667,
         "name": "Role Badges to Team Title",
         "decision": "Needs refinement",
-        "note": "The badges separate from a center point, rise together and leave room for the underlined promise. The preview shows the previous version. Compare the revised motion near film frame 66 before release.",
+        "note": "The badges separate from a center point, rise together and leave room for the underlined promise. The preview shows the previous version. Check the new render against film frame 65 and its neighbors before release.",
         "preview": "/components/role-badges-to-team-title/",
         "editorialUse": "Introduce a crew of distinct specialists before revealing its promise",
         "closestMatch": "Employee Role Photo Reveal",
@@ -2577,9 +2577,14 @@
           "sourceStartFrame": 29,
           "sourceEndFrame": 133,
           "comparedFrames": 105,
-          "largestChangeDifferenceFrame": 37,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 36,
           "referencePeakFrame": 36,
-          "componentPeakFrame": 36
+          "componentPeakFrame": 38,
+          "baselineMotionGap": 0.657,
+          "previousMotionGap": 1.417,
+          "revisedMotionGap": 0.539,
+          "largestMotionGap": 10.3
         }
       },
       {
@@ -2611,7 +2616,7 @@
         "end": 23.7,
         "name": "Transcript to Reviewed Notes",
         "decision": "Needs refinement",
-        "note": "A wave docks beside the transcript, the review tab checks the material, and agreed notes replace the checklist. The preview shows the previous version. Compare the revised motion near film frame 657 before release.",
+        "note": "A wave docks beside the transcript, the review tab checks the material, and agreed notes replace the checklist. The preview shows the previous version. Check the new render against film frame 657 and its neighbors before release.",
         "preview": "/components/transcript-to-reviewed-notes/",
         "pick": true,
         "editorialUse": "Show an archive planning call becoming an agreed list of next steps",
@@ -2620,9 +2625,14 @@
           "sourceStartFrame": 412,
           "sourceEndFrame": 710,
           "comparedFrames": 299,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 245,
           "referencePeakFrame": 245,
-          "componentPeakFrame": 24
+          "componentPeakFrame": 23,
+          "baselineMotionGap": 1.382,
+          "previousMotionGap": 1.374,
+          "revisedMotionGap": 1.324,
+          "largestMotionGap": 12.3
         }
       },
       {
@@ -2654,7 +2664,7 @@
         "end": 42.06666666666667,
         "name": "Source Tabs to Cited Answer",
         "decision": "Needs refinement",
-        "note": "The answer stays in place while source tabs change the evidence rows. The preview shows the previous version. Compare the revised motion near film frame 1140 before release.",
+        "note": "The answer stays in place while source tabs change the evidence rows. The preview shows the previous version. Check the new render against film frame 1144 and its neighbors before release.",
         "preview": "/components/source-tabs-to-cited-answer/",
         "pick": true,
         "editorialUse": "Trace a production answer across multiple repositories while keeping the question in view",
@@ -2663,9 +2673,14 @@
           "sourceStartFrame": 973,
           "sourceEndFrame": 1261,
           "comparedFrames": 289,
-          "largestChangeDifferenceFrame": 167,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 171,
           "referencePeakFrame": 167,
-          "componentPeakFrame": 53
+          "componentPeakFrame": 168,
+          "baselineMotionGap": 1.196,
+          "previousMotionGap": 1.458,
+          "revisedMotionGap": 0.923,
+          "largestMotionGap": 9.6
         }
       },
       {
@@ -2705,7 +2720,7 @@
         "end": 59.7,
         "name": "Research Ledger to Saved Report",
         "decision": "Needs refinement",
-        "note": "Counts accumulate from editable evidence batches. The findings settle into the same titled report after Save. The preview shows the previous version. Compare the revised motion near film frame 1724 before release.",
+        "note": "Counts accumulate from editable evidence batches. The findings settle into the same titled report after Save. The preview shows the previous version. Check the new render against film frame 1765 and its neighbors before release.",
         "preview": "/components/research-ledger-to-saved-report/",
         "pick": true,
         "editorialUse": "Show how the supporting collections add up before a field report gets saved",
@@ -2714,9 +2729,14 @@
           "sourceStartFrame": 1544,
           "sourceEndFrame": 1790,
           "comparedFrames": 247,
-          "largestChangeDifferenceFrame": 180,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 221,
           "referencePeakFrame": 179,
-          "componentPeakFrame": 178
+          "componentPeakFrame": 181,
+          "baselineMotionGap": 3.07,
+          "previousMotionGap": 2.763,
+          "revisedMotionGap": 2.657,
+          "largestMotionGap": 18.7
         }
       },
       {
@@ -2724,7 +2744,7 @@
         "end": 64.4,
         "name": "Group Invite to Member Stack",
         "decision": "Needs refinement",
-        "note": "The invitation resolves into initials and an overflow count derived from the supplied group. The preview shows the previous version. Compare the revised motion near film frame 1808 before release.",
+        "note": "The invitation resolves into initials and an overflow count derived from the supplied group. The preview shows the previous version. Check the new render against film frame 1808 and its neighbors before release.",
         "preview": "/components/group-invite-to-member-stack/",
         "editorialUse": "Invite field reviewers and verify who now has access to the report",
         "closestMatch": "Collaborator Avatar Overflow",
@@ -2732,9 +2752,14 @@
           "sourceStartFrame": 1791,
           "sourceEndFrame": 1931,
           "comparedFrames": 141,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 17,
           "referencePeakFrame": 16,
-          "componentPeakFrame": 16
+          "componentPeakFrame": 15,
+          "baselineMotionGap": 1.394,
+          "previousMotionGap": 1.364,
+          "revisedMotionGap": 1.311,
+          "largestMotionGap": 12.1
         }
       },
       {
