@@ -2584,8 +2584,8 @@
         "start": 6.833333333333333,
         "end": 10.866666666666667,
         "name": "Phrase Fragments to Word",
-        "decision": "Needs refinement",
-        "note": "Two editable sets carry their own spacing. The first phrase scatters and the second set joins on one baseline. The preview shows the previous version. Check the new render against film frame 325 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The moving fragments pull into one word and enlarge past the frame. Letter widths and wrapping follow the supplied phrases.",
         "preview": "/components/phrase-fragments-to-word/",
         "pick": true,
         "editorialUse": "Break an existing claim into fragments and reveal the principle that ties a new workflow together",
@@ -2595,13 +2595,13 @@
           "sourceEndFrame": 325,
           "comparedFrames": 121,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 120,
+          "largestChangeDifferenceFrame": 61,
           "referencePeakFrame": 120,
           "componentPeakFrame": 120,
           "baselineMotionGap": 1.391,
-          "previousMotionGap": 1.712,
-          "revisedMotionGap": 0.942,
-          "largestMotionGap": 14.3
+          "previousMotionGap": 0.942,
+          "revisedMotionGap": 0.588,
+          "largestMotionGap": 3.4
         }
       },
       {
@@ -2648,8 +2648,8 @@
         "start": 21.933333333333334,
         "end": 24.633333333333333,
         "name": "Selection Length Rail",
-        "decision": "Needs refinement",
-        "note": "The editing toolbar unfolds into a vertical scale with a label that follows the active stop; the selection remains in place. The preview shows the previous version. Check the new render against film frame 659 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The highlighted excerpt stays visible while the vertical rail opens and the active level moves. Text contrast adapts to the selection.",
         "preview": "/components/selection-length-rail/",
         "pick": true,
         "editorialUse": "Demonstrate how a writer adjusts a selected passage while preserving its context",
@@ -2659,13 +2659,13 @@
           "sourceEndFrame": 738,
           "comparedFrames": 81,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 1,
+          "largestChangeDifferenceFrame": 33,
           "referencePeakFrame": 3,
-          "componentPeakFrame": 6,
+          "componentPeakFrame": 4,
           "baselineMotionGap": 1.885,
-          "previousMotionGap": 2.09,
-          "revisedMotionGap": 1.225,
-          "largestMotionGap": 9.7
+          "previousMotionGap": 1.225,
+          "revisedMotionGap": 1.198,
+          "largestMotionGap": 6.8
         }
       },
       {
@@ -2679,8 +2679,8 @@
         "start": 26.566666666666666,
         "end": 29.2,
         "name": "Suggestion Tool to Note",
-        "decision": "Needs refinement",
-        "note": "The selected tool grows into a written suggestion while the original passage stays visible. The preview shows the previous version. Check the new render against film frame 875 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The toolbar opens into the note. The suggestion finishes appearing before the settled hold. The example copy and pointer differ.",
         "preview": "/components/suggestion-tool-to-note/",
         "pick": true,
         "editorialUse": "Offer specific editorial feedback beside the selected text without silently changing the draft",
@@ -2690,13 +2690,13 @@
           "sourceEndFrame": 875,
           "comparedFrames": 79,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 78,
+          "largestChangeDifferenceFrame": 39,
           "referencePeakFrame": 78,
-          "componentPeakFrame": 77,
+          "componentPeakFrame": 78,
           "baselineMotionGap": 1.187,
-          "previousMotionGap": 1.559,
-          "revisedMotionGap": 0.932,
-          "largestMotionGap": 3.4
+          "previousMotionGap": 0.932,
+          "revisedMotionGap": 0.879,
+          "largestMotionGap": 3.0
         }
       },
       {
@@ -2735,8 +2735,8 @@
         "start": 39.13333333333333,
         "end": 44.0,
         "name": "Preview Toggle to Catalog Detail",
-        "decision": "Needs refinement",
-        "note": "Preview activates, a catalog materializes and one record lifts into a paired detail. Key, title, accent and description come from that record. The preview shows the previous version. Check the new render against film frame 1311 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The switch leads into the catalog, then into an enlarged item and toolbar. The example uses fewer items and different labels.",
         "preview": "/components/preview-toggle-to-catalog-detail/",
         "editorialUse": "Move from a source view to an inspectable catalog and keep the selected record identifiable",
         "closestMatch": "Code Mode Glow Switch",
@@ -2745,13 +2745,13 @@
           "sourceEndFrame": 1319,
           "comparedFrames": 146,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 137,
+          "largestChangeDifferenceFrame": 136,
           "referencePeakFrame": 137,
-          "componentPeakFrame": 139,
+          "componentPeakFrame": 137,
           "baselineMotionGap": 4.193,
           "previousMotionGap": 3.175,
-          "revisedMotionGap": 3.175,
-          "largestMotionGap": 22.7
+          "revisedMotionGap": 2.061,
+          "largestMotionGap": 10.9
         }
       },
       {
@@ -2766,8 +2766,8 @@
         "start": 51.7,
         "end": 57.06666666666667,
         "name": "Mode Chip to Workspace",
-        "decision": "Needs refinement",
-        "note": "A short mark expands to the benefit, changes to the chosen mode and turns edge-on before the workspace unfolds. The preview shows the previous version. Check the new render against film frame 1648 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The opening four-point mark contracts into the chip. Its surface opens into the editable workspace with a perspective turn.",
         "preview": "/components/mode-chip-to-workspace/",
         "editorialUse": "Turn a compact editing mode into the full product workspace with the correct greeting",
         "closestMatch": "Badge to Search Caret",
@@ -2776,13 +2776,13 @@
           "sourceEndFrame": 1711,
           "comparedFrames": 161,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 97,
+          "largestChangeDifferenceFrame": 94,
           "referencePeakFrame": 96,
-          "componentPeakFrame": 96,
+          "componentPeakFrame": 94,
           "baselineMotionGap": 1.066,
           "previousMotionGap": 0.677,
-          "revisedMotionGap": 0.677,
-          "largestMotionGap": 7.3
+          "revisedMotionGap": 0.635,
+          "largestMotionGap": 5.6
         }
       },
       {
