@@ -2562,7 +2562,7 @@
         "end": 1.8,
         "name": "Sequencer Character Tiles",
         "decision": "Needs refinement",
-        "note": "Each panel settles from a different angle as individual switches illuminate into the editable glyph. The preview shows the previous version. Compare the revised motion near film frame 38 before release.",
+        "note": "Each panel settles from a different angle as individual switches illuminate into the editable glyph. The preview shows the previous version. Check the new render against film frame 107 and its neighbors before release.",
         "preview": "/components/sequencer-character-tiles/",
         "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
         "closestMatch": "3D Sequencer Key Grid",
@@ -2570,9 +2570,14 @@
           "sourceStartFrame": 0,
           "sourceEndFrame": 107,
           "comparedFrames": 108,
-          "largestChangeDifferenceFrame": 38,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 107,
           "referencePeakFrame": 10,
-          "componentPeakFrame": 38
+          "componentPeakFrame": 107,
+          "baselineMotionGap": 1.543,
+          "previousMotionGap": 1.67,
+          "revisedMotionGap": 0.749,
+          "largestMotionGap": 3.5
         }
       },
       {
@@ -2580,7 +2585,7 @@
         "end": 7.533333333333333,
         "name": "Fluted Light Curtain",
         "decision": "Needs refinement",
-        "note": "The pleats stay vertical while their dark triangular edges move around a clear center. The sampled orange passage loops continuously. The preview shows the previous version. Compare the revised motion near film frame 120 before release.",
+        "note": "The pleats stay vertical while their dark triangular edges move around a clear center. The sampled orange passage loops continuously. The preview shows the previous version. Check the new render against film frame 120 and its neighbors before release.",
         "preview": "/components/fluted-light-curtain/",
         "pick": true,
         "editorialUse": "Carry a stage lineup across several acts using a single moving background",
@@ -2589,9 +2594,14 @@
           "sourceStartFrame": 108,
           "sourceEndFrame": 451,
           "comparedFrames": 344,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 12,
           "referencePeakFrame": 12,
-          "componentPeakFrame": 332
+          "componentPeakFrame": 329,
+          "baselineMotionGap": 1.036,
+          "previousMotionGap": 1.018,
+          "revisedMotionGap": 1.016,
+          "largestMotionGap": 12.1
         }
       },
       {
@@ -2638,7 +2648,7 @@
         "end": 39.75,
         "name": "Loop Recipe to Arrangement",
         "decision": "Needs refinement",
-        "note": "A selected style populates the rack and its samples remain identifiable as they repeat on the playlist. The preview shows the previous version. Compare the revised motion near film frame 1925 before release.",
+        "note": "A selected style populates the rack and its samples remain identifiable as they repeat on the playlist. The preview shows the previous version. Check the new render against film frame 1925 and its neighbors before release.",
         "preview": "/components/loop-recipe-to-arrangement/",
         "pick": true,
         "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
@@ -2647,9 +2657,14 @@
           "sourceStartFrame": 1707,
           "sourceEndFrame": 2384,
           "comparedFrames": 678,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 218,
           "referencePeakFrame": 134,
-          "componentPeakFrame": 134
+          "componentPeakFrame": 218,
+          "baselineMotionGap": 0.499,
+          "previousMotionGap": 0.579,
+          "revisedMotionGap": 0.421,
+          "largestMotionGap": 14.2
         }
       },
       {
@@ -2665,7 +2680,7 @@
         "end": 45.36666666666667,
         "name": "Transient Envelope Audition",
         "decision": "Needs refinement",
-        "note": "The scope’s peak height and decay respond to the two controls in succession. The preview shows the previous version. Compare the revised motion near film frame 2721 before release.",
+        "note": "The scope’s peak height and decay respond to the two controls in succession. The preview shows the previous version. Check the new render against film frame 2575 and its neighbors before release.",
         "preview": "/components/transient-envelope-audition/",
         "pick": true,
         "editorialUse": "Teach the difference between raising the initial snap and lengthening the decay of a drum hit",
@@ -2674,9 +2689,14 @@
           "sourceStartFrame": 2471,
           "sourceEndFrame": 2721,
           "comparedFrames": 251,
-          "largestChangeDifferenceFrame": 250,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 104,
           "referencePeakFrame": 250,
-          "componentPeakFrame": 229
+          "componentPeakFrame": 249,
+          "baselineMotionGap": 0.692,
+          "previousMotionGap": 0.7,
+          "revisedMotionGap": 0.653,
+          "largestMotionGap": 6.4
         }
       },
       {
@@ -2684,7 +2704,7 @@
         "end": 45.233333333333334,
         "name": "Attack and Decay Caption",
         "decision": "Needs refinement",
-        "note": "The first letters stretch upward from a fixed baseline. The second phrase gains tracking from the tail and settles back to normal spacing. The preview shows the previous version. Compare the revised motion near film frame 2711 before release.",
+        "note": "The first letters stretch upward from a fixed baseline. The second phrase gains tracking from the tail and settles back to normal spacing. The preview shows the previous version. Check the new render against film frame 2711 and its neighbors before release.",
         "preview": "/components/attack-and-decay-caption/",
         "editorialUse": "Give a percussion lesson two visually distinct captions for onset and release",
         "closestMatch": "Repeating Word Caption",
@@ -2692,9 +2712,14 @@
           "sourceStartFrame": 2473,
           "sourceEndFrame": 2713,
           "comparedFrames": 241,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 238,
           "referencePeakFrame": 102,
-          "componentPeakFrame": 102
+          "componentPeakFrame": 102,
+          "baselineMotionGap": 0.693,
+          "previousMotionGap": 0.604,
+          "revisedMotionGap": 0.599,
+          "largestMotionGap": 4.4
         }
       },
       {
@@ -2717,7 +2742,7 @@
         "end": 64.73333333333333,
         "name": "Chord Scan Piano Roll",
         "decision": "Needs refinement",
-        "note": "The badge infers the chord from active MIDI notes as the playhead enters each group. The preview shows the previous version. Compare the revised motion near film frame 3843 before release.",
+        "note": "The badge infers the chord from active MIDI notes as the playhead enters each group. The preview shows the previous version. Check the new render against film frame 3844 and its neighbors before release.",
         "preview": "/components/chord-scan-piano-roll/",
         "pick": true,
         "editorialUse": "Follow a reharmonized progression and identify each triad from its actual notes",
@@ -2726,9 +2751,14 @@
           "sourceStartFrame": 3668,
           "sourceEndFrame": 3883,
           "comparedFrames": 216,
-          "largestChangeDifferenceFrame": 175,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 176,
           "referencePeakFrame": 175,
-          "componentPeakFrame": 35
+          "componentPeakFrame": 176,
+          "baselineMotionGap": 0.242,
+          "previousMotionGap": 0.315,
+          "revisedMotionGap": 0.136,
+          "largestMotionGap": 1.5
         }
       },
       {
@@ -2744,7 +2774,7 @@
         "end": 71.91666666666667,
         "name": "Remix to Stem Lanes",
         "decision": "Needs refinement",
-        "note": "The extraction dialog finishes before separated waveforms settle on a shared clock. The preview shows the previous version. Compare the revised motion near film frame 4167 before release.",
+        "note": "The extraction dialog finishes before separated waveforms settle on a shared clock. The preview shows the previous version. Check the new render against film frame 4167 and its neighbors before release.",
         "preview": "/components/remix-to-stem-lanes/",
         "pick": true,
         "editorialUse": "Demonstrate offline separation of a field recording into independent tracks",
@@ -2753,9 +2783,14 @@
           "sourceStartFrame": 4090,
           "sourceEndFrame": 4314,
           "comparedFrames": 225,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 77,
           "referencePeakFrame": 77,
-          "componentPeakFrame": 77
+          "componentPeakFrame": 221,
+          "baselineMotionGap": 0.356,
+          "previousMotionGap": 0.509,
+          "revisedMotionGap": 0.302,
+          "largestMotionGap": 3.5
         }
       },
       {
