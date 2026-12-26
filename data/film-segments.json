@@ -2584,8 +2584,8 @@
           "componentPeakFrame": 50,
           "baselineMotionGap": 2.903,
           "previousMotionGap": 2.767,
-          "revisedMotionGap": 2.779,
-          "largestMotionGap": 79.4
+          "revisedMotionGap": 2.767,
+          "largestMotionGap": 78.0
         }
       },
       {
@@ -2640,7 +2640,7 @@
           "componentPeakFrame": 57,
           "baselineMotionGap": 1.466,
           "previousMotionGap": 0.844,
-          "revisedMotionGap": 0.867,
+          "revisedMotionGap": 0.844,
           "largestMotionGap": 8.1
         }
       },
@@ -2694,8 +2694,8 @@
           "componentPeakFrame": 108,
           "baselineMotionGap": 1.145,
           "previousMotionGap": 0.792,
-          "revisedMotionGap": 0.796,
-          "largestMotionGap": 15.9
+          "revisedMotionGap": 0.792,
+          "largestMotionGap": 12.6
         }
       },
       {
