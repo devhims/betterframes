@@ -77,6 +77,7 @@ test('verified previews use the reviewed encodes and film timing for phrase-frag
     assert.equal(row.motionReview.referencePeakFrame, 137);
     assert.equal(media['/component-previews/preview-toggle-to-catalog-detail.mp4'].sha256, '430f83e372cafc3ee14cb1866fc6a1d81700ea596c6ea6f53b29f852ba18eb37');
     assert.equal(media['/component-previews/preview-toggle-to-catalog-detail.png'].sha256, '67932cf35d7015cdbd73a266e37cfe02bd3d3068c879c6ed9be02b448b0a4cfb');
+    assert.equal(row.note, "The toggle travels into the catalog view with separate contrast for each tab on its local surface.");
   }
   {
     const row = reviews['4Leardp_AGc'].segments.find(r => 'preview' in r && r.preview === '/components/mode-chip-to-workspace/');
@@ -86,5 +87,6 @@ test('verified previews use the reviewed encodes and film timing for phrase-frag
     assert.equal(row.motionReview.referencePeakFrame, 96);
     assert.equal(media['/component-previews/mode-chip-to-workspace.mp4'].sha256, '446b0ee4da503ee3aa862228fdffdbc7cd2061467da5fd47191bea69f2a5b390');
     assert.equal(media['/component-previews/mode-chip-to-workspace.png'].sha256, '3b6e3302ea88663163b7fa73866e8ebd9814ace63f41b4143b39a5422eff04ed');
+    assert.equal(row.note, "The glowing mode chip opens into the workspace. The star responds to the selected chip color.");
   }
 });

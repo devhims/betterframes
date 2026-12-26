@@ -2736,7 +2736,7 @@
         "end": 44.0,
         "name": "Preview Toggle to Catalog Detail",
         "decision": "Built",
-        "note": "The switch leads into the catalog, then into an enlarged item and toolbar. The example uses fewer items and different labels.",
+        "note": "The toggle travels into the catalog view with separate contrast for each tab on its local surface.",
         "preview": "/components/preview-toggle-to-catalog-detail/",
         "editorialUse": "Move from a source view to an inspectable catalog and keep the selected record identifiable",
         "closestMatch": "Code Mode Glow Switch",
@@ -2749,7 +2749,7 @@
           "referencePeakFrame": 137,
           "componentPeakFrame": 137,
           "baselineMotionGap": 4.193,
-          "previousMotionGap": 3.175,
+          "previousMotionGap": 2.061,
           "revisedMotionGap": 2.061,
           "largestMotionGap": 10.9
         }
@@ -2767,7 +2767,7 @@
         "end": 57.06666666666667,
         "name": "Mode Chip to Workspace",
         "decision": "Built",
-        "note": "The opening four-point mark contracts into the chip. Its surface opens into the editable workspace with a perspective turn.",
+        "note": "The glowing mode chip opens into the workspace. The star responds to the selected chip color.",
         "preview": "/components/mode-chip-to-workspace/",
         "editorialUse": "Turn a compact editing mode into the full product workspace with the correct greeting",
         "closestMatch": "Badge to Search Caret",
@@ -2780,7 +2780,7 @@
           "referencePeakFrame": 96,
           "componentPeakFrame": 94,
           "baselineMotionGap": 1.066,
-          "previousMotionGap": 0.677,
+          "previousMotionGap": 0.635,
           "revisedMotionGap": 0.635,
           "largestMotionGap": 5.6
         }
