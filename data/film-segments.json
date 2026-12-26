@@ -2561,8 +2561,8 @@
         "start": 0.0,
         "end": 15.833333333333334,
         "name": "Radial Filament Tunnel",
-        "decision": "Needs refinement",
-        "note": "Soft filaments travel around a dark opening. Short inner streaks and longer bent outer ridges share the same center. Two editable colors and a phase offset control the loop. The preview shows the previous version. Check the new render against film frame 302 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The filament field fades up from black and accelerates deeper into the radial tunnel. Both renderer paths were checked.",
         "preview": "/components/radial-filament-tunnel/",
         "pick": true,
         "editorialUse": "Give a suspense cue or nocturnal exhibit one continuous field under several title changes",
@@ -2574,10 +2574,10 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 302,
           "referencePeakFrame": 302,
-          "componentPeakFrame": 117,
+          "componentPeakFrame": 116,
           "baselineMotionGap": 0.208,
-          "previousMotionGap": 0.175,
-          "revisedMotionGap": 0.172,
+          "previousMotionGap": 0.172,
+          "revisedMotionGap": 0.126,
           "largestMotionGap": 2.4
         }
       },
@@ -2633,8 +2633,8 @@
         "start": 20.466666666666665,
         "end": 24.4,
         "name": "Replace One Instrument Layer",
-        "decision": "Needs refinement",
-        "note": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names. The preview shows the previous version. Check the new render against film frame 730 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The instrument panel keeps its tilt and scale through the layer change and exits into the title.",
         "preview": "/components/replace-one-instrument-layer/",
         "editorialUse": "Audition a replacement voice while a second instrument layer retains its preset",
         "closestMatch": "Writing Persona Picker",
@@ -2647,9 +2647,9 @@
           "referencePeakFrame": 116,
           "componentPeakFrame": 116,
           "baselineMotionGap": 0.428,
-          "previousMotionGap": 0.493,
-          "revisedMotionGap": 0.347,
-          "largestMotionGap": 14.1
+          "previousMotionGap": 0.347,
+          "revisedMotionGap": 0.128,
+          "largestMotionGap": 3.5
         }
       },
       {
@@ -2664,8 +2664,8 @@
         "start": 26.733333333333334,
         "end": 31.066666666666666,
         "name": "Orbit Timbre Pad",
-        "decision": "Needs refinement",
-        "note": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function. The preview shows the previous version. Check the new render against film frame 811 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The edit into the orbital pad lands on frame nine. The control now follows the moving texture through the turn.",
         "preview": "/components/orbit-timbre-pad/",
         "pick": true,
         "editorialUse": "Demonstrate the blend and harmonic brightness of two supplied synthetic voices",
@@ -2679,9 +2679,9 @@
           "referencePeakFrame": 9,
           "componentPeakFrame": 9,
           "baselineMotionGap": 1.472,
-          "previousMotionGap": 2.418,
-          "revisedMotionGap": 1.295,
-          "largestMotionGap": 25.0
+          "previousMotionGap": 1.295,
+          "revisedMotionGap": 0.498,
+          "largestMotionGap": 7.5
         }
       },
       {

@@ -52,3 +52,33 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(media['/component-previews/flickering-letters-into-spaced-credit.png'].sha256, '575a579851e3c45f1326e60a65e0c31dbbe6933ffda2436fd04da96e5e35d76b');
   }
 });
+
+test('verified previews use the reviewed encodes and film timing for radial-filament-tunnel', () => {
+  {
+    const row = reviews['9DmebWQcBv0'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/radial-filament-tunnel/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 116);
+    assert.equal(row.motionReview.referencePeakFrame, 302);
+    assert.equal(media['/component-previews/radial-filament-tunnel.mp4'].sha256, '70d585c49eb3da68a7e447b6e3879376aaecfc3b24ed9a523471897099a5e0be');
+    assert.equal(media['/component-previews/radial-filament-tunnel.png'].sha256, 'ae0ca99172ba53b7435ea328ce31bc393ee20b08bb37cf4b106151f7863bb3f8');
+  }
+  {
+    const row = reviews['9DmebWQcBv0'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/replace-one-instrument-layer/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 116);
+    assert.equal(row.motionReview.referencePeakFrame, 116);
+    assert.equal(media['/component-previews/replace-one-instrument-layer.mp4'].sha256, '9efe6deee2d5a106a991f0ac24e6d6826cedbe8f897497455c8ae2cf20cf89e1');
+    assert.equal(media['/component-previews/replace-one-instrument-layer.png'].sha256, '1503c5743a65e7f70f45a2d73c84dfe05dca72e5d1d44cd742a88cd8710978e5');
+  }
+  {
+    const row = reviews['9DmebWQcBv0'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/orbit-timbre-pad/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 9);
+    assert.equal(row.motionReview.referencePeakFrame, 9);
+    assert.equal(media['/component-previews/orbit-timbre-pad.mp4'].sha256, 'd72f35f22175ff6edda36db90f9fafa022aad687c0b9a5513e69a26fa229eb75');
+    assert.equal(media['/component-previews/orbit-timbre-pad.png'].sha256, '90f1e2a6b0e670916364b08aa3dd88411fe50f9ddb75f93a489f6c305051c0b3');
+  }
+});
