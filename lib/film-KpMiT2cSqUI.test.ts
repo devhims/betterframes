@@ -48,9 +48,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 117);
     assert.equal(row.motionReview.referencePeakFrame, 117);
-    assert.equal(media['/component-previews/inverting-editor-choice.mp4'].sha256, '1c26fab363f0385edbd6e9b6479c1c737cec408f7b1519613778e93a6edadbea');
-    assert.equal(media['/component-previews/inverting-editor-choice.png'].sha256, '21944cb31b36da2b16e625ddf9f74b33c32aabc5790d63fbf2b7441fba3fa3da');
-    assert.equal(row.note, "The split and inversion align to frames 76 and 117. The typed line remains distinct from the editor surface.");
+    assert.equal(media['/component-previews/inverting-editor-choice.mp4'].sha256, '98d007056811bf2114952598cc7e7ea534e205638acb6bbea734d7ca9ce57b8d');
+    assert.equal(media['/component-previews/inverting-editor-choice.png'].sha256, '21c282bde2ae2b83d1d9a9384161184aa56d4a9d3c21f6c394387300f5ff5a50');
+    assert.equal(row.motionReview.previousMotionGap, 0.758);
+    assert.equal(row.motionReview.comparedFrames, 144);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 144);
+    assert.equal(row.motionReview.revisedMotionGap, 0.711);
+    assert.equal(row.note, "Adjusted the sky horizon and the transition between the two editor choices.");
   }
 });
 
@@ -61,25 +66,43 @@ test('verified previews use the reviewed encodes and film timing for widget-sket
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 143);
     assert.equal(row.motionReview.referencePeakFrame, 143);
-    assert.equal(media['/component-previews/widget-sketch-to-live-meter.mp4'].sha256, 'c962925f134353c986188c8f976d926540bdc56a96bd5619fe6dbda81ab78569');
-    assert.equal(media['/component-previews/widget-sketch-to-live-meter.png'].sha256, '8179c52a6657d415d6c4c7cd173b3028027ba311db5026ec83be3c585b2db139');
+    assert.equal(media['/component-previews/widget-sketch-to-live-meter.mp4'].sha256, '3884dbf14a18f12142589fdf3397492b9d8ac42efd8223b099cdef86e8ae7407');
+    assert.equal(media['/component-previews/widget-sketch-to-live-meter.png'].sha256, 'c68efad827db2a69ffc002f6262c9747343d2f37bd53cb27758afae54277c113');
+    assert.equal(row.motionReview.previousMotionGap, 1.424);
+    assert.equal(row.motionReview.comparedFrames, 158);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 158);
+    assert.equal(row.motionReview.revisedMotionGap, 1.301);
+    assert.equal(row.note, "Kept the title in frame through the push-in and matched the timing of the generated meter value.");
   }
   {
     const row = reviews['KpMiT2cSqUI'].segments.find(r => 'preview' in r && r.preview === '/components/publish-product-to-storefront/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 15);
+    assert.equal(row.motionReview.componentPeakFrame, 16);
     assert.equal(row.motionReview.referencePeakFrame, 15);
-    assert.equal(media['/component-previews/publish-product-to-storefront.mp4'].sha256, '67e9a8aa754145065ed3fab2c685ee13bd6eb531c4a2f91eeaaa4474f03a74f4');
-    assert.equal(media['/component-previews/publish-product-to-storefront.png'].sha256, 'a7ad3a16e98d658fc7229d3ce6f5e77856bc447ca6643a154f546cd34cfc0bba');
+    assert.equal(media['/component-previews/publish-product-to-storefront.mp4'].sha256, 'c0e33c05a5212799d72da88f26e8e19740f35a09786fc2b852118bab7c96242c');
+    assert.equal(media['/component-previews/publish-product-to-storefront.png'].sha256, 'd87b27be9b08171a0444faad2c6b54b6c4292c2c7ce2992d4d021a50a93f9d33');
+    assert.equal(row.motionReview.previousMotionGap, 0.595);
+    assert.equal(row.motionReview.comparedFrames, 44);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 44);
+    assert.equal(row.motionReview.revisedMotionGap, 0.785);
+    assert.equal(row.note, "Retimed the product insertion and enlarged the product photos.");
   }
   {
     const row = reviews['KpMiT2cSqUI'].segments.find(r => 'preview' in r && r.preview === '/components/checkout-recommendation-insert/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 22);
+    assert.equal(row.motionReview.componentPeakFrame, 20);
     assert.equal(row.motionReview.referencePeakFrame, 61);
-    assert.equal(media['/component-previews/checkout-recommendation-insert.mp4'].sha256, '63ae7f2617c6ce39669761a0117e4788b250792072ffaacac6791481deb3c491');
-    assert.equal(media['/component-previews/checkout-recommendation-insert.png'].sha256, '858aec22360d51a011ff4ec9fda7a67799f5efe2096d5017ee01a322bdc82b4f');
+    assert.equal(media['/component-previews/checkout-recommendation-insert.mp4'].sha256, '4883cd3b1c62b249396a995a40ef2d6286b85d4bc357e0d79edefd68a98e6f3e');
+    assert.equal(media['/component-previews/checkout-recommendation-insert.png'].sha256, 'c8f7996c4c93fcd435f93c562cc60476f83cd60d63f03227e86c2168c72d2e7f');
+    assert.equal(row.motionReview.previousMotionGap, 1.43);
+    assert.equal(row.motionReview.comparedFrames, 94);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 94);
+    assert.equal(row.motionReview.revisedMotionGap, 1.583);
+    assert.equal(row.note, "Adjusted the editor wash and recommendation scroll. The total stays in view with a separate editable tax row.");
   }
 });
