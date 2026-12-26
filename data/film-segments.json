@@ -2570,8 +2570,8 @@
         "start": 11.333333333333334,
         "end": 18.566666666666666,
         "name": "World Anchored Survey Reveal",
-        "decision": "Needs refinement",
-        "note": "A ground-space ring exposes an editable model from its center out. The camera continues past actual openings in the outer wall, changing the view into the stands. The earlier existing-component trial recorded partial reuse. The expanding aperture introduces a sharp amphitheater. A flat camera push cannot expose its far wall as the reference orbit does. The preview shows the previous version. Check the new render against film frame 725 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The reveal grows around a world-space anchor, with independent terrain visibility and an opening fade.",
         "preview": "/components/world-anchored-survey-reveal/",
         "pick": true,
         "editorialUse": "Resolve an architectural model at a selected location while the observer circles it",
@@ -2581,13 +2581,13 @@
           "sourceEndFrame": 1113,
           "comparedFrames": 434,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 45,
+          "largestChangeDifferenceFrame": 31,
           "referencePeakFrame": 411,
-          "componentPeakFrame": 259,
+          "componentPeakFrame": 379,
           "baselineMotionGap": 14.095,
-          "previousMotionGap": 13.562,
-          "revisedMotionGap": 13.461,
-          "largestMotionGap": 19.0
+          "previousMotionGap": 13.461,
+          "revisedMotionGap": 2.226,
+          "largestMotionGap": 5.9
         }
       },
       {
@@ -2621,8 +2621,8 @@
         "start": 39.78333333333333,
         "end": 40.833333333333336,
         "name": "District to Survey Site",
-        "decision": "Needs refinement",
-        "note": "A wide field of blocks gives way to one courtyard, with its surrounding roads still visible. The camera lands at the starting pose of the lower pass. The earlier existing-component trial recorded coverage gap. The source begins on a city-wide satellite view. A close view of the estate leaves the geographic approach unexplained. The preview shows the previous version. Check the new render against film frame 2408 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The district approach changes scale at frames 21 and 42. The terrain can be replaced or hidden.",
         "preview": "/components/district-to-survey-site/",
         "pick": true,
         "editorialUse": "Establish where a local survey belongs in the neighboring district",
@@ -2636,17 +2636,17 @@
           "referencePeakFrame": 42,
           "componentPeakFrame": 42,
           "baselineMotionGap": 5.272,
-          "previousMotionGap": 7.837,
-          "revisedMotionGap": 0.676,
-          "largestMotionGap": 9.6
+          "previousMotionGap": 0.676,
+          "revisedMotionGap": 0.406,
+          "largestMotionGap": 4.1
         }
       },
       {
         "start": 40.833333333333336,
         "end": 43.916666666666664,
         "name": "Descending Courtyard Pass",
-        "decision": "Needs refinement",
-        "note": "The camera begins at the district approach landing, descends and swings around the tower. The courtyard walls separate from the buildings behind them. The earlier existing-component trial recorded partial reuse. The estate grows while the camera approaches. The source changes altitude sharply enough to reveal a different side of the tower. The preview shows the previous version. Check the new render against film frame 2616 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The courtyard descends along a curved path with a slower approach and stronger final push.",
         "preview": "/components/descending-courtyard-pass/",
         "pick": true,
         "editorialUse": "Carry a regional survey into an oblique inspection of the same courtyard",
@@ -2658,11 +2658,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 166,
           "referencePeakFrame": 166,
-          "componentPeakFrame": 1,
+          "componentPeakFrame": 57,
           "baselineMotionGap": 1.755,
-          "previousMotionGap": 1.991,
-          "revisedMotionGap": 1.343,
-          "largestMotionGap": 3.9
+          "previousMotionGap": 1.343,
+          "revisedMotionGap": 1.059,
+          "largestMotionGap": 3.3
         }
       },
       {
@@ -2714,8 +2714,8 @@
         "start": 64.98333333333333,
         "end": 68.61666666666666,
         "name": "Descending Mast Detail",
-        "decision": "Needs refinement",
-        "note": "A gliding camera descends past dishes at different heights and azimuths. The nearer braces cross the mast and expose the fittings on the far side. The earlier existing-component trial recorded partial reuse. The antenna hardware is readable. A single still magnifies existing dishes and cannot uncover new ones as the source camera descends. The preview shows the previous version. Check the new render against film frame 4027 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The tower stays centered as the camera passes the decks and antenna details.",
         "preview": "/components/descending-mast-detail/",
         "editorialUse": "Show fittings attached to different sides and heights of a communications mast",
         "closestMatch": "Product Detail Zoom",
@@ -2724,13 +2724,13 @@
           "sourceEndFrame": 4116,
           "comparedFrames": 218,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 128,
+          "largestChangeDifferenceFrame": 2,
           "referencePeakFrame": 181,
-          "componentPeakFrame": 136,
+          "componentPeakFrame": 74,
           "baselineMotionGap": 1.729,
-          "previousMotionGap": 3.404,
-          "revisedMotionGap": 1.449,
-          "largestMotionGap": 4.1
+          "previousMotionGap": 1.449,
+          "revisedMotionGap": 0.392,
+          "largestMotionGap": 1.2
         }
       },
       {
