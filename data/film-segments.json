@@ -2586,7 +2586,7 @@
         "end": 21.8,
         "name": "Capture Pulse to Saved Poster",
         "decision": "Built",
-        "note": "The poster title and venue stay inside the tightening camera mask through the shutter transition.",
+        "note": "A single poster fills the opening photo, clears the note bar and moves to the lower right.",
         "preview": "/components/capture-pulse-to-saved-poster/",
         "pick": true,
         "editorialUse": "Capture a botanical event announcement and retain the same artwork on its saved card",
@@ -2600,9 +2600,10 @@
           "referencePeakFrame": 4,
           "componentPeakFrame": 4,
           "baselineMotionGap": 5.032,
-          "previousMotionGap": 2.148,
-          "revisedMotionGap": 2.169,
-          "largestMotionGap": 23.6
+          "previousMotionGap": 2.169,
+          "revisedMotionGap": 2.366,
+          "largestMotionGap": 23.6,
+          "deliveryFrames": 264
         }
       },
       {
@@ -2618,7 +2619,7 @@
         "end": 30.133333333333333,
         "name": "Saved Capture to Named Collection",
         "decision": "Built",
-        "note": "The capture contracts into the collection control. The collection name stays editable through the final contraction.",
+        "note": "The placeholder gives way to a caret and an inline tag. Confirmation clears before the bar closes.",
         "preview": "/components/saved-capture-to-named-collection/",
         "pick": true,
         "editorialUse": "File a captured poster into a user-selected collection",
@@ -2628,13 +2629,14 @@
           "sourceEndFrame": 903,
           "comparedFrames": 196,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 24,
+          "largestChangeDifferenceFrame": 129,
           "referencePeakFrame": 123,
           "componentPeakFrame": 120,
           "baselineMotionGap": 4.871,
-          "previousMotionGap": 3.621,
-          "revisedMotionGap": 2.601,
-          "largestMotionGap": 26.4
+          "previousMotionGap": 2.601,
+          "revisedMotionGap": 2.602,
+          "largestMotionGap": 15.6,
+          "deliveryFrames": 196
         }
       },
       {
@@ -2642,7 +2644,7 @@
         "end": 45.166666666666664,
         "name": "Hold to Record a Field Memo",
         "decision": "Built",
-        "note": "The recording control follows the phone transition at frame 150, then moves from the active recording into the saved memo.",
+        "note": "The button meets the side of the phone. The recording runs to six seconds and lifts into the saved state.",
         "preview": "/components/hold-to-record-a-field-memo/",
         "editorialUse": "Record a named field observation over the current workspace and return the memo there",
         "closestMatch": "Call Label to Voice Waveform",
@@ -2655,9 +2657,10 @@
           "referencePeakFrame": 150,
           "componentPeakFrame": 150,
           "baselineMotionGap": 1.813,
-          "previousMotionGap": 1.759,
-          "revisedMotionGap": 0.846,
-          "largestMotionGap": 12.5
+          "previousMotionGap": 0.846,
+          "revisedMotionGap": 1.039,
+          "largestMotionGap": 15.8,
+          "deliveryFrames": 451
         }
       },
       {
@@ -2689,7 +2692,7 @@
         "end": 70.33333333333333,
         "name": "Saved Poster to Event Checklist",
         "decision": "Built",
-        "note": "The selected poster carries into the event detail and checklist. The selected artwork and event data can be replaced.",
+        "note": "The summary and scrolling capture strip yield to the selected checklist, then cut back at frame 153.",
         "preview": "/components/saved-poster-to-event-checklist/",
         "pick": true,
         "editorialUse": "Open an event from a collection and show the tasks that belong to that event",
@@ -2701,11 +2704,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 153,
           "referencePeakFrame": 98,
-          "componentPeakFrame": 99,
+          "componentPeakFrame": 153,
           "baselineMotionGap": 0.518,
-          "previousMotionGap": 0.445,
-          "revisedMotionGap": 0.309,
-          "largestMotionGap": 4.5
+          "previousMotionGap": 0.309,
+          "revisedMotionGap": 0.453,
+          "largestMotionGap": 11.1,
+          "deliveryFrames": 205
         }
       },
       {
@@ -2721,7 +2725,7 @@
         "end": 79.5,
         "name": "Completed Reminder to Next Due",
         "decision": "Built",
-        "note": "The device pushes into the reminder at frame 17. Completing it moves the next due item into place.",
+        "note": "The completed row clears before the remaining reminders move up below the photograph.",
         "preview": "/components/completed-reminder-to-next-due/",
         "editorialUse": "Check a reminder and see the next scheduled item advance into the priority position",
         "closestMatch": "Phased Task Checklist",
@@ -2730,13 +2734,14 @@
           "sourceEndFrame": 2384,
           "comparedFrames": 144,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 17,
+          "largestChangeDifferenceFrame": 18,
           "referencePeakFrame": 17,
-          "componentPeakFrame": 17,
+          "componentPeakFrame": 18,
           "baselineMotionGap": 3.326,
-          "previousMotionGap": 3.032,
-          "revisedMotionGap": 0.927,
-          "largestMotionGap": 14.6
+          "previousMotionGap": 0.927,
+          "revisedMotionGap": 0.903,
+          "largestMotionGap": 12.8,
+          "deliveryFrames": 144
         }
       },
       {

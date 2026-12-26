@@ -48,9 +48,14 @@ test('verified previews use the reviewed encodes and film timing for capture-pul
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 4);
     assert.equal(row.motionReview.referencePeakFrame, 4);
-    assert.equal(media['/component-previews/capture-pulse-to-saved-poster.mp4'].sha256, '0d5e67f0f03e4a06c93211973f0cb55d5c249abbe3a536cbc8a2539bfc39afde');
-    assert.equal(media['/component-previews/capture-pulse-to-saved-poster.png'].sha256, 'e8ced95511c8f1a5b49c85436e159d8a05c50fd911b855baf756d8fbdafeffff');
-    assert.equal(row.note, "The poster title and venue stay inside the tightening camera mask through the shutter transition.");
+    assert.equal(media['/component-previews/capture-pulse-to-saved-poster.mp4'].sha256, 'e3bc5e6bf4cf774514c2ded8a7136e679b15a56515a075c914bfdec3fc0b189f');
+    assert.equal(media['/component-previews/capture-pulse-to-saved-poster.png'].sha256, '3fea543df8a1fc70a3666e5482ae79c87572c9359be4590afd2b9c4cd102748a');
+    assert.equal(row.motionReview.previousMotionGap, 2.169);
+    assert.equal(row.motionReview.comparedFrames, 264);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 264);
+    assert.equal(row.motionReview.revisedMotionGap, 2.366);
+    assert.equal(row.note, "A single poster fills the opening photo, clears the note bar and moves to the lower right.");
   }
   {
     const row = reviews['pAzJPmsWgKU'].segments.find(r => 'preview' in r && r.preview === '/components/saved-capture-to-named-collection/');
@@ -58,8 +63,14 @@ test('verified previews use the reviewed encodes and film timing for capture-pul
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 120);
     assert.equal(row.motionReview.referencePeakFrame, 123);
-    assert.equal(media['/component-previews/saved-capture-to-named-collection.mp4'].sha256, '76bee47649efae67873613b16c5aa3fdd6597f1b471a8d58fd40bea174dc69c7');
-    assert.equal(media['/component-previews/saved-capture-to-named-collection.png'].sha256, '719209680635ccbd765da1e25f70d3992fc4921ff508ab20fbcbf54bc5d97994');
+    assert.equal(media['/component-previews/saved-capture-to-named-collection.mp4'].sha256, '4b734ca48ee7c675fb4ef5ffd022a39a3386d660a40ce3739789bd05e18818cb');
+    assert.equal(media['/component-previews/saved-capture-to-named-collection.png'].sha256, 'b127313f97495cccde9181ea26d81467c77893cc9f88b08dd96730f1a8688344');
+    assert.equal(row.motionReview.previousMotionGap, 2.601);
+    assert.equal(row.motionReview.comparedFrames, 196);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 196);
+    assert.equal(row.motionReview.revisedMotionGap, 2.602);
+    assert.equal(row.note, "The placeholder gives way to a caret and an inline tag. Confirmation clears before the bar closes.");
   }
   {
     const row = reviews['pAzJPmsWgKU'].segments.find(r => 'preview' in r && r.preview === '/components/hold-to-record-a-field-memo/');
@@ -67,25 +78,43 @@ test('verified previews use the reviewed encodes and film timing for capture-pul
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 150);
     assert.equal(row.motionReview.referencePeakFrame, 150);
-    assert.equal(media['/component-previews/hold-to-record-a-field-memo.mp4'].sha256, '0c8affa0bab539ab8aee508cce7c9881e66f6e77362f6d178b167186c15b6a65');
-    assert.equal(media['/component-previews/hold-to-record-a-field-memo.png'].sha256, 'ddaedce4c9e142ee1c205c31f3292c52038d1d4202689c25bf2fe8051ee44e3a');
+    assert.equal(media['/component-previews/hold-to-record-a-field-memo.mp4'].sha256, '6ffd96867f7b754bbab9f63c1e6b8c9e70a27e8d701cf9ac6a44279583b120f5');
+    assert.equal(media['/component-previews/hold-to-record-a-field-memo.png'].sha256, '627155f1760f184571d71de4c1a89be6284d3f5f51c05ad3791c9b755edf977b');
+    assert.equal(row.motionReview.previousMotionGap, 0.846);
+    assert.equal(row.motionReview.comparedFrames, 451);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 451);
+    assert.equal(row.motionReview.revisedMotionGap, 1.039);
+    assert.equal(row.note, "The button meets the side of the phone. The recording runs to six seconds and lifts into the saved state.");
   }
   {
     const row = reviews['pAzJPmsWgKU'].segments.find(r => 'preview' in r && r.preview === '/components/saved-poster-to-event-checklist/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 99);
+    assert.equal(row.motionReview.componentPeakFrame, 153);
     assert.equal(row.motionReview.referencePeakFrame, 98);
-    assert.equal(media['/component-previews/saved-poster-to-event-checklist.mp4'].sha256, 'f47de8046a1fbaba68a3e0a96d0ec100c26d08ce2f85391bc8a0bd806c2d2652');
-    assert.equal(media['/component-previews/saved-poster-to-event-checklist.png'].sha256, '3f4bdeefc1b2a32b12f4a785c2d66e71c10d5a70f458b1ca2b8b929f635f60db');
+    assert.equal(media['/component-previews/saved-poster-to-event-checklist.mp4'].sha256, 'e387f51c02e00abf175dcd2471ce0491b24c82fea0147116cf187175d6723539');
+    assert.equal(media['/component-previews/saved-poster-to-event-checklist.png'].sha256, 'e3d4a46be2013fec13308307188dda1d29347b47c0c46743e9ead3668d95fca3');
+    assert.equal(row.motionReview.previousMotionGap, 0.309);
+    assert.equal(row.motionReview.comparedFrames, 205);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 205);
+    assert.equal(row.motionReview.revisedMotionGap, 0.453);
+    assert.equal(row.note, "The summary and scrolling capture strip yield to the selected checklist, then cut back at frame 153.");
   }
   {
     const row = reviews['pAzJPmsWgKU'].segments.find(r => 'preview' in r && r.preview === '/components/completed-reminder-to-next-due/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 17);
+    assert.equal(row.motionReview.componentPeakFrame, 18);
     assert.equal(row.motionReview.referencePeakFrame, 17);
-    assert.equal(media['/component-previews/completed-reminder-to-next-due.mp4'].sha256, '1b2e5243af2719998b43db05f0433e8a45548786914ed292be96d83d7a9bb97d');
-    assert.equal(media['/component-previews/completed-reminder-to-next-due.png'].sha256, 'c70a9b295cb26d2a98aa37f7e9b7b75fe82911221d3d0c3e8809a6a6d515e2b3');
+    assert.equal(media['/component-previews/completed-reminder-to-next-due.mp4'].sha256, '6f6ac4ca680bbd2b8091f5bc57dd495e2e24726e285593c1f8bde5f06304a322');
+    assert.equal(media['/component-previews/completed-reminder-to-next-due.png'].sha256, '03a652ecbedbe3319961883fdbf2dbca3c905a8c6ae75e1e71e7d72d2fe0c196');
+    assert.equal(row.motionReview.previousMotionGap, 0.927);
+    assert.equal(row.motionReview.comparedFrames, 144);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 144);
+    assert.equal(row.motionReview.revisedMotionGap, 0.903);
+    assert.equal(row.note, "The completed row clears before the remaining reminders move up below the photograph.");
   }
 });

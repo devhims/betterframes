@@ -33485,10 +33485,10 @@
       "fps": 30,
       "frames": 264,
       "posterFrame": 180,
-      "poster": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.e8ced95511c8f1a5b49c.png",
+      "poster": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.3fea543df8a1fc70a366.png",
       "preview": "/components/capture-pulse-to-saved-poster/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.0d5e67f0f03e4a06c932.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/capture-pulse-to-saved-poster.e3bc5e6bf4cf774514c2.mp4",
       "useCases": [
         "Capture a botanical event announcement and retain the same artwork on its saved card"
       ]
@@ -33549,10 +33549,10 @@
       "fps": 30,
       "frames": 144,
       "posterFrame": 76,
-      "poster": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.c70a9b295cb26d2a98aa.png",
+      "poster": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.03a652ecbedbe3319961.png",
       "preview": "/components/completed-reminder-to-next-due/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.1b2e5243af2719998b43.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/completed-reminder-to-next-due.6f6ac4ca680bbd2b8091.mp4",
       "useCases": [
         "Check a reminder and see the next scheduled item advance into the priority position"
       ]
@@ -33613,10 +33613,10 @@
       "fps": 30,
       "frames": 451,
       "posterFrame": 263,
-      "poster": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.ddaedce4c9e142ee1c20.png",
+      "poster": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.627155f1760f184571d7.png",
       "preview": "/components/hold-to-record-a-field-memo/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.0c8affa0bab539ab8aee.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/hold-to-record-a-field-memo.6ffd96867f7b754bbab9.mp4",
       "useCases": [
         "Record a named field observation over the current workspace and return the memo there"
       ]
@@ -33678,10 +33678,10 @@
       "fps": 30,
       "frames": 196,
       "posterFrame": 106,
-      "poster": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.719209680635ccbd765d.png",
+      "poster": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.b127313f97495cccde91.png",
       "preview": "/components/saved-capture-to-named-collection/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.76bee47649efae678736.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/saved-capture-to-named-collection.4b734ca48ee7c675fb4e.mp4",
       "useCases": [
         "File a captured poster into a user-selected collection"
       ]
@@ -33743,10 +33743,10 @@
       "fps": 30,
       "frames": 205,
       "posterFrame": 126,
-      "poster": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.3f4bdeefc1b2a32b12f4.png",
+      "poster": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.e3d4a46be2013fec1330.png",
       "preview": "/components/saved-poster-to-event-checklist/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.f47de8046a1fbaba68a3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/saved-poster-to-event-checklist.e387f51c02e00abf175d.mp4",
       "useCases": [
         "Open an event from a collection and show the tasks that belong to that event"
       ]
