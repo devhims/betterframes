@@ -46,10 +46,12 @@ test('verified previews use the reviewed encodes and film timing', () => {
     const row = reviews['XDYilxy1dn8'].segments.find(r => 'preview' in r && r.preview === '/components/hand-marked-lesson-headline/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 59);
+    assert.equal(row.motionReview.componentPeakFrame, 2);
     assert.equal(row.motionReview.referencePeakFrame, 59);
-    assert.equal(media['/component-previews/hand-marked-lesson-headline.mp4'].sha256, 'ac551fa042388f790754ddba143b8005bd5246ad902b4ef153e9397464dd50b5');
-    assert.equal(media['/component-previews/hand-marked-lesson-headline.png'].sha256, 'a8ed3938852766b4c5688aa3f694f4ea1f3ea74ec56dfbb406cff1a5ccff25e5');
+    assert.equal(media['/component-previews/hand-marked-lesson-headline.mp4'].sha256, 'cffdf1c7e45713d4c8779b80a69f6c69e1767e322f06131c790b15bb02ebdf5d');
+    assert.equal(media['/component-previews/hand-marked-lesson-headline.png'].sha256, 'de9cabd590c3daf7de94ab24fa15939bc92954488c2d124b0893b3381d8e6bd0');
+    assert.ok(row.motionReview.revisedMotionGap < 0.13);
+    assert.equal(row.note, "The line types in short groups, then the underline builds in three strokes. The closing push ends on frame 59. The example copy is editable.");
   }
 });
 
@@ -67,10 +69,12 @@ test('verified previews use the reviewed encodes and film timing for tool-choice
     const row = reviews['XDYilxy1dn8'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/prismatic-study-margins/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 61);
+    assert.equal(row.motionReview.componentPeakFrame, 60);
     assert.equal(row.motionReview.referencePeakFrame, 59);
-    assert.equal(media['/component-previews/prismatic-study-margins.mp4'].sha256, '98359f873d1c56e08118c43b734702d6ef431fc0eb39b6781b458e8629cba07c');
-    assert.equal(media['/component-previews/prismatic-study-margins.png'].sha256, '0d7095e7c6526f2ed47d9ded48adc82fdabea1762a13b8e7e8a039292a768fd3');
+    assert.equal(media['/component-previews/prismatic-study-margins.mp4'].sha256, '7b29b1e73b62536dcb420e359ae0b0e2489d270c5929abc57a46ea0885aa1c88');
+    assert.equal(media['/component-previews/prismatic-study-margins.png'].sha256, 'f038ce1944166bf83433a1c45fff66d1faf60e34d28358fabf0a74c2dcd870fe');
+    assert.ok(row.motionReview.revisedMotionGap < 0.657);
+    assert.equal(row.note, "A six-second cycle carries the refracted green and amber edges through the worksheet. Both exposed margins were compared through the 789-frame interval. The long green sweep repeats sooner than in the film.");
   }
   {
     const row = reviews['XDYilxy1dn8'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/worksheet-to-guided-calculation/');
