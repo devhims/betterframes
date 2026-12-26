@@ -2553,5 +2553,181 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "DyDa7QpSf40": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.52,
+        "name": "Opening question in three cuts",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal covers the brief phrases. The cuts change scale to punch the last words.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 2.52,
+        "end": 8.96,
+        "name": "Portfolio and specimen montage",
+        "decision": "Skip",
+        "note": "The campaign cuts among complete example designs. Individual illustrations, patterns and lettering are campaign artwork."
+      },
+      {
+        "start": 8.96,
+        "end": 10.4,
+        "name": "From your browser",
+        "decision": "Reuse",
+        "note": "The condensed black title continues the opening text treatment."
+      },
+      {
+        "start": 10.4,
+        "end": 15.8,
+        "name": "Design canvas and poster-detail tour",
+        "decision": "Reuse",
+        "note": "Glowing Canvas Edge Reveal covers the canvas entry. The following crops inspect a specific poster and barcode.",
+        "preview": "/components/glowing-canvas-edge-reveal/"
+      },
+      {
+        "start": 15.8,
+        "end": 16.96,
+        "name": "Feature intertitle",
+        "decision": "Reuse",
+        "note": "The same stacked type introduces the vector tools."
+      },
+      {
+        "start": 16.96,
+        "end": 19.36,
+        "name": "Bézier Letter Pullback",
+        "decision": "Built",
+        "note": "The editable curve and tangent now track the close view before the pullback. The final two type styles settle together.",
+        "preview": "/components/bezier-letter-pullback/",
+        "pick": true,
+        "editorialUse": "Demonstrate a vector tangent adjustment and reveal the larger title it belongs to",
+        "closestMatch": "Perspective Text Warp",
+        "motionReview": {
+          "sourceStartFrame": 424,
+          "sourceEndFrame": 483,
+          "comparedFrames": 60,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 44,
+          "referencePeakFrame": 46,
+          "componentPeakFrame": 45,
+          "baselineMotionGap": 6.662,
+          "previousMotionGap": 5.366,
+          "revisedMotionGap": 4.974,
+          "largestMotionGap": 26.0
+        }
+      },
+      {
+        "start": 19.36,
+        "end": 22.28,
+        "name": "Generate any design",
+        "decision": "Reuse",
+        "note": "Poster Design Prompt covers the creative prompt. Examples of generated work change behind it.",
+        "preview": "/components/poster-design-prompt/"
+      },
+      {
+        "start": 22.28,
+        "end": 26.4,
+        "name": "Fonts and type specimens",
+        "decision": "Reuse",
+        "note": "Website Showcase Grid covers the specimen wall behind a title. The individual type treatments are portfolio assets.",
+        "preview": "/components/website-showcase-grid/"
+      },
+      {
+        "start": 26.4,
+        "end": 28.96,
+        "name": "Poster texture controls",
+        "decision": "Skip",
+        "note": "Quick cuts move among the editor rails and texture thumbnails without settling on a distinct applied result."
+      },
+      {
+        "start": 28.96,
+        "end": 33.64,
+        "name": "Artboard Word Chase",
+        "decision": "Built",
+        "note": "The cursor follows the changing boards, then reaches the project and closing line at frame 111. The script lettering and images are substitutes.",
+        "preview": "/components/artboard-word-chase/",
+        "pick": true,
+        "editorialUse": "Write a short campaign idea across different-sized brand deliverables",
+        "closestMatch": "Website Showcase Grid",
+        "motionReview": {
+          "sourceStartFrame": 724,
+          "sourceEndFrame": 840,
+          "comparedFrames": 117,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 48,
+          "referencePeakFrame": 111,
+          "componentPeakFrame": 111,
+          "baselineMotionGap": 32.763,
+          "previousMotionGap": 25.372,
+          "revisedMotionGap": 13.164,
+          "largestMotionGap": 47.6
+        }
+      },
+      {
+        "start": 33.4,
+        "end": 37.2,
+        "name": "Collaborator Artwork Review",
+        "decision": "Built",
+        "note": "The artwork and cursor change together on the cuts at frames 28 and 68. The artwork is replaceable.",
+        "preview": "/components/collaborator-artwork-review/",
+        "editorialUse": "Show collaborators marking up a graphic, reviewing its packaging and commenting on the proof",
+        "closestMatch": "Timecoded Review Comment Pins",
+        "motionReview": {
+          "sourceStartFrame": 835,
+          "sourceEndFrame": 929,
+          "comparedFrames": 95,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 28,
+          "referencePeakFrame": 28,
+          "componentPeakFrame": 68,
+          "baselineMotionGap": 5.482,
+          "previousMotionGap": 4.05,
+          "revisedMotionGap": 2.432,
+          "largestMotionGap": 16.2
+        }
+      },
+      {
+        "start": 37.2,
+        "end": 38.64,
+        "name": "Made for designers",
+        "decision": "Reuse",
+        "note": "The black title continues the condensed intertitle style."
+      },
+      {
+        "start": 38.64,
+        "end": 41.48,
+        "name": "Blank Artboard to Template Wall",
+        "decision": "Built",
+        "note": "The blank sheet enters at frame 16 and the template wall at 34. The second headline stays visible through the pullback.",
+        "preview": "/components/blank-artboard-to-template-wall/",
+        "pick": true,
+        "editorialUse": "Contrast a blank project with a ready-made library of starting points",
+        "closestMatch": "Website Showcase Grid",
+        "motionReview": {
+          "sourceStartFrame": 966,
+          "sourceEndFrame": 1036,
+          "comparedFrames": 71,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 16,
+          "referencePeakFrame": 34,
+          "componentPeakFrame": 34,
+          "baselineMotionGap": 11.598,
+          "previousMotionGap": 10.409,
+          "revisedMotionGap": 7.087,
+          "largestMotionGap": 48.0
+        }
+      },
+      {
+        "start": 41.48,
+        "end": 45.0,
+        "name": "Start for free and Kittl lockup",
+        "decision": "Skip",
+        "note": "The CTA clears to a close-up of the custom K before the complete wordmark holds."
+      }
+    ],
+    "objective": "Show designers how to move from precise vector work to an overview of an entire project.",
+    "editorialPattern": "Use one curve as a landmark, reveal the letter around it and pull back again to show the surrounding artboards."
   }
 }

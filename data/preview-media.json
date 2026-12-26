@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/artboard-word-chase.mp4": {
+    "fps": 25.0,
+    "frames": 117,
+    "sha256": "2b9f52c0b0783bdaeb831737cc904ce1af77d1ba6f723c669d2cea0d51571f7a",
+    "url": "https://media.betterframes.dev/component-previews/artboard-word-chase.2b9f52c0b0783bdaeb83.mp4"
+  },
+  "/component-previews/artboard-word-chase.png": {
+    "sha256": "eeb569ad9bb25cf20cce7ab5f47e4d71dce60ea1d8dc17d5f7589d52d9cbee54",
+    "url": "https://media.betterframes.dev/component-previews/artboard-word-chase.eeb569ad9bb25cf20cce.png"
+  },
+  "/component-previews/bezier-letter-pullback.mp4": {
+    "fps": 25.0,
+    "frames": 60,
+    "sha256": "b6869dc54a8f4b28a77562e7431728f27546046b5444d55dcc0ccd9d32a5ba8e",
+    "url": "https://media.betterframes.dev/component-previews/bezier-letter-pullback.b6869dc54a8f4b28a775.mp4"
+  },
+  "/component-previews/bezier-letter-pullback.png": {
+    "sha256": "449cff60605a32497e84a3eaed98edb94c5bf105fd7976521f67b4ea7579926d",
+    "url": "https://media.betterframes.dev/component-previews/bezier-letter-pullback.449cff60605a32497e84.png"
+  },
+  "/component-previews/blank-artboard-to-template-wall.mp4": {
+    "fps": 25.0,
+    "frames": 71,
+    "sha256": "a5a004e4ea7fe3a04575c1b22214ffa47e81fec9460a9c55674c7cba4ee179e2",
+    "url": "https://media.betterframes.dev/component-previews/blank-artboard-to-template-wall.a5a004e4ea7fe3a04575.mp4"
+  },
+  "/component-previews/blank-artboard-to-template-wall.png": {
+    "sha256": "3720c8770a62a1e3b6b28fb8248f996daf4defaa0d8d9708f396db7e06e85ac0",
+    "url": "https://media.betterframes.dev/component-previews/blank-artboard-to-template-wall.3720c8770a62a1e3b6b2.png"
+  },
+  "/component-previews/collaborator-artwork-review.mp4": {
+    "fps": 25.0,
+    "frames": 95,
+    "sha256": "a6fe05cd95a2a2e9a55dd8f887b836ca9b0cbc7a627562257109807af1462782",
+    "url": "https://media.betterframes.dev/component-previews/collaborator-artwork-review.a6fe05cd95a2a2e9a55d.mp4"
+  },
+  "/component-previews/collaborator-artwork-review.png": {
+    "sha256": "65e512be4c25367857fd81ef2b6d35540f99ee376481da5fd8aab7c34adedeb0",
+    "url": "https://media.betterframes.dev/component-previews/collaborator-artwork-review.65e512be4c25367857fd.png"
   }
 }
