@@ -2640,7 +2640,7 @@
         "end": 32.5325,
         "name": "Campaign Grid to Portrait Strip",
         "decision": "Needs refinement",
-        "note": "Four tiles gather beside the claim, then separate into portrait crops around the selected artwork. The preview shows the previous version. Compare the revised motion near film frame 724 before release.",
+        "note": "Four tiles gather beside the claim, then separate into portrait crops around the selected artwork. The preview shows the previous version. Check the new render against film frame 779 and its neighbors before release.",
         "preview": "/components/campaign-grid-to-portrait-strip/",
         "pick": true,
         "editorialUse": "Expand a set of square trail campaign options into a browsable portrait row",
@@ -2649,9 +2649,14 @@
           "sourceStartFrame": 667,
           "sourceEndFrame": 779,
           "comparedFrames": 113,
-          "largestChangeDifferenceFrame": 57,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 112,
           "referencePeakFrame": 56,
-          "componentPeakFrame": 54
+          "componentPeakFrame": 55,
+          "baselineMotionGap": 7.096,
+          "previousMotionGap": 4.696,
+          "revisedMotionGap": 4.582,
+          "largestMotionGap": 18.3
         }
       },
       {
@@ -2659,7 +2664,7 @@
         "end": 34.993291666666664,
         "name": "Fixed Artwork Locale Swap",
         "decision": "Needs refinement",
-        "note": "The image stays fixed after the slide. Each locale replaces only its measured headline and language label. The preview shows the previous version. Compare the revised motion near film frame 789 before release.",
+        "note": "The image stays fixed after the slide. Each locale replaces only its measured headline and language label. The preview shows the previous version. Check the new render against film frame 785 and its neighbors before release.",
         "preview": "/components/fixed-artwork-locale-swap/",
         "pick": true,
         "editorialUse": "Show a regional poster in several languages with the product locked in position",
@@ -2668,9 +2673,14 @@
           "sourceStartFrame": 780,
           "sourceEndFrame": 838,
           "comparedFrames": 59,
-          "largestChangeDifferenceFrame": 9,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 5,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 6
+          "componentPeakFrame": 4,
+          "baselineMotionGap": 2.702,
+          "previousMotionGap": 4.337,
+          "revisedMotionGap": 2.262,
+          "largestMotionGap": 34.9
         }
       },
       {
@@ -2678,7 +2688,7 @@
         "end": 40.582208333333334,
         "name": "Campaign Formats to Evidence",
         "decision": "Needs refinement",
-        "note": "Portraits and banners reorganize into a consistent board. The chosen tile stays visible as the evidence sheet lifts off. The preview shows the previous version. Compare the revised motion near film frame 915 before release.",
+        "note": "Portraits and banners reorganize into a consistent board. The chosen tile stays visible as the evidence sheet lifts off. The preview shows the previous version. Check the new render against film frame 846 and its neighbors before release.",
         "preview": "/components/campaign-formats-to-evidence/",
         "editorialUse": "Trace the selected placement from a multi-format campaign into a review record",
         "closestMatch": "Image Gallery Focus",
@@ -2686,9 +2696,14 @@
           "sourceStartFrame": 839,
           "sourceEndFrame": 972,
           "comparedFrames": 134,
-          "largestChangeDifferenceFrame": 76,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 7,
           "referencePeakFrame": 7,
-          "componentPeakFrame": 76
+          "componentPeakFrame": 62,
+          "baselineMotionGap": 1.812,
+          "previousMotionGap": 2.412,
+          "revisedMotionGap": 1.714,
+          "largestMotionGap": 10.9
         }
       },
       {
@@ -2704,7 +2719,7 @@
         "end": 48.5485,
         "name": "Evidence Pair to Variant Wall",
         "decision": "Needs refinement",
-        "note": "An editable performance table and the reviewed design appear side by side. A shared scroll introduces the next set of variants. The preview shows the previous version. Compare the revised motion near film frame 1123 before release.",
+        "note": "An editable performance table and the reviewed design appear side by side. A shared scroll introduces the next set of variants. The preview shows the previous version. Check the new render against film frame 1141 and its neighbors before release.",
         "preview": "/components/evidence-pair-to-variant-wall/",
         "pick": true,
         "editorialUse": "Show how a campaign review leads to the next batch of editable creative",
@@ -2713,9 +2728,14 @@
           "sourceStartFrame": 1071,
           "sourceEndFrame": 1163,
           "comparedFrames": 93,
-          "largestChangeDifferenceFrame": 52,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 70,
           "referencePeakFrame": 52,
-          "componentPeakFrame": 70
+          "componentPeakFrame": 52,
+          "baselineMotionGap": 6.576,
+          "previousMotionGap": 6.122,
+          "revisedMotionGap": 3.707,
+          "largestMotionGap": 40.8
         }
       },
       {
