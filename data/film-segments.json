@@ -2562,7 +2562,7 @@
         "end": 15.833333333333334,
         "name": "Radial Filament Tunnel",
         "decision": "Needs refinement",
-        "note": "Soft filaments travel around a dark opening. Short inner streaks and longer bent outer ridges share the same center. Two editable colors and a phase offset control the loop. The preview shows the previous version. Compare the revised motion near film frame 302 before release.",
+        "note": "Soft filaments travel around a dark opening. Short inner streaks and longer bent outer ridges share the same center. Two editable colors and a phase offset control the loop. The preview shows the previous version. Check the new render against film frame 302 and its neighbors before release.",
         "preview": "/components/radial-filament-tunnel/",
         "pick": true,
         "editorialUse": "Give a suspense cue or nocturnal exhibit one continuous field under several title changes",
@@ -2571,9 +2571,14 @@
           "sourceStartFrame": 0,
           "sourceEndFrame": 474,
           "comparedFrames": 475,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 302,
           "referencePeakFrame": 302,
-          "componentPeakFrame": 117
+          "componentPeakFrame": 117,
+          "baselineMotionGap": 0.208,
+          "previousMotionGap": 0.175,
+          "revisedMotionGap": 0.172,
+          "largestMotionGap": 2.4
         }
       },
       {
@@ -2581,7 +2586,7 @@
         "end": 5.066666666666666,
         "name": "Flickering Letters into Spaced Credit",
         "decision": "Needs refinement",
-        "note": "Individual letters briefly flicker in different positions, then settle into one tracked line. The center and the final reading position stay fixed with replacement copy. The preview shows the previous version. Compare the revised motion near film frame 65 before release.",
+        "note": "Individual letters briefly flicker in different positions, then settle into one tracked line. The center and the final reading position stay fixed with replacement copy. The preview shows the previous version. Check the new render against film frame 65 and its neighbors before release.",
         "preview": "/components/flickering-letters-into-spaced-credit/",
         "pick": true,
         "editorialUse": "Introduce an instrument maker or composer in a dark opening",
@@ -2590,9 +2595,14 @@
           "sourceStartFrame": 0,
           "sourceEndFrame": 151,
           "comparedFrames": 152,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 65,
           "referencePeakFrame": 65,
-          "componentPeakFrame": 24
+          "componentPeakFrame": 23,
+          "baselineMotionGap": 0.239,
+          "previousMotionGap": 0.163,
+          "revisedMotionGap": 0.156,
+          "largestMotionGap": 0.9
         }
       },
       {
@@ -2624,7 +2634,7 @@
         "end": 24.4,
         "name": "Replace One Instrument Layer",
         "decision": "Needs refinement",
-        "note": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names. The preview shows the previous version. Compare the revised motion near film frame 730 before release.",
+        "note": "A voice library opens for one instrument layer. The selected preset changes there and the second layer keeps its original sound. The closing summary carries both names. The preview shows the previous version. Check the new render against film frame 730 and its neighbors before release.",
         "preview": "/components/replace-one-instrument-layer/",
         "editorialUse": "Audition a replacement voice while a second instrument layer retains its preset",
         "closestMatch": "Writing Persona Picker",
@@ -2632,9 +2642,14 @@
           "sourceStartFrame": 614,
           "sourceEndFrame": 731,
           "comparedFrames": 118,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 116,
           "referencePeakFrame": 116,
-          "componentPeakFrame": 117
+          "componentPeakFrame": 116,
+          "baselineMotionGap": 0.428,
+          "previousMotionGap": 0.493,
+          "revisedMotionGap": 0.347,
+          "largestMotionGap": 14.1
         }
       },
       {
@@ -2650,7 +2665,7 @@
         "end": 31.066666666666666,
         "name": "Orbit Timbre Pad",
         "decision": "Needs refinement",
-        "note": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function. The preview shows the previous version. Compare the revised motion near film frame 811 before release.",
+        "note": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function. The preview shows the previous version. Check the new render against film frame 811 and its neighbors before release.",
         "preview": "/components/orbit-timbre-pad/",
         "pick": true,
         "editorialUse": "Demonstrate the blend and harmonic brightness of two supplied synthetic voices",
@@ -2659,9 +2674,14 @@
           "sourceStartFrame": 802,
           "sourceEndFrame": 931,
           "comparedFrames": 130,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 9,
           "referencePeakFrame": 9,
-          "componentPeakFrame": 9
+          "componentPeakFrame": 9,
+          "baselineMotionGap": 1.472,
+          "previousMotionGap": 2.418,
+          "revisedMotionGap": 1.295,
+          "largestMotionGap": 25.0
         }
       },
       {
