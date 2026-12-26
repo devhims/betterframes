@@ -2561,8 +2561,8 @@
         "start": 0.0,
         "end": 11.04,
         "name": "Drifting Pigment Field",
-        "decision": "Needs refinement",
-        "note": "Broad pools of color drift under a finer moving grain. Thin pigment lines collect at uneven edges. Two inks and a phase control preserve the soft periodic movement. The preview shows the previous version. Check the new render against film frame 262 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The blue pigment field moves behind the separate roster and title layers, with a matching Canvas fallback.",
         "preview": "/components/drifting-pigment-field/",
         "pick": true,
         "editorialUse": "Move a granulated wash under quiet editorial copy or an instrument demonstration",
@@ -2572,13 +2572,13 @@
           "sourceEndFrame": 275,
           "comparedFrames": 276,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 262,
+          "largestChangeDifferenceFrame": 275,
           "referencePeakFrame": 262,
-          "componentPeakFrame": 241,
+          "componentPeakFrame": 252,
           "baselineMotionGap": 0.664,
-          "previousMotionGap": 0.643,
-          "revisedMotionGap": 0.64,
-          "largestMotionGap": 3.9
+          "previousMotionGap": 0.64,
+          "revisedMotionGap": 0.406,
+          "largestMotionGap": 2.4
         }
       },
       {
@@ -2609,8 +2609,8 @@
         "start": 15.08,
         "end": 22.0,
         "name": "Turning Stone Caption",
-        "decision": "Needs refinement",
-        "note": "An extruded solid approaches and turns around its vertical axis. Its far face and inner opening change on screen while the first caption holds position and gives way to the second. The preview shows the previous version. Check the new render against film frame 532 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The turning form fills the camera before the preset cut. A contrasting edge protects replacement text.",
         "preview": "/components/turning-stone-caption/",
         "editorialUse": "Describe a material while its cutout and side faces turn behind stationary words",
         "closestMatch": "Product Detail Zoom",
@@ -2619,21 +2619,21 @@
           "sourceEndFrame": 549,
           "comparedFrames": 173,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 155,
+          "largestChangeDifferenceFrame": 109,
           "referencePeakFrame": 155,
-          "componentPeakFrame": 50,
+          "componentPeakFrame": 155,
           "baselineMotionGap": 3.655,
-          "previousMotionGap": 2.708,
-          "revisedMotionGap": 2.705,
-          "largestMotionGap": 67.9
+          "previousMotionGap": 2.705,
+          "revisedMotionGap": 2.3,
+          "largestMotionGap": 62.2
         }
       },
       {
         "start": 22.0,
         "end": 25.32,
         "name": "Three Voice Sculpture Audition",
-        "decision": "Needs refinement",
-        "note": "The selected patch provides up to three tonal voices. Each has a named sculpture, a repeating accent and a level bar driven by the same envelope as its audio. The sample preview carries an original synthesized phrase. The preview shows the previous version. Check the new render against film frame 606 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The three sculptures move independently before the diagonal transition. The caption edge adapts for contrast.",
         "preview": "/components/three-voice-sculpture-audition/",
         "pick": true,
         "editorialUse": "Audition an editable chord while identifying the tone and intensity of every voice",
@@ -2647,9 +2647,9 @@
           "referencePeakFrame": 56,
           "componentPeakFrame": 56,
           "baselineMotionGap": 2.099,
-          "previousMotionGap": 0.589,
-          "revisedMotionGap": 0.585,
-          "largestMotionGap": 6.2
+          "previousMotionGap": 0.585,
+          "revisedMotionGap": 0.315,
+          "largestMotionGap": 10.0
         }
       },
       {
@@ -2696,8 +2696,8 @@
         "start": 39.44,
         "end": 42.36,
         "name": "Ensemble Preset to Voice Roster",
-        "decision": "Needs refinement",
-        "note": "An ensemble name is selected from a library. Its roster shows the names and individual sculptures from that preset. Selection timing is authored across the source edit between the two browser views. The preview shows the previous version. Check the new render against film frame 999 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selected preset gives way to the voice roster while the surrounding pigment stays visible.",
         "preview": "/components/ensemble-preset-to-voice-roster/",
         "editorialUse": "Expose exactly which voices are in a selected ensemble preset",
         "closestMatch": "Replace One Instrument Layer",
@@ -2710,17 +2710,17 @@
           "referencePeakFrame": 13,
           "componentPeakFrame": 13,
           "baselineMotionGap": 1.216,
-          "previousMotionGap": 1.034,
-          "revisedMotionGap": 0.971,
-          "largestMotionGap": 12.2
+          "previousMotionGap": 0.971,
+          "revisedMotionGap": 0.671,
+          "largestMotionGap": 11.0
         }
       },
       {
         "start": 42.36,
         "end": 48.0,
         "name": "Horizon Stroke Title",
-        "decision": "Needs refinement",
-        "note": "A slow pullback leaves a readable horizon as independent monoline letters trace on and hold. The landscape and title are replaceable separately. The geometric uppercase alphabet is drawn for this component. The preview shows the previous version. Check the new render against film frame 1060 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The stroke title is drawn over a moving dune horizon, with editable glyphs and illustrative landscape art.",
         "preview": "/components/horizon-stroke-title/",
         "pick": true,
         "editorialUse": "Reveal a short maker name a stroke at a time over a landscape plate",
@@ -2734,9 +2734,9 @@
           "referencePeakFrame": 1,
           "componentPeakFrame": 1,
           "baselineMotionGap": 0.702,
-          "previousMotionGap": 0.554,
-          "revisedMotionGap": 0.376,
-          "largestMotionGap": 19.5
+          "previousMotionGap": 0.376,
+          "revisedMotionGap": 0.305,
+          "largestMotionGap": 6.5
         }
       },
       {
