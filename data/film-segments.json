@@ -2570,7 +2570,7 @@
         "end": 5.1,
         "name": "Tool Choice to Opening Book",
         "decision": "Needs refinement",
-        "note": "The selected row clears. A closed spine opens into a book with a turning inner page. The preview shows the previous version. Compare the revised motion near film frame 60 before release.",
+        "note": "The selected row clears. A closed spine opens into a book with a turning inner page. The preview shows the previous version. Check the new render against film frame 60 and its neighbors before release.",
         "preview": "/components/tool-choice-to-opening-book/",
         "pick": true,
         "editorialUse": "Introduce a reading or training mode as its menu choice opens into a book",
@@ -2579,9 +2579,14 @@
           "sourceStartFrame": 54,
           "sourceEndFrame": 152,
           "comparedFrames": 99,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 6,
           "referencePeakFrame": 6,
-          "componentPeakFrame": 6
+          "componentPeakFrame": 6,
+          "baselineMotionGap": 0.401,
+          "previousMotionGap": 0.409,
+          "revisedMotionGap": 0.389,
+          "largestMotionGap": 2.9
         }
       },
       {
@@ -2589,7 +2594,7 @@
         "end": 7.1,
         "name": "Hand-Marked Lesson Headline",
         "decision": "Needs refinement",
-        "note": "The focus word becomes readable and the drawn mark lands on that word. The check and circle are variants for later chapters. The preview shows the previous version. Compare the revised motion near film frame 156 before release.",
+        "note": "The focus word becomes readable and the drawn mark lands on that word. The check and circle are variants for later chapters. The preview shows the previous version. Check the new render against film frame 156 and its neighbors before release.",
         "preview": "/components/hand-marked-lesson-headline/",
         "pick": true,
         "editorialUse": "Mark a workshop chapter’s operative word with a deliberate hand annotation",
@@ -2598,9 +2603,14 @@
           "sourceStartFrame": 153,
           "sourceEndFrame": 212,
           "comparedFrames": 60,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 3,
           "referencePeakFrame": 59,
-          "componentPeakFrame": 28
+          "componentPeakFrame": 55,
+          "baselineMotionGap": 0.199,
+          "previousMotionGap": 0.133,
+          "revisedMotionGap": 0.13,
+          "largestMotionGap": 0.6
         }
       },
       {
@@ -2608,7 +2618,7 @@
         "end": 31.433333333333334,
         "name": "Prismatic Study Margins",
         "decision": "Needs refinement",
-        "note": "Bands of spectral color curve in from the edges while the center remains available for text. The preview shows the previous version. Compare the revised motion near film frame 213 before release.",
+        "note": "Bands of spectral color curve in from the edges while the center remains available for text. The preview shows the previous version. Check the new render against film frame 213 and its neighbors before release.",
         "preview": "/components/prismatic-study-margins/",
         "editorialUse": "Carry a lesson title and a high-density worked example against a consistent animated field",
         "closestMatch": "Defocused Color Pools",
@@ -2616,9 +2626,14 @@
           "sourceStartFrame": 154,
           "sourceEndFrame": 942,
           "comparedFrames": 180,
+          "loopFrames": 609,
           "largestChangeDifferenceFrame": 59,
           "referencePeakFrame": 59,
-          "componentPeakFrame": 86
+          "componentPeakFrame": 59,
+          "baselineMotionGap": 0.668,
+          "previousMotionGap": 0.67,
+          "revisedMotionGap": 0.657,
+          "largestMotionGap": 53.6
         }
       },
       {
@@ -2634,7 +2649,7 @@
         "end": 31.433333333333334,
         "name": "Worksheet to Guided Calculation",
         "decision": "Needs refinement",
-        "note": "Facts become a formula. The learner asks for guidance, reads the fraction, and submits the calculated result. The preview shows the previous version. Compare the revised motion near film frame 817 before release.",
+        "note": "Facts become a formula. The learner asks for guidance, reads the fraction, and submits the calculated result. The preview shows the previous version. Check the new render against film frame 817 and its neighbors before release.",
         "preview": "/components/worksheet-to-guided-calculation/",
         "pick": true,
         "editorialUse": "Demonstrate a learner moving from a route worksheet to a checked average speed",
@@ -2643,9 +2658,14 @@
           "sourceStartFrame": 333,
           "sourceEndFrame": 942,
           "comparedFrames": 610,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 484,
           "referencePeakFrame": 483,
-          "componentPeakFrame": 283
+          "componentPeakFrame": 283,
+          "baselineMotionGap": 0.632,
+          "previousMotionGap": 0.584,
+          "revisedMotionGap": 0.58,
+          "largestMotionGap": 6.3
         }
       },
       {
@@ -2661,7 +2681,7 @@
         "end": 44.4,
         "name": "Quiz Answer to Teach-Back",
         "decision": "Needs refinement",
-        "note": "The learner’s answer is checked. A second question asks for a teach-back before feedback arrives. The preview shows the previous version. Compare the revised motion near film frame 1102 before release.",
+        "note": "The learner’s answer is checked. A second question asks for a teach-back before feedback arrives. The preview shows the previous version. Check the new render against film frame 1102 and its neighbors before release.",
         "preview": "/components/quiz-answer-to-teach-back/",
         "pick": true,
         "editorialUse": "Turn a practice quiz into a check that the learner understands the reasoning",
@@ -2670,9 +2690,14 @@
           "sourceStartFrame": 1003,
           "sourceEndFrame": 1331,
           "comparedFrames": 329,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 99,
           "referencePeakFrame": 98,
-          "componentPeakFrame": 162
+          "componentPeakFrame": 162,
+          "baselineMotionGap": 0.607,
+          "previousMotionGap": 0.512,
+          "revisedMotionGap": 0.512,
+          "largestMotionGap": 4.5
         }
       },
       {
@@ -2688,7 +2713,7 @@
         "end": 59.4,
         "name": "Topic to Personal Example",
         "decision": "Needs refinement",
-        "note": "A broad explanation yields to the learner’s own context. The next message turns that context into a worked example and a new question. The preview shows the previous version. Compare the revised motion near film frame 1516 before release.",
+        "note": "A broad explanation yields to the learner’s own context. The next message turns that context into a worked example and a new question. The preview shows the previous version. Check the new render against film frame 1517 and its neighbors before release.",
         "preview": "/components/topic-to-personal-example/",
         "editorialUse": "Explain map scale through the learner’s own trip rather than a generic example",
         "closestMatch": "Quiz Answer to Teach-Back",
@@ -2696,9 +2721,14 @@
           "sourceStartFrame": 1392,
           "sourceEndFrame": 1781,
           "comparedFrames": 390,
-          "largestChangeDifferenceFrame": 124,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 125,
           "referencePeakFrame": 125,
-          "componentPeakFrame": 125
+          "componentPeakFrame": 124,
+          "baselineMotionGap": 2.28,
+          "previousMotionGap": 2.076,
+          "revisedMotionGap": 2.061,
+          "largestMotionGap": 10.4
         }
       },
       {
