@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/amend-a-running-checklist.mp4": {
+    "fps": 24.0,
+    "frames": 360,
+    "sha256": "f1ca4abcc123196a7b46ca25d130518d0ca87525833ad1361366e0ef3e46f309",
+    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.f1ca4abcc123196a7b46.mp4"
+  },
+  "/component-previews/amend-a-running-checklist.png": {
+    "sha256": "1ff409522a5bdb88645c4f5a82988c7f5820c5ae2e36d1679252ba8e643ddcaa",
+    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.1ff409522a5bdb88645c.png"
+  },
+  "/component-previews/clarification-row-to-choice-card.mp4": {
+    "fps": 24.0,
+    "frames": 127,
+    "sha256": "6954f3cd5ebeca95cae9e3f4e4342f017790316123a2e3371a3a4dfdbc60fa2d",
+    "url": "https://media.betterframes.dev/component-previews/clarification-row-to-choice-card.6954f3cd5ebeca95cae9.mp4"
+  },
+  "/component-previews/clarification-row-to-choice-card.png": {
+    "sha256": "1f66b24326c64e8f1f0a258395c424d7a43ab3958af5bdc2dffa8710c4862675",
+    "url": "https://media.betterframes.dev/component-previews/clarification-row-to-choice-card.1f66b24326c64e8f1f0a.png"
+  },
+  "/component-previews/source-files-to-artifact-shelf.mp4": {
+    "fps": 24.0,
+    "frames": 240,
+    "sha256": "6dc9091769f537f2a992a188e6649298c4769297463842bedb69e9bd83d950b9",
+    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.6dc9091769f537f2a992.mp4"
+  },
+  "/component-previews/source-files-to-artifact-shelf.png": {
+    "sha256": "185ddf3c7275c53114f4763772235eb04203aeed39fed609520811b1cdabc1cc",
+    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.185ddf3c7275c53114f4.png"
+  },
+  "/component-previews/task-tile-to-folder-brief.mp4": {
+    "fps": 24.0,
+    "frames": 272,
+    "sha256": "2de000f7332ceefb57bd80a9b333107805df752826ef79fedc83e25341665845",
+    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.2de000f7332ceefb57bd.mp4"
+  },
+  "/component-previews/task-tile-to-folder-brief.png": {
+    "sha256": "ce3cfd7f724897b4bfd4c46ae020894eac5d06ceb9cdbd1d85171748cc4eed37",
+    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.ce3cfd7f724897b4bfd4.png"
   }
 }
