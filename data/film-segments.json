@@ -2601,7 +2601,7 @@
         "end": 19.728041666666666,
         "name": "Scrubbed Photo Comparison",
         "decision": "Built",
-        "note": "The comparison fills the stage with registered pictures. The camera pulls back to include the skateboard before the divider crosses. Provide wide pictures to avoid extending the sides.",
+        "note": "The camera pulls back before the divider crosses. The handle adapts to its accent color. Supply wide photos to avoid extending the sides.",
         "preview": "/components/scrubbed-photo-comparison/",
         "pick": true,
         "editorialUse": "Compare two editorial looks for a travel guide cover",
@@ -2615,7 +2615,7 @@
           "referencePeakFrame": 140,
           "componentPeakFrame": 139,
           "baselineMotionGap": 3.029,
-          "previousMotionGap": 2.58,
+          "previousMotionGap": 1.846,
           "revisedMotionGap": 1.846,
           "largestMotionGap": 18.8
         }

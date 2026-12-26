@@ -59,6 +59,7 @@ test('verified previews use the reviewed encodes and film timing for two-pin-pho
     assert.equal(row.motionReview.referencePeakFrame, 140);
     assert.equal(media['/component-previews/scrubbed-photo-comparison.mp4'].sha256, '3bf10a74db88245e760445ce316e623a05de22d6a4816c45e0cc27b48562150b');
     assert.equal(media['/component-previews/scrubbed-photo-comparison.png'].sha256, '992d3d72444921c40c329aba16796e5f93f88b5649445161ffaaaa512d0d32be');
+    assert.equal(row.note, "The camera pulls back before the divider crosses. The handle adapts to its accent color. Supply wide photos to avoid extending the sides.");
   }
   {
     const row = reviews['_NdM9YzpmQc'].segments.find(r => 'preview' in r && r.preview === '/components/prompt-to-restyle-strength/');
