@@ -57,8 +57,9 @@ test('verified previews use the reviewed encodes and film timing for daylight-tw
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 2);
     assert.equal(row.motionReview.referencePeakFrame, 2);
-    assert.equal(media['/component-previews/split-photo-word-to-pill.mp4'].sha256, '22b654a47cb35d5779b3567725856a760d26b513eb5ed876beb0d65d04bcd1d3');
+    assert.equal(media['/component-previews/split-photo-word-to-pill.mp4'].sha256, '884152afda1b7c28ce3964590a0be7a3f058925d983114a5ee478e4825041eea');
     assert.equal(media['/component-previews/split-photo-word-to-pill.png'].sha256, 'd675882af703e43bac59824d02cf996cf17199e8cf36d6693b5abdec2156ee4d');
+    assert.equal(row.note, "The divided photo closes into the word pill. Each word retains local contrast through the staggered color change.");
   }
   {
     const row = reviews['bkC265GDMKw'].segments.find(r => 'preview' in r && r.preview === '/components/stopped-tracks-to-continuing-line/');

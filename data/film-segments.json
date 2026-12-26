@@ -2601,7 +2601,7 @@
         "end": 8.208333333333334,
         "name": "Split Photo Word to Pill",
         "decision": "Built",
-        "note": "The paired words change color at frames 22 and 25. The photograph closes into a pill at frame 34. The example uses a different photograph.",
+        "note": "The divided photo closes into the word pill. Each word retains local contrast through the staggered color change.",
         "preview": "/components/split-photo-word-to-pill/",
         "pick": true,
         "editorialUse": "Introduce a compound name around a hero image and finish on the joined name",
@@ -2615,8 +2615,8 @@
           "referencePeakFrame": 2,
           "componentPeakFrame": 2,
           "baselineMotionGap": 4.812,
-          "previousMotionGap": 3.538,
-          "revisedMotionGap": 2.049,
+          "previousMotionGap": 2.049,
+          "revisedMotionGap": 2.504,
           "largestMotionGap": 25.1
         }
       },
