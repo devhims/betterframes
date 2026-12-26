@@ -2593,7 +2593,7 @@
         "end": 22.3,
         "name": "Finding to Linked Interview Notes",
         "decision": "Built",
-        "note": "The finding stays in context as the interview note opens and the camera settles.",
+        "note": "The scroll lands on the cited finding. The camera moves in twice and the quotation advances at frames 262 and 361.",
         "preview": "/components/finding-to-linked-interview-notes/",
         "pick": true,
         "editorialUse": "Trace a research conclusion to several attributed interview notes",
@@ -2605,11 +2605,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 30,
           "referencePeakFrame": 30,
-          "componentPeakFrame": 52,
+          "componentPeakFrame": 39,
           "baselineMotionGap": 3.825,
-          "previousMotionGap": 3.76,
-          "revisedMotionGap": 3.044,
-          "largestMotionGap": 22.3
+          "previousMotionGap": 3.044,
+          "revisedMotionGap": 1.956,
+          "largestMotionGap": 17.4,
+          "deliveryFrames": 369
         }
       },
       {
@@ -2633,7 +2634,7 @@
         "end": 45.7,
         "name": "Workflow Stages to Draft Review",
         "decision": "Built",
-        "note": "The workflow panel moves into the draft and its approval close-up with separate scroll and selection timing.",
+        "note": "The request is entered before the stage changes. The assistant remains lit while the surrounding draft dims.",
         "preview": "/components/workflow-stages-to-draft-review/",
         "pick": true,
         "editorialUse": "Show a staged planning request that stops at an inspectable artifact for human review",
@@ -2647,9 +2648,10 @@
           "referencePeakFrame": 566,
           "componentPeakFrame": 583,
           "baselineMotionGap": 2.069,
-          "previousMotionGap": 1.906,
-          "revisedMotionGap": 1.225,
-          "largestMotionGap": 14.8
+          "previousMotionGap": 1.225,
+          "revisedMotionGap": 1.195,
+          "largestMotionGap": 13.2,
+          "deliveryFrames": 660
         }
       },
       {
@@ -2681,7 +2683,7 @@
         "end": 66.26666666666667,
         "name": "Batch Changes into Clean Copy",
         "decision": "Built",
-        "note": "The camera travels from the batch selection to the revised document with the rail visible at the handoff.",
+        "note": "The two zooms ease towards the compact decision bar. The edited rows resolve together at frame 249.",
         "preview": "/components/batch-changes-into-clean-copy/",
         "pick": true,
         "editorialUse": "Review proposed wording across a handbook, then accept or reject the batch",
@@ -2691,13 +2693,14 @@
           "sourceEndFrame": 3975,
           "comparedFrames": 266,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 97,
+          "largestChangeDifferenceFrame": 198,
           "referencePeakFrame": 199,
-          "componentPeakFrame": 214,
+          "componentPeakFrame": 198,
           "baselineMotionGap": 3.131,
-          "previousMotionGap": 2.769,
-          "revisedMotionGap": 1.617,
-          "largestMotionGap": 14.4
+          "previousMotionGap": 1.617,
+          "revisedMotionGap": 1.475,
+          "largestMotionGap": 11.8,
+          "deliveryFrames": 266
         }
       },
       {
@@ -2713,7 +2716,7 @@
         "end": 76.98333333333333,
         "name": "Selected Metric to Margin Comment",
         "decision": "Built",
-        "note": "The selected metric and pointer lead into the margin comment without a scene-wide zoom.",
+        "note": "The column slides aside for the note. Its author, action and reply have separate positions and timing.",
         "preview": "/components/selected-metric-to-margin-comment/",
         "editorialUse": "Discuss one numerical target while keeping the original metric in the document",
         "closestMatch": "Selected Sentence to Follow Up",
@@ -2722,13 +2725,14 @@
           "sourceEndFrame": 4618,
           "comparedFrames": 429,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 148,
+          "largestChangeDifferenceFrame": 150,
           "referencePeakFrame": 410,
           "componentPeakFrame": 410,
           "baselineMotionGap": 0.159,
-          "previousMotionGap": 0.129,
-          "revisedMotionGap": 0.122,
-          "largestMotionGap": 3.9
+          "previousMotionGap": 0.122,
+          "revisedMotionGap": 0.103,
+          "largestMotionGap": 3.3,
+          "deliveryFrames": 429
         }
       },
       {

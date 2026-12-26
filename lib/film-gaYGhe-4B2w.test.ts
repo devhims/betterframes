@@ -46,10 +46,16 @@ test('verified previews use the reviewed encodes and film timing for finding-to-
     const row = reviews['gaYGhe-4B2w'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/finding-to-linked-interview-notes/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 52);
+    assert.equal(row.motionReview.componentPeakFrame, 39);
     assert.equal(row.motionReview.referencePeakFrame, 30);
-    assert.equal(media['/component-previews/finding-to-linked-interview-notes.mp4'].sha256, '8c038e47028bda1bf7c06ef8f886a47a325b16ebd88753db18d5b00587b5c3eb');
-    assert.equal(media['/component-previews/finding-to-linked-interview-notes.png'].sha256, '3e5ad5cda8ad4580291eb760ec8dd163c669baa873f53400d808d245ac2a6d36');
+    assert.equal(media['/component-previews/finding-to-linked-interview-notes.mp4'].sha256, '72dc01dd8c79af698aef813da3ffa57691a9318d956df06291d1a9d10877a9b0');
+    assert.equal(media['/component-previews/finding-to-linked-interview-notes.png'].sha256, '32237ed9e6200b467cd92e2c9c5b5b926939ed88a567a392f55d4fd096e6d93c');
+    assert.equal(row.motionReview.previousMotionGap, 3.044);
+    assert.equal(row.motionReview.comparedFrames, 369);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 369);
+    assert.equal(row.motionReview.revisedMotionGap, 1.956);
+    assert.equal(row.note, "The scroll lands on the cited finding. The camera moves in twice and the quotation advances at frames 262 and 361.");
   }
   {
     const row = reviews['gaYGhe-4B2w'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/workflow-stages-to-draft-review/');
@@ -57,17 +63,29 @@ test('verified previews use the reviewed encodes and film timing for finding-to-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 583);
     assert.equal(row.motionReview.referencePeakFrame, 566);
-    assert.equal(media['/component-previews/workflow-stages-to-draft-review.mp4'].sha256, 'b4524e2af9d8eb35f02cf0d68a4ee72e91d0a5d15fdb169aff3ee5de1e0efa34');
-    assert.equal(media['/component-previews/workflow-stages-to-draft-review.png'].sha256, '39001869708301c7bc0ea045244de431de9b4fe57e80b0a04089e1dcf0c029d2');
+    assert.equal(media['/component-previews/workflow-stages-to-draft-review.mp4'].sha256, '97edeeab2df7f922797cc71c2be65929f235e78d43d937ac9b02e9ea24cab856');
+    assert.equal(media['/component-previews/workflow-stages-to-draft-review.png'].sha256, 'deff59948f711c1bc12fea93ea666009c4d0e0acb3b8dcf917e10bf547247790');
+    assert.equal(row.motionReview.previousMotionGap, 1.225);
+    assert.equal(row.motionReview.comparedFrames, 660);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 660);
+    assert.equal(row.motionReview.revisedMotionGap, 1.195);
+    assert.equal(row.note, "The request is entered before the stage changes. The assistant remains lit while the surrounding draft dims.");
   }
   {
     const row = reviews['gaYGhe-4B2w'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/batch-changes-into-clean-copy/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 214);
+    assert.equal(row.motionReview.componentPeakFrame, 198);
     assert.equal(row.motionReview.referencePeakFrame, 199);
-    assert.equal(media['/component-previews/batch-changes-into-clean-copy.mp4'].sha256, 'a5ea04682a60445e4f694b5358fb0c163bc93d0082ed007c0113a0bc88464ddf');
-    assert.equal(media['/component-previews/batch-changes-into-clean-copy.png'].sha256, 'b5a102394aa6f11aee09099282a268a3254a3b48be9065d9196d191476bc59ed');
+    assert.equal(media['/component-previews/batch-changes-into-clean-copy.mp4'].sha256, 'ddf56adb445c13a747a6f26949a84f24dfa10b34b839a0f02eb017ff67318c37');
+    assert.equal(media['/component-previews/batch-changes-into-clean-copy.png'].sha256, 'efff7acb7f9165c369aa8b3f26f6b8daee9fdfaabd1ff9c3018dcc2de082a8fe');
+    assert.equal(row.motionReview.previousMotionGap, 1.617);
+    assert.equal(row.motionReview.comparedFrames, 266);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 266);
+    assert.equal(row.motionReview.revisedMotionGap, 1.475);
+    assert.equal(row.note, "The two zooms ease towards the compact decision bar. The edited rows resolve together at frame 249.");
   }
   {
     const row = reviews['gaYGhe-4B2w'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/selected-metric-to-margin-comment/');
@@ -75,7 +93,13 @@ test('verified previews use the reviewed encodes and film timing for finding-to-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 410);
     assert.equal(row.motionReview.referencePeakFrame, 410);
-    assert.equal(media['/component-previews/selected-metric-to-margin-comment.mp4'].sha256, '500392886211db04c9d4fc4a08efa4a834fa46699893342062d52a5a97edb0ca');
-    assert.equal(media['/component-previews/selected-metric-to-margin-comment.png'].sha256, '2632ce907867df86ddf6a6ac03b4f6ad91c2897110b9070c4c1065b6942d7696');
+    assert.equal(media['/component-previews/selected-metric-to-margin-comment.mp4'].sha256, '8ad6b418031bad127aa19de611be4376042379a99d4cd92bb4c0aaed182c4e3a');
+    assert.equal(media['/component-previews/selected-metric-to-margin-comment.png'].sha256, '30982e85cb8d9674ae56ed1bc7554c7d2be9a70c488c1d7b67a4263f115d84b2');
+    assert.equal(row.motionReview.previousMotionGap, 0.122);
+    assert.equal(row.motionReview.comparedFrames, 429);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 429);
+    assert.equal(row.motionReview.revisedMotionGap, 0.103);
+    assert.equal(row.note, "The column slides aside for the note. Its author, action and reply have separate positions and timing.");
   }
 });
