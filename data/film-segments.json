@@ -2592,8 +2592,8 @@
         "start": 16.15,
         "end": 22.3,
         "name": "Finding to Linked Interview Notes",
-        "decision": "Needs refinement",
-        "note": "A citation beside one finding opens a note reader. The author, source and quotation change together as the editor advances through evidence for that finding. The preview shows the previous version. Check the new render against film frame 999 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The finding stays in context as the interview note opens and the camera settles.",
         "preview": "/components/finding-to-linked-interview-notes/",
         "pick": true,
         "editorialUse": "Trace a research conclusion to several attributed interview notes",
@@ -2605,11 +2605,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 30,
           "referencePeakFrame": 30,
-          "componentPeakFrame": 165,
+          "componentPeakFrame": 52,
           "baselineMotionGap": 3.825,
-          "previousMotionGap": 3.78,
-          "revisedMotionGap": 3.76,
-          "largestMotionGap": 25.4
+          "previousMotionGap": 3.76,
+          "revisedMotionGap": 3.044,
+          "largestMotionGap": 22.3
         }
       },
       {
@@ -2632,8 +2632,8 @@
         "start": 34.7,
         "end": 45.7,
         "name": "Workflow Stages to Draft Review",
-        "decision": "Needs refinement",
-        "note": "Stage names advance through the same progress bar. The resulting draft opens alongside the final stage and the reviewer can approve or request changes. The preview shows the previous version. Check the new render against film frame 2646 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The workflow panel moves into the draft and its approval close-up with separate scroll and selection timing.",
         "preview": "/components/workflow-stages-to-draft-review/",
         "pick": true,
         "editorialUse": "Show a staged planning request that stops at an inspectable artifact for human review",
@@ -2643,13 +2643,13 @@
           "sourceEndFrame": 2741,
           "comparedFrames": 660,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 564,
+          "largestChangeDifferenceFrame": 563,
           "referencePeakFrame": 566,
-          "componentPeakFrame": 564,
+          "componentPeakFrame": 583,
           "baselineMotionGap": 2.069,
-          "previousMotionGap": 2.095,
-          "revisedMotionGap": 1.906,
-          "largestMotionGap": 17.3
+          "previousMotionGap": 1.906,
+          "revisedMotionGap": 1.225,
+          "largestMotionGap": 14.8
         }
       },
       {
@@ -2680,8 +2680,8 @@
         "start": 61.833333333333336,
         "end": 66.26666666666667,
         "name": "Batch Changes into Clean Copy",
-        "decision": "Needs refinement",
-        "note": "A review counter moves among proposed changes. Each replacement is tied to its line ID. Accepting clears the highlights and retains the new words. Rejecting restores the earlier text. The preview shows the previous version. Check the new render against film frame 3787 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The camera travels from the batch selection to the revised document with the rail visible at the handoff.",
         "preview": "/components/batch-changes-into-clean-copy/",
         "pick": true,
         "editorialUse": "Review proposed wording across a handbook, then accept or reject the batch",
@@ -2691,13 +2691,13 @@
           "sourceEndFrame": 3975,
           "comparedFrames": 266,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 77,
+          "largestChangeDifferenceFrame": 97,
           "referencePeakFrame": 199,
-          "componentPeakFrame": 77,
+          "componentPeakFrame": 214,
           "baselineMotionGap": 3.131,
-          "previousMotionGap": 2.85,
-          "revisedMotionGap": 2.769,
-          "largestMotionGap": 23.2
+          "previousMotionGap": 2.769,
+          "revisedMotionGap": 1.617,
+          "largestMotionGap": 14.4
         }
       },
       {
@@ -2712,8 +2712,8 @@
         "start": 69.83333333333333,
         "end": 76.98333333333333,
         "name": "Selected Metric to Margin Comment",
-        "decision": "Needs refinement",
-        "note": "A metric is selected inside the document. A margin note stays attached as the comment is written and posted with its author. The original target stays in place. The preview shows the previous version. Check the new render against film frame 4340 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selected metric and pointer lead into the margin comment without a scene-wide zoom.",
         "preview": "/components/selected-metric-to-margin-comment/",
         "editorialUse": "Discuss one numerical target while keeping the original metric in the document",
         "closestMatch": "Selected Sentence to Follow Up",
@@ -2722,13 +2722,13 @@
           "sourceEndFrame": 4618,
           "comparedFrames": 429,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 150,
+          "largestChangeDifferenceFrame": 148,
           "referencePeakFrame": 410,
           "componentPeakFrame": 410,
           "baselineMotionGap": 0.159,
-          "previousMotionGap": 0.258,
-          "revisedMotionGap": 0.129,
-          "largestMotionGap": 4.8
+          "previousMotionGap": 0.129,
+          "revisedMotionGap": 0.122,
+          "largestMotionGap": 3.9
         }
       },
       {
