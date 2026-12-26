@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('9DmebWQcBv0 keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['9DmebWQcBv0'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,17 @@ test('9DmebWQcBv0 keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing', () => {
+  {
+    const row = reviews['9DmebWQcBv0'].segments.find(r => 'preview' in r && r.preview === '/components/flickering-letters-into-spaced-credit/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 108);
+    assert.equal(row.motionReview.referencePeakFrame, 65);
+    assert.equal(media['/component-previews/flickering-letters-into-spaced-credit.mp4'].sha256, '31ca3f270641882b49e9ffd5d708fdb833e32821789cba28dad29449969d3091');
+    assert.equal(media['/component-previews/flickering-letters-into-spaced-credit.png'].sha256, '575a579851e3c45f1326e60a65e0c31dbbe6933ffda2436fd04da96e5e35d76b');
   }
 });
