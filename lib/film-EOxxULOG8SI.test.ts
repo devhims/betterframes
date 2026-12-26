@@ -59,6 +59,7 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.motionReview.referencePeakFrame, 58);
     assert.equal(media['/component-previews/trading-day-dashboard-assembly.mp4'].sha256, '50bb25eaabab09addf0f6bd3780bb78ac1c8b3bfcce4ef9370aad96c1591bcd4');
     assert.equal(media['/component-previews/trading-day-dashboard-assembly.png'].sha256, 'df2996835ca6c205872daeee60f5030a72213103b2f02d56377d89700f706f2c');
+    assert.equal(row.note, "The scattered cards assemble on the film cut. The report values remain readable over the supplied panel color.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/rotating-channel-placements/');
@@ -68,6 +69,7 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.motionReview.referencePeakFrame, 87);
     assert.equal(media['/component-previews/rotating-channel-placements.mp4'].sha256, '11ac1634da9e4b3a8336ccdf6b9ac31f3115aae2af20f40dc0f980325cab8981');
     assert.equal(media['/component-previews/rotating-channel-placements.png'].sha256, '190ae672072989eb35ee05e4b0ca3a59627ef34fb8acb89193f2a19bd75049bd');
+    assert.equal(row.note, "The channel surfaces rotate into view. Labels adapt to the local cards even when the surrounding colors change.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/local-listing-rank-change/');
@@ -77,6 +79,7 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.motionReview.referencePeakFrame, 158);
     assert.equal(media['/component-previews/local-listing-rank-change.mp4'].sha256, 'a9f0a16ebb1aa305a377868fb8842e7a08d091ebecc3accfb9b1c8f6581bf189');
     assert.equal(media['/component-previews/local-listing-rank-change.png'].sha256, '82a3f61832f240d7620ac813787eaedaa5d20413f7dd9406a446fd1cbaa3cd54');
+    assert.equal(row.note, "The selected result moves into position while the row labels adapt to the list surface.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/same-hour-across-two-days/');
@@ -86,6 +89,7 @@ test('verified previews use the reviewed encodes and film timing for chromatic-e
     assert.equal(row.motionReview.referencePeakFrame, 30);
     assert.equal(media['/component-previews/same-hour-across-two-days.mp4'].sha256, '7315100ed15856e03d7cc756317b748ad219c3eca63a182fee0fd97f269e9c38');
     assert.equal(media['/component-previews/same-hour-across-two-days.png'].sha256, 'f6d7319b4d62c62fb283096ef823048f34547df76780bbdaab429414b4919a7e');
+    assert.equal(row.note, "The same day and hour travel into the close-up. The numbers adapt to the selected panel.");
   }
   {
     const row = reviews['EOxxULOG8SI'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/story-ads-to-handset-trio/');
