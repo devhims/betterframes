@@ -56,10 +56,12 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/design-direction-branches/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 369);
+    assert.equal(row.motionReview.componentPeakFrame, 372);
     assert.equal(row.motionReview.referencePeakFrame, 369);
-    assert.equal(media['/component-previews/design-direction-branches.mp4'].sha256, '0d7f0bd4ed3c0b48f84e36af83c44b48b4e1aa62e6713010c317dd166c64f1bd');
-    assert.equal(media['/component-previews/design-direction-branches.png'].sha256, '5e9c731f32b1785f680d6d480776ade170219ca669764fc10535cf4824b32e50');
+    assert.equal(media['/component-previews/design-direction-branches.mp4'].sha256, '62218a429d8fa293860462ac4d84b08da2d12e9ef5157c138dc1c1100dd0b18c');
+    assert.equal(media['/component-previews/design-direction-branches.png'].sha256, '2a204b3e89e11d79dccb24584929921354f946a3ef13ddc43efeb4cf37eb3823');
+    assert.ok(row.motionReview.revisedMotionGap < 3.974);
+    assert.equal(row.note, "An outlined hand selects the highlighted design. The branching stacks enter in stages and the selected layout expands into the final image. The title fades before it reaches the edge. The final motion peaks three frames later than in the film.");
   }
   {
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/template-shelf-extraction/');

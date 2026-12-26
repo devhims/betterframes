@@ -33499,7 +33499,7 @@
       "name": "Design Direction Branches",
       "type": "Design exploration",
       "category": "Agents & Prompts",
-      "description": "An editorial cover recedes as related art directions unfold beneath it. A chosen direction takes focus, resolves into artwork and sprouts a second column of layout variations.",
+      "description": "An editorial cover recedes as related art directions unfold beneath it. A chosen direction takes focus, resolves into artwork and sprouts two successive columns of layout variations.",
       "tags": [
         "design exploration",
         "art direction",
@@ -33554,10 +33554,10 @@
       "fps": 24,
       "frames": 378,
       "posterFrame": 207,
-      "poster": "https://media.betterframes.dev/component-previews/design-direction-branches.5e9c731f32b1785f680d.png",
+      "poster": "https://media.betterframes.dev/component-previews/design-direction-branches.2a204b3e89e11d79dccb.png",
       "preview": "/components/design-direction-branches/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/design-direction-branches.0d7f0bd4ed3c0b48f84e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/design-direction-branches.62218a429d8fa2938604.mp4",
       "useCases": [
         "Show a client choosing a visual direction, then picking its editorial layout"
       ]

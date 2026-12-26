@@ -2601,7 +2601,7 @@
         "end": 30.75,
         "name": "Design Direction Branches",
         "decision": "Built",
-        "note": "The project fans into alternate directions before the chosen design fills the view. The final transition lands at frame 369.",
+        "note": "An outlined hand selects the highlighted design. The branching stacks enter in stages and the selected layout expands into the final image. The title fades before it reaches the edge. The final motion peaks three frames later than in the film.",
         "preview": "/components/design-direction-branches/",
         "pick": true,
         "editorialUse": "Show a client choosing a visual direction, then picking its editorial layout",
@@ -2611,13 +2611,13 @@
           "sourceEndFrame": 737,
           "comparedFrames": 378,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 375,
+          "largestChangeDifferenceFrame": 372,
           "referencePeakFrame": 369,
-          "componentPeakFrame": 369,
+          "componentPeakFrame": 372,
           "baselineMotionGap": 4.36,
-          "previousMotionGap": 3.974,
-          "revisedMotionGap": 3.983,
-          "largestMotionGap": 20.9
+          "previousMotionGap": 3.983,
+          "revisedMotionGap": 1.72,
+          "largestMotionGap": 24.8
         }
       },
       {
