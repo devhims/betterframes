@@ -33483,10 +33483,10 @@
       "fps": 30,
       "frames": 161,
       "posterFrame": 142,
-      "poster": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.3b6e3302ea88663163b7.png",
+      "poster": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.864dfff6a9b8771b3e4a.png",
       "preview": "/components/mode-chip-to-workspace/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.446b0ee4da503ee3aa86.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/mode-chip-to-workspace.f52eb6585e3dad08f484.mp4",
       "useCases": [
         "Turn a compact editing mode into the full product workspace with the correct greeting"
       ]
@@ -33550,7 +33550,7 @@
       "poster": "https://media.betterframes.dev/component-previews/phrase-fragments-to-word.724ad25185c59fc4a314.png",
       "preview": "/components/phrase-fragments-to-word/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/phrase-fragments-to-word.542551964f18ffa50420.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/phrase-fragments-to-word.07488b0f933c1b5d070c.mp4",
       "useCases": [
         "Break an existing claim into fragments and reveal the principle that ties a new workflow together"
       ]
@@ -33611,10 +33611,10 @@
       "fps": 30,
       "frames": 146,
       "posterFrame": 127,
-      "poster": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.67932cf35d7015cdbd73.png",
+      "poster": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.57fe3cecd96b1e1e36b0.png",
       "preview": "/components/preview-toggle-to-catalog-detail/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.430f83e372cafc3ee14c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.f5ad8517e4673f4521c0.mp4",
       "useCases": [
         "Move from a source view to an inspectable catalog and keep the selected record identifiable"
       ]
@@ -33675,10 +33675,10 @@
       "fps": 30,
       "frames": 81,
       "posterFrame": 64,
-      "poster": "https://media.betterframes.dev/component-previews/selection-length-rail.4826ae2bf058f1a8d827.png",
+      "poster": "https://media.betterframes.dev/component-previews/selection-length-rail.3898b46520380bccf856.png",
       "preview": "/components/selection-length-rail/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selection-length-rail.538ff5b076118a54449b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selection-length-rail.4867c74951d327bede70.mp4",
       "useCases": [
         "Demonstrate how a writer adjusts a selected passage while preserving its context"
       ]
@@ -33739,10 +33739,10 @@
       "fps": 30,
       "frames": 79,
       "posterFrame": 66,
-      "poster": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.81ff02cf54db321fc5bd.png",
+      "poster": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.2fa7d184a14b15ed3923.png",
       "preview": "/components/suggestion-tool-to-note/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.e37b4bdd97627d432fb3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/suggestion-tool-to-note.b55b679a84b10d5e5bc4.mp4",
       "useCases": [
         "Offer specific editorial feedback beside the selected text without silently changing the draft"
       ]
