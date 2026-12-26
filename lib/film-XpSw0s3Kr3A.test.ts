@@ -48,8 +48,14 @@ test('verified previews use the reviewed encodes and film timing for wire-digits
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 129);
     assert.equal(row.motionReview.referencePeakFrame, 71);
-    assert.equal(media['/component-previews/wire-digits-to-docked-readout.mp4'].sha256, '4e34cf798b82888cfeb5ec3c628624fbc3dd2a9009cb937329929ca09693a8a6');
-    assert.equal(media['/component-previews/wire-digits-to-docked-readout.png'].sha256, 'b1f8261118601f9de037e7d9f5e682bca9cd4942ad1bf0cb2357ef2ef911de61');
+    assert.equal(media['/component-previews/wire-digits-to-docked-readout.mp4'].sha256, '7e6f36cb5f1c41853844db5251b418d90e9a8056619b88c2640007cf3467379b');
+    assert.equal(media['/component-previews/wire-digits-to-docked-readout.png'].sha256, '54594b4b6c65b3dacd99bce5888db4b61259f7a95e87e9599b88cf1019d25a81');
+    assert.equal(row.motionReview.previousMotionGap, 1.945);
+    assert.equal(row.motionReview.comparedFrames, 234);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 234);
+    assert.equal(row.motionReview.revisedMotionGap, 1.68);
+    assert.equal(row.note, "Watch the opening squeeze and the discrete values at frame 100 before the digits dock.");
   }
   {
     const row = reviews['XpSw0s3Kr3A'].segments.find(r => 'preview' in r && r.preview === '/components/selected-swatch-to-tonal-scale/');
@@ -57,8 +63,14 @@ test('verified previews use the reviewed encodes and film timing for wire-digits
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 41);
     assert.equal(row.motionReview.referencePeakFrame, 41);
-    assert.equal(media['/component-previews/selected-swatch-to-tonal-scale.mp4'].sha256, '0bb249ee3a540bf05e869e814f845bde3f041f29154620f6836bdc020f13987a');
-    assert.equal(media['/component-previews/selected-swatch-to-tonal-scale.png'].sha256, '3e5a07da47fa609f3c0e0a0f7a89159016ceaa73699b6e32b9089ac02f73b3c7');
+    assert.equal(media['/component-previews/selected-swatch-to-tonal-scale.mp4'].sha256, '8a3a86f59f13d0833a7acaaf8f38833e42e1172d0ee706ad8236962a092e3130');
+    assert.equal(media['/component-previews/selected-swatch-to-tonal-scale.png'].sha256, '9a9f5e38f802f9a000ad803c1c5be790b4180245d0196169f4eabc5a20e572aa');
+    assert.equal(row.motionReview.previousMotionGap, 0.384);
+    assert.equal(row.motionReview.comparedFrames, 137);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 137);
+    assert.equal(row.motionReview.revisedMotionGap, 0.345);
+    assert.equal(row.note, "The colour sweep travels outwards from the selection before a staggered tonal wave.");
   }
   {
     const row = reviews['XpSw0s3Kr3A'].segments.find(r => 'preview' in r && r.preview === '/components/resize-controls-into-quick-panel/');
@@ -66,18 +78,29 @@ test('verified previews use the reviewed encodes and film timing for wire-digits
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 212);
     assert.equal(row.motionReview.referencePeakFrame, 212);
-    assert.equal(media['/component-previews/resize-controls-into-quick-panel.mp4'].sha256, '27cd2ac393e62116ea39c42be6097fc25da62804231e125536d77480c41a6445');
-    assert.equal(media['/component-previews/resize-controls-into-quick-panel.png'].sha256, '0d80e92be58dac8998bc6c7ef12eae4b6d69e8c49a7624b34f7fcbacd9a26066');
+    assert.equal(media['/component-previews/resize-controls-into-quick-panel.mp4'].sha256, '60e3420b70e4ac3ad3e70e3209740560db6103aa010b12774fe317fd7348040c');
+    assert.equal(media['/component-previews/resize-controls-into-quick-panel.png'].sha256, 'd5b269cdfeefe624a0d22891e493d044400b5e03b5e6f1f2a579a06685461ccc');
+    assert.equal(row.motionReview.previousMotionGap, 0.381);
+    assert.equal(row.motionReview.comparedFrames, 214);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 214);
+    assert.equal(row.motionReview.revisedMotionGap, 0.457);
+    assert.equal(row.note, "The panel arrives after the three controls. Grid cells stay clear for the card, button and pill.");
   }
   {
     const row = reviews['XpSw0s3Kr3A'].segments.find(r => 'preview' in r && r.preview === '/components/night-surface-to-deeper-black/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 123);
+    assert.equal(row.motionReview.componentPeakFrame, 125);
     assert.equal(row.motionReview.referencePeakFrame, 126);
-    assert.equal(media['/component-previews/night-surface-to-deeper-black.mp4'].sha256, 'a9865c5b5d45d7abd4493f11215be51c698e7a49808743f1705aafdfadee4291');
-    assert.equal(media['/component-previews/night-surface-to-deeper-black.png'].sha256, '6ec0d47d98510e92fe2266fbda62ba4aae5fd26d67f972c4afc60d195dd58967');
-    assert.equal(row.note, "The settings surface dims into the darker display. The mode label responds to the mixed switch color.");
+    assert.equal(media['/component-previews/night-surface-to-deeper-black.mp4'].sha256, '675841ab8b79ee971ca17771043f7b896052a8765dd993c3060486bf17d0b2aa');
+    assert.equal(media['/component-previews/night-surface-to-deeper-black.png'].sha256, '8b44f14c5fb7f8341fa51a1b7a0f188f60b1ad19e68ad3a0974289039b976ae3');
+    assert.equal(row.motionReview.previousMotionGap, 0.646);
+    assert.equal(row.motionReview.comparedFrames, 129);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 129);
+    assert.equal(row.motionReview.revisedMotionGap, 0.742);
+    assert.equal(row.note, "The deeper surface follows the chosen theme. The settings and information views cut at frames 86 and 106.");
   }
   {
     const row = reviews['XpSw0s3Kr3A'].segments.find(r => 'preview' in r && r.preview === '/components/analysis-budget-to-activity-badge/');
@@ -85,8 +108,14 @@ test('verified previews use the reviewed encodes and film timing for wire-digits
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 87);
     assert.equal(row.motionReview.referencePeakFrame, 87);
-    assert.equal(media['/component-previews/analysis-budget-to-activity-badge.mp4'].sha256, 'bdab81889ea8da5808a2a1cb739a3472ea9de47cddc2dc574e75be8869a2d3a5');
-    assert.equal(media['/component-previews/analysis-budget-to-activity-badge.png'].sha256, 'd2e75459a094d11adbbb7c67995a5aab79541ce4fbf6634bdd7598222ada9cea');
+    assert.equal(media['/component-previews/analysis-budget-to-activity-badge.mp4'].sha256, 'c6f6a8a6f0fe2a5bed5c13a3302f5a53c0e226303b3b21be981151cb179c020c');
+    assert.equal(media['/component-previews/analysis-budget-to-activity-badge.png'].sha256, '0b3354199867a4cc37da3c66cd3b54a508f30b7a1c393d1456de8ca042cc15e9');
+    assert.equal(row.motionReview.previousMotionGap, 0.73);
+    assert.equal(row.motionReview.comparedFrames, 213);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 213);
+    assert.equal(row.motionReview.revisedMotionGap, 0.863);
+    assert.equal(row.note, "Cost clears the action button. The opaque notice moves separately from the badge, which resolves to a bar by frame 200.");
   }
   {
     const row = reviews['XpSw0s3Kr3A'].segments.find(r => 'preview' in r && r.preview === '/components/usage-line-to-share-steps/');
@@ -94,7 +123,13 @@ test('verified previews use the reviewed encodes and film timing for wire-digits
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 49);
     assert.equal(row.motionReview.referencePeakFrame, 49);
-    assert.equal(media['/component-previews/usage-line-to-share-steps.mp4'].sha256, 'a84ef446fa9975f93feff3e524fd9f81745a549b027e0be0a30268939c3ae79f');
-    assert.equal(media['/component-previews/usage-line-to-share-steps.png'].sha256, 'f8acb2c6442dbc40df505fb93527d4ef5833e702c33c42237bf8a8a0b9b2c471');
+    assert.equal(media['/component-previews/usage-line-to-share-steps.mp4'].sha256, '579b1dc31226bbfff666bd30bdd2a4d10ae7f51ab93344fbb49aab4cb5e5fd38');
+    assert.equal(media['/component-previews/usage-line-to-share-steps.png'].sha256, 'c7140dec2cd6aad95fb0a48e1c87e1cdafa8dca3412e48ecbad7d6ff799c1630');
+    assert.equal(row.motionReview.previousMotionGap, 0.251);
+    assert.equal(row.motionReview.comparedFrames, 108);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 108);
+    assert.equal(row.motionReview.revisedMotionGap, 0.213);
+    assert.equal(row.note, "Each row counts towards its own share of the total. A dotted chart and period selector follow the phone cut.");
   }
 });

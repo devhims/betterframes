@@ -2570,7 +2570,7 @@
         "end": 10.366666666666667,
         "name": "Wire Digits to Docked Readout",
         "decision": "Built",
-        "note": "The wire outlines roll into filled numerals at frame 129 and dock in the device. The intermediate digits and procedural wallpaper approximate the film.",
+        "note": "Watch the opening squeeze and the discrete values at frame 100 before the digits dock.",
         "preview": "/components/wire-digits-to-docked-readout/",
         "pick": true,
         "editorialUse": "Roll large wire numerals into a steady four-digit instrument reading",
@@ -2580,13 +2580,14 @@
           "sourceEndFrame": 310,
           "comparedFrames": 234,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 75,
+          "largestChangeDifferenceFrame": 73,
           "referencePeakFrame": 71,
           "componentPeakFrame": 129,
           "baselineMotionGap": 3.293,
-          "previousMotionGap": 2.505,
-          "revisedMotionGap": 1.945,
-          "largestMotionGap": 10.0
+          "previousMotionGap": 1.945,
+          "revisedMotionGap": 1.68,
+          "largestMotionGap": 12.8,
+          "deliveryFrames": 234
         }
       },
       {
@@ -2602,7 +2603,7 @@
         "end": 18.1,
         "name": "Selected Swatch to Tonal Scale",
         "decision": "Built",
-        "note": "The selected sample stays linked to its tint and shade series. The palette-to-scale transition lands on frame 41.",
+        "note": "The colour sweep travels outwards from the selection before a staggered tonal wave.",
         "preview": "/components/selected-swatch-to-tonal-scale/",
         "pick": true,
         "editorialUse": "Show how one chosen ink becomes a series of print tones and an equivalent neutral scale",
@@ -2616,9 +2617,10 @@
           "referencePeakFrame": 41,
           "componentPeakFrame": 41,
           "baselineMotionGap": 0.932,
-          "previousMotionGap": 0.856,
-          "revisedMotionGap": 0.384,
-          "largestMotionGap": 3.0
+          "previousMotionGap": 0.384,
+          "revisedMotionGap": 0.345,
+          "largestMotionGap": 2.8,
+          "deliveryFrames": 137
         }
       },
       {
@@ -2650,7 +2652,7 @@
         "end": 34.9,
         "name": "Resize Controls into Quick Panel",
         "decision": "Built",
-        "note": "Individual controls settle into the grid before it expands into the phone panel. The control artwork and labels are examples.",
+        "note": "The panel arrives after the three controls. Grid cells stay clear for the card, button and pill.",
         "preview": "/components/resize-controls-into-quick-panel/",
         "pick": true,
         "editorialUse": "Stage three instrument controls separately and carry their values into a compact panel",
@@ -2664,9 +2666,10 @@
           "referencePeakFrame": 212,
           "componentPeakFrame": 212,
           "baselineMotionGap": 0.939,
-          "previousMotionGap": 0.644,
-          "revisedMotionGap": 0.381,
-          "largestMotionGap": 5.9
+          "previousMotionGap": 0.381,
+          "revisedMotionGap": 0.457,
+          "largestMotionGap": 5.9,
+          "deliveryFrames": 214
         }
       },
       {
@@ -2674,7 +2677,7 @@
         "end": 39.2,
         "name": "Night Surface to Deeper Black",
         "decision": "Built",
-        "note": "The settings surface dims into the darker display. The mode label responds to the mixed switch color.",
+        "note": "The deeper surface follows the chosen theme. The settings and information views cut at frames 86 and 106.",
         "preview": "/components/night-surface-to-deeper-black/",
         "pick": true,
         "editorialUse": "Demonstrate a second darkness setting on an already dark instrument",
@@ -2686,11 +2689,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 1,
           "referencePeakFrame": 126,
-          "componentPeakFrame": 123,
+          "componentPeakFrame": 125,
           "baselineMotionGap": 4.247,
           "previousMotionGap": 0.646,
-          "revisedMotionGap": 0.646,
-          "largestMotionGap": 4.6
+          "revisedMotionGap": 0.742,
+          "largestMotionGap": 4.6,
+          "deliveryFrames": 129
         }
       },
       {
@@ -2722,7 +2726,7 @@
         "end": 58.8,
         "name": "Analysis Budget to Activity Badge",
         "decision": "Built",
-        "note": "The settings view pulls back into the phone. The home screen takes over on frame 87 and the activity badge grows out of the top edge.",
+        "note": "Cost clears the action button. The opaque notice moves separately from the badge, which resolves to a bar by frame 200.",
         "preview": "/components/analysis-budget-to-activity-badge/",
         "editorialUse": "Disclose how many minutes an analysis consumes and identify the service running it",
         "closestMatch": "Assistant Status Bubble",
@@ -2731,13 +2735,14 @@
           "sourceEndFrame": 1763,
           "comparedFrames": 213,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 91,
+          "largestChangeDifferenceFrame": 163,
           "referencePeakFrame": 87,
           "componentPeakFrame": 87,
           "baselineMotionGap": 1.714,
-          "previousMotionGap": 1.4,
-          "revisedMotionGap": 0.73,
-          "largestMotionGap": 4.5
+          "previousMotionGap": 0.73,
+          "revisedMotionGap": 0.863,
+          "largestMotionGap": 5.9,
+          "deliveryFrames": 213
         }
       },
       {
@@ -2745,7 +2750,7 @@
         "end": 62.4,
         "name": "Usage Line to Share Steps",
         "decision": "Built",
-        "note": "The usage line separates into the phone statistics on frame 49. The shares derive from the supplied values.",
+        "note": "Each row counts towards its own share of the total. A dotted chart and period selector follow the phone cut.",
         "preview": "/components/usage-line-to-share-steps/",
         "editorialUse": "Turn one usage line into a breakdown of how much processing each service used",
         "closestMatch": "Platform Revenue Charts",
@@ -2758,9 +2763,10 @@
           "referencePeakFrame": 49,
           "componentPeakFrame": 49,
           "baselineMotionGap": 0.53,
-          "previousMotionGap": 0.328,
-          "revisedMotionGap": 0.251,
-          "largestMotionGap": 3.0
+          "previousMotionGap": 0.251,
+          "revisedMotionGap": 0.213,
+          "largestMotionGap": 2.0,
+          "deliveryFrames": 108
         }
       },
       {
