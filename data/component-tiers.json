@@ -493,5 +493,12 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "drag-marquee-across-objects": "pro",
+  "four-cursors-split-a-glass-membrane": "pro",
+  "hue-wheel-to-linked-swatches": "pro",
+  "scale-and-duplicate-a-vector-mark": "pro",
+  "single-pointer-to-tiled-canvas": "pro",
+  "two-collaborators-form-a-symbol": "pro",
+  "wireframe-to-styled-form-and-css": "pro"
 }
