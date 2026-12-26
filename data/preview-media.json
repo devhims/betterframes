@@ -12964,5 +12964,35 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/canvas-pigment-reveal.mp4": {
+    "fps": 24.0,
+    "frames": 108,
+    "sha256": "2a758982278b3e7f0221b1d7fd6cd392979f9aa47380695b0b9f0829826364f9",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.2a758982278b3e7f0221.mp4"
+  },
+  "/component-previews/canvas-pigment-reveal.png": {
+    "sha256": "684c755718b3d248230a4f28c5a4fa034632fa4a5ef57d44c317fe9c66b123ce",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.684c755718b3d248230a.png"
+  },
+  "/component-previews/design-direction-branches.mp4": {
+    "fps": 24.0,
+    "frames": 378,
+    "sha256": "0d7f0bd4ed3c0b48f84e36af83c44b48b4e1aa62e6713010c317dd166c64f1bd",
+    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.0d7f0bd4ed3c0b48f84e.mp4"
+  },
+  "/component-previews/design-direction-branches.png": {
+    "sha256": "5e9c731f32b1785f680d6d480776ade170219ca669764fc10535cf4824b32e50",
+    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.5e9c731f32b1785f680d.png"
+  },
+  "/component-previews/template-shelf-extraction.mp4": {
+    "fps": 24.0,
+    "frames": 124,
+    "sha256": "ddd041907fbd29230c8a8ba5380335c9b8d0ea58961955a4e8e765076c5c1d9e",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.ddd041907fbd29230c8a.mp4"
+  },
+  "/component-previews/template-shelf-extraction.png": {
+    "sha256": "0aff6823be1b7ccd782150fc5600651a80eb0f0a9965504304e61549538dffff",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.0aff6823be1b7ccd7821.png"
   }
 }
