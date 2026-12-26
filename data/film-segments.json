@@ -2569,8 +2569,8 @@
         "start": 4.958333333333333,
         "end": 13.875,
         "name": "City Route Globe",
-        "decision": "Needs refinement",
-        "note": "Points and arcs rotate on a projected geographic sphere. Routes on the far side are occluded, and individual pulses move along visible arcs. The preview shows the previous version. Check the new render against film frame 281 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The moving route layer uses projected land samples, curved routes and traveling pulses. It omits the foreground prompt and reverses after the source interval.",
         "preview": "/components/city-route-globe/",
         "pick": true,
         "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
@@ -2580,13 +2580,13 @@
           "sourceEndFrame": 332,
           "comparedFrames": 214,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 162,
+          "largestChangeDifferenceFrame": 163,
           "referencePeakFrame": 163,
-          "componentPeakFrame": 163,
+          "componentPeakFrame": 158,
           "baselineMotionGap": 3.247,
           "previousMotionGap": 3.188,
-          "revisedMotionGap": 3.188,
-          "largestMotionGap": 35.8
+          "revisedMotionGap": 2.892,
+          "largestMotionGap": 35.5
         }
       },
       {
@@ -2601,8 +2601,8 @@
         "start": 13.875,
         "end": 26.666666666666668,
         "name": "Request to Prototype Controls",
-        "decision": "Needs refinement",
-        "note": "A request opens over the canvas. The new control panel changes the fraction of real routes drawn between the supplied nodes. The preview shows the previous version. Check the new render against film frame 428 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The requested controls appear in the checklist and then in the working view. The globe enters at frame 173.",
         "preview": "/components/request-to-prototype-controls/",
         "editorialUse": "Show that adding a route-density control changes the rendered network",
         "closestMatch": "Live Hue Picker",
@@ -2615,9 +2615,9 @@
           "referencePeakFrame": 173,
           "componentPeakFrame": 173,
           "baselineMotionGap": 4.755,
-          "previousMotionGap": 4.186,
-          "revisedMotionGap": 4.152,
-          "largestMotionGap": 70.3
+          "previousMotionGap": 4.152,
+          "revisedMotionGap": 3.569,
+          "largestMotionGap": 47.0
         }
       },
       {
@@ -2632,8 +2632,8 @@
         "start": 37.75,
         "end": 45.916666666666664,
         "name": "Comment to Theme Toggle",
-        "decision": "Needs refinement",
-        "note": "The choice of swatch precedes the anchored edit request. The requested switch appears in the same panel and changes both surfaces. The preview shows the previous version. Check the new render against film frame 1076 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The comment, palette and dark result now follow the phone framing. The supporting controls use an example project.",
         "preview": "/components/comment-to-theme-toggle/",
         "pick": true,
         "editorialUse": "Demonstrate a designer requesting an evening setting and then applying it",
@@ -2643,13 +2643,13 @@
           "sourceEndFrame": 1101,
           "comparedFrames": 196,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 170,
+          "largestChangeDifferenceFrame": 42,
           "referencePeakFrame": 170,
           "componentPeakFrame": 170,
           "baselineMotionGap": 3.849,
           "previousMotionGap": 3.034,
-          "revisedMotionGap": 3.034,
-          "largestMotionGap": 49.5
+          "revisedMotionGap": 2.722,
+          "largestMotionGap": 19.7
         }
       },
       {
@@ -2664,8 +2664,8 @@
         "start": 47.333333333333336,
         "end": 52.916666666666664,
         "name": "Commented Image Replacement",
-        "decision": "Needs refinement",
-        "note": "The outline attaches to the image while the text column stays in place. A short progress strip precedes the replacement. The preview shows the previous version. Check the new render against film frame 1265 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The board pulls into the photo before the edit and the toolbar handoff. The two photographs are replaceable examples.",
         "preview": "/components/commented-image-replacement/",
         "pick": true,
         "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
@@ -2675,13 +2675,13 @@
           "sourceEndFrame": 1269,
           "comparedFrames": 134,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 129,
+          "largestChangeDifferenceFrame": 62,
           "referencePeakFrame": 129,
           "componentPeakFrame": 62,
           "baselineMotionGap": 6.961,
-          "previousMotionGap": 6.503,
-          "revisedMotionGap": 6.028,
-          "largestMotionGap": 50.1
+          "previousMotionGap": 6.028,
+          "revisedMotionGap": 5.392,
+          "largestMotionGap": 22.3
         }
       },
       {
@@ -2696,8 +2696,8 @@
         "start": 59.0,
         "end": 64.375,
         "name": "Commented Bar to Line Chart",
-        "decision": "Needs refinement",
-        "note": "Each bar collapses at its own value, then the line follows the same points. The scale handles a signed replacement dataset. The preview shows the previous version. Check the new render against film frame 1464 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The chart carries its data from bars to lines. The enlarged comment enters within one frame of the source cut.",
         "preview": "/components/commented-bar-to-line-chart/",
         "pick": true,
         "editorialUse": "Change a performance chart into a trend without losing any signed data values",
@@ -2709,19 +2709,19 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 48,
           "referencePeakFrame": 48,
-          "componentPeakFrame": 74,
+          "componentPeakFrame": 47,
           "baselineMotionGap": 5.843,
-          "previousMotionGap": 5.161,
-          "revisedMotionGap": 4.857,
-          "largestMotionGap": 64.8
+          "previousMotionGap": 4.857,
+          "revisedMotionGap": 4.014,
+          "largestMotionGap": 51.7
         }
       },
       {
         "start": 64.375,
         "end": 70.25,
         "name": "Export Format to Handoff",
-        "decision": "Needs refinement",
-        "note": "The menu stays fixed while the destination examples change. The final choice opens the implementation brief. The preview shows the previous version. Check the new render against film frame 1654 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The view moves from the export menu to the handoff dialog at frame 108. The tiles use simplified previews.",
         "preview": "/components/export-format-to-handoff/",
         "editorialUse": "Explain how a team hands its approved design to a developer",
         "closestMatch": "Copy API Request Demo",
@@ -2732,11 +2732,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 109,
           "referencePeakFrame": 108,
-          "componentPeakFrame": 85,
+          "componentPeakFrame": 108,
           "baselineMotionGap": 7.182,
           "previousMotionGap": 5.815,
-          "revisedMotionGap": 5.815,
-          "largestMotionGap": 58.7
+          "revisedMotionGap": 5.865,
+          "largestMotionGap": 51.8
         }
       },
       {

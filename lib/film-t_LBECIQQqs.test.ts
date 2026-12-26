@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('t_LBECIQQqs keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['t_LBECIQQqs'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,62 @@ test('t_LBECIQQqs keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing for city-route-globe', () => {
+  {
+    const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/city-route-globe/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 158);
+    assert.equal(row.motionReview.referencePeakFrame, 163);
+    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, 'a4f83e4a53b3ceafbffb402f546350d648aca18828b3da6b781bf03f2185ff00');
+    assert.equal(media['/component-previews/city-route-globe.png'].sha256, 'e5194bcbb9f6723809d05420582cfbbf1d3cf52a42bdd54e42d349e833d8d4ae');
+  }
+  {
+    const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/request-to-prototype-controls/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 173);
+    assert.equal(row.motionReview.referencePeakFrame, 173);
+    assert.equal(media['/component-previews/request-to-prototype-controls.mp4'].sha256, 'bcc7db1720d78a97e3f220f498c8b88b5f40a54a2aadb3078a7a5a7797170cc4');
+    assert.equal(media['/component-previews/request-to-prototype-controls.png'].sha256, '82c949c36e9a817688f837df6027b975672f70fa5dd3a9a9ec564bd4f8885a0c');
+  }
+  {
+    const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/comment-to-theme-toggle/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 170);
+    assert.equal(row.motionReview.referencePeakFrame, 170);
+    assert.equal(media['/component-previews/comment-to-theme-toggle.mp4'].sha256, 'c75ba16c172b3bb85d80368ec85c21382fd939bf90fcb40f75e73aba0213d1db');
+    assert.equal(media['/component-previews/comment-to-theme-toggle.png'].sha256, 'b0eeeff70cd2fdc917d90ce9832c027bf1096e8004c5222294b6d16fa566206c');
+  }
+  {
+    const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/commented-image-replacement/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 62);
+    assert.equal(row.motionReview.referencePeakFrame, 129);
+    assert.equal(media['/component-previews/commented-image-replacement.mp4'].sha256, '7da8a41d861f496970348cd9bf4ab7a5801288d165eef7936da2223f369afff8');
+    assert.equal(media['/component-previews/commented-image-replacement.png'].sha256, '6265bb6bb4ef2972502bfc9cc4a702af61ffa5973135d4f7c24c0d899f744253');
+  }
+  {
+    const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/commented-bar-to-line-chart/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 47);
+    assert.equal(row.motionReview.referencePeakFrame, 48);
+    assert.equal(media['/component-previews/commented-bar-to-line-chart.mp4'].sha256, '8f4e74f57d8e32b04afdf4cc61349f3cae2ea5374b8008876d0d542f42fffe26');
+    assert.equal(media['/component-previews/commented-bar-to-line-chart.png'].sha256, '414f6b6dac6694021ab4ea20cd8d9c8fb0c4d797e13902629493d981b783c7f6');
+  }
+  {
+    const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/export-format-to-handoff/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 108);
+    assert.equal(row.motionReview.referencePeakFrame, 108);
+    assert.equal(media['/component-previews/export-format-to-handoff.mp4'].sha256, '815cefaba89e92ccad03be71095b0cde7ea675c3762a8177771d99859a79accc');
+    assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, '28817b5b00984d651fc293d9bdd42fc350ac439b04ed6bd612fe797bc61cb516');
   }
 });
