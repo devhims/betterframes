@@ -2562,7 +2562,7 @@
         "end": 4.5,
         "name": "Canvas Pigment Reveal",
         "decision": "Needs refinement",
-        "note": "Multiple wet-edged islands join across the outgoing title as the paper moves past the edge of the frame. The preview shows the previous version. Compare the revised motion near film frame 99 before release.",
+        "note": "Multiple wet-edged islands join across the outgoing title as the paper moves past the edge of the frame. The preview shows the previous version. Check the new render against film frame 99 and its neighbors before release.",
         "preview": "/components/canvas-pigment-reveal/",
         "pick": true,
         "editorialUse": "Introduce a collection on paper, then bloom through it into a full-frame field photograph",
@@ -2571,9 +2571,14 @@
           "sourceStartFrame": 0,
           "sourceEndFrame": 107,
           "comparedFrames": 108,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 99,
           "referencePeakFrame": 99,
-          "componentPeakFrame": 78
+          "componentPeakFrame": 78,
+          "baselineMotionGap": 3.44,
+          "previousMotionGap": 2.886,
+          "revisedMotionGap": 2.882,
+          "largestMotionGap": 10.5
         }
       },
       {
@@ -2596,7 +2601,7 @@
         "end": 30.75,
         "name": "Design Direction Branches",
         "decision": "Needs refinement",
-        "note": "The first choice recenters, changes into a new design and becomes the parent of a vertical layout stack. The preview shows the previous version. Compare the revised motion near film frame 730 before release.",
+        "note": "The first choice recenters, changes into a new design and becomes the parent of a vertical layout stack. The preview shows the previous version. Check the new render against film frame 730 and its neighbors before release.",
         "preview": "/components/design-direction-branches/",
         "pick": true,
         "editorialUse": "Show a client choosing a visual direction, then picking its editorial layout",
@@ -2605,9 +2610,14 @@
           "sourceStartFrame": 360,
           "sourceEndFrame": 737,
           "comparedFrames": 378,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 370,
           "referencePeakFrame": 369,
-          "componentPeakFrame": 368
+          "componentPeakFrame": 368,
+          "baselineMotionGap": 4.36,
+          "previousMotionGap": 4.061,
+          "revisedMotionGap": 3.974,
+          "largestMotionGap": 40.3
         }
       },
       {
@@ -2622,7 +2632,7 @@
         "end": 39.0,
         "name": "Template Shelf Extraction",
         "decision": "Needs refinement",
-        "note": "The two-column shelf scrolls to a template. The pointer carries its duplicate onto the canvas before the final push. The preview shows the previous version. Compare the revised motion near film frame 835 before release.",
+        "note": "The two-column shelf scrolls to a template. The pointer carries its duplicate onto the canvas before the final push. The preview shows the previous version. Check the new render against film frame 835 and its neighbors before release.",
         "preview": "/components/template-shelf-extraction/",
         "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
         "closestMatch": "Thumbnail to Fullscreen Transition",
@@ -2630,9 +2640,14 @@
           "sourceStartFrame": 812,
           "sourceEndFrame": 935,
           "comparedFrames": 124,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 23,
           "referencePeakFrame": 113,
-          "componentPeakFrame": 112
+          "componentPeakFrame": 116,
+          "baselineMotionGap": 8.636,
+          "previousMotionGap": 8.334,
+          "revisedMotionGap": 8.113,
+          "largestMotionGap": 27.0
         }
       },
       {
