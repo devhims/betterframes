@@ -55,10 +55,14 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/pearlescent-focus-field/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 121);
+    assert.equal(row.motionReview.componentPeakFrame, 16);
     assert.equal(row.motionReview.referencePeakFrame, 16);
-    assert.equal(media['/component-previews/pearlescent-focus-field.mp4'].sha256, '64c8e0add940d0db9f79b0392f370a6e96bc7a87a88f69800208c1d8d3f1929c');
-    assert.equal(media['/component-previews/pearlescent-focus-field.png'].sha256, '9bef6a2cfed5ca0ad3ba51d58ad13efe1d30891acb40b816a02f556c25500700');
+    assert.equal(media['/component-previews/pearlescent-focus-field.mp4'].sha256, '69be7e2172f3ac898a1f1012128a69b281a7d012afd9a9860dac63afa5ab184f');
+    assert.equal(media['/component-previews/pearlescent-focus-field.png'].sha256, '09ed3337b2f8dfcf5e3b1accea80bdfa4163f4324b205b20f2509ccf8061de23');
+    assert.ok(row.motionReview.revisedMotionGap < 0.416);
+    assert.equal(row.motionReview.comparedFrames, 231);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The blue gradient cuts to the pearl on frame 16. Its illuminated rim flexes past the top edge, then continues along a 288-frame path. The toolbar and headline are separate.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/focus-deck-to-mini-player/');
@@ -74,12 +78,15 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/distributed-ripple-backdrop/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 13);
+    assert.equal(row.motionReview.componentPeakFrame, 14);
     assert.equal(row.motionReview.referencePeakFrame, 13);
-    assert.equal(media['/component-previews/distributed-ripple-backdrop.mp4'].sha256, 'fecf3ded5b9284298bf1b5296fb0fcc490c63014fd9eccdea1e25878fb1a8c7a');
-    assert.equal(media['/component-previews/distributed-ripple-backdrop.png'].sha256, 'd3d19e0fb55c375adb440d069f8b423d09398c422c9a379c6c91498e846a5a34');
+    assert.equal(media['/component-previews/distributed-ripple-backdrop.mp4'].sha256, '4240415c64fed46320023f9d559841b1ad63947d9ef322d9c13761cfb0c05101');
+    assert.equal(media['/component-previews/distributed-ripple-backdrop.png'].sha256, 'f12c1765d7856073970cc721e4fb843605ac735fa0080dacfdeb926772e4aaf7');
     assert.ok(row.motionReview.revisedMotionGap < 0.285);
-    assert.equal(row.note, "The ripple centers brighten and recede at different rates. The right-hand arc closes as the circles fade. The field reverses for longer edits.");
+    assert.ok(row.motionReview.revisedMotionGap < 0.157);
+    assert.equal(row.motionReview.comparedFrames, 96);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The expanding rings follow the moving lens boundary and fade at different rates. The field completes a 120-frame cycle without reversing after the 96-frame shot.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/exercise-picker-to-paced-arcs/');

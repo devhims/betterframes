@@ -14716,7 +14716,8 @@
       "Pastel"
     ],
     "motion": [
-      "Ripple"
+      "Ripple",
+      "Loop"
     ],
     "roles": [
       "Background",
@@ -14940,7 +14941,7 @@
     "name": "Pearlescent Focus Field",
     "type": "Animated background",
     "category": "Backgrounds",
-    "description": "A translucent skin drifts through a pastel field. Its edge flexes and changes color while the large, quiet interior leaves room for a headline or a translucent panel.",
+    "description": "An angled blue wash cuts to a translucent skin that drifts through a pastel field. Its edge flexes and changes color while the large, quiet interior leaves room for a headline or a translucent panel.",
     "tags": [
       "soap film",
       "translucent",

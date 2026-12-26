@@ -2606,7 +2606,7 @@
         "end": 19.375,
         "name": "Pearlescent Focus Field",
         "decision": "Built",
-        "note": "The contour follows the exposed pearl rim. The background omits the toolbar and title, then reverses to continue beyond the original interval.",
+        "note": "The blue gradient cuts to the pearl on frame 16. Its illuminated rim flexes past the top edge, then continues along a 288-frame path. The toolbar and headline are separate.",
         "preview": "/components/pearlescent-focus-field/",
         "pick": true,
         "editorialUse": "Carry a short conference headline or album panel over a translucent drifting membrane",
@@ -2618,11 +2618,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 16,
           "referencePeakFrame": 16,
-          "componentPeakFrame": 121,
+          "componentPeakFrame": 16,
           "baselineMotionGap": 0.484,
-          "previousMotionGap": 0.419,
-          "revisedMotionGap": 0.416,
-          "largestMotionGap": 26.8
+          "previousMotionGap": 0.416,
+          "revisedMotionGap": 0.141,
+          "largestMotionGap": 3.4
         }
       },
       {
@@ -2660,7 +2660,7 @@
         "end": 27.416666666666668,
         "name": "Distributed Ripple Backdrop",
         "decision": "Built",
-        "note": "The ripple centers brighten and recede at different rates. The right-hand arc closes as the circles fade. The field reverses for longer edits.",
+        "note": "The expanding rings follow the moving lens boundary and fade at different rates. The field completes a 120-frame cycle without reversing after the 96-frame shot.",
         "preview": "/components/distributed-ripple-backdrop/",
         "pick": true,
         "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
@@ -2672,11 +2672,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 18,
           "referencePeakFrame": 13,
-          "componentPeakFrame": 13,
+          "componentPeakFrame": 14,
           "baselineMotionGap": 0.413,
-          "previousMotionGap": 0.391,
-          "revisedMotionGap": 0.157,
-          "largestMotionGap": 0.5
+          "previousMotionGap": 0.157,
+          "revisedMotionGap": 0.099,
+          "largestMotionGap": 0.4
         }
       },
       {

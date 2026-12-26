@@ -33473,7 +33473,8 @@
         "Pastel"
       ],
       "motion": [
-        "Ripple"
+        "Ripple",
+        "Loop"
       ],
       "roles": [
         "Background",
@@ -33483,10 +33484,10 @@
       "fps": 24,
       "frames": 96,
       "posterFrame": 53,
-      "poster": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.d3d19e0fb55c375adb44.png",
+      "poster": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.f12c1765d7856073970c.png",
       "preview": "/components/distributed-ripple-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.fecf3ded5b9284298bf1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.4240415c64fed4632002.mp4",
       "useCases": [
         "Keep a podcast title legible while several listening points emit independent pulses"
       ]
@@ -33697,7 +33698,7 @@
       "name": "Pearlescent Focus Field",
       "type": "Animated background",
       "category": "Backgrounds",
-      "description": "A translucent skin drifts through a pastel field. Its edge flexes and changes color while the large, quiet interior leaves room for a headline or a translucent panel.",
+      "description": "An angled blue wash cuts to a translucent skin that drifts through a pastel field. Its edge flexes and changes color while the large, quiet interior leaves room for a headline or a translucent panel.",
       "tags": [
         "soap film",
         "translucent",
@@ -33750,10 +33751,10 @@
       "fps": 24,
       "frames": 231,
       "posterFrame": 110,
-      "poster": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.9bef6a2cfed5ca0ad3ba.png",
+      "poster": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.09ed3337b2f8dfcf5e3b.png",
       "preview": "/components/pearlescent-focus-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.64c8e0add940d0db9f79.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.69be7e2172f3ac898a1f.mp4",
       "useCases": [
         "Carry a short conference headline or album panel over a translucent drifting membrane"
       ]
