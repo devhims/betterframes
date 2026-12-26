@@ -2732,11 +2732,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 39,
           "referencePeakFrame": 159,
-          "componentPeakFrame": 82,
+          "componentPeakFrame": 159,
           "baselineMotionGap": 10.479,
           "previousMotionGap": 10.028,
-          "revisedMotionGap": 7.819,
-          "largestMotionGap": 58.7
+          "revisedMotionGap": 7.854,
+          "largestMotionGap": 58.4
         }
       },
       {
