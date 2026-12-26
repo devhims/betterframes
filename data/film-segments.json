@@ -2592,7 +2592,7 @@
         "end": 25.125,
         "name": "Figure to Reproducibility Record",
         "decision": "Built",
-        "note": "The chart zoom, accompanying panel and record share the same figure handoff.",
+        "note": "A pointer selects the inspection action. The record stays visible through the pan, with editable tabs, scrolling rows and a fourth detail view.",
         "preview": "/components/figure-to-reproducibility-record/",
         "pick": true,
         "editorialUse": "Open the underlying observations and run record for a quantitative figure",
@@ -2602,13 +2602,14 @@
           "sourceEndFrame": 602,
           "comparedFrames": 268,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 99,
+          "largestChangeDifferenceFrame": 94,
           "referencePeakFrame": 35,
           "componentPeakFrame": 35,
           "baselineMotionGap": 1.594,
-          "previousMotionGap": 1.318,
-          "revisedMotionGap": 1.048,
-          "largestMotionGap": 30.6
+          "previousMotionGap": 1.048,
+          "revisedMotionGap": 1.264,
+          "largestMotionGap": 31.1,
+          "deliveryFrames": 268
         }
       },
       {
@@ -2616,7 +2617,7 @@
         "end": 36.0,
         "name": "Anchored Comment to Figure Revision",
         "decision": "Built",
-        "note": "The comment anchors to the example figure as the report closes and the revised chart comes back into view.",
+        "note": "A pin leads into the comment, the panel closes before processing, and the outlined revision switches back to the original and returns.",
         "preview": "/components/anchored-comment-to-figure-revision/",
         "pick": true,
         "editorialUse": "Move an obscured label on one observation while preserving the underlying measured pair",
@@ -2630,9 +2631,10 @@
           "referencePeakFrame": 119,
           "componentPeakFrame": 119,
           "baselineMotionGap": 2.099,
-          "previousMotionGap": 1.435,
-          "revisedMotionGap": 0.941,
-          "largestMotionGap": 40.1
+          "previousMotionGap": 0.941,
+          "revisedMotionGap": 0.937,
+          "largestMotionGap": 40.5,
+          "deliveryFrames": 261
         }
       },
       {
@@ -2648,7 +2650,7 @@
         "end": 52.0,
         "name": "Scoped Approval to Session Jobs",
         "decision": "Built",
-        "note": "The scope choice, approval and jobs dialog now retain the original pauses.",
+        "note": "Choose the scope before approval. The card exits upward, the job details open and the session log changes into a list.",
         "preview": "/components/scoped-approval-to-session-jobs/",
         "editorialUse": "Show which tasks in a requested session actually appear after approval",
         "closestMatch": "App Connection Checklist",
@@ -2657,13 +2659,14 @@
           "sourceEndFrame": 1247,
           "comparedFrames": 311,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 146,
+          "largestChangeDifferenceFrame": 223,
           "referencePeakFrame": 146,
           "componentPeakFrame": 146,
           "baselineMotionGap": 2.084,
-          "previousMotionGap": 1.815,
-          "revisedMotionGap": 0.681,
-          "largestMotionGap": 22.1
+          "previousMotionGap": 0.681,
+          "revisedMotionGap": 1.21,
+          "largestMotionGap": 54.6,
+          "deliveryFrames": 311
         }
       },
       {
@@ -2679,7 +2682,7 @@
         "end": 69.20833333333333,
         "name": "Reviewer Finding to Corrected Report",
         "decision": "Built",
-        "note": "The reviewer finding, transition and corrected report are timed to the original cuts.",
+        "note": "The finding expands with a reason and a reviewer picker before the report splits into two views.",
         "preview": "/components/reviewer-finding-to-corrected-report/",
         "pick": true,
         "editorialUse": "Trace one corrected bibliography entry into both a methods table and its report",
@@ -2689,13 +2692,14 @@
           "sourceEndFrame": 1660,
           "comparedFrames": 241,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 17,
+          "largestChangeDifferenceFrame": 57,
           "referencePeakFrame": 17,
           "componentPeakFrame": 17,
           "baselineMotionGap": 3.774,
-          "previousMotionGap": 2.89,
-          "revisedMotionGap": 1.675,
-          "largestMotionGap": 38.1
+          "previousMotionGap": 1.675,
+          "revisedMotionGap": 1.641,
+          "largestMotionGap": 18.2,
+          "deliveryFrames": 241
         }
       },
       {
