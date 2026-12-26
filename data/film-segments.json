@@ -2576,8 +2576,8 @@
         "start": 6.12,
         "end": 11.88,
         "name": "Inverting Editor Choice",
-        "decision": "Needs refinement",
-        "note": "The seam enters from the right. Each button stays centered inside its moving pane before both themes invert. The preview shows the previous version. Check the new render against film frame 270 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The editor types continuously without overlapping lines. The split begins at frame 76 and the controls invert at frame 117. Both input sets were checked through frame 143. Code snippets, sky texture and typefaces are illustrative.",
         "preview": "/components/inverting-editor-choice/",
         "pick": true,
         "editorialUse": "Compare a desktop color editor with its browser edition",
@@ -2587,13 +2587,13 @@
           "sourceEndFrame": 296,
           "comparedFrames": 144,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 117,
+          "largestChangeDifferenceFrame": 116,
           "referencePeakFrame": 117,
           "componentPeakFrame": 117,
           "baselineMotionGap": 4.91,
-          "previousMotionGap": 1.245,
-          "revisedMotionGap": 1.218,
-          "largestMotionGap": 13.1
+          "previousMotionGap": 1.218,
+          "revisedMotionGap": 0.759,
+          "largestMotionGap": 5.9
         }
       },
       {

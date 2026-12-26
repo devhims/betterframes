@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('KpMiT2cSqUI keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['KpMiT2cSqUI'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,17 @@ test('KpMiT2cSqUI keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing', () => {
+  {
+    const row = reviews['KpMiT2cSqUI'].segments.find(r => 'preview' in r && r.preview === '/components/inverting-editor-choice/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 117);
+    assert.equal(row.motionReview.referencePeakFrame, 117);
+    assert.equal(media['/component-previews/inverting-editor-choice.mp4'].sha256, '611ace508d04a652f8d8d3ab4c6d747c6557e52945906676598dbed2b2a64cf8');
+    assert.equal(media['/component-previews/inverting-editor-choice.png'].sha256, '21944cb31b36da2b16e625ddf9f74b33c32aabc5790d63fbf2b7441fba3fa3da');
   }
 });

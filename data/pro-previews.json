@@ -14742,7 +14742,7 @@
     "name": "Inverting Editor Choice",
     "type": "Developer workflow",
     "category": "Product UI & Devices",
-    "description": "An action floats over a full-width editor. A second editor pushes in from the right, the buttons stay centered in their panels, and a click exchanges their color themes.",
+    "description": "An action rises over a full-width editor. A cut reveals two editor panes and their controls, then a click exchanges their color themes.",
     "tags": [
       "editor comparison",
       "dual mode",
