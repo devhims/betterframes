@@ -33432,7 +33432,7 @@
       "name": "Defocused Color Pools",
       "type": "Animated background",
       "category": "Backgrounds",
-      "description": "Two large soft-edged pools of light drift across a dark field, approach one another and separate in a continuous loop.",
+      "description": "Two large soft-edged pools of light drift across a dark field, approach one another and separate through the frame.",
       "tags": [
         "soft pools",
         "blurred lights",
@@ -33473,20 +33473,19 @@
         "Duotone"
       ],
       "motion": [
-        "Drift",
-        "Loop"
+        "Drift"
       ],
       "roles": [
         "Background"
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 192,
+      "frames": 186,
       "posterFrame": 74,
-      "poster": "https://media.betterframes.dev/component-previews/defocused-color-pools.220181061dcd05501ebe.png",
+      "poster": "https://media.betterframes.dev/component-previews/defocused-color-pools.4a8a8919b0daefb01cbd.png",
       "preview": "/components/defocused-color-pools/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/defocused-color-pools.2199642e444b67117374.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/defocused-color-pools.a49275557c5feda2fb3a.mp4",
       "useCases": [
         "Carry a festival date or sponsor card over slow, changing light"
       ]
@@ -33614,10 +33613,10 @@
       "fps": 24,
       "frames": 178,
       "posterFrame": 124,
-      "poster": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.170e256ebae3b7c92fa9.png",
+      "poster": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.316f6b28f9f2576c6224.png",
       "preview": "/components/proof-strip-to-revision/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.69117998d3259878c078.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.ed1d74fd3ffaf440e41f.mp4",
       "useCases": [
         "Walk an art director from a brief through three guide covers and one requested revision"
       ]
@@ -33681,10 +33680,10 @@
       "fps": 24,
       "frames": 144,
       "posterFrame": 125,
-      "poster": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.ac74f80b7c37f854ae60.png",
+      "poster": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.b1cc482482ac22008d7a.png",
       "preview": "/components/three-canvas-edit-inspector/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.c411703bae68a189568d.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.70b1345e8008122b935e.mp4",
       "useCases": [
         "Explain how a designer adjusts a cover palette while two neighboring treatments stay in view"
       ]

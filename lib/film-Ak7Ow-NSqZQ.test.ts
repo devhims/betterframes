@@ -52,3 +52,33 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(media['/component-previews/isolating-feature-tabs.png'].sha256, 'af8860a5a3e30bbbb895b35942c00b59df9e920cec6892e3bfd1ca588f7aaf1f');
   }
 });
+
+test('verified previews use the reviewed encodes and film timing for proof-strip-to-revision', () => {
+  {
+    const row = reviews['Ak7Ow-NSqZQ'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/proof-strip-to-revision/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 82);
+    assert.equal(row.motionReview.referencePeakFrame, 82);
+    assert.equal(media['/component-previews/proof-strip-to-revision.mp4'].sha256, 'ed1d74fd3ffaf440e41f2eb8e44536894a13ac65867715ff879eae44e78d5fbf');
+    assert.equal(media['/component-previews/proof-strip-to-revision.png'].sha256, '316f6b28f9f2576c6224eca286ca578923bf08d07bb94482b2f0f0609c06ea56');
+  }
+  {
+    const row = reviews['Ak7Ow-NSqZQ'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/three-canvas-edit-inspector/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 8);
+    assert.equal(row.motionReview.referencePeakFrame, 4);
+    assert.equal(media['/component-previews/three-canvas-edit-inspector.mp4'].sha256, '70b1345e8008122b935efd53f84b9f1e191b22961a13dc000f2a345c510074be');
+    assert.equal(media['/component-previews/three-canvas-edit-inspector.png'].sha256, 'b1cc482482ac22008d7a4795f56bb8cb713cd6b0e4da740652ab5d719160a358');
+  }
+  {
+    const row = reviews['Ak7Ow-NSqZQ'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/defocused-color-pools/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 71);
+    assert.equal(row.motionReview.referencePeakFrame, 79);
+    assert.equal(media['/component-previews/defocused-color-pools.mp4'].sha256, 'a49275557c5feda2fb3a4c7a8be813037e0e19efc5b7bae1d7c2d5df39df2b70');
+    assert.equal(media['/component-previews/defocused-color-pools.png'].sha256, '4a8a8919b0daefb01cbdc9432b34e93a3b1679717bcf02d61e18b6de9ae72324');
+  }
+});

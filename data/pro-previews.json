@@ -14675,7 +14675,7 @@
     "name": "Defocused Color Pools",
     "type": "Animated background",
     "category": "Backgrounds",
-    "description": "Two large soft-edged pools of light drift across a dark field, approach one another and separate in a continuous loop.",
+    "description": "Two large soft-edged pools of light drift across a dark field, approach one another and separate through the frame.",
     "tags": [
       "soft pools",
       "blurred lights",
@@ -14716,15 +14716,14 @@
       "Duotone"
     ],
     "motion": [
-      "Drift",
-      "Loop"
+      "Drift"
     ],
     "roles": [
       "Background"
     ],
     "format": "canvas",
     "fps": 24,
-    "frames": 192,
+    "frames": 186,
     "posterFrame": 74,
     "poster": "/component-previews/defocused-color-pools.png",
     "preview": "/components/defocused-color-pools/",

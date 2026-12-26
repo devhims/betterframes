@@ -2617,8 +2617,8 @@
         "start": 13.833333333333334,
         "end": 21.25,
         "name": "Proof Strip to Revision",
-        "decision": "Needs refinement",
-        "note": "The attached image precedes the proof strip. A selected follow-up action opens one new proof beneath it. The preview shows the previous version. Check the new render against film frame 412 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The proof strip scrolls past the opening request and into a close revision at frame 82. The project photography and mockups are examples.",
         "preview": "/components/proof-strip-to-revision/",
         "pick": true,
         "editorialUse": "Walk an art director from a brief through three guide covers and one requested revision",
@@ -2628,13 +2628,13 @@
           "sourceEndFrame": 509,
           "comparedFrames": 178,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 80,
+          "largestChangeDifferenceFrame": 172,
           "referencePeakFrame": 82,
-          "componentPeakFrame": 86,
+          "componentPeakFrame": 82,
           "baselineMotionGap": 4.8,
-          "previousMotionGap": 5.296,
-          "revisedMotionGap": 3.857,
-          "largestMotionGap": 22.3
+          "previousMotionGap": 3.857,
+          "revisedMotionGap": 2.951,
+          "largestMotionGap": 16.7
         }
       },
       {
@@ -2648,8 +2648,8 @@
         "start": 27.833333333333332,
         "end": 33.833333333333336,
         "name": "Three Canvas Edit Inspector",
-        "decision": "Needs refinement",
-        "note": "The three portrait windows present different proofs. The middle window enlarges, opens a picker and changes the color of its image. The preview shows the previous version. Check the new render against film frame 676 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Three angled views come into the inspector with editable cards and proof artwork. The entrance peaks four frames later than the film.",
         "preview": "/components/three-canvas-edit-inspector/",
         "editorialUse": "Explain how a designer adjusts a cover palette while two neighboring treatments stay in view",
         "closestMatch": "Design Critique Split View",
@@ -2658,13 +2658,13 @@
           "sourceEndFrame": 811,
           "comparedFrames": 144,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 8,
+          "largestChangeDifferenceFrame": 64,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 4,
+          "componentPeakFrame": 8,
           "baselineMotionGap": 3.053,
-          "previousMotionGap": 3.485,
-          "revisedMotionGap": 3.037,
-          "largestMotionGap": 20.8
+          "previousMotionGap": 3.037,
+          "revisedMotionGap": 2.727,
+          "largestMotionGap": 22.3
         }
       },
       {
@@ -2678,8 +2678,8 @@
         "start": 33.875,
         "end": 41.625,
         "name": "Defocused Color Pools",
-        "decision": "Needs refinement",
-        "note": "Two broad pools trade places along the edges. The center alternately darkens and fills with light. The preview shows the previous version. Check the new render against film frame 892 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The soft pools follow the exposed regions around the title. The center is approximated where covered by the lettering.",
         "preview": "/components/defocused-color-pools/",
         "pick": true,
         "editorialUse": "Carry a festival date or sponsor card over slow, changing light",
@@ -2691,11 +2691,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 79,
           "referencePeakFrame": 79,
-          "componentPeakFrame": 127,
+          "componentPeakFrame": 71,
           "baselineMotionGap": 1.719,
-          "previousMotionGap": 1.526,
-          "revisedMotionGap": 1.425,
-          "largestMotionGap": 10.4
+          "previousMotionGap": 1.425,
+          "revisedMotionGap": 1.181,
+          "largestMotionGap": 9.3
         }
       },
       {
