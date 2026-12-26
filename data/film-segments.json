@@ -2553,5 +2553,225 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "EOxxULOG8SI": {
+    "fps": 29.97002997002997,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.037366666666666,
+        "name": "Chromatic Edge Wave",
+        "decision": "Built",
+        "note": "The upper and lower light waves now crest separately. The ends meet for sustained playback.",
+        "preview": "/components/chromatic-edge-wave/",
+        "pick": true,
+        "editorialUse": "Frame an editorial title with shifting bands of colored light and an unobstructed dark center",
+        "closestMatch": "Prismatic Study Margins",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 120,
+          "comparedFrames": 121,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 53,
+          "referencePeakFrame": 11,
+          "componentPeakFrame": 10,
+          "baselineMotionGap": 3.894,
+          "previousMotionGap": 3.878,
+          "revisedMotionGap": 2.569,
+          "largestMotionGap": 20.8
+        }
+      },
+      {
+        "start": 4.037366666666666,
+        "end": 5.839166666666666,
+        "name": "Open the app from the dock",
+        "decision": "Reuse",
+        "note": "iOS App Icon Spotlight provides the color icon focus and pointer approach.",
+        "preview": "/components/ios-app-icon-spotlight/"
+      },
+      {
+        "start": 5.839166666666666,
+        "end": 10.076733333333333,
+        "name": "Trading Day Dashboard Assembly",
+        "decision": "Built",
+        "note": "The scattered cards assemble on the film cut. The report values remain readable over the supplied panel color.",
+        "preview": "/components/trading-day-dashboard-assembly/",
+        "pick": true,
+        "editorialUse": "Gather a shop’s sales, product and location into one daily report",
+        "closestMatch": "Attribution Metrics Dashboard",
+        "motionReview": {
+          "sourceStartFrame": 175,
+          "sourceEndFrame": 301,
+          "comparedFrames": 127,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 57,
+          "referencePeakFrame": 58,
+          "componentPeakFrame": 58,
+          "baselineMotionGap": 4.353,
+          "previousMotionGap": 1.811,
+          "revisedMotionGap": 1.811,
+          "largestMotionGap": 14.9
+        }
+      },
+      {
+        "start": 10.076733333333333,
+        "end": 15.181833333333334,
+        "name": "Ask for an advertising campaign",
+        "decision": "Reuse",
+        "note": "Campaign Brief Composer handles entry and submission of the marketing brief.",
+        "preview": "/components/campaign-brief-composer/"
+      },
+      {
+        "start": 15.181833333333334,
+        "end": 22.455766666666666,
+        "name": "Connect two advertising partners",
+        "decision": "Reuse",
+        "note": "App Connection Checklist covers two successive partner connections and completion.",
+        "preview": "/components/app-connection-checklist/"
+      },
+      {
+        "start": 22.455766666666666,
+        "end": 24.257566666666666,
+        "name": "Launch your ads chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the short central action title over the reusable edge background.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 24.257566666666666,
+        "end": 27.193833333333334,
+        "name": "Rotating Channel Placements",
+        "decision": "Built",
+        "note": "The channel surfaces rotate into view. Labels adapt to the local cards even when the surrounding colors change.",
+        "preview": "/components/rotating-channel-placements/",
+        "editorialUse": "Compare a shop’s single offer across video, map and search placements",
+        "closestMatch": "Team Directory Carousel",
+        "motionReview": {
+          "sourceStartFrame": 727,
+          "sourceEndFrame": 814,
+          "comparedFrames": 88,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 23,
+          "referencePeakFrame": 87,
+          "componentPeakFrame": 23,
+          "baselineMotionGap": 8.37,
+          "previousMotionGap": 2.873,
+          "revisedMotionGap": 2.873,
+          "largestMotionGap": 12.8
+        }
+      },
+      {
+        "start": 27.193833333333334,
+        "end": 32.49913333333333,
+        "name": "Local Listing Rank Change",
+        "decision": "Built",
+        "note": "The selected result moves into position while the row labels adapt to the list surface.",
+        "preview": "/components/local-listing-rank-change/",
+        "pick": true,
+        "editorialUse": "Show which nearby result rises to first place while the other listings stay identifiable",
+        "closestMatch": "Searchable Command Palette",
+        "motionReview": {
+          "sourceStartFrame": 815,
+          "sourceEndFrame": 973,
+          "comparedFrames": 159,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 147,
+          "referencePeakFrame": 158,
+          "componentPeakFrame": 156,
+          "baselineMotionGap": 5.254,
+          "previousMotionGap": 2.512,
+          "revisedMotionGap": 2.512,
+          "largestMotionGap": 8.6
+        }
+      },
+      {
+        "start": 32.49913333333333,
+        "end": 34.367666666666665,
+        "name": "Action your insights chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the white type over an independent dark field.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 34.367666666666665,
+        "end": 36.903533333333336,
+        "name": "Same Hour Across Two Days",
+        "decision": "Built",
+        "note": "The same day and hour travel into the close-up. The numbers adapt to the selected panel.",
+        "preview": "/components/same-hour-across-two-days/",
+        "pick": true,
+        "editorialUse": "Compare collection traffic on two days at the same time of day",
+        "closestMatch": "Commented Bar to Line Chart",
+        "motionReview": {
+          "sourceStartFrame": 1030,
+          "sourceEndFrame": 1105,
+          "comparedFrames": 76,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 30,
+          "componentPeakFrame": 30,
+          "baselineMotionGap": 6.605,
+          "previousMotionGap": 3.636,
+          "revisedMotionGap": 3.636,
+          "largestMotionGap": 21.7
+        }
+      },
+      {
+        "start": 36.903533333333336,
+        "end": 39.839800000000004,
+        "name": "Explain the recommended campaign",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response can present the two observations and next action in sequence.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 39.839800000000004,
+        "end": 43.443400000000004,
+        "name": "Story Ads to Handset Trio",
+        "decision": "Built",
+        "note": "The creative strip gives way to the leading handset before the other devices join.",
+        "preview": "/components/story-ads-to-handset-trio/",
+        "editorialUse": "Turn three approved ad proofs into a social story presentation",
+        "closestMatch": "Wallpaper Rail Through Phone",
+        "motionReview": {
+          "sourceStartFrame": 1194,
+          "sourceEndFrame": 1301,
+          "comparedFrames": 108,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 51,
+          "referencePeakFrame": 50,
+          "componentPeakFrame": 50,
+          "baselineMotionGap": 5.135,
+          "previousMotionGap": 4.269,
+          "revisedMotionGap": 4.068,
+          "largestMotionGap": 18.9
+        }
+      },
+      {
+        "start": 43.443400000000004,
+        "end": 45.612233333333336,
+        "name": "Run ads that know your business",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the successive type claims.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 45.612233333333336,
+        "end": 47.08036666666667,
+        "name": "Channel marks orbit the product",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons covers the related service marks around a hub.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 47.08036666666667,
+        "end": 50.78406666666667,
+        "name": "Final publisher signature",
+        "decision": "Skip",
+        "note": "The final brand mark holds on black."
+      }
+    ],
+    "objective": "Help teams connect their marketing activity to changes in reach, ranking and sales.",
+    "editorialPattern": "Match the reporting period across two views so a viewer can compare the results before the next channel appears."
   }
 }
