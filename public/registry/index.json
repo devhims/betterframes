@@ -33483,10 +33483,10 @@
       "fps": 60,
       "frames": 106,
       "posterFrame": 70,
-      "poster": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.5d7f430951b5eec1bf7b.png",
+      "poster": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.36e636b9ddfbbcca3164.png",
       "preview": "/components/drag-marquee-across-objects/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.4d222628521d6493227c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/drag-marquee-across-objects.320dd30ed993fcecb7de.mp4",
       "useCases": [
         "Select only the vector objects enclosed by a dragged rectangle"
       ]
@@ -33547,10 +33547,10 @@
       "fps": 60,
       "frames": 743,
       "posterFrame": 554,
-      "poster": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.7b5a727579c23247823c.png",
+      "poster": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.a12f00da7ae23ee70b21.png",
       "preview": "/components/four-cursors-split-a-glass-membrane/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.5c412e78b511eb3d3b08.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/four-cursors-split-a-glass-membrane.50af07b86b9e4befb570.mp4",
       "useCases": [
         "Turn one shared design surface into four separate outputs as contributors pull apart"
       ]
@@ -33611,10 +33611,10 @@
       "fps": 60,
       "frames": 145,
       "posterFrame": 94,
-      "poster": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.6a2f1e37c3d1b1535beb.png",
+      "poster": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.9d6e3a2dd415d290afea.png",
       "preview": "/components/hue-wheel-to-linked-swatches/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.c62fc8a03bb27e0666e6.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/hue-wheel-to-linked-swatches.a93aa89f2ed10973bc22.mp4",
       "useCases": [
         "Show a color family changing together while its hue offsets stay fixed"
       ]
@@ -33675,10 +33675,10 @@
       "fps": 60,
       "frames": 515,
       "posterFrame": 428,
-      "poster": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.93f98a640730eb29ddb9.png",
+      "poster": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.ce26165e6cbbe01d3340.png",
       "preview": "/components/scale-and-duplicate-a-vector-mark/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.65940887bc20ee816fef.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/scale-and-duplicate-a-vector-mark.90f70acd38c94478c09e.mp4",
       "useCases": [
         "Show an editable packaging icon enlarged, then duplicated at the same proportions"
       ]
@@ -33739,10 +33739,10 @@
       "fps": 60,
       "frames": 297,
       "posterFrame": 214,
-      "poster": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.40d3acab5e66fae35860.png",
+      "poster": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.2edb957d02157d32f4a1.png",
       "preview": "/components/single-pointer-to-tiled-canvas/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.e32023f4ba8324c0c887.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/single-pointer-to-tiled-canvas.8575b44319f26cbec761.mp4",
       "useCases": [
         "Introduce multiple participants by turning a single workspace pointer into a field of cursors"
       ]
@@ -33803,10 +33803,10 @@
       "fps": 60,
       "frames": 236,
       "posterFrame": 180,
-      "poster": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.78644be36d2d9818dc57.png",
+      "poster": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.accae0df8f06961221bf.png",
       "preview": "/components/two-collaborators-form-a-symbol/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.2059250ac9b7d39c394b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/two-collaborators-form-a-symbol.5cdf07ba7d4997b34ede.mp4",
       "useCases": [
         "Combine a designer’s base shape and an illustrator’s foreground into one shared mark"
       ]
@@ -33871,7 +33871,7 @@
       "poster": "https://media.betterframes.dev/component-previews/wireframe-to-styled-form-and-css.fd1cb6fee139aa75d571.png",
       "preview": "/components/wireframe-to-styled-form-and-css/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/wireframe-to-styled-form-and-css.bf2c68b6459cca7fb41e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/wireframe-to-styled-form-and-css.98d0a78a81ae44e8bf03.mp4",
       "useCases": [
         "Trace a form from layout sketch through its styled state into readable implementation values"
       ]

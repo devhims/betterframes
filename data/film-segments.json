@@ -2570,7 +2570,7 @@
         "end": 10.95,
         "name": "Single Pointer to Tiled Canvas",
         "decision": "Built",
-        "note": "The grid opens at frame 102, leans into the camera move and expands around the central pointer. Both pointer colors carry into the next clip. Peripheral tile spacing is approximate.",
+        "note": "The pointer holds its size against tiles with varied illumination.",
         "preview": "/components/single-pointer-to-tiled-canvas/",
         "pick": true,
         "editorialUse": "Introduce multiple participants by turning a single workspace pointer into a field of cursors",
@@ -2584,9 +2584,10 @@
           "referencePeakFrame": 290,
           "componentPeakFrame": 289,
           "baselineMotionGap": 1.097,
-          "previousMotionGap": 0.695,
-          "revisedMotionGap": 0.679,
-          "largestMotionGap": 5.5
+          "previousMotionGap": 0.679,
+          "revisedMotionGap": 0.598,
+          "largestMotionGap": 5.6,
+          "deliveryFrames": 297
         }
       },
       {
@@ -2594,7 +2595,7 @@
         "end": 12.716666666666667,
         "name": "Drag Marquee Across Objects",
         "decision": "Built",
-        "note": "The selection opens vertically at frame 34, then sweeps right with staggered object arrivals. Round handles and the cut to the wheel at frame 103 were rechecked against the next shot.",
+        "note": "Selection closes around the objects as the marquee lands at frame 31.",
         "preview": "/components/drag-marquee-across-objects/",
         "editorialUse": "Select only the vector objects enclosed by a dragged rectangle",
         "closestMatch": "Storyboard Selection List",
@@ -2607,9 +2608,10 @@
           "referencePeakFrame": 103,
           "componentPeakFrame": 103,
           "baselineMotionGap": 1.501,
-          "previousMotionGap": 1.094,
-          "revisedMotionGap": 0.303,
-          "largestMotionGap": 3.3
+          "previousMotionGap": 0.303,
+          "revisedMotionGap": 0.329,
+          "largestMotionGap": 3.7,
+          "deliveryFrames": 106
         }
       },
       {
@@ -2617,7 +2619,7 @@
         "end": 15.133333333333333,
         "name": "Hue Wheel to Linked Swatches",
         "decision": "Built",
-        "note": "The linked palette opens from a compact group and cuts to the pointer targets at frame 119. Swatches and hex values follow their wheel angles. The hue path differs slightly.",
+        "note": "The wheel uses unequal colour sectors to keep the editable markers, hex codes and swatches consistent. This differs from the film’s cyan marker.",
         "preview": "/components/hue-wheel-to-linked-swatches/",
         "pick": true,
         "editorialUse": "Show a color family changing together while its hue offsets stay fixed",
@@ -2631,9 +2633,10 @@
           "referencePeakFrame": 119,
           "componentPeakFrame": 119,
           "baselineMotionGap": 0.671,
-          "previousMotionGap": 0.428,
-          "revisedMotionGap": 0.129,
-          "largestMotionGap": 3.2
+          "previousMotionGap": 0.129,
+          "revisedMotionGap": 0.114,
+          "largestMotionGap": 2.7,
+          "deliveryFrames": 145
         }
       },
       {
@@ -2649,7 +2652,7 @@
         "end": 31.35,
         "name": "Four Cursors Split a Glass Membrane",
         "decision": "Built",
-        "note": "The membrane stretches into close-ups, splits into four drifting droplets and reveals the pencil mark. The dark cut lands on frame 695. Rim thickness and box rotation remain approximations.",
+        "note": "Watch the rounded stretch at frame 472 and the translucent cursor across the softened rim.",
         "preview": "/components/four-cursors-split-a-glass-membrane/",
         "pick": true,
         "editorialUse": "Turn one shared design surface into four separate outputs as contributors pull apart",
@@ -2659,13 +2662,14 @@
           "sourceEndFrame": 1880,
           "comparedFrames": 743,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 590,
+          "largestChangeDifferenceFrame": 695,
           "referencePeakFrame": 695,
           "componentPeakFrame": 695,
           "baselineMotionGap": 1.296,
-          "previousMotionGap": 0.851,
-          "revisedMotionGap": 0.401,
-          "largestMotionGap": 13.4
+          "previousMotionGap": 0.401,
+          "revisedMotionGap": 0.455,
+          "largestMotionGap": 58.4,
+          "deliveryFrames": 743
         }
       },
       {
@@ -2681,7 +2685,7 @@
         "end": 37.1,
         "name": "Two Collaborators Form a Symbol",
         "decision": "Built",
-        "note": "Opposite-colored pointers bring the square and circle together. The editor switches to white at frame 213. The expanding shape turns through the upper edge. Editor details are illustrative.",
+        "note": "A tighter opening crop pulls back to the two selections. A flash joins the collaborators at the centre.",
         "preview": "/components/two-collaborators-form-a-symbol/",
         "pick": true,
         "editorialUse": "Combine a designer’s base shape and an illustrator’s foreground into one shared mark",
@@ -2691,13 +2695,14 @@
           "sourceEndFrame": 2225,
           "comparedFrames": 236,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 26,
+          "largestChangeDifferenceFrame": 11,
           "referencePeakFrame": 213,
           "componentPeakFrame": 213,
           "baselineMotionGap": 2.243,
-          "previousMotionGap": 1.199,
-          "revisedMotionGap": 0.749,
-          "largestMotionGap": 6.6
+          "previousMotionGap": 0.749,
+          "revisedMotionGap": 0.85,
+          "largestMotionGap": 11.9,
+          "deliveryFrames": 236
         }
       },
       {
@@ -2713,7 +2718,7 @@
         "end": 49.166666666666664,
         "name": "Wireframe to Styled Form and CSS",
         "decision": "Built",
-        "note": "The wireframe changes to a layered form on frame 182. The spheres pan off to the left, followed by light streaks and the generated CSS. Replacement CSS was tested for legibility. The opening drawing and sample fields are original.",
+        "note": "The expanding frame reveals the wire layout. The glass surface blurs the spheres, then the light wipe reveals the code.",
         "preview": "/components/wireframe-to-styled-form-and-css/",
         "pick": true,
         "editorialUse": "Trace a form from layout sketch through its styled state into readable implementation values",
@@ -2727,9 +2732,10 @@
           "referencePeakFrame": 182,
           "componentPeakFrame": 182,
           "baselineMotionGap": 4.752,
-          "previousMotionGap": 4.393,
-          "revisedMotionGap": 2.201,
-          "largestMotionGap": 42.7
+          "previousMotionGap": 2.201,
+          "revisedMotionGap": 1.861,
+          "largestMotionGap": 65.7,
+          "deliveryFrames": 431
         }
       },
       {
@@ -2745,7 +2751,7 @@
         "end": 62.916666666666664,
         "name": "Scale and Duplicate a Vector Mark",
         "decision": "Built",
-        "note": "The pointer picks up the pencil from the left, then the view cuts at frames 233, 297 and 372. The three copies separate as the camera pulls back. The mark uses editable paths.",
+        "note": "The outlined mark changes scale before the duplicate moves out.",
         "preview": "/components/scale-and-duplicate-a-vector-mark/",
         "editorialUse": "Show an editable packaging icon enlarged, then duplicated at the same proportions",
         "closestMatch": "Product Detail Zoom",
@@ -2758,9 +2764,10 @@
           "referencePeakFrame": 372,
           "componentPeakFrame": 372,
           "baselineMotionGap": 1.688,
-          "previousMotionGap": 1.124,
-          "revisedMotionGap": 0.334,
-          "largestMotionGap": 8.1
+          "previousMotionGap": 0.334,
+          "revisedMotionGap": 0.35,
+          "largestMotionGap": 8.9,
+          "deliveryFrames": 515
         }
       },
       {
