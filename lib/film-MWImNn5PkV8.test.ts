@@ -46,16 +46,16 @@ test('verified previews use the reviewed encodes and film timing for campaign-gr
     const row = reviews['MWImNn5PkV8'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/campaign-grid-to-portrait-strip/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 47);
+    assert.equal(row.motionReview.componentPeakFrame, 55);
     assert.equal(row.motionReview.referencePeakFrame, 56);
-    assert.equal(media['/component-previews/campaign-grid-to-portrait-strip.mp4'].sha256, '70049984f0a7ac0e84a23a08f05baf20c4f8952ae466af6008f1fe89a62d59c5');
-    assert.equal(media['/component-previews/campaign-grid-to-portrait-strip.png'].sha256, '7d74cce44e65c1ba4779777a8e4dbbc502dcd75f859128a663276914764d02a9');
-    assert.equal(row.motionReview.previousMotionGap, 3.696);
+    assert.equal(media['/component-previews/campaign-grid-to-portrait-strip.mp4'].sha256, '55f9a3c4b16766e73e42958de8d6f7ec00633a80e7ac158b5afe8fea3d3d38e9');
+    assert.equal(media['/component-previews/campaign-grid-to-portrait-strip.png'].sha256, '1f85c8604ffbac57842e4bc1144e44f02650019cea90fa1abf764a5b90bb5eb7');
+    assert.equal(row.motionReview.previousMotionGap, 8.587);
     assert.equal(row.motionReview.comparedFrames, 113);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 113);
-    assert.equal(row.motionReview.revisedMotionGap, 8.587);
-    assert.equal(row.note, "Kept the selected tile under the pointer through frame 67, then grew it into a portrait and brought it into focus.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.126);
+    assert.equal(row.note, "Kept the selected thumbnail under the pointer while the rest of the grid exits. Adjacent portraits slide into position before the held tile expands and comes into focus.");
   }
   {
     const row = reviews['MWImNn5PkV8'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/fixed-artwork-locale-swap/');

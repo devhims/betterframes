@@ -149,26 +149,26 @@ if __name__ == '__main__':
   "campaign-grid-to-portrait-strip": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 37",
+      "name": "Reviewed detail at frame 31",
       "frames": [
-        37
+        31
       ],
       "rect": [
-        1320,
+        1200,
         270,
         120,
         90
       ],
       "target": [
-        124.844
+        253.078
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 42",
+      "name": "Reviewed detail at frame 51",
       "frames": [
-        42
+        51
       ],
       "rect": [
         1800,
@@ -177,24 +177,24 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        59.985
+        61.354
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 79",
+      "name": "Reviewed detail at frame 109",
       "frames": [
-        79
+        109
       ],
       "rect": [
-        120,
-        270,
+        0,
+        720,
         120,
         90
       ],
       "target": [
-        230.428
+        83.132
       ],
       "tolerance": 1.2
     }
