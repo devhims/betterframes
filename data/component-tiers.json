@@ -493,5 +493,10 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "assisted-edit-to-layer-stack": "pro",
+  "brush-away-related-elements": "pro",
+  "prompt-to-restyle-strength": "pro",
+  "scrubbed-photo-comparison": "pro",
+  "two-pin-photo-relight": "pro"
 }

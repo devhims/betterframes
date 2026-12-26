@@ -159,6 +159,21 @@
     ]
   },
   {
+    "id": "IypXvHej9eY",
+    "title": "Claude for Chrome brings AI where you’re already working",
+    "company": "Anthropic",
+    "page": "/films/IypXvHej9eY/",
+    "scope": "Source shot review",
+    "components": [
+      "title-to-browser-sketch",
+      "site-permission-scope-picker",
+      "receipts-into-budget-rows",
+      "reviewed-ledger-to-sent-update",
+      "browser-extension-first-message",
+      "invoice-amount-highlight"
+    ]
+  },
+  {
     "id": "XVTMHdcTcuk",
     "title": "Creative Freedom",
     "company": "Affinity",
@@ -330,6 +345,25 @@
       "status-dot-iris",
       "symbol-turn-end-card",
       "vertical-headline-handoff"
+    ]
+  },
+  {
+    "id": "Z9k5oI3Paoc",
+    "title": "Introducing Businesses in ChatGPT in beta",
+    "company": "OpenAI",
+    "page": "/films/Z9k5oI3Paoc/",
+    "scope": "Source shot review",
+    "components": [
+      "orbiting-product-title",
+      "rolling-name-insert",
+      "business-listing-to-claim-receipt",
+      "two-beat-typed-heading",
+      "product-rows-to-shelf",
+      "shopping-answer-reveal",
+      "discovery-topic-ring",
+      "chart-to-profile-editor",
+      "product-arc-to-verification-badge",
+      "badge-to-wordmark"
     ]
   },
   {
@@ -593,6 +627,20 @@
       "afternoon-results-notification",
       "nighttime-agent-metrics",
       "stacked-feature-headlines"
+    ]
+  },
+  {
+    "id": "_NdM9YzpmQc",
+    "title": "New Ways to Create, Fine-Tune and Make It Yours with #Photoshop at #AdobeMAX | Adobe Photoshop",
+    "company": "Adobe",
+    "page": "/films/_NdM9YzpmQc/",
+    "scope": "Source shot review",
+    "components": [
+      "assisted-edit-to-layer-stack",
+      "brush-away-related-elements",
+      "prompt-to-restyle-strength",
+      "scrubbed-photo-comparison",
+      "two-pin-photo-relight"
     ]
   },
   {
@@ -994,40 +1042,6 @@
       "video-frame-extraction-demo",
       "diagram-evidence-split-view",
       "cli-install-end-card"
-    ]
-  },
-  {
-    "id": "IypXvHej9eY",
-    "title": "Claude for Chrome brings AI where you’re already working",
-    "company": "Anthropic",
-    "page": "/films/IypXvHej9eY/",
-    "scope": "Source shot review",
-    "components": [
-      "title-to-browser-sketch",
-      "site-permission-scope-picker",
-      "receipts-into-budget-rows",
-      "reviewed-ledger-to-sent-update",
-      "browser-extension-first-message",
-      "invoice-amount-highlight"
-    ]
-  },
-  {
-    "id": "Z9k5oI3Paoc",
-    "title": "Introducing Businesses in ChatGPT in beta",
-    "company": "OpenAI",
-    "page": "/films/Z9k5oI3Paoc/",
-    "scope": "Source shot review",
-    "components": [
-      "orbiting-product-title",
-      "rolling-name-insert",
-      "business-listing-to-claim-receipt",
-      "two-beat-typed-heading",
-      "product-rows-to-shelf",
-      "shopping-answer-reveal",
-      "discovery-topic-ring",
-      "chart-to-profile-editor",
-      "product-arc-to-verification-badge",
-      "badge-to-wordmark"
     ]
   }
 ]
