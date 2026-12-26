@@ -12964,5 +12964,65 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/chromatic-edge-wave.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 157,
+    "sha256": "d8e953cf6ce17a2cf60ceeb2506a4e32601843b183dbf28827f2a23f1ea9b106",
+    "url": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.d8e953cf6ce17a2cf60c.mp4"
+  },
+  "/component-previews/chromatic-edge-wave.png": {
+    "sha256": "ca4e365054316a635ff8552accf0958a23978372154192fd692a0d69cefae757",
+    "url": "https://media.betterframes.dev/component-previews/chromatic-edge-wave.ca4e365054316a635ff8.png"
+  },
+  "/component-previews/local-listing-rank-change.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 159,
+    "sha256": "01e79c84e8b32c178f09cfa80fa4583974e99760de3df35f93e7779d27613bc3",
+    "url": "https://media.betterframes.dev/component-previews/local-listing-rank-change.01e79c84e8b32c178f09.mp4"
+  },
+  "/component-previews/local-listing-rank-change.png": {
+    "sha256": "2edbfefc40767983db0a0b99389dfe8a142cf13fc316b7e91a1e7c766c16731c",
+    "url": "https://media.betterframes.dev/component-previews/local-listing-rank-change.2edbfefc40767983db0a.png"
+  },
+  "/component-previews/rotating-channel-placements.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 88,
+    "sha256": "27471cdf33625702723b22406d99a89e2c0faccea47357c99329cf166a3be62b",
+    "url": "https://media.betterframes.dev/component-previews/rotating-channel-placements.27471cdf33625702723b.mp4"
+  },
+  "/component-previews/rotating-channel-placements.png": {
+    "sha256": "952c78100577445e5e2d9fde00e2d010ee4410e6fa7a1723131929d97e304c7a",
+    "url": "https://media.betterframes.dev/component-previews/rotating-channel-placements.952c78100577445e5e2d.png"
+  },
+  "/component-previews/same-hour-across-two-days.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 76,
+    "sha256": "55bbc3514cba18753ae34a0c057cab0b740c9e28990647264fcd37d041732c4b",
+    "url": "https://media.betterframes.dev/component-previews/same-hour-across-two-days.55bbc3514cba18753ae3.mp4"
+  },
+  "/component-previews/same-hour-across-two-days.png": {
+    "sha256": "fbb15bd31156df35542f3a8ac3eeda9399239bb3ec94d818debb3937b2d0e52b",
+    "url": "https://media.betterframes.dev/component-previews/same-hour-across-two-days.fbb15bd31156df35542f.png"
+  },
+  "/component-previews/story-ads-to-handset-trio.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 108,
+    "sha256": "9be5d7fa8ddc31a75dd1fb560aa07d4def272d18da26783bc796c809a9bb5bb9",
+    "url": "https://media.betterframes.dev/component-previews/story-ads-to-handset-trio.9be5d7fa8ddc31a75dd1.mp4"
+  },
+  "/component-previews/story-ads-to-handset-trio.png": {
+    "sha256": "b613000d2e932c701fe45a08fb863b7e8c9f03a446f99f00773e53bcd401ebaa",
+    "url": "https://media.betterframes.dev/component-previews/story-ads-to-handset-trio.b613000d2e932c701fe4.png"
+  },
+  "/component-previews/trading-day-dashboard-assembly.mp4": {
+    "fps": 29.97002997002997,
+    "frames": 127,
+    "sha256": "4d6af5035d293954bf6e2140f4d5ddb25dba7680a1eae00d3ec478bb1f45eae2",
+    "url": "https://media.betterframes.dev/component-previews/trading-day-dashboard-assembly.4d6af5035d293954bf6e.mp4"
+  },
+  "/component-previews/trading-day-dashboard-assembly.png": {
+    "sha256": "0b44f315502cfb39735ff5a3b45fccc5dd0250572e76c86fd533a3c6acb1a47d",
+    "url": "https://media.betterframes.dev/component-previews/trading-day-dashboard-assembly.0b44f315502cfb39735f.png"
   }
 }
