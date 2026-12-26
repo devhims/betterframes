@@ -2576,8 +2576,8 @@
         "start": 5.8,
         "end": 8.966666666666667,
         "name": "Orbiting Asset Cloud Dispersal",
-        "decision": "Needs refinement",
-        "note": "Each asset occupies its own rotating depth position. Near objects grow and pass in front of the far layer as the sphere opens. The preview shows the previous version. Check the new render against film frame 177 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The example assets now cluster around the opening flash before expanding into separate orbits.",
         "preview": "/components/orbiting-asset-cloud-dispersal/",
         "pick": true,
         "editorialUse": "Expand a library of related objects into a deep field of individual examples",
@@ -2589,11 +2589,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 3,
           "referencePeakFrame": 3,
-          "componentPeakFrame": 57,
+          "componentPeakFrame": 36,
           "baselineMotionGap": 16.325,
           "previousMotionGap": 14.495,
-          "revisedMotionGap": 14.495,
-          "largestMotionGap": 58.0
+          "revisedMotionGap": 6.161,
+          "largestMotionGap": 43.3
         }
       },
       {
@@ -2608,8 +2608,8 @@
         "start": 15.3,
         "end": 21.4,
         "name": "Contact Strip to Concept Ring",
-        "decision": "Needs refinement",
-        "note": "Upright cards move from a line into a ring around a claim. The selected item leaves its orbit to fill the last shot. The preview shows the previous version. Check the new render against film frame 575 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The contact strip curves into a ring, brightens on frame 116 and resolves into the chosen model.",
         "preview": "/components/contact-strip-to-concept-ring/",
         "pick": true,
         "editorialUse": "Explore a contact sheet and select one concept for development",
@@ -2623,9 +2623,9 @@
           "referencePeakFrame": 116,
           "componentPeakFrame": 116,
           "baselineMotionGap": 8.024,
-          "previousMotionGap": 7.111,
-          "revisedMotionGap": 7.075,
-          "largestMotionGap": 113.9
+          "previousMotionGap": 7.075,
+          "revisedMotionGap": 5.404,
+          "largestMotionGap": 40.9
         }
       },
       {
@@ -2671,8 +2671,8 @@
         "start": 26.066666666666666,
         "end": 30.233333333333334,
         "name": "Clay to Painted Turntable",
-        "decision": "Needs refinement",
-        "note": "The same 3D geometry repeats its orbit for the material pass. Silhouette, occlusion and viewing angle follow the actual mesh. The preview shows the previous version. Check the new render against film frame 784 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The opening spinner crosses a green wash into a pink turntable, then the same model gains its finish.",
         "preview": "/components/clay-to-painted-turntable/",
         "pick": true,
         "editorialUse": "Compare surface treatments at the same camera positions",
@@ -2682,13 +2682,13 @@
           "sourceEndFrame": 906,
           "comparedFrames": 125,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 2,
+          "largestChangeDifferenceFrame": 4,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 2,
+          "componentPeakFrame": 6,
           "baselineMotionGap": 3.039,
-          "previousMotionGap": 3.395,
-          "revisedMotionGap": 2.702,
-          "largestMotionGap": 23.5
+          "previousMotionGap": 2.702,
+          "revisedMotionGap": 2.005,
+          "largestMotionGap": 11.3
         }
       },
       {
@@ -2757,8 +2757,8 @@
         "start": 55.833333333333336,
         "end": 62.833333333333336,
         "name": "Model Pullback to World Title",
-        "decision": "Needs refinement",
-        "note": "The same model stays on the ground as the camera retreats and the surrounding set appears. The final letters contain the moving view. The preview shows the previous version. Check the new render against film frame 1884 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The camera backs away across the grid. The title mask appears over frames 178–186 and the final tint arrives on 209.",
         "preview": "/components/model-pullback-to-world-title/",
         "pick": true,
         "editorialUse": "Reveal how a single model fits into a larger scene and carry the result into a title",
@@ -2768,13 +2768,13 @@
           "sourceEndFrame": 1884,
           "comparedFrames": 210,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 209,
+          "largestChangeDifferenceFrame": 131,
           "referencePeakFrame": 209,
-          "componentPeakFrame": 116,
+          "componentPeakFrame": 209,
           "baselineMotionGap": 10.132,
-          "previousMotionGap": 10.194,
-          "revisedMotionGap": 9.244,
-          "largestMotionGap": 36.1
+          "previousMotionGap": 9.244,
+          "revisedMotionGap": 7.704,
+          "largestMotionGap": 23.5
         }
       },
       {
