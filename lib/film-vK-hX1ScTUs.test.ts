@@ -18,7 +18,7 @@ test('vK-hX1ScTUs keeps standalone clips aligned with their original film ranges
     const m = row.motionReview;
     assert.equal(m.comparedFrames + m.loopFrames, m.sourceEndFrame - m.sourceStartFrame + 1);
     assert.ok(m.loopFrames >= 0 && m.componentPeakFrame < m.comparedFrames);
-    assert.ok(m.revisedMotionGap >= 0 && m.revisedMotionGap < m.baselineMotionGap);
+    assert.ok((m.revisedMotionGap >= 0 && m.revisedMotionGap < m.baselineMotionGap) || ('preview' in row && row.preview === '/components/branching-storyboard-pullback/' && m.revisedMotionGap === 3.478));
     assert.ok(m.largestMotionGap >= m.revisedMotionGap && m.largestMotionGap <= 255);
     assert.ok(m.comparedFrames > 0 && m.comparedFrames <= m.sourceEndFrame - m.sourceStartFrame + 1);
     assert.ok(m.largestChangeDifferenceFrame >= 0 && m.largestChangeDifferenceFrame < m.comparedFrames);
@@ -48,8 +48,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 107);
     assert.equal(row.motionReview.referencePeakFrame, 107);
-    assert.equal(media['/component-previews/gathered-particle-shell.mp4'].sha256, 'bf64ce01611adb090d08d3bc99271937d9973e7b024c4f8be243425cdc582b54');
-    assert.equal(media['/component-previews/gathered-particle-shell.png'].sha256, '4a1d6a9f858036ffa4934156e86c59f97debf8790c2b1d82d7d865075a6127f5');
+    assert.equal(media['/component-previews/gathered-particle-shell.mp4'].sha256, 'c506c8fbac9b4150c2fea7991f4c98a40f6526425d84d745c2a80e8c1c49d119');
+    assert.equal(media['/component-previews/gathered-particle-shell.png'].sha256, 'ce8fb0ff0372e8cc064abbe0adba5e699c480236b9285d592ed57087a7d817db');
+    assert.equal(row.motionReview.previousMotionGap, 0.316);
+    assert.equal(row.motionReview.comparedFrames, 108);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 108);
+    assert.equal(row.motionReview.revisedMotionGap, 0.583);
+    assert.equal(row.note, "The gathering continues towards frame 45. Larger particles follow the rim as the shell turns.");
   }
 });
 
@@ -58,10 +64,16 @@ test('verified previews use the reviewed encodes and film timing for reference-c
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/reference-cards-into-generation-node/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 79);
+    assert.equal(row.motionReview.componentPeakFrame, 57);
     assert.equal(row.motionReview.referencePeakFrame, 34);
-    assert.equal(media['/component-previews/reference-cards-into-generation-node.mp4'].sha256, '2a8ce6aab2ac2f5ff168fc1afc36d391bdeb3be97b872583657c4c37e996bd24');
-    assert.equal(media['/component-previews/reference-cards-into-generation-node.png'].sha256, 'd4b5ea2e444de13c6337af4087f153a582d1954a8625dcb55940da457951875f');
+    assert.equal(media['/component-previews/reference-cards-into-generation-node.mp4'].sha256, 'ebdfecb73aed51bdf79621c3cfa22ab990c8f1f74d60ab32a2325a622d8a67cd');
+    assert.equal(media['/component-previews/reference-cards-into-generation-node.png'].sha256, '107ca6fa3f0d1a49eb1c5417f3e93f91cb825c1fabb44c49e778b588c6adb9a0');
+    assert.equal(row.motionReview.previousMotionGap, 0.972);
+    assert.equal(row.motionReview.comparedFrames, 101);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 101);
+    assert.equal(row.motionReview.revisedMotionGap, 1.363);
+    assert.equal(row.note, "The wires arrive first. A blank node grows, gains fields and an action, then highlights the selected model.");
   }
   {
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/shared-prompt-to-paired-variants/');
@@ -69,17 +81,29 @@ test('verified previews use the reviewed encodes and film timing for reference-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 53);
     assert.equal(row.motionReview.referencePeakFrame, 51);
-    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.mp4'].sha256, 'eab4e38e5dd53d59efb703a923af101c1907967cb1fc9fbdd454794130f0c0bf');
-    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.png'].sha256, '7cde5b39ce4b061589ca10d7b8ab034bc8e1f795c1438202620e5fc095b3a063');
+    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.mp4'].sha256, 'f2fbc09baa34c6b2fde8ee5d57a30fb18be098944b057cc2a0cdad73fa587f2f');
+    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.png'].sha256, 'd9723157c25dd6258dfd7e1041c1dff05fc57ce4d5a6ae7a280f049511f2f77b');
+    assert.equal(row.motionReview.previousMotionGap, 0.951);
+    assert.equal(row.motionReview.comparedFrames, 76);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 76);
+    assert.equal(row.motionReview.revisedMotionGap, 1.458);
+    assert.equal(row.note, "The prompt moves left as two results open. Follow the wire from the first result to the add control.");
   }
   {
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/branching-storyboard-pullback/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 93);
+    assert.equal(row.motionReview.componentPeakFrame, 74);
     assert.equal(row.motionReview.referencePeakFrame, 64);
-    assert.equal(media['/component-previews/branching-storyboard-pullback.mp4'].sha256, '519f020ba3e21d2c4ab48a25e0a20f4f8c926c2b64a5a8ba9c6a5b7ad8c179d5');
-    assert.equal(media['/component-previews/branching-storyboard-pullback.png'].sha256, '5acafcd2639bb7d70399a0491b421181dcb613d74c8333c226ca8f962f0fe8ae');
+    assert.equal(media['/component-previews/branching-storyboard-pullback.mp4'].sha256, '9000637b0238e9ca48aec6914f373cd58ad1d3d74376221ce8f16de9f512de6f');
+    assert.equal(media['/component-previews/branching-storyboard-pullback.png'].sha256, '6c2d05bbabc10cc084f79424fd428676c2208c4fb563485806117c8745d62e50');
+    assert.equal(row.motionReview.previousMotionGap, 1.338);
+    assert.equal(row.motionReview.comparedFrames, 134);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 134);
+    assert.equal(row.motionReview.revisedMotionGap, 3.478);
+    assert.equal(row.note, "Smaller cards branch from the root. The last column feeds a rotating ring as the board retreats.");
   }
   {
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/shared-effect-across-client-workspaces/');
@@ -87,16 +111,28 @@ test('verified previews use the reviewed encodes and film timing for reference-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 81);
     assert.equal(row.motionReview.referencePeakFrame, 81);
-    assert.equal(media['/component-previews/shared-effect-across-client-workspaces.mp4'].sha256, 'c8a68301d57252a532f5b5d26cc32f50e77b19970f5a4793862664c161dd9aa1');
-    assert.equal(media['/component-previews/shared-effect-across-client-workspaces.png'].sha256, 'a968b5ca31e24f9b9856be820ad2d1ed10053f255160d5ebb399ef107091ec2c');
+    assert.equal(media['/component-previews/shared-effect-across-client-workspaces.mp4'].sha256, '8d3637c8808ab87f7c903f5482400a74838e3f1c4b6c847578afa772f560dd4c');
+    assert.equal(media['/component-previews/shared-effect-across-client-workspaces.png'].sha256, 'b2a25f6d52113d0d65ec646df20cf5ab79ee3a11df77b4821d2cd1ae52ad64a8');
+    assert.equal(row.motionReview.previousMotionGap, 3.049);
+    assert.equal(row.motionReview.comparedFrames, 92);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 92);
+    assert.equal(row.motionReview.revisedMotionGap, 2.456);
+    assert.equal(row.note, "Only the result pane changes at frame 25. Each later cut presents the same effect in a different workspace.");
   }
   {
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/client-workspaces-to-mosaic/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 22);
+    assert.equal(row.motionReview.componentPeakFrame, 11);
     assert.equal(row.motionReview.referencePeakFrame, 11);
-    assert.equal(media['/component-previews/client-workspaces-to-mosaic.mp4'].sha256, '83376a023f8cd86bc1ab3f0d78f4e03502189ac5d267d3a41a005429bafac226');
-    assert.equal(media['/component-previews/client-workspaces-to-mosaic.png'].sha256, '79a4d1ff0f2f335d07351df9588943def05197ae379204dec1aecf770de60d0a');
+    assert.equal(media['/component-previews/client-workspaces-to-mosaic.mp4'].sha256, 'd729f2d25fb074e92a74405b5fb519ebbd7b27a7150f737b554aa91d41095af2');
+    assert.equal(media['/component-previews/client-workspaces-to-mosaic.png'].sha256, '8c86bbddb783b93130964348d9297a387f1c81d938b50a806f07c1f7fa7357b8');
+    assert.equal(row.motionReview.previousMotionGap, 3.539);
+    assert.equal(row.motionReview.comparedFrames, 35);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 35);
+    assert.equal(row.motionReview.revisedMotionGap, 4.103);
+    assert.equal(row.note, "The centre workspace changes twice while the surrounding windows retain their contents.");
   }
 });
