@@ -52,3 +52,60 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(media['/component-previews/attack-and-decay-caption.png'].sha256, '9b5c38f9db6647d6cbe32313685797d4767c8638a8de92dab45fb0c729acc7b3');
   }
 });
+
+test('verified previews use the reviewed encodes and film timing for sequencer-character-tiles', () => {
+  {
+    const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/sequencer-character-tiles/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 107);
+    assert.equal(row.motionReview.referencePeakFrame, 10);
+    assert.equal(media['/component-previews/sequencer-character-tiles.mp4'].sha256, '7821686a8a0200d3b95b66dc67bc4d3319d59ce6386f6438d084fbdef2de2171');
+    assert.equal(media['/component-previews/sequencer-character-tiles.png'].sha256, '2d70c92308f3d11f05117657d7ce92e96b5e4efb62b036c43379cd1eaf7bc932');
+  }
+  {
+    const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/fluted-light-curtain/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 343);
+    assert.equal(row.motionReview.referencePeakFrame, 12);
+    assert.equal(media['/component-previews/fluted-light-curtain.mp4'].sha256, '27bd42e8fbb923b121272ae553c599c0927f919d0137910739a1a54e4382cbc0');
+    assert.equal(media['/component-previews/fluted-light-curtain.png'].sha256, '7078cd584a2b3805033199126ad5150caadb3d5f8b42615fa0dc1f9b5ef6f2f8');
+  }
+  {
+    const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/loop-recipe-to-arrangement/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 134);
+    assert.equal(row.motionReview.referencePeakFrame, 134);
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.mp4'].sha256, 'a3bb3e03f64f020a079d7423a780154f3627a7f8d5f3f10b74a732beae64196f');
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, 'b1b4be8531b61e97a31dd22251d10d54c34f6291710cdcc29c6eb5d302fd6e85');
+  }
+  {
+    const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/transient-envelope-audition/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 242);
+    assert.equal(row.motionReview.referencePeakFrame, 250);
+    assert.equal(media['/component-previews/transient-envelope-audition.mp4'].sha256, '188258d0288dffb6837c7f950840c2b9a2e21fb628edb6dbb75b572584b3f54a');
+    assert.equal(media['/component-previews/transient-envelope-audition.png'].sha256, 'bce3b369b57c0329a47f2e4ce9193b12a81ebb0fae8071079677eda25cf37cde');
+  }
+  {
+    const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/chord-scan-piano-roll/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 65);
+    assert.equal(row.motionReview.referencePeakFrame, 175);
+    assert.equal(media['/component-previews/chord-scan-piano-roll.mp4'].sha256, '4be81603487fadcd345e65fae240ae9dd7b4cc2697b398282d61854b043f9798');
+    assert.equal(media['/component-previews/chord-scan-piano-roll.png'].sha256, '4506379b29ea26fc73648c53ee9f846ded391fb353e540cbe525b8e779c19c4a');
+  }
+  {
+    const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/remix-to-stem-lanes/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 219);
+    assert.equal(row.motionReview.referencePeakFrame, 77);
+    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, '3ea0dc6c7a5de589fef3dbf134880e9b2f46e46543a499d6ce0956b7f53ae0f5');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, '68aed744ae76d6e40e29cdfbfbf8b6dbb106ece599ffb0b1071525e2cf425e47');
+  }
+});

@@ -15046,7 +15046,7 @@
     ],
     "format": "canvas",
     "fps": 60,
-    "frames": 120,
+    "frames": 108,
     "posterFrame": 93,
     "poster": "/component-previews/sequencer-character-tiles.png",
     "preview": "/components/sequencer-character-tiles/",

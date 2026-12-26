@@ -33549,10 +33549,10 @@
       "fps": 60,
       "frames": 216,
       "posterFrame": 125,
-      "poster": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.45954f895e4065026336.png",
+      "poster": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.4506379b29ea26fc7364.png",
       "preview": "/components/chord-scan-piano-roll/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.2cd97416ce3e5dd478f8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.4be81603487fadcd345e.mp4",
       "useCases": [
         "Follow a reharmonized progression and identify each triad from its actual notes"
       ]
@@ -33613,10 +33613,10 @@
       "fps": 60,
       "frames": 344,
       "posterFrame": 63,
-      "poster": "https://media.betterframes.dev/component-previews/fluted-light-curtain.432cabaa4a0dfad3a286.png",
+      "poster": "https://media.betterframes.dev/component-previews/fluted-light-curtain.7078cd584a2b38050331.png",
       "preview": "/components/fluted-light-curtain/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/fluted-light-curtain.c1fceb64a61bdc90e19b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/fluted-light-curtain.27bd42e8fbb923b12127.mp4",
       "useCases": [
         "Carry a stage lineup across several acts using a single moving background"
       ]
@@ -33678,10 +33678,10 @@
       "fps": 60,
       "frames": 678,
       "posterFrame": 557,
-      "poster": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.8cfa9212a14a93cd1f51.png",
+      "poster": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.b1b4be8531b61e97a31d.png",
       "preview": "/components/loop-recipe-to-arrangement/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.d9c7423885370ebb8b16.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.a3bb3e03f64f020a079d.mp4",
       "useCases": [
         "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement"
       ]
@@ -33742,10 +33742,10 @@
       "fps": 60,
       "frames": 225,
       "posterFrame": 188,
-      "poster": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.bed7183425ff22811953.png",
+      "poster": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.68aed744ae76d6e40e29.png",
       "preview": "/components/remix-to-stem-lanes/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.bd00fe61b5a860b0ffc3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.3ea0dc6c7a5de589fef3.mp4",
       "useCases": [
         "Demonstrate offline separation of a field recording into independent tracks"
       ]
@@ -33803,12 +33803,12 @@
       ],
       "format": "canvas",
       "fps": 60,
-      "frames": 120,
+      "frames": 108,
       "posterFrame": 93,
-      "poster": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.1e8454ce15747a723607.png",
+      "poster": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.2d70c92308f3d11f0511.png",
       "preview": "/components/sequencer-character-tiles/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.d94f53e4911cc5278a8f.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.7821686a8a0200d3b95b.mp4",
       "useCases": [
         "Introduce a drum-machine firmware revision by lighting the release code on its pads"
       ]
@@ -33869,10 +33869,10 @@
       "fps": 60,
       "frames": 251,
       "posterFrame": 177,
-      "poster": "https://media.betterframes.dev/component-previews/transient-envelope-audition.5a35c45680e077397a16.png",
+      "poster": "https://media.betterframes.dev/component-previews/transient-envelope-audition.bce3b369b57c0329a47f.png",
       "preview": "/components/transient-envelope-audition/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/transient-envelope-audition.b0323f0596743b6de8a1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/transient-envelope-audition.188258d0288dffb6837c.mp4",
       "useCases": [
         "Teach the difference between raising the initial snap and lengthening the decay of a drum hit"
       ]
