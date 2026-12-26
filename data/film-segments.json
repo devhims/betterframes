@@ -2577,7 +2577,7 @@
         "end": 11.88,
         "name": "Inverting Editor Choice",
         "decision": "Built",
-        "note": "The editor types continuously without overlapping lines. The split begins at frame 76 and the controls invert at frame 117. Both input sets were checked through frame 143. Code snippets, sky texture and typefaces are illustrative.",
+        "note": "The split and inversion align to frames 76 and 117. The typed line remains distinct from the editor surface.",
         "preview": "/components/inverting-editor-choice/",
         "pick": true,
         "editorialUse": "Compare a desktop color editor with its browser edition",
@@ -2591,8 +2591,8 @@
           "referencePeakFrame": 117,
           "componentPeakFrame": 117,
           "baselineMotionGap": 4.91,
-          "previousMotionGap": 1.218,
-          "revisedMotionGap": 0.759,
+          "previousMotionGap": 0.759,
+          "revisedMotionGap": 0.758,
           "largestMotionGap": 5.9
         }
       },

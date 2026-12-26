@@ -48,8 +48,9 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 117);
     assert.equal(row.motionReview.referencePeakFrame, 117);
-    assert.equal(media['/component-previews/inverting-editor-choice.mp4'].sha256, '611ace508d04a652f8d8d3ab4c6d747c6557e52945906676598dbed2b2a64cf8');
+    assert.equal(media['/component-previews/inverting-editor-choice.mp4'].sha256, '1c26fab363f0385edbd6e9b6479c1c737cec408f7b1519613778e93a6edadbea');
     assert.equal(media['/component-previews/inverting-editor-choice.png'].sha256, '21944cb31b36da2b16e625ddf9f74b33c32aabc5790d63fbf2b7441fba3fa3da');
+    assert.equal(row.note, "The split and inversion align to frames 76 and 117. The typed line remains distinct from the editor surface.");
   }
 });
 
