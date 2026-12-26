@@ -77,6 +77,7 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     assert.equal(row.motionReview.referencePeakFrame, 13);
     assert.equal(media['/component-previews/ensemble-preset-to-voice-roster.mp4'].sha256, '6fc9a4bd0ce4a41b79c2892f51a88fe38eb2ae62a08d306ed8f7cbe188c6d783');
     assert.equal(media['/component-previews/ensemble-preset-to-voice-roster.png'].sha256, '2c4f21192526d98d8e69c2d14aa7b4b35f09cc30b778eecd7a5d000557d419f9');
+    assert.equal(row.note, "The pigment gives way to the preset roster. Text follows the brightness of each card and header.");
   }
   {
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/horizon-stroke-title/');
@@ -86,5 +87,6 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     assert.equal(row.motionReview.referencePeakFrame, 1);
     assert.equal(media['/component-previews/horizon-stroke-title.mp4'].sha256, '044177d5a5fd85895c3280361857a108379677acf14138696377c09cb3ab62a3');
     assert.equal(media['/component-previews/horizon-stroke-title.png'].sha256, 'bec08f68a24226fbd642a6f8099afc62ce6842cee2b5fa79f0f235a323f07161');
+    assert.equal(row.note, "The editable stroke title draws over a moving illustrated dune horizon after the roster cut.");
   }
 });
