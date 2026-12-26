@@ -2570,7 +2570,7 @@
         "end": 13.875,
         "name": "City Route Globe",
         "decision": "Needs refinement",
-        "note": "Points and arcs rotate on a projected geographic sphere. Routes on the far side are occluded, and individual pulses move along visible arcs. The preview shows the previous version. Compare the revised motion near film frame 281 before release.",
+        "note": "Points and arcs rotate on a projected geographic sphere. Routes on the far side are occluded, and individual pulses move along visible arcs. The preview shows the previous version. Check the new render against film frame 281 and its neighbors before release.",
         "preview": "/components/city-route-globe/",
         "pick": true,
         "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
@@ -2579,9 +2579,14 @@
           "sourceStartFrame": 119,
           "sourceEndFrame": 332,
           "comparedFrames": 214,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 162,
           "referencePeakFrame": 163,
-          "componentPeakFrame": 163
+          "componentPeakFrame": 163,
+          "baselineMotionGap": 3.247,
+          "previousMotionGap": 3.188,
+          "revisedMotionGap": 3.188,
+          "largestMotionGap": 35.8
         }
       },
       {
@@ -2597,7 +2602,7 @@
         "end": 26.666666666666668,
         "name": "Request to Prototype Controls",
         "decision": "Needs refinement",
-        "note": "A request opens over the canvas. The new control panel changes the fraction of real routes drawn between the supplied nodes. The preview shows the previous version. Compare the revised motion near film frame 428 before release.",
+        "note": "A request opens over the canvas. The new control panel changes the fraction of real routes drawn between the supplied nodes. The preview shows the previous version. Check the new render against film frame 428 and its neighbors before release.",
         "preview": "/components/request-to-prototype-controls/",
         "editorialUse": "Show that adding a route-density control changes the rendered network",
         "closestMatch": "Live Hue Picker",
@@ -2605,9 +2610,14 @@
           "sourceStartFrame": 333,
           "sourceEndFrame": 639,
           "comparedFrames": 307,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 95,
           "referencePeakFrame": 173,
-          "componentPeakFrame": 173
+          "componentPeakFrame": 173,
+          "baselineMotionGap": 4.755,
+          "previousMotionGap": 4.186,
+          "revisedMotionGap": 4.188,
+          "largestMotionGap": 71.8
         }
       },
       {
@@ -2623,7 +2633,7 @@
         "end": 45.916666666666664,
         "name": "Comment to Theme Toggle",
         "decision": "Needs refinement",
-        "note": "The choice of swatch precedes the anchored edit request. The requested switch appears in the same panel and changes both surfaces. The preview shows the previous version. Compare the revised motion near film frame 1076 before release.",
+        "note": "The choice of swatch precedes the anchored edit request. The requested switch appears in the same panel and changes both surfaces. The preview shows the previous version. Check the new render against film frame 1076 and its neighbors before release.",
         "preview": "/components/comment-to-theme-toggle/",
         "pick": true,
         "editorialUse": "Demonstrate a designer requesting an evening setting and then applying it",
@@ -2632,9 +2642,14 @@
           "sourceStartFrame": 906,
           "sourceEndFrame": 1101,
           "comparedFrames": 196,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 170,
           "referencePeakFrame": 170,
-          "componentPeakFrame": 170
+          "componentPeakFrame": 170,
+          "baselineMotionGap": 3.849,
+          "previousMotionGap": 3.034,
+          "revisedMotionGap": 3.034,
+          "largestMotionGap": 49.5
         }
       },
       {
@@ -2650,7 +2665,7 @@
         "end": 52.916666666666664,
         "name": "Commented Image Replacement",
         "decision": "Needs refinement",
-        "note": "The outline attaches to the image while the text column stays in place. A short progress strip precedes the replacement. The preview shows the previous version. Compare the revised motion near film frame 1265 before release.",
+        "note": "The outline attaches to the image while the text column stays in place. A short progress strip precedes the replacement. The preview shows the previous version. Check the new render against film frame 1265 and its neighbors before release.",
         "preview": "/components/commented-image-replacement/",
         "pick": true,
         "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
@@ -2659,9 +2674,14 @@
           "sourceStartFrame": 1136,
           "sourceEndFrame": 1269,
           "comparedFrames": 134,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 129,
           "referencePeakFrame": 129,
-          "componentPeakFrame": 62
+          "componentPeakFrame": 62,
+          "baselineMotionGap": 6.961,
+          "previousMotionGap": 6.503,
+          "revisedMotionGap": 6.028,
+          "largestMotionGap": 50.1
         }
       },
       {
@@ -2677,7 +2697,7 @@
         "end": 64.375,
         "name": "Commented Bar to Line Chart",
         "decision": "Needs refinement",
-        "note": "Each bar collapses at its own value, then the line follows the same points. The scale handles a signed replacement dataset. The preview shows the previous version. Compare the revised motion near film frame 1464 before release.",
+        "note": "Each bar collapses at its own value, then the line follows the same points. The scale handles a signed replacement dataset. The preview shows the previous version. Check the new render against film frame 1464 and its neighbors before release.",
         "preview": "/components/commented-bar-to-line-chart/",
         "pick": true,
         "editorialUse": "Change a performance chart into a trend without losing any signed data values",
@@ -2686,9 +2706,14 @@
           "sourceStartFrame": 1416,
           "sourceEndFrame": 1544,
           "comparedFrames": 129,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 48,
           "referencePeakFrame": 48,
-          "componentPeakFrame": 74
+          "componentPeakFrame": 48,
+          "baselineMotionGap": 5.843,
+          "previousMotionGap": 5.161,
+          "revisedMotionGap": 5.547,
+          "largestMotionGap": 67.7
         }
       },
       {
@@ -2696,7 +2721,7 @@
         "end": 70.25,
         "name": "Export Format to Handoff",
         "decision": "Needs refinement",
-        "note": "The menu stays fixed while the destination examples change. The final choice opens the implementation brief. The preview shows the previous version. Compare the revised motion near film frame 1654 before release.",
+        "note": "The menu stays fixed while the destination examples change. The final choice opens the implementation brief. The preview shows the previous version. Check the new render against film frame 1654 and its neighbors before release.",
         "preview": "/components/export-format-to-handoff/",
         "editorialUse": "Explain how a team hands its approved design to a developer",
         "closestMatch": "Copy API Request Demo",
@@ -2704,9 +2729,14 @@
           "sourceStartFrame": 1545,
           "sourceEndFrame": 1685,
           "comparedFrames": 141,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 109,
           "referencePeakFrame": 108,
-          "componentPeakFrame": 85
+          "componentPeakFrame": 85,
+          "baselineMotionGap": 7.182,
+          "previousMotionGap": 5.815,
+          "revisedMotionGap": 5.815,
+          "largestMotionGap": 58.7
         }
       },
       {
