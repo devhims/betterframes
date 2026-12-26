@@ -46,11 +46,12 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/overhead-instrument-ring/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 9);
+    assert.equal(row.motionReview.componentPeakFrame, 12);
     assert.equal(row.motionReview.referencePeakFrame, 12);
-    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '6837d68fe9b3fb0176cd1b0a8c40a2511ae7ce04ba06a81d1f61bab82519c20c');
-    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, '65632705bdb20f27989f9422b6e51cd4b60457cbe24325942e9b7707385cace9');
-    assert.equal(row.note, "The light follows the keyboard into the overhead ring. Center text remains distinct from the warm floor.");
+    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '5a7167ba59dabfed0709d18f9735a01e583d31be56e92a4afa10fd81b6f10fbb');
+    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, 'e4f266c779676343035b5139f7c309658701f81c999811d79700c32e5b8f2505');
+    assert.ok(row.motionReview.revisedMotionGap < 4.155);
+    assert.equal(row.note, "The opening brightens on every frame through frame 12. The lead keyboard descends before the camera climbs, the side models enter and the warm floor turns blue, then amber. The keyboard geometry is simplified.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/stage-to-color-collection-grid/');

@@ -2562,7 +2562,7 @@
         "end": 1.9,
         "name": "Overhead Instrument Ring",
         "decision": "Built",
-        "note": "The light follows the keyboard into the overhead ring. Center text remains distinct from the warm floor.",
+        "note": "The opening brightens on every frame through frame 12. The lead keyboard descends before the camera climbs, the side models enter and the warm floor turns blue, then amber. The keyboard geometry is simplified.",
         "preview": "/components/overhead-instrument-ring/",
         "pick": true,
         "editorialUse": "Introduce a small instrument family by pulling from one playable model to the entire set",
@@ -2572,13 +2572,13 @@
           "sourceEndFrame": 94,
           "comparedFrames": 95,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 9,
+          "largestChangeDifferenceFrame": 21,
           "referencePeakFrame": 12,
-          "componentPeakFrame": 9,
+          "componentPeakFrame": 12,
           "baselineMotionGap": 6.256,
           "previousMotionGap": 4.155,
-          "revisedMotionGap": 4.155,
-          "largestMotionGap": 31.7
+          "revisedMotionGap": 0.832,
+          "largestMotionGap": 8.0
         }
       },
       {
