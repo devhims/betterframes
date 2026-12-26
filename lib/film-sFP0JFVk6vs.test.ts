@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('sFP0JFVk6vs keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['sFP0JFVk6vs'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,62 @@ test('sFP0JFVk6vs keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing for selection-to-bold-toolbar', () => {
+  {
+    const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/selection-to-bold-toolbar/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 40);
+    assert.equal(row.motionReview.referencePeakFrame, 40);
+    assert.equal(media['/component-previews/selection-to-bold-toolbar.mp4'].sha256, '4cc6cea957126a7a71bffef2ec5643e0388b5bf360bd3565176623ace603cd60');
+    assert.equal(media['/component-previews/selection-to-bold-toolbar.png'].sha256, '4ee5b27cc4aaf4f21f51b7c10cec5648f16df90931b79435fe7724718d3dea36');
+  }
+  {
+    const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/brand-swatch-coordinate-grid/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 4);
+    assert.equal(row.motionReview.referencePeakFrame, 4);
+    assert.equal(media['/component-previews/brand-swatch-coordinate-grid.mp4'].sha256, '56cc8fabaf7baa4569bef0ece762b380949b1e1b95f0bbc42108622f52228eaa');
+    assert.equal(media['/component-previews/brand-swatch-coordinate-grid.png'].sha256, '60107fc31c3a3fca365d611c64375a5ba9eb92ee5fc4528e9662c1523f873169');
+  }
+  {
+    const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/brief-to-branded-slide-rail/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 60);
+    assert.equal(row.motionReview.referencePeakFrame, 60);
+    assert.equal(media['/component-previews/brief-to-branded-slide-rail.mp4'].sha256, 'd309865182e03f9122e8032115f29e9b2522c341e79bf65c25b30230b649b0bc');
+    assert.equal(media['/component-previews/brief-to-branded-slide-rail.png'].sha256, 'd37bf0701a00bcecf7a6c0e4ad3d55682eefc90b46288da596ddf29d8d983ee6');
+  }
+  {
+    const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/account-brief-to-personalized-deck/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 148);
+    assert.equal(row.motionReview.referencePeakFrame, 163);
+    assert.equal(media['/component-previews/account-brief-to-personalized-deck.mp4'].sha256, '4da99104f1cfe9f51746080455f59f3546a318179a9ad45e2fe9c1128422eac6');
+    assert.equal(media['/component-previews/account-brief-to-personalized-deck.png'].sha256, '9af44a7cf97f0e27da79a8a0218a41810501a57f65e03722498613107f8034a4');
+  }
+  {
+    const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/feature-chapter-tile-boards/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 159);
+    assert.equal(row.motionReview.referencePeakFrame, 159);
+    assert.equal(media['/component-previews/feature-chapter-tile-boards.mp4'].sha256, '8bb9754874da7162df1527a7c63453882232d55d538f9eaf47c025c9f3c7879a');
+    assert.equal(media['/component-previews/feature-chapter-tile-boards.png'].sha256, 'dac5a43f45f79da222e4535c1ae8c6b755d0ac631aa7c88927e5a28ba4ff34bb');
+  }
+  {
+    const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/one-message-across-deck-themes/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 132);
+    assert.equal(row.motionReview.referencePeakFrame, 132);
+    assert.equal(media['/component-previews/one-message-across-deck-themes.mp4'].sha256, '7c8c95e9304f1e2715dd2f0cbbdfdc6ed45d62340c799de583d83f462778b01e');
+    assert.equal(media['/component-previews/one-message-across-deck-themes.png'].sha256, '848a213e36a15e2e27035d93d1dcd69e434703285ab376221ee44b23b5138bfc');
   }
 });

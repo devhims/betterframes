@@ -33485,10 +33485,10 @@
       "fps": 25,
       "frames": 216,
       "posterFrame": 198,
-      "poster": "https://media.betterframes.dev/component-previews/account-brief-to-personalized-deck.e9dcdcd97ac40e62284e.png",
+      "poster": "https://media.betterframes.dev/component-previews/account-brief-to-personalized-deck.9af44a7cf97f0e27da79.png",
       "preview": "/components/account-brief-to-personalized-deck/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/account-brief-to-personalized-deck.ac41e4bab305108ad1b0.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/account-brief-to-personalized-deck.4da99104f1cfe9f51746.mp4",
       "useCases": [
         "Adapt one sales story to the current account and contact"
       ]
@@ -33547,12 +33547,12 @@
       ],
       "format": "canvas",
       "fps": 25,
-      "frames": 86,
+      "frames": 82,
       "posterFrame": 69,
-      "poster": "https://media.betterframes.dev/component-previews/brand-swatch-coordinate-grid.c5d85029f3d3e3680f9a.png",
+      "poster": "https://media.betterframes.dev/component-previews/brand-swatch-coordinate-grid.60107fc31c3a3fca365d.png",
       "preview": "/components/brand-swatch-coordinate-grid/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/brand-swatch-coordinate-grid.bfb6226559a8733fd8ae.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/brand-swatch-coordinate-grid.56cc8fabaf7baa4569be.mp4",
       "useCases": [
         "Reveal a fashion label’s palette at selected positions on a transparent grid"
       ]
@@ -33615,10 +33615,10 @@
       "fps": 25,
       "frames": 213,
       "posterFrame": 167,
-      "poster": "https://media.betterframes.dev/component-previews/brief-to-branded-slide-rail.50ebdfeb3b5ed7f893bf.png",
+      "poster": "https://media.betterframes.dev/component-previews/brief-to-branded-slide-rail.d37bf0701a00bcecf7a6.png",
       "preview": "/components/brief-to-branded-slide-rail/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/brief-to-branded-slide-rail.fac8c34287bfea587c35.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/brief-to-branded-slide-rail.d309865182e03f9122e8.mp4",
       "useCases": [
         "Turn a field-equipment brief into an identifiable branded slide deck"
       ]
@@ -33681,10 +33681,10 @@
       "fps": 25,
       "frames": 237,
       "posterFrame": 132,
-      "poster": "https://media.betterframes.dev/component-previews/feature-chapter-tile-boards.de48bfa591921f05758d.png",
+      "poster": "https://media.betterframes.dev/component-previews/feature-chapter-tile-boards.dac5a43f45f79da222e4.png",
       "preview": "/components/feature-chapter-tile-boards/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/feature-chapter-tile-boards.3a36cc85aa527e2d39f5.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/feature-chapter-tile-boards.8bb9754874da7162df15.mp4",
       "useCases": [
         "Introduce editing, collaboration and performance analytics as separate product chapters"
       ]
@@ -33744,12 +33744,12 @@
       "format": "canvas",
       "placeholderImages": true,
       "fps": 25,
-      "frames": 166,
+      "frames": 161,
       "posterFrame": 136,
-      "poster": "https://media.betterframes.dev/component-previews/one-message-across-deck-themes.3645ac4b6a8163584cf9.png",
+      "poster": "https://media.betterframes.dev/component-previews/one-message-across-deck-themes.848a213e36a15e2e2703.png",
       "preview": "/components/one-message-across-deck-themes/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/one-message-across-deck-themes.673ff02d785db1fbe951.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/one-message-across-deck-themes.7c8c95e9304f1e2715dd.mp4",
       "useCases": [
         "Present a single event pitch in multiple visual identities"
       ]
@@ -33808,12 +33808,12 @@
       ],
       "format": "canvas",
       "fps": 25,
-      "frames": 76,
+      "frames": 72,
       "posterFrame": 53,
-      "poster": "https://media.betterframes.dev/component-previews/selection-to-bold-toolbar.574daef50436ce9052cc.png",
+      "poster": "https://media.betterframes.dev/component-previews/selection-to-bold-toolbar.4ee5b27cc4aaf4f21f51.png",
       "preview": "/components/selection-to-bold-toolbar/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/selection-to-bold-toolbar.bd8bc7318a0854b4e286.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/selection-to-bold-toolbar.4cc6cea957126a7a71bf.mp4",
       "useCases": [
         "Demonstrate changing a quote’s weight while preserving its selection and baseline"
       ]
