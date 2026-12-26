@@ -2570,7 +2570,7 @@
         "end": 10.366666666666667,
         "name": "Wire Digits to Docked Readout",
         "decision": "Needs refinement",
-        "note": "Two oversized single-stroke numerals roll. The group widens as more positions appear, gains stroke weight and docks on a small instrument with the supplied digits in the original order. The preview shows the previous version. Compare the revised motion near film frame 203 before release.",
+        "note": "Two oversized single-stroke numerals roll. The group widens as more positions appear, gains stroke weight and docks on a small instrument with the supplied digits in the original order. The preview shows the previous version. Check the new render against film frame 204 and its neighbors before release.",
         "preview": "/components/wire-digits-to-docked-readout/",
         "pick": true,
         "editorialUse": "Roll large wire numerals into a steady four-digit instrument reading",
@@ -2579,9 +2579,14 @@
           "sourceStartFrame": 77,
           "sourceEndFrame": 310,
           "comparedFrames": 234,
-          "largestChangeDifferenceFrame": 126,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 127,
           "referencePeakFrame": 71,
-          "componentPeakFrame": 126
+          "componentPeakFrame": 127,
+          "baselineMotionGap": 3.293,
+          "previousMotionGap": 2.557,
+          "revisedMotionGap": 2.505,
+          "largestMotionGap": 18.3
         }
       },
       {
@@ -2597,7 +2602,7 @@
         "end": 18.1,
         "name": "Selected Swatch to Tonal Scale",
         "decision": "Needs refinement",
-        "note": "A chosen swatch expands from its place in the palette. Equal steps interpolate from light through that ink to dark. The middle then loses its hue as the neutral scale takes over. The preview shows the previous version. Compare the revised motion near film frame 447 before release.",
+        "note": "A chosen swatch expands from its place in the palette. Equal steps interpolate from light through that ink to dark. The middle then loses its hue as the neutral scale takes over. The preview shows the previous version. Check the new render against film frame 447 and its neighbors before release.",
         "preview": "/components/selected-swatch-to-tonal-scale/",
         "pick": true,
         "editorialUse": "Show how one chosen ink becomes a series of print tones and an equivalent neutral scale",
@@ -2606,9 +2611,14 @@
           "sourceStartFrame": 406,
           "sourceEndFrame": 542,
           "comparedFrames": 137,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 41,
           "referencePeakFrame": 41,
-          "componentPeakFrame": 44
+          "componentPeakFrame": 44,
+          "baselineMotionGap": 0.932,
+          "previousMotionGap": 0.856,
+          "revisedMotionGap": 0.856,
+          "largestMotionGap": 5.8
         }
       },
       {
@@ -2640,7 +2650,7 @@
         "end": 34.9,
         "name": "Resize Controls into Quick Panel",
         "decision": "Needs refinement",
-        "note": "Compact controls expand together, then take individually assigned sizes. Their glyphs, values and IDs travel into the selected slots as the surrounding panel appears. The preview shows the previous version. Compare the revised motion near film frame 1045 before release.",
+        "note": "Compact controls expand together, then take individually assigned sizes. Their glyphs, values and IDs travel into the selected slots as the surrounding panel appears. The preview shows the previous version. Check the new render against film frame 1044 and its neighbors before release.",
         "preview": "/components/resize-controls-into-quick-panel/",
         "pick": true,
         "editorialUse": "Stage three instrument controls separately and carry their values into a compact panel",
@@ -2649,9 +2659,14 @@
           "sourceStartFrame": 833,
           "sourceEndFrame": 1046,
           "comparedFrames": 214,
-          "largestChangeDifferenceFrame": 212,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 211,
           "referencePeakFrame": 212,
-          "componentPeakFrame": 212
+          "componentPeakFrame": 212,
+          "baselineMotionGap": 0.939,
+          "previousMotionGap": 1.567,
+          "revisedMotionGap": 0.644,
+          "largestMotionGap": 9.3
         }
       },
       {
@@ -2659,7 +2674,7 @@
         "end": 39.2,
         "name": "Night Surface to Deeper Black",
         "decision": "Needs refinement",
-        "note": "The main night control stays on while a second switch deepens the working surface. With the main setting off, the secondary switch stays inactive. The preview shows the previous version. Compare the revised motion near film frame 1173 before release.",
+        "note": "The main night control stays on while a second switch deepens the working surface. With the main setting off, the secondary switch stays inactive. The preview shows the previous version. Check the new render against film frame 1091 and its neighbors before release.",
         "preview": "/components/night-surface-to-deeper-black/",
         "pick": true,
         "editorialUse": "Demonstrate a second darkness setting on an already dark instrument",
@@ -2668,9 +2683,14 @@
           "sourceStartFrame": 1047,
           "sourceEndFrame": 1175,
           "comparedFrames": 129,
-          "largestChangeDifferenceFrame": 126,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 44,
           "referencePeakFrame": 126,
-          "componentPeakFrame": 126
+          "componentPeakFrame": 123,
+          "baselineMotionGap": 4.247,
+          "previousMotionGap": 6.948,
+          "revisedMotionGap": 1.435,
+          "largestMotionGap": 13.9
         }
       },
       {
@@ -2702,7 +2722,7 @@
         "end": 58.8,
         "name": "Analysis Budget to Activity Badge",
         "decision": "Needs refinement",
-        "note": "The selected job shows its cost and available balance. Starting it leaves a badge on the workspace. Expanding the badge names the same service and app and gives the remaining time. The preview shows the previous version. Compare the revised motion near film frame 1718 before release.",
+        "note": "The selected job shows its cost and available balance. Starting it leaves a badge on the workspace. Expanding the badge names the same service and app and gives the remaining time. The preview shows the previous version. Check the new render against film frame 1637 and its neighbors before release.",
         "preview": "/components/analysis-budget-to-activity-badge/",
         "editorialUse": "Disclose how many minutes an analysis consumes and identify the service running it",
         "closestMatch": "Assistant Status Bubble",
@@ -2710,9 +2730,14 @@
           "sourceStartFrame": 1551,
           "sourceEndFrame": 1763,
           "comparedFrames": 213,
-          "largestChangeDifferenceFrame": 167,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 86,
           "referencePeakFrame": 87,
-          "componentPeakFrame": 167
+          "componentPeakFrame": 175,
+          "baselineMotionGap": 1.714,
+          "previousMotionGap": 1.985,
+          "revisedMotionGap": 1.4,
+          "largestMotionGap": 9.1
         }
       },
       {
@@ -2720,7 +2745,7 @@
         "end": 62.4,
         "name": "Usage Line to Share Steps",
         "decision": "Needs refinement",
-        "note": "A single mark spreads into adjoining equal-width segments. Each height follows its share of total usage. Matching legend colors and percentages explain the resulting steps before they dock into a report. The preview shows the previous version. Compare the revised motion near film frame 1813 before release.",
+        "note": "A single mark spreads into adjoining equal-width segments. Each height follows its share of total usage. Matching legend colors and percentages explain the resulting steps before they dock into a report. The preview shows the previous version. Check the new render against film frame 1813 and its neighbors before release.",
         "preview": "/components/usage-line-to-share-steps/",
         "editorialUse": "Turn one usage line into a breakdown of how much processing each service used",
         "closestMatch": "Platform Revenue Charts",
@@ -2728,9 +2753,14 @@
           "sourceStartFrame": 1764,
           "sourceEndFrame": 1871,
           "comparedFrames": 108,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 49,
           "referencePeakFrame": 49,
-          "componentPeakFrame": 26
+          "componentPeakFrame": 26,
+          "baselineMotionGap": 0.53,
+          "previousMotionGap": 0.414,
+          "revisedMotionGap": 0.328,
+          "largestMotionGap": 3.0
         }
       },
       {
