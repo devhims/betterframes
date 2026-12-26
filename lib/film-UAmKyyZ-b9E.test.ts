@@ -68,11 +68,12 @@ test('verified previews use the reviewed encodes and film timing for task-tile-t
     const row = reviews['UAmKyyZ-b9E'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/amend-a-running-checklist/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 329);
+    assert.equal(row.motionReview.componentPeakFrame, 324);
     assert.equal(row.motionReview.referencePeakFrame, 359);
-    assert.equal(media['/component-previews/amend-a-running-checklist.mp4'].sha256, 'f1ca4abcc123196a7b46ca25d130518d0ca87525833ad1361366e0ef3e46f309');
-    assert.equal(media['/component-previews/amend-a-running-checklist.png'].sha256, '1ff409522a5bdb88645c4f5a82988c7f5820c5ae2e36d1679252ba8e643ddcaa');
-    assert.equal(row.note, "The interruption arrives while the task is in progress. The activity mark adjusts to the chosen surface color.");
+    assert.equal(media['/component-previews/amend-a-running-checklist.mp4'].sha256, '7fd84212c13205da3e312bcbaba02c2c1b8fdea2d305764cda053c60f23a6e8b');
+    assert.equal(media['/component-previews/amend-a-running-checklist.png'].sha256, '0fb29b93168651406ed450b10669a943c7d82e8b5b151b4fb6e7d9727ccb5032');
+    assert.ok(row.motionReview.revisedMotionGap < 0.611);
+    assert.equal(row.note, "The third request arrives at frame 225 while the activity indicator turns. The list closes in on the added tasks at frames 322 and 326. The existing task remains in the list.");
   }
   {
     const row = reviews['UAmKyyZ-b9E'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/source-files-to-artifact-shelf/');

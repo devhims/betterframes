@@ -2648,7 +2648,7 @@
         "end": 45.625,
         "name": "Amend a Running Checklist",
         "decision": "Built",
-        "note": "The interruption arrives while the task is in progress. The activity mark adjusts to the chosen surface color.",
+        "note": "The third request arrives at frame 225 while the activity indicator turns. The list closes in on the added tasks at frames 322 and 326. The existing task remains in the list.",
         "preview": "/components/amend-a-running-checklist/",
         "pick": true,
         "editorialUse": "Show a translation request extending the existing label-production plan",
@@ -2658,13 +2658,13 @@
           "sourceEndFrame": 1094,
           "comparedFrames": 360,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 279,
+          "largestChangeDifferenceFrame": 325,
           "referencePeakFrame": 359,
-          "componentPeakFrame": 329,
+          "componentPeakFrame": 324,
           "baselineMotionGap": 0.825,
           "previousMotionGap": 0.678,
-          "revisedMotionGap": 0.678,
-          "largestMotionGap": 10.0
+          "revisedMotionGap": 0.384,
+          "largestMotionGap": 7.9
         }
       },
       {
