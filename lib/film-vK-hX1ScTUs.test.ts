@@ -79,16 +79,16 @@ test('verified previews use the reviewed encodes and film timing for reference-c
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/shared-prompt-to-paired-variants/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 53);
+    assert.equal(row.motionReview.componentPeakFrame, 25);
     assert.equal(row.motionReview.referencePeakFrame, 51);
-    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.mp4'].sha256, 'f2fbc09baa34c6b2fde8ee5d57a30fb18be098944b057cc2a0cdad73fa587f2f');
-    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.png'].sha256, 'd9723157c25dd6258dfd7e1041c1dff05fc57ce4d5a6ae7a280f049511f2f77b');
-    assert.equal(row.motionReview.previousMotionGap, 0.951);
+    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.mp4'].sha256, '4d4e3aa68f1017b109dd781e860622d4a1517bd7a4cb08d533f0d5866cedab08');
+    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.png'].sha256, '6fee37f10f00e9a1ed261bdf2ab7c9349c3b0722784c2c6655b6025884c70167');
+    assert.equal(row.motionReview.previousMotionGap, 1.458);
     assert.equal(row.motionReview.comparedFrames, 76);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 76);
-    assert.equal(row.motionReview.revisedMotionGap, 1.458);
-    assert.equal(row.note, "The prompt moves left as two results open. Follow the wire from the first result to the add control.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.579);
+    assert.equal(row.note, "Outputs open on two branches. The prompt pans off the left, with room above and below both results. A wire extends from the first result and the pointer approaches its add button.");
   }
   {
     const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/branching-storyboard-pullback/');
