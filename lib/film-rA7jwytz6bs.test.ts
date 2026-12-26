@@ -61,16 +61,16 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/turning-stone-caption/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 109);
+    assert.equal(row.motionReview.componentPeakFrame, 155);
     assert.equal(row.motionReview.referencePeakFrame, 155);
-    assert.equal(media['/component-previews/turning-stone-caption.mp4'].sha256, '31e308bc6cab5a4a3f8cbcb74d587add601d7a865b229c080b08bf397173a5c5');
-    assert.equal(media['/component-previews/turning-stone-caption.png'].sha256, 'cd8bd0b78d97f5e3387b9f0805fc535253285410098b799fc457bcac3b72ea98');
-    assert.equal(row.motionReview.previousMotionGap, 2.3);
+    assert.equal(media['/component-previews/turning-stone-caption.mp4'].sha256, 'f618041df6a6b980d8ea448e3a62643420b13e11086849cb331cebe1e2ae61b8');
+    assert.equal(media['/component-previews/turning-stone-caption.png'].sha256, 'af5367b9d16aa83df7ad4dca9f0321df18ca513af809bf574a210dda0bfdf380');
+    assert.equal(row.motionReview.previousMotionGap, 3.113);
     assert.equal(row.motionReview.comparedFrames, 173);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 173);
-    assert.equal(row.motionReview.revisedMotionGap, 3.113);
-    assert.equal(row.note, "Watch the cut to the stone face at frame 109 and the ensemble panel settling from frame 155.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.164);
+    assert.equal(row.note, "An extruded step turns through the opening caption. Separate stone planes pass the lens at frame 109. The lit instrument panel returns at frame 155 and settles through the last frame.");
   }
   {
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/three-voice-sculpture-audition/');
@@ -78,14 +78,14 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 56);
     assert.equal(row.motionReview.referencePeakFrame, 56);
-    assert.equal(media['/component-previews/three-voice-sculpture-audition.mp4'].sha256, '408eee9558ad3e33615877d6d851bd957c19bedd55d2111a65bf5fd1ead8e052');
-    assert.equal(media['/component-previews/three-voice-sculpture-audition.png'].sha256, '25bd5b5bc3a03c31038a5c67eae6666cfc4ca751940046bb0a986ba5150d6021');
-    assert.equal(row.motionReview.previousMotionGap, 0.315);
+    assert.equal(media['/component-previews/three-voice-sculpture-audition.mp4'].sha256, '951f656d58dd5071ff2c0871f985d8f83c0138695980bd86ea97daa31600729b');
+    assert.equal(media['/component-previews/three-voice-sculpture-audition.png'].sha256, '2348379bd7496dca8b1704119b5e4f58c5f7f23c2a4adfc257a1746198099755');
+    assert.equal(row.motionReview.previousMotionGap, 0.897);
     assert.equal(row.motionReview.comparedFrames, 83);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 83);
-    assert.equal(row.motionReview.revisedMotionGap, 0.897);
-    assert.equal(row.note, "Watch the panel pull back, followed by the close-up of stepped forms and a drifting caption.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.726);
+    assert.equal(row.note, "A tilted instrument panel pulls back to the cut at frame 56. The voice names drift between stepped columns over a textured surface. The panel and the final caption share the supplied ensemble.");
   }
   {
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/ensemble-preset-to-voice-roster/');

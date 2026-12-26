@@ -5,16 +5,45 @@ import subprocess
 from pathlib import Path
 import numpy as np
 
+def check_replacement(expected, recorded):
+    """Allow unrelated effective defaults. Compare overridden fields exactly."""
+    if not isinstance(expected, dict) or not expected or not isinstance(recorded, dict):
+        raise ValueError("Replacement inputs and recorded values are required")
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, allow_nan=False, separators=(',', ':'))
+    missing = sorted(k for k in expected if k not in recorded or
+                     canonical(expected[k]) != canonical(recorded[k]))
+    if missing:
+        raise ValueError("Replacement input mismatch in " + ", ".join(missing))
+    return True
+
 def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
     x,y,w,h=cue['rect']
+    if not seq or min(x,y)<0 or min(w,h)<1 or min(seq)<0:
+        raise ValueError('Invalid measurement region or frame')
     crops=[frames[k][y:y+h,x:x+w].astype(float) for k in seq]
     if any(a.shape!=(h,w,3) for a in crops):
         raise ValueError("Invalid measurement rectangle")
     values=[]
     for a in crops:
-        if kind=='greenX':
+        if kind=='contrast':
+            # Measure a known stroke and a nearby clean patch in the composite.
+            # Both rectangles are in absolute delivery pixels.
+            bx,by,bw,bh=cue['paper']
+            if min(bx,by)<0 or min(bw,bh)<1:
+                raise ValueError('Invalid paper sample')
+            paper=frames[seq[len(values)]][by:by+bh,bx:bx+bw]
+            if paper.shape!=(bh,bw,3):
+                raise ValueError('Missing paper sample')
+            def luminance(pixels):
+                rgb=pixels.astype(float)/255
+                linear=np.where(rgb<=.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
+                return float(np.median(linear @ [.2126,.7152,.0722]))
+            l,r=sorted((luminance(a),luminance(paper)))
+            values.append((r+.05)/(l+.05))
+        elif kind=='greenX':
             r,g,b=a.transpose(2,0,1)
             weights=np.maximum(0,g-b-4)*((g-r)>33)
             values.append(x+float(np.average(np.arange(w),weights=weights.sum(0))) if weights.sum() else None)
@@ -64,6 +93,12 @@ def check(cue, frames):
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
         else: raise ValueError(kind)
+    if kind=='contrast':
+        minimum=float(cue['minimum'])
+        if not 1 < minimum <= 21:
+            raise ValueError('Invalid minimum contrast')
+        return dict(name=cue['name'],frames=seq,values=values,minimum=minimum,
+                    status='Pass' if min(values)>=minimum else 'Needs refinement')
     target=cue['target']
     if not len(values)==len(target) or not values: raise ValueError("Missing cue targets")
     passed=all(v is not None and abs(v-t)<=cue['tolerance'] for v,t in zip(values,target))
@@ -255,52 +290,52 @@ if __name__ == '__main__':
   "three-voice-sculpture-audition": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 11",
       "frames": [
-        0
+        11
       ],
       "rect": [
-        1560,
-        360,
+        1320,
+        450,
         120,
         90
       ],
       "target": [
-        195.309
+        172.81
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 40",
+      "name": "Reviewed detail at frame 28",
       "frames": [
-        40
+        28
+      ],
+      "rect": [
+        1320,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        173.511
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 70",
+      "frames": [
+        70
       ],
       "rect": [
         600,
-        540,
+        990,
         120,
         90
       ],
       "target": [
-        87.771
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 76",
-      "frames": [
-        76
-      ],
-      "rect": [
-        1200,
-        180,
-        120,
-        90
-      ],
-      "target": [
-        58.01
+        83.379
       ],
       "tolerance": 1.2
     }
@@ -308,52 +343,52 @@ if __name__ == '__main__':
   "turning-stone-caption": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 45",
+      "name": "Reviewed detail at frame 28",
       "frames": [
-        45
+        28
       ],
       "rect": [
+        960,
         360,
-        450,
         120,
         90
       ],
       "target": [
-        205.968
+        46.855
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 115",
+      "name": "Reviewed detail at frame 106",
       "frames": [
-        115
+        106
       ],
       "rect": [
-        0,
-        450,
+        720,
+        270,
         120,
         90
       ],
       "target": [
-        18.539
+        42.022
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 123",
+      "name": "Reviewed detail at frame 136",
       "frames": [
-        123
+        136
       ],
       "rect": [
-        0,
-        90,
+        240,
+        180,
         120,
         90
       ],
       "target": [
-        15.608
+        166.512
       ],
       "tolerance": 1.2
     }
