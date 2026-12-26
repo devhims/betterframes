@@ -2602,7 +2602,7 @@
         "end": 26.666666666666668,
         "name": "Request to Prototype Controls",
         "decision": "Built",
-        "note": "The requested controls appear in the checklist and then in the working view. The globe enters at frame 173.",
+        "note": "The request becomes live controls while the completed build steps remain readable.",
         "preview": "/components/request-to-prototype-controls/",
         "editorialUse": "Show that adding a route-density control changes the rendered network",
         "closestMatch": "Live Hue Picker",
@@ -2615,8 +2615,8 @@
           "referencePeakFrame": 173,
           "componentPeakFrame": 173,
           "baselineMotionGap": 4.755,
-          "previousMotionGap": 4.152,
-          "revisedMotionGap": 3.569,
+          "previousMotionGap": 3.569,
+          "revisedMotionGap": 3.567,
           "largestMotionGap": 47.0
         }
       },
@@ -2665,7 +2665,7 @@
         "end": 52.916666666666664,
         "name": "Commented Image Replacement",
         "decision": "Built",
-        "note": "The board pulls into the photo before the edit and the toolbar handoff. The two photographs are replaceable examples.",
+        "note": "The image change stays behind its review thread. The request field retains its contrast through the zoom.",
         "preview": "/components/commented-image-replacement/",
         "pick": true,
         "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
@@ -2679,8 +2679,8 @@
           "referencePeakFrame": 129,
           "componentPeakFrame": 62,
           "baselineMotionGap": 6.961,
-          "previousMotionGap": 6.028,
-          "revisedMotionGap": 5.392,
+          "previousMotionGap": 5.392,
+          "revisedMotionGap": 5.389,
           "largestMotionGap": 22.3
         }
       },
@@ -2697,7 +2697,7 @@
         "end": 64.375,
         "name": "Commented Bar to Line Chart",
         "decision": "Built",
-        "note": "The chart carries its data from bars to lines. The enlarged comment enters within one frame of the source cut.",
+        "note": "The bar-to-line change stays anchored to the comment. The inactive composer text is darker against the canvas.",
         "preview": "/components/commented-bar-to-line-chart/",
         "pick": true,
         "editorialUse": "Change a performance chart into a trend without losing any signed data values",
@@ -2711,7 +2711,7 @@
           "referencePeakFrame": 48,
           "componentPeakFrame": 47,
           "baselineMotionGap": 5.843,
-          "previousMotionGap": 4.857,
+          "previousMotionGap": 4.014,
           "revisedMotionGap": 4.014,
           "largestMotionGap": 51.7
         }
@@ -2721,7 +2721,7 @@
         "end": 70.25,
         "name": "Export Format to Handoff",
         "decision": "Built",
-        "note": "The view moves from the export menu to the handoff dialog at frame 108. The tiles use simplified previews.",
+        "note": "The export menu stays aligned to the selected work. The prompt remains distinct from its surrounding paper.",
         "preview": "/components/export-format-to-handoff/",
         "editorialUse": "Explain how a team hands its approved design to a developer",
         "closestMatch": "Copy API Request Demo",
@@ -2734,7 +2734,7 @@
           "referencePeakFrame": 108,
           "componentPeakFrame": 108,
           "baselineMotionGap": 7.182,
-          "previousMotionGap": 5.815,
+          "previousMotionGap": 5.865,
           "revisedMotionGap": 5.865,
           "largestMotionGap": 51.8
         }
