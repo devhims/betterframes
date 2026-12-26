@@ -2693,8 +2693,8 @@
         "start": 35.46666666666667,
         "end": 38.833333333333336,
         "name": "Reference Cards into Generation Node",
-        "decision": "Needs refinement",
-        "note": "Each named image keeps its card. Only references included by ID connect to the node and appear in its input summary. The earlier existing-component trial recorded partial reuse. Labeled branches connect the inputs to the model. Their images and the generation settings do not travel into that node. The preview shows the previous version. Check the new render against film frame 1106 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The references converge on the input node as the camera pans into the connected graph.",
         "preview": "/components/reference-cards-into-generation-node/",
         "pick": true,
         "editorialUse": "Identify which source assets enter a particular generation step",
@@ -2704,21 +2704,21 @@
           "sourceEndFrame": 1164,
           "comparedFrames": 101,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 42,
+          "largestChangeDifferenceFrame": 79,
           "referencePeakFrame": 34,
-          "componentPeakFrame": 42,
+          "componentPeakFrame": 79,
           "baselineMotionGap": 1.702,
-          "previousMotionGap": 1.198,
-          "revisedMotionGap": 1.024,
-          "largestMotionGap": 3.6
+          "previousMotionGap": 1.024,
+          "revisedMotionGap": 0.972,
+          "largestMotionGap": 3.0
         }
       },
       {
         "start": 38.833333333333336,
         "end": 41.36666666666667,
         "name": "Shared Prompt to Paired Variants",
-        "decision": "Needs refinement",
-        "note": "The labeled generation node sends branches to its own result cards. Outputs from a different node are filtered out. The earlier existing-component trial recorded partial reuse. Scene variants appear together, but their connection to the producing prompt disappears across the cut. The preview shows the previous version. Check the new render against film frame 1216 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The prompt stays connected to the paired outputs as the board shifts toward the variants.",
         "preview": "/components/shared-prompt-to-paired-variants/",
         "pick": true,
         "editorialUse": "Show which two alternatives came from the same brief",
@@ -2728,13 +2728,13 @@
           "sourceEndFrame": 1240,
           "comparedFrames": 76,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 51,
+          "largestChangeDifferenceFrame": 23,
           "referencePeakFrame": 51,
-          "componentPeakFrame": 46,
+          "componentPeakFrame": 53,
           "baselineMotionGap": 2.563,
-          "previousMotionGap": 1.142,
-          "revisedMotionGap": 1.102,
-          "largestMotionGap": 3.0
+          "previousMotionGap": 1.102,
+          "revisedMotionGap": 0.951,
+          "largestMotionGap": 3.6
         }
       },
       {
@@ -2759,8 +2759,8 @@
         "start": 46.36666666666667,
         "end": 50.833333333333336,
         "name": "Branching Storyboard Pullback",
-        "decision": "Needs refinement",
-        "note": "The original shot gets smaller as its children and grandchildren resolve around it. Image nodes are positioned and connected by parent ID. The earlier existing-component trial recorded partial reuse. The graph and board demonstrate branching output, but the gallery images do not sit on the individual wire endpoints. The preview shows the previous version. Check the new render against film frame 1524 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The camera retreats from the initial card while the branch connections and variants come into view.",
         "preview": "/components/branching-storyboard-pullback/",
         "pick": true,
         "editorialUse": "Show how one shot becomes a family of related production variants",
@@ -2770,13 +2770,13 @@
           "sourceEndFrame": 1524,
           "comparedFrames": 134,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 133,
+          "largestChangeDifferenceFrame": 93,
           "referencePeakFrame": 64,
-          "componentPeakFrame": 68,
+          "componentPeakFrame": 93,
           "baselineMotionGap": 3.237,
-          "previousMotionGap": 3.31,
-          "revisedMotionGap": 1.678,
-          "largestMotionGap": 5.3
+          "previousMotionGap": 1.678,
+          "revisedMotionGap": 1.338,
+          "largestMotionGap": 5.7
         }
       },
       {
@@ -2801,8 +2801,8 @@
         "start": 54.833333333333336,
         "end": 57.9,
         "name": "Shared Effect across Client Workspaces",
-        "decision": "Needs refinement",
-        "note": "Each client retains its own workspace, source image and result. Three distinct sample layouts call the same local two-ink transform. Time-indexed authorized captures can instead show a real integration. The earlier existing-component trial recorded coverage gap. A gallery of examples does not show separate partner tools using the API, which is the source montage’s central proof. The preview shows the previous version. Check the new render against film frame 1726 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The effect now carries across the camera cuts between editable example workspaces.",
         "preview": "/components/shared-effect-across-client-workspaces/",
         "editorialUse": "Prove that a single operation is available in several applications",
         "closestMatch": "Desktop Image Gallery",
@@ -2811,21 +2811,21 @@
           "sourceEndFrame": 1736,
           "comparedFrames": 92,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 81,
+          "largestChangeDifferenceFrame": 25,
           "referencePeakFrame": 81,
-          "componentPeakFrame": 69,
+          "componentPeakFrame": 81,
           "baselineMotionGap": 11.294,
           "previousMotionGap": 8.951,
-          "revisedMotionGap": 8.951,
-          "largestMotionGap": 103.8
+          "revisedMotionGap": 3.049,
+          "largestMotionGap": 47.8
         }
       },
       {
         "start": 57.9,
         "end": 59.06666666666667,
         "name": "Client Workspaces to Mosaic",
-        "decision": "Needs refinement",
-        "note": "One completed workspace pulls back into a mosaic of intact app windows. Each keeps its own tools, source, result and shared engine label. The earlier existing-component trial recorded partial reuse. The wall pulls back to a larger collection of outputs but does not establish individual application windows. The preview shows the previous version. Check the new render against film frame 1759 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The workspaces change on consecutive beats before the view widens into the mosaic.",
         "preview": "/components/client-workspaces-to-mosaic/",
         "editorialUse": "Move from one active integration into a view of every participating application",
         "closestMatch": "Website Gallery Zoom Out",
@@ -2836,11 +2836,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 22,
           "referencePeakFrame": 11,
-          "componentPeakFrame": 11,
+          "componentPeakFrame": 22,
           "baselineMotionGap": 7.272,
-          "previousMotionGap": 6.084,
-          "revisedMotionGap": 4.343,
-          "largestMotionGap": 17.5
+          "previousMotionGap": 4.343,
+          "revisedMotionGap": 3.539,
+          "largestMotionGap": 31.8
         }
       },
       {

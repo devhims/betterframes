@@ -12968,22 +12968,22 @@
   "/component-previews/branching-storyboard-pullback.mp4": {
     "fps": 30.0,
     "frames": 134,
-    "sha256": "7b7c8966b7b340f617a8fbf0eabdaea7bf9cf9ccee18fdf9969c34a14023f9c9",
-    "url": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.7b7c8966b7b340f617a8.mp4"
+    "sha256": "519f020ba3e21d2c4ab48a25e0a20f4f8c926c2b64a5a8ba9c6a5b7ad8c179d5",
+    "url": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.519f020ba3e21d2c4ab4.mp4"
   },
   "/component-previews/branching-storyboard-pullback.png": {
-    "sha256": "676d751feaa7cf52c5ba2f62a6662747556303887002477c365b4f4cb676e358",
-    "url": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.676d751feaa7cf52c5ba.png"
+    "sha256": "5acafcd2639bb7d70399a0491b421181dcb613d74c8333c226ca8f962f0fe8ae",
+    "url": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.5acafcd2639bb7d70399.png"
   },
   "/component-previews/client-workspaces-to-mosaic.mp4": {
     "fps": 30.0,
     "frames": 35,
-    "sha256": "beac19c76b69ac0f05341f79025a217760b296b11742c3944a2b587558a8973b",
-    "url": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.beac19c76b69ac0f0534.mp4"
+    "sha256": "83376a023f8cd86bc1ab3f0d78f4e03502189ac5d267d3a41a005429bafac226",
+    "url": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.83376a023f8cd86bc1ab.mp4"
   },
   "/component-previews/client-workspaces-to-mosaic.png": {
-    "sha256": "b5eda258268be66a4c802dc8afc480093947091c9de7e90b14f983fae712f650",
-    "url": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.b5eda258268be66a4c80.png"
+    "sha256": "79a4d1ff0f2f335d07351df9588943def05197ae379204dec1aecf770de60d0a",
+    "url": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.79a4d1ff0f2f335d0735.png"
   },
   "/component-previews/gathered-particle-shell.mp4": {
     "fps": 30.0,
@@ -12998,31 +12998,31 @@
   "/component-previews/reference-cards-into-generation-node.mp4": {
     "fps": 30.0,
     "frames": 101,
-    "sha256": "2e3a323c43c20e5ab8009d2a7c2a0c068bf207a6bc4be284b967054043e2074b",
-    "url": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.2e3a323c43c20e5ab800.mp4"
+    "sha256": "2a8ce6aab2ac2f5ff168fc1afc36d391bdeb3be97b872583657c4c37e996bd24",
+    "url": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.2a8ce6aab2ac2f5ff168.mp4"
   },
   "/component-previews/reference-cards-into-generation-node.png": {
-    "sha256": "b24405950829cd09d14f7523f498d833af16311544a3e3f8ecc4d90f87207b9e",
-    "url": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.b24405950829cd09d14f.png"
+    "sha256": "d4b5ea2e444de13c6337af4087f153a582d1954a8625dcb55940da457951875f",
+    "url": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.d4b5ea2e444de13c6337.png"
   },
   "/component-previews/shared-effect-across-client-workspaces.mp4": {
     "fps": 30.0,
     "frames": 92,
-    "sha256": "d942b14979eb84dfbcce7241e49f418d229cb94e334cd283bda7eb1b60b31c33",
-    "url": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.d942b14979eb84dfbcce.mp4"
+    "sha256": "c8a68301d57252a532f5b5d26cc32f50e77b19970f5a4793862664c161dd9aa1",
+    "url": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.c8a68301d57252a532f5.mp4"
   },
   "/component-previews/shared-effect-across-client-workspaces.png": {
-    "sha256": "8658b03608adaf0a33979c8911af301f7fad22d45921f5fd3a5358b9a362d57f",
-    "url": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.8658b03608adaf0a3397.png"
+    "sha256": "a968b5ca31e24f9b9856be820ad2d1ed10053f255160d5ebb399ef107091ec2c",
+    "url": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.a968b5ca31e24f9b9856.png"
   },
   "/component-previews/shared-prompt-to-paired-variants.mp4": {
     "fps": 30.0,
     "frames": 76,
-    "sha256": "a2a4ae0ca367fe772b04fc666b36e180a4e817eea1a1b5399196e8d9bcb4f503",
-    "url": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.a2a4ae0ca367fe772b04.mp4"
+    "sha256": "eab4e38e5dd53d59efb703a923af101c1907967cb1fc9fbdd454794130f0c0bf",
+    "url": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.eab4e38e5dd53d59efb7.mp4"
   },
   "/component-previews/shared-prompt-to-paired-variants.png": {
-    "sha256": "6eb677992d44aaeab754e2e95d3f9d2650c623a532602a43d4f7a931abe2d84c",
-    "url": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.6eb677992d44aaeab754.png"
+    "sha256": "7cde5b39ce4b061589ca10d7b8ab034bc8e1f795c1438202620e5fc095b3a063",
+    "url": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.7cde5b39ce4b061589ca.png"
   }
 }

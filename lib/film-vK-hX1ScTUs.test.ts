@@ -52,3 +52,51 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(media['/component-previews/gathered-particle-shell.png'].sha256, '4a1d6a9f858036ffa4934156e86c59f97debf8790c2b1d82d7d865075a6127f5');
   }
 });
+
+test('verified previews use the reviewed encodes and film timing for reference-cards-into-generation-node', () => {
+  {
+    const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/reference-cards-into-generation-node/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 79);
+    assert.equal(row.motionReview.referencePeakFrame, 34);
+    assert.equal(media['/component-previews/reference-cards-into-generation-node.mp4'].sha256, '2a8ce6aab2ac2f5ff168fc1afc36d391bdeb3be97b872583657c4c37e996bd24');
+    assert.equal(media['/component-previews/reference-cards-into-generation-node.png'].sha256, 'd4b5ea2e444de13c6337af4087f153a582d1954a8625dcb55940da457951875f');
+  }
+  {
+    const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/shared-prompt-to-paired-variants/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 53);
+    assert.equal(row.motionReview.referencePeakFrame, 51);
+    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.mp4'].sha256, 'eab4e38e5dd53d59efb703a923af101c1907967cb1fc9fbdd454794130f0c0bf');
+    assert.equal(media['/component-previews/shared-prompt-to-paired-variants.png'].sha256, '7cde5b39ce4b061589ca10d7b8ab034bc8e1f795c1438202620e5fc095b3a063');
+  }
+  {
+    const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/branching-storyboard-pullback/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 93);
+    assert.equal(row.motionReview.referencePeakFrame, 64);
+    assert.equal(media['/component-previews/branching-storyboard-pullback.mp4'].sha256, '519f020ba3e21d2c4ab48a25e0a20f4f8c926c2b64a5a8ba9c6a5b7ad8c179d5');
+    assert.equal(media['/component-previews/branching-storyboard-pullback.png'].sha256, '5acafcd2639bb7d70399a0491b421181dcb613d74c8333c226ca8f962f0fe8ae');
+  }
+  {
+    const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/shared-effect-across-client-workspaces/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 81);
+    assert.equal(row.motionReview.referencePeakFrame, 81);
+    assert.equal(media['/component-previews/shared-effect-across-client-workspaces.mp4'].sha256, 'c8a68301d57252a532f5b5d26cc32f50e77b19970f5a4793862664c161dd9aa1');
+    assert.equal(media['/component-previews/shared-effect-across-client-workspaces.png'].sha256, 'a968b5ca31e24f9b9856be820ad2d1ed10053f255160d5ebb399ef107091ec2c');
+  }
+  {
+    const row = reviews['vK-hX1ScTUs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/client-workspaces-to-mosaic/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 22);
+    assert.equal(row.motionReview.referencePeakFrame, 11);
+    assert.equal(media['/component-previews/client-workspaces-to-mosaic.mp4'].sha256, '83376a023f8cd86bc1ab3f0d78f4e03502189ac5d267d3a41a005429bafac226');
+    assert.equal(media['/component-previews/client-workspaces-to-mosaic.png'].sha256, '79a4d1ff0f2f335d07351df9588943def05197ae379204dec1aecf770de60d0a');
+  }
+});

@@ -33483,10 +33483,10 @@
       "fps": 30,
       "frames": 134,
       "posterFrame": 100,
-      "poster": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.676d751feaa7cf52c5ba.png",
+      "poster": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.5acafcd2639bb7d70399.png",
       "preview": "/components/branching-storyboard-pullback/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.7b7c8966b7b340f617a8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/branching-storyboard-pullback.519f020ba3e21d2c4ab4.mp4",
       "useCases": [
         "Show how one shot becomes a family of related production variants"
       ]
@@ -33547,10 +33547,10 @@
       "fps": 30,
       "frames": 35,
       "posterFrame": 28,
-      "poster": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.b5eda258268be66a4c80.png",
+      "poster": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.79a4d1ff0f2f335d0735.png",
       "preview": "/components/client-workspaces-to-mosaic/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.beac19c76b69ac0f0534.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/client-workspaces-to-mosaic.83376a023f8cd86bc1ab.mp4",
       "useCases": [
         "Move from one active integration into a view of every participating application"
       ]
@@ -33674,10 +33674,10 @@
       "fps": 30,
       "frames": 101,
       "posterFrame": 69,
-      "poster": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.b24405950829cd09d14f.png",
+      "poster": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.d4b5ea2e444de13c6337.png",
       "preview": "/components/reference-cards-into-generation-node/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.2e3a323c43c20e5ab800.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/reference-cards-into-generation-node.2a8ce6aab2ac2f5ff168.mp4",
       "useCases": [
         "Identify which source assets enter a particular generation step"
       ]
@@ -33739,10 +33739,10 @@
       "fps": 30,
       "frames": 92,
       "posterFrame": 50,
-      "poster": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.8658b03608adaf0a3397.png",
+      "poster": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.a968b5ca31e24f9b9856.png",
       "preview": "/components/shared-effect-across-client-workspaces/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.d942b14979eb84dfbcce.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/shared-effect-across-client-workspaces.c8a68301d57252a532f5.mp4",
       "useCases": [
         "Prove that a single operation is available in several applications"
       ]
@@ -33803,10 +33803,10 @@
       "fps": 30,
       "frames": 76,
       "posterFrame": 50,
-      "poster": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.6eb677992d44aaeab754.png",
+      "poster": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.7cde5b39ce4b061589ca.png",
       "preview": "/components/shared-prompt-to-paired-variants/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.a2a4ae0ca367fe772b04.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/shared-prompt-to-paired-variants.eab4e38e5dd53d59efb7.mp4",
       "useCases": [
         "Show which two alternatives came from the same brief"
       ]
