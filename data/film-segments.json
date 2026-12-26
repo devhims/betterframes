@@ -2575,8 +2575,8 @@
         "start": 4.791666666666667,
         "end": 9.625,
         "name": "Lifted Glass Toolbar",
-        "decision": "Needs refinement",
-        "note": "The raised tool keeps its symbol and casts a visible side face. The camera moves back to fit the longer rail. The preview shows the previous version. Check the new render against film frame 118 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The lens gives way to a raised glass control on frame 3. The view switches into the extended toolbar at frame 62. The icons and refraction are approximations.",
         "preview": "/components/lifted-glass-toolbar/",
         "editorialUse": "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls",
         "closestMatch": "Perspective Device Tilt",
@@ -2587,11 +2587,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 3,
           "referencePeakFrame": 3,
-          "componentPeakFrame": 2,
+          "componentPeakFrame": 3,
           "baselineMotionGap": 1.737,
-          "previousMotionGap": 1.615,
-          "revisedMotionGap": 1.543,
-          "largestMotionGap": 35.2
+          "previousMotionGap": 1.543,
+          "revisedMotionGap": 0.774,
+          "largestMotionGap": 14.6
         }
       },
       {
@@ -2605,8 +2605,8 @@
         "start": 9.75,
         "end": 19.375,
         "name": "Pearlescent Focus Field",
-        "decision": "Needs refinement",
-        "note": "A narrow iridescent skin shifts around a pale, mostly transparent interior. The camera and lettering in the source are left to the editor. The preview shows the previous version. Check the new render against film frame 250 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The contour follows the exposed pearl rim. The background omits the toolbar and title, then reverses to continue beyond the original interval.",
         "preview": "/components/pearlescent-focus-field/",
         "pick": true,
         "editorialUse": "Carry a short conference headline or album panel over a translucent drifting membrane",
@@ -2618,11 +2618,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 16,
           "referencePeakFrame": 16,
-          "componentPeakFrame": 10,
+          "componentPeakFrame": 121,
           "baselineMotionGap": 0.484,
           "previousMotionGap": 0.419,
-          "revisedMotionGap": 0.419,
-          "largestMotionGap": 26.7
+          "revisedMotionGap": 0.416,
+          "largestMotionGap": 26.8
         }
       },
       {
@@ -2636,8 +2636,8 @@
         "start": 19.333333333333332,
         "end": 24.25,
         "name": "Focus Deck to Mini Player",
-        "decision": "Needs refinement",
-        "note": "The selected card keeps its cover and title when the tilted deck gives way to the sidebar transport. The preview shows the previous version. Check the new render against film frame 473 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The angled deck enters on frame 9 and the selected item becomes the mini player on frame 68. The cover art follows the selected track.",
         "preview": "/components/focus-deck-to-mini-player/",
         "editorialUse": "Turn an audio collection into one compact now-playing control",
         "closestMatch": "Stacked Panel Reveal",
@@ -2646,21 +2646,21 @@
           "sourceEndFrame": 581,
           "comparedFrames": 118,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 9,
+          "largestChangeDifferenceFrame": 68,
           "referencePeakFrame": 68,
-          "componentPeakFrame": 68,
+          "componentPeakFrame": 9,
           "baselineMotionGap": 0.704,
           "previousMotionGap": 0.667,
-          "revisedMotionGap": 0.667,
-          "largestMotionGap": 9.5
+          "revisedMotionGap": 0.384,
+          "largestMotionGap": 1.4
         }
       },
       {
         "start": 23.416666666666668,
         "end": 27.416666666666668,
         "name": "Distributed Ripple Backdrop",
-        "decision": "Needs refinement",
-        "note": "Several separate origins emit thin rings at different times. Their placement leaves the center free for a title. The preview shows the previous version. Check the new render against film frame 575 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Independent moving rings grow around a quiet center. This layer excludes the media player and reverses at the end for longer edits.",
         "preview": "/components/distributed-ripple-backdrop/",
         "pick": true,
         "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
@@ -2672,11 +2672,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 13,
           "referencePeakFrame": 13,
-          "componentPeakFrame": 1,
+          "componentPeakFrame": 89,
           "baselineMotionGap": 0.413,
-          "previousMotionGap": 0.416,
-          "revisedMotionGap": 0.285,
-          "largestMotionGap": 1.1
+          "previousMotionGap": 0.285,
+          "revisedMotionGap": 0.388,
+          "largestMotionGap": 1.2
         }
       },
       {
@@ -2690,8 +2690,8 @@
         "start": 31.5,
         "end": 41.958333333333336,
         "name": "Exercise Picker to Paced Arcs",
-        "decision": "Needs refinement",
-        "note": "The selected chip lifts from the picker. Fine circular highlights expand for the first instruction and recede for the second. The preview shows the previous version. Check the new render against film frame 797 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selected exercise lifts from the rail and gives way to the breathing arcs. The card art and icons are examples.",
         "preview": "/components/exercise-picker-to-paced-arcs/",
         "pick": true,
         "editorialUse": "Select a workshop activity and cue the two phases of a timed group exercise",
@@ -2703,11 +2703,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 41,
           "referencePeakFrame": 41,
-          "componentPeakFrame": 42,
+          "componentPeakFrame": 49,
           "baselineMotionGap": 0.708,
-          "previousMotionGap": 0.624,
-          "revisedMotionGap": 0.622,
-          "largestMotionGap": 10.5
+          "previousMotionGap": 0.622,
+          "revisedMotionGap": 0.527,
+          "largestMotionGap": 11.4
         }
       },
       {

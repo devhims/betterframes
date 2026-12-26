@@ -14716,8 +14716,7 @@
       "Pastel"
     ],
     "motion": [
-      "Ripple",
-      "Loop"
+      "Ripple"
     ],
     "roles": [
       "Background",
@@ -14859,7 +14858,7 @@
     ],
     "format": "canvas",
     "fps": 24,
-    "frames": 123,
+    "frames": 118,
     "posterFrame": 80,
     "poster": "/component-previews/focus-deck-to-mini-player.png",
     "preview": "/components/focus-deck-to-mini-player/",
@@ -14992,7 +14991,7 @@
     ],
     "format": "canvas",
     "fps": 24,
-    "frames": 240,
+    "frames": 231,
     "posterFrame": 110,
     "poster": "/component-previews/pearlescent-focus-field.png",
     "preview": "/components/pearlescent-focus-field/",

@@ -33473,8 +33473,7 @@
         "Pastel"
       ],
       "motion": [
-        "Ripple",
-        "Loop"
+        "Ripple"
       ],
       "roles": [
         "Background",
@@ -33484,10 +33483,10 @@
       "fps": 24,
       "frames": 96,
       "posterFrame": 53,
-      "poster": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.9ad7d27bcc36aa24acc1.png",
+      "poster": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.5b35a0e40b3804ca748c.png",
       "preview": "/components/distributed-ripple-backdrop/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.b72db080738164ad9e99.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.5e5f6dba6105c8f0c840.mp4",
       "useCases": [
         "Keep a podcast title legible while several listening points emit independent pulses"
       ]
@@ -33551,10 +33550,10 @@
       "fps": 24,
       "frames": 251,
       "posterFrame": 174,
-      "poster": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.2f7732c59fdbc6e47431.png",
+      "poster": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.780e42302eb4a9c46726.png",
       "preview": "/components/exercise-picker-to-paced-arcs/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.8c53e5c69fefac50886b.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.e78d8ce32c3df89acbed.mp4",
       "useCases": [
         "Select a workshop activity and cue the two phases of a timed group exercise"
       ]
@@ -33616,12 +33615,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 123,
+      "frames": 118,
       "posterFrame": 80,
-      "poster": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.fb52adb8f4e61c290a97.png",
+      "poster": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.ca38b4a05e45387341bd.png",
       "preview": "/components/focus-deck-to-mini-player/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.e1b40213d3dc1e7c21b0.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.c836c5e125a1acc8aac2.mp4",
       "useCases": [
         "Turn an audio collection into one compact now-playing control"
       ]
@@ -33685,10 +33684,10 @@
       "fps": 24,
       "frames": 116,
       "posterFrame": 36,
-      "poster": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.443bd1a1663e7740785c.png",
+      "poster": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.d1971f4d6ce7f520ce39.png",
       "preview": "/components/lifted-glass-toolbar/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.95ce70452fb1c14c5de8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.793f044fed9751e9f7d2.mp4",
       "useCases": [
         "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls"
       ]
@@ -33749,12 +33748,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 240,
+      "frames": 231,
       "posterFrame": 110,
-      "poster": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.feb95951220451c06fa2.png",
+      "poster": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.9bef6a2cfed5ca0ad3ba.png",
       "preview": "/components/pearlescent-focus-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.b4d84853166c8e60fc94.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.64c8e0add940d0db9f79.mp4",
       "useCases": [
         "Carry a short conference headline or album panel over a translucent drifting membrane"
       ]

@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('bmGrygTAjH0 keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['bmGrygTAjH0'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,53 @@ test('bmGrygTAjH0 keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing for lifted-glass-toolbar', () => {
+  {
+    const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/lifted-glass-toolbar/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 3);
+    assert.equal(row.motionReview.referencePeakFrame, 3);
+    assert.equal(media['/component-previews/lifted-glass-toolbar.mp4'].sha256, '793f044fed9751e9f7d24ca22e954c711b323c908e31e9189eb3123b7cc4e41c');
+    assert.equal(media['/component-previews/lifted-glass-toolbar.png'].sha256, 'd1971f4d6ce7f520ce39556893570d2bd9165d7a2d37f0ca81ab9d133afde493');
+  }
+  {
+    const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/pearlescent-focus-field/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 121);
+    assert.equal(row.motionReview.referencePeakFrame, 16);
+    assert.equal(media['/component-previews/pearlescent-focus-field.mp4'].sha256, '64c8e0add940d0db9f79b0392f370a6e96bc7a87a88f69800208c1d8d3f1929c');
+    assert.equal(media['/component-previews/pearlescent-focus-field.png'].sha256, '9bef6a2cfed5ca0ad3ba51d58ad13efe1d30891acb40b816a02f556c25500700');
+  }
+  {
+    const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/focus-deck-to-mini-player/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 9);
+    assert.equal(row.motionReview.referencePeakFrame, 68);
+    assert.equal(media['/component-previews/focus-deck-to-mini-player.mp4'].sha256, 'c836c5e125a1acc8aac270994b4eaa325fb5cb61c15b0d114241d3c53e7cfcaa');
+    assert.equal(media['/component-previews/focus-deck-to-mini-player.png'].sha256, 'ca38b4a05e45387341bdd0901db13b82c8634222371b3efb226fff59f1064c1a');
+  }
+  {
+    const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/distributed-ripple-backdrop/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 89);
+    assert.equal(row.motionReview.referencePeakFrame, 13);
+    assert.equal(media['/component-previews/distributed-ripple-backdrop.mp4'].sha256, '5e5f6dba6105c8f0c840e08026715adbfccb03191c0e7d3235f5be439e6c6a39');
+    assert.equal(media['/component-previews/distributed-ripple-backdrop.png'].sha256, '5b35a0e40b3804ca748c160789e3783c58208e35083fe7983f8b42d0aac5a506');
+  }
+  {
+    const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/exercise-picker-to-paced-arcs/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 49);
+    assert.equal(row.motionReview.referencePeakFrame, 41);
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.mp4'].sha256, 'e78d8ce32c3df89acbed0ab77f256e1f172c3b8148763cb366e1825615028eba');
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.png'].sha256, '780e42302eb4a9c46726b182ab72e2e4dfd10106708b149cefaf4176ed9014bc');
   }
 });
