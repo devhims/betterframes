@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('_NdM9YzpmQc keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['_NdM9YzpmQc'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,53 @@ test('_NdM9YzpmQc keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing for two-pin-photo-relight', () => {
+  {
+    const row = reviews['_NdM9YzpmQc'].segments.find(r => 'preview' in r && r.preview === '/components/two-pin-photo-relight/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 23);
+    assert.equal(row.motionReview.referencePeakFrame, 23);
+    assert.equal(media['/component-previews/two-pin-photo-relight.mp4'].sha256, '289c473187d83d9830384201f90218daeb7f06c192f156b6fc410168dbe78618');
+    assert.equal(media['/component-previews/two-pin-photo-relight.png'].sha256, '616e8400c314c98db831d3a11acc53f1b254336d7134df2bb77f191de2260e89');
+  }
+  {
+    const row = reviews['_NdM9YzpmQc'].segments.find(r => 'preview' in r && r.preview === '/components/scrubbed-photo-comparison/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 139);
+    assert.equal(row.motionReview.referencePeakFrame, 140);
+    assert.equal(media['/component-previews/scrubbed-photo-comparison.mp4'].sha256, '3bf10a74db88245e760445ce316e623a05de22d6a4816c45e0cc27b48562150b');
+    assert.equal(media['/component-previews/scrubbed-photo-comparison.png'].sha256, '992d3d72444921c40c329aba16796e5f93f88b5649445161ffaaaa512d0d32be');
+  }
+  {
+    const row = reviews['_NdM9YzpmQc'].segments.find(r => 'preview' in r && r.preview === '/components/prompt-to-restyle-strength/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 191);
+    assert.equal(row.motionReview.referencePeakFrame, 192);
+    assert.equal(media['/component-previews/prompt-to-restyle-strength.mp4'].sha256, '793f34257e1437c67f95f325c34c806952f9ec6282629c0ba95d5a62ea5c8011');
+    assert.equal(media['/component-previews/prompt-to-restyle-strength.png'].sha256, '06958d6f59311d4d1f6135d3fee2f9ff9ff65f3be24cbfcc958d52432860b76e');
+  }
+  {
+    const row = reviews['_NdM9YzpmQc'].segments.find(r => 'preview' in r && r.preview === '/components/brush-away-related-elements/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 95);
+    assert.equal(row.motionReview.referencePeakFrame, 95);
+    assert.equal(media['/component-previews/brush-away-related-elements.mp4'].sha256, 'c4b230e9fbc7e379c41308060ad9391bf88dbf9059812a8b824f605d89a29d7c');
+    assert.equal(media['/component-previews/brush-away-related-elements.png'].sha256, '14b0f2323753b2139113b7aeff15f6049c80c5b335a00429749c6fd32246e60b');
+  }
+  {
+    const row = reviews['_NdM9YzpmQc'].segments.find(r => 'preview' in r && r.preview === '/components/assisted-edit-to-layer-stack/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 3);
+    assert.equal(row.motionReview.referencePeakFrame, 1);
+    assert.equal(media['/component-previews/assisted-edit-to-layer-stack.mp4'].sha256, '8a1175c97e5fc6b29019ef293f13cfb33fdf59138c0ec10b11a1a24761532c74');
+    assert.equal(media['/component-previews/assisted-edit-to-layer-stack.png'].sha256, '3d3c084e9961729e9b4744545b8fe844442b2dffc90dcff00e6b7bcccb2ac3c5');
   }
 });

@@ -2568,8 +2568,8 @@
         "start": 1.2929583333333332,
         "end": 13.680333333333332,
         "name": "Two Pin Photo Relight",
-        "decision": "Needs refinement",
-        "note": "A color choice, distance scrub and second light pin each change the illumination of the photograph. The preview shows the previous version. Check the new render against film frame 327 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The first pin changes the lighting at frame 23. The second light reaches the upper sky by frame 215. The lighting uses image luminance to estimate light response.",
         "preview": "/components/two-pin-photo-relight/",
         "pick": true,
         "editorialUse": "Demonstrate warm foreground and cool rim lighting on a landscape",
@@ -2579,13 +2579,13 @@
           "sourceEndFrame": 327,
           "comparedFrames": 297,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 296,
+          "largestChangeDifferenceFrame": 22,
           "referencePeakFrame": 23,
-          "componentPeakFrame": 22,
+          "componentPeakFrame": 23,
           "baselineMotionGap": 2.825,
-          "previousMotionGap": 2.602,
-          "revisedMotionGap": 2.57,
-          "largestMotionGap": 21.2
+          "previousMotionGap": 2.57,
+          "revisedMotionGap": 2.006,
+          "largestMotionGap": 19.1
         }
       },
       {
@@ -2600,8 +2600,8 @@
         "start": 13.847166666666666,
         "end": 19.728041666666666,
         "name": "Scrubbed Photo Comparison",
-        "decision": "Needs refinement",
-        "note": "The divider doubles back before clearing completely to the finished image. The preview shows the previous version. Check the new render against film frame 472 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The comparison fills the stage with registered pictures. The camera pulls back to include the skateboard before the divider crosses. Provide wide pictures to avoid extending the sides.",
         "preview": "/components/scrubbed-photo-comparison/",
         "pick": true,
         "editorialUse": "Compare two editorial looks for a travel guide cover",
@@ -2611,13 +2611,13 @@
           "sourceEndFrame": 472,
           "comparedFrames": 141,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 140,
+          "largestChangeDifferenceFrame": 138,
           "referencePeakFrame": 140,
-          "componentPeakFrame": 138,
+          "componentPeakFrame": 139,
           "baselineMotionGap": 3.029,
-          "previousMotionGap": 3.579,
-          "revisedMotionGap": 2.58,
-          "largestMotionGap": 12.9
+          "previousMotionGap": 2.58,
+          "revisedMotionGap": 1.846,
+          "largestMotionGap": 18.8
         }
       },
       {
@@ -2631,8 +2631,8 @@
         "start": 19.76975,
         "end": 27.81945833333333,
         "name": "Prompt to Restyle Strength",
-        "decision": "Needs refinement",
-        "note": "A written request becomes a named strength slider that actually blends the before and after images. The preview shows the previous version. Check the new render against film frame 666 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The car appears by frame 4. The prompt, toolbar and slider precede the night treatment, which remains on screen through the final pan.",
         "preview": "/components/prompt-to-restyle-strength/",
         "editorialUse": "Show how strongly a treatment changes a photo used for a destination campaign",
         "closestMatch": "Image Variation Request",
@@ -2641,13 +2641,13 @@
           "sourceEndFrame": 666,
           "comparedFrames": 193,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 192,
+          "largestChangeDifferenceFrame": 5,
           "referencePeakFrame": 192,
-          "componentPeakFrame": 11,
+          "componentPeakFrame": 191,
           "baselineMotionGap": 1.763,
-          "previousMotionGap": 1.732,
-          "revisedMotionGap": 1.676,
-          "largestMotionGap": 15.4
+          "previousMotionGap": 1.676,
+          "revisedMotionGap": 1.569,
+          "largestMotionGap": 11.4
         }
       },
       {
@@ -2661,8 +2661,8 @@
         "start": 27.902874999999998,
         "end": 38.58020833333333,
         "name": "Brush Away Related Elements",
-        "decision": "Needs refinement",
-        "note": "The brush marks the selected objects, then the removal clears their shadows and reflections together. The scope option can preserve the related elements. The preview shows the previous version. Check the new render against film frame 924 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The brush follows each supplied object, starting on the first at frame 95. Reflections disappear with the objects when enabled. The object shapes differ from the film.",
         "preview": "/components/brush-away-related-elements/",
         "pick": true,
         "editorialUse": "Clean props and their reflections from a tabletop product shot",
@@ -2672,13 +2672,13 @@
           "sourceEndFrame": 924,
           "comparedFrames": 256,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 255,
+          "largestChangeDifferenceFrame": 96,
           "referencePeakFrame": 95,
-          "componentPeakFrame": 1,
+          "componentPeakFrame": 95,
           "baselineMotionGap": 5.086,
-          "previousMotionGap": 4.245,
-          "revisedMotionGap": 4.231,
-          "largestMotionGap": 43.3
+          "previousMotionGap": 4.231,
+          "revisedMotionGap": 2.652,
+          "largestMotionGap": 26.1
         }
       },
       {
@@ -2693,8 +2693,8 @@
         "start": 38.663624999999996,
         "end": 50.30025,
         "name": "Assisted Edit to Layer Stack",
-        "decision": "Needs refinement",
-        "note": "A switch back to manual editing exposes both image layers. A third independent color adjustment appears above them. The preview shows the previous version. Check the new render against film frame 930 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The portrait opens on flowers and pulls back to the prompt. The applied treatment stays in the layer stack during manual adjustments. The portrait is sample artwork.",
         "preview": "/components/assisted-edit-to-layer-stack/",
         "pick": true,
         "editorialUse": "Show a generated fashion treatment remaining editable under a separate color layer",
@@ -2706,11 +2706,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 3,
           "referencePeakFrame": 1,
-          "componentPeakFrame": 1,
+          "componentPeakFrame": 3,
           "baselineMotionGap": 2.033,
-          "previousMotionGap": 1.989,
-          "revisedMotionGap": 1.906,
-          "largestMotionGap": 26.6
+          "previousMotionGap": 1.906,
+          "revisedMotionGap": 1.545,
+          "largestMotionGap": 25.2
         }
       },
       {
