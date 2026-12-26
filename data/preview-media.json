@@ -12964,5 +12964,65 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/approval-button-to-sent-phrase.mp4": {
+    "fps": 24.0,
+    "frames": 99,
+    "sha256": "22670e137a546818dc33fcc18a235e9a58c869dfe28a936f0b1fe1ee6a562eda",
+    "url": "https://media.betterframes.dev/component-previews/approval-button-to-sent-phrase.22670e137a546818dc33.mp4"
+  },
+  "/component-previews/approval-button-to-sent-phrase.png": {
+    "sha256": "e1331a8be56a2f6634ccda1cdbf4ab2146f884953f2bfd9d930d53912dc452b4",
+    "url": "https://media.betterframes.dev/component-previews/approval-button-to-sent-phrase.e1331a8be56a2f6634cc.png"
+  },
+  "/component-previews/daylight-two-color-haze.mp4": {
+    "fps": 24.0,
+    "frames": 195,
+    "sha256": "a3dcbbc672b7f4573d2df19af0195161ef53c607667a6e96fa69d412139f6199",
+    "url": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.a3dcbbc672b7f4573d2d.mp4"
+  },
+  "/component-previews/daylight-two-color-haze.png": {
+    "sha256": "249f8bde83523ffd861bd4a2204cd4d1c1764aeed8ca38f77046520ca6073801",
+    "url": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.249f8bde83523ffd861b.png"
+  },
+  "/component-previews/enabled-sources-to-briefing-answer.mp4": {
+    "fps": 24.0,
+    "frames": 154,
+    "sha256": "9ea9c31e90890fc15bd47daf9d1e5053992030f98ce3a0bfc7afa186c63411bf",
+    "url": "https://media.betterframes.dev/component-previews/enabled-sources-to-briefing-answer.9ea9c31e90890fc15bd4.mp4"
+  },
+  "/component-previews/enabled-sources-to-briefing-answer.png": {
+    "sha256": "79ff640138bd90f563bd3d6bf3fe4c47c5ed9a061f0f5619547602c3534ae8bb",
+    "url": "https://media.betterframes.dev/component-previews/enabled-sources-to-briefing-answer.79ff640138bd90f563bd.png"
+  },
+  "/component-previews/meeting-context-to-executed-task.mp4": {
+    "fps": 24.0,
+    "frames": 166,
+    "sha256": "0df760c653e80bb26df13dd3edf20ce186a572dee71651e5eed86e8df9399b6c",
+    "url": "https://media.betterframes.dev/component-previews/meeting-context-to-executed-task.0df760c653e80bb26df1.mp4"
+  },
+  "/component-previews/meeting-context-to-executed-task.png": {
+    "sha256": "aa3377faf6f8cba16718feac10e8375ed9ccade787c21d726dd7a721a948f82f",
+    "url": "https://media.betterframes.dev/component-previews/meeting-context-to-executed-task.aa3377faf6f8cba16718.png"
+  },
+  "/component-previews/split-photo-word-to-pill.mp4": {
+    "fps": 24.0,
+    "frames": 50,
+    "sha256": "884152afda1b7c28ce3964590a0be7a3f058925d983114a5ee478e4825041eea",
+    "url": "https://media.betterframes.dev/component-previews/split-photo-word-to-pill.884152afda1b7c28ce39.mp4"
+  },
+  "/component-previews/split-photo-word-to-pill.png": {
+    "sha256": "d675882af703e43bac59824d02cf996cf17199e8cf36d6693b5abdec2156ee4d",
+    "url": "https://media.betterframes.dev/component-previews/split-photo-word-to-pill.d675882af703e43bac59.png"
+  },
+  "/component-previews/stopped-tracks-to-continuing-line.mp4": {
+    "fps": 24.0,
+    "frames": 95,
+    "sha256": "2930f8ced2f0131224833ec48f3feb9a1b35e167e4018100b64a84a55b482ebe",
+    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.2930f8ced2f013122483.mp4"
+  },
+  "/component-previews/stopped-tracks-to-continuing-line.png": {
+    "sha256": "852be18e4aa03059b36c64956c1157e81022523769fc7a4554be1f25cb1a546c",
+    "url": "https://media.betterframes.dev/component-previews/stopped-tracks-to-continuing-line.852be18e4aa03059b36c.png"
   }
 }

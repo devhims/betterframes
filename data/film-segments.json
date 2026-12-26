@@ -2553,5 +2553,216 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "bkC265GDMKw": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.041666666666667,
+        "name": "Enter the workspace and reveal its quick actions",
+        "decision": "Reuse",
+        "note": "Agent Onboarding Chat covers the welcome state and suggestions.",
+        "preview": "/components/agent-onboarding-chat/"
+      },
+      {
+        "start": 4.041666666666667,
+        "end": 12.166666666666666,
+        "name": "Daylight Two Color Haze",
+        "decision": "Built",
+        "note": "Four light pools follow the exposed background through the cuts at frames 26 and 100. The 195-frame passage reverses for longer edits. Covered regions are inferred.",
+        "preview": "/components/daylight-two-color-haze/",
+        "editorialUse": "Carry several titles and product controls across a bright, colored field",
+        "closestMatch": "Defocused Color Pools",
+        "motionReview": {
+          "sourceStartFrame": 97,
+          "sourceEndFrame": 291,
+          "comparedFrames": 195,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 50,
+          "referencePeakFrame": 50,
+          "componentPeakFrame": 26,
+          "baselineMotionGap": 2.903,
+          "previousMotionGap": 2.767,
+          "revisedMotionGap": 2.814,
+          "largestMotionGap": 87.9
+        }
+      },
+      {
+        "start": 4.041666666666667,
+        "end": 6.125,
+        "name": "Introduce the name and phrase",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal handles the words before the photographic window.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 6.125,
+        "end": 8.208333333333334,
+        "name": "Split Photo Word to Pill",
+        "decision": "Built",
+        "note": "The divided photo closes into the word pill. Each word retains local contrast through the staggered color change.",
+        "preview": "/components/split-photo-word-to-pill/",
+        "pick": true,
+        "editorialUse": "Introduce a compound name around a hero image and finish on the joined name",
+        "closestMatch": "Inline Badge Reel",
+        "motionReview": {
+          "sourceStartFrame": 147,
+          "sourceEndFrame": 196,
+          "comparedFrames": 50,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 2,
+          "referencePeakFrame": 2,
+          "componentPeakFrame": 2,
+          "baselineMotionGap": 4.812,
+          "previousMotionGap": 2.049,
+          "revisedMotionGap": 2.504,
+          "largestMotionGap": 25.1
+        }
+      },
+      {
+        "start": 8.208333333333334,
+        "end": 12.166666666666666,
+        "name": "Stopped Tracks to Continuing Line",
+        "decision": "Built",
+        "note": "The green curve and lower track frame the opening words. The stop lands at frame 32 and the closing phrase completes at 70. The halo and flare are drawn approximations.",
+        "preview": "/components/stopped-tracks-to-continuing-line/",
+        "pick": true,
+        "editorialUse": "Show where several processes stop while one continues",
+        "closestMatch": "Cache Request Routing Diagram",
+        "motionReview": {
+          "sourceStartFrame": 197,
+          "sourceEndFrame": 291,
+          "comparedFrames": 95,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 32,
+          "referencePeakFrame": 32,
+          "componentPeakFrame": 32,
+          "baselineMotionGap": 1.466,
+          "previousMotionGap": 0.82,
+          "revisedMotionGap": 0.957,
+          "largestMotionGap": 4.6
+        }
+      },
+      {
+        "start": 12.166666666666666,
+        "end": 13.041666666666666,
+        "name": "Four-person call",
+        "decision": "Skip",
+        "note": "The brief source portrait grid establishes the actual meeting and its participants."
+      },
+      {
+        "start": 13.041666666666666,
+        "end": 17.166666666666668,
+        "name": "Approval Button to Sent Phrase",
+        "decision": "Built",
+        "note": "The request moves to the subject at frame 38. The pointer stays over the action when the response replaces it at frame 75.",
+        "preview": "/components/approval-button-to-sent-phrase/",
+        "pick": true,
+        "editorialUse": "Turn a proposed action into a confirmed outcome after explicit approval",
+        "closestMatch": "Connection Approval Sequence",
+        "motionReview": {
+          "sourceStartFrame": 313,
+          "sourceEndFrame": 411,
+          "comparedFrames": 99,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 37,
+          "referencePeakFrame": 38,
+          "componentPeakFrame": 38,
+          "baselineMotionGap": 0.799,
+          "previousMotionGap": 0.65,
+          "revisedMotionGap": 0.424,
+          "largestMotionGap": 1.9
+        }
+      },
+      {
+        "start": 17.166666666666668,
+        "end": 24.083333333333332,
+        "name": "Meeting Context to Executed Task",
+        "decision": "Built",
+        "note": "The typing caret survives the cut to the small card. The calendar chip, task, subject and confirmation follow the film with editable labels.",
+        "preview": "/components/meeting-context-to-executed-task/",
+        "editorialUse": "Show how an action from a specific meeting becomes a checked task and a confirmed creation",
+        "closestMatch": "Meeting Notes to Workback Plan",
+        "motionReview": {
+          "sourceStartFrame": 412,
+          "sourceEndFrame": 577,
+          "comparedFrames": 166,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 17,
+          "referencePeakFrame": 19,
+          "componentPeakFrame": 19,
+          "baselineMotionGap": 1.145,
+          "previousMotionGap": 0.768,
+          "revisedMotionGap": 0.714,
+          "largestMotionGap": 7.2
+        }
+      },
+      {
+        "start": 24.083333333333332,
+        "end": 30.5,
+        "name": "Enabled Sources to Briefing Answer",
+        "decision": "Built",
+        "note": "Checks appear at frames 9, 24, 28 and 32. The response lights up at 88 and changes to dark text at 96. Connector icons are illustrative.",
+        "preview": "/components/enabled-sources-to-briefing-answer/",
+        "pick": true,
+        "editorialUse": "Demonstrate which enabled inputs support a requested briefing",
+        "closestMatch": "App Connection Checklist",
+        "motionReview": {
+          "sourceStartFrame": 578,
+          "sourceEndFrame": 731,
+          "comparedFrames": 154,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 85,
+          "referencePeakFrame": 73,
+          "componentPeakFrame": 73,
+          "baselineMotionGap": 2.169,
+          "previousMotionGap": 1.461,
+          "revisedMotionGap": 1.074,
+          "largestMotionGap": 6.7
+        }
+      },
+      {
+        "start": 30.5,
+        "end": 33.291666666666664,
+        "name": "Transition to follow-through",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal handles successive centered claims.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 33.291666666666664,
+        "end": 34.166666666666664,
+        "name": "Choose an output format",
+        "decision": "Reuse",
+        "note": "Mention Picker to Send covers the pointer selection. The film shows a row of available actions.",
+        "preview": "https://media.betterframes.dev/component-previews/mention-picker-to-send.6ac41529489f2063ce9c.mp4"
+      },
+      {
+        "start": 34.166666666666664,
+        "end": 39.125,
+        "name": "Cycle through deliverables",
+        "decision": "Reuse",
+        "note": "Accelerating Phrase Headline supplies changing deliverables and their common ending.",
+        "preview": "/components/accelerating-phrase-headline/"
+      },
+      {
+        "start": 39.125,
+        "end": 42.083333333333336,
+        "name": "Customer at work",
+        "decision": "Skip",
+        "note": "The original filmed portrait provides the human closing image."
+      },
+      {
+        "start": 42.083333333333336,
+        "end": 45.25,
+        "name": "Close on the product and action",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the end-card text over the reusable field.",
+        "preview": "/components/masked-text-reveal/"
+      }
+    ],
+    "objective": "Show busy teams how meeting context can turn into a concrete follow-up that someone approves and sends.",
+    "editorialPattern": "Let a continuing line bridge the cuts and end on the visible result of approval."
   }
 }
