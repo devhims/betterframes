@@ -2553,5 +2553,160 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "Ak7Ow-NSqZQ": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.0,
+        "name": "Opening title on soft light",
+        "decision": "Reuse",
+        "note": "The new Defocused Color Pools backdrop supports the opening line.",
+        "preview": "/components/defocused-color-pools/"
+      },
+      {
+        "start": 1.0,
+        "end": 3.0,
+        "name": "Isolating Feature Tabs",
+        "decision": "Built",
+        "note": "The tab opens on frame 9, enlarges on frame 16 and outlasts the neighboring labels. Both text sets and the first three frames of the opening fade were rechecked. The glint and gradient shape are approximate.",
+        "preview": "/components/isolating-feature-tabs/",
+        "pick": true,
+        "editorialUse": "Introduce a new broadcast option within an existing publishing menu",
+        "closestMatch": "Keyboard Word Carousel",
+        "motionReview": {
+          "sourceStartFrame": 24,
+          "sourceEndFrame": 71,
+          "comparedFrames": 48,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 1,
+          "componentPeakFrame": 1,
+          "baselineMotionGap": 2.324,
+          "previousMotionGap": 2.155,
+          "revisedMotionGap": 0.955,
+          "largestMotionGap": 10.7
+        }
+      },
+      {
+        "start": 3.0,
+        "end": 4.875,
+        "name": "Model icons orbit into position",
+        "decision": "Reuse",
+        "note": "Orbiting Integration Icons already organizes replaceable applications along a depth-sorted orbit.",
+        "preview": "/components/orbiting-integration-icons/"
+      },
+      {
+        "start": 4.875,
+        "end": 7.333333333333333,
+        "name": "Brand mark and surrounding work",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus can center a mark among the campaign images.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 7.333333333333333,
+        "end": 13.833333333333334,
+        "name": "Composer to first single illustration",
+        "decision": "Reuse",
+        "note": "Image Generation Prompt Input and AI Image Generation Workflow cover typing the initial brief and revealing a single proof.",
+        "preview": "/components/image-generation-prompt-input/"
+      },
+      {
+        "start": 13.833333333333334,
+        "end": 21.25,
+        "name": "Proof Strip to Revision",
+        "decision": "Built",
+        "note": "The proof strip scrolls from the request into the revision at frame 82. Conversation text now adapts to the tinted paper.",
+        "preview": "/components/proof-strip-to-revision/",
+        "pick": true,
+        "editorialUse": "Walk an art director from a brief through three guide covers and one requested revision",
+        "closestMatch": "AI Image Generation Workflow",
+        "motionReview": {
+          "sourceStartFrame": 332,
+          "sourceEndFrame": 509,
+          "comparedFrames": 178,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 172,
+          "referencePeakFrame": 82,
+          "componentPeakFrame": 82,
+          "baselineMotionGap": 4.8,
+          "previousMotionGap": 2.951,
+          "revisedMotionGap": 2.952,
+          "largestMotionGap": 16.7
+        }
+      },
+      {
+        "start": 21.25,
+        "end": 27.833333333333332,
+        "name": "Successive four-image briefs",
+        "decision": "Reuse",
+        "note": "The proof-strip sequence supports the additional campaigns with other source images and headlines."
+      },
+      {
+        "start": 27.833333333333332,
+        "end": 33.833333333333336,
+        "name": "Three Canvas Edit Inspector",
+        "decision": "Built",
+        "note": "Three angled views come into the inspector with editable cards and proof artwork. The entrance peaks four frames later than the film.",
+        "preview": "/components/three-canvas-edit-inspector/",
+        "editorialUse": "Explain how a designer adjusts a cover palette while two neighboring treatments stay in view",
+        "closestMatch": "Design Critique Split View",
+        "motionReview": {
+          "sourceStartFrame": 668,
+          "sourceEndFrame": 811,
+          "comparedFrames": 144,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 64,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 8,
+          "baselineMotionGap": 3.053,
+          "previousMotionGap": 3.037,
+          "revisedMotionGap": 2.727,
+          "largestMotionGap": 22.3
+        }
+      },
+      {
+        "start": 33.833333333333336,
+        "end": 40.916666666666664,
+        "name": "Invitation and signature",
+        "decision": "Skip",
+        "note": "The editor slides away as the first words appear. The invitation resolves into the brand signature."
+      },
+      {
+        "start": 33.875,
+        "end": 41.625,
+        "name": "Defocused Color Pools",
+        "decision": "Built",
+        "note": "The soft pools follow the exposed regions around the title. The center is approximated where covered by the lettering.",
+        "preview": "/components/defocused-color-pools/",
+        "pick": true,
+        "editorialUse": "Carry a festival date or sponsor card over slow, changing light",
+        "closestMatch": "Fabric Studio Background",
+        "motionReview": {
+          "sourceStartFrame": 813,
+          "sourceEndFrame": 998,
+          "comparedFrames": 186,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 79,
+          "referencePeakFrame": 79,
+          "componentPeakFrame": 71,
+          "baselineMotionGap": 1.719,
+          "previousMotionGap": 1.425,
+          "revisedMotionGap": 1.181,
+          "largestMotionGap": 9.3
+        }
+      },
+      {
+        "start": 41.625,
+        "end": 45.0,
+        "name": "Black tail",
+        "decision": "Skip",
+        "note": "The footage holds on black after the moving field."
+      }
+    ],
+    "objective": "Show creative teams how a design can move through editing, feedback and revision without losing the original idea.",
+    "editorialPattern": "Pin a feature or proof while its surroundings change, then reveal the revision on the same canvas."
   }
 }
