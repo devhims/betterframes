@@ -58,11 +58,12 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/sequencer-character-tiles/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 107);
+    assert.equal(row.motionReview.componentPeakFrame, 19);
     assert.equal(row.motionReview.referencePeakFrame, 10);
-    assert.equal(media['/component-previews/sequencer-character-tiles.mp4'].sha256, '7821686a8a0200d3b95b66dc67bc4d3319d59ce6386f6438d084fbdef2de2171');
-    assert.equal(media['/component-previews/sequencer-character-tiles.png'].sha256, '2d70c92308f3d11f05117657d7ce92e96b5e4efb62b036c43379cd1eaf7bc932');
-    assert.equal(row.note, "Two moving grids build the readout with stepped illumination. Lit and unlit pads keep distinct values with a custom palette.");
+    assert.equal(media['/component-previews/sequencer-character-tiles.mp4'].sha256, 'b456ee1073dee8e7bad8a93b4d4e6ea0e4fc526dd36ec5fba859aef1bafffb60');
+    assert.equal(media['/component-previews/sequencer-character-tiles.png'].sha256, '2c52a4b8fefff087a9ac89f4e852895470c2533f0cd2ad27c637247a8cc4aa9b');
+    assert.ok(row.motionReview.revisedMotionGap < 0.749);
+    assert.equal(row.note, "The two panels enter at different angles. The first entry peaks at frame 10. The second is slightly stronger at frame 19. The stationary film logo is a separate layer.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/fluted-light-curtain/');
@@ -79,9 +80,10 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 134);
     assert.equal(row.motionReview.referencePeakFrame, 134);
-    assert.equal(media['/component-previews/loop-recipe-to-arrangement.mp4'].sha256, 'efb97b0eec6d8cd50712832ad9de7d284347f14d177810d3ce12ab5bfa737a1c');
-    assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, 'b6806b39ad07efa0dcc98e39d7bc06dffe7cf91df574b6c9572d2b7fbca514f5');
-    assert.equal(row.note, "The menu arrives on frame 134 and the rack on frame 218. Track names retain contrast over the selected palette.");
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.mp4'].sha256, '997f456a13822036a5e5914014de122b5067a4ed2504c75f538bba5dde90b48d');
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, 'c5eb437b0fc02a43b68001d278839ec79419cd9d9a5341f86c3b34607f5239b4');
+    assert.ok(row.motionReview.revisedMotionGap < 0.421);
+    assert.equal(row.note, "The rack cuts at frames 134 and 218, followed by the arrangement toolbar at 362. The wipe reveals a replacement timeline with editable patterns.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/transient-envelope-audition/');
@@ -106,10 +108,11 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/remix-to-stem-lanes/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 219);
+    assert.equal(row.motionReview.componentPeakFrame, 223);
     assert.equal(row.motionReview.referencePeakFrame, 77);
-    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, '3ea0dc6c7a5de589fef3dbf134880e9b2f46e46543a499d6ce0956b7f53ae0f5');
-    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, '68aed744ae76d6e40e29cdfbfbf8b6dbb106ece599ffb0b1071525e2cf425e47');
-    assert.equal(row.note, "The stems enter on frame 77 and disperse to the right. Replacement wave colors are checked against the lane while the default keeps its red.");
+    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, 'f93156a625130767790df8eb3554e0e212536e0c8570695ce2baaad8d2bb01f2');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, 'a4c283f21d1bb1c6a20be91b96d30d426672abcb9faa816ff5558b01100a5559');
+    assert.ok(row.motionReview.revisedMotionGap < 0.302);
+    assert.equal(row.note, "The dialog enters at frame 7. Conversion starts at 49 and the stems appear at 77. The closing wipe is stronger than the stem reveal in this example.");
   }
 });

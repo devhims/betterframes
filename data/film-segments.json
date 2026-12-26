@@ -2562,7 +2562,7 @@
         "end": 1.8,
         "name": "Sequencer Character Tiles",
         "decision": "Built",
-        "note": "Two moving grids build the readout with stepped illumination. Lit and unlit pads keep distinct values with a custom palette.",
+        "note": "The two panels enter at different angles. The first entry peaks at frame 10. The second is slightly stronger at frame 19. The stationary film logo is a separate layer.",
         "preview": "/components/sequencer-character-tiles/",
         "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
         "closestMatch": "3D Sequencer Key Grid",
@@ -2571,13 +2571,13 @@
           "sourceEndFrame": 107,
           "comparedFrames": 108,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 16,
+          "largestChangeDifferenceFrame": 104,
           "referencePeakFrame": 10,
-          "componentPeakFrame": 107,
+          "componentPeakFrame": 19,
           "baselineMotionGap": 1.543,
           "previousMotionGap": 0.944,
-          "revisedMotionGap": 0.944,
-          "largestMotionGap": 3.4
+          "revisedMotionGap": 0.308,
+          "largestMotionGap": 1.2
         }
       },
       {
@@ -2648,7 +2648,7 @@
         "end": 39.75,
         "name": "Loop Recipe to Arrangement",
         "decision": "Built",
-        "note": "The menu arrives on frame 134 and the rack on frame 218. Track names retain contrast over the selected palette.",
+        "note": "The rack cuts at frames 134 and 218, followed by the arrangement toolbar at 362. The wipe reveals a replacement timeline with editable patterns.",
         "preview": "/components/loop-recipe-to-arrangement/",
         "pick": true,
         "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
@@ -2663,8 +2663,8 @@
           "componentPeakFrame": 134,
           "baselineMotionGap": 0.499,
           "previousMotionGap": 0.458,
-          "revisedMotionGap": 0.458,
-          "largestMotionGap": 11.6
+          "revisedMotionGap": 0.247,
+          "largestMotionGap": 3.3
         }
       },
       {
@@ -2774,7 +2774,7 @@
         "end": 71.91666666666667,
         "name": "Remix to Stem Lanes",
         "decision": "Built",
-        "note": "The stems enter on frame 77 and disperse to the right. Replacement wave colors are checked against the lane while the default keeps its red.",
+        "note": "The dialog enters at frame 7. Conversion starts at 49 and the stems appear at 77. The closing wipe is stronger than the stem reveal in this example.",
         "preview": "/components/remix-to-stem-lanes/",
         "pick": true,
         "editorialUse": "Demonstrate offline separation of a field recording into independent tracks",
@@ -2784,13 +2784,13 @@
           "sourceEndFrame": 4314,
           "comparedFrames": 225,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 219,
+          "largestChangeDifferenceFrame": 223,
           "referencePeakFrame": 77,
-          "componentPeakFrame": 219,
+          "componentPeakFrame": 223,
           "baselineMotionGap": 0.356,
           "previousMotionGap": 0.328,
-          "revisedMotionGap": 0.328,
-          "largestMotionGap": 4.0
+          "revisedMotionGap": 0.119,
+          "largestMotionGap": 2.7
         }
       },
       {
