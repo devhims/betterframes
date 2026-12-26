@@ -48,10 +48,13 @@ test('verified previews use the reviewed encodes and film timing for daylight-tw
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 26);
     assert.equal(row.motionReview.referencePeakFrame, 50);
-    assert.equal(media['/component-previews/daylight-two-color-haze.mp4'].sha256, '52dac642bed4fdfc191a46c8deedcdeea4a10929e107174aa9caafd800be0b96');
-    assert.equal(media['/component-previews/daylight-two-color-haze.png'].sha256, '249f8bde83523ffd861bd4a2204cd4d1c1764aeed8ca38f77046520ca6073801');
+    assert.equal(media['/component-previews/daylight-two-color-haze.mp4'].sha256, 'ecc5f39dece0f1ad8558697e261b89376dd6c26aad4438e416836564a9a45786');
+    assert.equal(media['/component-previews/daylight-two-color-haze.png'].sha256, '0ff77cd5de6a896cc4f564da0077000b7e51277f5e4fc6f1a68349a210112ab0');
     assert.ok(row.motionReview.revisedMotionGap < 2.767);
-    assert.equal(row.note, "The light begins contracting before frame 26 and drifts through the second transition at 100. The field reverses beyond the 195-frame shot. Covered regions are inferred.");
+    assert.ok(row.motionReview.revisedMotionGap < 2.633);
+    assert.equal(row.motionReview.comparedFrames, 195);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "Watch the blue and rose pools contract under the opening, then separate at frame 26. The light follows a second arc after the 195-frame shot and completes a continuous 388-frame cycle.");
   }
   {
     const row = reviews['bkC265GDMKw'].segments.find(r => 'preview' in r && r.preview === '/components/split-photo-word-to-pill/');

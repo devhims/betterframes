@@ -2570,7 +2570,7 @@
         "end": 12.166666666666666,
         "name": "Daylight Two Color Haze",
         "decision": "Built",
-        "note": "The light begins contracting before frame 26 and drifts through the second transition at 100. The field reverses beyond the 195-frame shot. Covered regions are inferred.",
+        "note": "Watch the blue and rose pools contract under the opening, then separate at frame 26. The light follows a second arc after the 195-frame shot and completes a continuous 388-frame cycle.",
         "preview": "/components/daylight-two-color-haze/",
         "editorialUse": "Carry several titles and product controls across a bright, colored field",
         "closestMatch": "Defocused Color Pools",
@@ -2583,9 +2583,9 @@
           "referencePeakFrame": 50,
           "componentPeakFrame": 26,
           "baselineMotionGap": 2.903,
-          "previousMotionGap": 2.814,
-          "revisedMotionGap": 2.633,
-          "largestMotionGap": 87.6
+          "previousMotionGap": 2.633,
+          "revisedMotionGap": 2.609,
+          "largestMotionGap": 88.0
         }
       },
       {

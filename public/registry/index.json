@@ -33495,7 +33495,7 @@
       "name": "Daylight Two Color Haze",
       "type": "Ambient field",
       "category": "Backgrounds",
-      "description": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap. After the last pose, the drift reverses for a seamless 388-frame cycle.",
+      "description": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap. A slower independent arc brings the pools back around over a seamless 388-frame cycle.",
       "tags": [
         "ambient field",
         "launch film",
@@ -33545,10 +33545,10 @@
       "fps": 24,
       "frames": 195,
       "posterFrame": 105,
-      "poster": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.249f8bde83523ffd861b.png",
+      "poster": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.0ff77cd5de6a896cc4f5.png",
       "preview": "/components/daylight-two-color-haze/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.52dac642bed4fdfc191a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/daylight-two-color-haze.ecc5f39dece0f1ad8558.mp4",
       "useCases": [
         "Carry several titles and product controls across a bright, colored field"
       ]
