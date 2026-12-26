@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/flickering-letters-into-spaced-credit.mp4": {
+    "fps": 30.0,
+    "frames": 152,
+    "sha256": "31ca3f270641882b49e9ffd5d708fdb833e32821789cba28dad29449969d3091",
+    "url": "https://media.betterframes.dev/component-previews/flickering-letters-into-spaced-credit.31ca3f270641882b49e9.mp4"
+  },
+  "/component-previews/flickering-letters-into-spaced-credit.png": {
+    "sha256": "575a579851e3c45f1326e60a65e0c31dbbe6933ffda2436fd04da96e5e35d76b",
+    "url": "https://media.betterframes.dev/component-previews/flickering-letters-into-spaced-credit.575a579851e3c45f1326.png"
+  },
+  "/component-previews/orbit-timbre-pad.mp4": {
+    "fps": 30.0,
+    "frames": 130,
+    "sha256": "d72f35f22175ff6edda36db90f9fafa022aad687c0b9a5513e69a26fa229eb75",
+    "url": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.d72f35f22175ff6edda3.mp4"
+  },
+  "/component-previews/orbit-timbre-pad.png": {
+    "sha256": "90f1e2a6b0e670916364b08aa3dd88411fe50f9ddb75f93a489f6c305051c0b3",
+    "url": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.90f1e2a6b0e670916364.png"
+  },
+  "/component-previews/radial-filament-tunnel.mp4": {
+    "fps": 30.0,
+    "frames": 475,
+    "sha256": "70d585c49eb3da68a7e447b6e3879376aaecfc3b24ed9a523471897099a5e0be",
+    "url": "https://media.betterframes.dev/component-previews/radial-filament-tunnel.70d585c49eb3da68a7e4.mp4"
+  },
+  "/component-previews/radial-filament-tunnel.png": {
+    "sha256": "ae0ca99172ba53b7435ea328ce31bc393ee20b08bb37cf4b106151f7863bb3f8",
+    "url": "https://media.betterframes.dev/component-previews/radial-filament-tunnel.ae0ca99172ba53b7435e.png"
+  },
+  "/component-previews/replace-one-instrument-layer.mp4": {
+    "fps": 30.0,
+    "frames": 118,
+    "sha256": "9efe6deee2d5a106a991f0ac24e6d6826cedbe8f897497455c8ae2cf20cf89e1",
+    "url": "https://media.betterframes.dev/component-previews/replace-one-instrument-layer.9efe6deee2d5a106a991.mp4"
+  },
+  "/component-previews/replace-one-instrument-layer.png": {
+    "sha256": "1503c5743a65e7f70f45a2d73c84dfe05dca72e5d1d44cd742a88cd8710978e5",
+    "url": "https://media.betterframes.dev/component-previews/replace-one-instrument-layer.1503c5743a65e7f70f45.png"
   }
 }
