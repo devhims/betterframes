@@ -48,7 +48,38 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 29);
     assert.equal(row.motionReview.referencePeakFrame, 108);
-    assert.equal(media['/component-previews/coedit-a-live-review-deck.mp4'].sha256, 'c0e00ebda2dd2bd394711f02a2d21df9a9ca7f8754c22fcc046d72c9933b2f4c');
-    assert.equal(media['/component-previews/coedit-a-live-review-deck.png'].sha256, '3409fe4a7bd59b430c57d2c70edf2564fc5ecb1de951088ff270fbaf42b44c3d');
+    assert.equal(media['/component-previews/coedit-a-live-review-deck.mp4'].sha256, 'f15b87a1bd48c532bd0a709d6c84149b39d0951027d5c34a398ab605175c5b27');
+    assert.equal(media['/component-previews/coedit-a-live-review-deck.png'].sha256, '2e2cc6ca7db455e74513c538c57ec90f92dd38d2f966c6ec982035cc786df6ca');
+    assert.equal(row.note, "The cover, tracker and forecast move in order. Table selections and action labels adapt to the colors beneath them.");
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing for members-and-sources-to-shared-workspace', () => {
+  {
+    const row = reviews['Jwp2aZDSVss'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/members-and-sources-to-shared-workspace/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 722);
+    assert.equal(row.motionReview.referencePeakFrame, 316);
+    assert.equal(media['/component-previews/members-and-sources-to-shared-workspace.mp4'].sha256, '30c938cedaf0e369970abed3f3b74b0638e6a43e0ccc348bd41714e842876cfd');
+    assert.equal(media['/component-previews/members-and-sources-to-shared-workspace.png'].sha256, '7a68271422b5bc9169d6afbc3ed307fd68fad2328c4bf26729ea2d90172f69a2');
+  }
+  {
+    const row = reviews['Jwp2aZDSVss'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/mention-agent-to-assigned-comment-review/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 485);
+    assert.equal(row.motionReview.referencePeakFrame, 137);
+    assert.equal(media['/component-previews/mention-agent-to-assigned-comment-review.mp4'].sha256, 'bb727212850b7e133787dc8486267aad5f9cb1b37ab37dc18e7967e29fa3109c');
+    assert.equal(media['/component-previews/mention-agent-to-assigned-comment-review.png'].sha256, '7d9bcabb48680593da9b4d4c6b076b846a606d063d0390f1021799c1b3f0bc2a');
+  }
+  {
+    const row = reviews['Jwp2aZDSVss'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/approved-deck-to-selected-chat/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 95);
+    assert.equal(row.motionReview.referencePeakFrame, 463);
+    assert.equal(media['/component-previews/approved-deck-to-selected-chat.mp4'].sha256, '20a83615c6186afaeed42bf9778a6d6820082545df1c6b7894d1ff9704d872d4');
+    assert.equal(media['/component-previews/approved-deck-to-selected-chat.png'].sha256, '0f986aa31ac637e2d7b46f0bb8a8070c7c934f23acbb4cb36bf9fadd4064be21');
   }
 });
