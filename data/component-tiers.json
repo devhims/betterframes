@@ -493,5 +493,9 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "batch-changes-into-clean-copy": "pro",
+  "finding-to-linked-interview-notes": "pro",
+  "selected-metric-to-margin-comment": "pro",
+  "workflow-stages-to-draft-review": "pro"
 }

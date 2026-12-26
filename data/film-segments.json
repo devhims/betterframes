@@ -2553,5 +2553,201 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "gaYGhe-4B2w": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.0,
+        "name": "Publisher lockup",
+        "decision": "Skip",
+        "note": "Opening artwork combines the product and publisher marks."
+      },
+      {
+        "start": 2.0,
+        "end": 6.133333333333334,
+        "name": "Introduce the product and audience",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal carries the centered introduction.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 6.133333333333334,
+        "end": 13.55,
+        "name": "Submit the research prompt and synthesize the notes",
+        "decision": "Reuse",
+        "note": "AI Prompt and Response provides the input and acknowledgement. Traveling Highlight Status Phrases can supply the analysis stages.",
+        "preview": "/components/ai-prompt-and-response/"
+      },
+      {
+        "start": 13.55,
+        "end": 16.15,
+        "name": "Read a scrollable set of research themes",
+        "decision": "Reuse",
+        "note": "Document Summary and Status accommodates the summary, headings and counts.",
+        "preview": "https://media.betterframes.dev/component-previews/document-summary-and-status.02f2ff86ad76db35c3c7.mp4"
+      },
+      {
+        "start": 16.15,
+        "end": 22.3,
+        "name": "Finding to Linked Interview Notes",
+        "decision": "Built",
+        "note": "The finding stays in context as the interview note opens and the camera settles.",
+        "preview": "/components/finding-to-linked-interview-notes/",
+        "pick": true,
+        "editorialUse": "Trace a research conclusion to several attributed interview notes",
+        "closestMatch": "Research Ledger to Saved Report",
+        "motionReview": {
+          "sourceStartFrame": 969,
+          "sourceEndFrame": 1337,
+          "comparedFrames": 369,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 30,
+          "referencePeakFrame": 30,
+          "componentPeakFrame": 52,
+          "baselineMotionGap": 3.825,
+          "previousMotionGap": 3.76,
+          "revisedMotionGap": 3.044,
+          "largestMotionGap": 22.3
+        }
+      },
+      {
+        "start": 22.3,
+        "end": 26.333333333333332,
+        "name": "Introduce a proven workflow",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the chapter line.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 26.333333333333332,
+        "end": 34.7,
+        "name": "Select a product brief and enter the first answer",
+        "decision": "Reuse",
+        "note": "Prompt to Layered App covers moving from a selected starting brief into an editable workspace.",
+        "preview": "https://media.betterframes.dev/component-previews/prompt-to-layered-app.0038b7b407f0b2783e15.mp4"
+      },
+      {
+        "start": 34.7,
+        "end": 45.7,
+        "name": "Workflow Stages to Draft Review",
+        "decision": "Built",
+        "note": "The workflow panel moves into the draft and its approval close-up with separate scroll and selection timing.",
+        "preview": "/components/workflow-stages-to-draft-review/",
+        "pick": true,
+        "editorialUse": "Show a staged planning request that stops at an inspectable artifact for human review",
+        "closestMatch": "Document Summary and Status",
+        "motionReview": {
+          "sourceStartFrame": 2082,
+          "sourceEndFrame": 2741,
+          "comparedFrames": 660,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 563,
+          "referencePeakFrame": 566,
+          "componentPeakFrame": 583,
+          "baselineMotionGap": 2.069,
+          "previousMotionGap": 1.906,
+          "revisedMotionGap": 1.225,
+          "largestMotionGap": 14.8
+        }
+      },
+      {
+        "start": 45.7,
+        "end": 48.3,
+        "name": "Introduce product knowledge",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the chapter claim.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 48.3,
+        "end": 56.03333333333333,
+        "name": "Mention a persona in the research prompt",
+        "decision": "Reuse",
+        "note": "Campaign Attachment Composer can attach a source to a written request.",
+        "preview": "/components/campaign-attachment-composer/"
+      },
+      {
+        "start": 56.03333333333333,
+        "end": 61.833333333333336,
+        "name": "Review the research and open the linked document",
+        "decision": "Reuse",
+        "note": "Research Ledger to Saved Report carries the research result into an editable report.",
+        "preview": "https://media.betterframes.dev/component-previews/research-ledger-to-saved-report.bb54f0e7e751fea15148.mp4"
+      },
+      {
+        "start": 61.833333333333336,
+        "end": 66.26666666666667,
+        "name": "Batch Changes into Clean Copy",
+        "decision": "Built",
+        "note": "The camera travels from the batch selection to the revised document with the rail visible at the handoff.",
+        "preview": "/components/batch-changes-into-clean-copy/",
+        "pick": true,
+        "editorialUse": "Review proposed wording across a handbook, then accept or reject the batch",
+        "closestMatch": "Selected Sentence to Follow Up",
+        "motionReview": {
+          "sourceStartFrame": 3710,
+          "sourceEndFrame": 3975,
+          "comparedFrames": 266,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 97,
+          "referencePeakFrame": 199,
+          "componentPeakFrame": 214,
+          "baselineMotionGap": 3.131,
+          "previousMotionGap": 2.769,
+          "revisedMotionGap": 1.617,
+          "largestMotionGap": 14.4
+        }
+      },
+      {
+        "start": 66.26666666666667,
+        "end": 69.83333333333333,
+        "name": "Introduce collaborative context",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal handles the centered team claim.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 69.83333333333333,
+        "end": 76.98333333333333,
+        "name": "Selected Metric to Margin Comment",
+        "decision": "Built",
+        "note": "The selected metric and pointer lead into the margin comment without a scene-wide zoom.",
+        "preview": "/components/selected-metric-to-margin-comment/",
+        "editorialUse": "Discuss one numerical target while keeping the original metric in the document",
+        "closestMatch": "Selected Sentence to Follow Up",
+        "motionReview": {
+          "sourceStartFrame": 4190,
+          "sourceEndFrame": 4618,
+          "comparedFrames": 429,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 148,
+          "referencePeakFrame": 410,
+          "componentPeakFrame": 410,
+          "baselineMotionGap": 0.159,
+          "previousMotionGap": 0.129,
+          "revisedMotionGap": 0.122,
+          "largestMotionGap": 3.9
+        }
+      },
+      {
+        "start": 76.98333333333333,
+        "end": 84.78333333333333,
+        "name": "Question and destination settle at center",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supports both closing lines.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 84.78333333333333,
+        "end": 88.25,
+        "name": "Publisher mark on a tinted field",
+        "decision": "Skip",
+        "note": "The branded icon and wordmark close the film."
+      }
+    ],
+    "objective": "Show product managers how interview evidence can inform a draft and survive the review process.",
+    "editorialPattern": "Trace a finding back to its source, follow its proposed change and let the clean copy replace the marked draft."
   }
 }

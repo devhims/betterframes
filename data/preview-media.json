@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/batch-changes-into-clean-copy.mp4": {
+    "fps": 60.0,
+    "frames": 266,
+    "sha256": "a5ea04682a60445e4f694b5358fb0c163bc93d0082ed007c0113a0bc88464ddf",
+    "url": "https://media.betterframes.dev/component-previews/batch-changes-into-clean-copy.a5ea04682a60445e4f69.mp4"
+  },
+  "/component-previews/batch-changes-into-clean-copy.png": {
+    "sha256": "b5a102394aa6f11aee09099282a268a3254a3b48be9065d9196d191476bc59ed",
+    "url": "https://media.betterframes.dev/component-previews/batch-changes-into-clean-copy.b5a102394aa6f11aee09.png"
+  },
+  "/component-previews/finding-to-linked-interview-notes.mp4": {
+    "fps": 60.0,
+    "frames": 369,
+    "sha256": "8c038e47028bda1bf7c06ef8f886a47a325b16ebd88753db18d5b00587b5c3eb",
+    "url": "https://media.betterframes.dev/component-previews/finding-to-linked-interview-notes.8c038e47028bda1bf7c0.mp4"
+  },
+  "/component-previews/finding-to-linked-interview-notes.png": {
+    "sha256": "3e5ad5cda8ad4580291eb760ec8dd163c669baa873f53400d808d245ac2a6d36",
+    "url": "https://media.betterframes.dev/component-previews/finding-to-linked-interview-notes.3e5ad5cda8ad4580291e.png"
+  },
+  "/component-previews/selected-metric-to-margin-comment.mp4": {
+    "fps": 60.0,
+    "frames": 429,
+    "sha256": "500392886211db04c9d4fc4a08efa4a834fa46699893342062d52a5a97edb0ca",
+    "url": "https://media.betterframes.dev/component-previews/selected-metric-to-margin-comment.500392886211db04c9d4.mp4"
+  },
+  "/component-previews/selected-metric-to-margin-comment.png": {
+    "sha256": "2632ce907867df86ddf6a6ac03b4f6ad91c2897110b9070c4c1065b6942d7696",
+    "url": "https://media.betterframes.dev/component-previews/selected-metric-to-margin-comment.2632ce907867df86ddf6.png"
+  },
+  "/component-previews/workflow-stages-to-draft-review.mp4": {
+    "fps": 60.0,
+    "frames": 660,
+    "sha256": "b4524e2af9d8eb35f02cf0d68a4ee72e91d0a5d15fdb169aff3ee5de1e0efa34",
+    "url": "https://media.betterframes.dev/component-previews/workflow-stages-to-draft-review.b4524e2af9d8eb35f02c.mp4"
+  },
+  "/component-previews/workflow-stages-to-draft-review.png": {
+    "sha256": "39001869708301c7bc0ea045244de431de9b4fe57e80b0a04089e1dcf0c029d2",
+    "url": "https://media.betterframes.dev/component-previews/workflow-stages-to-draft-review.39001869708301c7bc0e.png"
   }
 }
