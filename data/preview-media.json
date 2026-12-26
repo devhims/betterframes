@@ -12964,5 +12964,55 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/group-invite-to-member-stack.mp4": {
+    "fps": 30.0,
+    "frames": 141,
+    "sha256": "cb72637363d7b34f5c1c3db93087f2653072215a18abf59c155a04b962f303b3",
+    "url": "https://media.betterframes.dev/component-previews/group-invite-to-member-stack.cb72637363d7b34f5c1c.mp4"
+  },
+  "/component-previews/group-invite-to-member-stack.png": {
+    "sha256": "178d5d87778b6e7373cd687d7842dd7d817f10ddba66213c038fd75144a12898",
+    "url": "https://media.betterframes.dev/component-previews/group-invite-to-member-stack.178d5d87778b6e7373cd.png"
+  },
+  "/component-previews/research-ledger-to-saved-report.mp4": {
+    "fps": 30.0,
+    "frames": 247,
+    "sha256": "c16433c6c797abd2a799484e200eed7f6ccd11dfd487708567d8d000c8c21db5",
+    "url": "https://media.betterframes.dev/component-previews/research-ledger-to-saved-report.c16433c6c797abd2a799.mp4"
+  },
+  "/component-previews/research-ledger-to-saved-report.png": {
+    "sha256": "ac3ffb4dbee5278a55e6f58c5daddaf16fa3682adc7eaeeedca5c323eb65d869",
+    "url": "https://media.betterframes.dev/component-previews/research-ledger-to-saved-report.ac3ffb4dbee5278a55e6.png"
+  },
+  "/component-previews/role-badges-to-team-title.mp4": {
+    "fps": 30.0,
+    "frames": 105,
+    "sha256": "1e8a5f3ebdb1bb0fd89ef1c0df73e9b9972ee3c1b15081de220238ed39650512",
+    "url": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.1e8a5f3ebdb1bb0fd89e.mp4"
+  },
+  "/component-previews/role-badges-to-team-title.png": {
+    "sha256": "4a521579a533b971d0c0e51f3cbbbd8b1a5d3d1e8a74a45b7f4cb7f3739daca5",
+    "url": "https://media.betterframes.dev/component-previews/role-badges-to-team-title.4a521579a533b971d0c0.png"
+  },
+  "/component-previews/source-tabs-to-cited-answer.mp4": {
+    "fps": 30.0,
+    "frames": 289,
+    "sha256": "03bc6e7ebb869b96dcd8f4bf9a40a6e2d4d63655b9490f86e738c2e114616658",
+    "url": "https://media.betterframes.dev/component-previews/source-tabs-to-cited-answer.03bc6e7ebb869b96dcd8.mp4"
+  },
+  "/component-previews/source-tabs-to-cited-answer.png": {
+    "sha256": "85c4635cc6374fdc15db679be51513a930588b6e094d72db1f94d98efa246437",
+    "url": "https://media.betterframes.dev/component-previews/source-tabs-to-cited-answer.85c4635cc6374fdc15db.png"
+  },
+  "/component-previews/transcript-to-reviewed-notes.mp4": {
+    "fps": 30.0,
+    "frames": 299,
+    "sha256": "fa7e37387cc6bf7fe4a2c0dfd2af612041e66826f3621b0f52492a278c4a054c",
+    "url": "https://media.betterframes.dev/component-previews/transcript-to-reviewed-notes.fa7e37387cc6bf7fe4a2.mp4"
+  },
+  "/component-previews/transcript-to-reviewed-notes.png": {
+    "sha256": "44b58db57f6f6aef78b220f610cff7eaa86bfb088f7eb9259d3cb3a056fd78fe",
+    "url": "https://media.betterframes.dev/component-previews/transcript-to-reviewed-notes.44b58db57f6f6aef78b2.png"
   }
 }
