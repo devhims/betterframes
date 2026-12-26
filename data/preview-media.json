@@ -12964,5 +12964,55 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/drifting-pigment-field.mp4": {
+    "fps": 25.0,
+    "frames": 276,
+    "sha256": "20652fafa32ff3f3e6fd02d958a9698f85dd8b040805a63dfcb909c03d097cbd",
+    "url": "https://media.betterframes.dev/component-previews/drifting-pigment-field.20652fafa32ff3f3e6fd.mp4"
+  },
+  "/component-previews/drifting-pigment-field.png": {
+    "sha256": "661623417cfb3a0dcd949e728cd7349cb6181b5c4d48d4d792c0efbf1d3e8129",
+    "url": "https://media.betterframes.dev/component-previews/drifting-pigment-field.661623417cfb3a0dcd94.png"
+  },
+  "/component-previews/ensemble-preset-to-voice-roster.mp4": {
+    "fps": 25.0,
+    "frames": 73,
+    "sha256": "0ced163a249c98731ff7507103e07e91c26ef1c3e5f005e0f4ad315ad8ebf1b8",
+    "url": "https://media.betterframes.dev/component-previews/ensemble-preset-to-voice-roster.0ced163a249c98731ff7.mp4"
+  },
+  "/component-previews/ensemble-preset-to-voice-roster.png": {
+    "sha256": "a0de81df444e7130ea1ac5cc59c2f66a590bf175a224ac2d17a582ee66179d7e",
+    "url": "https://media.betterframes.dev/component-previews/ensemble-preset-to-voice-roster.a0de81df444e7130ea1a.png"
+  },
+  "/component-previews/horizon-stroke-title.mp4": {
+    "fps": 25.0,
+    "frames": 141,
+    "sha256": "b5d9200a626450f5971770d62d93b1b6186dce0f5653ecf5f42e7bca95c09f54",
+    "url": "https://media.betterframes.dev/component-previews/horizon-stroke-title.b5d9200a626450f59717.mp4"
+  },
+  "/component-previews/horizon-stroke-title.png": {
+    "sha256": "aaf9cc70e945bd09decaa16b5c8b1feea9e0b2b673a01b8d5fe0a8e5db78eb28",
+    "url": "https://media.betterframes.dev/component-previews/horizon-stroke-title.aaf9cc70e945bd09deca.png"
+  },
+  "/component-previews/three-voice-sculpture-audition.mp4": {
+    "fps": 25.0,
+    "frames": 83,
+    "sha256": "951f656d58dd5071ff2c0871f985d8f83c0138695980bd86ea97daa31600729b",
+    "url": "https://media.betterframes.dev/component-previews/three-voice-sculpture-audition.951f656d58dd5071ff2c.mp4"
+  },
+  "/component-previews/three-voice-sculpture-audition.png": {
+    "sha256": "2348379bd7496dca8b1704119b5e4f58c5f7f23c2a4adfc257a1746198099755",
+    "url": "https://media.betterframes.dev/component-previews/three-voice-sculpture-audition.2348379bd7496dca8b17.png"
+  },
+  "/component-previews/turning-stone-caption.mp4": {
+    "fps": 25.0,
+    "frames": 173,
+    "sha256": "f618041df6a6b980d8ea448e3a62643420b13e11086849cb331cebe1e2ae61b8",
+    "url": "https://media.betterframes.dev/component-previews/turning-stone-caption.f618041df6a6b980d8ea.mp4"
+  },
+  "/component-previews/turning-stone-caption.png": {
+    "sha256": "af5367b9d16aa83df7ad4dca9f0321df18ca513af809bf574a210dda0bfdf380",
+    "url": "https://media.betterframes.dev/component-previews/turning-stone-caption.af5367b9d16aa83df7ad.png"
   }
 }

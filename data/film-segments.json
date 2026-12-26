@@ -2553,5 +2553,206 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "rA7jwytz6bs": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 11.04,
+        "name": "Drifting Pigment Field",
+        "decision": "Built",
+        "note": "A slow periodic drift carries fine threads across a more saturated blue field.",
+        "preview": "/components/drifting-pigment-field/",
+        "pick": true,
+        "editorialUse": "Move a granulated wash under quiet editorial copy or an instrument demonstration",
+        "closestMatch": "Defocused Color Pools",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 275,
+          "comparedFrames": 276,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 262,
+          "referencePeakFrame": 262,
+          "componentPeakFrame": 3,
+          "baselineMotionGap": 0.664,
+          "previousMotionGap": 0.406,
+          "revisedMotionGap": 0.81,
+          "largestMotionGap": 4.0,
+          "deliveryFrames": 276
+        }
+      },
+      {
+        "start": 0.0,
+        "end": 7.24,
+        "name": "Opening statement across pigment",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the opening phrase and its second clause.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 7.24,
+        "end": 11.04,
+        "name": "First ensemble appears over the wash",
+        "decision": "Reuse",
+        "note": "Three Voice Sculpture Audition shows the independent voices. Product Detail Zoom supplies the product reveal.",
+        "preview": "/components/three-voice-sculpture-audition/"
+      },
+      {
+        "start": 11.04,
+        "end": 15.08,
+        "name": "Landscape and release lettering",
+        "decision": "Reuse",
+        "note": "Horizon Stroke Title supplies the line-drawn signature. Use the larger sculpture from Turning Stone Caption behind the title.",
+        "preview": "/components/horizon-stroke-title/"
+      },
+      {
+        "start": 15.08,
+        "end": 22.0,
+        "name": "Turning Stone Caption",
+        "decision": "Built",
+        "note": "An extruded step turns through the opening caption. Separate stone planes pass the lens at frame 109. The lit instrument panel returns at frame 155 and settles through the last frame.",
+        "preview": "/components/turning-stone-caption/",
+        "editorialUse": "Describe a material while its cutout and side faces turn behind stationary words",
+        "closestMatch": "Product Detail Zoom",
+        "motionReview": {
+          "sourceStartFrame": 377,
+          "sourceEndFrame": 549,
+          "comparedFrames": 173,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 109,
+          "referencePeakFrame": 155,
+          "componentPeakFrame": 155,
+          "baselineMotionGap": 3.655,
+          "previousMotionGap": 3.113,
+          "revisedMotionGap": 2.164,
+          "largestMotionGap": 33.7,
+          "deliveryFrames": 173
+        }
+      },
+      {
+        "start": 22.0,
+        "end": 25.32,
+        "name": "Three Voice Sculpture Audition",
+        "decision": "Built",
+        "note": "A tilted instrument panel pulls back to the cut at frame 56. The voice names drift between stepped columns over a textured surface. The panel and the final caption share the supplied ensemble.",
+        "preview": "/components/three-voice-sculpture-audition/",
+        "pick": true,
+        "editorialUse": "Audition an editable chord while identifying the tone and intensity of every voice",
+        "closestMatch": "Orbit Timbre Pad",
+        "motionReview": {
+          "sourceStartFrame": 550,
+          "sourceEndFrame": 632,
+          "comparedFrames": 83,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 56,
+          "referencePeakFrame": 56,
+          "componentPeakFrame": 56,
+          "baselineMotionGap": 2.099,
+          "previousMotionGap": 0.897,
+          "revisedMotionGap": 0.726,
+          "largestMotionGap": 7.1,
+          "deliveryFrames": 83
+        }
+      },
+      {
+        "start": 25.32,
+        "end": 27.92,
+        "name": "Layered rhythm and world sounds",
+        "decision": "Reuse",
+        "note": "Turning Stone Caption supports the linked ensemble statement over geometry.",
+        "preview": "/components/turning-stone-caption/"
+      },
+      {
+        "start": 27.92,
+        "end": 29.8,
+        "name": "A second preset on the main instrument",
+        "decision": "Reuse",
+        "note": "Three Voice Sculpture Audition supplies the second ensemble with replacement patch data.",
+        "preview": "/components/three-voice-sculpture-audition/"
+      },
+      {
+        "start": 29.8,
+        "end": 35.08,
+        "name": "Changing instruments and shapes frame the light",
+        "decision": "Reuse",
+        "note": "Turning Stone Caption supports a sequence of authored solids. The separation between two large foreground stones can be staged by layering two transparent instances.",
+        "preview": "/components/turning-stone-caption/"
+      },
+      {
+        "start": 35.08,
+        "end": 37.96,
+        "name": "Instrument returns between floating forms",
+        "decision": "Reuse",
+        "note": "Three Voice Sculpture Audition supplies the instrument, with Turning Stone Caption as a transparent foreground.",
+        "preview": "/components/three-voice-sculpture-audition/"
+      },
+      {
+        "start": 37.96,
+        "end": 39.44,
+        "name": "Full-scene message",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal supplies the short message over a warm Drifting Pigment Field.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 39.44,
+        "end": 42.36,
+        "name": "Ensemble Preset to Voice Roster",
+        "decision": "Built",
+        "note": "The preset grid includes categories, a selection marker, notes and individual silhouettes.",
+        "preview": "/components/ensemble-preset-to-voice-roster/",
+        "editorialUse": "Expose exactly which voices are in a selected ensemble preset",
+        "closestMatch": "Replace One Instrument Layer",
+        "motionReview": {
+          "sourceStartFrame": 986,
+          "sourceEndFrame": 1058,
+          "comparedFrames": 73,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 13,
+          "referencePeakFrame": 13,
+          "componentPeakFrame": 13,
+          "baselineMotionGap": 1.216,
+          "previousMotionGap": 0.671,
+          "revisedMotionGap": 0.741,
+          "largestMotionGap": 15.5,
+          "deliveryFrames": 73
+        }
+      },
+      {
+        "start": 42.36,
+        "end": 48.0,
+        "name": "Horizon Stroke Title",
+        "decision": "Built",
+        "note": "The first frame carries the editable heading into a soft stroke reveal above a single dune.",
+        "preview": "/components/horizon-stroke-title/",
+        "pick": true,
+        "editorialUse": "Reveal a short maker name a stroke at a time over a landscape plate",
+        "closestMatch": "Looping Stroke Status Mark",
+        "motionReview": {
+          "sourceStartFrame": 1059,
+          "sourceEndFrame": 1199,
+          "comparedFrames": 141,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 1,
+          "componentPeakFrame": 1,
+          "baselineMotionGap": 0.702,
+          "previousMotionGap": 0.305,
+          "revisedMotionGap": 0.599,
+          "largestMotionGap": 28.3,
+          "deliveryFrames": 141
+        }
+      },
+      {
+        "start": 48.0,
+        "end": 54.88,
+        "name": "Publisher logo on black",
+        "decision": "Skip",
+        "note": "The official instrument publisher signature holds to the end."
+      }
+    ],
+    "objective": "Show musicians how separate voices combine into an ensemble they can shape and audition.",
+    "editorialPattern": "Let the individual voices move separately before the ensemble resolves into one identifiable form."
   }
 }
