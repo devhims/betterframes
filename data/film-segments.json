@@ -2562,7 +2562,7 @@
         "end": 1.9,
         "name": "Overhead Instrument Ring",
         "decision": "Built",
-        "note": "Six distinct keyboard cases, real key spacing and pedal positions follow the opening iris and overhead pullback. The title remains centered as the instruments turn.",
+        "note": "Render the shared instrument surfaces with smoother satin shading and antialiased edges.",
         "preview": "/components/overhead-instrument-ring/",
         "pick": true,
         "editorialUse": "Introduce a small instrument family by pulling from one playable model to the entire set",
@@ -2576,9 +2576,10 @@
           "referencePeakFrame": 12,
           "componentPeakFrame": 12,
           "baselineMotionGap": 6.256,
-          "previousMotionGap": 0.832,
-          "revisedMotionGap": 0.696,
-          "largestMotionGap": 5.1
+          "previousMotionGap": 0.696,
+          "revisedMotionGap": 0.725,
+          "largestMotionGap": 4.8,
+          "deliveryFrames": 95
         }
       },
       {
@@ -2593,7 +2594,7 @@
         "end": 9.72,
         "name": "Stage to Color Collection Grid",
         "decision": "Built",
-        "note": "The six instruments share their cases, stands and pedals with the audition strip. Stage lighting gives way to colored panels at frame 27 before the moving crop.",
+        "note": "Carry the revised instrument shading from the stage into the collection grid.",
         "preview": "/components/stage-to-color-collection-grid/",
         "pick": true,
         "editorialUse": "Compare archival stage portraits with a new colored product collection",
@@ -2607,9 +2608,10 @@
           "referencePeakFrame": 27,
           "componentPeakFrame": 27,
           "baselineMotionGap": 2.02,
-          "previousMotionGap": 1.271,
-          "revisedMotionGap": 0.333,
-          "largestMotionGap": 3.7
+          "previousMotionGap": 0.333,
+          "revisedMotionGap": 0.328,
+          "largestMotionGap": 3.2,
+          "deliveryFrames": 242
         }
       },
       {
@@ -2625,7 +2627,7 @@
         "end": 14.28,
         "name": "Preset Panel to Model Turntable",
         "decision": "Built",
-        "note": "The panel cuts to a cabinet with a rounded lid, recessed keys, a woven grille and a floor pedal at frame 95. The camera eases into the close-up.",
+        "note": "Match the panel push before the cut and ease into the cabinet close-up with oversampled keys and smoother materials.",
         "preview": "/components/preset-panel-to-model-turntable/",
         "pick": true,
         "editorialUse": "Reveal the modeled shape of a vintage instrument from the same object on its preset card",
@@ -2635,13 +2637,14 @@
           "sourceEndFrame": 713,
           "comparedFrames": 226,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 95,
+          "largestChangeDifferenceFrame": 173,
           "referencePeakFrame": 95,
           "componentPeakFrame": 95,
           "baselineMotionGap": 4.335,
-          "previousMotionGap": 3.437,
-          "revisedMotionGap": 0.811,
-          "largestMotionGap": 3.4
+          "previousMotionGap": 0.811,
+          "revisedMotionGap": 2.223,
+          "largestMotionGap": 8.1,
+          "deliveryFrames": 226
         }
       },
       {
@@ -2731,7 +2734,7 @@
         "end": 75.52,
         "name": "Preset Audition Strip",
         "decision": "Built",
-        "note": "The six editable presets use the same instrument geometry as the stage shots. Panel dividers cross center at frames 61, 127, 190, 261 and 325.",
+        "note": "Follow the opening camera push, blend the lit panel backgrounds, and time the three editable captions independently.",
         "preview": "/components/preset-audition-strip/",
         "editorialUse": "Walk through a custom preset pack with consistent framing for each patch",
         "closestMatch": "Team Directory Carousel",
@@ -2740,13 +2743,14 @@
           "sourceEndFrame": 3775,
           "comparedFrames": 341,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 8,
+          "largestChangeDifferenceFrame": 1,
           "referencePeakFrame": 1,
-          "componentPeakFrame": 1,
+          "componentPeakFrame": 7,
           "baselineMotionGap": 3.162,
-          "previousMotionGap": 2.369,
-          "revisedMotionGap": 0.948,
-          "largestMotionGap": 4.1
+          "previousMotionGap": 0.948,
+          "revisedMotionGap": 0.825,
+          "largestMotionGap": 9.2,
+          "deliveryFrames": 341
         }
       },
       {

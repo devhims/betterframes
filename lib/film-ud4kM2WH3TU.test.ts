@@ -48,13 +48,16 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 12);
     assert.equal(row.motionReview.referencePeakFrame, 12);
-    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '0c71fcfaa6a08e736a6b38dd858cbddd031cfb251fbef3eb2c140280bc3fb130');
-    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, '141ce0b428ed72d721596137214d159b44c4ac659b83b4aa9e94fd8240eec193');
+    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '9438dc9718bc3fa390f22fcea3777a798be30fd8d18e1d6c31fd4aead690c015');
+    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, '10678bed24b23814a3feb977467d209baec5f4463fcee50067c260c477b99957');
     assert.ok(row.motionReview.revisedMotionGap < 4.155);
     assert.ok(row.motionReview.revisedMotionGap < 0.832);
+    assert.equal(row.motionReview.previousMotionGap, 0.696);
     assert.equal(row.motionReview.comparedFrames, 95);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "Six distinct keyboard cases, real key spacing and pedal positions follow the opening iris and overhead pullback. The title remains centered as the instruments turn.");
+    assert.equal(row.motionReview.deliveryFrames, 95);
+    assert.equal(row.motionReview.revisedMotionGap, 0.725);
+    assert.equal(row.note, "Render the shared instrument surfaces with smoother satin shading and antialiased edges.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/stage-to-color-collection-grid/');
@@ -62,12 +65,15 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 27);
     assert.equal(row.motionReview.referencePeakFrame, 27);
-    assert.equal(media['/component-previews/stage-to-color-collection-grid.mp4'].sha256, 'ff80f78dbbe2cdbc503e175bcd4f6d81902347bc67cf3f80d7f6eeda827074d4');
-    assert.equal(media['/component-previews/stage-to-color-collection-grid.png'].sha256, '8c211cc7348a9b5ef2f8937cbacbe359cc5922441894c420465959bb312a1189');
+    assert.equal(media['/component-previews/stage-to-color-collection-grid.mp4'].sha256, 'e4c78e5ab4eb56f299d0e9001fbb2cffa44bbeaed69a228f735aecaa56f0b0b8');
+    assert.equal(media['/component-previews/stage-to-color-collection-grid.png'].sha256, 'b5cd158cfaca5e0583e76dd7593738c082d134ae92779022d98ffe98af04b7bc');
     assert.ok(row.motionReview.revisedMotionGap < 1.271);
+    assert.equal(row.motionReview.previousMotionGap, 0.333);
     assert.equal(row.motionReview.comparedFrames, 242);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The six instruments share their cases, stands and pedals with the audition strip. Stage lighting gives way to colored panels at frame 27 before the moving crop.");
+    assert.equal(row.motionReview.deliveryFrames, 242);
+    assert.equal(row.motionReview.revisedMotionGap, 0.328);
+    assert.equal(row.note, "Carry the revised instrument shading from the stage into the collection grid.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/preset-panel-to-model-turntable/');
@@ -75,24 +81,30 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 95);
     assert.equal(row.motionReview.referencePeakFrame, 95);
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, 'e9d63e4984f50fb9707ac04db54cc4b7da02ebdd5c2902c1cbc6aa71e3df7654');
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, '207bdac681ff86c1cb5c0bb0d83553407a43a386ab061f0e223b5e1118d9ba33');
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, '391583c9d8d5aa8bb156806f26181c1ac4c069a09fbbfe31188a3c21e367b092');
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, 'a4386f4265ab20d790ec780fd41276d0922d8e7a65c8525714a7889fdc81214e');
     assert.ok(row.motionReview.revisedMotionGap < 3.437);
+    assert.equal(row.motionReview.previousMotionGap, 0.811);
     assert.equal(row.motionReview.comparedFrames, 226);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The panel cuts to a cabinet with a rounded lid, recessed keys, a woven grille and a floor pedal at frame 95. The camera eases into the close-up.");
+    assert.equal(row.motionReview.deliveryFrames, 226);
+    assert.equal(row.motionReview.revisedMotionGap, 2.223);
+    assert.equal(row.note, "Match the panel push before the cut and ease into the cabinet close-up with oversampled keys and smoother materials.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/preset-audition-strip/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 1);
+    assert.equal(row.motionReview.componentPeakFrame, 7);
     assert.equal(row.motionReview.referencePeakFrame, 1);
-    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, '2f04c06cd4deb6f3e538b6d6e6022ae94da98789cbb16ca16232a2d1d145bfe6');
-    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, '5f11ac2c6e146fadddcff68a4c0b6152219ba42e3f6a8f66bde2408730e88cb2');
+    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, '2f15f2d5103e78b1b1c032ce13190d55b0e4f339426f7123976c975fd23c96fa');
+    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, 'e55539d5ca17ff3b2069f1056f5a5257e24ff017cee62a75841fc825ff638465');
     assert.ok(row.motionReview.revisedMotionGap < 2.369);
+    assert.equal(row.motionReview.previousMotionGap, 0.948);
     assert.equal(row.motionReview.comparedFrames, 341);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The six editable presets use the same instrument geometry as the stage shots. Panel dividers cross center at frames 61, 127, 190, 261 and 325.");
+    assert.equal(row.motionReview.deliveryFrames, 341);
+    assert.equal(row.motionReview.revisedMotionGap, 0.825);
+    assert.equal(row.note, "Follow the opening camera push, blend the lit panel backgrounds, and time the three editable captions independently.");
   }
 });
