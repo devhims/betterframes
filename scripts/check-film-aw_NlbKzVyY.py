@@ -9,12 +9,29 @@ def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
     x,y,w,h=cue['rect']
+    if not seq or min(x,y)<0 or min(w,h)<1 or min(seq)<0:
+        raise ValueError('Invalid measurement region or frame')
     crops=[frames[k][y:y+h,x:x+w].astype(float) for k in seq]
     if any(a.shape!=(h,w,3) for a in crops):
         raise ValueError("Invalid measurement rectangle")
     values=[]
     for a in crops:
-        if kind=='greenX':
+        if kind=='contrast':
+            # Measure a known stroke and a nearby clean patch in the composite.
+            # Both rectangles are in absolute delivery pixels.
+            bx,by,bw,bh=cue['paper']
+            if min(bx,by)<0 or min(bw,bh)<1:
+                raise ValueError('Invalid paper sample')
+            paper=frames[seq[len(values)]][by:by+bh,bx:bx+bw]
+            if paper.shape!=(bh,bw,3):
+                raise ValueError('Missing paper sample')
+            def luminance(pixels):
+                rgb=pixels.astype(float)/255
+                linear=np.where(rgb<=.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
+                return float(np.median(linear @ [.2126,.7152,.0722]))
+            l,r=sorted((luminance(a),luminance(paper)))
+            values.append((r+.05)/(l+.05))
+        elif kind=='greenX':
             r,g,b=a.transpose(2,0,1)
             weights=np.maximum(0,g-b-4)*((g-r)>33)
             values.append(x+float(np.average(np.arange(w),weights=weights.sum(0))) if weights.sum() else None)
@@ -64,6 +81,12 @@ def check(cue, frames):
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
         else: raise ValueError(kind)
+    if kind=='contrast':
+        minimum=float(cue['minimum'])
+        if not 1 < minimum <= 21:
+            raise ValueError('Invalid minimum contrast')
+        return dict(name=cue['name'],frames=seq,values=values,minimum=minimum,
+                    status='Pass' if min(values)>=minimum else 'Needs refinement')
     target=cue['target']
     if not len(values)==len(target) or not values: raise ValueError("Missing cue targets")
     passed=all(v is not None and abs(v-t)<=cue['tolerance'] for v,t in zip(values,target))
@@ -202,52 +225,52 @@ if __name__ == '__main__':
   "template-shelf-extraction": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 32",
+      "name": "Reviewed detail at frame 29",
       "frames": [
-        32
+        29
+      ],
+      "rect": [
+        1320,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        189.738
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 72",
+      "frames": [
+        72
+      ],
+      "rect": [
+        1560,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        187.766
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 103",
+      "frames": [
+        103
       ],
       "rect": [
         1800,
-        270,
+        90,
         120,
         90
       ],
       "target": [
-        153.777
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 77",
-      "frames": [
-        77
-      ],
-      "rect": [
-        1680,
-        900,
-        120,
-        90
-      ],
-      "target": [
-        35.093
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 107",
-      "frames": [
-        107
-      ],
-      "rect": [
-        1440,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        237.333
+        126.353
       ],
       "tolerance": 1.2
     }

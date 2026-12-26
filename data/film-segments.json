@@ -2634,7 +2634,7 @@
         "end": 39.0,
         "name": "Template Shelf Extraction",
         "decision": "Built",
-        "note": "Adjusted shelf travel and added category headings. The selected card clears its title as the image expands.",
+        "note": "Adjusted shelf travel and added palette-aware category text and a selection underline. The selected card clears its title as the photo takes over.",
         "preview": "/components/template-shelf-extraction/",
         "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
         "closestMatch": "Thumbnail to Fullscreen Transition",
@@ -2647,8 +2647,8 @@
           "referencePeakFrame": 113,
           "componentPeakFrame": 111,
           "baselineMotionGap": 8.636,
-          "previousMotionGap": 7.064,
-          "revisedMotionGap": 6.959,
+          "previousMotionGap": 6.959,
+          "revisedMotionGap": 6.958,
           "largestMotionGap": 22.7,
           "deliveryFrames": 124
         }

@@ -79,13 +79,13 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 111);
     assert.equal(row.motionReview.referencePeakFrame, 113);
-    assert.equal(media['/component-previews/template-shelf-extraction.mp4'].sha256, '98848abecbcc96023073587a2c91f6b8fc93766447a66df3cdb67ecd36bed6b8');
-    assert.equal(media['/component-previews/template-shelf-extraction.png'].sha256, 'a18fce535c541d16089bbe527b6d25648503966fbf9d198dc9c5474762a0c274');
-    assert.equal(row.motionReview.previousMotionGap, 7.064);
+    assert.equal(media['/component-previews/template-shelf-extraction.mp4'].sha256, '8e34394bdfdba1ddb439740cce546865f0a8e1a38c57b8129d5f5119fd70bce3');
+    assert.equal(media['/component-previews/template-shelf-extraction.png'].sha256, '3db8c72ccefe18c81116ea8cc8cd1f391fdbd24f1693b4437efc2c8deb32b056');
+    assert.equal(row.motionReview.previousMotionGap, 6.959);
     assert.equal(row.motionReview.comparedFrames, 124);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 124);
-    assert.equal(row.motionReview.revisedMotionGap, 6.959);
-    assert.equal(row.note, "Adjusted shelf travel and added category headings. The selected card clears its title as the image expands.");
+    assert.equal(row.motionReview.revisedMotionGap, 6.958);
+    assert.equal(row.note, "Adjusted shelf travel and added palette-aware category text and a selection underline. The selected card clears its title as the photo takes over.");
   }
 });

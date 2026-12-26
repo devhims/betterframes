@@ -33621,10 +33621,10 @@
       "fps": 24,
       "frames": 124,
       "posterFrame": 81,
-      "poster": "https://media.betterframes.dev/component-previews/template-shelf-extraction.a18fce535c541d16089b.png",
+      "poster": "https://media.betterframes.dev/component-previews/template-shelf-extraction.3db8c72ccefe18c81116.png",
       "preview": "/components/template-shelf-extraction/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/template-shelf-extraction.98848abecbcc96023073.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/template-shelf-extraction.8e34394bdfdba1ddb439.mp4",
       "useCases": [
         "Demonstrate dragging a reusable cover out of a template library into an empty storyboard"
       ]
