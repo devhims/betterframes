@@ -48,8 +48,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 158);
     assert.equal(row.motionReview.referencePeakFrame, 163);
-    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, 'a4f83e4a53b3ceafbffb402f546350d648aca18828b3da6b781bf03f2185ff00');
+    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, 'bfd31069afeb32f7949982e550f919c3acde38ad546de7365d4171419952c3ba');
     assert.equal(media['/component-previews/city-route-globe.png'].sha256, 'e5194bcbb9f6723809d05420582cfbbf1d3cf52a42bdd54e42d349e833d8d4ae');
+    assert.equal(row.motionReview.previousMotionGap, 2.892);
+    assert.equal(row.motionReview.comparedFrames, 214);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 426);
+    assert.equal(row.motionReview.revisedMotionGap, 2.892);
+    assert.equal(row.note, "Keep the film move through frame 213, then return the globe to its initial angle over the second half of the loop.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/request-to-prototype-controls/');

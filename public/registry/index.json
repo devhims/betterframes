@@ -33483,12 +33483,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 214,
+      "frames": 426,
       "posterFrame": 147,
       "poster": "https://media.betterframes.dev/component-previews/city-route-globe.e5194bcbb9f6723809d0.png",
       "preview": "/components/city-route-globe/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/city-route-globe.a4f83e4a53b3ceafbffb.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/city-route-globe.bfd31069afeb32f79499.mp4",
       "useCases": [
         "Map a touring exhibition’s city pairs behind an opening title"
       ]

@@ -2570,7 +2570,7 @@
         "end": 13.875,
         "name": "City Route Globe",
         "decision": "Built",
-        "note": "The moving route layer uses projected land samples, curved routes and traveling pulses. It omits the foreground prompt and reverses after the source interval.",
+        "note": "Keep the film move through frame 213, then return the globe to its initial angle over the second half of the loop.",
         "preview": "/components/city-route-globe/",
         "pick": true,
         "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
@@ -2584,9 +2584,10 @@
           "referencePeakFrame": 163,
           "componentPeakFrame": 158,
           "baselineMotionGap": 3.247,
-          "previousMotionGap": 3.188,
+          "previousMotionGap": 2.892,
           "revisedMotionGap": 2.892,
-          "largestMotionGap": 35.5
+          "largestMotionGap": 35.5,
+          "deliveryFrames": 426
         }
       },
       {
