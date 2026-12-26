@@ -96,13 +96,13 @@ test('verified previews use the reviewed encodes and film timing for radial-fila
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 9);
     assert.equal(row.motionReview.referencePeakFrame, 9);
-    assert.equal(media['/component-previews/orbit-timbre-pad.mp4'].sha256, 'b6b1dcabe62d1135f77c0f5047d59c4bff5c921a2d421273593b5bdede94caee');
-    assert.equal(media['/component-previews/orbit-timbre-pad.png'].sha256, '91b15f40024ef111e9d27012cd52e3302289a2d7abf86c4ce7c8ea1b0f27c5af');
-    assert.equal(row.motionReview.previousMotionGap, 0.498);
+    assert.equal(media['/component-previews/orbit-timbre-pad.mp4'].sha256, '5ab3ad32188f71956a76dc2c5e7e88a67cec047aabfb9d9914fce5ff01ce3e09');
+    assert.equal(media['/component-previews/orbit-timbre-pad.png'].sha256, 'a06111e54c1f619052b94bf61f3a622f8a4c12760ba5f2e9b8c112f4ae7d6675');
+    assert.equal(row.motionReview.previousMotionGap, 0.562);
     assert.equal(row.motionReview.comparedFrames, 130);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 130);
-    assert.equal(row.motionReview.revisedMotionGap, 0.562);
-    assert.equal(row.note, "The readout sits below the pad. Branches converge at the base of the editable glow.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.611);
+    assert.equal(row.note, "The tilted pad now grows a connected, porous glow around a bright lower stem. It responds to the handle path and stays visible with a different accent. The opening title has wider tracking.");
   }
 });

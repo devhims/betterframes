@@ -14739,7 +14739,7 @@
     "name": "Orbit Timbre Pad",
     "type": "Two-axis sound control",
     "category": "Product UI & Devices",
-    "description": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function.",
+    "description": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the glow and audition follow the same path.",
     "tags": [
       "two-axis sound control",
       "editable content",
@@ -14776,7 +14776,7 @@
     ],
     "appearance": [
       "XY surface",
-      "Oscilloscope"
+      "Branching glow"
     ],
     "motion": [
       "Trace",

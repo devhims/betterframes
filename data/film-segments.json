@@ -2668,7 +2668,7 @@
         "end": 31.066666666666666,
         "name": "Orbit Timbre Pad",
         "decision": "Built",
-        "note": "The readout sits below the pad. Branches converge at the base of the editable glow.",
+        "note": "The tilted pad now grows a connected, porous glow around a bright lower stem. It responds to the handle path and stays visible with a different accent. The opening title has wider tracking.",
         "preview": "/components/orbit-timbre-pad/",
         "pick": true,
         "editorialUse": "Demonstrate the blend and harmonic brightness of two supplied synthetic voices",
@@ -2682,9 +2682,9 @@
           "referencePeakFrame": 9,
           "componentPeakFrame": 9,
           "baselineMotionGap": 1.472,
-          "previousMotionGap": 0.498,
-          "revisedMotionGap": 0.562,
-          "largestMotionGap": 14.2,
+          "previousMotionGap": 0.562,
+          "revisedMotionGap": 0.611,
+          "largestMotionGap": 23.4,
           "deliveryFrames": 130
         }
       },

@@ -33496,7 +33496,7 @@
       "name": "Orbit Timbre Pad",
       "type": "Two-axis sound control",
       "category": "Product UI & Devices",
-      "description": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the oscilloscope and audition use the same sample function.",
+      "description": "A marker traces an editable path on a two-axis pad. The horizontal control blends two voices, the vertical control changes their overtone level, and the glow and audition follow the same path.",
       "tags": [
         "two-axis sound control",
         "editable content",
@@ -33533,7 +33533,7 @@
       ],
       "appearance": [
         "XY surface",
-        "Oscilloscope"
+        "Branching glow"
       ],
       "motion": [
         "Trace",
@@ -33547,10 +33547,10 @@
       "fps": 30,
       "frames": 130,
       "posterFrame": 69,
-      "poster": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.91b15f40024ef111e9d2.png",
+      "poster": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.a06111e54c1f619052b9.png",
       "preview": "/components/orbit-timbre-pad/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.b6b1dcabe62d1135f77c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/orbit-timbre-pad.5ab3ad32188f71956a76.mp4",
       "useCases": [
         "Demonstrate the blend and harmonic brightness of two supplied synthetic voices"
       ]
