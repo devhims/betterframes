@@ -2599,7 +2599,7 @@
         "end": 19.36,
         "name": "Bézier Letter Pullback",
         "decision": "Built",
-        "note": "The editable curve and tangent now track the close view before the pullback. The final two type styles settle together.",
+        "note": "Restored the last frame of the lead-in over the curve, the handle direction and the cursor after the pullback.",
         "preview": "/components/bezier-letter-pullback/",
         "pick": true,
         "editorialUse": "Demonstrate a vector tangent adjustment and reveal the larger title it belongs to",
@@ -2609,13 +2609,14 @@
           "sourceEndFrame": 483,
           "comparedFrames": 60,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 44,
+          "largestChangeDifferenceFrame": 49,
           "referencePeakFrame": 46,
           "componentPeakFrame": 45,
           "baselineMotionGap": 6.662,
-          "previousMotionGap": 5.366,
-          "revisedMotionGap": 4.974,
-          "largestMotionGap": 26.0
+          "previousMotionGap": 4.974,
+          "revisedMotionGap": 4.526,
+          "largestMotionGap": 26.0,
+          "deliveryFrames": 60
         }
       },
       {
@@ -2646,7 +2647,7 @@
         "end": 33.64,
         "name": "Artboard Word Chase",
         "decision": "Built",
-        "note": "The cursor follows the changing boards, then reaches the project and closing line at frame 111. The script lettering and images are substitutes.",
+        "note": "Adjusted the word scale, ink and camera position across the type chase.",
         "preview": "/components/artboard-word-chase/",
         "pick": true,
         "editorialUse": "Write a short campaign idea across different-sized brand deliverables",
@@ -2660,9 +2661,10 @@
           "referencePeakFrame": 111,
           "componentPeakFrame": 111,
           "baselineMotionGap": 32.763,
-          "previousMotionGap": 25.372,
-          "revisedMotionGap": 13.164,
-          "largestMotionGap": 47.6
+          "previousMotionGap": 13.164,
+          "revisedMotionGap": 13.247,
+          "largestMotionGap": 47.4,
+          "deliveryFrames": 117
         }
       },
       {
@@ -2670,7 +2672,7 @@
         "end": 37.2,
         "name": "Collaborator Artwork Review",
         "decision": "Built",
-        "note": "The artwork and cursor change together on the cuts at frames 28 and 68. The artwork is replaceable.",
+        "note": "Retimed the presentation stack and enlarged the collaborator note so it remains legible on the proof.",
         "preview": "/components/collaborator-artwork-review/",
         "editorialUse": "Show collaborators marking up a graphic, reviewing its packaging and commenting on the proof",
         "closestMatch": "Timecoded Review Comment Pins",
@@ -2679,13 +2681,14 @@
           "sourceEndFrame": 929,
           "comparedFrames": 95,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 28,
+          "largestChangeDifferenceFrame": 73,
           "referencePeakFrame": 28,
-          "componentPeakFrame": 68,
+          "componentPeakFrame": 28,
           "baselineMotionGap": 5.482,
-          "previousMotionGap": 4.05,
-          "revisedMotionGap": 2.432,
-          "largestMotionGap": 16.2
+          "previousMotionGap": 2.432,
+          "revisedMotionGap": 2.306,
+          "largestMotionGap": 16.4,
+          "deliveryFrames": 95
         }
       },
       {
@@ -2700,7 +2703,7 @@
         "end": 41.48,
         "name": "Blank Artboard to Template Wall",
         "decision": "Built",
-        "note": "The blank sheet enters at frame 16 and the template wall at 34. The second headline stays visible through the pullback.",
+        "note": "Compressed the opening type into the artboard cut and retimed the wall title.",
         "preview": "/components/blank-artboard-to-template-wall/",
         "pick": true,
         "editorialUse": "Contrast a blank project with a ready-made library of starting points",
@@ -2710,13 +2713,14 @@
           "sourceEndFrame": 1036,
           "comparedFrames": 71,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 16,
+          "largestChangeDifferenceFrame": 42,
           "referencePeakFrame": 34,
           "componentPeakFrame": 34,
           "baselineMotionGap": 11.598,
-          "previousMotionGap": 10.409,
-          "revisedMotionGap": 7.087,
-          "largestMotionGap": 48.0
+          "previousMotionGap": 7.087,
+          "revisedMotionGap": 6.244,
+          "largestMotionGap": 37.6,
+          "deliveryFrames": 71
         }
       },
       {
