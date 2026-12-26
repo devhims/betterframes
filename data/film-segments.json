@@ -2584,7 +2584,7 @@
         "end": 19.916666666666668,
         "name": "Task Tile to Folder Brief",
         "decision": "Built",
-        "note": "The folder picker sits over the task before the brief opens. The full sentence is visible before the camera moves across it.",
+        "note": "Kept the brief and selected folder inside the frame as the camera follows the pointer to submit.",
         "preview": "/components/task-tile-to-folder-brief/",
         "pick": true,
         "editorialUse": "Scope a museum labeling task to the curator’s working folder",
@@ -2594,13 +2594,14 @@
           "sourceEndFrame": 477,
           "comparedFrames": 272,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 185,
+          "largestChangeDifferenceFrame": 267,
           "referencePeakFrame": 149,
           "componentPeakFrame": 184,
           "baselineMotionGap": 1.872,
-          "previousMotionGap": 1.638,
-          "revisedMotionGap": 1.516,
-          "largestMotionGap": 14.9
+          "previousMotionGap": 1.516,
+          "revisedMotionGap": 1.523,
+          "largestMotionGap": 13.0,
+          "deliveryFrames": 272
         }
       },
       {
@@ -2616,7 +2617,7 @@
         "end": 27.916666666666668,
         "name": "Clarification Row to Choice Card",
         "decision": "Built",
-        "note": "The clarification expands into a choice panel with keyboard numbers legible on the pale keys.",
+        "note": "Made the hover follow the pointer through the expanding choices, including a different selected answer.",
         "preview": "/components/clarification-row-to-choice-card/",
         "pick": true,
         "editorialUse": "Ask an editor to choose how much detail a publication should contain",
@@ -2626,13 +2627,14 @@
           "sourceEndFrame": 669,
           "comparedFrames": 127,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 6,
+          "largestChangeDifferenceFrame": 68,
           "referencePeakFrame": 56,
           "componentPeakFrame": 56,
           "baselineMotionGap": 0.711,
           "previousMotionGap": 0.08,
-          "revisedMotionGap": 0.08,
-          "largestMotionGap": 0.7
+          "revisedMotionGap": 0.171,
+          "largestMotionGap": 2.2,
+          "deliveryFrames": 127
         }
       },
       {
@@ -2648,7 +2650,7 @@
         "end": 45.625,
         "name": "Amend a Running Checklist",
         "decision": "Built",
-        "note": "The third request arrives at frame 225 while the activity indicator turns. The list closes in on the added tasks at frames 322 and 326. The existing task remains in the list.",
+        "note": "Adjusted the first typed message and the arrival of the follow-up requests. The reply wraps using the measured text width.",
         "preview": "/components/amend-a-running-checklist/",
         "pick": true,
         "editorialUse": "Show a translation request extending the existing label-production plan",
@@ -2662,9 +2664,10 @@
           "referencePeakFrame": 359,
           "componentPeakFrame": 324,
           "baselineMotionGap": 0.825,
-          "previousMotionGap": 0.678,
-          "revisedMotionGap": 0.384,
-          "largestMotionGap": 7.9
+          "previousMotionGap": 0.384,
+          "revisedMotionGap": 0.41,
+          "largestMotionGap": 7.9,
+          "deliveryFrames": 360
         }
       },
       {
@@ -2679,7 +2682,7 @@
         "end": 57.375,
         "name": "Source Files to Artifact Shelf",
         "decision": "Built",
-        "note": "The files move from the title through the shelf into the document view. The final zoom and project details follow the chosen item.",
+        "note": "Moved the camera toward the document and enlarged its statistic cards.",
         "preview": "/components/source-files-to-artifact-shelf/",
         "editorialUse": "Carry a generated gallery booklet from the output shelf into a readable document preview",
         "closestMatch": "Folder Search Results",
@@ -2692,9 +2695,10 @@
           "referencePeakFrame": 147,
           "componentPeakFrame": 148,
           "baselineMotionGap": 1.824,
-          "previousMotionGap": 1.567,
-          "revisedMotionGap": 1.362,
-          "largestMotionGap": 29.2
+          "previousMotionGap": 1.362,
+          "revisedMotionGap": 2.134,
+          "largestMotionGap": 29.6,
+          "deliveryFrames": 240
         }
       },
       {
