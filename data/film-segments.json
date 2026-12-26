@@ -2569,8 +2569,8 @@
         "start": 4.041666666666667,
         "end": 12.166666666666666,
         "name": "Daylight Two Color Haze",
-        "decision": "Needs refinement",
-        "note": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap. The preview shows the previous version. Check the new render against film frame 147 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Four light pools follow the exposed background through the cuts at frames 26 and 100. The 195-frame passage reverses for longer edits. Covered regions are inferred.",
         "preview": "/components/daylight-two-color-haze/",
         "editorialUse": "Carry several titles and product controls across a bright, colored field",
         "closestMatch": "Defocused Color Pools",
@@ -2581,11 +2581,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 50,
           "referencePeakFrame": 50,
-          "componentPeakFrame": 50,
+          "componentPeakFrame": 26,
           "baselineMotionGap": 2.903,
           "previousMotionGap": 2.767,
-          "revisedMotionGap": 2.767,
-          "largestMotionGap": 78.0
+          "revisedMotionGap": 2.814,
+          "largestMotionGap": 87.9
         }
       },
       {
@@ -2600,8 +2600,8 @@
         "start": 6.125,
         "end": 8.208333333333334,
         "name": "Split Photo Word to Pill",
-        "decision": "Needs refinement",
-        "note": "Two pieces of a name flank the photograph as the window pulls back. The picture contracts into a pill and the pieces converge into one readable name. The preview shows the previous version. Check the new render against film frame 150 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The paired words change color at frames 22 and 25. The photograph closes into a pill at frame 34. The example uses a different photograph.",
         "preview": "/components/split-photo-word-to-pill/",
         "pick": true,
         "editorialUse": "Introduce a compound name around a hero image and finish on the joined name",
@@ -2611,21 +2611,21 @@
           "sourceEndFrame": 196,
           "comparedFrames": 50,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 3,
+          "largestChangeDifferenceFrame": 2,
           "referencePeakFrame": 2,
           "componentPeakFrame": 2,
           "baselineMotionGap": 4.812,
-          "previousMotionGap": 3.972,
-          "revisedMotionGap": 3.538,
-          "largestMotionGap": 27.8
+          "previousMotionGap": 3.538,
+          "revisedMotionGap": 2.049,
+          "largestMotionGap": 25.1
         }
       },
       {
         "start": 8.208333333333334,
         "end": 12.166666666666666,
         "name": "Stopped Tracks to Continuing Line",
-        "decision": "Needs refinement",
-        "note": "Several tracks stop at individual red end marks. The highlighted line travels past their ends as the view follows it into the final claim. The preview shows the previous version. Check the new render against film frame 229 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The green curve and lower track frame the opening words. The stop lands at frame 32 and the closing phrase completes at 70. The halo and flare are drawn approximations.",
         "preview": "/components/stopped-tracks-to-continuing-line/",
         "pick": true,
         "editorialUse": "Show where several processes stop while one continues",
@@ -2637,11 +2637,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 32,
           "referencePeakFrame": 32,
-          "componentPeakFrame": 57,
+          "componentPeakFrame": 32,
           "baselineMotionGap": 1.466,
-          "previousMotionGap": 0.844,
-          "revisedMotionGap": 0.82,
-          "largestMotionGap": 8.1
+          "previousMotionGap": 0.82,
+          "revisedMotionGap": 0.957,
+          "largestMotionGap": 4.6
         }
       },
       {
@@ -2655,8 +2655,8 @@
         "start": 13.041666666666666,
         "end": 17.166666666666668,
         "name": "Approval Button to Sent Phrase",
-        "decision": "Needs refinement",
-        "note": "A prepared message gives way to the action subject and an approval button. After the pointer presses it, the same subject becomes a completed phrase. The preview shows the previous version. Check the new render against film frame 386 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The request moves to the subject at frame 38. The pointer stays over the action when the response replaces it at frame 75.",
         "preview": "/components/approval-button-to-sent-phrase/",
         "pick": true,
         "editorialUse": "Turn a proposed action into a confirmed outcome after explicit approval",
@@ -2666,21 +2666,21 @@
           "sourceEndFrame": 411,
           "comparedFrames": 99,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 73,
+          "largestChangeDifferenceFrame": 37,
           "referencePeakFrame": 38,
           "componentPeakFrame": 38,
           "baselineMotionGap": 0.799,
-          "previousMotionGap": 0.716,
-          "revisedMotionGap": 0.65,
-          "largestMotionGap": 2.7
+          "previousMotionGap": 0.65,
+          "revisedMotionGap": 0.424,
+          "largestMotionGap": 1.9
         }
       },
       {
         "start": 17.166666666666668,
         "end": 24.083333333333332,
         "name": "Meeting Context to Executed Task",
-        "decision": "Needs refinement",
-        "note": "A typed request receives a meeting context chip. The proposed task appears, gains a check, and is created only after the execution control is pressed. The preview shows the previous version. Check the new render against film frame 431 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The typing caret survives the cut to the small card. The calendar chip, task, subject and confirmation follow the film with editable labels.",
         "preview": "/components/meeting-context-to-executed-task/",
         "editorialUse": "Show how an action from a specific meeting becomes a checked task and a confirmed creation",
         "closestMatch": "Meeting Notes to Workback Plan",
@@ -2689,21 +2689,21 @@
           "sourceEndFrame": 577,
           "comparedFrames": 166,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 19,
+          "largestChangeDifferenceFrame": 17,
           "referencePeakFrame": 19,
-          "componentPeakFrame": 108,
+          "componentPeakFrame": 19,
           "baselineMotionGap": 1.145,
-          "previousMotionGap": 0.792,
-          "revisedMotionGap": 0.768,
-          "largestMotionGap": 12.6
+          "previousMotionGap": 0.768,
+          "revisedMotionGap": 0.714,
+          "largestMotionGap": 7.2
         }
       },
       {
         "start": 24.083333333333332,
         "end": 30.5,
         "name": "Enabled Sources to Briefing Answer",
-        "decision": "Needs refinement",
-        "note": "Connectors are checked in order. After the request, the reply names the materials belonging to the enabled sources. The preview shows the previous version. Check the new render against film frame 651 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Checks appear at frames 9, 24, 28 and 32. The response lights up at 88 and changes to dark text at 96. Connector icons are illustrative.",
         "preview": "/components/enabled-sources-to-briefing-answer/",
         "pick": true,
         "editorialUse": "Demonstrate which enabled inputs support a requested briefing",
@@ -2713,13 +2713,13 @@
           "sourceEndFrame": 731,
           "comparedFrames": 154,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 73,
+          "largestChangeDifferenceFrame": 85,
           "referencePeakFrame": 73,
-          "componentPeakFrame": 51,
+          "componentPeakFrame": 73,
           "baselineMotionGap": 2.169,
-          "previousMotionGap": 2.238,
-          "revisedMotionGap": 1.461,
-          "largestMotionGap": 16.0
+          "previousMotionGap": 1.461,
+          "revisedMotionGap": 1.074,
+          "largestMotionGap": 6.7
         }
       },
       {

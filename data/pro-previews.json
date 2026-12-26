@@ -14738,7 +14738,7 @@
     "name": "Daylight Two Color Haze",
     "type": "Ambient field",
     "category": "Backgrounds",
-    "description": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap.",
+    "description": "Two independently colored regions drift on a light ground. Warm and cool inputs remain distinct as their soft edges overlap. After the last pose, the drift reverses for a seamless 388-frame cycle.",
     "tags": [
       "ambient field",
       "launch film",
