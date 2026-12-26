@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/overhead-instrument-ring.mp4": {
+    "fps": 50.0,
+    "frames": 95,
+    "sha256": "6837d68fe9b3fb0176cd1b0a8c40a2511ae7ce04ba06a81d1f61bab82519c20c",
+    "url": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.6837d68fe9b3fb0176cd.mp4"
+  },
+  "/component-previews/overhead-instrument-ring.png": {
+    "sha256": "65632705bdb20f27989f9422b6e51cd4b60457cbe24325942e9b7707385cace9",
+    "url": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.65632705bdb20f27989f.png"
+  },
+  "/component-previews/preset-audition-strip.mp4": {
+    "fps": 50.0,
+    "frames": 341,
+    "sha256": "b45be7e9c023e73f57407f10558fa11fbe6046020bd641e772135f4ac756e7b2",
+    "url": "https://media.betterframes.dev/component-previews/preset-audition-strip.b45be7e9c023e73f5740.mp4"
+  },
+  "/component-previews/preset-audition-strip.png": {
+    "sha256": "b23144b8de4371f60cf78eebae6b8be6ae4874c120dd9315689e3c8974fd33c3",
+    "url": "https://media.betterframes.dev/component-previews/preset-audition-strip.b23144b8de4371f60cf7.png"
+  },
+  "/component-previews/preset-panel-to-model-turntable.mp4": {
+    "fps": 50.0,
+    "frames": 226,
+    "sha256": "eeec3ae30a9e250617feb41420ffa2c5d3e6c56a522ad7f4ca4182167bb2d329",
+    "url": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.eeec3ae30a9e250617fe.mp4"
+  },
+  "/component-previews/preset-panel-to-model-turntable.png": {
+    "sha256": "339c0819924504e3b6c1b087eb7ec0c7fc654dfeebe47e60513b0ed276c69640",
+    "url": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.339c0819924504e3b6c1.png"
+  },
+  "/component-previews/stage-to-color-collection-grid.mp4": {
+    "fps": 50.0,
+    "frames": 242,
+    "sha256": "2d83b6d0cc3e5e1a35ee646381d8c5a796110b046fd2fdfe74b515b5d9d0cb1c",
+    "url": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.2d83b6d0cc3e5e1a35ee.mp4"
+  },
+  "/component-previews/stage-to-color-collection-grid.png": {
+    "sha256": "89706d287995ee8e1493d566d83b4f31a4a8928186fa780acecb11451abf5d11",
+    "url": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.89706d287995ee8e1493.png"
   }
 }
