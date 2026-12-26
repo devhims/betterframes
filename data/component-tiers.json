@@ -493,5 +493,10 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "mode-chip-to-workspace": "pro",
+  "phrase-fragments-to-word": "pro",
+  "preview-toggle-to-catalog-detail": "pro",
+  "selection-length-rail": "pro",
+  "suggestion-tool-to-note": "pro"
 }
