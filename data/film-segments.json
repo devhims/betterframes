@@ -2703,8 +2703,8 @@
         "start": 41.21666666666667,
         "end": 45.233333333333334,
         "name": "Attack and Decay Caption",
-        "decision": "Needs refinement",
-        "note": "The first letters stretch upward from a fixed baseline. The second phrase gains tracking from the tail and settles back to normal spacing. The preview shows the previous version. Check the new render against film frame 2711 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The leading letters stretch in two waves over a fixed baseline. The caption clears on frames 102–104 and the second phrase opens from its tail. The replacement uses Inter with a crisper exit than the original.",
         "preview": "/components/attack-and-decay-caption/",
         "editorialUse": "Give a percussion lesson two visually distinct captions for onset and release",
         "closestMatch": "Repeating Word Caption",
@@ -2713,13 +2713,13 @@
           "sourceEndFrame": 2713,
           "comparedFrames": 241,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 238,
+          "largestChangeDifferenceFrame": 102,
           "referencePeakFrame": 102,
           "componentPeakFrame": 102,
           "baselineMotionGap": 0.693,
-          "previousMotionGap": 0.604,
-          "revisedMotionGap": 0.599,
-          "largestMotionGap": 4.4
+          "previousMotionGap": 0.599,
+          "revisedMotionGap": 0.541,
+          "largestMotionGap": 3.4
         }
       },
       {
