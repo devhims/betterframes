@@ -2618,7 +2618,7 @@
         "end": 31.433333333333334,
         "name": "Prismatic Study Margins",
         "decision": "Built",
-        "note": "The full 789-frame shot now carries a single green sweep across the left margin from frame 386 through 583. Amber refractions travel independently on the right, then ease back into the loop.",
+        "note": "Separate the leading fold and lower leaf, and derive optical highlights from the supplied palette.",
         "preview": "/components/prismatic-study-margins/",
         "editorialUse": "Carry a lesson title and a high-density worked example against a consistent animated field",
         "closestMatch": "Defocused Color Pools",
@@ -2631,9 +2631,10 @@
           "referencePeakFrame": 59,
           "componentPeakFrame": 781,
           "baselineMotionGap": 0.668,
-          "previousMotionGap": 0.654,
-          "revisedMotionGap": 0.645,
-          "largestMotionGap": 55.3
+          "previousMotionGap": 0.645,
+          "revisedMotionGap": 0.647,
+          "largestMotionGap": 55.3,
+          "deliveryFrames": 789
         }
       },
       {

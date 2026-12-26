@@ -71,13 +71,16 @@ test('verified previews use the reviewed encodes and film timing for tool-choice
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 781);
     assert.equal(row.motionReview.referencePeakFrame, 59);
-    assert.equal(media['/component-previews/prismatic-study-margins.mp4'].sha256, '37fef2d9279390fbe5be5265b47c493b2c67b029c4a0712865ecafa78f599584');
-    assert.equal(media['/component-previews/prismatic-study-margins.png'].sha256, '589945c53e968825314e17b6fa2ec4b7913e765140c845a8e76a68577bf9b8cb');
+    assert.equal(media['/component-previews/prismatic-study-margins.mp4'].sha256, '127f64384cdf421f836c87db0a7286e30ccd0593f54969b806d21958323341b8');
+    assert.equal(media['/component-previews/prismatic-study-margins.png'].sha256, 'dfa01e31ed816082c481b5f0b4373e37011c72d379175f9d5cbcc638d79ad7bd');
     assert.ok(row.motionReview.revisedMotionGap < 0.657);
     assert.ok(row.motionReview.revisedMotionGap < 0.654);
+    assert.equal(row.motionReview.previousMotionGap, 0.645);
     assert.equal(row.motionReview.comparedFrames, 789);
     assert.equal(row.motionReview.loopFrames, 0);
-    assert.equal(row.note, "The full 789-frame shot now carries a single green sweep across the left margin from frame 386 through 583. Amber refractions travel independently on the right, then ease back into the loop.");
+    assert.equal(row.motionReview.deliveryFrames, 789);
+    assert.equal(row.motionReview.revisedMotionGap, 0.647);
+    assert.equal(row.note, "Separate the leading fold and lower leaf, and derive optical highlights from the supplied palette.");
   }
   {
     const row = reviews['XDYilxy1dn8'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/worksheet-to-guided-calculation/');
