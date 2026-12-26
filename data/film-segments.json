@@ -2592,8 +2592,8 @@
         "start": 10.791666666666666,
         "end": 13.875,
         "name": "Product Name Reel and Preview",
-        "decision": "Needs refinement",
-        "note": "Names roll through a fixed reading position. The card beside the reel shows the item occupying that position. The preview shows the previous version. Check the new render against film frame 330 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selected product changes with its preview, with contrast adjusted against the supplied reel background.",
         "preview": "/components/product-name-reel-and-preview/",
         "pick": true,
         "editorialUse": "Browse a collection by name while the active item remains visible",
@@ -2603,12 +2603,12 @@
           "sourceEndFrame": 332,
           "comparedFrames": 74,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 71,
+          "largestChangeDifferenceFrame": 61,
           "referencePeakFrame": 43,
-          "componentPeakFrame": 73,
+          "componentPeakFrame": 60,
           "baselineMotionGap": 1.349,
-          "previousMotionGap": 1.436,
-          "revisedMotionGap": 1.168,
+          "previousMotionGap": 1.168,
+          "revisedMotionGap": 0.992,
           "largestMotionGap": 5.1
         }
       },
@@ -2624,8 +2624,8 @@
         "start": 16.0,
         "end": 19.958333333333332,
         "name": "Release Cards Gather into Cart",
-        "decision": "Needs refinement",
-        "note": "Product cards surround successive statements, then converge on the collection icon. The last statement stays in place once the cards disappear. The preview shows the previous version. Check the new render against film frame 391 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The release cards converge on the cart after the text changes. Replaced heading colors are checked against the supplied surface.",
         "preview": "/components/release-cards-gather-into-cart/",
         "pick": true,
         "editorialUse": "Announce new items arriving in a shared collection",
@@ -2637,11 +2637,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 7,
           "referencePeakFrame": 65,
-          "componentPeakFrame": 59,
+          "componentPeakFrame": 65,
           "baselineMotionGap": 1.922,
-          "previousMotionGap": 1.919,
-          "revisedMotionGap": 1.751,
-          "largestMotionGap": 8.9
+          "previousMotionGap": 1.751,
+          "revisedMotionGap": 1.285,
+          "largestMotionGap": 8.0
         }
       },
       {
@@ -2655,8 +2655,8 @@
         "start": 25.5,
         "end": 30.083333333333332,
         "name": "Completed Periods to Reward Voucher",
-        "decision": "Needs refinement",
-        "note": "Ticks accumulate in a grid, then contract into a voucher whose amount counts up. The tile count, period label, issuer and amount are editable. The preview shows the previous version. Check the new render against film frame 721 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Completed checks collapse into a voucher, with the first catalog rows arriving underneath over frames 106–109.",
         "preview": "/components/completed-periods-to-reward-voucher/",
         "pick": true,
         "editorialUse": "Explain how a fixed number of qualifying periods earns a specified reward",
@@ -2670,17 +2670,17 @@
           "referencePeakFrame": 109,
           "componentPeakFrame": 109,
           "baselineMotionGap": 1.214,
-          "previousMotionGap": 1.252,
-          "revisedMotionGap": 1.106,
-          "largestMotionGap": 30.9
+          "previousMotionGap": 1.106,
+          "revisedMotionGap": 0.552,
+          "largestMotionGap": 12.6
         }
       },
       {
         "start": 30.083333333333332,
         "end": 32.083333333333336,
         "name": "Fixed Voucher over Scrolling Catalog",
-        "decision": "Needs refinement",
-        "note": "The catalog travels behind a stationary voucher. The issuer and balance retain their placement as product photographs and names pass behind them. The preview shows the previous version. Check the new render against film frame 723 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The same editable rows continue rising behind the pinned credit. Labels adapt to the row color.",
         "preview": "/components/fixed-voucher-over-scrolling-catalog/",
         "editorialUse": "Show where a benefit applies while its value stays visible",
         "closestMatch": "Purchase Receipt Stack",
@@ -2689,13 +2689,13 @@
           "sourceEndFrame": 769,
           "comparedFrames": 48,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 1,
+          "largestChangeDifferenceFrame": 2,
           "referencePeakFrame": 2,
-          "componentPeakFrame": 10,
+          "componentPeakFrame": 2,
           "baselineMotionGap": 8.469,
-          "previousMotionGap": 7.846,
-          "revisedMotionGap": 7.843,
-          "largestMotionGap": 42.2
+          "previousMotionGap": 7.843,
+          "revisedMotionGap": 3.587,
+          "largestMotionGap": 23.4
         }
       },
       {
@@ -2710,8 +2710,8 @@
         "start": 34.958333333333336,
         "end": 45.5,
         "name": "Tool Purchase Pause and Credit",
-        "decision": "Needs refinement",
-        "note": "The pointer picks a marked item in the rail. Its selected color stays through the pause and the subsequent voucher balances. The preview shows the previous version. Check the new render against film frame 1045 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The purchase strip pauses with the selected tool before showing its credit. The heading stays readable during dimming.",
         "preview": "/components/tool-purchase-pause-and-credit/",
         "pick": true,
         "editorialUse": "Carry an individually selected item through a pause and an accumulating benefit",
@@ -2725,9 +2725,9 @@
           "referencePeakFrame": 135,
           "componentPeakFrame": 135,
           "baselineMotionGap": 1.383,
-          "previousMotionGap": 1.492,
-          "revisedMotionGap": 1.07,
-          "largestMotionGap": 6.5
+          "previousMotionGap": 1.07,
+          "revisedMotionGap": 0.675,
+          "largestMotionGap": 6.3
         }
       },
       {
