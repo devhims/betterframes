@@ -2616,7 +2616,7 @@
         "end": 27.916666666666668,
         "name": "Clarification Row to Choice Card",
         "decision": "Built",
-        "note": "The floating question expands to reveal the options in stages. The pointer highlights four rows before settling on the selected answer. The type and cursor glow are approximate.",
+        "note": "The clarification expands into a choice panel with keyboard numbers legible on the pale keys.",
         "preview": "/components/clarification-row-to-choice-card/",
         "pick": true,
         "editorialUse": "Ask an editor to choose how much detail a publication should contain",
@@ -2630,7 +2630,7 @@
           "referencePeakFrame": 56,
           "componentPeakFrame": 56,
           "baselineMotionGap": 0.711,
-          "previousMotionGap": 0.373,
+          "previousMotionGap": 0.08,
           "revisedMotionGap": 0.08,
           "largestMotionGap": 0.7
         }
@@ -2648,7 +2648,7 @@
         "end": 45.625,
         "name": "Amend a Running Checklist",
         "decision": "Built",
-        "note": "The checklist keeps its existing rows while new instructions arrive. The view moves in for the closing checklist detail.",
+        "note": "The interruption arrives while the task is in progress. The activity mark adjusts to the chosen surface color.",
         "preview": "/components/amend-a-running-checklist/",
         "pick": true,
         "editorialUse": "Show a translation request extending the existing label-production plan",
@@ -2662,7 +2662,7 @@
           "referencePeakFrame": 359,
           "componentPeakFrame": 329,
           "baselineMotionGap": 0.825,
-          "previousMotionGap": 0.611,
+          "previousMotionGap": 0.678,
           "revisedMotionGap": 0.678,
           "largestMotionGap": 10.0
         }

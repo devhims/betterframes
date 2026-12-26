@@ -48,8 +48,9 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 56);
     assert.equal(row.motionReview.referencePeakFrame, 56);
-    assert.equal(media['/component-previews/clarification-row-to-choice-card.mp4'].sha256, '18042725bd0a9f607cb95c9aeb088f62eafda001d4a090a5a7cc624f61fa5796');
-    assert.equal(media['/component-previews/clarification-row-to-choice-card.png'].sha256, '27dfdb56282c436524f8f34e6eba06f78e6d12a9fd1f06494a16369bd3c084f1');
+    assert.equal(media['/component-previews/clarification-row-to-choice-card.mp4'].sha256, '6954f3cd5ebeca95cae9e3f4e4342f017790316123a2e3371a3a4dfdbc60fa2d');
+    assert.equal(media['/component-previews/clarification-row-to-choice-card.png'].sha256, '1f66b24326c64e8f1f0a258395c424d7a43ab3958af5bdc2dffa8710c4862675');
+    assert.equal(row.note, "The clarification expands into a choice panel with keyboard numbers legible on the pale keys.");
   }
 });
 
@@ -71,6 +72,7 @@ test('verified previews use the reviewed encodes and film timing for task-tile-t
     assert.equal(row.motionReview.referencePeakFrame, 359);
     assert.equal(media['/component-previews/amend-a-running-checklist.mp4'].sha256, 'f1ca4abcc123196a7b46ca25d130518d0ca87525833ad1361366e0ef3e46f309');
     assert.equal(media['/component-previews/amend-a-running-checklist.png'].sha256, '1ff409522a5bdb88645c4f5a82988c7f5820c5ae2e36d1679252ba8e643ddcaa');
+    assert.equal(row.note, "The interruption arrives while the task is in progress. The activity mark adjusts to the chosen surface color.");
   }
   {
     const row = reviews['UAmKyyZ-b9E'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/source-files-to-artifact-shelf/');
