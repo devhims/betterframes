@@ -2553,5 +2553,180 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "_NdM9YzpmQc": {
+    "fps": 23.976023976023978,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.2929583333333332,
+        "name": "Publisher and product introduction",
+        "decision": "Skip",
+        "note": "The typography identifies the publisher and editor on the first photo."
+      },
+      {
+        "start": 1.2929583333333332,
+        "end": 13.680333333333332,
+        "name": "Two Pin Photo Relight",
+        "decision": "Built",
+        "note": "Coupled the second pin to the light and pointer through the drag, and retimed the color picker and pullback.",
+        "preview": "/components/two-pin-photo-relight/",
+        "pick": true,
+        "editorialUse": "Demonstrate warm foreground and cool rim lighting on a landscape",
+        "closestMatch": "Photo Choice to Exposure",
+        "motionReview": {
+          "sourceStartFrame": 31,
+          "sourceEndFrame": 327,
+          "comparedFrames": 297,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 22,
+          "referencePeakFrame": 23,
+          "componentPeakFrame": 23,
+          "baselineMotionGap": 2.825,
+          "previousMotionGap": 2.006,
+          "revisedMotionGap": 1.821,
+          "largestMotionGap": 19.1,
+          "deliveryFrames": 297
+        }
+      },
+      {
+        "start": 13.680333333333332,
+        "end": 13.847166666666666,
+        "name": "Photo rises into the next demo",
+        "decision": "Reuse",
+        "note": "Stacked Panel Reveal can introduce the next photograph from the lower edge.",
+        "preview": "/components/stacked-panel-reveal/"
+      },
+      {
+        "start": 13.847166666666666,
+        "end": 19.728041666666666,
+        "name": "Scrubbed Photo Comparison",
+        "decision": "Built",
+        "note": "Used the same full-frame cover crop on both photos, removed the stretched border strips and outlined the divider.",
+        "preview": "/components/scrubbed-photo-comparison/",
+        "pick": true,
+        "editorialUse": "Compare two editorial looks for a travel guide cover",
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 332,
+          "sourceEndFrame": 472,
+          "comparedFrames": 141,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 138,
+          "referencePeakFrame": 140,
+          "componentPeakFrame": 139,
+          "baselineMotionGap": 3.029,
+          "previousMotionGap": 1.846,
+          "revisedMotionGap": 1.378,
+          "largestMotionGap": 17.1,
+          "deliveryFrames": 141
+        }
+      },
+      {
+        "start": 19.728041666666666,
+        "end": 19.76975,
+        "name": "Image cut",
+        "decision": "Skip",
+        "note": "A hard cut switches subjects."
+      },
+      {
+        "start": 19.76975,
+        "end": 27.81945833333333,
+        "name": "Prompt to Restyle Strength",
+        "decision": "Built",
+        "note": "Opened the composer sooner, separated the lighting and night treatment, moved the slider earlier and held the crop.",
+        "preview": "/components/prompt-to-restyle-strength/",
+        "editorialUse": "Show how strongly a treatment changes a photo used for a destination campaign",
+        "closestMatch": "Image Variation Request",
+        "motionReview": {
+          "sourceStartFrame": 474,
+          "sourceEndFrame": 666,
+          "comparedFrames": 193,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 184,
+          "referencePeakFrame": 192,
+          "componentPeakFrame": 186,
+          "baselineMotionGap": 1.763,
+          "previousMotionGap": 1.569,
+          "revisedMotionGap": 1.99,
+          "largestMotionGap": 12.4,
+          "deliveryFrames": 193
+        }
+      },
+      {
+        "start": 27.81945833333333,
+        "end": 27.902874999999998,
+        "name": "Switch to still life",
+        "decision": "Skip",
+        "note": "The result yields to the next image on the following cut."
+      },
+      {
+        "start": 27.902874999999998,
+        "end": 38.58020833333333,
+        "name": "Brush Away Related Elements",
+        "decision": "Built",
+        "note": "Kept the photograph beyond the edge during the close-up, extended the stem masks and cleared the selected objects at frame 217.",
+        "preview": "/components/brush-away-related-elements/",
+        "pick": true,
+        "editorialUse": "Clean props and their reflections from a tabletop product shot",
+        "closestMatch": "Photo Choice to Exposure",
+        "motionReview": {
+          "sourceStartFrame": 669,
+          "sourceEndFrame": 924,
+          "comparedFrames": 256,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 96,
+          "referencePeakFrame": 95,
+          "componentPeakFrame": 95,
+          "baselineMotionGap": 5.086,
+          "previousMotionGap": 2.652,
+          "revisedMotionGap": 2.426,
+          "largestMotionGap": 26.1,
+          "deliveryFrames": 256
+        }
+      },
+      {
+        "start": 38.58020833333333,
+        "end": 38.663624999999996,
+        "name": "Rise into the portrait",
+        "decision": "Reuse",
+        "note": "Stacked Panel Reveal carries the incoming portrait above the outgoing still life.",
+        "preview": "/components/stacked-panel-reveal/"
+      },
+      {
+        "start": 38.663624999999996,
+        "end": 50.30025,
+        "name": "Assisted Edit to Layer Stack",
+        "decision": "Built",
+        "note": "Dragged the adjustment layer with the pointer, timed the color change to the drop and restored the full-frame exit.",
+        "preview": "/components/assisted-edit-to-layer-stack/",
+        "pick": true,
+        "editorialUse": "Show a generated fashion treatment remaining editable under a separate color layer",
+        "closestMatch": "Three Canvas Edit Inspector",
+        "motionReview": {
+          "sourceStartFrame": 927,
+          "sourceEndFrame": 1205,
+          "comparedFrames": 279,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 5,
+          "referencePeakFrame": 1,
+          "componentPeakFrame": 5,
+          "baselineMotionGap": 2.033,
+          "previousMotionGap": 1.545,
+          "revisedMotionGap": 1.54,
+          "largestMotionGap": 18.4,
+          "deliveryFrames": 279
+        }
+      },
+      {
+        "start": 50.30025,
+        "end": 53.09470833333333,
+        "name": "Brand signature",
+        "decision": "Skip",
+        "note": "The closing red field and publisher mark finish the film."
+      }
+    ],
+    "objective": "Show image makers how to adjust a specific part of a photograph and inspect what changed.",
+    "editorialPattern": "Use a visible control to isolate the change, compare before and after, then reveal the editable layers."
   }
 }
