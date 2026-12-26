@@ -14803,7 +14803,7 @@
     "name": "Photo Swarm to Falling Slivers",
     "type": "Photo transition",
     "category": "Transitions & Effects",
-    "description": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover the destination.",
+    "description": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover a supplied destination or the base color.",
     "tags": [
       "photo transition",
       "editable content",

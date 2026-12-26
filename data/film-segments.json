@@ -2569,8 +2569,8 @@
         "start": 1.44,
         "end": 6.52,
         "name": "Photo Swarm to Falling Slivers",
-        "decision": "Needs refinement",
-        "note": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover the destination. The preview shows the previous version. Check the new render against film frame 153 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Photo tiles gather, stretch into wider vertical strips and disperse. The preview uses a higher bitrate to preserve detail in the swarm.",
         "preview": "/components/photo-swarm-to-falling-slivers/",
         "pick": true,
         "editorialUse": "Turn a collection of survey locations into one destination image",
@@ -2580,13 +2580,13 @@
           "sourceEndFrame": 162,
           "comparedFrames": 127,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 117,
+          "largestChangeDifferenceFrame": 111,
           "referencePeakFrame": 117,
-          "componentPeakFrame": 110,
+          "componentPeakFrame": 120,
           "baselineMotionGap": 47.258,
-          "previousMotionGap": 45.429,
-          "revisedMotionGap": 44.476,
-          "largestMotionGap": 95.8
+          "previousMotionGap": 44.476,
+          "revisedMotionGap": 22.863,
+          "largestMotionGap": 70.8
         }
       },
       {
@@ -2601,8 +2601,8 @@
         "start": 14.12,
         "end": 22.84,
         "name": "Instrument Digits to Live Readings",
-        "decision": "Needs refinement",
-        "note": "A block-digit clock changes value and ink while the device comes closer. Compact status labels replace the clock in the same face. The preview shows the previous version. Check the new render against film frame 449 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The digit positions and device move now align before the live readings take over.",
         "preview": "/components/instrument-digits-to-live-readings/",
         "pick": true,
         "editorialUse": "Turn a digital instrument face into several labeled readings",
@@ -2614,19 +2614,19 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 96,
           "referencePeakFrame": 28,
-          "componentPeakFrame": 217,
+          "componentPeakFrame": 28,
           "baselineMotionGap": 0.893,
-          "previousMotionGap": 1.012,
-          "revisedMotionGap": 0.641,
-          "largestMotionGap": 8.4
+          "previousMotionGap": 0.641,
+          "revisedMotionGap": 0.579,
+          "largestMotionGap": 7.1
         }
       },
       {
         "start": 22.84,
         "end": 30.6,
         "name": "Widget Layers to Device Face",
-        "decision": "Needs refinement",
-        "note": "The device tilts into an oblique view. Readouts and controls lift to different heights over the photo plate, then return to their matching slots as the device faces forward. The preview shows the previous version. Check the new render against film frame 592 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The separated widgets and device face move on different depth planes before the landing.",
         "preview": "/components/widget-layers-to-device-face/",
         "pick": true,
         "editorialUse": "Separate the image, readouts and controls of a device before showing their assembled arrangement",
@@ -2636,21 +2636,21 @@
           "sourceEndFrame": 764,
           "comparedFrames": 194,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 21,
+          "largestChangeDifferenceFrame": 30,
           "referencePeakFrame": 29,
-          "componentPeakFrame": 18,
+          "componentPeakFrame": 26,
           "baselineMotionGap": 2.429,
-          "previousMotionGap": 2.247,
-          "revisedMotionGap": 2.005,
-          "largestMotionGap": 8.6
+          "previousMotionGap": 2.005,
+          "revisedMotionGap": 1.331,
+          "largestMotionGap": 9.1
         }
       },
       {
         "start": 24.64,
         "end": 44.0,
         "name": "Pastel Contour Wash",
-        "decision": "Needs refinement",
-        "note": "Bent color contours cross and fold into one another behind the product. Two color inputs control the field, with a closed cycle for longer edits. The preview shows the previous version. Check the new render against film frame 934 and its neighbors before release.",
+        "decision": "Built",
+        "note": "A cool opening bends through a warm passage into a pastel field and returns to the opening for a continuous loop.",
         "preview": "/components/pastel-contour-wash/",
         "editorialUse": "Keep an editable flowing color surface behind several device or gallery cuts",
         "closestMatch": "Defocused Color Pools",
@@ -2661,11 +2661,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 318,
           "referencePeakFrame": 318,
-          "componentPeakFrame": 163,
+          "componentPeakFrame": 25,
           "baselineMotionGap": 2.176,
           "previousMotionGap": 2.154,
-          "revisedMotionGap": 2.154,
-          "largestMotionGap": 15.6
+          "revisedMotionGap": 1.888,
+          "largestMotionGap": 15.3
         }
       },
       {
@@ -2696,8 +2696,8 @@
         "start": 50.0,
         "end": 56.08,
         "name": "Spoken Fragments to Clean Note",
-        "decision": "Needs refinement",
-        "note": "Short spoken fragments accumulate over a keyboard. Retained phrases are joined into a single note while explicitly marked hesitations drop out. The preview shows the previous version. Check the new render against film frame 1382 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The editable fragments consolidate above the keyboard and hand off to the compact note.",
         "preview": "/components/spoken-fragments-to-clean-note/",
         "pick": true,
         "editorialUse": "Show a note taking shape from spoken phrases with hesitations removed",
@@ -2707,13 +2707,13 @@
           "sourceEndFrame": 1401,
           "comparedFrames": 152,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 132,
+          "largestChangeDifferenceFrame": 133,
           "referencePeakFrame": 134,
-          "componentPeakFrame": 133,
+          "componentPeakFrame": 135,
           "baselineMotionGap": 0.478,
-          "previousMotionGap": 1.244,
-          "revisedMotionGap": 0.465,
-          "largestMotionGap": 7.4
+          "previousMotionGap": 0.465,
+          "revisedMotionGap": 0.277,
+          "largestMotionGap": 1.9
         }
       },
       {

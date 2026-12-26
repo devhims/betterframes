@@ -33483,10 +33483,10 @@
       "fps": 25,
       "frames": 218,
       "posterFrame": 112,
-      "poster": "https://media.betterframes.dev/component-previews/instrument-digits-to-live-readings.9c8a3994a51cd5ff6a64.png",
+      "poster": "https://media.betterframes.dev/component-previews/instrument-digits-to-live-readings.4fb82fc8affe7c664103.png",
       "preview": "/components/instrument-digits-to-live-readings/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/instrument-digits-to-live-readings.803f4e14ae27424011ef.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/instrument-digits-to-live-readings.50755bbb2f3586aaae29.mp4",
       "useCases": [
         "Turn a digital instrument face into several labeled readings"
       ]
@@ -33547,10 +33547,10 @@
       "fps": 25,
       "frames": 484,
       "posterFrame": 224,
-      "poster": "https://media.betterframes.dev/component-previews/pastel-contour-wash.7c1560f5cf9fc343473b.png",
+      "poster": "https://media.betterframes.dev/component-previews/pastel-contour-wash.bbb872350a833e2679db.png",
       "preview": "/components/pastel-contour-wash/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pastel-contour-wash.c1fbdcf742f21ae53f25.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pastel-contour-wash.86a717794f8e4792ad6a.mp4",
       "useCases": [
         "Keep an editable flowing color surface behind several device or gallery cuts"
       ]
@@ -33560,7 +33560,7 @@
       "name": "Photo Swarm to Falling Slivers",
       "type": "Photo transition",
       "category": "Transitions & Effects",
-      "description": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover the destination.",
+      "description": "Scattered photographs multiply until the grid fills the frame. The tiles narrow into strips that travel out in alternate directions to uncover a supplied destination or the base color.",
       "tags": [
         "photo transition",
         "editable content",
@@ -33612,10 +33612,10 @@
       "fps": 25,
       "frames": 127,
       "posterFrame": 65,
-      "poster": "https://media.betterframes.dev/component-previews/photo-swarm-to-falling-slivers.0ec0b74eba7f1e5c52f8.png",
+      "poster": "https://media.betterframes.dev/component-previews/photo-swarm-to-falling-slivers.f2584a63f7eb7957179b.png",
       "preview": "/components/photo-swarm-to-falling-slivers/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/photo-swarm-to-falling-slivers.879aedb61de937e10be3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/photo-swarm-to-falling-slivers.77edf0bcd8add6ed317a.mp4",
       "useCases": [
         "Turn a collection of survey locations into one destination image"
       ]
@@ -33676,10 +33676,10 @@
       "fps": 25,
       "frames": 152,
       "posterFrame": 117,
-      "poster": "https://media.betterframes.dev/component-previews/spoken-fragments-to-clean-note.dc83a46c7870b8f2bc78.png",
+      "poster": "https://media.betterframes.dev/component-previews/spoken-fragments-to-clean-note.2900fa52d07efe6ff4f9.png",
       "preview": "/components/spoken-fragments-to-clean-note/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/spoken-fragments-to-clean-note.5048ad7c2122bf3d6ddb.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/spoken-fragments-to-clean-note.a7d79f74857e18c30b78.mp4",
       "useCases": [
         "Show a note taking shape from spoken phrases with hesitations removed"
       ]
@@ -33741,10 +33741,10 @@
       "fps": 25,
       "frames": 194,
       "posterFrame": 105,
-      "poster": "https://media.betterframes.dev/component-previews/widget-layers-to-device-face.1338110fd0e398de9dd5.png",
+      "poster": "https://media.betterframes.dev/component-previews/widget-layers-to-device-face.fb5b53541ffd670cccc5.png",
       "preview": "/components/widget-layers-to-device-face/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/widget-layers-to-device-face.b9b95dbeafb3cb8f1fca.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/widget-layers-to-device-face.6fe512ae570987b1c26b.mp4",
       "useCases": [
         "Separate the image, readouts and controls of a device before showing their assembled arrangement"
       ]
