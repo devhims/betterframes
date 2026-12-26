@@ -12964,5 +12964,55 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/assumptions-to-scenario-lines.mp4": {
+    "fps": 30.0,
+    "frames": 130,
+    "sha256": "b04ed3d1105aa3625c08a4231cdef160fcf1088e2a07c6d1b9bda67e1ab16f49",
+    "url": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.b04ed3d1105aa3625c08.mp4"
+  },
+  "/component-previews/assumptions-to-scenario-lines.png": {
+    "sha256": "d08d5e85a32838452a2141df8fae6d98c29b681566250ab8e2702c472be5bcd4",
+    "url": "https://media.betterframes.dev/component-previews/assumptions-to-scenario-lines.d08d5e85a32838452a21.png"
+  },
+  "/component-previews/choice-list-to-unified-mode.mp4": {
+    "fps": 30.0,
+    "frames": 174,
+    "sha256": "58fb8e246e846bc07322fb5f031cca560968518591c5a35dcbb36e649ac16b10",
+    "url": "https://media.betterframes.dev/component-previews/choice-list-to-unified-mode.58fb8e246e846bc07322.mp4"
+  },
+  "/component-previews/choice-list-to-unified-mode.png": {
+    "sha256": "97bca1edfa15ed8433b3fc3f93a68ab4ff4698b1ab385606c397b9f1a23ff97e",
+    "url": "https://media.betterframes.dev/component-previews/choice-list-to-unified-mode.97bca1edfa15ed8433b3.png"
+  },
+  "/component-previews/message-color-cycle-and-reply.mp4": {
+    "fps": 30.0,
+    "frames": 115,
+    "sha256": "1c2c69ae1bf9c88a1aad0ffad6092883904cecde4f3019e1beff05918bfb4859",
+    "url": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.1c2c69ae1bf9c88a1aad.mp4"
+  },
+  "/component-previews/message-color-cycle-and-reply.png": {
+    "sha256": "92e3fae1c5242dcd344ad4008461ff8add914bc12a150a353f2956620b3d1698",
+    "url": "https://media.betterframes.dev/component-previews/message-color-cycle-and-reply.92e3fae1c5242dcd344a.png"
+  },
+  "/component-previews/selected-sentence-to-follow-up.mp4": {
+    "fps": 30.0,
+    "frames": 144,
+    "sha256": "05047ff8435b08ecfbd15ab590ac80bbe9e8827dd355fe92a05d7584e5b59b86",
+    "url": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.05047ff8435b08ecfbd1.mp4"
+  },
+  "/component-previews/selected-sentence-to-follow-up.png": {
+    "sha256": "9724872b41f9cabf2e92990319a17c26488642f78731a646f85c2de477f6de36",
+    "url": "https://media.betterframes.dev/component-previews/selected-sentence-to-follow-up.9724872b41f9cabf2e92.png"
+  },
+  "/component-previews/traveling-highlight-status-phrases.mp4": {
+    "fps": 30.0,
+    "frames": 137,
+    "sha256": "63d8fb5ca7b7d6dd77d7546dd18c4c5c1830e20e9d82c89dfa8aa81eb876776e",
+    "url": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.63d8fb5ca7b7d6dd77d7.mp4"
+  },
+  "/component-previews/traveling-highlight-status-phrases.png": {
+    "sha256": "b908e99014356ae1bd05d66aba309103b4b82734803288af56be94072c4ceca4",
+    "url": "https://media.betterframes.dev/component-previews/traveling-highlight-status-phrases.b908e99014356ae1bd05.png"
   }
 }
