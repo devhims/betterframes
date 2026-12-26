@@ -493,5 +493,10 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "capture-pulse-to-saved-poster": "pro",
+  "completed-reminder-to-next-due": "pro",
+  "hold-to-record-a-field-memo": "pro",
+  "saved-capture-to-named-collection": "pro",
+  "saved-poster-to-event-checklist": "pro"
 }
