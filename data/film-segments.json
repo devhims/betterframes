@@ -2553,5 +2553,201 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "pAzJPmsWgKU": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 3.1666666666666665,
+        "name": "Second memory title",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the successive centered lines.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 3.1666666666666665,
+        "end": 10.2,
+        "name": "Home note field detaches and fills",
+        "decision": "Reuse",
+        "note": "Prompt Submit Confirmation supplies the short note entry. Scale the field as the phone leaves.",
+        "preview": "/components/prompt-submit-confirmation/"
+      },
+      {
+        "start": 10.2,
+        "end": 13.0,
+        "name": "Three kinds of material",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the short copy sequence.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 13.0,
+        "end": 21.8,
+        "name": "Capture Pulse to Saved Poster",
+        "decision": "Built",
+        "note": "The poster title and venue stay inside the tightening camera mask through the shutter transition.",
+        "preview": "/components/capture-pulse-to-saved-poster/",
+        "pick": true,
+        "editorialUse": "Capture a botanical event announcement and retain the same artwork on its saved card",
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 390,
+          "sourceEndFrame": 653,
+          "comparedFrames": 264,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 4,
+          "referencePeakFrame": 4,
+          "componentPeakFrame": 4,
+          "baselineMotionGap": 5.032,
+          "previousMotionGap": 2.148,
+          "revisedMotionGap": 2.169,
+          "largestMotionGap": 23.6
+        }
+      },
+      {
+        "start": 21.8,
+        "end": 23.6,
+        "name": "Capture on-screen content",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the connecting title.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 23.6,
+        "end": 30.133333333333333,
+        "name": "Saved Capture to Named Collection",
+        "decision": "Built",
+        "note": "The capture contracts into the collection control. The collection name stays editable through the final contraction.",
+        "preview": "/components/saved-capture-to-named-collection/",
+        "pick": true,
+        "editorialUse": "File a captured poster into a user-selected collection",
+        "closestMatch": "Mention Picker to Send",
+        "motionReview": {
+          "sourceStartFrame": 708,
+          "sourceEndFrame": 903,
+          "comparedFrames": 196,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 24,
+          "referencePeakFrame": 123,
+          "componentPeakFrame": 120,
+          "baselineMotionGap": 4.871,
+          "previousMotionGap": 3.621,
+          "revisedMotionGap": 2.601,
+          "largestMotionGap": 26.4
+        }
+      },
+      {
+        "start": 30.133333333333333,
+        "end": 45.166666666666664,
+        "name": "Hold to Record a Field Memo",
+        "decision": "Built",
+        "note": "The recording control follows the phone transition at frame 150, then moves from the active recording into the saved memo.",
+        "preview": "/components/hold-to-record-a-field-memo/",
+        "editorialUse": "Record a named field observation over the current workspace and return the memo there",
+        "closestMatch": "Call Label to Voice Waveform",
+        "motionReview": {
+          "sourceStartFrame": 904,
+          "sourceEndFrame": 1354,
+          "comparedFrames": 451,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 182,
+          "referencePeakFrame": 150,
+          "componentPeakFrame": 150,
+          "baselineMotionGap": 1.813,
+          "previousMotionGap": 1.759,
+          "revisedMotionGap": 0.846,
+          "largestMotionGap": 12.5
+        }
+      },
+      {
+        "start": 45.166666666666664,
+        "end": 51.333333333333336,
+        "name": "Capture another image and add a note",
+        "decision": "Reuse",
+        "note": "Saved Capture to Named Collection supplies the note field. Capture Pulse to Saved Poster supplies the photo handoff.",
+        "preview": "/components/saved-capture-to-named-collection/"
+      },
+      {
+        "start": 51.333333333333336,
+        "end": 56.333333333333336,
+        "name": "Double press and return to the saved space",
+        "decision": "Reuse",
+        "note": "Hold to Record a Field Memo supplies the gesture treatment with a shorter pulse. The original device navigation is a separate capture.",
+        "preview": "/components/hold-to-record-a-field-memo/"
+      },
+      {
+        "start": 56.333333333333336,
+        "end": 63.5,
+        "name": "A collection assembles around one summary",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal supplies the heading. Image Gallery Focus supplies the collection thumbnail layout.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 63.5,
+        "end": 70.33333333333333,
+        "name": "Saved Poster to Event Checklist",
+        "decision": "Built",
+        "note": "The selected poster carries into the event detail and checklist. The selected artwork and event data can be replaced.",
+        "preview": "/components/saved-poster-to-event-checklist/",
+        "pick": true,
+        "editorialUse": "Open an event from a collection and show the tasks that belong to that event",
+        "closestMatch": "Image Gallery Focus",
+        "motionReview": {
+          "sourceStartFrame": 1905,
+          "sourceEndFrame": 2109,
+          "comparedFrames": 205,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 153,
+          "referencePeakFrame": 98,
+          "componentPeakFrame": 99,
+          "baselineMotionGap": 0.518,
+          "previousMotionGap": 0.445,
+          "revisedMotionGap": 0.309,
+          "largestMotionGap": 4.5
+        }
+      },
+      {
+        "start": 70.33333333333333,
+        "end": 74.7,
+        "name": "Collection image grid opens and scrolls",
+        "decision": "Reuse",
+        "note": "Image Gallery Focus supplies the collection of images. Set the offset to cover the scrolling detail.",
+        "preview": "/components/image-gallery-focus/"
+      },
+      {
+        "start": 74.7,
+        "end": 79.5,
+        "name": "Completed Reminder to Next Due",
+        "decision": "Built",
+        "note": "The device pushes into the reminder at frame 17. Completing it moves the next due item into place.",
+        "preview": "/components/completed-reminder-to-next-due/",
+        "editorialUse": "Check a reminder and see the next scheduled item advance into the priority position",
+        "closestMatch": "Phased Task Checklist",
+        "motionReview": {
+          "sourceStartFrame": 2241,
+          "sourceEndFrame": 2384,
+          "comparedFrames": 144,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 17,
+          "referencePeakFrame": 17,
+          "componentPeakFrame": 17,
+          "baselineMotionGap": 3.326,
+          "previousMotionGap": 3.032,
+          "revisedMotionGap": 0.927,
+          "largestMotionGap": 14.6
+        }
+      },
+      {
+        "start": 79.5,
+        "end": 86.33333333333333,
+        "name": "Device availability and manufacturer signature",
+        "decision": "Skip",
+        "note": "The ending identifies specific devices and the publisher."
+      }
+    ],
+    "objective": "Show how a passing thought or saved image becomes something a phone owner can find and act on.",
+    "editorialPattern": "Keep the saved object recognizable from the capture pulse through filing and the next action."
   }
 }
