@@ -33426,6 +33426,337 @@
       "useCases": [
         "Turn a successful verification into a brand sign-off"
       ]
+    },
+    {
+      "id": "distributed-ripple-backdrop",
+      "name": "Distributed Ripple Backdrop",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "Small rings grow in loose clusters at different positions around a quiet center. Their irregular contours and staggered fading leave space for a line of copy.",
+      "tags": [
+        "ripples",
+        "sound field",
+        "scattered rings",
+        "negative space",
+        "pro"
+      ],
+      "source": {
+        "id": "bmGrygTAjH0",
+        "film": "Opera Air Features - Discover the Mindful Browser.",
+        "creator": "Opera",
+        "page": "/films/bmGrygTAjH0/",
+        "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+        "startFrame": 562,
+        "endFrame": 657,
+        "startSeconds": 23.416666666666668,
+        "endSeconds": 27.416666666666668,
+        "title": "Opera Air Features - Discover the Mindful Browser.",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "bmGrygTAjH0",
+          "film": "Opera Air Features - Discover the Mindful Browser.",
+          "creator": "Opera",
+          "page": "/films/bmGrygTAjH0/",
+          "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+          "startFrame": 562,
+          "endFrame": 657,
+          "startSeconds": 23.416666666666668,
+          "endSeconds": 27.416666666666668,
+          "title": "Opera Air Features - Discover the Mindful Browser.",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Fine lines",
+        "Pastel"
+      ],
+      "motion": [
+        "Ripple"
+      ],
+      "roles": [
+        "Background",
+        "Title"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 96,
+      "posterFrame": 53,
+      "poster": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.d5cc8779869ce962b30d.png",
+      "preview": "/components/distributed-ripple-backdrop/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.7b20b40d8907b8f6aafb.mp4",
+      "useCases": [
+        "Keep a podcast title legible while several listening points emit independent pulses"
+      ]
+    },
+    {
+      "id": "exercise-picker-to-paced-arcs",
+      "name": "Exercise Picker to Paced Arcs",
+      "type": "Guided activity",
+      "category": "Product UI & Devices",
+      "description": "A sidebar control opens a frosted activity picker. A selected card rises, clears the panel and introduces a pair of timed instructions encircled by expanding fine arcs.",
+      "tags": [
+        "activity picker",
+        "paced instruction",
+        "breathing timer",
+        "focus session",
+        "circles",
+        "pro"
+      ],
+      "source": {
+        "id": "bmGrygTAjH0",
+        "film": "Opera Air Features - Discover the Mindful Browser.",
+        "creator": "Opera",
+        "page": "/films/bmGrygTAjH0/",
+        "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+        "startFrame": 756,
+        "endFrame": 1006,
+        "startSeconds": 31.5,
+        "endSeconds": 41.958333333333336,
+        "title": "Opera Air Features - Discover the Mindful Browser.",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "bmGrygTAjH0",
+          "film": "Opera Air Features - Discover the Mindful Browser.",
+          "creator": "Opera",
+          "page": "/films/bmGrygTAjH0/",
+          "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+          "startFrame": 756,
+          "endFrame": 1006,
+          "startSeconds": 31.5,
+          "endSeconds": 41.958333333333336,
+          "title": "Opera Air Features - Discover the Mindful Browser.",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Glass",
+        "Concentric lines"
+      ],
+      "motion": [
+        "Open",
+        "Lift",
+        "Pulse"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 251,
+      "posterFrame": 174,
+      "poster": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.37e9eaed2abef22e2538.png",
+      "preview": "/components/exercise-picker-to-paced-arcs/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.3ec05c0c174cc71e25c8.mp4",
+      "useCases": [
+        "Select a workshop activity and cue the two phases of a timed group exercise"
+      ]
+    },
+    {
+      "id": "focus-deck-to-mini-player",
+      "name": "Focus Deck to Mini Player",
+      "type": "Media selection",
+      "category": "Product UI & Devices",
+      "description": "A tilted deck of listening sessions glides into view. One cover carries its title into a compact sidebar player with transport controls and a running time display.",
+      "tags": [
+        "music selection",
+        "mini player",
+        "album artwork",
+        "transport",
+        "sidebar",
+        "pro"
+      ],
+      "source": {
+        "id": "bmGrygTAjH0",
+        "film": "Opera Air Features - Discover the Mindful Browser.",
+        "creator": "Opera",
+        "page": "/films/bmGrygTAjH0/",
+        "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+        "startFrame": 464,
+        "endFrame": 581,
+        "startSeconds": 19.333333333333332,
+        "endSeconds": 24.25,
+        "title": "Opera Air Features - Discover the Mindful Browser.",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "bmGrygTAjH0",
+          "film": "Opera Air Features - Discover the Mindful Browser.",
+          "creator": "Opera",
+          "page": "/films/bmGrygTAjH0/",
+          "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+          "startFrame": 464,
+          "endFrame": 581,
+          "startSeconds": 19.333333333333332,
+          "endSeconds": 24.25,
+          "title": "Opera Air Features - Discover the Mindful Browser.",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Glass",
+        "Pastel"
+      ],
+      "motion": [
+        "Select",
+        "Reframe",
+        "Dock"
+      ],
+      "roles": [
+        "UI walkthrough",
+        "Feature reveal"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 118,
+      "posterFrame": 80,
+      "poster": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.ca38b4a05e45387341bd.png",
+      "preview": "/components/focus-deck-to-mini-player/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.c836c5e125a1acc8aac2.mp4",
+      "useCases": [
+        "Turn an audio collection into one compact now-playing control"
+      ]
+    },
+    {
+      "id": "lifted-glass-toolbar",
+      "name": "Lifted Glass Toolbar",
+      "type": "Control reveal",
+      "category": "Product UI & Devices",
+      "description": "A glass control strip is seen from an oblique angle. A selected control lifts above the surface, settles back, and the camera pulls away as the remaining tools appear along the strip.",
+      "tags": [
+        "toolbar",
+        "glass controls",
+        "selected state",
+        "isometric",
+        "tool strip",
+        "pro"
+      ],
+      "source": {
+        "id": "bmGrygTAjH0",
+        "film": "Opera Air Features - Discover the Mindful Browser.",
+        "creator": "Opera",
+        "page": "/films/bmGrygTAjH0/",
+        "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+        "startFrame": 115,
+        "endFrame": 230,
+        "startSeconds": 4.791666666666667,
+        "endSeconds": 9.625,
+        "title": "Opera Air Features - Discover the Mindful Browser.",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "bmGrygTAjH0",
+          "film": "Opera Air Features - Discover the Mindful Browser.",
+          "creator": "Opera",
+          "page": "/films/bmGrygTAjH0/",
+          "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+          "startFrame": 115,
+          "endFrame": 230,
+          "startSeconds": 4.791666666666667,
+          "endSeconds": 9.625,
+          "title": "Opera Air Features - Discover the Mindful Browser.",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Glass",
+        "Light UI"
+      ],
+      "motion": [
+        "Lift",
+        "Tilt",
+        "Pull back"
+      ],
+      "roles": [
+        "Feature reveal",
+        "UI walkthrough"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 116,
+      "posterFrame": 36,
+      "poster": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.d1971f4d6ce7f520ce39.png",
+      "preview": "/components/lifted-glass-toolbar/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.793f044fed9751e9f7d2.mp4",
+      "useCases": [
+        "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls"
+      ]
+    },
+    {
+      "id": "pearlescent-focus-field",
+      "name": "Pearlescent Focus Field",
+      "type": "Animated background",
+      "category": "Backgrounds",
+      "description": "A translucent skin drifts through a pastel field. Its edge flexes and changes color while the large, quiet interior leaves room for a headline or a translucent panel.",
+      "tags": [
+        "soap film",
+        "translucent",
+        "pastel",
+        "soft focus",
+        "ambient loop",
+        "pro"
+      ],
+      "source": {
+        "id": "bmGrygTAjH0",
+        "film": "Opera Air Features - Discover the Mindful Browser.",
+        "creator": "Opera",
+        "page": "/films/bmGrygTAjH0/",
+        "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+        "startFrame": 234,
+        "endFrame": 464,
+        "startSeconds": 9.75,
+        "endSeconds": 19.375,
+        "title": "Opera Air Features - Discover the Mindful Browser.",
+        "company": "Opera"
+      },
+      "sources": [
+        {
+          "id": "bmGrygTAjH0",
+          "film": "Opera Air Features - Discover the Mindful Browser.",
+          "creator": "Opera",
+          "page": "/films/bmGrygTAjH0/",
+          "video": "https://www.youtube.com/watch?v=bmGrygTAjH0",
+          "startFrame": 234,
+          "endFrame": 464,
+          "startSeconds": 9.75,
+          "endSeconds": 19.375,
+          "title": "Opera Air Features - Discover the Mindful Browser.",
+          "company": "Opera"
+        }
+      ],
+      "appearance": [
+        "Pearlescent",
+        "Pastel"
+      ],
+      "motion": [
+        "Drift",
+        "Undulate"
+      ],
+      "roles": [
+        "Background",
+        "Title"
+      ],
+      "format": "canvas",
+      "fps": 24,
+      "frames": 231,
+      "posterFrame": 110,
+      "poster": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.9bef6a2cfed5ca0ad3ba.png",
+      "preview": "/components/pearlescent-focus-field/",
+      "tier": "pro",
+      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.64c8e0add940d0db9f79.mp4",
+      "useCases": [
+        "Carry a short conference headline or album panel over a translucent drifting membrane"
+      ]
     }
   ]
 }
