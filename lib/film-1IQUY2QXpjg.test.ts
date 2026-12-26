@@ -77,5 +77,6 @@ test('verified previews use the reviewed encodes and film timing for orbital-bea
     assert.equal(row.motionReview.referencePeakFrame, 5);
     assert.equal(media['/component-previews/testimonial-margin-wall.mp4'].sha256, 'c5483abf57b93409b3b273afe2b0cbaa8e8e74501d9fb6972e78004f5df22f37');
     assert.equal(media['/component-previews/testimonial-margin-wall.png'].sha256, '879dacf94374ed626d8af8d0686caccce2dee091f2ad5e359dd2ccdbef7f9c8f');
+    assert.equal(row.note, "The type stays centered between moving panels. The neutral lettering responds to the selected background.");
   }
 });

@@ -2680,7 +2680,7 @@
         "end": 43.29325,
         "name": "Testimonial Margin Wall",
         "decision": "Built",
-        "note": "The outgoing stack gives way to a wall of quotes. Cards move independently around the central count and phrase.",
+        "note": "The type stays centered between moving panels. The neutral lettering responds to the selected background.",
         "preview": "/components/testimonial-margin-wall/",
         "editorialUse": "Surround a membership milestone with selected customer quotes",
         "closestMatch": "Scrolling Social Comment Feed",
@@ -2693,7 +2693,7 @@
           "referencePeakFrame": 5,
           "componentPeakFrame": 6,
           "baselineMotionGap": 1.574,
-          "previousMotionGap": 1.022,
+          "previousMotionGap": 0.926,
           "revisedMotionGap": 0.926,
           "largestMotionGap": 10.9
         }
