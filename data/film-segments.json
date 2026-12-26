@@ -2561,8 +2561,8 @@
         "start": 0.0,
         "end": 1.9,
         "name": "Overhead Instrument Ring",
-        "decision": "Needs refinement",
-        "note": "The first keyboard stays anchored as the camera rises. The other instruments appear around the central caption and rotate in the overhead composition. The preview shows the previous version. Check the new render against film frame 77 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The opening instrument is lit separately as the overhead ring spreads out.",
         "preview": "/components/overhead-instrument-ring/",
         "pick": true,
         "editorialUse": "Introduce a small instrument family by pulling from one playable model to the entire set",
@@ -2572,13 +2572,13 @@
           "sourceEndFrame": 94,
           "comparedFrames": 95,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 77,
+          "largestChangeDifferenceFrame": 9,
           "referencePeakFrame": 12,
-          "componentPeakFrame": 26,
+          "componentPeakFrame": 9,
           "baselineMotionGap": 6.256,
-          "previousMotionGap": 8.021,
-          "revisedMotionGap": 5.039,
-          "largestMotionGap": 23.1
+          "previousMotionGap": 5.039,
+          "revisedMotionGap": 4.155,
+          "largestMotionGap": 31.7
         }
       },
       {
@@ -2592,8 +2592,8 @@
         "start": 4.88,
         "end": 9.72,
         "name": "Stage to Color Collection Grid",
-        "decision": "Needs refinement",
-        "note": "Each dark studio photo becomes its corresponding model on a color field. The chosen cell fills the final frame. The preview shows the previous version. Check the new render against film frame 324 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The stage title settles over a staggered collection before the color grid fills the frame.",
         "preview": "/components/stage-to-color-collection-grid/",
         "pick": true,
         "editorialUse": "Compare archival stage portraits with a new colored product collection",
@@ -2603,13 +2603,13 @@
           "sourceEndFrame": 485,
           "comparedFrames": 242,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 80,
+          "largestChangeDifferenceFrame": 27,
           "referencePeakFrame": 27,
-          "componentPeakFrame": 80,
+          "componentPeakFrame": 204,
           "baselineMotionGap": 2.02,
-          "previousMotionGap": 3.147,
-          "revisedMotionGap": 1.299,
-          "largestMotionGap": 25.2
+          "previousMotionGap": 1.299,
+          "revisedMotionGap": 1.271,
+          "largestMotionGap": 19.6
         }
       },
       {
@@ -2624,8 +2624,8 @@
         "start": 9.76,
         "end": 14.28,
         "name": "Preset Panel to Model Turntable",
-        "decision": "Needs refinement",
-        "note": "The preset interface gives way to the same model. The changing perspective exposes cabinet depth and moves the keyboard toward the lens. The preview shows the previous version. Check the new render against film frame 650 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The keyboard enlarges out of its preset surface before turning in depth.",
         "preview": "/components/preset-panel-to-model-turntable/",
         "pick": true,
         "editorialUse": "Reveal the modeled shape of a vintage instrument from the same object on its preset card",
@@ -2640,7 +2640,7 @@
           "componentPeakFrame": 95,
           "baselineMotionGap": 4.335,
           "previousMotionGap": 3.662,
-          "revisedMotionGap": 3.662,
+          "revisedMotionGap": 3.426,
           "largestMotionGap": 16.4
         }
       },
@@ -2730,8 +2730,8 @@
         "start": 68.7,
         "end": 75.52,
         "name": "Preset Audition Strip",
-        "decision": "Needs refinement",
-        "note": "Each panel and its matching background slide as a unit. Replacements can change the model geometry and each dial’s label and value. The preview shows the previous version. Check the new render against film frame 3436 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The audition travels across the instrument strip and settles on the selected preset.",
         "preview": "/components/preset-audition-strip/",
         "editorialUse": "Walk through a custom preset pack with consistent framing for each patch",
         "closestMatch": "Team Directory Carousel",
@@ -2742,11 +2742,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 1,
           "referencePeakFrame": 1,
-          "componentPeakFrame": 50,
+          "componentPeakFrame": 7,
           "baselineMotionGap": 3.162,
-          "previousMotionGap": 2.884,
-          "revisedMotionGap": 2.882,
-          "largestMotionGap": 20.4
+          "previousMotionGap": 2.882,
+          "revisedMotionGap": 2.369,
+          "largestMotionGap": 13.9
         }
       },
       {

@@ -33481,12 +33481,12 @@
       ],
       "format": "canvas",
       "fps": 50,
-      "frames": 105,
+      "frames": 95,
       "posterFrame": 80,
-      "poster": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.282b4e8a9ffe78371bd9.png",
+      "poster": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.65632705bdb20f27989f.png",
       "preview": "/components/overhead-instrument-ring/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.3065ee76d1ee765c6a84.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/overhead-instrument-ring.6837d68fe9b3fb0176cd.mp4",
       "useCases": [
         "Introduce a small instrument family by pulling from one playable model to the entire set"
       ]
@@ -33545,12 +33545,12 @@
       ],
       "format": "canvas",
       "fps": 50,
-      "frames": 350,
+      "frames": 341,
       "posterFrame": 139,
-      "poster": "https://media.betterframes.dev/component-previews/preset-audition-strip.7429f18873ba11fcaa6d.png",
+      "poster": "https://media.betterframes.dev/component-previews/preset-audition-strip.c7cf8cfaa10654efcc8a.png",
       "preview": "/components/preset-audition-strip/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/preset-audition-strip.f23bba2ce3b650be4b30.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/preset-audition-strip.bc7378e82d2a4d127c80.mp4",
       "useCases": [
         "Walk through a custom preset pack with consistent framing for each patch"
       ]
@@ -33612,10 +33612,10 @@
       "fps": 50,
       "frames": 226,
       "posterFrame": 159,
-      "poster": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.6ee73f2c17d89a7b61c3.png",
+      "poster": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.869dcb2913ba089198d0.png",
       "preview": "/components/preset-panel-to-model-turntable/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.bbb132affbb622d29be4.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/preset-panel-to-model-turntable.ec282f29558047762d8a.mp4",
       "useCases": [
         "Reveal the modeled shape of a vintage instrument from the same object on its preset card"
       ]
@@ -33677,10 +33677,10 @@
       "fps": 50,
       "frames": 242,
       "posterFrame": 177,
-      "poster": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.f5a5e08bc9a273596ee2.png",
+      "poster": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.89706d287995ee8e1493.png",
       "preview": "/components/stage-to-color-collection-grid/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.2e92f39221f9e21848d8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/stage-to-color-collection-grid.2d83b6d0cc3e5e1a35ee.mp4",
       "useCases": [
         "Compare archival stage portraits with a new colored product collection"
       ]
