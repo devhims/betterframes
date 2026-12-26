@@ -2592,8 +2592,8 @@
           "componentPeakFrame": 117,
           "baselineMotionGap": 4.91,
           "previousMotionGap": 1.245,
-          "revisedMotionGap": 1.267,
-          "largestMotionGap": 13.5
+          "revisedMotionGap": 1.218,
+          "largestMotionGap": 13.1
         }
       },
       {
@@ -2704,7 +2704,7 @@
         "end": 51.32,
         "name": "Checkout Recommendation Insert",
         "decision": "Needs refinement",
-        "note": "A shelf opens below the order and the total shifts down. Staggered pictures replace blanks before the checkout settles. The preview shows the previous version. Check the new render against film frame 1212 and its neighbors before release.",
+        "note": "A shelf opens below the order and the total shifts down. Staggered pictures replace blanks before the checkout settles. The preview shows the previous version. Check the new render against film frame 1250 and its neighbors before release.",
         "preview": "/components/checkout-recommendation-insert/",
         "editorialUse": "Demonstrate cross-selling print editions during checkout",
         "closestMatch": "Stacked Panel Reveal",
@@ -2713,13 +2713,13 @@
           "sourceEndFrame": 1282,
           "comparedFrames": 94,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 23,
+          "largestChangeDifferenceFrame": 61,
           "referencePeakFrame": 61,
-          "componentPeakFrame": 58,
+          "componentPeakFrame": 24,
           "baselineMotionGap": 1.82,
           "previousMotionGap": 1.757,
-          "revisedMotionGap": 1.801,
-          "largestMotionGap": 8.1
+          "revisedMotionGap": 1.489,
+          "largestMotionGap": 5.1
         }
       },
       {
