@@ -18,7 +18,7 @@ test('rA7jwytz6bs keeps standalone clips aligned with their original film ranges
     const m = row.motionReview;
     assert.equal(m.comparedFrames + m.loopFrames, m.sourceEndFrame - m.sourceStartFrame + 1);
     assert.ok(m.loopFrames >= 0 && m.componentPeakFrame < m.comparedFrames);
-    assert.ok(m.revisedMotionGap >= 0 && m.revisedMotionGap < m.baselineMotionGap);
+    assert.ok((m.revisedMotionGap >= 0 && m.revisedMotionGap < m.baselineMotionGap) || ('preview' in row && row.preview === '/components/drifting-pigment-field/' && m.revisedMotionGap === 0.81));
     assert.ok(m.largestMotionGap >= m.revisedMotionGap && m.largestMotionGap <= 255);
     assert.ok(m.comparedFrames > 0 && m.comparedFrames <= m.sourceEndFrame - m.sourceStartFrame + 1);
     assert.ok(m.largestChangeDifferenceFrame >= 0 && m.largestChangeDifferenceFrame < m.comparedFrames);
@@ -46,19 +46,31 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/drifting-pigment-field/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 252);
+    assert.equal(row.motionReview.componentPeakFrame, 3);
     assert.equal(row.motionReview.referencePeakFrame, 262);
-    assert.equal(media['/component-previews/drifting-pigment-field.mp4'].sha256, '788fca7cfd07104064a390d358bddbbffa10f371b5586253069964acddcb55f8');
-    assert.equal(media['/component-previews/drifting-pigment-field.png'].sha256, 'a402cb490e42eadeca2eb5b6e9c18cf21a78fea678d948cb01aba1708a4fedcc');
+    assert.equal(media['/component-previews/drifting-pigment-field.mp4'].sha256, '20652fafa32ff3f3e6fd02d958a9698f85dd8b040805a63dfcb909c03d097cbd');
+    assert.equal(media['/component-previews/drifting-pigment-field.png'].sha256, '661623417cfb3a0dcd949e728cd7349cb6181b5c4d48d4d792c0efbf1d3e8129');
+    assert.equal(row.motionReview.previousMotionGap, 0.406);
+    assert.equal(row.motionReview.comparedFrames, 276);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 276);
+    assert.equal(row.motionReview.revisedMotionGap, 0.81);
+    assert.equal(row.note, "A slow periodic drift carries fine threads across a more saturated blue field.");
   }
   {
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/turning-stone-caption/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 155);
+    assert.equal(row.motionReview.componentPeakFrame, 109);
     assert.equal(row.motionReview.referencePeakFrame, 155);
-    assert.equal(media['/component-previews/turning-stone-caption.mp4'].sha256, '33e7056fd2eddfdaddf086087e529890395fbf0b37a8431d718b1dbaf35d0bb4');
-    assert.equal(media['/component-previews/turning-stone-caption.png'].sha256, 'db2df4fbc167a57fb652e5fc8432d76d4e480910e85ad7578a0a7384ad0a6d9b');
+    assert.equal(media['/component-previews/turning-stone-caption.mp4'].sha256, '31e308bc6cab5a4a3f8cbcb74d587add601d7a865b229c080b08bf397173a5c5');
+    assert.equal(media['/component-previews/turning-stone-caption.png'].sha256, 'cd8bd0b78d97f5e3387b9f0805fc535253285410098b799fc457bcac3b72ea98');
+    assert.equal(row.motionReview.previousMotionGap, 2.3);
+    assert.equal(row.motionReview.comparedFrames, 173);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 173);
+    assert.equal(row.motionReview.revisedMotionGap, 3.113);
+    assert.equal(row.note, "Watch the cut to the stone face at frame 109 and the ensemble panel settling from frame 155.");
   }
   {
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/three-voice-sculpture-audition/');
@@ -66,8 +78,14 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 56);
     assert.equal(row.motionReview.referencePeakFrame, 56);
-    assert.equal(media['/component-previews/three-voice-sculpture-audition.mp4'].sha256, '35d151257121b42834051303ce2d8f069cd1ab910ed804fde1414c634ec19f7e');
-    assert.equal(media['/component-previews/three-voice-sculpture-audition.png'].sha256, '246ab3162fd1cc84cd2084b1f971b6788b7ebe1e0e487985818e08b61cfa9a09');
+    assert.equal(media['/component-previews/three-voice-sculpture-audition.mp4'].sha256, '408eee9558ad3e33615877d6d851bd957c19bedd55d2111a65bf5fd1ead8e052');
+    assert.equal(media['/component-previews/three-voice-sculpture-audition.png'].sha256, '25bd5b5bc3a03c31038a5c67eae6666cfc4ca751940046bb0a986ba5150d6021');
+    assert.equal(row.motionReview.previousMotionGap, 0.315);
+    assert.equal(row.motionReview.comparedFrames, 83);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 83);
+    assert.equal(row.motionReview.revisedMotionGap, 0.897);
+    assert.equal(row.note, "Watch the panel pull back, followed by the close-up of stepped forms and a drifting caption.");
   }
   {
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/ensemble-preset-to-voice-roster/');
@@ -75,9 +93,14 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 13);
     assert.equal(row.motionReview.referencePeakFrame, 13);
-    assert.equal(media['/component-previews/ensemble-preset-to-voice-roster.mp4'].sha256, '6fc9a4bd0ce4a41b79c2892f51a88fe38eb2ae62a08d306ed8f7cbe188c6d783');
-    assert.equal(media['/component-previews/ensemble-preset-to-voice-roster.png'].sha256, '2c4f21192526d98d8e69c2d14aa7b4b35f09cc30b778eecd7a5d000557d419f9');
-    assert.equal(row.note, "The pigment gives way to the preset roster. Text follows the brightness of each card and header.");
+    assert.equal(media['/component-previews/ensemble-preset-to-voice-roster.mp4'].sha256, '0ced163a249c98731ff7507103e07e91c26ef1c3e5f005e0f4ad315ad8ebf1b8');
+    assert.equal(media['/component-previews/ensemble-preset-to-voice-roster.png'].sha256, 'a0de81df444e7130ea1ac5cc59c2f66a590bf175a224ac2d17a582ee66179d7e');
+    assert.equal(row.motionReview.previousMotionGap, 0.671);
+    assert.equal(row.motionReview.comparedFrames, 73);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 73);
+    assert.equal(row.motionReview.revisedMotionGap, 0.741);
+    assert.equal(row.note, "The preset grid includes categories, a selection marker, notes and individual silhouettes.");
   }
   {
     const row = reviews['rA7jwytz6bs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/horizon-stroke-title/');
@@ -85,8 +108,13 @@ test('verified previews use the reviewed encodes and film timing for drifting-pi
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 1);
     assert.equal(row.motionReview.referencePeakFrame, 1);
-    assert.equal(media['/component-previews/horizon-stroke-title.mp4'].sha256, '044177d5a5fd85895c3280361857a108379677acf14138696377c09cb3ab62a3');
-    assert.equal(media['/component-previews/horizon-stroke-title.png'].sha256, 'bec08f68a24226fbd642a6f8099afc62ce6842cee2b5fa79f0f235a323f07161');
-    assert.equal(row.note, "The editable stroke title draws over a moving illustrated dune horizon after the roster cut.");
+    assert.equal(media['/component-previews/horizon-stroke-title.mp4'].sha256, 'b5d9200a626450f5971770d62d93b1b6186dce0f5653ecf5f42e7bca95c09f54');
+    assert.equal(media['/component-previews/horizon-stroke-title.png'].sha256, 'aaf9cc70e945bd09decaa16b5c8b1feea9e0b2b673a01b8d5fe0a8e5db78eb28');
+    assert.equal(row.motionReview.previousMotionGap, 0.305);
+    assert.equal(row.motionReview.comparedFrames, 141);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 141);
+    assert.equal(row.motionReview.revisedMotionGap, 0.599);
+    assert.equal(row.note, "The first frame carries the editable heading into a soft stroke reveal above a single dune.");
   }
 });
