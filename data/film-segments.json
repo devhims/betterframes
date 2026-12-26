@@ -2570,7 +2570,7 @@
         "end": 7.257249999999999,
         "name": "Orbital Beacon Handoff",
         "decision": "Needs refinement",
-        "note": "Tags move out of view as a beacon travels around the track, reaches the camera and holds as a mark. The preview shows the previous version. Compare the revised motion near film frame 140 before release.",
+        "note": "Tags move out of view as a beacon travels around the track, reaches the camera and holds as a mark. The preview shows the previous version. Check the new render against film frame 140 and its neighbors before release.",
         "preview": "/components/orbital-beacon-handoff/",
         "pick": true,
         "editorialUse": "Introduce a data service by converging eight capabilities on its emblem",
@@ -2579,9 +2579,14 @@
           "sourceStartFrame": 56,
           "sourceEndFrame": 173,
           "comparedFrames": 118,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 84,
           "referencePeakFrame": 84,
-          "componentPeakFrame": 84
+          "componentPeakFrame": 84,
+          "baselineMotionGap": 3.786,
+          "previousMotionGap": 3.3,
+          "revisedMotionGap": 3.293,
+          "largestMotionGap": 29.7
         }
       },
       {
@@ -2596,7 +2601,7 @@
         "end": 15.098416666666665,
         "name": "Version Panel Comparison",
         "decision": "Needs refinement",
-        "note": "The new response pulls back beside the previous version before the camera returns to its actionable result. The preview shows the previous version. Compare the revised motion near film frame 352 before release.",
+        "note": "The new response pulls back beside the previous version before the camera returns to its actionable result. The preview shows the previous version. Check the new render against film frame 352 and its neighbors before release.",
         "preview": "/components/version-panel-comparison/",
         "pick": true,
         "editorialUse": "Compare how two releases handle the same booking request",
@@ -2605,9 +2610,14 @@
           "sourceStartFrame": 214,
           "sourceEndFrame": 361,
           "comparedFrames": 148,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 138,
           "referencePeakFrame": 138,
-          "componentPeakFrame": 24
+          "componentPeakFrame": 17,
+          "baselineMotionGap": 2.063,
+          "previousMotionGap": 2.321,
+          "revisedMotionGap": 1.884,
+          "largestMotionGap": 10.5
         }
       },
       {
@@ -2646,7 +2656,7 @@
         "end": 39.24754166666666,
         "name": "Prompt to Layered App",
         "decision": "Needs refinement",
-        "note": "The composer grows from the badge. Submitting replaces it with a working chart view that tilts and separates into planes. The preview shows the previous version. Compare the revised motion near film frame 935 before release.",
+        "note": "The composer grows from the badge. Submitting replaces it with a working chart view that tilts and separates into planes. The preview shows the previous version. Check the new render against film frame 935 and its neighbors before release.",
         "preview": "/components/prompt-to-layered-app/",
         "pick": true,
         "editorialUse": "Turn a request for a mobility dashboard into its first screen and reveal its underlying layers",
@@ -2655,9 +2665,14 @@
           "sourceStartFrame": 728,
           "sourceEndFrame": 940,
           "comparedFrames": 213,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 207,
           "referencePeakFrame": 207,
-          "componentPeakFrame": 88
+          "componentPeakFrame": 90,
+          "baselineMotionGap": 2.911,
+          "previousMotionGap": 2.863,
+          "revisedMotionGap": 2.815,
+          "largestMotionGap": 26.6
         }
       },
       {
@@ -2665,7 +2680,7 @@
         "end": 43.29325,
         "name": "Testimonial Margin Wall",
         "decision": "Needs refinement",
-        "note": "Review cards arrive at different depths around a clear central line. The figure takes the accent as the headline types. The preview shows the previous version. Compare the revised motion near film frame 943 before release.",
+        "note": "Review cards arrive at different depths around a clear central line. The figure takes the accent as the headline types. The preview shows the previous version. Check the new render against film frame 942 and its neighbors before release.",
         "preview": "/components/testimonial-margin-wall/",
         "editorialUse": "Surround a membership milestone with selected customer quotes",
         "closestMatch": "Scrolling Social Comment Feed",
@@ -2673,9 +2688,14 @@
           "sourceStartFrame": 938,
           "sourceEndFrame": 1037,
           "comparedFrames": 100,
-          "largestChangeDifferenceFrame": 5,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 4,
           "referencePeakFrame": 5,
-          "componentPeakFrame": 5
+          "componentPeakFrame": 4,
+          "baselineMotionGap": 1.574,
+          "previousMotionGap": 1.13,
+          "revisedMotionGap": 1.022,
+          "largestMotionGap": 17.4
         }
       },
       {
