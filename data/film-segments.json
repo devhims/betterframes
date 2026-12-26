@@ -2585,7 +2585,7 @@
         "end": 10.866666666666667,
         "name": "Phrase Fragments to Word",
         "decision": "Needs refinement",
-        "note": "Two editable sets carry their own spacing. The first phrase scatters and the second set joins on one baseline. The preview shows the previous version. Compare the revised motion near film frame 325 before release.",
+        "note": "Two editable sets carry their own spacing. The first phrase scatters and the second set joins on one baseline. The preview shows the previous version. Check the new render against film frame 325 and its neighbors before release.",
         "preview": "/components/phrase-fragments-to-word/",
         "pick": true,
         "editorialUse": "Break an existing claim into fragments and reveal the principle that ties a new workflow together",
@@ -2594,9 +2594,14 @@
           "sourceStartFrame": 205,
           "sourceEndFrame": 325,
           "comparedFrames": 121,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 120,
           "referencePeakFrame": 120,
-          "componentPeakFrame": 118
+          "componentPeakFrame": 120,
+          "baselineMotionGap": 1.391,
+          "previousMotionGap": 1.712,
+          "revisedMotionGap": 0.942,
+          "largestMotionGap": 14.3
         }
       },
       {
@@ -2644,7 +2649,7 @@
         "end": 24.633333333333333,
         "name": "Selection Length Rail",
         "decision": "Needs refinement",
-        "note": "The editing toolbar unfolds into a vertical scale with a label that follows the active stop; the selection remains in place. The preview shows the previous version. Compare the revised motion near film frame 660 before release.",
+        "note": "The editing toolbar unfolds into a vertical scale with a label that follows the active stop; the selection remains in place. The preview shows the previous version. Check the new render against film frame 659 and its neighbors before release.",
         "preview": "/components/selection-length-rail/",
         "pick": true,
         "editorialUse": "Demonstrate how a writer adjusts a selected passage while preserving its context",
@@ -2653,9 +2658,14 @@
           "sourceStartFrame": 658,
           "sourceEndFrame": 738,
           "comparedFrames": 81,
-          "largestChangeDifferenceFrame": 2,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 1,
           "referencePeakFrame": 3,
-          "componentPeakFrame": 2
+          "componentPeakFrame": 6,
+          "baselineMotionGap": 1.885,
+          "previousMotionGap": 2.09,
+          "revisedMotionGap": 1.225,
+          "largestMotionGap": 9.7
         }
       },
       {
@@ -2670,7 +2680,7 @@
         "end": 29.2,
         "name": "Suggestion Tool to Note",
         "decision": "Needs refinement",
-        "note": "The selected tool grows into a written suggestion while the original passage stays visible. The preview shows the previous version. Compare the revised motion near film frame 875 before release.",
+        "note": "The selected tool grows into a written suggestion while the original passage stays visible. The preview shows the previous version. Check the new render against film frame 875 and its neighbors before release.",
         "preview": "/components/suggestion-tool-to-note/",
         "pick": true,
         "editorialUse": "Offer specific editorial feedback beside the selected text without silently changing the draft",
@@ -2679,9 +2689,14 @@
           "sourceStartFrame": 797,
           "sourceEndFrame": 875,
           "comparedFrames": 79,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 78,
           "referencePeakFrame": 78,
-          "componentPeakFrame": 40
+          "componentPeakFrame": 77,
+          "baselineMotionGap": 1.187,
+          "previousMotionGap": 1.559,
+          "revisedMotionGap": 0.932,
+          "largestMotionGap": 3.4
         }
       },
       {
@@ -2721,7 +2736,7 @@
         "end": 44.0,
         "name": "Preview Toggle to Catalog Detail",
         "decision": "Needs refinement",
-        "note": "Preview activates, a catalog materializes and one record lifts into a paired detail. Key, title, accent and description come from that record. The preview shows the previous version. Compare the revised motion near film frame 1311 before release.",
+        "note": "Preview activates, a catalog materializes and one record lifts into a paired detail. Key, title, accent and description come from that record. The preview shows the previous version. Check the new render against film frame 1311 and its neighbors before release.",
         "preview": "/components/preview-toggle-to-catalog-detail/",
         "editorialUse": "Move from a source view to an inspectable catalog and keep the selected record identifiable",
         "closestMatch": "Code Mode Glow Switch",
@@ -2729,9 +2744,14 @@
           "sourceStartFrame": 1174,
           "sourceEndFrame": 1319,
           "comparedFrames": 146,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 137,
           "referencePeakFrame": 137,
-          "componentPeakFrame": 139
+          "componentPeakFrame": 141,
+          "baselineMotionGap": 4.193,
+          "previousMotionGap": 3.175,
+          "revisedMotionGap": 3.308,
+          "largestMotionGap": 17.7
         }
       },
       {
@@ -2747,7 +2767,7 @@
         "end": 57.06666666666667,
         "name": "Mode Chip to Workspace",
         "decision": "Needs refinement",
-        "note": "A short mark expands to the benefit, changes to the chosen mode and turns edge-on before the workspace unfolds. The preview shows the previous version. Compare the revised motion near film frame 1648 before release.",
+        "note": "A short mark expands to the benefit, changes to the chosen mode and turns edge-on before the workspace unfolds. The preview shows the previous version. Check the new render against film frame 1649 and its neighbors before release.",
         "preview": "/components/mode-chip-to-workspace/",
         "editorialUse": "Turn a compact editing mode into the full product workspace with the correct greeting",
         "closestMatch": "Badge to Search Caret",
@@ -2755,9 +2775,14 @@
           "sourceStartFrame": 1551,
           "sourceEndFrame": 1711,
           "comparedFrames": 161,
-          "largestChangeDifferenceFrame": 97,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 98,
           "referencePeakFrame": 96,
-          "componentPeakFrame": 96
+          "componentPeakFrame": 96,
+          "baselineMotionGap": 1.066,
+          "previousMotionGap": 0.677,
+          "revisedMotionGap": 0.69,
+          "largestMotionGap": 5.7
         }
       },
       {
