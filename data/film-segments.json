@@ -2586,7 +2586,7 @@
         "end": 29.996633333333335,
         "name": "Members and Sources to Shared Workspace",
         "decision": "Needs refinement",
-        "note": "A name, color and objective precede two distinct pickers. The created room retains its goal, member roles and selected source identities. An unnamed or unapproved room stays a draft. The preview shows the previous version. Compare the revised motion near film frame 1155 before release.",
+        "note": "A name, color and objective precede two distinct pickers. The created room retains its goal, member roles and selected source identities. An unnamed or unapproved room stays a draft. The preview shows the previous version. Check the new render against film frame 1156 and its neighbors before release.",
         "preview": "/components/members-and-sources-to-shared-workspace/",
         "pick": true,
         "editorialUse": "Create a named room with the same selected people, agent and source material shown in setup",
@@ -2595,9 +2595,14 @@
           "sourceStartFrame": 839,
           "sourceEndFrame": 1797,
           "comparedFrames": 959,
-          "largestChangeDifferenceFrame": 316,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 317,
           "referencePeakFrame": 316,
-          "componentPeakFrame": 722
+          "componentPeakFrame": 722,
+          "baselineMotionGap": 0.53,
+          "previousMotionGap": 0.708,
+          "revisedMotionGap": 0.43,
+          "largestMotionGap": 10.7
         }
       },
       {
@@ -2613,7 +2618,7 @@
         "end": 46.29625,
         "name": "Coedit a Live Review Deck",
         "decision": "Needs refinement",
-        "note": "Named collaborators edit the cover and a selected chart series. The navigator, value labels and bar lengths read the same revised data. An unknown editor or series leaves the slide in its current state. The preview shows the previous version. Compare the revised motion near film frame 2353 before release.",
+        "note": "Named collaborators edit the cover and a selected chart series. The navigator, value labels and bar lengths read the same revised data. An unknown editor or series leaves the slide in its current state. The preview shows the previous version. Check the new render against film frame 2435 and its neighbors before release.",
         "preview": "/components/coedit-a-live-review-deck/",
         "pick": true,
         "editorialUse": "Track who changes the cover and who updates a plotted value in the same slide deck",
@@ -2622,9 +2627,14 @@
           "sourceStartFrame": 1918,
           "sourceEndFrame": 2774,
           "comparedFrames": 857,
-          "largestChangeDifferenceFrame": 435,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 517,
           "referencePeakFrame": 108,
-          "componentPeakFrame": 108
+          "componentPeakFrame": 108,
+          "baselineMotionGap": 0.497,
+          "previousMotionGap": 0.504,
+          "revisedMotionGap": 0.421,
+          "largestMotionGap": 8.7
         }
       },
       {
@@ -2640,7 +2650,7 @@
         "end": 55.90585,
         "name": "Mention Agent to Assigned Comment Review",
         "decision": "Needs refinement",
-        "note": "The named agent locates documents, reviews comments and displays the outstanding count. Assignee and document IDs control the list, and resolved and repeated records are excluded. The preview shows the previous version. Compare the revised motion near film frame 3350 before release.",
+        "note": "The named agent locates documents, reviews comments and displays the outstanding count. Assignee and document IDs control the list, and resolved and repeated records are excluded. The preview shows the previous version. Check the new render against film frame 3350 and its neighbors before release.",
         "preview": "/components/mention-agent-to-assigned-comment-review/",
         "pick": true,
         "editorialUse": "Turn an agent mention into the outstanding comments for one person in the selected documents",
@@ -2649,9 +2659,14 @@
           "sourceStartFrame": 2865,
           "sourceEndFrame": 3350,
           "comparedFrames": 486,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 485,
           "referencePeakFrame": 137,
-          "componentPeakFrame": 385
+          "componentPeakFrame": 385,
+          "baselineMotionGap": 0.13,
+          "previousMotionGap": 0.113,
+          "revisedMotionGap": 0.109,
+          "largestMotionGap": 5.6
         }
       },
       {
@@ -2667,7 +2682,7 @@
         "end": 71.90516666666667,
         "name": "Approved Deck to Selected Chat",
         "decision": "Needs refinement",
-        "note": "A draft deck is addressed to a named channel. The sent attachment keeps its cover, owner and title. A meeting appears only when the deck and channel match its request. The preview shows the previous version. Compare the revised motion near film frame 3547 before release.",
+        "note": "A draft deck is addressed to a named channel. The sent attachment keeps its cover, owner and title. A meeting appears only when the deck and channel match its request. The preview shows the previous version. Check the new render against film frame 3916 and its neighbors before release.",
         "preview": "/components/approved-deck-to-selected-chat/",
         "editorialUse": "Follow a private attachment into the chosen destination and its review appointment",
         "closestMatch": "Booking Notification Toast",
@@ -2675,9 +2690,14 @@
           "sourceStartFrame": 3453,
           "sourceEndFrame": 4309,
           "comparedFrames": 857,
-          "largestChangeDifferenceFrame": 94,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 463,
           "referencePeakFrame": 463,
-          "componentPeakFrame": 94
+          "componentPeakFrame": 95,
+          "baselineMotionGap": 0.277,
+          "previousMotionGap": 0.318,
+          "revisedMotionGap": 0.194,
+          "largestMotionGap": 6.7
         }
       },
       {
