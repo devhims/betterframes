@@ -493,5 +493,11 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "completed-periods-to-reward-voucher": "pro",
+  "fixed-voucher-over-scrolling-catalog": "pro",
+  "phrase-with-moving-audio-envelope": "pro",
+  "product-name-reel-and-preview": "pro",
+  "release-cards-gather-into-cart": "pro",
+  "tool-purchase-pause-and-credit": "pro"
 }

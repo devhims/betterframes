@@ -12964,5 +12964,65 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/completed-periods-to-reward-voucher.mp4": {
+    "fps": 24.0,
+    "frames": 110,
+    "sha256": "25200dd95e9500be04a9ef21edacbc7cb485f75e8e7962ad17748c1244277225",
+    "url": "https://media.betterframes.dev/component-previews/completed-periods-to-reward-voucher.25200dd95e9500be04a9.mp4"
+  },
+  "/component-previews/completed-periods-to-reward-voucher.png": {
+    "sha256": "bce4a703e81e12e10a24d8b9e3b57231babcb4bc164f3d1be1e15552b3a7663a",
+    "url": "https://media.betterframes.dev/component-previews/completed-periods-to-reward-voucher.bce4a703e81e12e10a24.png"
+  },
+  "/component-previews/fixed-voucher-over-scrolling-catalog.mp4": {
+    "fps": 24.0,
+    "frames": 48,
+    "sha256": "7f3bb88c6c5ceeb32f32278193bd7cdea2b18373a8a4c22dd30251d27c34d611",
+    "url": "https://media.betterframes.dev/component-previews/fixed-voucher-over-scrolling-catalog.7f3bb88c6c5ceeb32f32.mp4"
+  },
+  "/component-previews/fixed-voucher-over-scrolling-catalog.png": {
+    "sha256": "0f7d5c30a15e2d2ffa6570fc8e8cf4263921854b8ed4c80d2df8d32caa4f1aaa",
+    "url": "https://media.betterframes.dev/component-previews/fixed-voucher-over-scrolling-catalog.0f7d5c30a15e2d2ffa65.png"
+  },
+  "/component-previews/phrase-with-moving-audio-envelope.mp4": {
+    "fps": 24.0,
+    "frames": 43,
+    "sha256": "ee153d8686ac559970d8e146c0bbb054b8962be006738f340ed920919b16be4b",
+    "url": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.ee153d8686ac559970d8.mp4"
+  },
+  "/component-previews/phrase-with-moving-audio-envelope.png": {
+    "sha256": "b6fe635af6a8626fac28f378edbf57c656b94306adcf3dcfb55504dbb572c745",
+    "url": "https://media.betterframes.dev/component-previews/phrase-with-moving-audio-envelope.b6fe635af6a8626fac28.png"
+  },
+  "/component-previews/product-name-reel-and-preview.mp4": {
+    "fps": 24.0,
+    "frames": 74,
+    "sha256": "c0b9a68d06d880dbba91c8b7f3dcd448e8edeeb15d0878dfdadcf40fe574bd50",
+    "url": "https://media.betterframes.dev/component-previews/product-name-reel-and-preview.c0b9a68d06d880dbba91.mp4"
+  },
+  "/component-previews/product-name-reel-and-preview.png": {
+    "sha256": "2f380c6bddeabe6f6eb8f9af20910ee132a14b444caa7ea30bf53ce154f9c3c1",
+    "url": "https://media.betterframes.dev/component-previews/product-name-reel-and-preview.2f380c6bddeabe6f6eb8.png"
+  },
+  "/component-previews/release-cards-gather-into-cart.mp4": {
+    "fps": 24.0,
+    "frames": 95,
+    "sha256": "4b4df8e1449117849b9e1acaf1a9e184f33d7ca834204fcb056df1acf94e69c7",
+    "url": "https://media.betterframes.dev/component-previews/release-cards-gather-into-cart.4b4df8e1449117849b9e.mp4"
+  },
+  "/component-previews/release-cards-gather-into-cart.png": {
+    "sha256": "a58949df3d1d044fc707fa11347dd0eab8b8112e3a65f2ebc84e54f792f4e074",
+    "url": "https://media.betterframes.dev/component-previews/release-cards-gather-into-cart.a58949df3d1d044fc707.png"
+  },
+  "/component-previews/tool-purchase-pause-and-credit.mp4": {
+    "fps": 24.0,
+    "frames": 253,
+    "sha256": "e979db1f43aad0557f52f8e361065c5e5715d1ab78758b0b3b83f89d1f8c7176",
+    "url": "https://media.betterframes.dev/component-previews/tool-purchase-pause-and-credit.e979db1f43aad0557f52.mp4"
+  },
+  "/component-previews/tool-purchase-pause-and-credit.png": {
+    "sha256": "2b3a88892a5787aaf298efcc4aec695407be96591985b0ef3473be531dc73723",
+    "url": "https://media.betterframes.dev/component-previews/tool-purchase-pause-and-credit.2b3a88892a5787aaf298.png"
   }
 }
