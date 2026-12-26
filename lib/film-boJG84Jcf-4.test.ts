@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('boJG84Jcf-4 keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['boJG84Jcf-4'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,17 @@ test('boJG84Jcf-4 keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing', () => {
+  {
+    const row = reviews['boJG84Jcf-4'].segments.find(r => 'preview' in r && r.preview === '/components/choice-list-to-unified-mode/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 110);
+    assert.equal(row.motionReview.referencePeakFrame, 110);
+    assert.equal(media['/component-previews/choice-list-to-unified-mode.mp4'].sha256, '58fb8e246e846bc07322fb5f031cca560968518591c5a35dcbb36e649ac16b10');
+    assert.equal(media['/component-previews/choice-list-to-unified-mode.png'].sha256, '97bca1edfa15ed8433b3fc3f93a68ab4ff4698b1ab385606c397b9f1a23ff97e');
   }
 });

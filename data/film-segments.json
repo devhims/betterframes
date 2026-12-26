@@ -2561,8 +2561,8 @@
         "start": 0.0,
         "end": 5.8,
         "name": "Choice List to Unified Mode",
-        "decision": "Needs refinement",
-        "note": "A compact choice expands into its alternatives. The full list contracts into one new mode and the confirmation lands afterward. The preview shows the previous version. Check the new render against film frame 80 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Eight choices enter in groups from frame 35. The list collapses at frame 110 and the confirmation appears at frame 129. The two outer labels remain legible during the brief expansion.",
         "preview": "/components/choice-list-to-unified-mode/",
         "pick": true,
         "editorialUse": "Introduce a single product that replaces several specialized modes",
@@ -2572,13 +2572,13 @@
           "sourceEndFrame": 173,
           "comparedFrames": 174,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 80,
+          "largestChangeDifferenceFrame": 42,
           "referencePeakFrame": 110,
-          "componentPeakFrame": 104,
+          "componentPeakFrame": 110,
           "baselineMotionGap": 0.247,
-          "previousMotionGap": 0.189,
-          "revisedMotionGap": 0.183,
-          "largestMotionGap": 2.8
+          "previousMotionGap": 0.183,
+          "revisedMotionGap": 0.036,
+          "largestMotionGap": 1.0
         }
       },
       {
