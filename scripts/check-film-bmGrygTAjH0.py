@@ -29,6 +29,37 @@ def check(cue, frames):
             values.append(float(np.linalg.norm(np.diff(a.mean(0),axis=0),axis=1).max()))
         elif kind=='mean':
             values.append(float(a[:,:,cue['channel']].mean()))
+        elif kind=='backtrack':
+            # Compare every sampled position with the most advanced prior
+            # position. Several small reversed steps accumulate into one fault.
+            positions=[]
+            for frame in crops:
+                hits=np.flatnonzero((frame.min(2)>cue['threshold']).mean(0)>.17)
+                if not hits.size: break
+                positions.append(int(hits[-1]))
+            if len(positions)!=len(crops):
+                values=[None]
+            else:
+                direction=cue['direction']
+                if direction not in [-1,1]: raise ValueError('Invalid direction')
+                travel=direction*np.array(positions)
+                values=[float((np.maximum.accumulate(travel)-travel).max())]
+            break
+        elif kind=='brightness':
+            values.append(float(a.mean()))
+        elif kind=='bandDip':
+            # Local trough relative to equally sized strips on both sides.
+            top,center,bottom=np.split(a,3,axis=0)
+            values.append(max(0.,float((top.mean()+bottom.mean())/2-center.mean())))
+        elif kind=='change':
+            factor=cue.get('areaFactor',1)
+            if not isinstance(factor,int) or factor<1 or w%factor or h%factor:
+                raise ValueError('areaFactor must divide both dimensions')
+            if factor>1:
+                crops=[a.reshape(h//factor,factor,w//factor,factor,3).mean((1,3)) for a in crops]
+            for first,second in zip(crops,crops[1:]):
+                values.append(float(abs(first-second).mean()))
+            break
         elif kind=='wrap':
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
@@ -64,42 +95,267 @@ if __name__ == '__main__':
     cues = json.loads(r'''{
   "distributed-ripple-backdrop": [
     {
-      "name": "full cycle",
-      "kind": "wrap",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 32",
       "frames": [
-        0,
-        119
+        32
       ],
       "rect": [
-        0,
-        0,
-        1920,
-        1080
+        1200,
+        720,
+        120,
+        90
       ],
       "target": [
-        0
+        197.712
       ],
-      "tolerance": 2
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 40",
+      "frames": [
+        40
+      ],
+      "rect": [
+        1200,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        197.047
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 118",
+      "frames": [
+        118
+      ],
+      "rect": [
+        1440,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        197.674
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "exercise-picker-to-paced-arcs": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 82",
+      "frames": [
+        82
+      ],
+      "rect": [
+        1080,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        176.195
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 114",
+      "frames": [
+        114
+      ],
+      "rect": [
+        960,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        192.253
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 189",
+      "frames": [
+        189
+      ],
+      "rect": [
+        960,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        188.286
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "focus-deck-to-mini-player": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 33",
+      "frames": [
+        33
+      ],
+      "rect": [
+        1800,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        211.247
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 53",
+      "frames": [
+        53
+      ],
+      "rect": [
+        960,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        209.605
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 103",
+      "frames": [
+        103
+      ],
+      "rect": [
+        480,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        188.628
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "lifted-glass-toolbar": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 17",
+      "frames": [
+        17
+      ],
+      "rect": [
+        1080,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        149.335
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 55",
+      "frames": [
+        55
+      ],
+      "rect": [
+        720,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        155.004
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 104",
+      "frames": [
+        104
+      ],
+      "rect": [
+        720,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        172.979
+      ],
+      "tolerance": 1.2
     }
   ],
   "pearlescent-focus-field": [
     {
-      "name": "full cycle",
-      "kind": "wrap",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 82",
       "frames": [
-        0,
-        303
+        82
       ],
       "rect": [
         0,
-        0,
-        1920,
-        1080
+        630,
+        120,
+        90
       ],
       "target": [
-        0
+        171.483
       ],
-      "tolerance": 2
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 202",
+      "frames": [
+        202
+      ],
+      "rect": [
+        120,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        171.674
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 215",
+      "frames": [
+        215
+      ],
+      "rect": [
+        240,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        174.86
+      ],
+      "tolerance": 1.2
     }
   ]
 }''')

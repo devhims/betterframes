@@ -2576,7 +2576,7 @@
         "end": 9.625,
         "name": "Lifted Glass Toolbar",
         "decision": "Built",
-        "note": "The lens gives way to a raised glass control on frame 3. The view switches into the extended toolbar at frame 62. The icons and refraction are approximations.",
+        "note": "Reframed the glass slab and adjusted its tint, projected angle and selected button height.",
         "preview": "/components/lifted-glass-toolbar/",
         "editorialUse": "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls",
         "closestMatch": "Perspective Device Tilt",
@@ -2589,9 +2589,10 @@
           "referencePeakFrame": 3,
           "componentPeakFrame": 3,
           "baselineMotionGap": 1.737,
-          "previousMotionGap": 1.543,
-          "revisedMotionGap": 0.774,
-          "largestMotionGap": 14.6
+          "previousMotionGap": 0.774,
+          "revisedMotionGap": 0.772,
+          "largestMotionGap": 14.7,
+          "deliveryFrames": 116
         }
       },
       {
@@ -2606,7 +2607,7 @@
         "end": 19.375,
         "name": "Pearlescent Focus Field",
         "decision": "Built",
-        "note": "Continue the pearl orbit beyond the film cut and ease back into the blue opening plate.",
+        "note": "Adjusted the field palette and the moving edge highlights. Checked the return to the opening plate in both palettes.",
         "preview": "/components/pearlescent-focus-field/",
         "pick": true,
         "editorialUse": "Carry a short conference headline or album panel over a translucent drifting membrane",
@@ -2622,7 +2623,7 @@
           "baselineMotionGap": 0.484,
           "previousMotionGap": 0.141,
           "revisedMotionGap": 0.141,
-          "largestMotionGap": 3.4,
+          "largestMotionGap": 5.0,
           "deliveryFrames": 304
         }
       },
@@ -2638,7 +2639,7 @@
         "end": 24.25,
         "name": "Focus Deck to Mini Player",
         "decision": "Built",
-        "note": "The focus surface collapses into a player with the timer contrast adjusted against the smaller panel.",
+        "note": "Adjusted the card tilt and deck position and retimed the handoff to the mini player.",
         "preview": "/components/focus-deck-to-mini-player/",
         "editorialUse": "Turn an audio collection into one compact now-playing control",
         "closestMatch": "Stacked Panel Reveal",
@@ -2647,13 +2648,14 @@
           "sourceEndFrame": 581,
           "comparedFrames": 118,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 68,
+          "largestChangeDifferenceFrame": 91,
           "referencePeakFrame": 68,
           "componentPeakFrame": 9,
           "baselineMotionGap": 0.704,
           "previousMotionGap": 0.384,
-          "revisedMotionGap": 0.384,
-          "largestMotionGap": 1.4
+          "revisedMotionGap": 0.38,
+          "largestMotionGap": 1.5,
+          "deliveryFrames": 118
         }
       },
       {
@@ -2661,7 +2663,7 @@
         "end": 27.416666666666668,
         "name": "Distributed Ripple Backdrop",
         "decision": "Built",
-        "note": "Deliver a complete 120-frame ripple cycle, including the return beyond the 96-frame shot.",
+        "note": "Rebalanced the moving highlights and tightened ripple spacing. Both palettes complete the loop.",
         "preview": "/components/distributed-ripple-backdrop/",
         "pick": true,
         "editorialUse": "Keep a podcast title legible while several listening points emit independent pulses",
@@ -2671,12 +2673,12 @@
           "sourceEndFrame": 657,
           "comparedFrames": 96,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 18,
+          "largestChangeDifferenceFrame": 11,
           "referencePeakFrame": 13,
           "componentPeakFrame": 14,
           "baselineMotionGap": 0.413,
           "previousMotionGap": 0.099,
-          "revisedMotionGap": 0.099,
+          "revisedMotionGap": 0.094,
           "largestMotionGap": 0.4,
           "deliveryFrames": 120
         }
@@ -2693,7 +2695,7 @@
         "end": 41.958333333333336,
         "name": "Exercise Picker to Paced Arcs",
         "decision": "Built",
-        "note": "The picker opens into timed arcs. Local shading keeps the instruction legible while the wash moves.",
+        "note": "Retimed the picker entrance, then adjusted the arc radius, highlights and label halo as the lens moves.",
         "preview": "/components/exercise-picker-to-paced-arcs/",
         "pick": true,
         "editorialUse": "Select a workshop activity and cue the two phases of a timed group exercise",
@@ -2705,11 +2707,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 41,
           "referencePeakFrame": 41,
-          "componentPeakFrame": 146,
+          "componentPeakFrame": 42,
           "baselineMotionGap": 0.708,
-          "previousMotionGap": 0.527,
-          "revisedMotionGap": 0.549,
-          "largestMotionGap": 11.4
+          "previousMotionGap": 0.549,
+          "revisedMotionGap": 0.522,
+          "largestMotionGap": 11.2,
+          "deliveryFrames": 251
         }
       },
       {
