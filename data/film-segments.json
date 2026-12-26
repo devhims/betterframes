@@ -2583,8 +2583,8 @@
         "start": 8.583333333333334,
         "end": 19.916666666666668,
         "name": "Task Tile to Folder Brief",
-        "decision": "Needs refinement",
-        "note": "A task opens the editor, the folder picker interrupts it, and the chosen folder name returns inside the original brief. The preview shows the previous version. Check the new render against film frame 355 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The folder picker sits over the task before the brief opens. The full sentence is visible before the camera moves across it.",
         "preview": "/components/task-tile-to-folder-brief/",
         "pick": true,
         "editorialUse": "Scope a museum labeling task to the curator’s working folder",
@@ -2594,13 +2594,13 @@
           "sourceEndFrame": 477,
           "comparedFrames": 272,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 149,
+          "largestChangeDifferenceFrame": 185,
           "referencePeakFrame": 149,
-          "componentPeakFrame": 179,
+          "componentPeakFrame": 184,
           "baselineMotionGap": 1.872,
-          "previousMotionGap": 1.868,
-          "revisedMotionGap": 1.638,
-          "largestMotionGap": 16.3
+          "previousMotionGap": 1.638,
+          "revisedMotionGap": 1.516,
+          "largestMotionGap": 14.9
         }
       },
       {
@@ -2647,8 +2647,8 @@
         "start": 30.625,
         "end": 45.625,
         "name": "Amend a Running Checklist",
-        "decision": "Needs refinement",
-        "note": "The completed rings survive the interruption. Additional steps insert before the final deliverable and renumber the list. The preview shows the previous version. Check the new render against film frame 1044 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The checklist keeps its existing rows while new instructions arrive. The view moves in for the closing checklist detail.",
         "preview": "/components/amend-a-running-checklist/",
         "pick": true,
         "editorialUse": "Show a translation request extending the existing label-production plan",
@@ -2658,13 +2658,13 @@
           "sourceEndFrame": 1094,
           "comparedFrames": 360,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 309,
+          "largestChangeDifferenceFrame": 279,
           "referencePeakFrame": 359,
-          "componentPeakFrame": 327,
+          "componentPeakFrame": 329,
           "baselineMotionGap": 0.825,
-          "previousMotionGap": 1.008,
-          "revisedMotionGap": 0.611,
-          "largestMotionGap": 11.1
+          "previousMotionGap": 0.611,
+          "revisedMotionGap": 0.678,
+          "largestMotionGap": 10.0
         }
       },
       {
@@ -2678,8 +2678,8 @@
         "start": 47.375,
         "end": 57.375,
         "name": "Source Files to Artifact Shelf",
-        "decision": "Needs refinement",
-        "note": "Inputs populate first, outputs follow, and the name of the selected artifact appears in the full workspace. The preview shows the previous version. Check the new render against film frame 1284 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The files move from the title through the shelf into the document view. The final zoom and project details follow the chosen item.",
         "preview": "/components/source-files-to-artifact-shelf/",
         "editorialUse": "Carry a generated gallery booklet from the output shelf into a readable document preview",
         "closestMatch": "Folder Search Results",
@@ -2688,13 +2688,13 @@
           "sourceEndFrame": 1376,
           "comparedFrames": 240,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 147,
+          "largestChangeDifferenceFrame": 148,
           "referencePeakFrame": 147,
-          "componentPeakFrame": 237,
+          "componentPeakFrame": 148,
           "baselineMotionGap": 1.824,
-          "previousMotionGap": 2.059,
-          "revisedMotionGap": 1.567,
-          "largestMotionGap": 25.6
+          "previousMotionGap": 1.567,
+          "revisedMotionGap": 1.362,
+          "largestMotionGap": 29.2
         }
       },
       {

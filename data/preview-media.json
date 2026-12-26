@@ -12968,12 +12968,12 @@
   "/component-previews/amend-a-running-checklist.mp4": {
     "fps": 24.0,
     "frames": 360,
-    "sha256": "d40f9d27795d5a8fdf060b3abe67a358a3c9e84989af0b549e8dcc6f9e8f4972",
-    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.d40f9d27795d5a8fdf06.mp4"
+    "sha256": "f1ca4abcc123196a7b46ca25d130518d0ca87525833ad1361366e0ef3e46f309",
+    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.f1ca4abcc123196a7b46.mp4"
   },
   "/component-previews/amend-a-running-checklist.png": {
-    "sha256": "f5d9d85dd5ec4797d318a4cf43f82edd032772276581f69a4a34aa49031821ea",
-    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.f5d9d85dd5ec4797d318.png"
+    "sha256": "1ff409522a5bdb88645c4f5a82988c7f5820c5ae2e36d1679252ba8e643ddcaa",
+    "url": "https://media.betterframes.dev/component-previews/amend-a-running-checklist.1ff409522a5bdb88645c.png"
   },
   "/component-previews/clarification-row-to-choice-card.mp4": {
     "fps": 24.0,
@@ -12988,21 +12988,21 @@
   "/component-previews/source-files-to-artifact-shelf.mp4": {
     "fps": 24.0,
     "frames": 240,
-    "sha256": "f3c740137606cda4067cc202d1360a5358b76976cf40bdde96f6652e7a0767d9",
-    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.f3c740137606cda4067c.mp4"
+    "sha256": "6dc9091769f537f2a992a188e6649298c4769297463842bedb69e9bd83d950b9",
+    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.6dc9091769f537f2a992.mp4"
   },
   "/component-previews/source-files-to-artifact-shelf.png": {
-    "sha256": "599886d752f61fad15dd9e688d174861b08d47907b5944b94496219ec5165895",
-    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.599886d752f61fad15dd.png"
+    "sha256": "185ddf3c7275c53114f4763772235eb04203aeed39fed609520811b1cdabc1cc",
+    "url": "https://media.betterframes.dev/component-previews/source-files-to-artifact-shelf.185ddf3c7275c53114f4.png"
   },
   "/component-previews/task-tile-to-folder-brief.mp4": {
     "fps": 24.0,
     "frames": 272,
-    "sha256": "1632c77ba7f61b82c7879d9e0fd4c13cde516cc46edc099277b9380bcb94f816",
-    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.1632c77ba7f61b82c787.mp4"
+    "sha256": "2de000f7332ceefb57bd80a9b333107805df752826ef79fedc83e25341665845",
+    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.2de000f7332ceefb57bd.mp4"
   },
   "/component-previews/task-tile-to-folder-brief.png": {
-    "sha256": "6d7aa4ff072b09f4bec95dfd3cec45c0a3535987d4c64ccaa09a177e3552dc0c",
-    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.6d7aa4ff072b09f4bec9.png"
+    "sha256": "ce3cfd7f724897b4bfd4c46ae020894eac5d06ceb9cdbd1d85171748cc4eed37",
+    "url": "https://media.betterframes.dev/component-previews/task-tile-to-folder-brief.ce3cfd7f724897b4bfd4.png"
   }
 }
