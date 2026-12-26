@@ -46,10 +46,16 @@ test('verified previews use the reviewed encodes and film timing', () => {
     const row = reviews['X8W-S5STszE'].segments.find(r => 'preview' in r && r.preview === '/components/stepped-tint-tile-field/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 4);
+    assert.equal(row.motionReview.componentPeakFrame, 5);
     assert.equal(row.motionReview.referencePeakFrame, 4);
-    assert.equal(media['/component-previews/stepped-tint-tile-field.mp4'].sha256, '3fa0b1024d0d4f5cacee1c78dc67ddfb094f086a72589b11732ec0824933f6ec');
-    assert.equal(media['/component-previews/stepped-tint-tile-field.png'].sha256, 'c7018d294a92934053651e77372b29be39cb14c792ce6a10fa650b0d0621c7fc');
+    assert.equal(media['/component-previews/stepped-tint-tile-field.mp4'].sha256, '63b6631301817bbf880124324b0131a0bc10a4a396ece741cecbcdde5a419ed1');
+    assert.equal(media['/component-previews/stepped-tint-tile-field.png'].sha256, 'ef80413aa440621ce588701f4a40ac2599132dce0d8e31b77742847748e6292a');
+    assert.equal(row.motionReview.previousMotionGap, 1.896);
+    assert.equal(row.motionReview.comparedFrames, 125);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 125);
+    assert.equal(row.motionReview.revisedMotionGap, 2.145);
+    assert.equal(row.note, "Advanced the opening color change, textured the green field and let edited colors control the opening.");
   }
 });
 
@@ -58,10 +64,16 @@ test('verified previews use the reviewed encodes and film timing for orbiting-as
     const row = reviews['X8W-S5STszE'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/orbiting-asset-cloud-dispersal/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 36);
+    assert.equal(row.motionReview.componentPeakFrame, 40);
     assert.equal(row.motionReview.referencePeakFrame, 3);
-    assert.equal(media['/component-previews/orbiting-asset-cloud-dispersal.mp4'].sha256, 'e6d043e68025e690f54854a46bb0d17a558968bd35731d9c91c8dd47c2994641');
-    assert.equal(media['/component-previews/orbiting-asset-cloud-dispersal.png'].sha256, '8201ea1c5652b820cae50a7be0bdaf25ebfcf5c880a3261e37963ca0a6e6d2b9');
+    assert.equal(media['/component-previews/orbiting-asset-cloud-dispersal.mp4'].sha256, '4a14bf4b5945ef6fc9f3835c42967cb53d40ba4f62fc3f47e010ffbfafc7bd90');
+    assert.equal(media['/component-previews/orbiting-asset-cloud-dispersal.png'].sha256, 'f02b939934d3ec6f91aece9e3b54fbabd57f9e8def1a309a10fc11c107227ce2');
+    assert.equal(row.motionReview.previousMotionGap, 6.161);
+    assert.equal(row.motionReview.comparedFrames, 95);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 95);
+    assert.equal(row.motionReview.revisedMotionGap, 4.928);
+    assert.equal(row.note, "Shortened the flash, accelerated the burst, added streaks and lightning, and varied the size and turn of the orbiting pieces.");
   }
   {
     const row = reviews['X8W-S5STszE'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/contact-strip-to-concept-ring/');
@@ -69,19 +81,29 @@ test('verified previews use the reviewed encodes and film timing for orbiting-as
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 116);
     assert.equal(row.motionReview.referencePeakFrame, 116);
-    assert.equal(media['/component-previews/contact-strip-to-concept-ring.mp4'].sha256, '8cca3b810fac3e9b9782d5d8bf2335d234a71d463e5c86e70d48cbeb3a898e45');
-    assert.equal(media['/component-previews/contact-strip-to-concept-ring.png'].sha256, 'def20d46662d6d5e9ed6f973a5bb3bd78a53991edd960e1655de401d1ed3ce1c');
-    assert.equal(row.note, "The strip expands into a ring and brightens on frame 116. The title color adapts as the selected model moves forward.");
+    assert.equal(media['/component-previews/contact-strip-to-concept-ring.mp4'].sha256, '289ee45a69c8a236b8f509cbb589f1222c98aa727ef600ae9612ce0c8a4190e2');
+    assert.equal(media['/component-previews/contact-strip-to-concept-ring.png'].sha256, '9b959c091b842358e048a221e44207b30356722fd832a438083b85d0dc5bfeac');
+    assert.equal(row.motionReview.previousMotionGap, 5.405);
+    assert.equal(row.motionReview.comparedFrames, 183);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 183);
+    assert.equal(row.motionReview.revisedMotionGap, 5.319);
+    assert.equal(row.note, "Re-timed the strip bending into the ring, the central image expansion and the closing title.");
   }
   {
     const row = reviews['X8W-S5STszE'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/clay-to-painted-turntable/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 6);
+    assert.equal(row.motionReview.componentPeakFrame, 4);
     assert.equal(row.motionReview.referencePeakFrame, 4);
-    assert.equal(media['/component-previews/clay-to-painted-turntable.mp4'].sha256, '1c6863c8719fbd2dac524ad454fa96e71e790c7b844f2b06202af13f042b56cf');
-    assert.equal(media['/component-previews/clay-to-painted-turntable.png'].sha256, '6641f8e8e00a91d51560cadc84df69b69e9af0efc5aedcdcce7dac8ddac2d1a1');
-    assert.equal(row.note, "The spinner blends into the pink turntable. Caption contrast adjusts to the edited background and the model keeps its position through the material change.");
+    assert.equal(media['/component-previews/clay-to-painted-turntable.mp4'].sha256, '7f56eccc08b05d8b6cd38c599d105c63c6c08b7575c4e0160670ca7c3d43dd0d');
+    assert.equal(media['/component-previews/clay-to-painted-turntable.png'].sha256, '4b58f28ff329e7613b4f08588ab0c07bb436807e5da5734d8c77a6bebb9de403');
+    assert.equal(row.motionReview.previousMotionGap, 2.025);
+    assert.equal(row.motionReview.comparedFrames, 125);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 125);
+    assert.equal(row.motionReview.revisedMotionGap, 1.483);
+    assert.equal(row.note, "Added railings and windows to the rotating tower, staggered the falling letters and kept the final caption in place.");
   }
   {
     const row = reviews['X8W-S5STszE'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/model-pullback-to-world-title/');
@@ -89,7 +111,13 @@ test('verified previews use the reviewed encodes and film timing for orbiting-as
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 209);
     assert.equal(row.motionReview.referencePeakFrame, 209);
-    assert.equal(media['/component-previews/model-pullback-to-world-title.mp4'].sha256, '117433750527a3e030fcb4e247d443318646249552699f628b1b7d937a3179ce');
-    assert.equal(media['/component-previews/model-pullback-to-world-title.png'].sha256, '722ea1a06144fca569a8b573b619976db650b0c36e1163dadc3362bf1ee01ea3');
+    assert.equal(media['/component-previews/model-pullback-to-world-title.mp4'].sha256, '834effb28534725af398e5ada862334a68e0dfeadc8190db11a5b441faf7ba82');
+    assert.equal(media['/component-previews/model-pullback-to-world-title.png'].sha256, '3898a43f1fe4f20097d345b3a00be17c30d5e9e416585015ae5fdf399a9dc45a');
+    assert.equal(row.motionReview.previousMotionGap, 7.704);
+    assert.equal(row.motionReview.comparedFrames, 210);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 210);
+    assert.equal(row.motionReview.revisedMotionGap, 8.213);
+    assert.equal(row.note, "Started the camera closer to the model, added four particle formations and reframed the moving fill inside the title.");
   }
 });
