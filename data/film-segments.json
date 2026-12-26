@@ -2562,7 +2562,7 @@
         "end": 15.833333333333334,
         "name": "Radial Filament Tunnel",
         "decision": "Built",
-        "note": "The filament field fades up from black and accelerates deeper into the radial tunnel. Both renderer paths were checked.",
+        "note": "Keep the original 475-frame opening and fade the rotating filaments back to black over the continuation.",
         "preview": "/components/radial-filament-tunnel/",
         "pick": true,
         "editorialUse": "Give a suspense cue or nocturnal exhibit one continuous field under several title changes",
@@ -2576,9 +2576,10 @@
           "referencePeakFrame": 302,
           "componentPeakFrame": 116,
           "baselineMotionGap": 0.208,
-          "previousMotionGap": 0.172,
+          "previousMotionGap": 0.126,
           "revisedMotionGap": 0.126,
-          "largestMotionGap": 2.4
+          "largestMotionGap": 2.4,
+          "deliveryFrames": 591
         }
       },
       {

@@ -60,8 +60,14 @@ test('verified previews use the reviewed encodes and film timing for radial-fila
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 116);
     assert.equal(row.motionReview.referencePeakFrame, 302);
-    assert.equal(media['/component-previews/radial-filament-tunnel.mp4'].sha256, '70d585c49eb3da68a7e447b6e3879376aaecfc3b24ed9a523471897099a5e0be');
+    assert.equal(media['/component-previews/radial-filament-tunnel.mp4'].sha256, '7e4560595663a8de28ac3013df175579a53ec8d0a15ac27f7907b6485f06740d');
     assert.equal(media['/component-previews/radial-filament-tunnel.png'].sha256, 'ae0ca99172ba53b7435ea328ce31bc393ee20b08bb37cf4b106151f7863bb3f8');
+    assert.equal(row.motionReview.previousMotionGap, 0.126);
+    assert.equal(row.motionReview.comparedFrames, 475);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 591);
+    assert.equal(row.motionReview.revisedMotionGap, 0.126);
+    assert.equal(row.note, "Keep the original 475-frame opening and fade the rotating filaments back to black over the continuation.");
   }
   {
     const row = reviews['9DmebWQcBv0'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/replace-one-instrument-layer/');
