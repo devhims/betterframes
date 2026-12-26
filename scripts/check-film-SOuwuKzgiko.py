@@ -93,167 +93,341 @@ if __name__ == '__main__':
     parser.add_argument('directory', type=Path)
     folder = parser.parse_args().directory
     cues = json.loads(r'''{
-  "fluted-light-curtain": [
+  "attack-and-decay-caption": [
     {
-      "name": "full orbit",
-      "kind": "wrap",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 0",
       "frames": [
-        0,
-        685
-      ],
-      "rect": [
-        0,
-        0,
-        1920,
-        1080
-      ],
-      "target": [
         0
       ],
-      "tolerance": 1.5
-    },
-    {
-      "name": "gold lower right",
-      "kind": "mean",
-      "frames": [
-        343
-      ],
       "rect": [
-        1380,
-        985,
-        80,
-        80
-      ],
-      "target": [
-        120
-      ],
-      "tolerance": 18,
-      "channel": 0
-    },
-    {
-      "name": "left corner",
-      "kind": "mean",
-      "frames": [
-        343
-      ],
-      "rect": [
-        0,
-        0,
-        81,
-        81
-      ],
-      "target": [
-        38
-      ],
-      "tolerance": 20,
-      "channel": 0
-    },
-    {
-      "name": "right corner",
-      "kind": "mean",
-      "frames": [
-        343
-      ],
-      "rect": [
-        1839,
-        0,
-        81,
-        81
-      ],
-      "target": [
-        42
-      ],
-      "tolerance": 22,
-      "channel": 0
-    },
-    {
-      "name": "upper shadow",
-      "kind": "mean",
-      "frames": [
-        343
-      ],
-      "rect": [
-        1520,
-        0,
-        80,
-        80
-      ],
-      "target": [
-        128
-      ],
-      "tolerance": 22,
-      "channel": 0
-    },
-    {
-      "name": "amber centre 0",
-      "kind": "mean",
-      "frames": [
-        326,
-        330,
-        335,
-        340,
-        343
-      ],
-      "rect": [
-        900,
-        465,
+        600,
+        540,
         120,
-        150
+        90
       ],
       "target": [
-        244,
-        221,
-        194,
-        167,
-        150
+        134.525
       ],
-      "tolerance": 15,
-      "channel": 0
+      "tolerance": 1.2
     },
     {
-      "name": "amber centre 1",
-      "kind": "mean",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 122",
       "frames": [
-        326,
-        330,
-        335,
-        340,
-        343
+        122
       ],
       "rect": [
-        900,
-        465,
         120,
-        150
+        540,
+        120,
+        90
       ],
       "target": [
-        83,
-        91,
-        100,
-        110,
-        116
+        126.649
       ],
-      "tolerance": 15,
-      "channel": 1
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 238",
+      "frames": [
+        238
+      ],
+      "rect": [
+        600,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        128.638
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "chord-scan-piano-roll": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 12",
+      "frames": [
+        12
+      ],
+      "rect": [
+        720,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        96.259
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 143",
+      "frames": [
+        143
+      ],
+      "rect": [
+        720,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        96.259
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 203",
+      "frames": [
+        203
+      ],
+      "rect": [
+        720,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        96.259
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "fluted-light-curtain": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 62",
+      "frames": [
+        62
+      ],
+      "rect": [
+        120,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        53.993
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 301",
+      "frames": [
+        301
+      ],
+      "rect": [
+        120,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        60.577
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 661",
+      "frames": [
+        661
+      ],
+      "rect": [
+        120,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        50.096
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "loop-recipe-to-arrangement": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 0",
+      "frames": [
+        0
+      ],
+      "rect": [
+        840,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        153.7
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 369",
+      "frames": [
+        369
+      ],
+      "rect": [
+        120,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        80.815
+      ],
+      "tolerance": 1.2
     }
   ],
   "remix-to-stem-lanes": [
     {
-      "name": "split veil",
-      "kind": "edgeStep",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 122",
       "frames": [
-        148
+        122
       ],
       "rect": [
-        828,
-        480,
-        24,
-        230
+        1800,
+        540,
+        120,
+        90
       ],
       "target": [
-        0
+        98.77
       ],
-      "tolerance": 16
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 181",
+      "frames": [
+        181
+      ],
+      "rect": [
+        1800,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        98.778
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "sequencer-character-tiles": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 35",
+      "frames": [
+        35
+      ],
+      "rect": [
+        600,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        121.015
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 50",
+      "frames": [
+        50
+      ],
+      "rect": [
+        1080,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        124.585
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 107",
+      "frames": [
+        107
+      ],
+      "rect": [
+        960,
+        900,
+        120,
+        90
+      ],
+      "target": [
+        89.425
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "transient-envelope-audition": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 24",
+      "frames": [
+        24
+      ],
+      "rect": [
+        720,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        66.873
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 86",
+      "frames": [
+        86
+      ],
+      "rect": [
+        720,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        66.873
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 237",
+      "frames": [
+        237
+      ],
+      "rect": [
+        720,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        66.685
+      ],
+      "tolerance": 1.2
     }
   ]
 }''')

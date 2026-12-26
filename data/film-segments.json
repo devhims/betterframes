@@ -2562,7 +2562,7 @@
         "end": 1.8,
         "name": "Sequencer Character Tiles",
         "decision": "Built",
-        "note": "Use the shared curtain renderer behind the sequencer tiles.",
+        "note": "Adjusted when the character tiles enter and when the second pattern fills in.",
         "preview": "/components/sequencer-character-tiles/",
         "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
         "closestMatch": "3D Sequencer Key Grid",
@@ -2571,12 +2571,12 @@
           "sourceEndFrame": 107,
           "comparedFrames": 108,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 32,
+          "largestChangeDifferenceFrame": 11,
           "referencePeakFrame": 10,
           "componentPeakFrame": 10,
           "baselineMotionGap": 1.543,
           "previousMotionGap": 0.296,
-          "revisedMotionGap": 0.296,
+          "revisedMotionGap": 0.303,
           "largestMotionGap": 1.1,
           "deliveryFrames": 108
         }
@@ -2586,7 +2586,7 @@
         "end": 7.533333333333333,
         "name": "Fluted Light Curtain",
         "decision": "Built",
-        "note": "Complete the 686-frame sweep, adjust upper-corner shadows and derive the secondary light from replacement colors.",
+        "note": "Raised the fluted light field to native 1080p and checked the exposed bands through the sweep.",
         "preview": "/components/fluted-light-curtain/",
         "pick": true,
         "editorialUse": "Carry a stage lineup across several acts using a single moving background",
@@ -2601,17 +2601,17 @@
           "componentPeakFrame": 336,
           "baselineMotionGap": 1.036,
           "previousMotionGap": 1.054,
-          "revisedMotionGap": 1.054,
+          "revisedMotionGap": 1.053,
           "largestMotionGap": 12.5,
           "visibleBackground": {
             "frames": 344,
             "region": "Uncovered edges at 320x180, excluding tiles, titles and interface panels. Masks change at frames 24, 194 and 325.",
             "previousRGBError": 38.8339,
-            "rgbError": 9.415,
+            "rgbError": 9.4228,
             "previousLumaError": 35.4512,
-            "lumaError": 7.5091,
+            "lumaError": 7.5186,
             "previousLumaMotionGap": 0.2049,
-            "lumaMotionGap": 0.1139
+            "lumaMotionGap": 0.1142
           },
           "deliveryFrames": 686
         }
@@ -2660,7 +2660,7 @@
         "end": 39.75,
         "name": "Loop Recipe to Arrangement",
         "decision": "Built",
-        "note": "Carry the revised glass shading through the arrangement transition.",
+        "note": "Retimed the arrangement caption and retained the opening title through the handoff.",
         "preview": "/components/loop-recipe-to-arrangement/",
         "pick": true,
         "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
@@ -2675,7 +2675,7 @@
           "componentPeakFrame": 134,
           "baselineMotionGap": 0.499,
           "previousMotionGap": 0.228,
-          "revisedMotionGap": 0.228,
+          "revisedMotionGap": 0.227,
           "largestMotionGap": 3.1,
           "deliveryFrames": 678
         }
@@ -2693,7 +2693,7 @@
         "end": 45.36666666666667,
         "name": "Transient Envelope Audition",
         "decision": "Built",
-        "note": "The enlarged transient editor and knob strip leave space for a separate caption layer.",
+        "note": "Reframed the transient graph and its time divisions.",
         "preview": "/components/transient-envelope-audition/",
         "pick": true,
         "editorialUse": "Teach the difference between raising the initial snap and lengthening the decay of a drum hit",
@@ -2703,13 +2703,14 @@
           "sourceEndFrame": 2721,
           "comparedFrames": 251,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 250,
+          "largestChangeDifferenceFrame": 104,
           "referencePeakFrame": 250,
-          "componentPeakFrame": 242,
+          "componentPeakFrame": 243,
           "baselineMotionGap": 0.692,
-          "previousMotionGap": 0.653,
-          "revisedMotionGap": 0.565,
-          "largestMotionGap": 6.9
+          "previousMotionGap": 0.565,
+          "revisedMotionGap": 0.545,
+          "largestMotionGap": 6.1,
+          "deliveryFrames": 251
         }
       },
       {
@@ -2717,7 +2718,7 @@
         "end": 45.233333333333334,
         "name": "Attack and Decay Caption",
         "decision": "Built",
-        "note": "The leading letters stretch in two waves over a fixed baseline. The caption clears on frames 102–104 and the second phrase opens from its tail. The replacement uses Inter with a crisper exit than the original.",
+        "note": "Adjusted the attack and tail caption exits over the moving light field.",
         "preview": "/components/attack-and-decay-caption/",
         "editorialUse": "Give a percussion lesson two visually distinct captions for onset and release",
         "closestMatch": "Repeating Word Caption",
@@ -2730,9 +2731,10 @@
           "referencePeakFrame": 102,
           "componentPeakFrame": 102,
           "baselineMotionGap": 0.693,
-          "previousMotionGap": 0.599,
+          "previousMotionGap": 0.541,
           "revisedMotionGap": 0.541,
-          "largestMotionGap": 3.4
+          "largestMotionGap": 3.3,
+          "deliveryFrames": 241
         }
       },
       {
@@ -2755,7 +2757,7 @@
         "end": 64.73333333333333,
         "name": "Chord Scan Piano Roll",
         "decision": "Built",
-        "note": "The right-hand roll scans the note groups on frames 65, 120 and 175. Note colors adapt to the roll surface.",
+        "note": "Aligned the note blocks and timeline ruler with the keyboard.",
         "preview": "/components/chord-scan-piano-roll/",
         "pick": true,
         "editorialUse": "Follow a reharmonized progression and identify each triad from its actual notes",
@@ -2771,7 +2773,8 @@
           "baselineMotionGap": 0.242,
           "previousMotionGap": 0.093,
           "revisedMotionGap": 0.093,
-          "largestMotionGap": 0.7
+          "largestMotionGap": 0.7,
+          "deliveryFrames": 216
         }
       },
       {
@@ -2787,7 +2790,7 @@
         "end": 71.91666666666667,
         "name": "Remix to Stem Lanes",
         "decision": "Built",
-        "note": "Hold the title through frame 212, preserve the backdrop through the fade and show every selected track in the progress dialog.",
+        "note": "Reduced waveform height and tightened the transport icons above the stem lanes.",
         "preview": "/components/remix-to-stem-lanes/",
         "pick": true,
         "editorialUse": "Demonstrate offline separation of a field recording into independent tracks",
@@ -2797,13 +2800,13 @@
           "sourceEndFrame": 4314,
           "comparedFrames": 225,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 77,
+          "largestChangeDifferenceFrame": 81,
           "referencePeakFrame": 77,
-          "componentPeakFrame": 77,
+          "componentPeakFrame": 224,
           "baselineMotionGap": 0.356,
-          "previousMotionGap": 0.099,
-          "revisedMotionGap": 0.097,
-          "largestMotionGap": 1.8,
+          "previousMotionGap": 0.097,
+          "revisedMotionGap": 0.087,
+          "largestMotionGap": 1.0,
           "deliveryFrames": 225
         }
       },
