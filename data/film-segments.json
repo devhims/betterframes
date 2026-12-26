@@ -2586,7 +2586,7 @@
         "end": 7.04,
         "name": "Selection to Bold Toolbar",
         "decision": "Built",
-        "note": "The selection and floating toolbar now share the opening type treatment with the palette sequence.",
+        "note": "The toolbar follows the selected word. Label and highlight colors adjust to the replacement background.",
         "preview": "/components/selection-to-bold-toolbar/",
         "editorialUse": "Demonstrate changing a quote’s weight while preserving its selection and baseline",
         "closestMatch": "Inline Letter Edit",
@@ -2599,7 +2599,7 @@
           "referencePeakFrame": 40,
           "componentPeakFrame": 40,
           "baselineMotionGap": 2.369,
-          "previousMotionGap": 2.002,
+          "previousMotionGap": 1.777,
           "revisedMotionGap": 1.777,
           "largestMotionGap": 10.8
         }
@@ -2609,7 +2609,7 @@
         "end": 10.32,
         "name": "Brand Swatch Coordinate Grid",
         "decision": "Built",
-        "note": "The selection cuts to the illuminated palette and coordinate grid on frame four.",
+        "note": "The selected text cuts to the palette on frame four. The toolbar highlight adapts to the selected paper.",
         "preview": "/components/brand-swatch-coordinate-grid/",
         "pick": true,
         "editorialUse": "Reveal a fashion label’s palette at selected positions on a transparent grid",
@@ -2623,7 +2623,7 @@
           "referencePeakFrame": 4,
           "componentPeakFrame": 4,
           "baselineMotionGap": 4.341,
-          "previousMotionGap": 3.379,
+          "previousMotionGap": 2.213,
           "revisedMotionGap": 2.213,
           "largestMotionGap": 31.1
         }

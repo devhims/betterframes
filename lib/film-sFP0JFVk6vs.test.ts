@@ -50,6 +50,7 @@ test('verified previews use the reviewed encodes and film timing for selection-t
     assert.equal(row.motionReview.referencePeakFrame, 40);
     assert.equal(media['/component-previews/selection-to-bold-toolbar.mp4'].sha256, '4cc6cea957126a7a71bffef2ec5643e0388b5bf360bd3565176623ace603cd60');
     assert.equal(media['/component-previews/selection-to-bold-toolbar.png'].sha256, '4ee5b27cc4aaf4f21f51b7c10cec5648f16df90931b79435fe7724718d3dea36');
+    assert.equal(row.note, "The toolbar follows the selected word. Label and highlight colors adjust to the replacement background.");
   }
   {
     const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/brand-swatch-coordinate-grid/');
@@ -57,8 +58,9 @@ test('verified previews use the reviewed encodes and film timing for selection-t
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 4);
     assert.equal(row.motionReview.referencePeakFrame, 4);
-    assert.equal(media['/component-previews/brand-swatch-coordinate-grid.mp4'].sha256, '56cc8fabaf7baa4569bef0ece762b380949b1e1b95f0bbc42108622f52228eaa');
-    assert.equal(media['/component-previews/brand-swatch-coordinate-grid.png'].sha256, '60107fc31c3a3fca365d611c64375a5ba9eb92ee5fc4528e9662c1523f873169');
+    assert.equal(media['/component-previews/brand-swatch-coordinate-grid.mp4'].sha256, 'bd628393537ed67d403ea6a4ca48c7f6e5332bda3b5cdb58c46e08b18f6ca53a');
+    assert.equal(media['/component-previews/brand-swatch-coordinate-grid.png'].sha256, '4c93af640190e453afc1e701207544fff353c6afc18759b157219e1a6b8ef5c8');
+    assert.equal(row.note, "The selected text cuts to the palette on frame four. The toolbar highlight adapts to the selected paper.");
   }
   {
     const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/brief-to-branded-slide-rail/');
