@@ -493,5 +493,9 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "approved-deck-to-selected-chat": "pro",
+  "coedit-a-live-review-deck": "pro",
+  "members-and-sources-to-shared-workspace": "pro",
+  "mention-agent-to-assigned-comment-review": "pro"
 }

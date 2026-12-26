@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/approved-deck-to-selected-chat.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 857,
+    "sha256": "f4e11407b94a00e42cb9e125363b199f89777915605b009ec48d5d84e8bad10b",
+    "url": "https://media.betterframes.dev/component-previews/approved-deck-to-selected-chat.f4e11407b94a00e42cb9.mp4"
+  },
+  "/component-previews/approved-deck-to-selected-chat.png": {
+    "sha256": "0f986aa31ac637e2d7b46f0bb8a8070c7c934f23acbb4cb36bf9fadd4064be21",
+    "url": "https://media.betterframes.dev/component-previews/approved-deck-to-selected-chat.0f986aa31ac637e2d7b4.png"
+  },
+  "/component-previews/coedit-a-live-review-deck.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 857,
+    "sha256": "dee69a7a0b6362c137cb134e009cb6801b46e04a27b9a3e3f0fc8efc69525ed2",
+    "url": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.dee69a7a0b6362c137cb.mp4"
+  },
+  "/component-previews/coedit-a-live-review-deck.png": {
+    "sha256": "2e2cc6ca7db455e74513c538c57ec90f92dd38d2f966c6ec982035cc786df6ca",
+    "url": "https://media.betterframes.dev/component-previews/coedit-a-live-review-deck.2e2cc6ca7db455e74513.png"
+  },
+  "/component-previews/members-and-sources-to-shared-workspace.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 959,
+    "sha256": "0189a5969f93ed0449056cf40362a065a4f1adb5ffabfd8ef0cc270675bf9a88",
+    "url": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.0189a5969f93ed044905.mp4"
+  },
+  "/component-previews/members-and-sources-to-shared-workspace.png": {
+    "sha256": "6d0edc4999fe9dccaf66b5ccfe033736121d824d800d69801f7556499552f651",
+    "url": "https://media.betterframes.dev/component-previews/members-and-sources-to-shared-workspace.6d0edc4999fe9dccaf66.png"
+  },
+  "/component-previews/mention-agent-to-assigned-comment-review.mp4": {
+    "fps": 59.94005994005994,
+    "frames": 486,
+    "sha256": "8b2e684843ac2acadbf4efccf2ce5541c9ab5aee488d369b6d91b5caa1ec846f",
+    "url": "https://media.betterframes.dev/component-previews/mention-agent-to-assigned-comment-review.8b2e684843ac2acadbf4.mp4"
+  },
+  "/component-previews/mention-agent-to-assigned-comment-review.png": {
+    "sha256": "7d9bcabb48680593da9b4d4c6b076b846a606d063d0390f1021799c1b3f0bc2a",
+    "url": "https://media.betterframes.dev/component-previews/mention-agent-to-assigned-comment-review.7d9bcabb48680593da9b.png"
   }
 }
