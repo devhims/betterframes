@@ -29,6 +29,37 @@ def check(cue, frames):
             values.append(float(np.linalg.norm(np.diff(a.mean(0),axis=0),axis=1).max()))
         elif kind=='mean':
             values.append(float(a[:,:,cue['channel']].mean()))
+        elif kind=='backtrack':
+            # Compare every sampled position with the most advanced prior
+            # position. Several small reversed steps accumulate into one fault.
+            positions=[]
+            for frame in crops:
+                hits=np.flatnonzero((frame.min(2)>cue['threshold']).mean(0)>.17)
+                if not hits.size: break
+                positions.append(int(hits[-1]))
+            if len(positions)!=len(crops):
+                values=[None]
+            else:
+                direction=cue['direction']
+                if direction not in [-1,1]: raise ValueError('Invalid direction')
+                travel=direction*np.array(positions)
+                values=[float((np.maximum.accumulate(travel)-travel).max())]
+            break
+        elif kind=='brightness':
+            values.append(float(a.mean()))
+        elif kind=='bandDip':
+            # Local trough relative to equally sized strips on both sides.
+            top,center,bottom=np.split(a,3,axis=0)
+            values.append(max(0.,float((top.mean()+bottom.mean())/2-center.mean())))
+        elif kind=='change':
+            factor=cue.get('areaFactor',1)
+            if not isinstance(factor,int) or factor<1 or w%factor or h%factor:
+                raise ValueError('areaFactor must divide both dimensions')
+            if factor>1:
+                crops=[a.reshape(h//factor,factor,w//factor,factor,3).mean((1,3)) for a in crops]
+            for first,second in zip(crops,crops[1:]):
+                values.append(float(abs(first-second).mean()))
+            break
         elif kind=='wrap':
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
@@ -64,22 +95,214 @@ if __name__ == '__main__':
     cues = json.loads(r'''{
   "defocused-color-pools": [
     {
-      "name": "full cycle",
-      "kind": "wrap",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 73",
       "frames": [
+        73
+      ],
+      "rect": [
+        960,
         0,
+        120,
+        90
+      ],
+      "target": [
+        174.837
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 186",
+      "frames": [
+        186
+      ],
+      "rect": [
+        120,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        68.727
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 371",
+      "frames": [
         371
       ],
       "rect": [
         0,
-        0,
-        1920,
-        1080
+        360,
+        120,
+        90
       ],
       "target": [
+        164.982
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "isolating-feature-tabs": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 0",
+      "frames": [
         0
       ],
-      "tolerance": 2
+      "rect": [
+        840,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        155.714
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 16",
+      "frames": [
+        16
+      ],
+      "rect": [
+        840,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        182.104
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 41",
+      "frames": [
+        41
+      ],
+      "rect": [
+        240,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        226.946
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "proof-strip-to-revision": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 35",
+      "frames": [
+        35
+      ],
+      "rect": [
+        480,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        243.609
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 88",
+      "frames": [
+        88
+      ],
+      "rect": [
+        480,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        154.573
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 141",
+      "frames": [
+        141
+      ],
+      "rect": [
+        1680,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        97.902
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "three-canvas-edit-inspector": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 9",
+      "frames": [
+        9
+      ],
+      "rect": [
+        1440,
+        900,
+        120,
+        90
+      ],
+      "target": [
+        58.718
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 65",
+      "frames": [
+        65
+      ],
+      "rect": [
+        1680,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        236.681
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 121",
+      "frames": [
+        121
+      ],
+      "rect": [
+        360,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        214.224
+      ],
+      "tolerance": 1.2
     }
   ]
 }''')

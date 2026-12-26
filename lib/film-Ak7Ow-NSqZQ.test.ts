@@ -46,10 +46,16 @@ test('verified previews use the reviewed encodes and film timing', () => {
     const row = reviews['Ak7Ow-NSqZQ'].segments.find(r => 'preview' in r && r.preview === '/components/isolating-feature-tabs/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 1);
+    assert.equal(row.motionReview.componentPeakFrame, 2);
     assert.equal(row.motionReview.referencePeakFrame, 1);
-    assert.equal(media['/component-previews/isolating-feature-tabs.mp4'].sha256, '7a60e64048a8b0e21471326b92955f5f8d1730779bcbfa5ebb729f92de0016b8');
-    assert.equal(media['/component-previews/isolating-feature-tabs.png'].sha256, 'af8860a5a3e30bbbb895b35942c00b59df9e920cec6892e3bfd1ca588f7aaf1f');
+    assert.equal(media['/component-previews/isolating-feature-tabs.mp4'].sha256, 'c95f05e5b85026a0c79c5d8dca0b5c098776c5dcf251aecfe1aa682d7b653143');
+    assert.equal(media['/component-previews/isolating-feature-tabs.png'].sha256, 'ee8017588d9138f78b6bb818bafe48ebc37b489501019c3928931e4f722acab8');
+    assert.equal(row.motionReview.previousMotionGap, 0.955);
+    assert.equal(row.motionReview.comparedFrames, 48);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 48);
+    assert.equal(row.motionReview.revisedMotionGap, 1.397);
+    assert.equal(row.note, "Adjusted the opening shadow and the glow behind the selected tab.");
   }
 });
 
@@ -60,32 +66,43 @@ test('verified previews use the reviewed encodes and film timing for proof-strip
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 82);
     assert.equal(row.motionReview.referencePeakFrame, 82);
-    assert.equal(media['/component-previews/proof-strip-to-revision.mp4'].sha256, '3dd45cd904c3ef6a0f8b79ab1c75ab6794999f4eee4d755ead43c3e6a4b5c661');
-    assert.equal(media['/component-previews/proof-strip-to-revision.png'].sha256, '4e2c790697f983fb7d150263f491825f7cdfe8e8a9ac5dbeef6fca5d4ed79c47');
-    assert.equal(row.note, "The proof strip scrolls from the request into the revision at frame 82. Conversation text now adapts to the tinted paper.");
+    assert.equal(media['/component-previews/proof-strip-to-revision.mp4'].sha256, 'fa04dbfa9debe54ba7c7403128e7a236e4de7c11aa1cd70d8963e7b507b0e20f');
+    assert.equal(media['/component-previews/proof-strip-to-revision.png'].sha256, 'c661d7a7a5944ae3ea97895079dee1e360875fc053c287db3794a3dd8944561f');
+    assert.equal(row.motionReview.previousMotionGap, 2.952);
+    assert.equal(row.motionReview.comparedFrames, 178);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 178);
+    assert.equal(row.motionReview.revisedMotionGap, 2.499);
+    assert.equal(row.note, "Brought in the proof placeholders earlier and held the revised image until the reveal.");
   }
   {
     const row = reviews['Ak7Ow-NSqZQ'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/three-canvas-edit-inspector/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 8);
+    assert.equal(row.motionReview.componentPeakFrame, 9);
     assert.equal(row.motionReview.referencePeakFrame, 4);
-    assert.equal(media['/component-previews/three-canvas-edit-inspector.mp4'].sha256, '70b1345e8008122b935efd53f84b9f1e191b22961a13dc000f2a345c510074be');
-    assert.equal(media['/component-previews/three-canvas-edit-inspector.png'].sha256, 'b1cc482482ac22008d7a4795f56bb8cb713cd6b0e4da740652ab5d719160a358');
+    assert.equal(media['/component-previews/three-canvas-edit-inspector.mp4'].sha256, '838d89ed73231f54e59fb31b641cc48427c5242edffa6e6a379ce86cd8c3aa6e');
+    assert.equal(media['/component-previews/three-canvas-edit-inspector.png'].sha256, '7695ec4ebae350bcf45d8ef324dca21816872882e26d99a55419b6141c039643');
+    assert.equal(row.motionReview.previousMotionGap, 2.727);
+    assert.equal(row.motionReview.comparedFrames, 144);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 144);
+    assert.equal(row.motionReview.revisedMotionGap, 2.833);
+    assert.equal(row.note, "Adjusted the three panel entrances and framing, with a labeled color inspector on the center canvas.");
   }
   {
     const row = reviews['Ak7Ow-NSqZQ'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/defocused-color-pools/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 71);
+    assert.equal(row.motionReview.componentPeakFrame, 72);
     assert.equal(row.motionReview.referencePeakFrame, 79);
-    assert.equal(media['/component-previews/defocused-color-pools.mp4'].sha256, 'b42e890cb1f7e78f20453c9cf57d292d25c86cab1382b64ce2620d18ec9d7ce3');
-    assert.equal(media['/component-previews/defocused-color-pools.png'].sha256, '4a8a8919b0daefb01cbdc9432b34e93a3b1679717bcf02d61e18b6de9ae72324');
+    assert.equal(media['/component-previews/defocused-color-pools.mp4'].sha256, '55f512715f3d2df873eab6a2eca902ce8d1562f519e599702c9d619e0e6a6af5');
+    assert.equal(media['/component-previews/defocused-color-pools.png'].sha256, '68d9ded4de8e95b81593b7eedf4b615df027c9cfabecacc7083e4a970ea1b22a');
     assert.equal(row.motionReview.previousMotionGap, 1.181);
     assert.equal(row.motionReview.comparedFrames, 186);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 372);
-    assert.equal(row.motionReview.revisedMotionGap, 1.181);
-    assert.equal(row.note, "Show the full 372-frame path so both pools return to their starting positions.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.105);
+    assert.equal(row.note, "Retuned the two drifting light pools and the lower wash. The loop continues after the reference cut.");
   }
 });
