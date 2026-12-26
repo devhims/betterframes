@@ -2553,5 +2553,247 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "4Leardp_AGc": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.6,
+        "name": "Opening flare and product name",
+        "decision": "Reuse",
+        "note": "Four Point Star Flare can introduce a separate editable product lockup."
+      },
+      {
+        "start": 1.6,
+        "end": 4.766666666666667,
+        "name": "Workspace divides into angled panels",
+        "decision": "Reuse",
+        "note": "Receding Window Stack captures the layered app-window depth; the source also angles the individual panels.",
+        "preview": "/components/receding-window-stack/"
+      },
+      {
+        "start": 4.766666666666667,
+        "end": 6.833333333333333,
+        "name": "Assistant introduction",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the compact introduction.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 6.833333333333333,
+        "end": 10.866666666666667,
+        "name": "Phrase Fragments to Word",
+        "decision": "Built",
+        "note": "The moving fragments pull into one word and enlarge past the frame. Letter widths and wrapping follow the supplied phrases.",
+        "preview": "/components/phrase-fragments-to-word/",
+        "pick": true,
+        "editorialUse": "Break an existing claim into fragments and reveal the principle that ties a new workflow together",
+        "closestMatch": "Staggered Letter Reveal",
+        "motionReview": {
+          "sourceStartFrame": 205,
+          "sourceEndFrame": 325,
+          "comparedFrames": 121,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 61,
+          "referencePeakFrame": 120,
+          "componentPeakFrame": 120,
+          "baselineMotionGap": 1.391,
+          "previousMotionGap": 0.942,
+          "revisedMotionGap": 0.588,
+          "largestMotionGap": 3.4
+        }
+      },
+      {
+        "start": 10.866666666666667,
+        "end": 13.7,
+        "name": "Introducing the new workspace",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal can carry the introducing credit and colored workspace name.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 13.7,
+        "end": 15.666666666666666,
+        "name": "Mode control close-up",
+        "decision": "Reuse",
+        "note": "Isolating Feature Tabs covers the focused application mode.",
+        "preview": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.a06728a3d5e2e01df97d.mp4"
+      },
+      {
+        "start": 15.666666666666666,
+        "end": 16.9,
+        "name": "First draft chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the chapter.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 16.9,
+        "end": 20.766666666666666,
+        "name": "Request a first draft from an attachment",
+        "decision": "Reuse",
+        "note": "Context to Draft can place the request and attached file beside the resulting document.",
+        "preview": "https://media.betterframes.dev/component-previews/context-to-draft.6d1172cafb006879f9a0.mp4"
+      },
+      {
+        "start": 20.766666666666666,
+        "end": 21.933333333333334,
+        "name": "Version chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal can supply the centered chapter and highlighted term.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 21.933333333333334,
+        "end": 24.633333333333333,
+        "name": "Selection Length Rail",
+        "decision": "Built",
+        "note": "The highlighted excerpt stays visible while the vertical rail opens and the active level moves. Text contrast adapts to the selection.",
+        "preview": "/components/selection-length-rail/",
+        "pick": true,
+        "editorialUse": "Demonstrate how a writer adjusts a selected passage while preserving its context",
+        "closestMatch": "Selection to Bold Toolbar",
+        "motionReview": {
+          "sourceStartFrame": 658,
+          "sourceEndFrame": 738,
+          "comparedFrames": 81,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 33,
+          "referencePeakFrame": 3,
+          "componentPeakFrame": 4,
+          "baselineMotionGap": 1.885,
+          "previousMotionGap": 1.225,
+          "revisedMotionGap": 1.198,
+          "largestMotionGap": 6.8
+        }
+      },
+      {
+        "start": 24.633333333333333,
+        "end": 26.566666666666666,
+        "name": "Feedback chapter framed by curved light",
+        "decision": "Reuse",
+        "note": "Four Point Star Flare can layer behind the central text at wide scale."
+      },
+      {
+        "start": 26.566666666666666,
+        "end": 29.2,
+        "name": "Suggestion Tool to Note",
+        "decision": "Built",
+        "note": "The toolbar opens into the note. The suggestion finishes appearing before the settled hold. The example copy and pointer differ.",
+        "preview": "/components/suggestion-tool-to-note/",
+        "pick": true,
+        "editorialUse": "Offer specific editorial feedback beside the selected text without silently changing the draft",
+        "closestMatch": "Timecoded Review Comment Pins",
+        "motionReview": {
+          "sourceStartFrame": 797,
+          "sourceEndFrame": 875,
+          "comparedFrames": 79,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 39,
+          "referencePeakFrame": 78,
+          "componentPeakFrame": 78,
+          "baselineMotionGap": 1.187,
+          "previousMotionGap": 0.932,
+          "revisedMotionGap": 0.879,
+          "largestMotionGap": 3.0
+        }
+      },
+      {
+        "start": 29.2,
+        "end": 31.033333333333335,
+        "name": "Turn a concept into a working project",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the concepts chapter.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 31.033333333333335,
+        "end": 35.36666666666667,
+        "name": "Type the app idea",
+        "decision": "Reuse",
+        "note": "Custom Order Prompt Close-Up can carry the angled prompt entry and pullback.",
+        "preview": "/components/custom-order-prompt-close-up/"
+      },
+      {
+        "start": 35.36666666666667,
+        "end": 37.766666666666666,
+        "name": "Select a block of source text",
+        "decision": "Reuse",
+        "note": "Selection to Bold Toolbar supplies the range highlight and contextual action over code-like text.",
+        "preview": "https://media.betterframes.dev/component-previews/selection-to-bold-toolbar.bd8bc7318a0854b4e286.mp4"
+      },
+      {
+        "start": 37.766666666666666,
+        "end": 39.13333333333333,
+        "name": "Preview chapter",
+        "decision": "Reuse",
+        "note": "Masked Text Reveal covers the short preview statement.",
+        "preview": "/components/masked-text-reveal/"
+      },
+      {
+        "start": 39.13333333333333,
+        "end": 44.0,
+        "name": "Preview Toggle to Catalog Detail",
+        "decision": "Built",
+        "note": "The toggle travels into the catalog view with separate contrast for each tab on its local surface.",
+        "preview": "/components/preview-toggle-to-catalog-detail/",
+        "editorialUse": "Move from a source view to an inspectable catalog and keep the selected record identifiable",
+        "closestMatch": "Code Mode Glow Switch",
+        "motionReview": {
+          "sourceStartFrame": 1174,
+          "sourceEndFrame": 1319,
+          "comparedFrames": 146,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 136,
+          "referencePeakFrame": 137,
+          "componentPeakFrame": 137,
+          "baselineMotionGap": 4.193,
+          "previousMotionGap": 2.061,
+          "revisedMotionGap": 2.061,
+          "largestMotionGap": 10.9
+        }
+      },
+      {
+        "start": 44.0,
+        "end": 51.7,
+        "name": "Documents timelines data games and apps",
+        "decision": "Reuse",
+        "note": "Stacked Feature Headlines can identify each timed format over original product-specific examples.",
+        "preview": "/components/stacked-feature-headlines/"
+      },
+      {
+        "start": 51.7,
+        "end": 57.06666666666667,
+        "name": "Mode Chip to Workspace",
+        "decision": "Built",
+        "note": "The glowing mode chip opens into the workspace. The star responds to the selected chip color.",
+        "preview": "/components/mode-chip-to-workspace/",
+        "editorialUse": "Turn a compact editing mode into the full product workspace with the correct greeting",
+        "closestMatch": "Badge to Search Caret",
+        "motionReview": {
+          "sourceStartFrame": 1551,
+          "sourceEndFrame": 1711,
+          "comparedFrames": 161,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 94,
+          "referencePeakFrame": 96,
+          "componentPeakFrame": 94,
+          "baselineMotionGap": 1.066,
+          "previousMotionGap": 0.635,
+          "revisedMotionGap": 0.635,
+          "largestMotionGap": 5.6
+        }
+      },
+      {
+        "start": 57.06666666666667,
+        "end": 60.0,
+        "name": "Product destination",
+        "decision": "Skip",
+        "note": "The final static destination is specific to the launch."
+      }
+    ],
+    "objective": "Show how a writing suggestion in a conversation becomes a change to a document or prototype.",
+    "editorialPattern": "Hold the selected passage steady while the controls change, then reveal the updated preview."
   }
 }
