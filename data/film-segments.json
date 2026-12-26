@@ -2743,8 +2743,8 @@
           "componentPeakFrame": 50,
           "baselineMotionGap": 5.135,
           "previousMotionGap": 4.27,
-          "revisedMotionGap": 4.27,
-          "largestMotionGap": 52.5
+          "revisedMotionGap": 4.269,
+          "largestMotionGap": 52.4
         }
       },
       {
