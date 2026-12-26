@@ -48,19 +48,26 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 12);
     assert.equal(row.motionReview.referencePeakFrame, 12);
-    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '5a7167ba59dabfed0709d18f9735a01e583d31be56e92a4afa10fd81b6f10fbb');
-    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, 'e4f266c779676343035b5139f7c309658701f81c999811d79700c32e5b8f2505');
+    assert.equal(media['/component-previews/overhead-instrument-ring.mp4'].sha256, '0c71fcfaa6a08e736a6b38dd858cbddd031cfb251fbef3eb2c140280bc3fb130');
+    assert.equal(media['/component-previews/overhead-instrument-ring.png'].sha256, '141ce0b428ed72d721596137214d159b44c4ac659b83b4aa9e94fd8240eec193');
     assert.ok(row.motionReview.revisedMotionGap < 4.155);
-    assert.equal(row.note, "The opening brightens on every frame through frame 12. The lead keyboard descends before the camera climbs, the side models enter and the warm floor turns blue, then amber. The keyboard geometry is simplified.");
+    assert.ok(row.motionReview.revisedMotionGap < 0.832);
+    assert.equal(row.motionReview.comparedFrames, 95);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "Six distinct keyboard cases, real key spacing and pedal positions follow the opening iris and overhead pullback. The title remains centered as the instruments turn.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/stage-to-color-collection-grid/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 204);
+    assert.equal(row.motionReview.componentPeakFrame, 27);
     assert.equal(row.motionReview.referencePeakFrame, 27);
-    assert.equal(media['/component-previews/stage-to-color-collection-grid.mp4'].sha256, '2d83b6d0cc3e5e1a35ee646381d8c5a796110b046fd2fdfe74b515b5d9d0cb1c');
-    assert.equal(media['/component-previews/stage-to-color-collection-grid.png'].sha256, '89706d287995ee8e1493d566d83b4f31a4a8928186fa780acecb11451abf5d11');
+    assert.equal(media['/component-previews/stage-to-color-collection-grid.mp4'].sha256, 'ff80f78dbbe2cdbc503e175bcd4f6d81902347bc67cf3f80d7f6eeda827074d4');
+    assert.equal(media['/component-previews/stage-to-color-collection-grid.png'].sha256, '8c211cc7348a9b5ef2f8937cbacbe359cc5922441894c420465959bb312a1189');
+    assert.ok(row.motionReview.revisedMotionGap < 1.271);
+    assert.equal(row.motionReview.comparedFrames, 242);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The six instruments share their cases, stands and pedals with the audition strip. Stage lighting gives way to colored panels at frame 27 before the moving crop.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/preset-panel-to-model-turntable/');
@@ -68,18 +75,24 @@ test('verified previews use the reviewed encodes and film timing for overhead-in
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 95);
     assert.equal(row.motionReview.referencePeakFrame, 95);
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, 'eeec3ae30a9e250617feb41420ffa2c5d3e6c56a522ad7f4ca4182167bb2d329');
-    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, '339c0819924504e3b6c1b087eb7ec0c7fc654dfeebe47e60513b0ed276c69640');
-    assert.equal(row.note, "The model enlarges out of the selector. The label retains its edge against moving textures.");
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.mp4'].sha256, 'e9d63e4984f50fb9707ac04db54cc4b7da02ebdd5c2902c1cbc6aa71e3df7654');
+    assert.equal(media['/component-previews/preset-panel-to-model-turntable.png'].sha256, '207bdac681ff86c1cb5c0bb0d83553407a43a386ab061f0e223b5e1118d9ba33');
+    assert.ok(row.motionReview.revisedMotionGap < 3.437);
+    assert.equal(row.motionReview.comparedFrames, 226);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The panel cuts to a cabinet with a rounded lid, recessed keys, a woven grille and a floor pedal at frame 95. The camera eases into the close-up.");
   }
   {
     const row = reviews['ud4kM2WH3TU'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/preset-audition-strip/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 7);
+    assert.equal(row.motionReview.componentPeakFrame, 1);
     assert.equal(row.motionReview.referencePeakFrame, 1);
-    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, 'b45be7e9c023e73f57407f10558fa11fbe6046020bd641e772135f4ac756e7b2');
-    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, 'b23144b8de4371f60cf78eebae6b8be6ae4874c120dd9315689e3c8974fd33c3');
-    assert.equal(row.note, "The audition moves across the preset strip with local contrast behind the captions.");
+    assert.equal(media['/component-previews/preset-audition-strip.mp4'].sha256, '2f04c06cd4deb6f3e538b6d6e6022ae94da98789cbb16ca16232a2d1d145bfe6');
+    assert.equal(media['/component-previews/preset-audition-strip.png'].sha256, '5f11ac2c6e146fadddcff68a4c0b6152219ba42e3f6a8f66bde2408730e88cb2');
+    assert.ok(row.motionReview.revisedMotionGap < 2.369);
+    assert.equal(row.motionReview.comparedFrames, 341);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.note, "The six editable presets use the same instrument geometry as the stage shots. Panel dividers cross center at frames 61, 127, 190, 261 and 325.");
   }
 });

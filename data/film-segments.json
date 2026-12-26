@@ -2562,7 +2562,7 @@
         "end": 1.9,
         "name": "Overhead Instrument Ring",
         "decision": "Built",
-        "note": "The opening brightens on every frame through frame 12. The lead keyboard descends before the camera climbs, the side models enter and the warm floor turns blue, then amber. The keyboard geometry is simplified.",
+        "note": "Six distinct keyboard cases, real key spacing and pedal positions follow the opening iris and overhead pullback. The title remains centered as the instruments turn.",
         "preview": "/components/overhead-instrument-ring/",
         "pick": true,
         "editorialUse": "Introduce a small instrument family by pulling from one playable model to the entire set",
@@ -2572,13 +2572,13 @@
           "sourceEndFrame": 94,
           "comparedFrames": 95,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 21,
+          "largestChangeDifferenceFrame": 55,
           "referencePeakFrame": 12,
           "componentPeakFrame": 12,
           "baselineMotionGap": 6.256,
-          "previousMotionGap": 4.155,
-          "revisedMotionGap": 0.832,
-          "largestMotionGap": 8.0
+          "previousMotionGap": 0.832,
+          "revisedMotionGap": 0.696,
+          "largestMotionGap": 5.1
         }
       },
       {
@@ -2593,7 +2593,7 @@
         "end": 9.72,
         "name": "Stage to Color Collection Grid",
         "decision": "Built",
-        "note": "The stage title settles over a staggered collection before the color grid fills the frame.",
+        "note": "The six instruments share their cases, stands and pedals with the audition strip. Stage lighting gives way to colored panels at frame 27 before the moving crop.",
         "preview": "/components/stage-to-color-collection-grid/",
         "pick": true,
         "editorialUse": "Compare archival stage portraits with a new colored product collection",
@@ -2603,13 +2603,13 @@
           "sourceEndFrame": 485,
           "comparedFrames": 242,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 27,
+          "largestChangeDifferenceFrame": 241,
           "referencePeakFrame": 27,
-          "componentPeakFrame": 204,
+          "componentPeakFrame": 27,
           "baselineMotionGap": 2.02,
-          "previousMotionGap": 1.299,
-          "revisedMotionGap": 1.271,
-          "largestMotionGap": 19.6
+          "previousMotionGap": 1.271,
+          "revisedMotionGap": 0.333,
+          "largestMotionGap": 3.7
         }
       },
       {
@@ -2625,7 +2625,7 @@
         "end": 14.28,
         "name": "Preset Panel to Model Turntable",
         "decision": "Built",
-        "note": "The model enlarges out of the selector. The label retains its edge against moving textures.",
+        "note": "The panel cuts to a cabinet with a rounded lid, recessed keys, a woven grille and a floor pedal at frame 95. The camera eases into the close-up.",
         "preview": "/components/preset-panel-to-model-turntable/",
         "pick": true,
         "editorialUse": "Reveal the modeled shape of a vintage instrument from the same object on its preset card",
@@ -2635,13 +2635,13 @@
           "sourceEndFrame": 713,
           "comparedFrames": 226,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 162,
+          "largestChangeDifferenceFrame": 95,
           "referencePeakFrame": 95,
           "componentPeakFrame": 95,
           "baselineMotionGap": 4.335,
-          "previousMotionGap": 3.426,
-          "revisedMotionGap": 3.437,
-          "largestMotionGap": 16.4
+          "previousMotionGap": 3.437,
+          "revisedMotionGap": 0.811,
+          "largestMotionGap": 3.4
         }
       },
       {
@@ -2731,7 +2731,7 @@
         "end": 75.52,
         "name": "Preset Audition Strip",
         "decision": "Built",
-        "note": "The audition moves across the preset strip with local contrast behind the captions.",
+        "note": "The six editable presets use the same instrument geometry as the stage shots. Panel dividers cross center at frames 61, 127, 190, 261 and 325.",
         "preview": "/components/preset-audition-strip/",
         "editorialUse": "Walk through a custom preset pack with consistent framing for each patch",
         "closestMatch": "Team Directory Carousel",
@@ -2740,13 +2740,13 @@
           "sourceEndFrame": 3775,
           "comparedFrames": 341,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 1,
+          "largestChangeDifferenceFrame": 8,
           "referencePeakFrame": 1,
-          "componentPeakFrame": 7,
+          "componentPeakFrame": 1,
           "baselineMotionGap": 3.162,
           "previousMotionGap": 2.369,
-          "revisedMotionGap": 2.369,
-          "largestMotionGap": 13.9
+          "revisedMotionGap": 0.948,
+          "largestMotionGap": 4.1
         }
       },
       {
