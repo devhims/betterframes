@@ -2679,7 +2679,7 @@
         "end": 41.625,
         "name": "Defocused Color Pools",
         "decision": "Built",
-        "note": "The soft pools follow the exposed regions around the title. The center is approximated where covered by the lettering.",
+        "note": "Show the full 372-frame path so both pools return to their starting positions.",
         "preview": "/components/defocused-color-pools/",
         "pick": true,
         "editorialUse": "Carry a festival date or sponsor card over slow, changing light",
@@ -2693,9 +2693,10 @@
           "referencePeakFrame": 79,
           "componentPeakFrame": 71,
           "baselineMotionGap": 1.719,
-          "previousMotionGap": 1.425,
+          "previousMotionGap": 1.181,
           "revisedMotionGap": 1.181,
-          "largestMotionGap": 9.3
+          "largestMotionGap": 9.3,
+          "deliveryFrames": 372
         }
       },
       {

@@ -79,7 +79,13 @@ test('verified previews use the reviewed encodes and film timing for proof-strip
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 71);
     assert.equal(row.motionReview.referencePeakFrame, 79);
-    assert.equal(media['/component-previews/defocused-color-pools.mp4'].sha256, 'a49275557c5feda2fb3a4c7a8be813037e0e19efc5b7bae1d7c2d5df39df2b70');
+    assert.equal(media['/component-previews/defocused-color-pools.mp4'].sha256, 'b42e890cb1f7e78f20453c9cf57d292d25c86cab1382b64ce2620d18ec9d7ce3');
     assert.equal(media['/component-previews/defocused-color-pools.png'].sha256, '4a8a8919b0daefb01cbdc9432b34e93a3b1679717bcf02d61e18b6de9ae72324');
+    assert.equal(row.motionReview.previousMotionGap, 1.181);
+    assert.equal(row.motionReview.comparedFrames, 186);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 372);
+    assert.equal(row.motionReview.revisedMotionGap, 1.181);
+    assert.equal(row.note, "Show the full 372-frame path so both pools return to their starting positions.");
   }
 });

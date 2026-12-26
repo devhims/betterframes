@@ -33480,12 +33480,12 @@
       ],
       "format": "canvas",
       "fps": 24,
-      "frames": 186,
+      "frames": 372,
       "posterFrame": 74,
       "poster": "https://media.betterframes.dev/component-previews/defocused-color-pools.4a8a8919b0daefb01cbd.png",
       "preview": "/components/defocused-color-pools/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/defocused-color-pools.a49275557c5feda2fb3a.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/defocused-color-pools.b42e890cb1f7e78f2045.mp4",
       "useCases": [
         "Carry a festival date or sponsor card over slow, changing light"
       ]
