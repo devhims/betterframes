@@ -2569,8 +2569,8 @@
         "start": 1.8,
         "end": 5.1,
         "name": "Tool Choice to Opening Book",
-        "decision": "Needs refinement",
-        "note": "The selected row clears. A closed spine opens into a book with a turning inner page. The preview shows the previous version. Check the new render against film frame 60 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selected tool leads into the opening-book mark after the list settles.",
         "preview": "/components/tool-choice-to-opening-book/",
         "pick": true,
         "editorialUse": "Introduce a reading or training mode as its menu choice opens into a book",
@@ -2580,13 +2580,13 @@
           "sourceEndFrame": 152,
           "comparedFrames": 99,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 6,
+          "largestChangeDifferenceFrame": 98,
           "referencePeakFrame": 6,
           "componentPeakFrame": 6,
           "baselineMotionGap": 0.401,
-          "previousMotionGap": 0.409,
-          "revisedMotionGap": 0.389,
-          "largestMotionGap": 2.9
+          "previousMotionGap": 0.389,
+          "revisedMotionGap": 0.345,
+          "largestMotionGap": 2.5
         }
       },
       {
@@ -2617,8 +2617,8 @@
         "start": 5.133333333333334,
         "end": 31.433333333333334,
         "name": "Prismatic Study Margins",
-        "decision": "Needs refinement",
-        "note": "Bands of spectral color curve in from the edges while the center remains available for text. The preview shows the previous version. Check the new render against film frame 213 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The six-second background repeats across the 789-frame study interval. Exposed corner colors and motion were checked separately during the portions where the background is visible.",
         "preview": "/components/prismatic-study-margins/",
         "editorialUse": "Carry a lesson title and a high-density worked example against a consistent animated field",
         "closestMatch": "Defocused Color Pools",
@@ -2629,11 +2629,11 @@
           "loopFrames": 609,
           "largestChangeDifferenceFrame": 59,
           "referencePeakFrame": 59,
-          "componentPeakFrame": 59,
+          "componentPeakFrame": 61,
           "baselineMotionGap": 0.668,
-          "previousMotionGap": 0.67,
-          "revisedMotionGap": 0.657,
-          "largestMotionGap": 53.6
+          "previousMotionGap": 0.657,
+          "revisedMotionGap": 0.658,
+          "largestMotionGap": 55.2
         }
       },
       {
@@ -2648,8 +2648,8 @@
         "start": 11.1,
         "end": 31.433333333333334,
         "name": "Worksheet to Guided Calculation",
-        "decision": "Needs refinement",
-        "note": "Facts become a formula. The learner asks for guidance, reads the fraction, and submits the calculated result. The preview shows the previous version. Check the new render against film frame 817 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The worksheet and calculation scroll independently, with the emphasis colors adjusted against the page.",
         "preview": "/components/worksheet-to-guided-calculation/",
         "pick": true,
         "editorialUse": "Demonstrate a learner moving from a route worksheet to a checked average speed",
@@ -2659,13 +2659,13 @@
           "sourceEndFrame": 942,
           "comparedFrames": 610,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 484,
+          "largestChangeDifferenceFrame": 485,
           "referencePeakFrame": 483,
-          "componentPeakFrame": 283,
+          "componentPeakFrame": 184,
           "baselineMotionGap": 0.632,
-          "previousMotionGap": 0.584,
-          "revisedMotionGap": 0.58,
-          "largestMotionGap": 6.3
+          "previousMotionGap": 0.58,
+          "revisedMotionGap": 0.452,
+          "largestMotionGap": 5.4
         }
       },
       {
@@ -2680,8 +2680,8 @@
         "start": 33.43333333333333,
         "end": 44.4,
         "name": "Quiz Answer to Teach-Back",
-        "decision": "Needs refinement",
-        "note": "The learner’s answer is checked. A second question asks for a teach-back before feedback arrives. The preview shows the previous version. Check the new render against film frame 1102 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The answer and teach-back steps retain independent timing. The feedback text adapts to the card color.",
         "preview": "/components/quiz-answer-to-teach-back/",
         "pick": true,
         "editorialUse": "Turn a practice quiz into a check that the learner understands the reasoning",
@@ -2691,13 +2691,13 @@
           "sourceEndFrame": 1331,
           "comparedFrames": 329,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 99,
+          "largestChangeDifferenceFrame": 191,
           "referencePeakFrame": 98,
-          "componentPeakFrame": 162,
+          "componentPeakFrame": 103,
           "baselineMotionGap": 0.607,
           "previousMotionGap": 0.512,
-          "revisedMotionGap": 0.512,
-          "largestMotionGap": 4.5
+          "revisedMotionGap": 0.489,
+          "largestMotionGap": 4.1
         }
       },
       {
@@ -2712,8 +2712,8 @@
         "start": 46.4,
         "end": 59.4,
         "name": "Topic to Personal Example",
-        "decision": "Needs refinement",
-        "note": "A broad explanation yields to the learner’s own context. The next message turns that context into a worked example and a new question. The preview shows the previous version. Check the new render against film frame 1517 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The example stays anchored as the topic prompt gives way to the personalized response.",
         "preview": "/components/topic-to-personal-example/",
         "editorialUse": "Explain map scale through the learner’s own trip rather than a generic example",
         "closestMatch": "Quiz Answer to Teach-Back",
@@ -2726,9 +2726,9 @@
           "referencePeakFrame": 125,
           "componentPeakFrame": 124,
           "baselineMotionGap": 2.28,
-          "previousMotionGap": 2.076,
-          "revisedMotionGap": 2.061,
-          "largestMotionGap": 10.4
+          "previousMotionGap": 2.061,
+          "revisedMotionGap": 1.918,
+          "largestMotionGap": 9.6
         }
       },
       {
