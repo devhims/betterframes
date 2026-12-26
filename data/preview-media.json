@@ -12964,5 +12964,75 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/attack-and-decay-caption.mp4": {
+    "fps": 60.0,
+    "frames": 241,
+    "sha256": "79e27dd43b293c8b4e06feec87b454f4ebbdff09e0acdad72648b9bb6ff75ebe",
+    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.79e27dd43b293c8b4e06.mp4"
+  },
+  "/component-previews/attack-and-decay-caption.png": {
+    "sha256": "9b5c38f9db6647d6cbe32313685797d4767c8638a8de92dab45fb0c729acc7b3",
+    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.9b5c38f9db6647d6cbe3.png"
+  },
+  "/component-previews/chord-scan-piano-roll.mp4": {
+    "fps": 60.0,
+    "frames": 216,
+    "sha256": "4be81603487fadcd345e65fae240ae9dd7b4cc2697b398282d61854b043f9798",
+    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.4be81603487fadcd345e.mp4"
+  },
+  "/component-previews/chord-scan-piano-roll.png": {
+    "sha256": "4506379b29ea26fc73648c53ee9f846ded391fb353e540cbe525b8e779c19c4a",
+    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.4506379b29ea26fc7364.png"
+  },
+  "/component-previews/fluted-light-curtain.mp4": {
+    "fps": 60.0,
+    "frames": 344,
+    "sha256": "27bd42e8fbb923b121272ae553c599c0927f919d0137910739a1a54e4382cbc0",
+    "url": "https://media.betterframes.dev/component-previews/fluted-light-curtain.27bd42e8fbb923b12127.mp4"
+  },
+  "/component-previews/fluted-light-curtain.png": {
+    "sha256": "7078cd584a2b3805033199126ad5150caadb3d5f8b42615fa0dc1f9b5ef6f2f8",
+    "url": "https://media.betterframes.dev/component-previews/fluted-light-curtain.7078cd584a2b38050331.png"
+  },
+  "/component-previews/loop-recipe-to-arrangement.mp4": {
+    "fps": 60.0,
+    "frames": 678,
+    "sha256": "efb97b0eec6d8cd50712832ad9de7d284347f14d177810d3ce12ab5bfa737a1c",
+    "url": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.efb97b0eec6d8cd50712.mp4"
+  },
+  "/component-previews/loop-recipe-to-arrangement.png": {
+    "sha256": "b6806b39ad07efa0dcc98e39d7bc06dffe7cf91df574b6c9572d2b7fbca514f5",
+    "url": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.b6806b39ad07efa0dcc9.png"
+  },
+  "/component-previews/remix-to-stem-lanes.mp4": {
+    "fps": 60.0,
+    "frames": 225,
+    "sha256": "3ea0dc6c7a5de589fef3dbf134880e9b2f46e46543a499d6ce0956b7f53ae0f5",
+    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.3ea0dc6c7a5de589fef3.mp4"
+  },
+  "/component-previews/remix-to-stem-lanes.png": {
+    "sha256": "68aed744ae76d6e40e29cdfbfbf8b6dbb106ece599ffb0b1071525e2cf425e47",
+    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.68aed744ae76d6e40e29.png"
+  },
+  "/component-previews/sequencer-character-tiles.mp4": {
+    "fps": 60.0,
+    "frames": 108,
+    "sha256": "7821686a8a0200d3b95b66dc67bc4d3319d59ce6386f6438d084fbdef2de2171",
+    "url": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.7821686a8a0200d3b95b.mp4"
+  },
+  "/component-previews/sequencer-character-tiles.png": {
+    "sha256": "2d70c92308f3d11f05117657d7ce92e96b5e4efb62b036c43379cd1eaf7bc932",
+    "url": "https://media.betterframes.dev/component-previews/sequencer-character-tiles.2d70c92308f3d11f0511.png"
+  },
+  "/component-previews/transient-envelope-audition.mp4": {
+    "fps": 60.0,
+    "frames": 251,
+    "sha256": "188258d0288dffb6837c7f950840c2b9a2e21fb628edb6dbb75b572584b3f54a",
+    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.188258d0288dffb6837c.mp4"
+  },
+  "/component-previews/transient-envelope-audition.png": {
+    "sha256": "bce3b369b57c0329a47f2e4ce9193b12a81ebb0fae8071079677eda25cf37cde",
+    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.bce3b369b57c0329a47f.png"
   }
 }

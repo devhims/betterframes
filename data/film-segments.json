@@ -2553,5 +2553,255 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "SOuwuKzgiko": {
+    "fps": 60,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.8,
+        "name": "Sequencer Character Tiles",
+        "decision": "Built",
+        "note": "Two moving grids build the readout with stepped illumination. Lit and unlit pads keep distinct values with a custom palette.",
+        "preview": "/components/sequencer-character-tiles/",
+        "editorialUse": "Introduce a drum-machine firmware revision by lighting the release code on its pads",
+        "closestMatch": "3D Sequencer Key Grid",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 107,
+          "comparedFrames": 108,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 16,
+          "referencePeakFrame": 10,
+          "componentPeakFrame": 107,
+          "baselineMotionGap": 1.543,
+          "previousMotionGap": 0.944,
+          "revisedMotionGap": 0.944,
+          "largestMotionGap": 3.4
+        }
+      },
+      {
+        "start": 1.8,
+        "end": 7.533333333333333,
+        "name": "Fluted Light Curtain",
+        "decision": "Built",
+        "note": "The corner folds and moving illumination warm across the original interval. The field reverses for longer edits.",
+        "preview": "/components/fluted-light-curtain/",
+        "pick": true,
+        "editorialUse": "Carry a stage lineup across several acts using a single moving background",
+        "closestMatch": "Spectrum Track Backdrop",
+        "motionReview": {
+          "sourceStartFrame": 108,
+          "sourceEndFrame": 451,
+          "comparedFrames": 344,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 12,
+          "referencePeakFrame": 12,
+          "componentPeakFrame": 343,
+          "baselineMotionGap": 1.036,
+          "previousMotionGap": 1.016,
+          "revisedMotionGap": 1.015,
+          "largestMotionGap": 12.3
+        }
+      },
+      {
+        "start": 1.85,
+        "end": 5.25,
+        "name": "Release and instrument headlines",
+        "decision": "Reuse",
+        "note": "Pulse Tagline End Card covers the central type entrance. The curtain below it is separately editable.",
+        "preview": "/components/pulse-tagline-end-card/"
+      },
+      {
+        "start": 5.25,
+        "end": 7.55,
+        "name": "Layered instrument windows",
+        "decision": "Reuse",
+        "note": "Desktop Image Gallery can stack and spread the four art windows.",
+        "preview": "/components/desktop-image-gallery/"
+      },
+      {
+        "start": 7.55,
+        "end": 17.75,
+        "name": "Preset browser and shaping controls",
+        "decision": "Reuse",
+        "note": "Audio Editor Tool Panel Transition covers switching the pane from the preset browser to its controls. Image Gallery Focus can showcase individual preset art.",
+        "preview": "/components/audio-editor-tool-panel-transition/"
+      },
+      {
+        "start": 17.75,
+        "end": 28.033333333333335,
+        "name": "Cloud backup and plan limits",
+        "decision": "Skip",
+        "note": "The modal settings, proprietary cloud artwork and quota comparisons describe the publisher’s storage offering."
+      },
+      {
+        "start": 28.033333333333335,
+        "end": 28.45,
+        "name": "Loop Starter chapter",
+        "decision": "Reuse",
+        "note": "Pulse Tagline End Card supplies the short centered chapter heading.",
+        "preview": "/components/pulse-tagline-end-card/"
+      },
+      {
+        "start": 28.45,
+        "end": 39.75,
+        "name": "Loop Recipe to Arrangement",
+        "decision": "Built",
+        "note": "The menu arrives on frame 134 and the rack on frame 218. Track names retain contrast over the selected palette.",
+        "preview": "/components/loop-recipe-to-arrangement/",
+        "pick": true,
+        "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
+        "closestMatch": "Multitrack Waveform Timeline",
+        "motionReview": {
+          "sourceStartFrame": 1707,
+          "sourceEndFrame": 2384,
+          "comparedFrames": 678,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 134,
+          "referencePeakFrame": 134,
+          "componentPeakFrame": 134,
+          "baselineMotionGap": 0.499,
+          "previousMotionGap": 0.458,
+          "revisedMotionGap": 0.458,
+          "largestMotionGap": 11.6
+        }
+      },
+      {
+        "start": 39.75,
+        "end": 41.18333333333333,
+        "name": "Processor chapter title",
+        "decision": "Reuse",
+        "note": "Pulse Tagline End Card can introduce the next chapter.",
+        "preview": "/components/pulse-tagline-end-card/"
+      },
+      {
+        "start": 41.18333333333333,
+        "end": 45.36666666666667,
+        "name": "Transient Envelope Audition",
+        "decision": "Built",
+        "note": "The enlarged transient editor and knob strip leave space for a separate caption layer.",
+        "preview": "/components/transient-envelope-audition/",
+        "pick": true,
+        "editorialUse": "Teach the difference between raising the initial snap and lengthening the decay of a drum hit",
+        "closestMatch": "Audio Editor Tool Panel Transition",
+        "motionReview": {
+          "sourceStartFrame": 2471,
+          "sourceEndFrame": 2721,
+          "comparedFrames": 251,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 250,
+          "referencePeakFrame": 250,
+          "componentPeakFrame": 242,
+          "baselineMotionGap": 0.692,
+          "previousMotionGap": 0.653,
+          "revisedMotionGap": 0.565,
+          "largestMotionGap": 6.9
+        }
+      },
+      {
+        "start": 41.21666666666667,
+        "end": 45.233333333333334,
+        "name": "Attack and Decay Caption",
+        "decision": "Built",
+        "note": "The leading letters stretch in two waves over a fixed baseline. The caption clears on frames 102–104 and the second phrase opens from its tail. The replacement uses Inter with a crisper exit than the original.",
+        "preview": "/components/attack-and-decay-caption/",
+        "editorialUse": "Give a percussion lesson two visually distinct captions for onset and release",
+        "closestMatch": "Repeating Word Caption",
+        "motionReview": {
+          "sourceStartFrame": 2473,
+          "sourceEndFrame": 2713,
+          "comparedFrames": 241,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 102,
+          "referencePeakFrame": 102,
+          "componentPeakFrame": 102,
+          "baselineMotionGap": 0.693,
+          "previousMotionGap": 0.599,
+          "revisedMotionGap": 0.541,
+          "largestMotionGap": 3.4
+        }
+      },
+      {
+        "start": 45.36666666666667,
+        "end": 48.333333333333336,
+        "name": "Edition package upgrade",
+        "decision": "Skip",
+        "note": "The box art swaps between two product editions."
+      },
+      {
+        "start": 48.333333333333336,
+        "end": 61.13333333333333,
+        "name": "Assistant prompts and feature roundup",
+        "decision": "Reuse",
+        "note": "Unread Question Inbox Stack covers the surrounding prompt cards. Deployment Assistant Reply covers the assistant result beside the feature captions.",
+        "preview": "/components/unread-question-inbox-stack/"
+      },
+      {
+        "start": 61.13333333333333,
+        "end": 64.73333333333333,
+        "name": "Chord Scan Piano Roll",
+        "decision": "Built",
+        "note": "The right-hand roll scans the note groups on frames 65, 120 and 175. Note colors adapt to the roll surface.",
+        "preview": "/components/chord-scan-piano-roll/",
+        "pick": true,
+        "editorialUse": "Follow a reharmonized progression and identify each triad from its actual notes",
+        "closestMatch": "3D Note Grid Scan",
+        "motionReview": {
+          "sourceStartFrame": 3668,
+          "sourceEndFrame": 3883,
+          "comparedFrames": 216,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 1,
+          "referencePeakFrame": 175,
+          "componentPeakFrame": 65,
+          "baselineMotionGap": 0.242,
+          "previousMotionGap": 0.093,
+          "revisedMotionGap": 0.093,
+          "largestMotionGap": 0.7
+        }
+      },
+      {
+        "start": 64.73333333333333,
+        "end": 68.16666666666667,
+        "name": "Audio logger waveform selection",
+        "decision": "Reuse",
+        "note": "Multitrack Waveform Timeline can show the waveform traversed by the playhead. This excerpt uses a single channel.",
+        "preview": "/components/multitrack-waveform-timeline/"
+      },
+      {
+        "start": 68.16666666666667,
+        "end": 71.91666666666667,
+        "name": "Remix to Stem Lanes",
+        "decision": "Built",
+        "note": "The stems enter on frame 77 and disperse to the right. Replacement wave colors are checked against the lane while the default keeps its red.",
+        "preview": "/components/remix-to-stem-lanes/",
+        "pick": true,
+        "editorialUse": "Demonstrate offline separation of a field recording into independent tracks",
+        "closestMatch": "Multitrack Waveform Timeline",
+        "motionReview": {
+          "sourceStartFrame": 4090,
+          "sourceEndFrame": 4314,
+          "comparedFrames": 225,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 219,
+          "referencePeakFrame": 77,
+          "componentPeakFrame": 219,
+          "baselineMotionGap": 0.356,
+          "previousMotionGap": 0.328,
+          "revisedMotionGap": 0.328,
+          "largestMotionGap": 4.0
+        }
+      },
+      {
+        "start": 71.91666666666667,
+        "end": 82.21666666666667,
+        "name": "Release signature and lifetime updates",
+        "decision": "Skip",
+        "note": "The final product signature, marketing copy and update invitation sit on the recurring fluted backdrop."
+      }
+    ],
+    "objective": "Show producers how rhythm, tone and arrangement controls shape an idea into a finished session.",
+    "editorialPattern": "Use a short musical unit as the time reference for scanning, adjusting and revealing the arrangement."
   }
 }
