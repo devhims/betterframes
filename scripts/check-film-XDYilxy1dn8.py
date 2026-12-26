@@ -93,95 +93,305 @@ if __name__ == '__main__':
     parser.add_argument('directory', type=Path)
     folder = parser.parse_args().directory
     cues = json.loads(r'''{
+  "hand-marked-lesson-headline": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 19",
+      "frames": [
+        19
+      ],
+      "rect": [
+        1680,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        200.985
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 20",
+      "frames": [
+        20
+      ],
+      "rect": [
+        1680,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        200.816
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 56",
+      "frames": [
+        56
+      ],
+      "rect": [
+        120,
+        900,
+        120,
+        90
+      ],
+      "target": [
+        207.394
+      ],
+      "tolerance": 1.2
+    }
+  ],
   "prismatic-study-margins": [
     {
-      "name": "leaf position",
-      "kind": "greenX",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 519",
       "frames": [
-        260,
-        350,
-        470
+        519
       ],
       "rect": [
         0,
-        0,
-        660,
-        80
+        540,
+        120,
+        90
       ],
       "target": [
-        308,
-        303,
-        345
+        180.06
       ],
-      "tolerance": 28
+      "tolerance": 1.2
     },
     {
-      "name": "fold sweep",
-      "kind": "greenX",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 544",
       "frames": [
-        0,
-        30,
-        210,
-        260,
-        350,
-        430,
-        470,
-        510,
-        580,
-        650,
-        740,
-        770
+        544
       ],
       "rect": [
-        0,
-        0,
-        444,
-        360
+        120,
+        540,
+        120,
+        90
       ],
       "target": [
-        300,
-        303,
-        291,
-        303,
-        333,
-        324,
-        309,
-        282,
-        252,
-        249,
-        249,
-        246
+        181.158
       ],
-      "tolerance": 31
+      "tolerance": 1.2
+    }
+  ],
+  "quiz-answer-to-teach-back": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 88",
+      "frames": [
+        88
+      ],
+      "rect": [
+        600,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        214.367
+      ],
+      "tolerance": 1.2
     },
     {
-      "name": "feather band",
-      "kind": "bandDip",
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 194",
       "frames": [
-        0,
-        48,
-        260,
-        350,
-        470,
-        640,
-        780
+        194
       ],
       "rect": [
-        0,
-        48,
-        96,
-        108
+        1440,
+        900,
+        120,
+        90
       ],
       "target": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        194.091
       ],
-      "tolerance": 8
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 226",
+      "frames": [
+        226
+      ],
+      "rect": [
+        360,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        199.822
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "tool-choice-to-opening-book": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 19",
+      "frames": [
+        19
+      ],
+      "rect": [
+        720,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        228.692
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 65",
+      "frames": [
+        65
+      ],
+      "rect": [
+        960,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        217.591
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 94",
+      "frames": [
+        94
+      ],
+      "rect": [
+        840,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        168.709
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "topic-to-personal-example": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 128",
+      "frames": [
+        128
+      ],
+      "rect": [
+        360,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        200.468
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 155",
+      "frames": [
+        155
+      ],
+      "rect": [
+        360,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        188.033
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 385",
+      "frames": [
+        385
+      ],
+      "rect": [
+        360,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        191.863
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "worksheet-to-guided-calculation": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 7",
+      "frames": [
+        7
+      ],
+      "rect": [
+        1320,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        252.273
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 262",
+      "frames": [
+        262
+      ],
+      "rect": [
+        480,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        230.902
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 604",
+      "frames": [
+        604
+      ],
+      "rect": [
+        360,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        199.822
+      ],
+      "tolerance": 1.2
     }
   ]
 }''')
