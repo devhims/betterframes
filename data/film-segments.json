@@ -2721,7 +2721,7 @@
         "end": 70.25,
         "name": "Export Format to Handoff",
         "decision": "Built",
-        "note": "The export menu stays aligned to the selected work. The prompt remains distinct from its surrounding paper.",
+        "note": "The menu tracks the selected project as the examples change. The handoff dialog opens on frame 108, and the dimmer clears as the camera pulls back.",
         "preview": "/components/export-format-to-handoff/",
         "editorialUse": "Explain how a team hands its approved design to a developer",
         "closestMatch": "Copy API Request Demo",
@@ -2730,13 +2730,13 @@
           "sourceEndFrame": 1685,
           "comparedFrames": 141,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 109,
+          "largestChangeDifferenceFrame": 108,
           "referencePeakFrame": 108,
           "componentPeakFrame": 108,
           "baselineMotionGap": 7.182,
           "previousMotionGap": 5.865,
-          "revisedMotionGap": 5.865,
-          "largestMotionGap": 51.8
+          "revisedMotionGap": 1.599,
+          "largestMotionGap": 33.6
         }
       },
       {

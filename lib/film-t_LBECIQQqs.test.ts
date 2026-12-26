@@ -96,8 +96,9 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 108);
     assert.equal(row.motionReview.referencePeakFrame, 108);
-    assert.equal(media['/component-previews/export-format-to-handoff.mp4'].sha256, '7a4b0d88b5095943e24742c88b902d5fd4ba4c65609c5ca0a6564d104234479c');
-    assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, 'd5d25fb5e62bdfc32e90d9e5ec0fe9461da1006d3f33bf481c00bde023d55ea0');
-    assert.equal(row.note, "The export menu stays aligned to the selected work. The prompt remains distinct from its surrounding paper.");
+    assert.equal(media['/component-previews/export-format-to-handoff.mp4'].sha256, 'aa49b00ba3ec66443c171944717f9859d1b630e909c877d31b65b6dc125235c3');
+    assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, 'b843e7c5ed3fcb2e1310420c26ca46373a1a267e11d48c2012143e1169411cf3');
+    assert.ok(row.motionReview.revisedMotionGap < 5.815);
+    assert.equal(row.note, "The menu tracks the selected project as the examples change. The handoff dialog opens on frame 108, and the dimmer clears as the camera pulls back.");
   }
 });
