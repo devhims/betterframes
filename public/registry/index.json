@@ -33611,10 +33611,10 @@
       "fps": 30,
       "frames": 146,
       "posterFrame": 127,
-      "poster": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.57fe3cecd96b1e1e36b0.png",
+      "poster": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.9b2691884882fcf9cdc1.png",
       "preview": "/components/preview-toggle-to-catalog-detail/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.f5ad8517e4673f4521c0.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/preview-toggle-to-catalog-detail.2e1612aabba0e4564e37.mp4",
       "useCases": [
         "Move from a source view to an inspectable catalog and keep the selected record identifiable"
       ]

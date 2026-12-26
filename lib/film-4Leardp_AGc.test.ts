@@ -91,16 +91,16 @@ test('verified previews use the reviewed encodes and film timing for phrase-frag
     const row = reviews['4Leardp_AGc'].segments.find(r => 'preview' in r && r.preview === '/components/preview-toggle-to-catalog-detail/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 137);
+    assert.equal(row.motionReview.componentPeakFrame, 75);
     assert.equal(row.motionReview.referencePeakFrame, 137);
-    assert.equal(media['/component-previews/preview-toggle-to-catalog-detail.mp4'].sha256, 'f5ad8517e4673f4521c01098054d03a16056537f09c321de10904a3b5dad9c22');
-    assert.equal(media['/component-previews/preview-toggle-to-catalog-detail.png'].sha256, '57fe3cecd96b1e1e36b0bd569702d2972f9346b55e541999898cfc2a04062a38');
-    assert.equal(row.motionReview.previousMotionGap, 2.061);
+    assert.equal(media['/component-previews/preview-toggle-to-catalog-detail.mp4'].sha256, '2e1612aabba0e4564e3754f15a4eeb7b6e66c5dc566ae1b6072fd4bfdfda6501');
+    assert.equal(media['/component-previews/preview-toggle-to-catalog-detail.png'].sha256, '9b2691884882fcf9cdc1e30064fcdfd7dc4c527fbee47271c97e8715a38cd821');
+    assert.equal(row.motionReview.previousMotionGap, 2.652);
     assert.equal(row.motionReview.comparedFrames, 146);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 146);
-    assert.equal(row.motionReview.revisedMotionGap, 2.652);
-    assert.equal(row.note, "Added the click ring, a cached grid with depth blur, an earlier detail reveal and content in the closing panel.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.58);
+    assert.equal(row.note, "The switch activates at frame 26. A widening ring precedes the camera drop through 20 catalog entries. The selected tile and its detail rise together before the editor opens with the same data, formatting tools and a side rail.");
   }
   {
     const row = reviews['4Leardp_AGc'].segments.find(r => 'preview' in r && r.preview === '/components/mode-chip-to-workspace/');
