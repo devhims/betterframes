@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/campaign-formats-to-evidence.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 134,
+    "sha256": "3c4ba347770b3901540f30b1283f6dfc01f7d7d595c9b8a325bbfd6751b810ee",
+    "url": "https://media.betterframes.dev/component-previews/campaign-formats-to-evidence.3c4ba347770b3901540f.mp4"
+  },
+  "/component-previews/campaign-formats-to-evidence.png": {
+    "sha256": "d6c8cf3172d35317b411838925370697cf399473f671904e3e4ea0e7801b91aa",
+    "url": "https://media.betterframes.dev/component-previews/campaign-formats-to-evidence.d6c8cf3172d35317b411.png"
+  },
+  "/component-previews/campaign-grid-to-portrait-strip.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 113,
+    "sha256": "55f9a3c4b16766e73e42958de8d6f7ec00633a80e7ac158b5afe8fea3d3d38e9",
+    "url": "https://media.betterframes.dev/component-previews/campaign-grid-to-portrait-strip.55f9a3c4b16766e73e42.mp4"
+  },
+  "/component-previews/campaign-grid-to-portrait-strip.png": {
+    "sha256": "1f85c8604ffbac57842e4bc1144e44f02650019cea90fa1abf764a5b90bb5eb7",
+    "url": "https://media.betterframes.dev/component-previews/campaign-grid-to-portrait-strip.1f85c8604ffbac57842e.png"
+  },
+  "/component-previews/evidence-pair-to-variant-wall.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 93,
+    "sha256": "b9d7013b4587ef08853f606ef9dba0b262c18358bfc4ed059c8c36a99cc98d54",
+    "url": "https://media.betterframes.dev/component-previews/evidence-pair-to-variant-wall.b9d7013b4587ef08853f.mp4"
+  },
+  "/component-previews/evidence-pair-to-variant-wall.png": {
+    "sha256": "532be61e65914990758c09ab5367cd305c43e7584041e85f903aeb5fda989e1f",
+    "url": "https://media.betterframes.dev/component-previews/evidence-pair-to-variant-wall.532be61e65914990758c.png"
+  },
+  "/component-previews/fixed-artwork-locale-swap.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 59,
+    "sha256": "5df97cd345707126a129f7cd8a6d032173e8ef27ca6c848bfcb74abeecedbad9",
+    "url": "https://media.betterframes.dev/component-previews/fixed-artwork-locale-swap.5df97cd345707126a129.mp4"
+  },
+  "/component-previews/fixed-artwork-locale-swap.png": {
+    "sha256": "ff8b0b2a73a731cfddeae4144be579fef9d1dbef1174b163d18f734b8f27f0fb",
+    "url": "https://media.betterframes.dev/component-previews/fixed-artwork-locale-swap.ff8b0b2a73a731cfddea.png"
   }
 }
