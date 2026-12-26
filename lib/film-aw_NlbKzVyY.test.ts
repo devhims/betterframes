@@ -46,11 +46,16 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/canvas-pigment-reveal/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 96);
+    assert.equal(row.motionReview.componentPeakFrame, 94);
     assert.equal(row.motionReview.referencePeakFrame, 99);
-    assert.equal(media['/component-previews/canvas-pigment-reveal.mp4'].sha256, '2a758982278b3e7f0221b1d7fd6cd392979f9aa47380695b0b9f0829826364f9');
-    assert.equal(media['/component-previews/canvas-pigment-reveal.png'].sha256, '684c755718b3d248230a4f28c5a4fa034632fa4a5ef57d44c317fe9c66b123ce');
-    assert.equal(row.note, "A feathered paper edge protects the title while the photo emerges through the pigment.");
+    assert.equal(media['/component-previews/canvas-pigment-reveal.mp4'].sha256, 'dbe1ff4c72cdd5597e17864213db29ab31e0ef47d913da514192f96143a66cde');
+    assert.equal(media['/component-previews/canvas-pigment-reveal.png'].sha256, 'b8d438658cc0283966697414c3418a88d2d090203cd8c7f8f24390cec0d36aa3');
+    assert.equal(row.motionReview.previousMotionGap, 1.944);
+    assert.equal(row.motionReview.comparedFrames, 108);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 108);
+    assert.equal(row.motionReview.revisedMotionGap, 1.681);
+    assert.equal(row.note, "Aligned the opening mark, printed title and pigment spread. The closing line can be edited separately.");
   }
   {
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/design-direction-branches/');
@@ -58,19 +63,29 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 372);
     assert.equal(row.motionReview.referencePeakFrame, 369);
-    assert.equal(media['/component-previews/design-direction-branches.mp4'].sha256, '62218a429d8fa293860462ac4d84b08da2d12e9ef5157c138dc1c1100dd0b18c');
+    assert.equal(media['/component-previews/design-direction-branches.mp4'].sha256, '803bd6172610729d0e069a5689c7e544035922047f5c862be6b92bf7fc240a72');
     assert.equal(media['/component-previews/design-direction-branches.png'].sha256, '2a204b3e89e11d79dccb24584929921354f946a3ef13ddc43efeb4cf37eb3823');
     assert.ok(row.motionReview.revisedMotionGap < 3.974);
-    assert.equal(row.note, "An outlined hand selects the highlighted design. The branching stacks enter in stages and the selected layout expands into the final image. The title fades before it reaches the edge. The final motion peaks three frames later than in the film.");
+    assert.equal(row.motionReview.previousMotionGap, 1.72);
+    assert.equal(row.motionReview.comparedFrames, 378);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 378);
+    assert.equal(row.motionReview.revisedMotionGap, 1.656);
+    assert.equal(row.note, "Adjusted the suggestion glow and the handoff from the selected page into the final image.");
   }
   {
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/template-shelf-extraction/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 113);
+    assert.equal(row.motionReview.componentPeakFrame, 111);
     assert.equal(row.motionReview.referencePeakFrame, 113);
-    assert.equal(media['/component-previews/template-shelf-extraction.mp4'].sha256, 'ddd041907fbd29230c8a8ba5380335c9b8d0ea58961955a4e8e765076c5c1d9e');
-    assert.equal(media['/component-previews/template-shelf-extraction.png'].sha256, '0aff6823be1b7ccd782150fc5600651a80eb0f0a9965504304e61549538dffff');
-    assert.equal(row.note, "The selected shelf card lifts out of the group with clearer titles against the colored examples.");
+    assert.equal(media['/component-previews/template-shelf-extraction.mp4'].sha256, '98848abecbcc96023073587a2c91f6b8fc93766447a66df3cdb67ecd36bed6b8');
+    assert.equal(media['/component-previews/template-shelf-extraction.png'].sha256, 'a18fce535c541d16089bbe527b6d25648503966fbf9d198dc9c5474762a0c274');
+    assert.equal(row.motionReview.previousMotionGap, 7.064);
+    assert.equal(row.motionReview.comparedFrames, 124);
+    assert.equal(row.motionReview.loopFrames, 0);
+    assert.equal(row.motionReview.deliveryFrames, 124);
+    assert.equal(row.motionReview.revisedMotionGap, 6.959);
+    assert.equal(row.note, "Adjusted shelf travel and added category headings. The selected card clears its title as the image expands.");
   }
 });

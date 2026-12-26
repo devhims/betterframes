@@ -2562,7 +2562,7 @@
         "end": 4.5,
         "name": "Canvas Pigment Reveal",
         "decision": "Built",
-        "note": "A feathered paper edge protects the title while the photo emerges through the pigment.",
+        "note": "Aligned the opening mark, printed title and pigment spread. The closing line can be edited separately.",
         "preview": "/components/canvas-pigment-reveal/",
         "pick": true,
         "editorialUse": "Introduce a collection on paper, then bloom through it into a full-frame field photograph",
@@ -2572,13 +2572,14 @@
           "sourceEndFrame": 107,
           "comparedFrames": 108,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 95,
+          "largestChangeDifferenceFrame": 93,
           "referencePeakFrame": 99,
-          "componentPeakFrame": 96,
+          "componentPeakFrame": 94,
           "baselineMotionGap": 3.44,
-          "previousMotionGap": 1.936,
-          "revisedMotionGap": 1.944,
-          "largestMotionGap": 15.6
+          "previousMotionGap": 1.944,
+          "revisedMotionGap": 1.681,
+          "largestMotionGap": 11.5,
+          "deliveryFrames": 108
         }
       },
       {
@@ -2601,7 +2602,7 @@
         "end": 30.75,
         "name": "Design Direction Branches",
         "decision": "Built",
-        "note": "An outlined hand selects the highlighted design. The branching stacks enter in stages and the selected layout expands into the final image. The title fades before it reaches the edge. The final motion peaks three frames later than in the film.",
+        "note": "Adjusted the suggestion glow and the handoff from the selected page into the final image.",
         "preview": "/components/design-direction-branches/",
         "pick": true,
         "editorialUse": "Show a client choosing a visual direction, then picking its editorial layout",
@@ -2611,13 +2612,14 @@
           "sourceEndFrame": 737,
           "comparedFrames": 378,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 372,
+          "largestChangeDifferenceFrame": 375,
           "referencePeakFrame": 369,
           "componentPeakFrame": 372,
           "baselineMotionGap": 4.36,
-          "previousMotionGap": 3.983,
-          "revisedMotionGap": 1.72,
-          "largestMotionGap": 24.8
+          "previousMotionGap": 1.72,
+          "revisedMotionGap": 1.656,
+          "largestMotionGap": 14.6,
+          "deliveryFrames": 378
         }
       },
       {
@@ -2632,7 +2634,7 @@
         "end": 39.0,
         "name": "Template Shelf Extraction",
         "decision": "Built",
-        "note": "The selected shelf card lifts out of the group with clearer titles against the colored examples.",
+        "note": "Adjusted shelf travel and added category headings. The selected card clears its title as the image expands.",
         "preview": "/components/template-shelf-extraction/",
         "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
         "closestMatch": "Thumbnail to Fullscreen Transition",
@@ -2641,13 +2643,14 @@
           "sourceEndFrame": 935,
           "comparedFrames": 124,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 1,
+          "largestChangeDifferenceFrame": 12,
           "referencePeakFrame": 113,
-          "componentPeakFrame": 113,
+          "componentPeakFrame": 111,
           "baselineMotionGap": 8.636,
-          "previousMotionGap": 7.142,
-          "revisedMotionGap": 7.064,
-          "largestMotionGap": 20.0
+          "previousMotionGap": 7.064,
+          "revisedMotionGap": 6.959,
+          "largestMotionGap": 22.7,
+          "deliveryFrames": 124
         }
       },
       {
