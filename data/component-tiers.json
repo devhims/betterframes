@@ -493,5 +493,11 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "hand-marked-lesson-headline": "pro",
+  "prismatic-study-margins": "pro",
+  "quiz-answer-to-teach-back": "pro",
+  "tool-choice-to-opening-book": "pro",
+  "topic-to-personal-example": "pro",
+  "worksheet-to-guided-calculation": "pro"
 }

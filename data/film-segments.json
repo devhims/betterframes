@@ -2553,5 +2553,199 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "XDYilxy1dn8": {
+    "fps": 30,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.8,
+        "name": "Typed introduction",
+        "decision": "Reuse",
+        "note": "Typewriter Text with Caret covers the short introduction on a clear white canvas.",
+        "preview": "/components/typewriter-text-with-caret/"
+      },
+      {
+        "start": 1.8,
+        "end": 5.1,
+        "name": "Tool Choice to Opening Book",
+        "decision": "Built",
+        "note": "Staggered the six menu rows, added icons and turned the closed book into an opening page.",
+        "preview": "/components/tool-choice-to-opening-book/",
+        "pick": true,
+        "editorialUse": "Introduce a reading or training mode as its menu choice opens into a book",
+        "closestMatch": "Searchable Command Palette",
+        "motionReview": {
+          "sourceStartFrame": 54,
+          "sourceEndFrame": 152,
+          "comparedFrames": 99,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 6,
+          "referencePeakFrame": 6,
+          "componentPeakFrame": 6,
+          "baselineMotionGap": 0.401,
+          "previousMotionGap": 0.345,
+          "revisedMotionGap": 0.345,
+          "largestMotionGap": 2.8,
+          "deliveryFrames": 99
+        }
+      },
+      {
+        "start": 5.1,
+        "end": 7.1,
+        "name": "Hand-Marked Lesson Headline",
+        "decision": "Built",
+        "note": "Added small diagram labels, thin colored ribs and more travel in the corner light.",
+        "preview": "/components/hand-marked-lesson-headline/",
+        "pick": true,
+        "editorialUse": "Mark a workshop chapter’s operative word with a deliberate hand annotation",
+        "closestMatch": "Typewriter Text with Caret",
+        "motionReview": {
+          "sourceStartFrame": 153,
+          "sourceEndFrame": 212,
+          "comparedFrames": 60,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 29,
+          "referencePeakFrame": 59,
+          "componentPeakFrame": 2,
+          "baselineMotionGap": 0.199,
+          "previousMotionGap": 0.091,
+          "revisedMotionGap": 0.076,
+          "largestMotionGap": 0.4,
+          "deliveryFrames": 60
+        }
+      },
+      {
+        "start": 5.133333333333334,
+        "end": 31.433333333333334,
+        "name": "Prismatic Study Margins",
+        "decision": "Built",
+        "note": "Broadened the lower left fan, drew its changing ribs and lifted the leaves over a dark replacement.",
+        "preview": "/components/prismatic-study-margins/",
+        "editorialUse": "Carry a lesson title and a high-density worked example against a consistent animated field",
+        "closestMatch": "Defocused Color Pools",
+        "motionReview": {
+          "sourceStartFrame": 154,
+          "sourceEndFrame": 942,
+          "comparedFrames": 789,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 59,
+          "referencePeakFrame": 59,
+          "componentPeakFrame": 601,
+          "baselineMotionGap": 0.668,
+          "previousMotionGap": 0.647,
+          "revisedMotionGap": 0.639,
+          "largestMotionGap": 55.3,
+          "deliveryFrames": 789
+        }
+      },
+      {
+        "start": 7.1,
+        "end": 11.1,
+        "name": "Attach a worksheet and send the question",
+        "decision": "Reuse",
+        "note": "Campaign Attachment Composer covers attaching the worksheet before the question is sent.",
+        "preview": "/components/campaign-attachment-composer/"
+      },
+      {
+        "start": 11.1,
+        "end": 31.433333333333334,
+        "name": "Worksheet to Guided Calculation",
+        "decision": "Built",
+        "note": "Held the same frame around the worksheet, carried the previous question into view and labeled both quantities.",
+        "preview": "/components/worksheet-to-guided-calculation/",
+        "pick": true,
+        "editorialUse": "Demonstrate a learner moving from a route worksheet to a checked average speed",
+        "closestMatch": "Morning Agent Reply",
+        "motionReview": {
+          "sourceStartFrame": 333,
+          "sourceEndFrame": 942,
+          "comparedFrames": 610,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 483,
+          "referencePeakFrame": 483,
+          "componentPeakFrame": 271,
+          "baselineMotionGap": 0.632,
+          "previousMotionGap": 0.452,
+          "revisedMotionGap": 0.526,
+          "largestMotionGap": 5.2,
+          "deliveryFrames": 610
+        }
+      },
+      {
+        "start": 31.433333333333334,
+        "end": 33.43333333333333,
+        "name": "Test prep chapter",
+        "decision": "Reuse",
+        "note": "Hand-Marked Lesson Headline recurs with a check beside the chapter label.",
+        "preview": "/components/hand-marked-lesson-headline/"
+      },
+      {
+        "start": 33.43333333333333,
+        "end": 44.4,
+        "name": "Quiz Answer to Teach-Back",
+        "decision": "Built",
+        "note": "Locked the quiz panel, showed the selected answer by frame 99 and typed the question and replies.",
+        "preview": "/components/quiz-answer-to-teach-back/",
+        "pick": true,
+        "editorialUse": "Turn a practice quiz into a check that the learner understands the reasoning",
+        "closestMatch": "Clarification Row to Choice Card",
+        "motionReview": {
+          "sourceStartFrame": 1003,
+          "sourceEndFrame": 1331,
+          "comparedFrames": 329,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 100,
+          "referencePeakFrame": 98,
+          "componentPeakFrame": 90,
+          "baselineMotionGap": 0.607,
+          "previousMotionGap": 0.489,
+          "revisedMotionGap": 0.529,
+          "largestMotionGap": 4.6,
+          "deliveryFrames": 329
+        }
+      },
+      {
+        "start": 44.4,
+        "end": 46.4,
+        "name": "Deeper study chapter",
+        "decision": "Reuse",
+        "note": "Hand-Marked Lesson Headline circles the chapter’s final word.",
+        "preview": "/components/hand-marked-lesson-headline/"
+      },
+      {
+        "start": 46.4,
+        "end": 59.4,
+        "name": "Topic to Personal Example",
+        "decision": "Built",
+        "note": "Kept the panel still and moved the examples, supporting points and single question together on a continuous page.",
+        "preview": "/components/topic-to-personal-example/",
+        "editorialUse": "Explain map scale through the learner’s own trip rather than a generic example",
+        "closestMatch": "Quiz Answer to Teach-Back",
+        "motionReview": {
+          "sourceStartFrame": 1392,
+          "sourceEndFrame": 1781,
+          "comparedFrames": 390,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 125,
+          "referencePeakFrame": 125,
+          "componentPeakFrame": 188,
+          "baselineMotionGap": 2.28,
+          "previousMotionGap": 1.918,
+          "revisedMotionGap": 1.889,
+          "largestMotionGap": 9.3,
+          "deliveryFrames": 390
+        }
+      },
+      {
+        "start": 59.4,
+        "end": 63.93333333333333,
+        "name": "Closing name and symbol",
+        "decision": "Skip",
+        "note": "The type and wordmark close on the publisher signature."
+      }
+    ],
+    "objective": "Show learners how a question can lead to a worked explanation and a check of their own understanding.",
+    "editorialPattern": "Use an example to demonstrate a step, then pause on a question that asks the learner to explain it."
   }
 }
