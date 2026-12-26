@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('vK-hX1ScTUs keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['vK-hX1ScTUs'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,17 @@ test('vK-hX1ScTUs keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing', () => {
+  {
+    const row = reviews['vK-hX1ScTUs'].segments.find(r => 'preview' in r && r.preview === '/components/gathered-particle-shell/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 107);
+    assert.equal(row.motionReview.referencePeakFrame, 107);
+    assert.equal(media['/component-previews/gathered-particle-shell.mp4'].sha256, 'bf64ce01611adb090d08d3bc99271937d9973e7b024c4f8be243425cdc582b54');
+    assert.equal(media['/component-previews/gathered-particle-shell.png'].sha256, '4a1d6a9f858036ffa4934156e86c59f97debf8790c2b1d82d7d865075a6127f5');
   }
 });

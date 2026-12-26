@@ -2579,8 +2579,8 @@
         "start": 6.9,
         "end": 10.5,
         "name": "Gathered Particle Shell",
-        "decision": "Needs refinement",
-        "note": "Scattered dots assemble on a camera-projected sphere. Their apparent sizes, overlap and colors change as they rotate, then the shape holds beside the headline. The earlier existing-component trial recorded partial reuse. Small rings provide a blue circular silhouette. They stay on one plane while the source particles assemble and turn as a volume. The preview shows the previous version. Check the new render against film frame 240 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The heading enters in four beats. The shaded side of the sphere moves through depth and sweeps left before the cut at frame 107. Particle spacing and the typeface are approximations.",
         "preview": "/components/gathered-particle-shell/",
         "pick": true,
         "editorialUse": "Form a rotating volumetric mark from scattered points",
@@ -2590,13 +2590,13 @@
           "sourceEndFrame": 314,
           "comparedFrames": 108,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 33,
+          "largestChangeDifferenceFrame": 106,
           "referencePeakFrame": 107,
           "componentPeakFrame": 107,
           "baselineMotionGap": 1.911,
-          "previousMotionGap": 2.136,
-          "revisedMotionGap": 1.06,
-          "largestMotionGap": 4.0
+          "previousMotionGap": 1.06,
+          "revisedMotionGap": 0.316,
+          "largestMotionGap": 1.8
         }
       },
       {
