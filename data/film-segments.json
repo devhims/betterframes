@@ -2648,8 +2648,8 @@
         "start": 26.066666666666666,
         "end": 30.233333333333334,
         "name": "Stepped Tint Tile Field",
-        "decision": "Needs refinement",
-        "note": "The stationary grid carries changing gradients while neighboring cells advance on different phases. The preview shows the previous version. Check the new render against film frame 848 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Five vertical strips scroll independently and settle by frame 67. The opening wash is smoother than the original. The foreground model and title are separate from this background.",
         "preview": "/components/stepped-tint-tile-field/",
         "editorialUse": "Provide a looping block-gradient field behind a product demonstration",
         "closestMatch": "Prismatic Study Margins",
@@ -2660,11 +2660,11 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 66,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 6,
+          "componentPeakFrame": 4,
           "baselineMotionGap": 2.481,
-          "previousMotionGap": 3.012,
-          "revisedMotionGap": 2.464,
-          "largestMotionGap": 15.2
+          "previousMotionGap": 2.464,
+          "revisedMotionGap": 1.896,
+          "largestMotionGap": 13.8
         }
       },
       {

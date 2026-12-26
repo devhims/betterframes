@@ -6,7 +6,7 @@ import entries from '../data/pro-previews.json' with { type: 'json' };
 
 test('X8W-S5STszE keeps standalone clips aligned with their original film ranges', () => {
   const review = reviews['X8W-S5STszE'];
-  const candidates = review.segments.filter((row) => 'decision' in row && row.decision === 'Needs refinement');
+  const candidates = review.segments.filter((row) => 'decision' in row && (row.decision === 'Needs refinement' || row.decision === 'Built'));
   const picked = candidates.filter((row) => 'pick' in row && row.pick);
   assert.ok(review.objective && review.editorialPattern);
   assert.ok(picked.length && picked.length < candidates.length);
@@ -38,5 +38,17 @@ test('X8W-S5STszE keeps standalone clips aligned with their original film ranges
     }
     assert.equal(media[entry.clip].frames, entry.frames);
     assert.ok(Math.abs(media[entry.clip].fps - entry.fps) < 0.001);
+  }
+});
+
+test('verified previews use the reviewed encodes and film timing', () => {
+  {
+    const row = reviews['X8W-S5STszE'].segments.find(r => 'preview' in r && r.preview === '/components/stepped-tint-tile-field/');
+    assert.ok(row && 'motionReview' in row && row.motionReview);
+    assert.equal(row.decision, 'Built');
+    assert.equal(row.motionReview.componentPeakFrame, 4);
+    assert.equal(row.motionReview.referencePeakFrame, 4);
+    assert.equal(media['/component-previews/stepped-tint-tile-field.mp4'].sha256, '3fa0b1024d0d4f5cacee1c78dc67ddfb094f086a72589b11732ec0824933f6ec');
+    assert.equal(media['/component-previews/stepped-tint-tile-field.png'].sha256, 'c7018d294a92934053651e77372b29be39cb14c792ce6a10fa650b0d0621c7fc');
   }
 });

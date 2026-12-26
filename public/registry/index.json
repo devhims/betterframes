@@ -33689,7 +33689,7 @@
       "name": "Stepped Tint Tile Field",
       "type": "Animated background",
       "category": "Backgrounds",
-      "description": "A field of rectangular gradient tiles shifts tone in neighboring cells while the stepped grid stays fixed. The palette and phase are editable independently of the artwork.",
+      "description": "Five vertical gradients scroll at separate speeds, then settle into a fixed field. The palette and phase are editable independently of the artwork.",
       "tags": [
         "animated background",
         "creative tools",
@@ -33730,7 +33730,7 @@
       ],
       "motion": [
         "Shift",
-        "Loop"
+        "Settle"
       ],
       "roles": [
         "Animated background"
@@ -33739,10 +33739,10 @@
       "fps": 30,
       "frames": 125,
       "posterFrame": 60,
-      "poster": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.e121dba59d5e83f7055d.png",
+      "poster": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.c7018d294a9293405365.png",
       "preview": "/components/stepped-tint-tile-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.ef69eaac15cd3708fedc.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/stepped-tint-tile-field.3fa0b1024d0d4f5cacee.mp4",
       "useCases": [
         "Provide a looping block-gradient field behind a product demonstration"
       ]

@@ -14931,7 +14931,7 @@
     "name": "Stepped Tint Tile Field",
     "type": "Animated background",
     "category": "Backgrounds",
-    "description": "A field of rectangular gradient tiles shifts tone in neighboring cells while the stepped grid stays fixed. The palette and phase are editable independently of the artwork.",
+    "description": "Five vertical gradients scroll at separate speeds, then settle into a fixed field. The palette and phase are editable independently of the artwork.",
     "tags": [
       "animated background",
       "creative tools",
@@ -14972,7 +14972,7 @@
     ],
     "motion": [
       "Shift",
-      "Loop"
+      "Settle"
     ],
     "roles": [
       "Animated background"
