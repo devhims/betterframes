@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/descending-courtyard-pass.mp4": {
+    "fps": 60.0,
+    "frames": 185,
+    "sha256": "863e1ed68bdae1a9c75489d9b2bedff8fbebb917a84f75d52c70d008fa88c318",
+    "url": "https://media.betterframes.dev/component-previews/descending-courtyard-pass.863e1ed68bdae1a9c754.mp4"
+  },
+  "/component-previews/descending-courtyard-pass.png": {
+    "sha256": "1d0dbad3cb9c15082aded65226692cea89cb55e40abd46a49cdd3b89f4482b32",
+    "url": "https://media.betterframes.dev/component-previews/descending-courtyard-pass.1d0dbad3cb9c15082ade.png"
+  },
+  "/component-previews/descending-mast-detail.mp4": {
+    "fps": 60.0,
+    "frames": 218,
+    "sha256": "918b5d6921a06258e560c7b5200e3b383ac171ed939cba565d655a02340a8764",
+    "url": "https://media.betterframes.dev/component-previews/descending-mast-detail.918b5d6921a06258e560.mp4"
+  },
+  "/component-previews/descending-mast-detail.png": {
+    "sha256": "c592f3851283e929516e105026abb220eeb5713aa6c688aa4aa78e872e270fcb",
+    "url": "https://media.betterframes.dev/component-previews/descending-mast-detail.c592f3851283e929516e.png"
+  },
+  "/component-previews/district-to-survey-site.mp4": {
+    "fps": 60.0,
+    "frames": 63,
+    "sha256": "ca64c9bee53c72843cf54470ddde45b459bb797491834e6a117d5442490c92d0",
+    "url": "https://media.betterframes.dev/component-previews/district-to-survey-site.ca64c9bee53c72843cf5.mp4"
+  },
+  "/component-previews/district-to-survey-site.png": {
+    "sha256": "54995301c8850470eb5faa24832f179da2ee87087d6d310e9d5b8f6c9b28b491",
+    "url": "https://media.betterframes.dev/component-previews/district-to-survey-site.54995301c8850470eb5f.png"
+  },
+  "/component-previews/world-anchored-survey-reveal.mp4": {
+    "fps": 60.0,
+    "frames": 434,
+    "sha256": "00795d928e6284cc89a121451fcdfb0ae34594d56c2c9b4676a07cd1f6a80764",
+    "url": "https://media.betterframes.dev/component-previews/world-anchored-survey-reveal.00795d928e6284cc89a1.mp4"
+  },
+  "/component-previews/world-anchored-survey-reveal.png": {
+    "sha256": "c32487fa3530ba845aa2b62be1f88414645d692b9b8ba316d54184d9aa7c2680",
+    "url": "https://media.betterframes.dev/component-previews/world-anchored-survey-reveal.c32487fa3530ba845aa2.png"
   }
 }
