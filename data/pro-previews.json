@@ -14675,7 +14675,7 @@
     "name": "Drag Marquee Across Objects",
     "type": "Selection gesture",
     "category": "Product UI & Devices",
-    "description": "A pointer drags one corner while the opposite corner stays fixed. Shapes brighten only when completely enclosed. The selection count and corner handles match the drawn bounds.",
+    "description": "A pointer drags one corner while the opposite corner stays fixed. Four objects pop in with a staggered overshoot, then cut to linked swatches. An optional label reports the number of fully enclosed objects.",
     "tags": [
       "selection gesture",
       "editable content",
@@ -14739,7 +14739,7 @@
     "name": "Four Cursors Split a Glass Membrane",
     "type": "Collaborative material reveal",
     "category": "Transitions & Effects",
-    "description": "Four pointers press into an iridescent membrane. Its circle flattens, stretches diagonally and fills the view with one rim. A pullback reveals it has split into four persistent droplets. The vgpu shader and Canvas fallback share the same contour.",
+    "description": "Four pointers press into an iridescent membrane. Its circle flattens, stretches diagonally and fills the view with one rim. A pullback reveals it has split into four persistent droplets. The vector contour and refraction bands are drawn at the output scale.",
     "tags": [
       "collaborative material reveal",
       "editable content",

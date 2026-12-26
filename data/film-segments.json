@@ -2569,8 +2569,8 @@
         "start": 6.0,
         "end": 10.95,
         "name": "Single Pointer to Tiled Canvas",
-        "decision": "Needs refinement",
-        "note": "One framed cursor divides into a row of differently colored instances. The view tilts and recedes to reveal a tiled field, then the central cursor takes the next shot. The preview shows the previous version. Check the new render against film frame 644 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The grid opens at frame 102, leans into the camera move and expands around the central pointer. Both pointer colors carry into the next clip. Peripheral tile spacing is approximate.",
         "preview": "/components/single-pointer-to-tiled-canvas/",
         "pick": true,
         "editorialUse": "Introduce multiple participants by turning a single workspace pointer into a field of cursors",
@@ -2580,21 +2580,21 @@
           "sourceEndFrame": 656,
           "comparedFrames": 297,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 284,
+          "largestChangeDifferenceFrame": 283,
           "referencePeakFrame": 290,
-          "componentPeakFrame": 288,
+          "componentPeakFrame": 289,
           "baselineMotionGap": 1.097,
-          "previousMotionGap": 1.269,
-          "revisedMotionGap": 0.695,
-          "largestMotionGap": 4.4
+          "previousMotionGap": 0.695,
+          "revisedMotionGap": 0.679,
+          "largestMotionGap": 5.5
         }
       },
       {
         "start": 10.95,
         "end": 12.716666666666667,
         "name": "Drag Marquee Across Objects",
-        "decision": "Needs refinement",
-        "note": "A pointer drags one corner while the opposite corner stays fixed. Shapes brighten only when completely enclosed. The selection count and corner handles match the drawn bounds. The preview shows the previous version. Check the new render against film frame 759 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The selection opens vertically at frame 34, then sweeps right with staggered object arrivals. Round handles and the cut to the wheel at frame 103 were rechecked against the next shot.",
         "preview": "/components/drag-marquee-across-objects/",
         "editorialUse": "Select only the vector objects enclosed by a dragged rectangle",
         "closestMatch": "Storyboard Selection List",
@@ -2603,21 +2603,21 @@
           "sourceEndFrame": 762,
           "comparedFrames": 106,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 102,
+          "largestChangeDifferenceFrame": 103,
           "referencePeakFrame": 103,
-          "componentPeakFrame": 102,
+          "componentPeakFrame": 103,
           "baselineMotionGap": 1.501,
-          "previousMotionGap": 1.174,
-          "revisedMotionGap": 1.094,
-          "largestMotionGap": 11.9
+          "previousMotionGap": 1.094,
+          "revisedMotionGap": 0.303,
+          "largestMotionGap": 3.3
         }
       },
       {
         "start": 12.716666666666667,
         "end": 15.133333333333333,
         "name": "Hue Wheel to Linked Swatches",
-        "decision": "Needs refinement",
-        "note": "The active wheel handle moves around the hue ring. Linked handles keep their angular offsets, and each swatch and hexadecimal label use the hue at its own handle. The preview shows the previous version. Check the new render against film frame 882 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The linked palette opens from a compact group and cuts to the pointer targets at frame 119. Swatches and hex values follow their wheel angles. The hue path differs slightly.",
         "preview": "/components/hue-wheel-to-linked-swatches/",
         "pick": true,
         "editorialUse": "Show a color family changing together while its hue offsets stay fixed",
@@ -2631,9 +2631,9 @@
           "referencePeakFrame": 119,
           "componentPeakFrame": 119,
           "baselineMotionGap": 0.671,
-          "previousMotionGap": 0.44,
-          "revisedMotionGap": 0.428,
-          "largestMotionGap": 8.8
+          "previousMotionGap": 0.428,
+          "revisedMotionGap": 0.129,
+          "largestMotionGap": 3.2
         }
       },
       {
@@ -2648,8 +2648,8 @@
         "start": 18.966666666666665,
         "end": 31.35,
         "name": "Four Cursors Split a Glass Membrane",
-        "decision": "Needs refinement",
-        "note": "Four pointers press into an iridescent membrane. Its circle flattens, stretches diagonally and fills the view with one rim. A pullback reveals it has split into four persistent droplets. The vgpu shader and Canvas fallback share the same contour. The preview shows the previous version. Check the new render against film frame 1662 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The membrane stretches into close-ups, splits into four drifting droplets and reveals the pencil mark. The dark cut lands on frame 695. Rim thickness and box rotation remain approximations.",
         "preview": "/components/four-cursors-split-a-glass-membrane/",
         "pick": true,
         "editorialUse": "Turn one shared design surface into four separate outputs as contributors pull apart",
@@ -2659,13 +2659,13 @@
           "sourceEndFrame": 1880,
           "comparedFrames": 743,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 524,
+          "largestChangeDifferenceFrame": 590,
           "referencePeakFrame": 695,
           "componentPeakFrame": 695,
           "baselineMotionGap": 1.296,
-          "previousMotionGap": 0.856,
-          "revisedMotionGap": 0.851,
-          "largestMotionGap": 19.7
+          "previousMotionGap": 0.851,
+          "revisedMotionGap": 0.401,
+          "largestMotionGap": 13.4
         }
       },
       {
@@ -2680,8 +2680,8 @@
         "start": 33.166666666666664,
         "end": 37.1,
         "name": "Two Collaborators Form a Symbol",
-        "decision": "Needs refinement",
-        "note": "Two named contributors each bring an editable vector layer to the same center. The base rotates into place. The foreground retains its scale, color and stacking order as the pointers withdraw. The preview shows the previous version. Check the new render against film frame 2199 and its neighbors before release.",
+        "decision": "Built",
+        "note": "Opposite-colored pointers bring the square and circle together. The editor switches to white at frame 213. The expanding shape turns through the upper edge. Editor details are illustrative.",
         "preview": "/components/two-collaborators-form-a-symbol/",
         "pick": true,
         "editorialUse": "Combine a designer’s base shape and an illustrator’s foreground into one shared mark",
@@ -2691,13 +2691,13 @@
           "sourceEndFrame": 2225,
           "comparedFrames": 236,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 209,
+          "largestChangeDifferenceFrame": 26,
           "referencePeakFrame": 213,
           "componentPeakFrame": 213,
           "baselineMotionGap": 2.243,
-          "previousMotionGap": 1.236,
-          "revisedMotionGap": 1.199,
-          "largestMotionGap": 10.9
+          "previousMotionGap": 1.199,
+          "revisedMotionGap": 0.749,
+          "largestMotionGap": 6.6
         }
       },
       {
@@ -2712,8 +2712,8 @@
         "start": 41.983333333333334,
         "end": 49.166666666666664,
         "name": "Wireframe to Styled Form and CSS",
-        "decision": "Needs refinement",
-        "note": "A wireframe gains its typography, colors and rounded corners. It shifts aside as the CSS appears. Class name, grid gap, padding, corner radius and fills are derived from the same editable form specification. The preview shows the previous version. Check the new render against film frame 2536 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The wireframe changes to a layered form on frame 182. The spheres pan off to the left, followed by light streaks and the generated CSS. Replacement CSS was tested for legibility. The opening drawing and sample fields are original.",
         "preview": "/components/wireframe-to-styled-form-and-css/",
         "pick": true,
         "editorialUse": "Trace a form from layout sketch through its styled state into readable implementation values",
@@ -2723,13 +2723,13 @@
           "sourceEndFrame": 2949,
           "comparedFrames": 431,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 17,
+          "largestChangeDifferenceFrame": 15,
           "referencePeakFrame": 182,
-          "componentPeakFrame": 17,
+          "componentPeakFrame": 182,
           "baselineMotionGap": 4.752,
-          "previousMotionGap": 4.482,
-          "revisedMotionGap": 4.393,
-          "largestMotionGap": 170.6
+          "previousMotionGap": 4.393,
+          "revisedMotionGap": 2.201,
+          "largestMotionGap": 42.7
         }
       },
       {
@@ -2744,8 +2744,8 @@
         "start": 54.333333333333336,
         "end": 62.916666666666664,
         "name": "Scale and Duplicate a Vector Mark",
-        "decision": "Needs refinement",
-        "note": "A pointer selects the vector and the view pushes toward its top corner. After pulling back, copies separate at equal distances with the same outline and selection bounds. The preview shows the previous version. Check the new render against film frame 3493 and its neighbors before release.",
+        "decision": "Built",
+        "note": "The pointer picks up the pencil from the left, then the view cuts at frames 233, 297 and 372. The three copies separate as the camera pulls back. The mark uses editable paths.",
         "preview": "/components/scale-and-duplicate-a-vector-mark/",
         "editorialUse": "Show an editable packaging icon enlarged, then duplicated at the same proportions",
         "closestMatch": "Product Detail Zoom",
@@ -2754,13 +2754,13 @@
           "sourceEndFrame": 3774,
           "comparedFrames": 515,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 233,
+          "largestChangeDifferenceFrame": 372,
           "referencePeakFrame": 372,
           "componentPeakFrame": 372,
           "baselineMotionGap": 1.688,
-          "previousMotionGap": 1.884,
-          "revisedMotionGap": 1.124,
-          "largestMotionGap": 18.7
+          "previousMotionGap": 1.124,
+          "revisedMotionGap": 0.334,
+          "largestMotionGap": 8.1
         }
       },
       {
