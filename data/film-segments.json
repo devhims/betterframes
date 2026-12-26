@@ -2571,7 +2571,7 @@
         "end": 18.566666666666666,
         "name": "World Anchored Survey Reveal",
         "decision": "Built",
-        "note": "The reveal grows around a world-space anchor, with independent terrain visibility and an opening fade.",
+        "note": "An irregular shell of particles spreads from the world anchor. Check the early glow and the fragments near the edges.",
         "preview": "/components/world-anchored-survey-reveal/",
         "pick": true,
         "editorialUse": "Resolve an architectural model at a selected location while the observer circles it",
@@ -2581,13 +2581,14 @@
           "sourceEndFrame": 1113,
           "comparedFrames": 434,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 31,
+          "largestChangeDifferenceFrame": 101,
           "referencePeakFrame": 411,
-          "componentPeakFrame": 379,
+          "componentPeakFrame": 60,
           "baselineMotionGap": 14.095,
-          "previousMotionGap": 13.461,
-          "revisedMotionGap": 2.226,
-          "largestMotionGap": 5.9
+          "previousMotionGap": 2.226,
+          "revisedMotionGap": 1.69,
+          "largestMotionGap": 4.1,
+          "deliveryFrames": 434
         }
       },
       {
@@ -2622,7 +2623,7 @@
         "end": 40.833333333333336,
         "name": "District to Survey Site",
         "decision": "Built",
-        "note": "The district approach changes scale at frames 21 and 42. The terrain can be replaced or hidden.",
+        "note": "The opening starts wider. A river and road lead to the site across the two cuts.",
         "preview": "/components/district-to-survey-site/",
         "pick": true,
         "editorialUse": "Establish where a local survey belongs in the neighboring district",
@@ -2636,9 +2637,10 @@
           "referencePeakFrame": 42,
           "componentPeakFrame": 42,
           "baselineMotionGap": 5.272,
-          "previousMotionGap": 0.676,
-          "revisedMotionGap": 0.406,
-          "largestMotionGap": 4.1
+          "previousMotionGap": 0.406,
+          "revisedMotionGap": 0.779,
+          "largestMotionGap": 4.8,
+          "deliveryFrames": 63
         }
       },
       {
@@ -2646,7 +2648,7 @@
         "end": 43.916666666666664,
         "name": "Descending Courtyard Pass",
         "decision": "Built",
-        "note": "The courtyard descends along a curved path with a slower approach and stronger final push.",
+        "note": "The approach now advances steadily through the courtyard, with additional wings and window detail.",
         "preview": "/components/descending-courtyard-pass/",
         "pick": true,
         "editorialUse": "Carry a regional survey into an oblique inspection of the same courtyard",
@@ -2658,11 +2660,12 @@
           "loopFrames": 0,
           "largestChangeDifferenceFrame": 166,
           "referencePeakFrame": 166,
-          "componentPeakFrame": 57,
+          "componentPeakFrame": 1,
           "baselineMotionGap": 1.755,
-          "previousMotionGap": 1.343,
-          "revisedMotionGap": 1.059,
-          "largestMotionGap": 3.3
+          "previousMotionGap": 1.059,
+          "revisedMotionGap": 1.553,
+          "largestMotionGap": 4.9,
+          "deliveryFrames": 185
         }
       },
       {
@@ -2715,7 +2718,7 @@
         "end": 68.61666666666666,
         "name": "Descending Mast Detail",
         "decision": "Built",
-        "note": "The tower stays centered as the camera passes the decks and antenna details.",
+        "note": "The distant hillside holds while the near canopy moves. Deck spacing and diameters vary down the mast.",
         "preview": "/components/descending-mast-detail/",
         "editorialUse": "Show fittings attached to different sides and heights of a communications mast",
         "closestMatch": "Product Detail Zoom",
@@ -2724,13 +2727,14 @@
           "sourceEndFrame": 4116,
           "comparedFrames": 218,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 2,
+          "largestChangeDifferenceFrame": 211,
           "referencePeakFrame": 181,
-          "componentPeakFrame": 74,
+          "componentPeakFrame": 149,
           "baselineMotionGap": 1.729,
-          "previousMotionGap": 1.449,
-          "revisedMotionGap": 0.392,
-          "largestMotionGap": 1.2
+          "previousMotionGap": 0.392,
+          "revisedMotionGap": 0.714,
+          "largestMotionGap": 1.2,
+          "deliveryFrames": 218
         }
       },
       {
