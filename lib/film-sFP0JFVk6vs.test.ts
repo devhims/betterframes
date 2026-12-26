@@ -86,8 +86,9 @@ test('verified previews use the reviewed encodes and film timing for selection-t
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 159);
     assert.equal(row.motionReview.referencePeakFrame, 159);
-    assert.equal(media['/component-previews/feature-chapter-tile-boards.mp4'].sha256, '8bb9754874da7162df1527a7c63453882232d55d538f9eaf47c025c9f3c7879a');
-    assert.equal(media['/component-previews/feature-chapter-tile-boards.png'].sha256, 'dac5a43f45f79da222e4535c1ae8c6b755d0ac631aa7c88927e5a28ba4ff34bb');
+    assert.equal(media['/component-previews/feature-chapter-tile-boards.mp4'].sha256, '5a2b4a2040bb3db3ced083b214cac818b0d4f8eb38d18b6ff109d9550fcc4c25');
+    assert.equal(media['/component-previews/feature-chapter-tile-boards.png'].sha256, 'd9c33de24d352c82b56085acdaa5f080c5334785f076aa7d2830443e51e5c303');
+    assert.equal(row.note, "The camera crosses three feature boards. Initials now respond to the fill of each individual tile.");
   }
   {
     const row = reviews['sFP0JFVk6vs'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/one-message-across-deck-themes/');

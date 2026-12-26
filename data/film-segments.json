@@ -2721,7 +2721,7 @@
         "end": 51.88,
         "name": "Feature Chapter Tile Boards",
         "decision": "Built",
-        "note": "The camera moves across three tile boards, exposing adjacent chapters at the edges.",
+        "note": "The camera crosses three feature boards. Initials now respond to the fill of each individual tile.",
         "preview": "/components/feature-chapter-tile-boards/",
         "editorialUse": "Introduce editing, collaboration and performance analytics as separate product chapters",
         "closestMatch": "Research Feature Card Grid",
@@ -2734,7 +2734,7 @@
           "referencePeakFrame": 159,
           "componentPeakFrame": 159,
           "baselineMotionGap": 10.479,
-          "previousMotionGap": 7.854,
+          "previousMotionGap": 7.351,
           "revisedMotionGap": 7.351,
           "largestMotionGap": 57.9
         }
