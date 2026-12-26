@@ -48,8 +48,9 @@ test('verified previews use the reviewed encodes and film timing for capture-pul
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 4);
     assert.equal(row.motionReview.referencePeakFrame, 4);
-    assert.equal(media['/component-previews/capture-pulse-to-saved-poster.mp4'].sha256, 'c0c4f2b28d7cc864b530c238fde6470274e65922dbaa45fe8fa098ed52e16ba3');
+    assert.equal(media['/component-previews/capture-pulse-to-saved-poster.mp4'].sha256, '0d5e67f0f03e4a06c93211973f0cb55d5c249abbe3a536cbc8a2539bfc39afde');
     assert.equal(media['/component-previews/capture-pulse-to-saved-poster.png'].sha256, 'e8ced95511c8f1a5b49c85436e159d8a05c50fd911b855baf756d8fbdafeffff');
+    assert.equal(row.note, "The poster title and venue stay inside the tightening camera mask through the shutter transition.");
   }
   {
     const row = reviews['pAzJPmsWgKU'].segments.find(r => 'preview' in r && r.preview === '/components/saved-capture-to-named-collection/');
