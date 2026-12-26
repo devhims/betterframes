@@ -2586,7 +2586,7 @@
         "end": 7.04,
         "name": "Selection to Bold Toolbar",
         "decision": "Needs refinement",
-        "note": "A range sweeps across the phrase. Clicking bold thickens the settled letters under the same selection. The preview shows the previous version. Compare the revised motion near film frame 175 before release.",
+        "note": "A range sweeps across the phrase. Clicking bold thickens the settled letters under the same selection. The preview shows the previous version. Check the new render against film frame 175 and its neighbors before release.",
         "preview": "/components/selection-to-bold-toolbar/",
         "editorialUse": "Demonstrate changing a quote’s weight while preserving its selection and baseline",
         "closestMatch": "Inline Letter Edit",
@@ -2594,9 +2594,14 @@
           "sourceStartFrame": 104,
           "sourceEndFrame": 175,
           "comparedFrames": 72,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 71,
           "referencePeakFrame": 40,
-          "componentPeakFrame": 40
+          "componentPeakFrame": 40,
+          "baselineMotionGap": 2.369,
+          "previousMotionGap": 2.002,
+          "revisedMotionGap": 2.002,
+          "largestMotionGap": 11.2
         }
       },
       {
@@ -2604,7 +2609,7 @@
         "end": 10.32,
         "name": "Brand Swatch Coordinate Grid",
         "decision": "Needs refinement",
-        "note": "Colored cells appear at specific coordinates and reveal editable color labels. The preview shows the previous version. Compare the revised motion near film frame 180 before release.",
+        "note": "Colored cells appear at specific coordinates and reveal editable color labels. The preview shows the previous version. Check the new render against film frame 180 and its neighbors before release.",
         "preview": "/components/brand-swatch-coordinate-grid/",
         "pick": true,
         "editorialUse": "Reveal a fashion label’s palette at selected positions on a transparent grid",
@@ -2613,9 +2618,14 @@
           "sourceStartFrame": 176,
           "sourceEndFrame": 257,
           "comparedFrames": 82,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 4,
           "referencePeakFrame": 4,
-          "componentPeakFrame": 2
+          "componentPeakFrame": 23,
+          "baselineMotionGap": 4.341,
+          "previousMotionGap": 3.411,
+          "revisedMotionGap": 3.379,
+          "largestMotionGap": 72.0
         }
       },
       {
@@ -2639,7 +2649,7 @@
         "end": 23.64,
         "name": "Brief to Branded Slide Rail",
         "decision": "Needs refinement",
-        "note": "Attached inputs become a checklist. Thumbnails populate, then cover, agenda and content pages appear on the stage. The preview shows the previous version. Compare the revised motion near film frame 546 before release.",
+        "note": "Attached inputs become a checklist. Thumbnails populate, then cover, agenda and content pages appear on the stage. The preview shows the previous version. Check the new render against film frame 546 and its neighbors before release.",
         "preview": "/components/brief-to-branded-slide-rail/",
         "pick": true,
         "editorialUse": "Turn a field-equipment brief into an identifiable branded slide deck",
@@ -2648,9 +2658,14 @@
           "sourceStartFrame": 378,
           "sourceEndFrame": 590,
           "comparedFrames": 213,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 168,
           "referencePeakFrame": 60,
-          "componentPeakFrame": 60
+          "componentPeakFrame": 60,
+          "baselineMotionGap": 3.754,
+          "previousMotionGap": 3.015,
+          "revisedMotionGap": 3.015,
+          "largestMotionGap": 49.7
         }
       },
       {
@@ -2674,7 +2689,7 @@
         "end": 36.72,
         "name": "Account Brief to Personalized Deck",
         "decision": "Needs refinement",
-        "note": "Source records become four completed actions. The account and recipient appear on the cover and inside the resulting deck. The preview shows the previous version. Compare the revised motion near film frame 767 before release.",
+        "note": "Source records become four completed actions. The account and recipient appear on the cover and inside the resulting deck. The preview shows the previous version. Check the new render against film frame 767 and its neighbors before release.",
         "preview": "/components/account-brief-to-personalized-deck/",
         "pick": true,
         "editorialUse": "Adapt one sales story to the current account and contact",
@@ -2683,9 +2698,14 @@
           "sourceStartFrame": 702,
           "sourceEndFrame": 917,
           "comparedFrames": 216,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 65,
           "referencePeakFrame": 163,
-          "componentPeakFrame": 65
+          "componentPeakFrame": 65,
+          "baselineMotionGap": 3.538,
+          "previousMotionGap": 3.106,
+          "revisedMotionGap": 3.26,
+          "largestMotionGap": 58.3
         }
       },
       {
@@ -2701,7 +2721,7 @@
         "end": 51.88,
         "name": "Feature Chapter Tile Boards",
         "decision": "Needs refinement",
-        "note": "Each label pulls back to a distinct board. The editor changes a setting, collaborators type into a selection, and the metric grows. The preview shows the previous version. Compare the revised motion near film frame 1099 before release.",
+        "note": "Each label pulls back to a distinct board. The editor changes a setting, collaborators type into a selection, and the metric grows. The preview shows the previous version. Check the new render against film frame 1099 and its neighbors before release.",
         "preview": "/components/feature-chapter-tile-boards/",
         "editorialUse": "Introduce editing, collaboration and performance analytics as separate product chapters",
         "closestMatch": "Research Feature Card Grid",
@@ -2709,9 +2729,14 @@
           "sourceStartFrame": 1060,
           "sourceEndFrame": 1296,
           "comparedFrames": 237,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 39,
           "referencePeakFrame": 159,
-          "componentPeakFrame": 82
+          "componentPeakFrame": 82,
+          "baselineMotionGap": 10.479,
+          "previousMotionGap": 10.028,
+          "revisedMotionGap": 10.204,
+          "largestMotionGap": 68.0
         }
       },
       {
@@ -2719,7 +2744,7 @@
         "end": 58.32,
         "name": "One Message Across Deck Themes",
         "decision": "Needs refinement",
-        "note": "One central cover holds its message while the neighboring slides appear and the full wall changes theme. The preview shows the previous version. Compare the revised motion near film frame 1344 before release.",
+        "note": "One central cover holds its message while the neighboring slides appear and the full wall changes theme. The preview shows the previous version. Check the new render against film frame 1344 and its neighbors before release.",
         "preview": "/components/one-message-across-deck-themes/",
         "pick": true,
         "editorialUse": "Present a single event pitch in multiple visual identities",
@@ -2728,9 +2753,14 @@
           "sourceStartFrame": 1297,
           "sourceEndFrame": 1457,
           "comparedFrames": 161,
+          "loopFrames": 0,
           "largestChangeDifferenceFrame": 47,
           "referencePeakFrame": 132,
-          "componentPeakFrame": 132
+          "componentPeakFrame": 132,
+          "baselineMotionGap": 4.181,
+          "previousMotionGap": 2.454,
+          "revisedMotionGap": 2.42,
+          "largestMotionGap": 29.5
         }
       },
       {
