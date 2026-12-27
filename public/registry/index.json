@@ -33551,10 +33551,10 @@
       "fps": 24,
       "frames": 251,
       "posterFrame": 174,
-      "poster": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.2f70a29a54b9f87df58a.png",
+      "poster": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.debf2b66ca639dca5add.png",
       "preview": "/components/exercise-picker-to-paced-arcs/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.f67cf676dcf0aa3ef14c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.a3a0741ab31befd838fb.mp4",
       "useCases": [
         "Select a workshop activity and cue the two phases of a timed group exercise"
       ]
@@ -33621,7 +33621,7 @@
       "poster": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.7314406d8072738f92b1.png",
       "preview": "/components/focus-deck-to-mini-player/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.f0d8a838eafe94b51b08.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.754c1321acc9a20f34ea.mp4",
       "useCases": [
         "Turn an audio collection into one compact now-playing control"
       ]
@@ -33685,10 +33685,10 @@
       "fps": 24,
       "frames": 116,
       "posterFrame": 36,
-      "poster": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.871d1e53b745eed609a6.png",
+      "poster": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.cf7b37817c9fd501a59a.png",
       "preview": "/components/lifted-glass-toolbar/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.f59336c67b3678911762.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.ab5fa3edd713a253d7b4.mp4",
       "useCases": [
         "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls"
       ]
