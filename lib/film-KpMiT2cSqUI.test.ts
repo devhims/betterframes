@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 117);
     assert.equal(row.motionReview.referencePeakFrame, 117);
-    assert.equal(media['/component-previews/inverting-editor-choice.mp4'].sha256, '98d007056811bf2114952598cc7e7ea534e205638acb6bbea734d7ca9ce57b8d');
-    assert.equal(media['/component-previews/inverting-editor-choice.png'].sha256, '21c282bde2ae2b83d1d9a9384161184aa56d4a9d3c21f6c394387300f5ff5a50');
-    assert.equal(row.motionReview.previousMotionGap, 0.758);
+    assert.equal(media['/component-previews/inverting-editor-choice.mp4'].sha256, '7f76b618b4170590302357b449b7485efc14d4728fb69c69bec47b57b775f7df');
+    assert.equal(media['/component-previews/inverting-editor-choice.png'].sha256, 'ffbce9d70eb945daa6396ef7bb22c3f1e493b75a5f2aeed841b7a2d6807b0b00');
+    assert.equal(row.motionReview.previousMotionGap, 0.711);
     assert.equal(row.motionReview.comparedFrames, 144);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 144);
-    assert.equal(row.motionReview.revisedMotionGap, 0.711);
-    assert.equal(row.note, "Adjusted the sky horizon and the transition between the two editor choices.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.706);
+    assert.equal(row.note, "Typed the next numbered row, added a file tab and held back the empty pane until inversion.");
   }
 });
 
@@ -64,45 +64,45 @@ test('verified previews use the reviewed encodes and film timing for widget-sket
     const row = reviews['KpMiT2cSqUI'].segments.find(r => 'preview' in r && r.preview === '/components/widget-sketch-to-live-meter/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 143);
+    assert.equal(row.motionReview.componentPeakFrame, 115);
     assert.equal(row.motionReview.referencePeakFrame, 143);
-    assert.equal(media['/component-previews/widget-sketch-to-live-meter.mp4'].sha256, '3884dbf14a18f12142589fdf3397492b9d8ac42efd8223b099cdef86e8ae7407');
-    assert.equal(media['/component-previews/widget-sketch-to-live-meter.png'].sha256, 'c68efad827db2a69ffc002f6262c9747343d2f37bd53cb27758afae54277c113');
-    assert.equal(row.motionReview.previousMotionGap, 1.424);
+    assert.equal(media['/component-previews/widget-sketch-to-live-meter.mp4'].sha256, '63d8a722a50cd3ba4058a093f12c2eb554ce3223e1fc299377b4b051c5459276');
+    assert.equal(media['/component-previews/widget-sketch-to-live-meter.png'].sha256, '5cd20cb9fca9e48eabb639242270f58d84da44d82a2a6ed5f94b23297f50a170');
+    assert.equal(row.motionReview.previousMotionGap, 1.301);
     assert.equal(row.motionReview.comparedFrames, 158);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 158);
-    assert.equal(row.motionReview.revisedMotionGap, 1.301);
-    assert.equal(row.note, "Kept the title in frame through the push-in and matched the timing of the generated meter value.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.032);
+    assert.equal(row.note, "Typed the request, added a dashed wireframe, filled the form and tied lit dots to the reading and scale.");
   }
   {
     const row = reviews['KpMiT2cSqUI'].segments.find(r => 'preview' in r && r.preview === '/components/publish-product-to-storefront/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 16);
+    assert.equal(row.motionReview.componentPeakFrame, 41);
     assert.equal(row.motionReview.referencePeakFrame, 15);
-    assert.equal(media['/component-previews/publish-product-to-storefront.mp4'].sha256, 'c0e33c05a5212799d72da88f26e8e19740f35a09786fc2b852118bab7c96242c');
-    assert.equal(media['/component-previews/publish-product-to-storefront.png'].sha256, 'd87b27be9b08171a0444faad2c6b54b6c4292c2c7ce2992d4d021a50a93f9d33');
-    assert.equal(row.motionReview.previousMotionGap, 0.595);
+    assert.equal(media['/component-previews/publish-product-to-storefront.mp4'].sha256, 'da323b34c404d15bb080479ee5aeebfd4d2948d060fa9d1df32a80d5f68c0fe6');
+    assert.equal(media['/component-previews/publish-product-to-storefront.png'].sha256, '933c292780b0521bb8840fe586af7db0f494624c85a30438e19e103eaefc690a');
+    assert.equal(row.motionReview.previousMotionGap, 0.785);
     assert.equal(row.motionReview.comparedFrames, 44);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 44);
-    assert.equal(row.motionReview.revisedMotionGap, 0.785);
-    assert.equal(row.note, "Retimed the product insertion and enlarged the product photos.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.797);
+    assert.equal(row.note, "Aligned product labels, darkened the shop, advanced insertion and continued the row through the end.");
   }
   {
     const row = reviews['KpMiT2cSqUI'].segments.find(r => 'preview' in r && r.preview === '/components/checkout-recommendation-insert/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 20);
+    assert.equal(row.motionReview.componentPeakFrame, 61);
     assert.equal(row.motionReview.referencePeakFrame, 61);
-    assert.equal(media['/component-previews/checkout-recommendation-insert.mp4'].sha256, '4883cd3b1c62b249396a995a40ef2d6286b85d4bc357e0d79edefd68a98e6f3e');
-    assert.equal(media['/component-previews/checkout-recommendation-insert.png'].sha256, 'c8f7996c4c93fcd435f93c562cc60476f83cd60d63f03227e86c2168c72d2e7f');
-    assert.equal(row.motionReview.previousMotionGap, 1.43);
+    assert.equal(media['/component-previews/checkout-recommendation-insert.mp4'].sha256, '405ab86cbabc63842e2ab7ba7a17dfd8f2be66139c375af5007feba8cb7465fd');
+    assert.equal(media['/component-previews/checkout-recommendation-insert.png'].sha256, '98a55c759ee045e79aef83fcd20b8e069fe98a42e9e34cb3f2de3de752838d6d');
+    assert.equal(row.motionReview.previousMotionGap, 1.583);
     assert.equal(row.motionReview.comparedFrames, 94);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 94);
-    assert.equal(row.motionReview.revisedMotionGap, 1.583);
-    assert.equal(row.note, "Adjusted the editor wash and recommendation scroll. The total stays in view with a separate editable tax row.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.397);
+    assert.equal(row.note, "Moved the purchased row clear, delayed the shelf and kept the editor and folded background in motion.");
   }
 });
