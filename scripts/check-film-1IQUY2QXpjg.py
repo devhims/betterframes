@@ -131,35 +131,35 @@ if __name__ == '__main__':
   "orbital-beacon-handoff": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 1",
+      "name": "Reviewed detail at frame 6",
       "frames": [
-        1
+        6
       ],
       "rect": [
-        840,
-        360,
+        1200,
+        540,
         120,
         90
       ],
       "target": [
-        72.362
+        73.512
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 60",
+      "name": "Reviewed detail at frame 73",
       "frames": [
-        60
+        73
       ],
       "rect": [
         840,
-        360,
+        990,
         120,
         90
       ],
       "target": [
-        63.838
+        107.318
       ],
       "tolerance": 1.2
     },
@@ -171,12 +171,12 @@ if __name__ == '__main__':
       ],
       "rect": [
         1320,
-        990,
+        0,
         120,
         90
       ],
       "target": [
-        100.176
+        92.386
       ],
       "tolerance": 1.2
     }
@@ -184,54 +184,54 @@ if __name__ == '__main__':
   "prompt-to-layered-app": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 13",
+      "name": "Reviewed detail at frame 120",
       "frames": [
-        13
+        120
       ],
       "rect": [
-        600,
-        990,
+        840,
+        180,
         120,
         90
       ],
       "target": [
-        89.532
+        181.812
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 85",
+      "name": "Reviewed detail at frame 144",
       "frames": [
-        85
+        144
       ],
       "rect": [
-        960,
-        630,
+        840,
+        180,
         120,
         90
       ],
       "target": [
-        34.953
+        169.229
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 180",
+      "name": "Chart labels and markers",
       "frames": [
-        180
+        128
       ],
       "rect": [
-        120,
-        0,
-        120,
-        90
+        1086,
+        585,
+        15,
+        15
       ],
+      "tolerance": 2,
       "target": [
-        153.914
-      ],
-      "tolerance": 1.2
+        207.348
+      ]
     }
   ],
   "testimonial-margin-wall": [
@@ -290,52 +290,52 @@ if __name__ == '__main__':
   "version-panel-comparison": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 18",
+      "name": "Reviewed detail at frame 31",
       "frames": [
-        18
+        31
       ],
       "rect": [
-        240,
-        630,
+        1800,
+        990,
         120,
         90
       ],
       "target": [
-        97.023
+        74.028
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 70",
+      "name": "Reviewed detail at frame 85",
       "frames": [
-        70
+        85
       ],
       "rect": [
-        1800,
+        1320,
         810,
         120,
         90
       ],
       "target": [
-        75.39
+        60.347
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 138",
+      "name": "Reviewed detail at frame 137",
       "frames": [
-        138
+        137
       ],
       "rect": [
-        480,
-        540,
+        1200,
+        900,
         120,
         90
       ],
       "target": [
-        72.673
+        62.193
       ],
       "tolerance": 1.2
     }

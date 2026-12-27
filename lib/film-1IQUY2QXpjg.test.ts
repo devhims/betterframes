@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for orbital-bea
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 84);
     assert.equal(row.motionReview.referencePeakFrame, 84);
-    assert.equal(media['/component-previews/orbital-beacon-handoff.mp4'].sha256, '4b05d59bb5cf96c28ecf5e9db25e6c593afe3c51c3b7751014dc99e6b65ba8f0');
-    assert.equal(media['/component-previews/orbital-beacon-handoff.png'].sha256, '3f8e91158de6ec2d84c6990b0b0dd1cab45b8153bd90ef8c4dc1780b64d68cca');
-    assert.equal(row.motionReview.previousMotionGap, 2.196);
+    assert.equal(media['/component-previews/orbital-beacon-handoff.mp4'].sha256, 'db961bdf0d5f5615eedccee2fc2d5f299e90456b8518dbfda2079bba334f28c2');
+    assert.equal(media['/component-previews/orbital-beacon-handoff.png'].sha256, '513d6f7b156847f5816428ccc00e7068b46c63f72fe7a4b14638ce3ff159c598');
+    assert.equal(row.motionReview.previousMotionGap, 1.931);
     assert.equal(row.motionReview.comparedFrames, 118);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 118);
-    assert.equal(row.motionReview.revisedMotionGap, 1.931);
-    assert.equal(row.note, "Filled the orbital disc and widened its pulse and final expansion.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.976);
+    assert.equal(row.note, "Densified the points on the globe and adjusted the rings and spokes.");
   }
   {
     const row = reviews['1IQUY2QXpjg'].segments.find(r => 'preview' in r && r.preview === '/components/version-panel-comparison/');
@@ -63,14 +63,14 @@ test('verified previews use the reviewed encodes and film timing for orbital-bea
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 26);
     assert.equal(row.motionReview.referencePeakFrame, 138);
-    assert.equal(media['/component-previews/version-panel-comparison.mp4'].sha256, '522c5c2005c1ef8343c637b4f6373a23d9fe8f2ed2ad3ba44f5e3c30e544d28c');
-    assert.equal(media['/component-previews/version-panel-comparison.png'].sha256, 'ba2a4f60bac253327cac0dcbfd3c16d0b6dbb41fe3767b850c7b96d29c2e749d');
-    assert.equal(row.motionReview.previousMotionGap, 1.405);
+    assert.equal(media['/component-previews/version-panel-comparison.mp4'].sha256, '2f66434147431d2b03ef7225df958cfda483f526713e52847a00725de7843b08');
+    assert.equal(media['/component-previews/version-panel-comparison.png'].sha256, '481ba1d65978302ba3c1970043bc43cb7aa31c254108a4999650b56822b52dfa');
+    assert.equal(row.motionReview.previousMotionGap, 1.276);
     assert.equal(row.motionReview.comparedFrames, 148);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 148);
-    assert.equal(row.motionReview.revisedMotionGap, 1.276);
-    assert.equal(row.note, "Retimed the incoming panel and gave its actions a distinct editable accent.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.295);
+    assert.equal(row.note, "Added controls and keylines to the prompt and header areas.");
   }
   {
     const row = reviews['1IQUY2QXpjg'].segments.find(r => 'preview' in r && r.preview === '/components/prompt-to-layered-app/');
@@ -78,14 +78,14 @@ test('verified previews use the reviewed encodes and film timing for orbital-bea
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 209);
     assert.equal(row.motionReview.referencePeakFrame, 207);
-    assert.equal(media['/component-previews/prompt-to-layered-app.mp4'].sha256, 'e66fdacf7ce87a020a5c749273d87f27fadaa9df17d47b6dc4232222dbbe0ef0');
-    assert.equal(media['/component-previews/prompt-to-layered-app.png'].sha256, 'ae59cd4850319b596c19a41c7f8a4bad9f3207f8f31a3f52ee026861052a1ba0');
+    assert.equal(media['/component-previews/prompt-to-layered-app.mp4'].sha256, 'aa2c33679df7493972aedfe6f3a1ad05d046b424c9077cc535c7a59183ab6faf');
+    assert.equal(media['/component-previews/prompt-to-layered-app.png'].sha256, '98f2abb139ac71d30098dcf85e4318882a7e3abd95587ec42e25ff9e597c688d');
     assert.equal(row.motionReview.previousMotionGap, 1.778);
     assert.equal(row.motionReview.comparedFrames, 213);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 213);
     assert.equal(row.motionReview.revisedMotionGap, 1.778);
-    assert.equal(row.note, "Replaced flat side blocks with softened dashboard copies and delayed layer separation.");
+    assert.equal(row.note, "Added chart markers and values tied to the supplied data.");
   }
   {
     const row = reviews['1IQUY2QXpjg'].segments.find(r => 'preview' in r && r.preview === '/components/testimonial-margin-wall/');
