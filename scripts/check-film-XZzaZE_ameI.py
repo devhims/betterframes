@@ -131,35 +131,52 @@ if __name__ == '__main__':
   "floating-answer-to-itinerary": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 186",
+      "name": "Reviewed detail at frame 24",
       "frames": [
-        186
+        24
       ],
       "rect": [
-        840,
-        810,
+        960,
+        270,
         120,
         90
       ],
       "target": [
-        183.283
+        171.415
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 204",
+      "name": "Reviewed detail at frame 156",
       "frames": [
-        204
+        156
       ],
       "rect": [
-        840,
-        540,
+        960,
+        360,
         120,
         90
       ],
       "target": [
-        230.42
+        171.816
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 226",
+      "frames": [
+        226
+      ],
+      "rect": [
+        1080,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        147.223
       ],
       "tolerance": 1.2
     }
@@ -167,18 +184,35 @@ if __name__ == '__main__':
   "tab-list-grid-and-history": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 49",
+      "name": "Reviewed detail at frame 24",
       "frames": [
-        49
+        24
       ],
       "rect": [
         1080,
-        360,
+        450,
         120,
         90
       ],
       "target": [
-        58.278
+        94.197
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 48",
+      "frames": [
+        48
+      ],
+      "rect": [
+        960,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        51.667
       ],
       "tolerance": 1.2
     },
@@ -189,13 +223,13 @@ if __name__ == '__main__':
         110
       ],
       "rect": [
-        840,
-        900,
+        720,
+        630,
         120,
         90
       ],
       "target": [
-        58.809
+        75.231
       ],
       "tolerance": 1.2
     }
@@ -203,35 +237,18 @@ if __name__ == '__main__':
   "wallpaper-rail-through-phone": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 5",
+      "name": "Reviewed detail at frame 8",
       "frames": [
-        5
+        8
       ],
       "rect": [
-        1680,
+        1200,
         450,
         120,
         90
       ],
       "target": [
-        147.094
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 119",
-      "frames": [
-        119
-      ],
-      "rect": [
-        1560,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        127.552
+        52.333
       ],
       "tolerance": 1.2
     }
@@ -239,43 +256,9 @@ if __name__ == '__main__':
   "weather-chip-to-forecast": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 25",
+      "name": "Reviewed detail at frame 89",
       "frames": [
-        25
-      ],
-      "rect": [
-        840,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        182.883
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 65",
-      "frames": [
-        65
-      ],
-      "rect": [
-        840,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        183.121
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 90",
-      "frames": [
-        90
+        89
       ],
       "rect": [
         600,
@@ -284,7 +267,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        195.348
+        98.518
       ],
       "tolerance": 1.2
     }
