@@ -131,52 +131,18 @@ if __name__ == '__main__':
   "floating-answer-to-itinerary": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 24",
+      "name": "Reviewed detail at frame 25",
       "frames": [
-        24
+        25
       ],
       "rect": [
         960,
-        270,
+        990,
         120,
         90
       ],
       "target": [
-        171.415
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 156",
-      "frames": [
-        156
-      ],
-      "rect": [
-        960,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        171.816
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 226",
-      "frames": [
-        226
-      ],
-      "rect": [
-        1080,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        147.223
+        42.82
       ],
       "tolerance": 1.2
     }
@@ -237,9 +203,9 @@ if __name__ == '__main__':
   "wallpaper-rail-through-phone": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 8",
+      "name": "Reviewed detail at frame 11",
       "frames": [
-        8
+        11
       ],
       "rect": [
         1200,
@@ -248,7 +214,41 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        52.333
+        174.56
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 75",
+      "frames": [
+        75
+      ],
+      "rect": [
+        840,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        136.3
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 120",
+      "frames": [
+        120
+      ],
+      "rect": [
+        1560,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        134.989
       ],
       "tolerance": 1.2
     }
@@ -256,18 +256,52 @@ if __name__ == '__main__':
   "weather-chip-to-forecast": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 89",
+      "name": "Reviewed detail at frame 0",
       "frames": [
-        89
+        0
       ],
       "rect": [
-        600,
-        990,
+        720,
+        540,
         120,
         90
       ],
       "target": [
-        98.518
+        64.266
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 69",
+      "frames": [
+        69
+      ],
+      "rect": [
+        1080,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        171.169
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 90",
+      "frames": [
+        90
+      ],
+      "rect": [
+        720,
+        900,
+        120,
+        90
+      ],
+      "target": [
+        171.685
       ],
       "tolerance": 1.2
     }
