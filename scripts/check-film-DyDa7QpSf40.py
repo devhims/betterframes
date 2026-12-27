@@ -131,35 +131,52 @@ if __name__ == '__main__':
   "artboard-word-chase": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 61",
+      "name": "Reviewed detail at frame 1",
       "frames": [
-        61
+        1
       ],
       "rect": [
-        1320,
-        270,
+        1200,
+        180,
         120,
         90
       ],
       "target": [
-        112.333
+        110.404
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 95",
+      "name": "Reviewed detail at frame 61",
       "frames": [
-        95
+        61
       ],
       "rect": [
         0,
-        900,
+        810,
         120,
         90
       ],
       "target": [
-        238.417
+        210.904
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 87",
+      "frames": [
+        87
+      ],
+      "rect": [
+        1320,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        19.306
       ],
       "tolerance": 1.2
     }
@@ -167,20 +184,37 @@ if __name__ == '__main__':
   "bezier-letter-pullback": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 45",
+      "name": "Reviewed detail at frame 44",
       "frames": [
-        45
+        44
       ],
       "rect": [
-        240,
-        810,
+        1440,
+        90,
         120,
         90
       ],
       "target": [
-        252.667
+        156.447
       ],
       "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Pullback ink",
+      "frames": [
+        44
+      ],
+      "rect": [
+        1590,
+        195,
+        15,
+        15
+      ],
+      "tolerance": 2,
+      "target": [
+        107.505
+      ]
     }
   ],
   "blank-artboard-to-template-wall": [
@@ -191,13 +225,13 @@ if __name__ == '__main__':
         16
       ],
       "rect": [
-        1200,
+        1320,
         540,
         120,
         90
       ],
       "target": [
-        79.843
+        157.009
       ],
       "tolerance": 1.2
     },
@@ -208,13 +242,30 @@ if __name__ == '__main__':
         42
       ],
       "rect": [
-        1800,
-        270,
+        840,
+        0,
         120,
         90
       ],
       "target": [
-        44.67
+        195.333
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 48",
+      "frames": [
+        48
+      ],
+      "rect": [
+        840,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        195.333
       ],
       "tolerance": 1.2
     }
@@ -222,52 +273,35 @@ if __name__ == '__main__':
   "collaborator-artwork-review": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 36",
       "frames": [
-        0
+        36
       ],
       "rect": [
-        0,
-        540,
+        1200,
+        900,
         120,
         90
       ],
       "target": [
-        188.799
+        54.067
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 33",
+      "name": "Reviewed detail at frame 78",
       "frames": [
-        33
+        78
       ],
       "rect": [
-        240,
-        810,
+        960,
+        630,
         120,
         90
       ],
       "target": [
-        226.302
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 66",
-      "frames": [
-        66
-      ],
-      "rect": [
-        120,
-        810,
-        120,
-        90
-      ],
-      "target": [
-        201.439
+        121.974
       ],
       "tolerance": 1.2
     }
