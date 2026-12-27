@@ -131,26 +131,26 @@ if __name__ == '__main__':
   "amend-a-running-checklist": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 56",
+      "name": "Reviewed detail at frame 52",
       "frames": [
-        56
+        52
       ],
       "rect": [
         600,
-        720,
+        360,
         120,
         90
       ],
       "target": [
-        249.878
+        233.615
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 325",
+      "name": "Reviewed detail at frame 324",
       "frames": [
-        325
+        324
       ],
       "rect": [
         360,
@@ -159,29 +159,12 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        226.497
+        236.072
       ],
       "tolerance": 1.2
     }
   ],
   "clarification-row-to-choice-card": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 13",
-      "frames": [
-        13
-      ],
-      "rect": [
-        1440,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        248.789
-      ],
-      "tolerance": 1.2
-    },
     {
       "kind": "brightness",
       "name": "Reviewed detail at frame 69",
@@ -195,15 +178,15 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        211.776
+        217.645
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 85",
+      "name": "Reviewed detail at frame 96",
       "frames": [
-        85
+        96
       ],
       "rect": [
         480,
@@ -220,9 +203,26 @@ if __name__ == '__main__':
   "source-files-to-artifact-shelf": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 28",
+      "name": "Reviewed detail at frame 34",
       "frames": [
-        28
+        34
+      ],
+      "rect": [
+        600,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        183.813
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 150",
+      "frames": [
+        150
       ],
       "rect": [
         600,
@@ -231,24 +231,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        188.861
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 147",
-      "frames": [
-        147
-      ],
-      "rect": [
-        480,
-        450,
-        120,
-        90
-      ],
-      "target": [
-        38.667
+        165.233
       ],
       "tolerance": 1.2
     },
@@ -259,13 +242,13 @@ if __name__ == '__main__':
         239
       ],
       "rect": [
-        1680,
-        540,
+        1440,
+        90,
         120,
         90
       ],
       "target": [
-        252.333
+        41.381
       ],
       "tolerance": 1.2
     }
@@ -273,52 +256,35 @@ if __name__ == '__main__':
   "task-tile-to-folder-brief": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 76",
+      "name": "Reviewed detail at frame 181",
       "frames": [
-        76
+        181
       ],
       "rect": [
-        360,
-        270,
+        1680,
+        810,
         120,
         90
       ],
       "target": [
-        213.613
+        225.348
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 147",
+      "name": "Reviewed detail at frame 265",
       "frames": [
-        147
+        265
       ],
       "rect": [
-        1680,
-        540,
+        720,
+        630,
         120,
         90
       ],
       "target": [
-        236.292
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 182",
-      "frames": [
-        182
-      ],
-      "rect": [
-        1680,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        207.882
+        126.328
       ],
       "tolerance": 1.2
     }
