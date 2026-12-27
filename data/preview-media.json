@@ -12968,8 +12968,8 @@
   "/component-previews/checkout-recommendation-insert.mp4": {
     "fps": 25.0,
     "frames": 94,
-    "sha256": "8efce174df9b5b21c8f97287275c1d33fed9962d16598964b164b692d6bd7747",
-    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.8efce174df9b5b21c8f9.mp4"
+    "sha256": "fd78a67f70fa5112edb74e335803de4100b519cb1e524c0e0de95236c3e1cd44",
+    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.fd78a67f70fa5112edb7.mp4"
   },
   "/component-previews/checkout-recommendation-insert.png": {
     "sha256": "98a55c759ee045e79aef83fcd20b8e069fe98a42e9e34cb3f2de3de752838d6d",
@@ -12978,31 +12978,31 @@
   "/component-previews/inverting-editor-choice.mp4": {
     "fps": 25.0,
     "frames": 144,
-    "sha256": "9c4183219e527a5c8dc27a2d351b88151370532b520626360b496466adcca1af",
-    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.9c4183219e527a5c8dc2.mp4"
+    "sha256": "a8e7c1ae0b70857f1f33e77c865964e7a7f584983e1b23579d510e2bdda21d15",
+    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.a8e7c1ae0b70857f1f33.mp4"
   },
   "/component-previews/inverting-editor-choice.png": {
-    "sha256": "86200e5944d3a935e158fb5e44d879b0daceddd2ba376b6534a224d81e633c26",
-    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.86200e5944d3a935e158.png"
+    "sha256": "bfb3461a6f890b00fa236bad9c41cbefa384755071e65fbba2ea3c678f8f6bc5",
+    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.bfb3461a6f890b00fa23.png"
   },
   "/component-previews/publish-product-to-storefront.mp4": {
     "fps": 25.0,
     "frames": 44,
-    "sha256": "0745d45b39c8de9cfd3c1851362325326c1dc7340c9d1d45b00af79505d9579f",
-    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.0745d45b39c8de9cfd3c.mp4"
+    "sha256": "1f4644ab262db6760abced2615271c04b18691b4d4ed7f45508c41a1b711e5de",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.1f4644ab262db6760abc.mp4"
   },
   "/component-previews/publish-product-to-storefront.png": {
-    "sha256": "a48aaa1af09327535c115d28ed7df7f32c4b61f2bba0650002418cb8489e9d50",
-    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.a48aaa1af09327535c11.png"
+    "sha256": "33d8b43e8dfdfb97e3cda95576ee565922b8660b72bf419f0905931195110934",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.33d8b43e8dfdfb97e3cd.png"
   },
   "/component-previews/widget-sketch-to-live-meter.mp4": {
     "fps": 25.0,
     "frames": 158,
-    "sha256": "eda2ee5b17f108430181ab110fff6a0dff17ddcf2737ee6c41a5410d3344639b",
-    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.eda2ee5b17f108430181.mp4"
+    "sha256": "d8b8820098436344eeeea2760ab70cd68809d1c025cbe2b729a51a2f47be5bd3",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.d8b8820098436344eeee.mp4"
   },
   "/component-previews/widget-sketch-to-live-meter.png": {
-    "sha256": "5cd20cb9fca9e48eabb639242270f58d84da44d82a2a6ed5f94b23297f50a170",
-    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.5cd20cb9fca9e48eabb6.png"
+    "sha256": "f1dd26c9d81f9c41712d7ee06dc9c353af3d024c3f5a85eef6e7d031f7726eef",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.f1dd26c9d81f9c41712d.png"
   }
 }

@@ -131,117 +131,9 @@ if __name__ == '__main__':
   "checkout-recommendation-insert": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 22",
+      "name": "Reviewed detail at frame 26",
       "frames": [
-        22
-      ],
-      "rect": [
-        1680,
-        900,
-        120,
-        90
-      ],
-      "target": [
-        255.0
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "inverting-editor-choice": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 29",
-      "frames": [
-        29
-      ],
-      "rect": [
-        240,
-        180,
-        120,
-        90
-      ],
-      "target": [
-        22.048
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 60",
-      "frames": [
-        60
-      ],
-      "rect": [
-        240,
-        0,
-        120,
-        90
-      ],
-      "target": [
-        26.545
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 117",
-      "frames": [
-        117
-      ],
-      "rect": [
-        1080,
-        90,
-        120,
-        90
-      ],
-      "target": [
-        14.465
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "publish-product-to-storefront": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 43",
-      "frames": [
-        43
-      ],
-      "rect": [
-        240,
-        990,
-        120,
-        90
-      ],
-      "target": [
-        199.984
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "widget-sketch-to-live-meter": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 38",
-      "frames": [
-        38
-      ],
-      "rect": [
-        480,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        215.614
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 120",
-      "frames": [
-        120
+        26
       ],
       "rect": [
         1320,
@@ -250,7 +142,183 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        79.255
+        171.537
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 32",
+      "frames": [
+        32
+      ],
+      "rect": [
+        1560,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        231.113
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "inverting-editor-choice": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 36",
+      "frames": [
+        36
+      ],
+      "rect": [
+        360,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        86.223
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 73",
+      "frames": [
+        73
+      ],
+      "rect": [
+        240,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        121.526
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 119",
+      "frames": [
+        119
+      ],
+      "rect": [
+        1080,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        44.881
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "publish-product-to-storefront": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 3",
+      "frames": [
+        3
+      ],
+      "rect": [
+        960,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        176.147
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 15",
+      "frames": [
+        15
+      ],
+      "rect": [
+        960,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        176.147
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 30",
+      "frames": [
+        30
+      ],
+      "rect": [
+        960,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        176.147
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "widget-sketch-to-live-meter": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 36",
+      "frames": [
+        36
+      ],
+      "rect": [
+        720,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        250.972
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 105",
+      "frames": [
+        105
+      ],
+      "rect": [
+        840,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        43.321
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 106",
+      "frames": [
+        106
+      ],
+      "rect": [
+        840,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        43.321
       ],
       "tolerance": 1.2
     }
