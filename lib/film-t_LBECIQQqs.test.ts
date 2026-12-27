@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 159);
     assert.equal(row.motionReview.referencePeakFrame, 163);
-    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, '12b0a4ff92f9abfb8118200c150475b40e522c4333b0d65133ff83bc2e335d52');
-    assert.equal(media['/component-previews/city-route-globe.png'].sha256, '968c496067a343272b995b3b329b01929919d2418272d6c57df2ffa595957313');
-    assert.equal(row.motionReview.previousMotionGap, 2.698);
+    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, 'b53174954c0085f7f48d612e9160fcdf2e194bceebb4deaaf5f1862ddf4147ca');
+    assert.equal(media['/component-previews/city-route-globe.png'].sha256, 'fb7d843ef9eaca4faf459d19bf9d3344d47cab5246bbab0492f306e5586a6946');
+    assert.equal(row.motionReview.previousMotionGap, 2.713);
     assert.equal(row.motionReview.comparedFrames, 214);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 426);
-    assert.equal(row.motionReview.revisedMotionGap, 2.713);
-    assert.equal(row.note, "Kept a fixed offset for each city over the full camera path and suppressed leader lines that cross a different marker.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.707);
+    assert.equal(row.note, "Projected moving meridians and parallels with the coastline and shaded the edge of the globe.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/request-to-prototype-controls/');
@@ -63,14 +63,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 173);
     assert.equal(row.motionReview.referencePeakFrame, 173);
-    assert.equal(media['/component-previews/request-to-prototype-controls.mp4'].sha256, '658b9e2d7d58633c4e98f56a047ec7a66b991d87edb2396536d77b914db8bbfc');
-    assert.equal(media['/component-previews/request-to-prototype-controls.png'].sha256, '818ec6f62585bdf965d19c518b133764db2ac041bcc745a8904ecb40f96d0c71');
-    assert.equal(row.motionReview.previousMotionGap, 3.338);
+    assert.equal(media['/component-previews/request-to-prototype-controls.mp4'].sha256, 'f83a0c3fe20f000f3dd53f456d21cffd0657f5feef2ab1dc7e8857919891ad48');
+    assert.equal(media['/component-previews/request-to-prototype-controls.png'].sha256, '7ff76737b994f9c4a028beaa73c9459ae3457936ad7f293f490a4ea20e2d5ef8');
+    assert.equal(row.motionReview.previousMotionGap, 3.381);
     assert.equal(row.motionReview.comparedFrames, 307);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 307);
-    assert.equal(row.motionReview.revisedMotionGap, 3.381);
-    assert.equal(row.note, "Removed a one-frame strip under the request bubble and stabilized city labels through the controls transition.");
+    assert.equal(row.motionReview.revisedMotionGap, 3.409);
+    assert.equal(row.note, "Adjusted the toolbar corners and shadow along the workspace panel.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/comment-to-theme-toggle/');
@@ -78,15 +78,15 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 170);
     assert.equal(row.motionReview.referencePeakFrame, 170);
-    assert.equal(media['/component-previews/comment-to-theme-toggle.mp4'].sha256, 'a296a7d83e600959ca9e74fec16ca78b34401949bb176039a104162a87f72348');
-    assert.equal(media['/component-previews/comment-to-theme-toggle.png'].sha256, 'da1bb84dc7b8fa31df74565ebf414863df6e544eeb23305244b0f51661863eed');
+    assert.equal(media['/component-previews/comment-to-theme-toggle.mp4'].sha256, '5977745e03dcdd1a43d66430a27fecf322810b37e3fc77553638ffcc66fc941b');
+    assert.equal(media['/component-previews/comment-to-theme-toggle.png'].sha256, '5b0c8361f5ee0fd96cabe83445f38fcb12ab2d60ec01a9b622abd78436e25e2c');
     assert.ok(row.motionReview.revisedMotionGap < 2.743);
-    assert.equal(row.motionReview.previousMotionGap, 2.751);
+    assert.equal(row.motionReview.previousMotionGap, 2.575);
     assert.equal(row.motionReview.comparedFrames, 196);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 196);
     assert.equal(row.motionReview.revisedMotionGap, 2.575);
-    assert.equal(row.note, "Moved the pointer into the switch before the press and brought the new row in earlier.");
+    assert.equal(row.note, "Added minute marks around the dial and reduced the weight of the time display.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/commented-image-replacement/');
@@ -94,15 +94,15 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 62);
     assert.equal(row.motionReview.referencePeakFrame, 129);
-    assert.equal(media['/component-previews/commented-image-replacement.mp4'].sha256, '3d1f74590082185b305c69f6e2bff9f21eb40ecceae42c077beb9fb3d0368c12');
-    assert.equal(media['/component-previews/commented-image-replacement.png'].sha256, '991a8077b14e11b21e0f61ab8c0823130f176b40c84f220f48b1c03eba0c85e7');
+    assert.equal(media['/component-previews/commented-image-replacement.mp4'].sha256, '54ad7eaea0fee4e325839b3118971175ef73ca194117f60443277fca5f75f205');
+    assert.equal(media['/component-previews/commented-image-replacement.png'].sha256, 'cdc5880ceecb43677dc82ece9ee5b8e643ec878b1338e3e894346b9eb919fd62');
     assert.ok(row.motionReview.revisedMotionGap < 4.717);
-    assert.equal(row.motionReview.previousMotionGap, 4.813);
+    assert.equal(row.motionReview.previousMotionGap, 3.628);
     assert.equal(row.motionReview.comparedFrames, 134);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 134);
-    assert.equal(row.motionReview.revisedMotionGap, 3.628);
-    assert.equal(row.note, "Raised the comment field to keep the typed request, Send button and click in view.");
+    assert.equal(row.motionReview.revisedMotionGap, 3.63);
+    assert.equal(row.note, "Reduced the headline weight and separated the details with a rule.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/commented-bar-to-line-chart/');
@@ -110,14 +110,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 48);
     assert.equal(row.motionReview.referencePeakFrame, 48);
-    assert.equal(media['/component-previews/commented-bar-to-line-chart.mp4'].sha256, '3eb6bb9a99589a1f3d4900b214327694ca4fcfa0667b1a3d374f78afe4a49ab6');
-    assert.equal(media['/component-previews/commented-bar-to-line-chart.png'].sha256, '811be1ec1ab79027adb05ba08113dbb81672581b7042c9209bb65e8affe82211');
-    assert.equal(row.motionReview.previousMotionGap, 3.998);
+    assert.equal(media['/component-previews/commented-bar-to-line-chart.mp4'].sha256, '12f86b657a67c5fc3a9e41c0df26985f990d18ac0a732bfe2c8984637f847d3a');
+    assert.equal(media['/component-previews/commented-bar-to-line-chart.png'].sha256, 'bedcbc7dc7d519ee73d11ae2e863563cafac7d56ebc6c9ec0c6439e8d756fd24');
+    assert.equal(row.motionReview.previousMotionGap, 3.996);
     assert.equal(row.motionReview.comparedFrames, 129);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 129);
-    assert.equal(row.motionReview.revisedMotionGap, 3.996);
-    assert.equal(row.note, "Anchored the export menu to its button and kept the pointer visible through handoff.");
+    assert.equal(row.motionReview.revisedMotionGap, 3.995);
+    assert.equal(row.note, "Lightened the metric and added reference lines behind the chart.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/export-format-to-handoff/');
@@ -125,15 +125,15 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 108);
     assert.equal(row.motionReview.referencePeakFrame, 108);
-    assert.equal(media['/component-previews/export-format-to-handoff.mp4'].sha256, '34f46067499712e4db297688283cbe2b79202e28b70e47b159997f9c1c25d905');
-    assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, 'b406c657147de4f664ad181b0832af51653c7b2501a8ff8d3325defe573ecf3d');
+    assert.equal(media['/component-previews/export-format-to-handoff.mp4'].sha256, '0d748abba7c65df7745274465a1248766757695647b413401a9db4ff47ec37d2');
+    assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, 'e295f4bbda616b400d3f37840ce9f2a79d64b4bce5de88458f0e06553dd19355');
     assert.ok(row.motionReview.revisedMotionGap < 5.815);
     assert.ok(row.motionReview.revisedMotionGap < 1.627);
     assert.equal(row.motionReview.previousMotionGap, 1.517);
     assert.equal(row.motionReview.comparedFrames, 141);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 141);
-    assert.equal(row.motionReview.revisedMotionGap, 1.517);
-    assert.equal(row.note, "Added row icons and kept a single pointer active when the dialog opens.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.497);
+    assert.equal(row.note, "Added a recessed screen edge and a home indicator to the phone example.");
   }
 });

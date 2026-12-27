@@ -131,52 +131,52 @@ if __name__ == '__main__':
   "city-route-globe": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 43",
+      "name": "Reviewed detail at frame 6",
       "frames": [
-        43
+        6
       ],
       "rect": [
-        240,
-        180,
+        1680,
+        810,
         120,
         90
       ],
       "target": [
-        78.414
+        40.878
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 164",
+      "name": "Reviewed detail at frame 273",
       "frames": [
-        164
+        273
       ],
       "rect": [
-        600,
-        270,
+        1440,
+        810,
         120,
         90
       ],
       "target": [
-        82.601
+        41.439
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 383",
+      "name": "Reviewed detail at frame 421",
       "frames": [
-        383
+        421
       ],
       "rect": [
-        240,
-        180,
+        1680,
+        810,
         120,
         90
       ],
       "target": [
-        78.46
+        40.818
       ],
       "tolerance": 1.2
     }
@@ -184,35 +184,52 @@ if __name__ == '__main__':
   "comment-to-theme-toggle": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 41",
+      "name": "Reviewed detail at frame 56",
       "frames": [
-        41
+        56
       ],
       "rect": [
-        1440,
-        450,
+        600,
+        540,
         120,
         90
       ],
       "target": [
-        219.297
+        181.283
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 171",
+      "name": "Reviewed detail at frame 66",
       "frames": [
-        171
+        66
       ],
       "rect": [
-        0,
-        0,
+        600,
+        540,
         120,
         90
       ],
       "target": [
-        44.333
+        188.593
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 182",
+      "frames": [
+        182
+      ],
+      "rect": [
+        600,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        40.219
       ],
       "tolerance": 1.2
     },
@@ -237,112 +254,21 @@ if __name__ == '__main__':
   "commented-bar-to-line-chart": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 128",
+      "name": "Reviewed detail at frame 15",
       "frames": [
-        128
-      ],
-      "rect": [
-        1560,
-        180,
-        120,
-        90
-      ],
-      "target": [
-        238.339
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "commented-image-replacement": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 61",
-      "frames": [
-        61
-      ],
-      "rect": [
-        600,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        248.333
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 90",
-      "frames": [
-        90
+        15
       ],
       "rect": [
         720,
-        810,
+        450,
         120,
         90
       ],
       "target": [
-        252.667
+        131.777
       ],
       "tolerance": 1.2
-    }
-  ],
-  "export-format-to-handoff": [
-    {
-      "kind": "brightness",
-      "name": "Shared renderer at frame 0",
-      "frames": [
-        0
-      ],
-      "rect": [
-        0,
-        0,
-        1920,
-        1080
-      ],
-      "target": [
-        234.78
-      ],
-      "tolerance": 0.25
     },
-    {
-      "kind": "brightness",
-      "name": "Shared renderer at frame 70",
-      "frames": [
-        70
-      ],
-      "rect": [
-        0,
-        0,
-        1920,
-        1080
-      ],
-      "target": [
-        138.013
-      ],
-      "tolerance": 0.25
-    },
-    {
-      "kind": "brightness",
-      "name": "Shared renderer at frame 140",
-      "frames": [
-        140
-      ],
-      "rect": [
-        0,
-        0,
-        1920,
-        1080
-      ],
-      "target": [
-        154.009
-      ],
-      "tolerance": 0.25
-    }
-  ],
-  "request-to-prototype-controls": [
     {
       "kind": "brightness",
       "name": "Reviewed detail at frame 75",
@@ -350,47 +276,172 @@ if __name__ == '__main__':
         75
       ],
       "rect": [
+        240,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        147.737
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 104",
+      "frames": [
+        104
+      ],
+      "rect": [
+        120,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        158.547
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "commented-image-replacement": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 25",
+      "frames": [
+        25
+      ],
+      "rect": [
+        1440,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        213.573
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 67",
+      "frames": [
+        67
+      ],
+      "rect": [
+        1440,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        194.922
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 97",
+      "frames": [
+        97
+      ],
+      "rect": [
+        1440,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        191.652
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "export-format-to-handoff": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 93",
+      "frames": [
+        93
+      ],
+      "rect": [
+        1080,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        38.328
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 102",
+      "frames": [
+        102
+      ],
+      "rect": [
+        1080,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        38.048
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "request-to-prototype-controls": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 66",
+      "frames": [
+        66
+      ],
+      "rect": [
         1320,
-        540,
+        810,
         120,
         90
       ],
       "target": [
-        13.775
+        36.49
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 189",
+      "name": "Reviewed detail at frame 174",
       "frames": [
-        189
+        174
       ],
       "rect": [
-        360,
+        840,
         630,
         120,
         90
       ],
       "target": [
-        63.362
+        36.0
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 250",
+      "name": "Reviewed detail at frame 205",
       "frames": [
-        250
+        205
       ],
       "rect": [
-        720,
+        840,
         630,
         120,
         90
       ],
       "target": [
-        63.015
+        36.044
       ],
       "tolerance": 1.2
     }
