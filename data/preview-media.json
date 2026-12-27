@@ -12968,18 +12968,18 @@
   "/component-previews/canvas-pigment-reveal.mp4": {
     "fps": 24.0,
     "frames": 108,
-    "sha256": "7dd78242c1fa959dd11745e621ef44d7ef7c8c863c8540a7ccf926bdbd8425d3",
-    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.7dd78242c1fa959dd117.mp4"
+    "sha256": "ad6ce6d484c6c8e6a496f28a3598d48c910c04766a585e13a8d810f612970423",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.ad6ce6d484c6c8e6a496.mp4"
   },
   "/component-previews/canvas-pigment-reveal.png": {
-    "sha256": "3fdd5e769f49ec42773467827cdd7112f06f36c03812db851de912ec964b32e4",
-    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.3fdd5e769f49ec427734.png"
+    "sha256": "9bad31494f66bfac8a8741a2387899f901ae80b35ccbd7a2ccf14f1898e19c95",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.9bad31494f66bfac8a87.png"
   },
   "/component-previews/design-direction-branches.mp4": {
     "fps": 24.0,
     "frames": 378,
-    "sha256": "53966632dbfa107abbb2dafce18f69f247606bed8ba97149595e9a1d7ab3ac90",
-    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.53966632dbfa107abbb2.mp4"
+    "sha256": "43d6876d3a855c5e75c5684be818f8069934b8ce108a93079138b0b88307204f",
+    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.43d6876d3a855c5e75c5.mp4"
   },
   "/component-previews/design-direction-branches.png": {
     "sha256": "c8615980e34abfaacbde105bf67676ec640ebe909903b605e38f751a32b62155",
@@ -12988,11 +12988,11 @@
   "/component-previews/template-shelf-extraction.mp4": {
     "fps": 24.0,
     "frames": 124,
-    "sha256": "ce3bb4badeb910035381a68f6e3577fe2b62a17e99e0fd7ab3fd04513838eada",
-    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.ce3bb4badeb910035381.mp4"
+    "sha256": "5de7986e7348d5be51f99cb84559b3b7f9aa20b32f58cc737c150acd1aa00306",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.5de7986e7348d5be51f9.mp4"
   },
   "/component-previews/template-shelf-extraction.png": {
-    "sha256": "e6c8af51c928c187ac166070991d2c01a09ae384ebbae56b4a79a5658dc1da67",
-    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.e6c8af51c928c187ac16.png"
+    "sha256": "9fbf42c5a81462c9dce5fac0722f22d72ce6c7dedff015ae071c5e15e8d25dc4",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.9fbf42c5a81462c9dce5.png"
   }
 }
