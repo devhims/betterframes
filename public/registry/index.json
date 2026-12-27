@@ -33485,10 +33485,10 @@
       "fps": 25,
       "frames": 286,
       "posterFrame": 185,
-      "poster": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.438e986bcea42a53a458.png",
+      "poster": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.5282d775bfad186cc7f6.png",
       "preview": "/components/floating-answer-to-itinerary/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.6741edc96d93fc46b3a6.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.e17719b578338c6b683f.mp4",
       "useCases": [
         "Turn a reader’s general question into an ordered visit schedule"
       ]
@@ -33553,7 +33553,7 @@
       "poster": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.abac9abd127f1b895bab.png",
       "preview": "/components/tab-list-grid-and-history/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.05ecf0e572831a3128ba.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.1ce08cb68fb64f94adb1.mp4",
       "useCases": [
         "Show how a mobile reference library switches from titles to previews and recovers recent pages"
       ]
@@ -33620,7 +33620,7 @@
       "poster": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.29e07a7df717ebc18677.png",
       "preview": "/components/wallpaper-rail-through-phone/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.91f597444c38035099f3.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.dd60bc99dd7b63aebb58.mp4",
       "useCases": [
         "Preview three trail guide themes without losing the live home-screen controls"
       ]
@@ -33682,10 +33682,10 @@
       "fps": 25,
       "frames": 105,
       "posterFrame": 75,
-      "poster": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.323150d3079675ad8257.png",
+      "poster": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.ae5a25ccde47163f0eed.png",
       "preview": "/components/weather-chip-to-forecast/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.3833e54c56e8283f711c.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.66b1b5814460b55ab700.mp4",
       "useCases": [
         "Explain how a trail forecast expands from an unobtrusive weather chip"
       ]

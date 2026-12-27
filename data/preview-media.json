@@ -12968,18 +12968,18 @@
   "/component-previews/floating-answer-to-itinerary.mp4": {
     "fps": 25.0,
     "frames": 286,
-    "sha256": "6741edc96d93fc46b3a6e158cdc78462de6faf90b98b81346468b60f14c463c2",
-    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.6741edc96d93fc46b3a6.mp4"
+    "sha256": "e17719b578338c6b683fe066198a73055fbaf8a49d92bed717a4c420f88c56ee",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.e17719b578338c6b683f.mp4"
   },
   "/component-previews/floating-answer-to-itinerary.png": {
-    "sha256": "438e986bcea42a53a45807912455cc5df6de2e34176f4dbc69d90bc69537ff21",
-    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.438e986bcea42a53a458.png"
+    "sha256": "5282d775bfad186cc7f630a3957d97afbed3f6fbb397e19f024c7f3e53d0aa0f",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.5282d775bfad186cc7f6.png"
   },
   "/component-previews/tab-list-grid-and-history.mp4": {
     "fps": 25.0,
     "frames": 116,
-    "sha256": "05ecf0e572831a3128bae23bcfa6132acc0f005bb5ab72f7e1cd93bfebb64367",
-    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.05ecf0e572831a3128ba.mp4"
+    "sha256": "1ce08cb68fb64f94adb177a1067522590870468ea936f4c879be3ff1d4316ec0",
+    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.1ce08cb68fb64f94adb1.mp4"
   },
   "/component-previews/tab-list-grid-and-history.png": {
     "sha256": "abac9abd127f1b895babf5b78d9f6717203cb579e3e076da4ee0911a035566c6",
@@ -12988,8 +12988,8 @@
   "/component-previews/wallpaper-rail-through-phone.mp4": {
     "fps": 25.0,
     "frames": 127,
-    "sha256": "91f597444c38035099f38040c74711bbb57d520b8d32ec83d4a6c1bf4166949b",
-    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.91f597444c38035099f3.mp4"
+    "sha256": "dd60bc99dd7b63aebb58f8590787fc63e1fdd3bfadb0b03faf894028426b2177",
+    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.dd60bc99dd7b63aebb58.mp4"
   },
   "/component-previews/wallpaper-rail-through-phone.png": {
     "sha256": "29e07a7df717ebc18677ef4a839635b28b48342baf73d6c79665ef5c911d42e3",
@@ -12998,11 +12998,11 @@
   "/component-previews/weather-chip-to-forecast.mp4": {
     "fps": 25.0,
     "frames": 105,
-    "sha256": "3833e54c56e8283f711ceb179cee0bb50cc82f583f128c6c3e11eb6deaaec1e6",
-    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.3833e54c56e8283f711c.mp4"
+    "sha256": "66b1b5814460b55ab70048d3452572c2cc1e81d111032670da775f92e2ad0ac8",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.66b1b5814460b55ab700.mp4"
   },
   "/component-previews/weather-chip-to-forecast.png": {
-    "sha256": "323150d3079675ad8257521b12a121a9351e23e8b58d5ad162cfd044ab332d6b",
-    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.323150d3079675ad8257.png"
+    "sha256": "ae5a25ccde47163f0eedbdbd53507a3332eac6594d4f0d7847cea7563c2aa029",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.ae5a25ccde47163f0eed.png"
   }
 }
