@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/checkout-recommendation-insert.mp4": {
+    "fps": 25.0,
+    "frames": 94,
+    "sha256": "507b5130dc27f75888d75469b0093dfeb47d8d579cabe98162d0efe46d7eaa53",
+    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.507b5130dc27f75888d7.mp4"
+  },
+  "/component-previews/checkout-recommendation-insert.png": {
+    "sha256": "d6e38683d85ff49e93e480261971c5922df704432ed4f1c2da3816567bac1a74",
+    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.d6e38683d85ff49e93e4.png"
+  },
+  "/component-previews/inverting-editor-choice.mp4": {
+    "fps": 25.0,
+    "frames": 144,
+    "sha256": "37f92e54fff2d90ba85f94e91898d72ecdb8acc217133869eed7a10c0e473ccf",
+    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.37f92e54fff2d90ba85f.mp4"
+  },
+  "/component-previews/inverting-editor-choice.png": {
+    "sha256": "ad1614f3bdd38189a0a29d20198e33810ffcdbf263c0471caebd636f808dc650",
+    "url": "https://media.betterframes.dev/component-previews/inverting-editor-choice.ad1614f3bdd38189a0a2.png"
+  },
+  "/component-previews/publish-product-to-storefront.mp4": {
+    "fps": 25.0,
+    "frames": 44,
+    "sha256": "7884880e796040cd5717caf9d96b8bfdb375b493083bbc50e322a6d589482f21",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.7884880e796040cd5717.mp4"
+  },
+  "/component-previews/publish-product-to-storefront.png": {
+    "sha256": "e02976e16aa7c2934956c608e9bab421c8407f4b90217c9507f4f80dcdbcd145",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.e02976e16aa7c2934956.png"
+  },
+  "/component-previews/widget-sketch-to-live-meter.mp4": {
+    "fps": 25.0,
+    "frames": 158,
+    "sha256": "c366f0b162e1fb2b199d941d21938fe753faffab34390c2f420b840cce668644",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.c366f0b162e1fb2b199d.mp4"
+  },
+  "/component-previews/widget-sketch-to-live-meter.png": {
+    "sha256": "ab6e7800ba09472d2c8ef859dfcbe76510d6880de55c8a5a575b107d944de9c8",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.ab6e7800ba09472d2c8e.png"
   }
 }
