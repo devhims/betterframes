@@ -5,16 +5,45 @@ import subprocess
 from pathlib import Path
 import numpy as np
 
+def check_replacement(expected, recorded):
+    """Allow unrelated effective defaults. Compare overridden fields exactly."""
+    if not isinstance(expected, dict) or not expected or not isinstance(recorded, dict):
+        raise ValueError("Replacement inputs and recorded values are required")
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, allow_nan=False, separators=(',', ':'))
+    missing = sorted(k for k in expected if k not in recorded or
+                     canonical(expected[k]) != canonical(recorded[k]))
+    if missing:
+        raise ValueError("Replacement input mismatch in " + ", ".join(missing))
+    return True
+
 def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
     x,y,w,h=cue['rect']
+    if not seq or min(x,y)<0 or min(w,h)<1 or min(seq)<0:
+        raise ValueError('Invalid measurement region or frame')
     crops=[frames[k][y:y+h,x:x+w].astype(float) for k in seq]
     if any(a.shape!=(h,w,3) for a in crops):
         raise ValueError("Invalid measurement rectangle")
     values=[]
     for a in crops:
-        if kind=='greenX':
+        if kind=='contrast':
+            # Measure a known stroke and a nearby clean patch in the composite.
+            # Both rectangles are in absolute delivery pixels.
+            bx,by,bw,bh=cue['paper']
+            if min(bx,by)<0 or min(bw,bh)<1:
+                raise ValueError('Invalid paper sample')
+            paper=frames[seq[len(values)]][by:by+bh,bx:bx+bw]
+            if paper.shape!=(bh,bw,3):
+                raise ValueError('Missing paper sample')
+            def luminance(pixels):
+                rgb=pixels.astype(float)/255
+                linear=np.where(rgb<=.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
+                return float(np.median(linear @ [.2126,.7152,.0722]))
+            l,r=sorted((luminance(a),luminance(paper)))
+            values.append((r+.05)/(l+.05))
+        elif kind=='greenX':
             r,g,b=a.transpose(2,0,1)
             weights=np.maximum(0,g-b-4)*((g-r)>33)
             values.append(x+float(np.average(np.arange(w),weights=weights.sum(0))) if weights.sum() else None)
@@ -64,6 +93,12 @@ def check(cue, frames):
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
         else: raise ValueError(kind)
+    if kind=='contrast':
+        minimum=float(cue['minimum'])
+        if not 1 < minimum <= 21:
+            raise ValueError('Invalid minimum contrast')
+        return dict(name=cue['name'],frames=seq,values=values,minimum=minimum,
+                    status='Pass' if min(values)>=minimum else 'Needs refinement')
     target=cue['target']
     if not len(values)==len(target) or not values: raise ValueError("Missing cue targets")
     passed=all(v is not None and abs(v-t)<=cue['tolerance'] for v,t in zip(values,target))
@@ -96,35 +131,52 @@ if __name__ == '__main__':
   "amend-a-running-checklist": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 99",
+      "name": "Reviewed detail at frame 42",
       "frames": [
-        99
+        42
       ],
       "rect": [
-        840,
-        540,
+        600,
+        360,
         120,
         90
       ],
       "target": [
-        197.301
+        225.947
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 141",
+      "name": "Reviewed detail at frame 239",
       "frames": [
-        141
+        239
       ],
       "rect": [
+        120,
         720,
-        540,
         120,
         90
       ],
       "target": [
-        199.699
+        240.718
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 325",
+      "frames": [
+        325
+      ],
+      "rect": [
+        360,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        168.524
       ],
       "tolerance": 1.2
     }
@@ -132,76 +184,38 @@ if __name__ == '__main__':
   "clarification-row-to-choice-card": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 59",
+      "name": "Reviewed detail at frame 13",
       "frames": [
-        59
-      ],
-      "rect": [
-        480,
-        630,
-        120,
-        90
-      ],
-      "target": [
-        223.645
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 99",
-      "frames": [
-        99
-      ],
-      "rect": [
-        1200,
-        450,
-        120,
-        90
-      ],
-      "target": [
-        207.344
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "source-files-to-artifact-shelf": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 159",
-      "frames": [
-        159
-      ],
-      "rect": [
-        600,
-        900,
-        120,
-        90
-      ],
-      "target": [
-        174.626
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 231",
-      "frames": [
-        231
+        13
       ],
       "rect": [
         1440,
-        450,
+        540,
         120,
         90
       ],
       "target": [
-        38.667
+        248.789
       ],
       "tolerance": 1.2
-    }
-  ],
-  "task-tile-to-folder-brief": [
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 69",
+      "frames": [
+        69
+      ],
+      "rect": [
+        1320,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        211.776
+      ],
+      "tolerance": 1.2
+    },
     {
       "kind": "brightness",
       "name": "Reviewed detail at frame 85",
@@ -210,12 +224,84 @@ if __name__ == '__main__':
       ],
       "rect": [
         480,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        211.271
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "source-files-to-artifact-shelf": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 31",
+      "frames": [
+        31
+      ],
+      "rect": [
+        600,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        187.669
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 93",
+      "frames": [
+        93
+      ],
+      "rect": [
+        480,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        218.18
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 239",
+      "frames": [
+        239
+      ],
+      "rect": [
+        1680,
         540,
         120,
         90
       ],
       "target": [
-        229.352
+        38.697
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "task-tile-to-folder-brief": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 76",
+      "frames": [
+        76
+      ],
+      "rect": [
+        360,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        252.333
       ],
       "tolerance": 1.2
     },
@@ -232,24 +318,24 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        201.761
+        153.242
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 244",
+      "name": "Reviewed detail at frame 240",
       "frames": [
-        244
+        240
       ],
       "rect": [
-        1080,
+        720,
         630,
         120,
         90
       ],
       "target": [
-        255.0
+        126.328
       ],
       "tolerance": 1.2
     }
