@@ -14874,7 +14874,7 @@
     "name": "Lifted Glass Toolbar",
     "type": "Control reveal",
     "category": "Product UI & Devices",
-    "description": "A glass control strip is seen from an oblique angle. A selected control lifts above the surface, settles back, and the camera pulls away as the remaining tools appear along the strip.",
+    "description": "A glass control strip is seen from an oblique angle. A selected control lifts above the surface, holds, and the camera pulls away as the remaining tools appear along the strip.",
     "tags": [
       "toolbar",
       "glass controls",

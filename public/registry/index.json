@@ -33551,10 +33551,10 @@
       "fps": 24,
       "frames": 251,
       "posterFrame": 174,
-      "poster": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.e9f64d1a6d5d114076b9.png",
+      "poster": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.2f70a29a54b9f87df58a.png",
       "preview": "/components/exercise-picker-to-paced-arcs/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.a9a009a4c46633e293c7.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.f67cf676dcf0aa3ef14c.mp4",
       "useCases": [
         "Select a workshop activity and cue the two phases of a timed group exercise"
       ]
@@ -33618,10 +33618,10 @@
       "fps": 24,
       "frames": 118,
       "posterFrame": 80,
-      "poster": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.7b9b7bf2f127f9bea0c0.png",
+      "poster": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.7314406d8072738f92b1.png",
       "preview": "/components/focus-deck-to-mini-player/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.850bbed10bb5a4fdeaf1.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.f0d8a838eafe94b51b08.mp4",
       "useCases": [
         "Turn an audio collection into one compact now-playing control"
       ]
@@ -33631,7 +33631,7 @@
       "name": "Lifted Glass Toolbar",
       "type": "Control reveal",
       "category": "Product UI & Devices",
-      "description": "A glass control strip is seen from an oblique angle. A selected control lifts above the surface, settles back, and the camera pulls away as the remaining tools appear along the strip.",
+      "description": "A glass control strip is seen from an oblique angle. A selected control lifts above the surface, holds, and the camera pulls away as the remaining tools appear along the strip.",
       "tags": [
         "toolbar",
         "glass controls",
@@ -33685,10 +33685,10 @@
       "fps": 24,
       "frames": 116,
       "posterFrame": 36,
-      "poster": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.3b771d878faab4c324c2.png",
+      "poster": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.871d1e53b745eed609a6.png",
       "preview": "/components/lifted-glass-toolbar/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.48087c436d518531214e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.f59336c67b3678911762.mp4",
       "useCases": [
         "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls"
       ]
@@ -33754,7 +33754,7 @@
       "poster": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.eb45eb5c862e1afa0b44.png",
       "preview": "/components/pearlescent-focus-field/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.9f1cfb9518246fbc33d8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.b5ae6a5ab54bbc5609e2.mp4",
       "useCases": [
         "Carry a short conference headline or album panel over a translucent drifting membrane"
       ]

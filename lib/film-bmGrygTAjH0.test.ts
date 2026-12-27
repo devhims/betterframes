@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 3);
     assert.equal(row.motionReview.referencePeakFrame, 3);
-    assert.equal(media['/component-previews/lifted-glass-toolbar.mp4'].sha256, '48087c436d518531214eca3a90fc4fe627309a9b9fa23d2bec621fe8f107c10e');
-    assert.equal(media['/component-previews/lifted-glass-toolbar.png'].sha256, '3b771d878faab4c324c28cbc66829afbb8929e092b823dc57e396f2c68ce4fd9');
-    assert.equal(row.motionReview.previousMotionGap, 0.777);
+    assert.equal(media['/component-previews/lifted-glass-toolbar.mp4'].sha256, 'f59336c67b36789117628cdd7c9703bdb2c5a795022f6e1dee9e60a91b416f9c');
+    assert.equal(media['/component-previews/lifted-glass-toolbar.png'].sha256, '871d1e53b745eed609a6534a0bb67a448f318f1793b2338a74cea2234167c5de');
+    assert.equal(row.motionReview.previousMotionGap, 0.724);
     assert.equal(row.motionReview.comparedFrames, 116);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 116);
-    assert.equal(row.motionReview.revisedMotionGap, 0.724);
-    assert.equal(row.note, "Grew the disc under the lifted mark and spread out the tool landings.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.747);
+    assert.equal(row.note, "Raised the selected disc from below the icon and held it through the cut.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/pearlescent-focus-field/');
@@ -63,15 +63,16 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 16);
     assert.equal(row.motionReview.referencePeakFrame, 16);
-    assert.equal(media['/component-previews/pearlescent-focus-field.mp4'].sha256, '9f1cfb9518246fbc33d8170af329f0f013f95b06974ce0e887293879db53eba7');
+    assert.equal(media['/component-previews/pearlescent-focus-field.mp4'].sha256, 'b5ae6a5ab54bbc5609e28b3cce8a34f52543ae6085944ce32f7fc191fe4742c7');
     assert.equal(media['/component-previews/pearlescent-focus-field.png'].sha256, 'eb45eb5c862e1afa0b444b7377cba9b4f569d2d83b20a8f6c279ce8381b58945');
     assert.ok(row.motionReview.revisedMotionGap < 0.416);
-    assert.equal(row.motionReview.previousMotionGap, 0.177);
+    assert.ok(row.motionReview.revisedMotionGap < 0.141);
+    assert.equal(row.motionReview.previousMotionGap, 0.199);
     assert.equal(row.motionReview.comparedFrames, 231);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 304);
-    assert.equal(row.motionReview.revisedMotionGap, 0.199);
-    assert.equal(row.note, "Warmed the left pool of light in the pearlescent field.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.112);
+    assert.equal(row.note, "Moved the cool light down through the opening before the cut to the pearl.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/focus-deck-to-mini-player/');
@@ -79,14 +80,14 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 68);
     assert.equal(row.motionReview.referencePeakFrame, 68);
-    assert.equal(media['/component-previews/focus-deck-to-mini-player.mp4'].sha256, '850bbed10bb5a4fdeaf19b26c1caed00c530140b7e87ce87557be5ef7563171c');
-    assert.equal(media['/component-previews/focus-deck-to-mini-player.png'].sha256, '7b9b7bf2f127f9bea0c0b4d010cf817aef0bdc7d3650ea5f38cf87d6a6d3e5ce');
-    assert.equal(row.motionReview.previousMotionGap, 0.398);
+    assert.equal(media['/component-previews/focus-deck-to-mini-player.mp4'].sha256, 'f0d8a838eafe94b51b0898bd83a9b60a31b5e218664d1d9912a0ca76a220c604');
+    assert.equal(media['/component-previews/focus-deck-to-mini-player.png'].sha256, '7314406d8072738f92b14f090b5f801e40ef1a9db5a88bc737e8518cde3c2dd1');
+    assert.equal(row.motionReview.previousMotionGap, 0.373);
     assert.equal(row.motionReview.comparedFrames, 118);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 118);
-    assert.equal(row.motionReview.revisedMotionGap, 0.373);
-    assert.equal(row.note, "Restored the player exit, delayed the ripples until frame 86 and adjusted toolbar contrast.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.327);
+    assert.equal(row.note, "Enlarged the opening orb, removed the jump behind the player and increased the icon contrast.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/distributed-ripple-backdrop/');
@@ -109,15 +110,16 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/exercise-picker-to-paced-arcs/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 42);
+    assert.equal(row.motionReview.componentPeakFrame, 41);
     assert.equal(row.motionReview.referencePeakFrame, 41);
-    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.mp4'].sha256, 'a9a009a4c46633e293c7c629c0aad356bee81f4d19d0c0755404b59c2b5676aa');
-    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.png'].sha256, 'e9f64d1a6d5d114076b9651bdc1795a1e4c5a21304dd2d5eaff5b581c26fde37');
-    assert.equal(row.motionReview.previousMotionGap, 0.512);
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.mp4'].sha256, 'f67cf676dcf0aa3ef14c3d66d54dfd9a3151f62703c67b20f319c1a88725cad6');
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.png'].sha256, '2f70a29a54b9f87df58abc2382ed5dbc28a0a56c0e2c4402f55857b4f26f1157');
+    assert.ok(row.motionReview.revisedMotionGap < 0.522);
+    assert.equal(row.motionReview.previousMotionGap, 0.529);
     assert.equal(row.motionReview.comparedFrames, 251);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 251);
-    assert.equal(row.motionReview.revisedMotionGap, 0.529);
-    assert.equal(row.note, "Strengthened the blue and reflected colors, held the words longer and separated them from the light.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.459);
+    assert.equal(row.note, "Cleared each breathing instruction before the next appears and brought in the rings one at a time.");
   }
 });

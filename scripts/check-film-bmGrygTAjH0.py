@@ -184,35 +184,35 @@ if __name__ == '__main__':
   "exercise-picker-to-paced-arcs": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 15",
+      "name": "Reviewed detail at frame 41",
       "frames": [
-        15
+        41
       ],
       "rect": [
-        1440,
-        990,
+        840,
+        360,
         120,
         90
       ],
       "target": [
-        142.003
+        173.176
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 158",
+      "name": "Reviewed detail at frame 167",
       "frames": [
-        158
+        167
       ],
       "rect": [
-        720,
-        450,
+        1080,
+        990,
         120,
         90
       ],
       "target": [
-        178.204
+        161.485
       ],
       "tolerance": 1.2
     },
@@ -223,13 +223,13 @@ if __name__ == '__main__':
         241
       ],
       "rect": [
-        720,
-        0,
+        1320,
+        810,
         120,
         90
       ],
       "target": [
-        178.141
+        156.935
       ],
       "tolerance": 1.2
     }
@@ -237,52 +237,52 @@ if __name__ == '__main__':
   "focus-deck-to-mini-player": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 39",
+      "name": "Reviewed detail at frame 26",
       "frames": [
-        39
+        26
       ],
       "rect": [
-        1200,
-        810,
+        960,
+        90,
         120,
         90
       ],
       "target": [
-        194.415
+        181.905
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 48",
+      "name": "Reviewed detail at frame 60",
       "frames": [
-        48
+        60
       ],
       "rect": [
-        720,
-        630,
+        960,
+        90,
         120,
         90
       ],
       "target": [
-        205.137
+        181.775
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 115",
+      "name": "Reviewed detail at frame 90",
       "frames": [
-        115
+        90
       ],
       "rect": [
-        240,
-        540,
+        480,
+        0,
         120,
         90
       ],
       "target": [
-        190.749
+        208.014
       ],
       "tolerance": 1.2
     }
@@ -290,52 +290,35 @@ if __name__ == '__main__':
   "lifted-glass-toolbar": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 32",
+      "name": "Reviewed detail at frame 34",
       "frames": [
-        32
+        34
       ],
       "rect": [
-        840,
+        720,
         450,
         120,
         90
       ],
       "target": [
-        148.368
+        163.513
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 53",
+      "name": "Reviewed detail at frame 55",
       "frames": [
-        53
+        55
       ],
       "rect": [
         720,
-        630,
+        540,
         120,
         90
       ],
       "target": [
-        157.748
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 84",
-      "frames": [
-        84
-      ],
-      "rect": [
-        840,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        159.614
+        152.843
       ],
       "tolerance": 1.2
     }
@@ -343,52 +326,35 @@ if __name__ == '__main__':
   "pearlescent-focus-field": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 82",
+      "name": "Reviewed detail at frame 15",
       "frames": [
-        82
+        15
       ],
       "rect": [
-        0,
-        630,
+        240,
+        270,
         120,
         90
       ],
       "target": [
-        184.222
+        94.18
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 178",
+      "name": "Reviewed detail at frame 302",
       "frames": [
-        178
+        302
       ],
       "rect": [
         0,
-        630,
+        0,
         120,
         90
       ],
       "target": [
-        184.222
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 204",
-      "frames": [
-        204
-      ],
-      "rect": [
-        120,
-        630,
-        120,
-        90
-      ],
-      "target": [
-        184.482
+        121.424
       ],
       "tolerance": 1.2
     }
