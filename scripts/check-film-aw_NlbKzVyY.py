@@ -131,9 +131,9 @@ if __name__ == '__main__':
   "canvas-pigment-reveal": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 21",
+      "name": "Reviewed detail at frame 23",
       "frames": [
-        21
+        23
       ],
       "rect": [
         960,
@@ -142,7 +142,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        149.433
+        149.455
       ],
       "tolerance": 1.2
     },
@@ -153,30 +153,30 @@ if __name__ == '__main__':
         71
       ],
       "rect": [
-        600,
-        810,
+        240,
+        270,
         120,
         90
       ],
       "target": [
-        54.341
+        130.593
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 82",
+      "name": "Reviewed detail at frame 106",
       "frames": [
-        82
+        106
       ],
       "rect": [
-        600,
-        900,
+        480,
+        90,
         120,
         90
       ],
       "target": [
-        19.229
+        150.341
       ],
       "tolerance": 1.2
     }
@@ -184,9 +184,26 @@ if __name__ == '__main__':
   "design-direction-branches": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 118",
+      "name": "Reviewed detail at frame 55",
       "frames": [
-        118
+        55
+      ],
+      "rect": [
+        720,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        217.143
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 127",
+      "frames": [
+        127
       ],
       "rect": [
         1320,
@@ -195,41 +212,24 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        189.071
+        250.887
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 224",
+      "name": "Reviewed detail at frame 369",
       "frames": [
-        224
+        369
       ],
       "rect": [
-        1200,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        224.221
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 333",
-      "frames": [
-        333
-      ],
-      "rect": [
-        240,
+        0,
         540,
         120,
         90
       ],
       "target": [
-        57.223
+        199.273
       ],
       "tolerance": 1.2
     }
@@ -237,18 +237,35 @@ if __name__ == '__main__':
   "template-shelf-extraction": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 49",
+      "name": "Reviewed detail at frame 40",
       "frames": [
-        49
+        40
       ],
       "rect": [
-        840,
-        630,
+        1680,
+        270,
         120,
         90
       ],
       "target": [
-        44.892
+        118.867
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 42",
+      "frames": [
+        42
+      ],
+      "rect": [
+        1680,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        142.083
       ],
       "tolerance": 1.2
     },
@@ -259,13 +276,13 @@ if __name__ == '__main__':
         117
       ],
       "rect": [
-        1200,
-        90,
+        480,
+        900,
         120,
         90
       ],
       "target": [
-        32.54
+        101.948
       ],
       "tolerance": 1.2
     }

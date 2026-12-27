@@ -46,16 +46,16 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/canvas-pigment-reveal/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 97);
+    assert.equal(row.motionReview.componentPeakFrame, 98);
     assert.equal(row.motionReview.referencePeakFrame, 99);
-    assert.equal(media['/component-previews/canvas-pigment-reveal.mp4'].sha256, 'c737a8a0f0e0e9f43246f932c334dcea3e079c50640fb85ecd00ac869677f2b8');
-    assert.equal(media['/component-previews/canvas-pigment-reveal.png'].sha256, '07aca57dcc626bd411a45d1e32af44967fc574b980532b048eb3d1596c6e780b');
-    assert.equal(row.motionReview.previousMotionGap, 1.618);
+    assert.equal(media['/component-previews/canvas-pigment-reveal.mp4'].sha256, '96b42dfa1e9a1f01bc340bb7bee9ebdfaf9dbcbd2f8a011397f0f8373e424471');
+    assert.equal(media['/component-previews/canvas-pigment-reveal.png'].sha256, '813be7deab76c0ecb3b51570085d2ced0907edd0060dbd6928acb3c4111db206');
+    assert.equal(row.motionReview.previousMotionGap, 1.404);
     assert.equal(row.motionReview.comparedFrames, 108);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 108);
-    assert.equal(row.motionReview.revisedMotionGap, 1.404);
-    assert.equal(row.note, "Brought the pigment in earlier and kept the mark visible into the title change.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.018);
+    assert.equal(row.note, "Separated the title and ending, removed the oval behind the type and adjusted pigment spread.");
   }
   {
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/design-direction-branches/');
@@ -63,16 +63,16 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 372);
     assert.equal(row.motionReview.referencePeakFrame, 369);
-    assert.equal(media['/component-previews/design-direction-branches.mp4'].sha256, 'ccf046da4c43f37fe7a4fc05fb80171aefc20d162945634eb96e64b0c25bc065');
-    assert.equal(media['/component-previews/design-direction-branches.png'].sha256, '507a2179a68993eb51da4c9cc831899421c32f94d326f2848c2d4fa1bbd7c1c9');
+    assert.equal(media['/component-previews/design-direction-branches.mp4'].sha256, '283c7695d790045ba023ee6f52adf6f9b3e6a3a84b8784058bd9e497ef494b5a');
+    assert.equal(media['/component-previews/design-direction-branches.png'].sha256, 'c17ea7d27948a36bfe205ed25a0e0e5a19a35ee2a1450ccae07d6bad327df856');
     assert.ok(row.motionReview.revisedMotionGap < 3.974);
     assert.ok(row.motionReview.revisedMotionGap < 1.656);
-    assert.equal(row.motionReview.previousMotionGap, 1.706);
+    assert.equal(row.motionReview.previousMotionGap, 1.621);
     assert.equal(row.motionReview.comparedFrames, 378);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 378);
-    assert.equal(row.motionReview.revisedMotionGap, 1.621);
-    assert.equal(row.note, "Lightened the building cards, hid the opening title and drew the tint from the chosen accent.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.569);
+    assert.equal(row.note, "Kept the upper picture strip visible during the build and rounded the selection outline.");
   }
   {
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/template-shelf-extraction/');
@@ -80,13 +80,14 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 113);
     assert.equal(row.motionReview.referencePeakFrame, 113);
-    assert.equal(media['/component-previews/template-shelf-extraction.mp4'].sha256, '41fb804e1c4dea40f4c3bfbcba1b519506cc3c453fa57fb196e698d283b96e2b');
+    assert.equal(media['/component-previews/template-shelf-extraction.mp4'].sha256, '2870f314a29e7435081cea9e4392a679080cf0463ef3d7b1613583e6c2af1391');
     assert.equal(media['/component-previews/template-shelf-extraction.png'].sha256, '2e8853d5d3c6649a3e1501347a1a416450c37c41bd2301c555c0154e43ac245c');
-    assert.equal(row.motionReview.previousMotionGap, 5.836);
+    assert.ok(row.motionReview.revisedMotionGap < 5.836);
+    assert.equal(row.motionReview.previousMotionGap, 5.978);
     assert.equal(row.motionReview.comparedFrames, 124);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 124);
-    assert.equal(row.motionReview.revisedMotionGap, 5.978);
-    assert.equal(row.note, "Changed the selection to an outlined hand, widened the glow and split the last page into moving strips.");
+    assert.equal(row.motionReview.revisedMotionGap, 4.745);
+    assert.equal(row.note, "Extended the shelf rows and softened the staggered strips as the extracted page fills the frame.");
   }
 });
