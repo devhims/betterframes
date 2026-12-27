@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 45);
     assert.equal(row.motionReview.referencePeakFrame, 46);
-    assert.equal(media['/component-previews/bezier-letter-pullback.mp4'].sha256, '5e5a890a056b8a3a09c3415f8288edc64822879f269b736e7613cf39a5535848');
+    assert.equal(media['/component-previews/bezier-letter-pullback.mp4'].sha256, '5c1b2ea2207d2a7a4b1251fcdd3ea67cda1971a431bb9fb7cd2a265bc881b628');
     assert.equal(media['/component-previews/bezier-letter-pullback.png'].sha256, '43117901b98b492b07b89346ca6a5a0720254acf8db61924c4d48adbaaabbfc7');
-    assert.equal(row.motionReview.previousMotionGap, 4.526);
+    assert.equal(row.motionReview.previousMotionGap, 4.17);
     assert.equal(row.motionReview.comparedFrames, 60);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 60);
-    assert.equal(row.motionReview.revisedMotionGap, 4.17);
-    assert.equal(row.note, "Reversed the handle motion, kept the pointer in view and aligned the edited letter with its neighbors.");
+    assert.equal(row.motionReview.revisedMotionGap, 4.108);
+    assert.equal(row.note, "Carried the pointer across the pullback and increased the blur.");
   }
   {
     const row = reviews['DyDa7QpSf40'].segments.find(r => 'preview' in r && r.preview === '/components/artboard-word-chase/');
@@ -63,14 +63,14 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 111);
     assert.equal(row.motionReview.referencePeakFrame, 111);
-    assert.equal(media['/component-previews/artboard-word-chase.mp4'].sha256, '45d7ef3a62f5e36b27208a057335e638e65b916be5c5c73aefe3535a094a7a14');
-    assert.equal(media['/component-previews/artboard-word-chase.png'].sha256, 'e02ba6f394616095f5547a3320c003d4b2b2db1af6d9b5bb628cb3e72ebb62ee');
-    assert.equal(row.motionReview.previousMotionGap, 13.247);
+    assert.equal(media['/component-previews/artboard-word-chase.mp4'].sha256, '55834343f7a89c70aff32864ec0be169ae6bbc00b38962dff3a8dbe2849a66b8');
+    assert.equal(media['/component-previews/artboard-word-chase.png'].sha256, '5c700cf0b95c15e08c966e1147770f3622ce58eab38b0f0b0d503af2609d2fd5');
+    assert.equal(row.motionReview.previousMotionGap, 14.66);
     assert.equal(row.motionReview.comparedFrames, 117);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 117);
-    assert.equal(row.motionReview.revisedMotionGap, 14.66);
-    assert.equal(row.note, "Eased each hop, tilted the moving pointer and filled the neighboring boards.");
+    assert.equal(row.motionReview.revisedMotionGap, 14.889);
+    assert.equal(row.note, "Filled the intervening artboard with a picture and removed duplicate words.");
   }
   {
     const row = reviews['DyDa7QpSf40'].segments.find(r => 'preview' in r && r.preview === '/components/collaborator-artwork-review/');
@@ -78,14 +78,14 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 28);
     assert.equal(row.motionReview.referencePeakFrame, 28);
-    assert.equal(media['/component-previews/collaborator-artwork-review.mp4'].sha256, '833f5870011f12b2f55167cb5a1cae3a985a373d3db77649d5c3d69bf8b9f4c7');
-    assert.equal(media['/component-previews/collaborator-artwork-review.png'].sha256, 'd623e95f5baffbfc0955103dbb649357feb3ebd76ef545385d26fa35a3988db5');
-    assert.equal(row.motionReview.previousMotionGap, 2.306);
+    assert.equal(media['/component-previews/collaborator-artwork-review.mp4'].sha256, 'de7e6ac2f84d131e45532f9cd15b32bbb70dd5c4b01d274f238d8d3d6711584a');
+    assert.equal(media['/component-previews/collaborator-artwork-review.png'].sha256, '52a4eb946b29013641c01c9108d7cc3080c79bd7075bf5d730c31fcc3eecfbb3');
+    assert.equal(row.motionReview.previousMotionGap, 2.198);
     assert.equal(row.motionReview.comparedFrames, 95);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 95);
-    assert.equal(row.motionReview.revisedMotionGap, 2.198);
-    assert.equal(row.note, "Slid in the headings, animated the selection and fanned out the client stack.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.202);
+    assert.equal(row.note, "Moved the typing box below the headline and made the typed message configurable.");
   }
   {
     const row = reviews['DyDa7QpSf40'].segments.find(r => 'preview' in r && r.preview === '/components/blank-artboard-to-template-wall/');
@@ -93,13 +93,13 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 34);
     assert.equal(row.motionReview.referencePeakFrame, 34);
-    assert.equal(media['/component-previews/blank-artboard-to-template-wall.mp4'].sha256, '3b41aec4d5c840c64c00d58affa04edb9d79bd8a4e71471548c7f83dd4fa26fe');
+    assert.equal(media['/component-previews/blank-artboard-to-template-wall.mp4'].sha256, '0c15460c77873d4511780ff69c8582d06379f41961a9671e232baf6e1e9c7e16');
     assert.equal(media['/component-previews/blank-artboard-to-template-wall.png'].sha256, '904c8eefca954ecf7bd4f94cf9331f5ae6e69b3dae4ff838ea7ec8969daf4db7');
-    assert.equal(row.motionReview.previousMotionGap, 6.244);
+    assert.equal(row.motionReview.previousMotionGap, 9.058);
     assert.equal(row.motionReview.comparedFrames, 71);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 71);
-    assert.equal(row.motionReview.revisedMotionGap, 9.058);
-    assert.equal(row.note, "Wiped the type diagonally, widened the board and typed the last heading over the template wall.");
+    assert.equal(row.motionReview.revisedMotionGap, 7.673);
+    assert.equal(row.note, "Stretched the board on entry and kept artwork free of a duplicate title unless overlayTitle is enabled.");
   }
 });
