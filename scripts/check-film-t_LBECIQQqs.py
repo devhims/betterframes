@@ -131,52 +131,52 @@ if __name__ == '__main__':
   "city-route-globe": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 59",
+      "name": "Reviewed detail at frame 24",
       "frames": [
-        59
+        24
       ],
       "rect": [
-        1080,
-        450,
+        240,
+        360,
         120,
         90
       ],
       "target": [
-        66.334
+        41.166
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 271",
+      "name": "Reviewed detail at frame 266",
       "frames": [
-        271
+        266
       ],
       "rect": [
-        600,
-        270,
+        480,
+        360,
         120,
         90
       ],
       "target": [
-        73.114
+        67.394
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 404",
+      "name": "Reviewed detail at frame 402",
       "frames": [
-        404
+        402
       ],
       "rect": [
-        1680,
-        540,
+        240,
+        360,
         120,
         90
       ],
       "target": [
-        66.333
+        41.075
       ],
       "tolerance": 1.2
     }
@@ -184,52 +184,35 @@ if __name__ == '__main__':
   "comment-to-theme-toggle": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 43",
+      "name": "Reviewed detail at frame 0",
       "frames": [
-        43
+        0
       ],
       "rect": [
-        1560,
-        360,
+        1680,
+        0,
         120,
         90
       ],
       "target": [
-        240.993
+        186.799
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 82",
+      "name": "Reviewed detail at frame 140",
       "frames": [
-        82
+        140
       ],
       "rect": [
-        1560,
-        900,
+        1200,
+        450,
         120,
         90
       ],
       "target": [
-        140.107
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 139",
-      "frames": [
-        139
-      ],
-      "rect": [
-        1560,
-        990,
-        120,
-        90
-      ],
-      "target": [
-        229.393
+        221.448
       ],
       "tolerance": 1.2
     },
@@ -246,7 +229,7 @@ if __name__ == '__main__':
         40
       ],
       "target": [
-        143.886
+        143.747
       ],
       "tolerance": 4
     }
@@ -254,52 +237,52 @@ if __name__ == '__main__':
   "commented-bar-to-line-chart": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 22",
+      "name": "Reviewed detail at frame 14",
       "frames": [
-        22
+        14
       ],
       "rect": [
-        840,
-        630,
+        1680,
+        0,
         120,
         90
       ],
       "target": [
-        242.374
+        186.762
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 71",
+      "name": "Reviewed detail at frame 68",
       "frames": [
-        71
+        68
       ],
       "rect": [
-        120,
-        270,
+        1200,
+        720,
         120,
         90
       ],
       "target": [
-        252.667
+        211.427
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 128",
+      "name": "Reviewed detail at frame 122",
       "frames": [
-        128
+        122
       ],
       "rect": [
-        1440,
-        90,
+        480,
+        450,
         120,
         90
       ],
       "target": [
-        239.421
+        238.717
       ],
       "tolerance": 1.2
     }
@@ -307,18 +290,35 @@ if __name__ == '__main__':
   "commented-image-replacement": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 74",
+      "name": "Reviewed detail at frame 14",
       "frames": [
-        74
+        14
       ],
       "rect": [
-        600,
-        810,
+        1680,
+        0,
         120,
         90
       ],
       "target": [
-        115.402
+        186.762
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 70",
+      "frames": [
+        70
+      ],
+      "rect": [
+        720,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        45.59
       ],
       "tolerance": 1.2
     },
@@ -330,12 +330,12 @@ if __name__ == '__main__':
       ],
       "rect": [
         720,
-        810,
+        900,
         120,
         90
       ],
       "target": [
-        88.176
+        252.672
       ],
       "tolerance": 1.2
     }
@@ -343,35 +343,52 @@ if __name__ == '__main__':
   "export-format-to-handoff": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 91",
+      "name": "Reviewed detail at frame 31",
       "frames": [
-        91
+        31
       ],
       "rect": [
-        360,
-        810,
+        1560,
+        90,
         120,
         90
       ],
       "target": [
-        77.809
+        103.157
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 104",
+      "name": "Reviewed detail at frame 60",
       "frames": [
-        104
+        60
       ],
       "rect": [
-        840,
-        900,
+        1560,
+        180,
         120,
         90
       ],
       "target": [
-        76.412
+        92.814
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 105",
+      "frames": [
+        105
+      ],
+      "rect": [
+        1440,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        230.41
       ],
       "tolerance": 1.2
     }
@@ -384,30 +401,30 @@ if __name__ == '__main__':
         81
       ],
       "rect": [
-        1320,
-        270,
+        720,
+        450,
         120,
         90
       ],
       "target": [
-        249.73
+        23.317
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 204",
+      "name": "Reviewed detail at frame 174",
       "frames": [
-        204
+        174
       ],
       "rect": [
-        120,
-        990,
+        480,
+        540,
         120,
         90
       ],
       "target": [
-        75.956
+        73.373
       ],
       "tolerance": 1.2
     },
@@ -418,13 +435,13 @@ if __name__ == '__main__':
         219
       ],
       "rect": [
-        120,
-        990,
+        480,
+        540,
         120,
         90
       ],
       "target": [
-        80.038
+        75.233
       ],
       "tolerance": 1.2
     }
