@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/document-merge-tray.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 114,
+    "sha256": "8f56e947f742da71e910298dd19fd8ac1694a495fe10e2f56b8605f4321b0170",
+    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.8f56e947f742da71e910.mp4"
+  },
+  "/component-previews/document-merge-tray.png": {
+    "sha256": "1a3ed59243c1101db00fed3494b51c7eb56becf20baeff9041fe2c8b5c7c7eb5",
+    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.1a3ed59243c1101db00f.png"
+  },
+  "/component-previews/inline-letter-edit.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 153,
+    "sha256": "d5a316dc811df8b32ff47949c8c7a59d848bec67134ac5f7c4518f92444b2bf2",
+    "url": "https://media.betterframes.dev/component-previews/inline-letter-edit.d5a316dc811df8b32ff4.mp4"
+  },
+  "/component-previews/inline-letter-edit.png": {
+    "sha256": "5ddce65697151cc503758f6cfa7bc685d3502a5901629364289b0b4b7971cb5c",
+    "url": "https://media.betterframes.dev/component-previews/inline-letter-edit.5ddce65697151cc50375.png"
+  },
+  "/component-previews/photo-choice-to-exposure.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 69,
+    "sha256": "6549a7e76985d0a472b5ef3067c2634798465ea94537ad2d623c6f9ea32161ac",
+    "url": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.6549a7e76985d0a472b5.mp4"
+  },
+  "/component-previews/photo-choice-to-exposure.png": {
+    "sha256": "22374a73f1ed47feba4133f1ae199c815eb090409ccaaabfc2c96c9efcbedf37",
+    "url": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.22374a73f1ed47feba41.png"
+  },
+  "/component-previews/two-pass-poster-revision.mp4": {
+    "fps": 23.976023976023978,
+    "frames": 214,
+    "sha256": "2186ef090ad64efb74e5f279277a9ae1176d2ff7d169c9d0acd56c4d3c952d3d",
+    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.2186ef090ad64efb74e5.mp4"
+  },
+  "/component-previews/two-pass-poster-revision.png": {
+    "sha256": "3123b3e19c8089772196af7c4f9714e6680137b2f77d1e315cf7f60815633bb5",
+    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.3123b3e19c8089772196.png"
   }
 }
