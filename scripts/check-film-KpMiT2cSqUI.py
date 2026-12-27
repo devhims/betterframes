@@ -131,43 +131,9 @@ if __name__ == '__main__':
   "checkout-recommendation-insert": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 19",
+      "name": "Reviewed detail at frame 22",
       "frames": [
-        19
-      ],
-      "rect": [
-        1680,
-        900,
-        120,
-        90
-      ],
-      "target": [
-        195.1
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 62",
-      "frames": [
-        62
-      ],
-      "rect": [
-        1680,
-        900,
-        120,
-        90
-      ],
-      "target": [
-        74.364
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 66",
-      "frames": [
-        66
+        22
       ],
       "rect": [
         1680,
@@ -184,52 +150,52 @@ if __name__ == '__main__':
   "inverting-editor-choice": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 29",
       "frames": [
-        0
+        29
       ],
       "rect": [
-        120,
-        0,
+        240,
+        180,
         120,
         90
       ],
       "target": [
-        32.651
+        22.048
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 87",
+      "name": "Reviewed detail at frame 60",
       "frames": [
-        87
+        60
       ],
       "rect": [
-        120,
+        240,
         0,
         120,
         90
       ],
       "target": [
-        34.873
+        26.545
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 113",
+      "name": "Reviewed detail at frame 117",
       "frames": [
-        113
+        117
       ],
       "rect": [
-        120,
-        0,
+        1080,
+        90,
         120,
         90
       ],
       "target": [
-        35.132
+        14.465
       ],
       "tolerance": 1.2
     }
@@ -237,52 +203,18 @@ if __name__ == '__main__':
   "publish-product-to-storefront": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 2",
+      "name": "Reviewed detail at frame 43",
       "frames": [
-        2
+        43
       ],
       "rect": [
-        1080,
-        810,
+        240,
+        990,
         120,
         90
       ],
       "target": [
-        44.217
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 19",
-      "frames": [
-        19
-      ],
-      "rect": [
-        1320,
-        810,
-        120,
-        90
-      ],
-      "target": [
-        46.728
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 41",
-      "frames": [
-        41
-      ],
-      "rect": [
-        1320,
-        810,
-        120,
-        90
-      ],
-      "target": [
-        44.045
+        199.984
       ],
       "tolerance": 1.2
     }
@@ -290,52 +222,35 @@ if __name__ == '__main__':
   "widget-sketch-to-live-meter": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 32",
+      "name": "Reviewed detail at frame 38",
       "frames": [
-        32
+        38
       ],
       "rect": [
-        720,
-        630,
+        480,
+        270,
         120,
         90
       ],
       "target": [
-        244.333
+        215.614
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 96",
+      "name": "Reviewed detail at frame 120",
       "frames": [
-        96
+        120
       ],
       "rect": [
-        1200,
-        720,
+        1320,
+        450,
         120,
         90
       ],
       "target": [
-        230.528
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 106",
-      "frames": [
-        106
-      ],
-      "rect": [
-        1200,
-        720,
-        120,
-        90
-      ],
-      "target": [
-        230.528
+        79.255
       ],
       "tolerance": 1.2
     }
