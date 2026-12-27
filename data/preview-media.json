@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/defocused-color-pools.mp4": {
+    "fps": 24.0,
+    "frames": 372,
+    "sha256": "8d7b49cccbd859ca005777d60c5a6e2bae61ee593e47e7a8a1d598691eaf818b",
+    "url": "https://media.betterframes.dev/component-previews/defocused-color-pools.8d7b49cccbd859ca0057.mp4"
+  },
+  "/component-previews/defocused-color-pools.png": {
+    "sha256": "30acabb5e6ee0060b5f0ce539edf959426d186aaca500a1c36b25c45716096e9",
+    "url": "https://media.betterframes.dev/component-previews/defocused-color-pools.30acabb5e6ee0060b5f0.png"
+  },
+  "/component-previews/isolating-feature-tabs.mp4": {
+    "fps": 24.0,
+    "frames": 48,
+    "sha256": "068a50d4270cb41f1d426e86a32e388deaa767d181340935a81b70e4cb10ad0a",
+    "url": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.068a50d4270cb41f1d42.mp4"
+  },
+  "/component-previews/isolating-feature-tabs.png": {
+    "sha256": "4b052e64568f156557648d7b1ff8be47c1c535896974f2335f7e08beb7a57a79",
+    "url": "https://media.betterframes.dev/component-previews/isolating-feature-tabs.4b052e64568f15655764.png"
+  },
+  "/component-previews/proof-strip-to-revision.mp4": {
+    "fps": 24.0,
+    "frames": 178,
+    "sha256": "00f80e8ed075612dcb0bd1d849152f9d2ff22e0bb6beca1877e12b8dc2a83ba2",
+    "url": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.00f80e8ed075612dcb0b.mp4"
+  },
+  "/component-previews/proof-strip-to-revision.png": {
+    "sha256": "3a855b2481d08e15a388c4cbd3541c5794153d5d9f5bd28008574666aa04e61c",
+    "url": "https://media.betterframes.dev/component-previews/proof-strip-to-revision.3a855b2481d08e15a388.png"
+  },
+  "/component-previews/three-canvas-edit-inspector.mp4": {
+    "fps": 24.0,
+    "frames": 144,
+    "sha256": "bb926c805837748fc171b8c0e36ea9b417daec78b9d6981837f532e115d784e8",
+    "url": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.bb926c805837748fc171.mp4"
+  },
+  "/component-previews/three-canvas-edit-inspector.png": {
+    "sha256": "6c99cbfd140d8fe82d649efc996ba058a841559a2f6bb370abf9ec7710e1dda0",
+    "url": "https://media.betterframes.dev/component-previews/three-canvas-edit-inspector.6c99cbfd140d8fe82d64.png"
   }
 }

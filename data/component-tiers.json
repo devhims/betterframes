@@ -493,5 +493,9 @@
   "discovery-topic-ring": "pro",
   "chart-to-profile-editor": "pro",
   "product-arc-to-verification-badge": "pro",
-  "badge-to-wordmark": "pro"
+  "badge-to-wordmark": "pro",
+  "defocused-color-pools": "pro",
+  "isolating-feature-tabs": "pro",
+  "proof-strip-to-revision": "pro",
+  "three-canvas-edit-inspector": "pro"
 }
