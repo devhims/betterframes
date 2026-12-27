@@ -12968,18 +12968,18 @@
   "/component-previews/document-merge-tray.mp4": {
     "fps": 23.976023976023978,
     "frames": 114,
-    "sha256": "c138d3b3f7171fb7fc3a4b28df340f052fb172ac1f963aa84b258bf974b6798c",
-    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.c138d3b3f7171fb7fc3a.mp4"
+    "sha256": "92a0c68d29279f46918ce021e7654ad5830798c975766110608bd38748f9360c",
+    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.92a0c68d29279f46918c.mp4"
   },
   "/component-previews/document-merge-tray.png": {
-    "sha256": "858aa88f1a928626e11d69d348ae05e67cbd75946aa7b7b570d99a1600598752",
-    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.858aa88f1a928626e11d.png"
+    "sha256": "f731e4605cad587baa60918726afc5933db839633d5a94d530a459494bf431c2",
+    "url": "https://media.betterframes.dev/component-previews/document-merge-tray.f731e4605cad587baa60.png"
   },
   "/component-previews/inline-letter-edit.mp4": {
     "fps": 23.976023976023978,
     "frames": 153,
-    "sha256": "67bceebe2f87f317fe9af0bbeab994c3fd6c01830d3af082b53ee6406fceea44",
-    "url": "https://media.betterframes.dev/component-previews/inline-letter-edit.67bceebe2f87f317fe9a.mp4"
+    "sha256": "5afa3ef77598be11c14a4805ed5b54e7518833447be34428ab972bf2bca8a404",
+    "url": "https://media.betterframes.dev/component-previews/inline-letter-edit.5afa3ef77598be11c14a.mp4"
   },
   "/component-previews/inline-letter-edit.png": {
     "sha256": "f80317e0cb75454a7b013fcf5783d60cd40f929b28eb44c608c2a62402c4f7ea",
@@ -12988,8 +12988,8 @@
   "/component-previews/photo-choice-to-exposure.mp4": {
     "fps": 23.976023976023978,
     "frames": 69,
-    "sha256": "68864b473a8dd3e3fde735ef3815505e48e7b341b830c8ef7e3f8561c0273239",
-    "url": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.68864b473a8dd3e3fde7.mp4"
+    "sha256": "e13a21c0b007c522851d65ec4df81a64e1af5e70059003159336dd857532caa6",
+    "url": "https://media.betterframes.dev/component-previews/photo-choice-to-exposure.e13a21c0b007c522851d.mp4"
   },
   "/component-previews/photo-choice-to-exposure.png": {
     "sha256": "0223fa7205632fded49ba2379c5e516e717a88e8807d3cc5d96014c287c77d5b",
@@ -12998,11 +12998,11 @@
   "/component-previews/two-pass-poster-revision.mp4": {
     "fps": 23.976023976023978,
     "frames": 214,
-    "sha256": "4d515dec4420d765e7ba3634ae2d5e819a1fb12523ba8c57b5d20111ec07e2fc",
-    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.4d515dec4420d765e7ba.mp4"
+    "sha256": "d3094058ee32a3d8cac2bc2df70efe154efcfcf49d909c2cf0d8bd628c8303af",
+    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.d3094058ee32a3d8cac2.mp4"
   },
   "/component-previews/two-pass-poster-revision.png": {
-    "sha256": "cbf4cace1b9b4b8f8097ac62d0cd14731f9aec1aec2b7d322099ae3d4ef1345a",
-    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.cbf4cace1b9b4b8f8097.png"
+    "sha256": "86d93b9d2039fd27dfe94ba751ae1ee33058db312eb0da040350ec535bc9a319",
+    "url": "https://media.betterframes.dev/component-previews/two-pass-poster-revision.86d93b9d2039fd27dfe9.png"
   }
 }
