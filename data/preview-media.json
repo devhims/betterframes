@@ -12964,5 +12964,55 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/distributed-ripple-backdrop.mp4": {
+    "fps": 24.0,
+    "frames": 120,
+    "sha256": "b3b9d28a05ca6a3a8e9a4b83cc642e04b8a8aef1e31ea6df1364e379f58f1d2f",
+    "url": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.b3b9d28a05ca6a3a8e9a.mp4"
+  },
+  "/component-previews/distributed-ripple-backdrop.png": {
+    "sha256": "f327c6af0f2e2b15a8fb5e2bf45c6e5fb28b7bb1f4cf712c01fe4229f67cb0ea",
+    "url": "https://media.betterframes.dev/component-previews/distributed-ripple-backdrop.f327c6af0f2e2b15a8fb.png"
+  },
+  "/component-previews/exercise-picker-to-paced-arcs.mp4": {
+    "fps": 24.0,
+    "frames": 251,
+    "sha256": "a8c24da526a8b7071ad4f8aaf32064566cd998f6e566996c82b43e65c826f187",
+    "url": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.a8c24da526a8b7071ad4.mp4"
+  },
+  "/component-previews/exercise-picker-to-paced-arcs.png": {
+    "sha256": "0dd834d623120eb9fc617caeab64516189e846036709eac850efd61e6ae9cfaf",
+    "url": "https://media.betterframes.dev/component-previews/exercise-picker-to-paced-arcs.0dd834d623120eb9fc61.png"
+  },
+  "/component-previews/focus-deck-to-mini-player.mp4": {
+    "fps": 24.0,
+    "frames": 118,
+    "sha256": "e3974f2897d69269dba6b717f49c2cb8b4149e343c1bac66f41cde2db855a3fa",
+    "url": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.e3974f2897d69269dba6.mp4"
+  },
+  "/component-previews/focus-deck-to-mini-player.png": {
+    "sha256": "b56b829d342c00c9272050ad65dc61286151e7a1453e0b9d821624b4e220e8ce",
+    "url": "https://media.betterframes.dev/component-previews/focus-deck-to-mini-player.b56b829d342c00c92720.png"
+  },
+  "/component-previews/lifted-glass-toolbar.mp4": {
+    "fps": 24.0,
+    "frames": 116,
+    "sha256": "88e15247c1124dcd29ed0d6ed6b58f0302b4a230352f7ca25c45a9a6a0b50003",
+    "url": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.88e15247c1124dcd29ed.mp4"
+  },
+  "/component-previews/lifted-glass-toolbar.png": {
+    "sha256": "dc5bef0f9e29fcad0efdfe39783a940f1cf8d07aa4b840189975fd8921cc115d",
+    "url": "https://media.betterframes.dev/component-previews/lifted-glass-toolbar.dc5bef0f9e29fcad0efd.png"
+  },
+  "/component-previews/pearlescent-focus-field.mp4": {
+    "fps": 24.0,
+    "frames": 304,
+    "sha256": "32b41603309a1f6cb04af201e16dad3807876bc0a2d052dc4d9712daee711554",
+    "url": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.32b41603309a1f6cb04a.mp4"
+  },
+  "/component-previews/pearlescent-focus-field.png": {
+    "sha256": "a8282bb166c8bd4655e3b4d2f8eb42be9f078a4b105184324a7655a89f4c7b68",
+    "url": "https://media.betterframes.dev/component-previews/pearlescent-focus-field.a8282bb166c8bd4655e3.png"
   }
 }
