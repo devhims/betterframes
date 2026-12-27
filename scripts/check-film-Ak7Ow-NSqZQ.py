@@ -131,52 +131,52 @@ if __name__ == '__main__':
   "defocused-color-pools": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 100",
+      "name": "Reviewed detail at frame 89",
       "frames": [
-        100
-      ],
-      "rect": [
-        1800,
-        0,
-        120,
-        90
-      ],
-      "target": [
-        58.45
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 231",
-      "frames": [
-        231
-      ],
-      "rect": [
-        360,
-        0,
-        120,
-        90
-      ],
-      "target": [
-        20.262
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 281",
-      "frames": [
-        281
+        89
       ],
       "rect": [
         1440,
-        990,
+        180,
         120,
         90
       ],
       "target": [
-        56.556
+        46.447
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 247",
+      "frames": [
+        247
+      ],
+      "rect": [
+        480,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        126.901
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 275",
+      "frames": [
+        275
+      ],
+      "rect": [
+        1560,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        108.765
       ],
       "tolerance": 1.2
     }
@@ -189,47 +189,13 @@ if __name__ == '__main__':
         0
       ],
       "rect": [
-        1680,
-        990,
+        240,
+        0,
         120,
         90
       ],
       "target": [
-        27.384
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 20",
-      "frames": [
-        20
-      ],
-      "rect": [
-        840,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        226.496
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 47",
-      "frames": [
-        47
-      ],
-      "rect": [
-        600,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        237.214
+        95.675
       ],
       "tolerance": 1.2
     }
@@ -237,52 +203,18 @@ if __name__ == '__main__':
   "proof-strip-to-revision": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 47",
+      "name": "Reviewed detail at frame 33",
       "frames": [
-        47
+        33
       ],
       "rect": [
-        120,
-        360,
+        0,
+        540,
         120,
         90
       ],
       "target": [
-        104.157
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 86",
-      "frames": [
-        86
-      ],
-      "rect": [
-        1800,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        111.246
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 137",
-      "frames": [
-        137
-      ],
-      "rect": [
-        1800,
-        180,
-        120,
-        90
-      ],
-      "target": [
-        115.856
+        192.663
       ],
       "tolerance": 1.2
     }
@@ -296,12 +228,46 @@ if __name__ == '__main__':
       ],
       "rect": [
         1440,
-        180,
+        0,
         120,
         90
       ],
       "target": [
-        8.169
+        176.333
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 57",
+      "frames": [
+        57
+      ],
+      "rect": [
+        120,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        147.855
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 96",
+      "frames": [
+        96
+      ],
+      "rect": [
+        120,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        140.157
       ],
       "tolerance": 1.2
     }
