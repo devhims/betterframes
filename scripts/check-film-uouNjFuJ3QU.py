@@ -131,13 +131,13 @@ if __name__ == '__main__':
   "document-merge-tray": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 41",
+      "name": "Reviewed detail at frame 38",
       "frames": [
-        41
+        38
       ],
       "rect": [
-        1320,
-        540,
+        1200,
+        360,
         120,
         90
       ],
@@ -148,18 +148,18 @@ if __name__ == '__main__':
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 78",
+      "name": "Reviewed detail at frame 100",
       "frames": [
-        78
+        100
       ],
       "rect": [
-        1080,
+        720,
         630,
         120,
         90
       ],
       "target": [
-        211.125
+        248.801
       ],
       "tolerance": 1.2
     }
@@ -167,26 +167,9 @@ if __name__ == '__main__':
   "inline-letter-edit": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 18",
+      "name": "Reviewed detail at frame 119",
       "frames": [
-        18
-      ],
-      "rect": [
-        1680,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        185.874
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 115",
-      "frames": [
-        115
+        119
       ],
       "rect": [
         1800,
@@ -195,7 +178,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        153.322
+        153.398
       ],
       "tolerance": 1.2
     }
@@ -203,35 +186,35 @@ if __name__ == '__main__':
   "photo-choice-to-exposure": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 5",
+      "name": "Reviewed detail at frame 36",
       "frames": [
-        5
+        36
       ],
       "rect": [
-        360,
-        360,
+        960,
+        720,
         120,
         90
       ],
       "target": [
-        193.026
+        37.532
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 68",
+      "name": "Reviewed detail at frame 67",
       "frames": [
-        68
+        67
       ],
       "rect": [
-        840,
-        900,
+        1080,
+        810,
         120,
         90
       ],
       "target": [
-        232.103
+        59.461
       ],
       "tolerance": 1.2
     }
@@ -239,52 +222,52 @@ if __name__ == '__main__':
   "two-pass-poster-revision": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 70",
+      "name": "Reviewed detail at frame 5",
       "frames": [
-        70
+        5
       ],
       "rect": [
-        720,
-        180,
+        840,
+        360,
         120,
         90
       ],
       "target": [
-        199.27
+        187.289
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 74",
+      "name": "Reviewed detail at frame 101",
       "frames": [
-        74
+        101
       ],
       "rect": [
-        720,
-        180,
+        1200,
+        90,
         120,
         90
       ],
       "target": [
-        199.27
+        57.553
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 174",
+      "name": "Reviewed detail at frame 208",
       "frames": [
-        174
+        208
       ],
       "rect": [
-        1560,
-        900,
+        720,
+        0,
         120,
         90
       ],
       "target": [
-        224.791
+        192.135
       ],
       "tolerance": 1.2
     }
