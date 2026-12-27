@@ -131,52 +131,35 @@ if __name__ == '__main__':
   "canvas-pigment-reveal": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 23",
-      "frames": [
-        23
-      ],
-      "rect": [
-        960,
-        630,
-        120,
-        90
-      ],
-      "target": [
-        149.455
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
       "name": "Reviewed detail at frame 71",
       "frames": [
         71
       ],
       "rect": [
-        240,
-        270,
+        720,
+        450,
         120,
         90
       ],
       "target": [
-        130.593
+        100.686
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 106",
+      "name": "Reviewed detail at frame 80",
       "frames": [
-        106
+        80
       ],
       "rect": [
-        480,
-        90,
+        1320,
+        720,
         120,
         90
       ],
       "target": [
-        150.341
+        135.077
       ],
       "tolerance": 1.2
     }

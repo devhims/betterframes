@@ -2562,7 +2562,7 @@
         "end": 4.5,
         "name": "Canvas Pigment Reveal",
         "decision": "Built",
-        "note": "Separated the title and ending, removed the oval behind the type and adjusted pigment spread.",
+        "note": "Slowed the pigment and kept paper visible along the title strokes until the new line takes over.",
         "preview": "/components/canvas-pigment-reveal/",
         "pick": true,
         "editorialUse": "Introduce a collection on paper, then bloom through it into a full-frame field photograph",
@@ -2576,8 +2576,8 @@
           "referencePeakFrame": 99,
           "componentPeakFrame": 98,
           "baselineMotionGap": 3.44,
-          "previousMotionGap": 1.404,
-          "revisedMotionGap": 1.018,
+          "previousMotionGap": 1.018,
+          "revisedMotionGap": 1.054,
           "largestMotionGap": 6.8,
           "deliveryFrames": 108
         }

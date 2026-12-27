@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for canvas-pigm
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 98);
     assert.equal(row.motionReview.referencePeakFrame, 99);
-    assert.equal(media['/component-previews/canvas-pigment-reveal.mp4'].sha256, '96b42dfa1e9a1f01bc340bb7bee9ebdfaf9dbcbd2f8a011397f0f8373e424471');
-    assert.equal(media['/component-previews/canvas-pigment-reveal.png'].sha256, '813be7deab76c0ecb3b51570085d2ced0907edd0060dbd6928acb3c4111db206');
-    assert.equal(row.motionReview.previousMotionGap, 1.404);
+    assert.equal(media['/component-previews/canvas-pigment-reveal.mp4'].sha256, 'c1f02ca6caac11c391b4a04d47382660927a58ad6ce4a1f9654241af734e1022');
+    assert.equal(media['/component-previews/canvas-pigment-reveal.png'].sha256, 'fa06de03b4c46744ca388438360a640005ca32460a3ade2c239e959d959ec9f1');
+    assert.equal(row.motionReview.previousMotionGap, 1.018);
     assert.equal(row.motionReview.comparedFrames, 108);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 108);
-    assert.equal(row.motionReview.revisedMotionGap, 1.018);
-    assert.equal(row.note, "Separated the title and ending, removed the oval behind the type and adjusted pigment spread.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.054);
+    assert.equal(row.note, "Slowed the pigment and kept paper visible along the title strokes until the new line takes over.");
   }
   {
     const row = reviews['aw_NlbKzVyY'].segments.find(r => 'preview' in r && r.preview === '/components/design-direction-branches/');
