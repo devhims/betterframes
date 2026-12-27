@@ -59,13 +59,13 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 102);
     assert.equal(row.motionReview.referencePeakFrame, 102);
-    assert.equal(media['/component-previews/attack-and-decay-caption.mp4'].sha256, '405d06bf6dc4ff81740d4728d77b47998c382fa19bdb47b0f12c57f5fe161a83');
-    assert.equal(media['/component-previews/attack-and-decay-caption.png'].sha256, '0d77f81932bee7e3d17bd6fc144a58804f5271aff3a6676afb8f6a60b1cfb472');
-    assert.equal(row.motionReview.previousMotionGap, 0.541);
+    assert.equal(media['/component-previews/attack-and-decay-caption.mp4'].sha256, 'c2f2e3faff267f3ac5b6ebf032d3b3f0c538adac1a6cb462f97079cc72134965');
+    assert.equal(media['/component-previews/attack-and-decay-caption.png'].sha256, '223c390756ab67f25d5811a4b2e9474cc948297bef1bd57cf24fb48e9209009e');
+    assert.equal(row.motionReview.previousMotionGap, 0.552);
     assert.equal(row.motionReview.comparedFrames, 241);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 241);
-    assert.equal(row.motionReview.revisedMotionGap, 0.552);
+    assert.equal(row.motionReview.revisedMotionGap, 0.547);
     assert.equal(row.note, "Added a drifting wash, corner shadow and horizontal blur on the last four frames.");
   }
 });
@@ -108,16 +108,16 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 134);
     assert.equal(row.motionReview.referencePeakFrame, 134);
-    assert.equal(media['/component-previews/loop-recipe-to-arrangement.mp4'].sha256, 'e699d11515dbfd5e4d784a5416b70b49b2c73e85b55d80c7dcaf8b21af2e5268');
-    assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, '3ea089f55ff6865bbf1f7460c3c2d33531901a12e4fa04c64ec3b94586e17d4c');
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.mp4'].sha256, 'b9f22a53b962190f97b9fc61094d37d589f7e7d61f1e8cbcb157fc887d1a3ccf');
+    assert.equal(media['/component-previews/loop-recipe-to-arrangement.png'].sha256, '116d248c0586b94a69bc7278f0b6dacf1bad522be5631ba833268dc06b96b86f');
     assert.ok(row.motionReview.revisedMotionGap < 0.421);
     assert.ok(row.motionReview.revisedMotionGap < 0.247);
-    assert.equal(row.motionReview.previousMotionGap, 0.227);
+    assert.equal(row.motionReview.previousMotionGap, 0.238);
     assert.equal(row.motionReview.comparedFrames, 678);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 678);
-    assert.equal(row.motionReview.revisedMotionGap, 0.238);
-    assert.equal(row.note, "Feathered the arrangement over the continuous ground and moved the hand clear of the selection.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.229);
+    assert.equal(row.note, "Filled the rack with eight tracks and protected replacement captions across the passing folds.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/transient-envelope-audition/');
@@ -125,14 +125,14 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 243);
     assert.equal(row.motionReview.referencePeakFrame, 250);
-    assert.equal(media['/component-previews/transient-envelope-audition.mp4'].sha256, '6694aacbf4c0709d2d7ac68301ff87290997a3476e71b91871f0f11dfec8a087');
-    assert.equal(media['/component-previews/transient-envelope-audition.png'].sha256, '8b770fb5c24fefa03ce3e8a5b87738c516b288b45b71ec79f8abe21fb3fab84f');
-    assert.equal(row.motionReview.previousMotionGap, 0.545);
+    assert.equal(media['/component-previews/transient-envelope-audition.mp4'].sha256, 'faf8c0fc0c614020a2541c0a6b2172ebf2b755303e24dbb3d6d69740b6bff783');
+    assert.equal(media['/component-previews/transient-envelope-audition.png'].sha256, 'a1593860265edd76f7d6f9ae4aaf369e16819a62e9140876e5446fc0e7c041c6');
+    assert.equal(row.motionReview.previousMotionGap, 0.576);
     assert.equal(row.motionReview.comparedFrames, 251);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 251);
-    assert.equal(row.motionReview.revisedMotionGap, 0.576);
-    assert.equal(row.note, "Raised each active control group, protected trace contrast and softened the exit.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.542);
+    assert.equal(row.note, "Kept the waveform bright, amplified control response and extended the blurred exit.");
   }
   {
     const row = reviews['SOuwuKzgiko'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/chord-scan-piano-roll/');
@@ -140,13 +140,13 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 175);
     assert.equal(row.motionReview.referencePeakFrame, 175);
-    assert.equal(media['/component-previews/chord-scan-piano-roll.mp4'].sha256, '94f7c12c1038dbe19cb1a6c65b5f03e28266b62c28fa0df89dc34f65088065f3');
-    assert.equal(media['/component-previews/chord-scan-piano-roll.png'].sha256, 'a8c997f16271d672c482313162d408c7aebd11a78aa6bde4dc06e81f62969c15');
-    assert.equal(row.motionReview.previousMotionGap, 0.093);
+    assert.equal(media['/component-previews/chord-scan-piano-roll.mp4'].sha256, '7393c1956bd866feb7b9c33878943d7302a5c9e32965978bc64ce6336dedabf3');
+    assert.equal(media['/component-previews/chord-scan-piano-roll.png'].sha256, 'a0d24c6535de1a80a23a613011da291ef08990ff3ffc2e88bf958febdfc3b8f9');
+    assert.equal(row.motionReview.previousMotionGap, 0.113);
     assert.equal(row.motionReview.comparedFrames, 216);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 216);
-    assert.equal(row.motionReview.revisedMotionGap, 0.113);
+    assert.equal(row.motionReview.revisedMotionGap, 0.11);
     assert.equal(row.note, "Timed the badge and headings, expanded the note grid and lit the keys with the editable groups.");
   }
   {
@@ -155,15 +155,15 @@ test('verified previews use the reviewed encodes and film timing for sequencer-c
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 224);
     assert.equal(row.motionReview.referencePeakFrame, 77);
-    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, '5290a5e429f5d9687f4e72ded04fd3ebd1946526484ba73a5599295f4b269bd4');
-    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, '2299d571943e9cf694268ee35c7c54a01e6ca9f37b24cdc05ea947cdf3429a75');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.mp4'].sha256, '073b034ff101409af4812dac5487b48ad82441dbb94021b47ca76f91aca8ecd4');
+    assert.equal(media['/component-previews/remix-to-stem-lanes.png'].sha256, '1e07050ed0113613f3080434123ecb9f0d05768a86bbf001d7ff07022c215e59');
     assert.ok(row.motionReview.revisedMotionGap < 0.302);
     assert.ok(row.motionReview.revisedMotionGap < 0.119);
-    assert.equal(row.motionReview.previousMotionGap, 0.087);
+    assert.equal(row.motionReview.previousMotionGap, 0.09);
     assert.equal(row.motionReview.comparedFrames, 225);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 225);
-    assert.equal(row.motionReview.revisedMotionGap, 0.09);
+    assert.equal(row.motionReview.revisedMotionGap, 0.091);
     assert.equal(row.note, "Separated the dialog heading from the filename and reshaped the corner light.");
   }
 });

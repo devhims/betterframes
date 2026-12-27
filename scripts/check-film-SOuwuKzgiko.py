@@ -131,52 +131,52 @@ if __name__ == '__main__':
   "attack-and-decay-caption": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 21",
       "frames": [
-        0
+        21
       ],
       "rect": [
-        0,
-        0,
+        1800,
+        900,
         120,
         90
       ],
       "target": [
-        155.89
+        31.892
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 160",
+      "name": "Reviewed detail at frame 156",
       "frames": [
-        160
+        156
       ],
       "rect": [
         0,
-        990,
+        900,
         120,
         90
       ],
       "target": [
-        45.028
+        29.969
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 170",
+      "name": "Reviewed detail at frame 224",
       "frames": [
-        170
+        224
       ],
       "rect": [
         0,
-        990,
+        900,
         120,
         90
       ],
       "target": [
-        40.911
+        29.91
       ],
       "tolerance": 1.2
     }
@@ -184,52 +184,52 @@ if __name__ == '__main__':
   "chord-scan-piano-roll": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 48",
+      "name": "Reviewed detail at frame 7",
       "frames": [
-        48
+        7
       ],
       "rect": [
-        720,
-        720,
+        480,
+        990,
         120,
         90
       ],
       "target": [
-        129.161
+        89.171
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 95",
+      "name": "Reviewed detail at frame 73",
       "frames": [
-        95
+        73
       ],
       "rect": [
-        720,
-        720,
+        480,
+        990,
         120,
         90
       ],
       "target": [
-        120.674
+        88.753
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 176",
+      "name": "Reviewed detail at frame 145",
       "frames": [
-        176
+        145
       ],
       "rect": [
-        720,
-        720,
+        480,
+        990,
         120,
         90
       ],
       "target": [
-        143.403
+        88.134
       ],
       "tolerance": 1.2
     }
@@ -290,52 +290,52 @@ if __name__ == '__main__':
   "loop-recipe-to-arrangement": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 221",
       "frames": [
-        0
+        221
       ],
       "rect": [
-        840,
-        450,
+        1080,
+        720,
         120,
         90
       ],
       "target": [
-        139.42
+        122.417
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 378",
+      "name": "Reviewed detail at frame 448",
       "frames": [
-        378
+        448
       ],
       "rect": [
-        120,
-        450,
+        1680,
+        540,
         120,
         90
       ],
       "target": [
-        91.499
+        113.4
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 452",
+      "name": "Reviewed detail at frame 666",
       "frames": [
-        452
+        666
       ],
       "rect": [
-        600,
-        0,
+        1680,
+        540,
         120,
         90
       ],
       "target": [
-        79.774
+        113.71
       ],
       "tolerance": 1.2
     }
@@ -343,26 +343,26 @@ if __name__ == '__main__':
   "remix-to-stem-lanes": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 60",
+      "name": "Reviewed detail at frame 149",
       "frames": [
-        60
+        149
       ],
       "rect": [
-        1200,
-        360,
+        120,
+        720,
         120,
         90
       ],
       "target": [
-        99.076
+        89.267
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 147",
+      "name": "Reviewed detail at frame 224",
       "frames": [
-        147
+        224
       ],
       "rect": [
         0,
@@ -371,24 +371,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        27.549
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 150",
-      "frames": [
-        150
-      ],
-      "rect": [
-        0,
-        990,
-        120,
-        90
-      ],
-      "target": [
-        27.311
+        22.892
       ],
       "tolerance": 1.2
     }
@@ -449,52 +432,52 @@ if __name__ == '__main__':
   "transient-envelope-audition": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 24",
       "frames": [
-        0
+        24
       ],
       "rect": [
-        240,
-        990,
+        1800,
+        900,
         120,
         90
       ],
       "target": [
-        109.997
+        32.16
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 84",
+      "name": "Reviewed detail at frame 158",
       "frames": [
-        84
+        158
       ],
       "rect": [
-        720,
-        180,
+        0,
+        900,
         120,
         90
       ],
       "target": [
-        72.12
+        30.002
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 245",
+      "name": "Reviewed detail at frame 246",
       "frames": [
-        245
+        246
       ],
       "rect": [
         1680,
-        450,
+        540,
         120,
         90
       ],
       "target": [
-        27.751
+        90.786
       ],
       "tolerance": 1.2
     }

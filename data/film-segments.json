@@ -2660,7 +2660,7 @@
         "end": 39.75,
         "name": "Loop Recipe to Arrangement",
         "decision": "Built",
-        "note": "Feathered the arrangement over the continuous ground and moved the hand clear of the selection.",
+        "note": "Filled the rack with eight tracks and protected replacement captions across the passing folds.",
         "preview": "/components/loop-recipe-to-arrangement/",
         "pick": true,
         "editorialUse": "Turn a lesson on selecting a rhythm style into a playable four-lane arrangement",
@@ -2674,8 +2674,8 @@
           "referencePeakFrame": 134,
           "componentPeakFrame": 134,
           "baselineMotionGap": 0.499,
-          "previousMotionGap": 0.227,
-          "revisedMotionGap": 0.238,
+          "previousMotionGap": 0.238,
+          "revisedMotionGap": 0.229,
           "largestMotionGap": 3.1,
           "deliveryFrames": 678
         }
@@ -2693,7 +2693,7 @@
         "end": 45.36666666666667,
         "name": "Transient Envelope Audition",
         "decision": "Built",
-        "note": "Raised each active control group, protected trace contrast and softened the exit.",
+        "note": "Kept the waveform bright, amplified control response and extended the blurred exit.",
         "preview": "/components/transient-envelope-audition/",
         "pick": true,
         "editorialUse": "Teach the difference between raising the initial snap and lengthening the decay of a drum hit",
@@ -2707,9 +2707,9 @@
           "referencePeakFrame": 250,
           "componentPeakFrame": 243,
           "baselineMotionGap": 0.692,
-          "previousMotionGap": 0.545,
-          "revisedMotionGap": 0.576,
-          "largestMotionGap": 7.3,
+          "previousMotionGap": 0.576,
+          "revisedMotionGap": 0.542,
+          "largestMotionGap": 6.4,
           "deliveryFrames": 251
         }
       },
@@ -2731,9 +2731,9 @@
           "referencePeakFrame": 102,
           "componentPeakFrame": 102,
           "baselineMotionGap": 0.693,
-          "previousMotionGap": 0.541,
-          "revisedMotionGap": 0.552,
-          "largestMotionGap": 3.8,
+          "previousMotionGap": 0.552,
+          "revisedMotionGap": 0.547,
+          "largestMotionGap": 3.7,
           "deliveryFrames": 241
         }
       },
@@ -2767,12 +2767,12 @@
           "sourceEndFrame": 3883,
           "comparedFrames": 216,
           "loopFrames": 0,
-          "largestChangeDifferenceFrame": 148,
+          "largestChangeDifferenceFrame": 175,
           "referencePeakFrame": 175,
           "componentPeakFrame": 175,
           "baselineMotionGap": 0.242,
-          "previousMotionGap": 0.093,
-          "revisedMotionGap": 0.113,
+          "previousMotionGap": 0.113,
+          "revisedMotionGap": 0.11,
           "largestMotionGap": 0.5,
           "deliveryFrames": 216
         }
@@ -2804,8 +2804,8 @@
           "referencePeakFrame": 77,
           "componentPeakFrame": 224,
           "baselineMotionGap": 0.356,
-          "previousMotionGap": 0.087,
-          "revisedMotionGap": 0.09,
+          "previousMotionGap": 0.09,
+          "revisedMotionGap": 0.091,
           "largestMotionGap": 1.0,
           "deliveryFrames": 225
         }
