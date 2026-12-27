@@ -12968,28 +12968,28 @@
   "/component-previews/attack-and-decay-caption.mp4": {
     "fps": 60.0,
     "frames": 241,
-    "sha256": "e96603d81776ac010290b8286c8fc133aed6a97e5b86e4ed98f8985b297ef6c7",
-    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.e96603d81776ac010290.mp4"
+    "sha256": "c0fca17f96fe5dd56cab4616307027e135d31143a5fe01f5debad54e6ceae28c",
+    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.c0fca17f96fe5dd56cab.mp4"
   },
   "/component-previews/attack-and-decay-caption.png": {
-    "sha256": "223c390756ab67f25d5811a4b2e9474cc948297bef1bd57cf24fb48e9209009e",
-    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.223c390756ab67f25d58.png"
+    "sha256": "b9cb0c5339bb33c15b34261213401b21d246887432a4657ad57a21f78481851b",
+    "url": "https://media.betterframes.dev/component-previews/attack-and-decay-caption.b9cb0c5339bb33c15b34.png"
   },
   "/component-previews/chord-scan-piano-roll.mp4": {
     "fps": 60.0,
     "frames": 216,
-    "sha256": "3696b390bb6b5b1222b5a79857e3db5e487ff1de585c1e8f37a389a2f62c7128",
-    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.3696b390bb6b5b1222b5.mp4"
+    "sha256": "e09524f0416c3546ce0653721b1b49c9caf82a52cf6f8622de5f4c10f65a2b1d",
+    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.e09524f0416c3546ce06.mp4"
   },
   "/component-previews/chord-scan-piano-roll.png": {
-    "sha256": "0fef1180d5800ffbdf51bc2082914769b9fa8783c27e282dbff82d1c7b360c1e",
-    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.0fef1180d5800ffbdf51.png"
+    "sha256": "e594676efdd7ec9898869ac37400a7bd32327ca0f3a6da5aa71f320a3e4b9e13",
+    "url": "https://media.betterframes.dev/component-previews/chord-scan-piano-roll.e594676efdd7ec989886.png"
   },
   "/component-previews/fluted-light-curtain.mp4": {
     "fps": 60.0,
     "frames": 686,
-    "sha256": "18a251d7975a1ff1f434c73dbe03db1e245e6488a1f86c9b0aea47d0182ef237",
-    "url": "https://media.betterframes.dev/component-previews/fluted-light-curtain.18a251d7975a1ff1f434.mp4"
+    "sha256": "7e1d3cf6256494b989d4d2fe3e9217882c7308bdfd702d8167cc4216836b456f",
+    "url": "https://media.betterframes.dev/component-previews/fluted-light-curtain.7e1d3cf6256494b989d4.mp4"
   },
   "/component-previews/fluted-light-curtain.png": {
     "sha256": "452796f494675c2b80b954a2fd11ece1f23d6723b9424abcce5d921138ef8c56",
@@ -12998,8 +12998,8 @@
   "/component-previews/loop-recipe-to-arrangement.mp4": {
     "fps": 60.0,
     "frames": 678,
-    "sha256": "157dfdabff769f99fe67ad1e3c2bb5c2b3ad20a0b92972580fa27430088e7cac",
-    "url": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.157dfdabff769f99fe67.mp4"
+    "sha256": "5244a4920ff58832010fbacbde389cf4651e3c408231d988d532bba3d8e34f91",
+    "url": "https://media.betterframes.dev/component-previews/loop-recipe-to-arrangement.5244a4920ff58832010f.mp4"
   },
   "/component-previews/loop-recipe-to-arrangement.png": {
     "sha256": "116d248c0586b94a69bc7278f0b6dacf1bad522be5631ba833268dc06b96b86f",
@@ -13008,12 +13008,12 @@
   "/component-previews/remix-to-stem-lanes.mp4": {
     "fps": 60.0,
     "frames": 225,
-    "sha256": "d71d52650fbb355191cafbaab769eda8074e3b6f864d8dea3199e6dab092a39a",
-    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.d71d52650fbb355191ca.mp4"
+    "sha256": "dc37b62925103b4363bea2f6840a54d1b063c0d64d102e01430bb94d7f5a1683",
+    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.dc37b62925103b4363be.mp4"
   },
   "/component-previews/remix-to-stem-lanes.png": {
-    "sha256": "ea423b55cb8811f05cd95df26b227798f04492368ef494dee6a9413d6b1c00eb",
-    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.ea423b55cb8811f05cd9.png"
+    "sha256": "4b943a9ce9c35eb28d6135e6f454f2411c0d35c18431d28e3c0c8656be55a99b",
+    "url": "https://media.betterframes.dev/component-previews/remix-to-stem-lanes.4b943a9ce9c35eb28d61.png"
   },
   "/component-previews/sequencer-character-tiles.mp4": {
     "fps": 60.0,
@@ -13028,11 +13028,11 @@
   "/component-previews/transient-envelope-audition.mp4": {
     "fps": 60.0,
     "frames": 251,
-    "sha256": "fcca36d67f0a501016d813edb93e8c4665f71ece9084d32110c564f89c7d9895",
-    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.fcca36d67f0a501016d8.mp4"
+    "sha256": "5a023162577d0a4653f326588d2018de24c234d53d3cfd38cbb0f974078e6dfa",
+    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.5a023162577d0a4653f3.mp4"
   },
   "/component-previews/transient-envelope-audition.png": {
-    "sha256": "a1593860265edd76f7d6f9ae4aaf369e16819a62e9140876e5446fc0e7c041c6",
-    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.a1593860265edd76f7d6.png"
+    "sha256": "eabe843fa204023ef0b38375a96626fe6bd2d47c0204bed95c69b112771dfc69",
+    "url": "https://media.betterframes.dev/component-previews/transient-envelope-audition.eabe843fa204023ef0b3.png"
   }
 }
