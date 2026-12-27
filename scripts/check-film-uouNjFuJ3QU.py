@@ -131,35 +131,35 @@ if __name__ == '__main__':
   "document-merge-tray": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 38",
+      "name": "Reviewed detail at frame 75",
       "frames": [
-        38
+        75
       ],
       "rect": [
-        1200,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        255.0
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 100",
-      "frames": [
-        100
-      ],
-      "rect": [
-        720,
+        960,
         630,
         120,
         90
       ],
       "target": [
-        248.801
+        223.104
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 81",
+      "frames": [
+        81
+      ],
+      "rect": [
+        1080,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        244.922
       ],
       "tolerance": 1.2
     }
@@ -167,18 +167,52 @@ if __name__ == '__main__':
   "inline-letter-edit": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 119",
+      "name": "Reviewed detail at frame 26",
       "frames": [
-        119
+        26
       ],
       "rect": [
-        1800,
-        450,
+        840,
+        900,
         120,
         90
       ],
       "target": [
-        153.398
+        227.485
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 61",
+      "frames": [
+        61
+      ],
+      "rect": [
+        0,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        233.872
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 149",
+      "frames": [
+        149
+      ],
+      "rect": [
+        1440,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        253.0
       ],
       "tolerance": 1.2
     }
@@ -186,35 +220,35 @@ if __name__ == '__main__':
   "photo-choice-to-exposure": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 36",
+      "name": "Reviewed detail at frame 35",
       "frames": [
-        36
+        35
       ],
       "rect": [
-        960,
-        720,
+        1200,
+        630,
         120,
         90
       ],
       "target": [
-        37.532
+        208.729
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 67",
+      "name": "Reviewed detail at frame 55",
       "frames": [
-        67
+        55
       ],
       "rect": [
-        1080,
-        810,
+        1200,
+        720,
         120,
         90
       ],
       "target": [
-        59.461
+        232.951
       ],
       "tolerance": 1.2
     }
@@ -222,52 +256,18 @@ if __name__ == '__main__':
   "two-pass-poster-revision": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 5",
+      "name": "Reviewed detail at frame 77",
       "frames": [
-        5
-      ],
-      "rect": [
-        840,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        187.289
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 101",
-      "frames": [
-        101
-      ],
-      "rect": [
-        1200,
-        90,
-        120,
-        90
-      ],
-      "target": [
-        57.553
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 208",
-      "frames": [
-        208
+        77
       ],
       "rect": [
         720,
-        0,
+        180,
         120,
         90
       ],
       "target": [
-        192.135
+        198.985
       ],
       "tolerance": 1.2
     }

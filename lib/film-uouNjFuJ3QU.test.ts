@@ -48,15 +48,15 @@ test('verified previews use the reviewed encodes and film timing for photo-choic
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 6);
     assert.equal(row.motionReview.referencePeakFrame, 6);
-    assert.equal(media['/component-previews/photo-choice-to-exposure.mp4'].sha256, 'b5828bbe5ac03f8bda4a17ea6de3fd550890a20e5b419d388ef6ab45934a3087');
-    assert.equal(media['/component-previews/photo-choice-to-exposure.png'].sha256, '0223fa7205632fded49ba2379c5e516e717a88e8807d3cc5d96014c287c77d5b');
+    assert.equal(media['/component-previews/photo-choice-to-exposure.mp4'].sha256, '8d36e2f63ac5aa5c227ef1c6e613ca7bc86a3faca79baf300aace3bdd3949ec4');
+    assert.equal(media['/component-previews/photo-choice-to-exposure.png'].sha256, '9e757a7d14badc99670695f4a51af1370adb5f6684cd4c250a60057254c454f6');
     assert.ok(row.motionReview.revisedMotionGap < 2.425);
-    assert.equal(row.motionReview.previousMotionGap, 2.458);
+    assert.equal(row.motionReview.previousMotionGap, 2.374);
     assert.equal(row.motionReview.comparedFrames, 69);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 69);
-    assert.equal(row.motionReview.revisedMotionGap, 2.374);
-    assert.equal(row.note, "Faded the pointer through the handoff and slid the last request up from below.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.358);
+    assert.equal(row.note, "Held the pointer through selection and brought it back on the exposure knob.");
   }
   {
     const row = reviews['uouNjFuJ3QU'].segments.find(r => 'preview' in r && r.preview === '/components/two-pass-poster-revision/');
@@ -64,45 +64,46 @@ test('verified previews use the reviewed encodes and film timing for photo-choic
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 101);
     assert.equal(row.motionReview.referencePeakFrame, 175);
-    assert.equal(media['/component-previews/two-pass-poster-revision.mp4'].sha256, '849147fa37225f6eee5cc551ee768c49fab917f83084bd20f05baae9b141fbc9');
+    assert.equal(media['/component-previews/two-pass-poster-revision.mp4'].sha256, 'f5d24365299c114eed68fc9fe1de7e2d63b1b086df5cbe08b2b9b2c7af9f27a2');
     assert.equal(media['/component-previews/two-pass-poster-revision.png'].sha256, '3123b3e19c8089772196af7c4f9714e6680137b2f77d1e315cf7f60815633bb5');
     assert.ok(row.motionReview.revisedMotionGap < 1.497);
-    assert.equal(row.motionReview.previousMotionGap, 1.507);
+    assert.equal(row.motionReview.previousMotionGap, 1.297);
     assert.equal(row.motionReview.comparedFrames, 214);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 214);
-    assert.equal(row.motionReview.revisedMotionGap, 1.297);
-    assert.equal(row.note, "Kept the title within the poster, added gallery details and separated the request and confirmation.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.286);
+    assert.equal(row.note, "Allowed the title to grow during revision and adjusted the push into the poster.");
   }
   {
     const row = reviews['uouNjFuJ3QU'].segments.find(r => 'preview' in r && r.preview === '/components/document-merge-tray/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 96);
+    assert.equal(row.motionReview.componentPeakFrame, 98);
     assert.equal(row.motionReview.referencePeakFrame, 84);
-    assert.equal(media['/component-previews/document-merge-tray.mp4'].sha256, 'c66a883a864642635f09424bf7af82e059774c6651ef669e4bbed47209b7383f');
-    assert.equal(media['/component-previews/document-merge-tray.png'].sha256, '98d93ab0e508d814ddfe909e0aec1d1060a7460b6cce84a91d86533419024889');
+    assert.equal(media['/component-previews/document-merge-tray.mp4'].sha256, 'a21cf5b41c02bf693483710e44a802f0635ebbafac8d7ffc164ead04c1d48870');
+    assert.equal(media['/component-previews/document-merge-tray.png'].sha256, 'fa66608807de3278040f80be40c7e3bd167a40ba788a9712fd0f2a438e06bb71');
     assert.ok(row.motionReview.revisedMotionGap < 2.663);
-    assert.equal(row.motionReview.previousMotionGap, 3.109);
+    assert.equal(row.motionReview.previousMotionGap, 1.927);
     assert.equal(row.motionReview.comparedFrames, 114);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 114);
-    assert.equal(row.motionReview.revisedMotionGap, 1.927);
-    assert.equal(row.note, "Pulled back as the page lands, paused on the reordered tray and finished with a smaller move.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.922);
+    assert.equal(row.note, "Lifted the dragged sheet clear of its neighbors and eased the return into the tray.");
   }
   {
     const row = reviews['uouNjFuJ3QU'].segments.find(r => 'preview' in r && r.preview === '/components/inline-letter-edit/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 150);
+    assert.equal(row.motionReview.componentPeakFrame, 118);
     assert.equal(row.motionReview.referencePeakFrame, 117);
-    assert.equal(media['/component-previews/inline-letter-edit.mp4'].sha256, 'bc0e057877e6402cc09c5669f0fa702707385466038a225ea3e09105852e412e');
-    assert.equal(media['/component-previews/inline-letter-edit.png'].sha256, 'f80317e0cb75454a7b013fcf5783d60cd40f929b28eb44c608c2a62402c4f7ea');
-    assert.equal(row.motionReview.previousMotionGap, 2.225);
+    assert.equal(media['/component-previews/inline-letter-edit.mp4'].sha256, '8da7db3c5328b2c26609b3a9aafe59e494f6f1f413e62fcf8e0f98ab8cd92483');
+    assert.equal(media['/component-previews/inline-letter-edit.png'].sha256, '586ee79029d1771ec0f3c64abb03c728d141a67176be023e2aaba0563aaba1d9');
+    assert.ok(row.motionReview.revisedMotionGap < 2.225);
+    assert.equal(row.motionReview.previousMotionGap, 2.244);
     assert.equal(row.motionReview.comparedFrames, 153);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 153);
-    assert.equal(row.motionReview.revisedMotionGap, 2.244);
-    assert.equal(row.note, "Cleared the edit controls before the pullback and kept the packet fanned open.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.978);
+    assert.equal(row.note, "Held the closing title until the pages cleared and gave the fan separate headings.");
   }
 });
