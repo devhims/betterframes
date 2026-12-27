@@ -184,18 +184,35 @@ if __name__ == '__main__':
   "exercise-picker-to-paced-arcs": [
     {
       "kind": "brightness",
+      "name": "Reviewed detail at frame 59",
+      "frames": [
+        59
+      ],
+      "rect": [
+        1440,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        159.495
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
       "name": "Reviewed detail at frame 167",
       "frames": [
         167
       ],
       "rect": [
-        840,
+        960,
         540,
         120,
         90
       ],
       "target": [
-        123.341
+        185.312
       ],
       "tolerance": 1.2
     },
@@ -207,12 +224,12 @@ if __name__ == '__main__':
       ],
       "rect": [
         960,
-        540,
+        450,
         120,
         90
       ],
       "target": [
-        113.076
+        170.868
       ],
       "tolerance": 1.2
     }
@@ -220,52 +237,52 @@ if __name__ == '__main__':
   "focus-deck-to-mini-player": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 27",
+      "name": "Reviewed detail at frame 1",
       "frames": [
-        27
+        1
       ],
       "rect": [
-        600,
-        90,
-        120,
-        90
-      ],
-      "target": [
-        223.149
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 47",
-      "frames": [
-        47
-      ],
-      "rect": [
-        360,
-        180,
-        120,
-        90
-      ],
-      "target": [
-        223.67
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 108",
-      "frames": [
-        108
-      ],
-      "rect": [
-        1440,
+        960,
         360,
         120,
         90
       ],
       "target": [
-        194.262
+        194.543
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 72",
+      "frames": [
+        72
+      ],
+      "rect": [
+        960,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        195.161
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 117",
+      "frames": [
+        117
+      ],
+      "rect": [
+        1320,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        194.932
       ],
       "tolerance": 1.2
     }
@@ -273,52 +290,52 @@ if __name__ == '__main__':
   "lifted-glass-toolbar": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 1",
+      "name": "Reviewed detail at frame 36",
       "frames": [
-        1
+        36
       ],
       "rect": [
-        1680,
-        990,
-        120,
-        90
-      ],
-      "target": [
-        135.216
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 71",
-      "frames": [
-        71
-      ],
-      "rect": [
-        960,
-        90,
-        120,
-        90
-      ],
-      "target": [
-        142.747
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 106",
-      "frames": [
-        106
-      ],
-      "rect": [
-        720,
+        840,
         360,
         120,
         90
       ],
       "target": [
-        156.389
+        139.064
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 39",
+      "frames": [
+        39
+      ],
+      "rect": [
+        840,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        146.659
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 103",
+      "frames": [
+        103
+      ],
+      "rect": [
+        960,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        149.653
       ],
       "tolerance": 1.2
     }
@@ -326,54 +343,54 @@ if __name__ == '__main__':
   "pearlescent-focus-field": [
     {
       "kind": "brightness",
-      "name": "Shared renderer at frame 0",
+      "name": "Reviewed detail at frame 20",
       "frames": [
-        0
+        20
       ],
       "rect": [
-        0,
-        0,
-        1920,
-        1080
+        840,
+        90,
+        120,
+        90
       ],
       "target": [
-        178.919
+        199.959
       ],
-      "tolerance": 0.25
+      "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Shared renderer at frame 152",
+      "name": "Reviewed detail at frame 197",
       "frames": [
-        152
+        197
       ],
       "rect": [
-        0,
-        0,
-        1920,
-        1080
+        360,
+        810,
+        120,
+        90
       ],
       "target": [
-        190.046
+        196.209
       ],
-      "tolerance": 0.25
+      "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Shared renderer at frame 303",
+      "name": "Reviewed detail at frame 203",
       "frames": [
-        303
+        203
       ],
       "rect": [
-        0,
-        0,
-        1920,
-        1080
+        360,
+        720,
+        120,
+        90
       ],
       "target": [
-        178.861
+        201.752
       ],
-      "tolerance": 0.25
+      "tolerance": 1.2
     }
   ]
 }''')

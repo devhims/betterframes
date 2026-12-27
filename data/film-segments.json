@@ -2576,7 +2576,7 @@
         "end": 9.625,
         "name": "Lifted Glass Toolbar",
         "decision": "Built",
-        "note": "Used blue light during the opening and staggered the icons from bottom to top through frame 110.",
+        "note": "Revised the glass projection, icon landing and rim shading. Custom glass can now supply its own light color.",
         "preview": "/components/lifted-glass-toolbar/",
         "editorialUse": "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls",
         "closestMatch": "Perspective Device Tilt",
@@ -2589,9 +2589,9 @@
           "referencePeakFrame": 3,
           "componentPeakFrame": 3,
           "baselineMotionGap": 1.737,
-          "previousMotionGap": 0.58,
-          "revisedMotionGap": 0.571,
-          "largestMotionGap": 11.0,
+          "previousMotionGap": 0.571,
+          "revisedMotionGap": 0.545,
+          "largestMotionGap": 11.1,
           "deliveryFrames": 116
         }
       },
@@ -2607,7 +2607,7 @@
         "end": 19.375,
         "name": "Pearlescent Focus Field",
         "decision": "Built",
-        "note": "Linked the corner lights to the replacement palette.",
+        "note": "Added a moving rim highlight and corrected the angular calculation in the CPU renderer.",
         "preview": "/components/pearlescent-focus-field/",
         "pick": true,
         "editorialUse": "Carry a short conference headline or album panel over a translucent drifting membrane",
@@ -2622,7 +2622,7 @@
           "componentPeakFrame": 16,
           "baselineMotionGap": 0.484,
           "previousMotionGap": 0.112,
-          "revisedMotionGap": 0.112,
+          "revisedMotionGap": 0.107,
           "largestMotionGap": 1.4,
           "deliveryFrames": 304
         }
@@ -2639,7 +2639,7 @@
         "end": 24.25,
         "name": "Focus Deck to Mini Player",
         "decision": "Built",
-        "note": "Reduced the opening orb, strengthened the ripples and added browser controls.",
+        "note": "Adjusted the deck refraction and narrowed the leading edge of the highlight.",
         "preview": "/components/focus-deck-to-mini-player/",
         "editorialUse": "Turn an audio collection into one compact now-playing control",
         "closestMatch": "Stacked Panel Reveal",
@@ -2653,8 +2653,8 @@
           "componentPeakFrame": 68,
           "baselineMotionGap": 0.704,
           "previousMotionGap": 0.327,
-          "revisedMotionGap": 0.327,
-          "largestMotionGap": 2.7,
+          "revisedMotionGap": 0.313,
+          "largestMotionGap": 2.3,
           "deliveryFrames": 118
         }
       },
@@ -2695,7 +2695,7 @@
         "end": 41.958333333333336,
         "name": "Exercise Picker to Paced Arcs",
         "decision": "Built",
-        "note": "Added color to the orb rim, enlarged the first ring and eased the orb back during exhalation.",
+        "note": "Removed the disc behind the breathing cue and gave the glass a layered edge reflection.",
         "preview": "/components/exercise-picker-to-paced-arcs/",
         "pick": true,
         "editorialUse": "Select a workshop activity and cue the two phases of a timed group exercise",
@@ -2709,8 +2709,8 @@
           "referencePeakFrame": 41,
           "componentPeakFrame": 41,
           "baselineMotionGap": 0.708,
-          "previousMotionGap": 0.459,
-          "revisedMotionGap": 0.408,
+          "previousMotionGap": 0.408,
+          "revisedMotionGap": 0.416,
           "largestMotionGap": 2.5,
           "deliveryFrames": 251
         }
