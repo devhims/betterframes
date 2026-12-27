@@ -2553,5 +2553,184 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "XZzaZE_ameI": {
+    "fps": 25,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 1.92,
+        "name": "Opening headline",
+        "decision": "Reuse",
+        "note": "Word-by-Word Headline Reveal can present the introductory text.",
+        "preview": "/components/word-by-word-headline-reveal/"
+      },
+      {
+        "start": 1.92,
+        "end": 3.92,
+        "name": "Handset introduction",
+        "decision": "Reuse",
+        "note": "Perspective Device Tilt covers the portrait product entrance.",
+        "preview": "/components/perspective-device-tilt/"
+      },
+      {
+        "start": 3.92,
+        "end": 5.72,
+        "name": "Simple by default title",
+        "decision": "Reuse",
+        "note": "The static title shares the opening typography."
+      },
+      {
+        "start": 5.72,
+        "end": 10.8,
+        "name": "Wallpaper Rail Through Phone",
+        "decision": "Built",
+        "note": "Narrowed the edge during rotation and kept shortcut icons visible at entry.",
+        "preview": "/components/wallpaper-rail-through-phone/",
+        "pick": true,
+        "editorialUse": "Preview three trail guide themes without losing the live home-screen controls",
+        "closestMatch": "Avatar Accessory Carousel",
+        "motionReview": {
+          "sourceStartFrame": 143,
+          "sourceEndFrame": 269,
+          "comparedFrames": 127,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 15,
+          "referencePeakFrame": 101,
+          "componentPeakFrame": 101,
+          "baselineMotionGap": 4.953,
+          "previousMotionGap": 2.25,
+          "revisedMotionGap": 2.24,
+          "largestMotionGap": 9.7,
+          "deliveryFrames": 127
+        }
+      },
+      {
+        "start": 10.8,
+        "end": 10.88,
+        "name": "Live home screen",
+        "decision": "Skip",
+        "note": "The chosen theme holds briefly before the weather chip is tapped."
+      },
+      {
+        "start": 10.88,
+        "end": 15.08,
+        "name": "Weather Chip to Forecast",
+        "decision": "Built",
+        "note": "Redrew the illustration, moved the ring behind the weather text and reserved more space beside the character.",
+        "preview": "/components/weather-chip-to-forecast/",
+        "editorialUse": "Explain how a trail forecast expands from an unobtrusive weather chip",
+        "closestMatch": "Inline Calendar Popover",
+        "motionReview": {
+          "sourceStartFrame": 272,
+          "sourceEndFrame": 376,
+          "comparedFrames": 105,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 19,
+          "referencePeakFrame": 91,
+          "componentPeakFrame": 91,
+          "baselineMotionGap": 1.897,
+          "previousMotionGap": 0.496,
+          "revisedMotionGap": 0.523,
+          "largestMotionGap": 3.3,
+          "deliveryFrames": 105
+        }
+      },
+      {
+        "start": 15.08,
+        "end": 17.0,
+        "name": "Search title",
+        "decision": "Reuse",
+        "note": "The centered two-line title uses the opening headline treatment."
+      },
+      {
+        "start": 17.0,
+        "end": 28.44,
+        "name": "Floating Answer to Itinerary",
+        "decision": "Built",
+        "note": "Removed the duplicate toolbar and scaled the keyboard with the handset.",
+        "preview": "/components/floating-answer-to-itinerary/",
+        "pick": true,
+        "editorialUse": "Turn a reader’s general question into an ordered visit schedule",
+        "closestMatch": "AI Prompt and Response",
+        "motionReview": {
+          "sourceStartFrame": 425,
+          "sourceEndFrame": 710,
+          "comparedFrames": 286,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 143,
+          "referencePeakFrame": 222,
+          "componentPeakFrame": 222,
+          "baselineMotionGap": 1.673,
+          "previousMotionGap": 0.46,
+          "revisedMotionGap": 0.448,
+          "largestMotionGap": 8.2,
+          "deliveryFrames": 286
+        }
+      },
+      {
+        "start": 28.44,
+        "end": 36.24,
+        "name": "News feed and quick-access directory",
+        "decision": "Reuse",
+        "note": "Desktop Image Gallery and Tool Directory Icon Grid cover the scrolling article previews and shortcut tiles.",
+        "preview": "/components/desktop-image-gallery/"
+      },
+      {
+        "start": 36.24,
+        "end": 37.32,
+        "name": "Tab manager introduction",
+        "decision": "Reuse",
+        "note": "The two-line headline returns before the tab control is pressed."
+      },
+      {
+        "start": 37.32,
+        "end": 41.96,
+        "name": "Tab List, Grid and History",
+        "decision": "Built",
+        "note": "Revised the phone surfaces and the reflected light during the turn.",
+        "preview": "/components/tab-list-grid-and-history/",
+        "pick": true,
+        "editorialUse": "Show how a mobile reference library switches from titles to previews and recovers recent pages",
+        "closestMatch": "Desktop Image Gallery",
+        "motionReview": {
+          "sourceStartFrame": 933,
+          "sourceEndFrame": 1048,
+          "comparedFrames": 116,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 23,
+          "referencePeakFrame": 114,
+          "componentPeakFrame": 114,
+          "baselineMotionGap": 1.717,
+          "previousMotionGap": 0.633,
+          "revisedMotionGap": 0.619,
+          "largestMotionGap": 10.1,
+          "deliveryFrames": 116
+        }
+      },
+      {
+        "start": 41.96,
+        "end": 44.0,
+        "name": "Closing invitation",
+        "decision": "Reuse",
+        "note": "The same centered typography carries the closing copy."
+      },
+      {
+        "start": 44.0,
+        "end": 46.52,
+        "name": "Final phone presentation",
+        "decision": "Reuse",
+        "note": "The wallpaper rail can hold the chosen theme inside its frame."
+      },
+      {
+        "start": 46.52,
+        "end": 49.16,
+        "name": "Download and wordmark",
+        "decision": "Skip",
+        "note": "The closing card uses an Opera-specific lockup and marketplace badge."
+      }
+    ],
+    "objective": "Show mobile users how to move from a personalized browser start screen to useful answers and organized tabs.",
+    "editorialPattern": "Keep the phone fixed while the content changes depth and switches layout."
   }
 }

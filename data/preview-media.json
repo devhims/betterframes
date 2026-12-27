@@ -12964,5 +12964,45 @@
     "frames": 1017,
     "sha256": "6a9cb3204f681ce33e363db70d0e1b17d83c926391d2d551e180266448d41a23",
     "url": "https://media.betterframes.dev/reference-films/v2-skill.6a9cb3204f681ce33e36.mp4"
+  },
+  "/component-previews/floating-answer-to-itinerary.mp4": {
+    "fps": 25.0,
+    "frames": 286,
+    "sha256": "b0a48b4087e0d7bff1388cde0e352a107b15690fb286d1a573d7f7c0c49a8905",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.b0a48b4087e0d7bff138.mp4"
+  },
+  "/component-previews/floating-answer-to-itinerary.png": {
+    "sha256": "d3861a09d6c5eca7a9488fedf62b79666bbf3dc7a9c6355fc3e67be54d407a33",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.d3861a09d6c5eca7a948.png"
+  },
+  "/component-previews/tab-list-grid-and-history.mp4": {
+    "fps": 25.0,
+    "frames": 116,
+    "sha256": "38de1ad7e1bfbf7a2fbe48f40696dc0891ad2cd224d8b6eef9811c1156411d14",
+    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.38de1ad7e1bfbf7a2fbe.mp4"
+  },
+  "/component-previews/tab-list-grid-and-history.png": {
+    "sha256": "572bf4efc822e8642f51e1271ff6a7645bfdfb5d8cfef44df4109445362de8cb",
+    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.572bf4efc822e8642f51.png"
+  },
+  "/component-previews/wallpaper-rail-through-phone.mp4": {
+    "fps": 25.0,
+    "frames": 127,
+    "sha256": "09da0bb2cf7c790167f164434dcfe936b387e2f412152215eb4f88f638732b41",
+    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.09da0bb2cf7c790167f1.mp4"
+  },
+  "/component-previews/wallpaper-rail-through-phone.png": {
+    "sha256": "c485adad513c65678253d21c62efc1c9ee456d0a1a551a2dc162ec53fe88ce3f",
+    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.c485adad513c65678253.png"
+  },
+  "/component-previews/weather-chip-to-forecast.mp4": {
+    "fps": 25.0,
+    "frames": 105,
+    "sha256": "bf10ff0508e26002d0e7fce66ad265cdd4c1c2f9bebdf352f04331a3f9914002",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.bf10ff0508e26002d0e7.mp4"
+  },
+  "/component-previews/weather-chip-to-forecast.png": {
+    "sha256": "c5e75bd022f375bf86e0473af5b770e7529de8991b8cb8e738e555eacbcb2cc2",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.c5e75bd022f375bf86e0.png"
   }
 }
