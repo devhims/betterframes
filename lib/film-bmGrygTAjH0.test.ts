@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 3);
     assert.equal(row.motionReview.referencePeakFrame, 3);
-    assert.equal(media['/component-previews/lifted-glass-toolbar.mp4'].sha256, 'a7bed731f0057d0422fdd36161324198a3c0566797645305483229fbd9e74e79');
-    assert.equal(media['/component-previews/lifted-glass-toolbar.png'].sha256, 'c68bced69efc188175a2fefc270c19ead1eee85a6a30d888c1ca31d620b2e9bb');
-    assert.equal(row.motionReview.previousMotionGap, 0.772);
+    assert.equal(media['/component-previews/lifted-glass-toolbar.mp4'].sha256, '48087c436d518531214eca3a90fc4fe627309a9b9fa23d2bec621fe8f107c10e');
+    assert.equal(media['/component-previews/lifted-glass-toolbar.png'].sha256, '3b771d878faab4c324c28cbc66829afbb8929e092b823dc57e396f2c68ce4fd9');
+    assert.equal(row.motionReview.previousMotionGap, 0.777);
     assert.equal(row.motionReview.comparedFrames, 116);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 116);
-    assert.equal(row.motionReview.revisedMotionGap, 0.777);
-    assert.equal(row.note, "Dropped the icons onto the tray in sequence and tinted its sides with the selected glass color.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.724);
+    assert.equal(row.note, "Grew the disc under the lifted mark and spread out the tool landings.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/pearlescent-focus-field/');
@@ -63,15 +63,15 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 16);
     assert.equal(row.motionReview.referencePeakFrame, 16);
-    assert.equal(media['/component-previews/pearlescent-focus-field.mp4'].sha256, 'c93ad51bb1888956156057bf51227e89c3cb0eced86c6636e7cb24de2bff2cce');
-    assert.equal(media['/component-previews/pearlescent-focus-field.png'].sha256, 'a4a0d16b1325e34ecce06f310d5924257d757dd2b8ada8547509689154b6b864');
+    assert.equal(media['/component-previews/pearlescent-focus-field.mp4'].sha256, '9f1cfb9518246fbc33d8170af329f0f013f95b06974ce0e887293879db53eba7');
+    assert.equal(media['/component-previews/pearlescent-focus-field.png'].sha256, 'eb45eb5c862e1afa0b444b7377cba9b4f569d2d83b20a8f6c279ce8381b58945');
     assert.ok(row.motionReview.revisedMotionGap < 0.416);
-    assert.equal(row.motionReview.previousMotionGap, 0.141);
+    assert.equal(row.motionReview.previousMotionGap, 0.177);
     assert.equal(row.motionReview.comparedFrames, 231);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 304);
-    assert.equal(row.motionReview.revisedMotionGap, 0.177);
-    assert.equal(row.note, "Varied the outline and the width of the rim light and softened the blue at the base.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.199);
+    assert.equal(row.note, "Warmed the left pool of light in the pearlescent field.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/focus-deck-to-mini-player/');
@@ -79,14 +79,14 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 68);
     assert.equal(row.motionReview.referencePeakFrame, 68);
-    assert.equal(media['/component-previews/focus-deck-to-mini-player.mp4'].sha256, 'c58e897c50f153437452aaf69c5d6b51858dbcf0d024f90888cfe6908d567ced');
-    assert.equal(media['/component-previews/focus-deck-to-mini-player.png'].sha256, '79044fb53a653e13809be8d98c3217b79f9d5058ddd4b70e7da6e7a02a836c38');
-    assert.equal(row.motionReview.previousMotionGap, 0.38);
+    assert.equal(media['/component-previews/focus-deck-to-mini-player.mp4'].sha256, '850bbed10bb5a4fdeaf19b26c1caed00c530140b7e87ce87557be5ef7563171c');
+    assert.equal(media['/component-previews/focus-deck-to-mini-player.png'].sha256, '7b9b7bf2f127f9bea0c0b4d010cf817aef0bdc7d3650ea5f38cf87d6a6d3e5ce');
+    assert.equal(row.motionReview.previousMotionGap, 0.398);
     assert.equal(row.motionReview.comparedFrames, 118);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 118);
-    assert.equal(row.motionReview.revisedMotionGap, 0.398);
-    assert.equal(row.note, "Reduced the orb, brought the ripples in sooner and kept the player visible.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.373);
+    assert.equal(row.note, "Restored the player exit, delayed the ripples until frame 86 and adjusted toolbar contrast.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/distributed-ripple-backdrop/');
@@ -111,13 +111,13 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 42);
     assert.equal(row.motionReview.referencePeakFrame, 41);
-    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.mp4'].sha256, 'd8757c18585255e14998236d539acd3fa01d6f1c87c6f03ba10560985c4d5b70');
-    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.png'].sha256, '9f115274748a3251cbbc1f8ab12afcd18da820def99fca76dc9541b5e20ed0b9');
-    assert.equal(row.motionReview.previousMotionGap, 0.522);
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.mp4'].sha256, 'a9a009a4c46633e293c7c629c0aad356bee81f4d19d0c0755404b59c2b5676aa');
+    assert.equal(media['/component-previews/exercise-picker-to-paced-arcs.png'].sha256, 'e9f64d1a6d5d114076b9651bdc1795a1e4c5a21304dd2d5eaff5b581c26fde37');
+    assert.equal(row.motionReview.previousMotionGap, 0.512);
     assert.equal(row.motionReview.comparedFrames, 251);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 251);
-    assert.equal(row.motionReview.revisedMotionGap, 0.512);
-    assert.equal(row.note, "Restored the toolbar close-up, enlarged the breathing arcs and replaced the dark oval with a fine type shadow.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.529);
+    assert.equal(row.note, "Strengthened the blue and reflected colors, held the words longer and separated them from the light.");
   }
 });
