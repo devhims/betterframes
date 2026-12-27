@@ -131,35 +131,35 @@ if __name__ == '__main__':
   "attack-and-decay-caption": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 68",
       "frames": [
-        0
+        68
       ],
       "rect": [
-        1800,
-        900,
+        600,
+        540,
         120,
         90
       ],
       "target": [
-        46.026
+        136.855
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 147",
+      "name": "Reviewed detail at frame 146",
       "frames": [
-        147
+        146
       ],
       "rect": [
-        120,
-        990,
+        240,
+        540,
         120,
         90
       ],
       "target": [
-        44.977
+        126.172
       ],
       "tolerance": 1.2
     },
@@ -170,13 +170,13 @@ if __name__ == '__main__':
         236
       ],
       "rect": [
-        120,
+        240,
         540,
         120,
         90
       ],
       "target": [
-        124.336
+        125.204
       ],
       "tolerance": 1.2
     }
@@ -184,52 +184,52 @@ if __name__ == '__main__':
   "chord-scan-piano-roll": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 65",
       "frames": [
-        0
+        65
       ],
       "rect": [
-        120,
-        990,
+        720,
+        810,
         120,
         90
       ],
       "target": [
-        44.135
+        128.545
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 79",
+      "name": "Reviewed detail at frame 110",
       "frames": [
-        79
+        110
       ],
       "rect": [
-        120,
-        990,
+        720,
+        810,
         120,
         90
       ],
       "target": [
-        43.76
+        128.558
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 155",
+      "name": "Reviewed detail at frame 210",
       "frames": [
-        155
+        210
       ],
       "rect": [
-        120,
-        990,
+        720,
+        810,
         120,
         90
       ],
       "target": [
-        42.627
+        127.803
       ],
       "tolerance": 1.2
     }
@@ -256,88 +256,105 @@ if __name__ == '__main__':
   "loop-recipe-to-arrangement": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 220",
+      "name": "Reviewed detail at frame 438",
       "frames": [
-        220
+        438
       ],
       "rect": [
         1080,
-        810,
+        630,
         120,
         90
       ],
       "target": [
-        119.073
+        95.986
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 372",
+      "name": "Reviewed detail at frame 675",
       "frames": [
-        372
+        675
       ],
       "rect": [
-        120,
-        450,
+        1080,
+        720,
         120,
         90
       ],
       "target": [
-        89.75
+        105.022
       ],
       "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Track controls",
+      "frames": [
+        438
+      ],
+      "rect": [
+        1095,
+        630,
+        15,
+        15
+      ],
+      "tolerance": 2,
+      "target": [
+        120.636
+      ]
     }
   ],
   "remix-to-stem-lanes": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 17",
+      "name": "Reviewed detail at frame 60",
       "frames": [
-        17
+        60
       ],
       "rect": [
-        600,
-        450,
+        1200,
+        360,
         120,
         90
       ],
       "target": [
-        137.055
+        93.336
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 148",
+      "name": "Reviewed detail at frame 75",
       "frames": [
-        148
+        75
       ],
       "rect": [
-        0,
-        720,
+        1320,
+        360,
         120,
         90
       ],
       "target": [
-        99.29
+        91.978
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 150",
+      "name": "Reviewed detail at frame 181",
       "frames": [
-        150
+        181
       ],
       "rect": [
-        0,
-        720,
+        1440,
+        540,
         120,
         90
       ],
       "target": [
-        98.841
+        43.076
       ],
       "tolerance": 1.2
     }
@@ -398,54 +415,71 @@ if __name__ == '__main__':
   "transient-envelope-audition": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Reviewed detail at frame 3",
       "frames": [
-        0
+        3
       ],
       "rect": [
-        1800,
-        900,
+        1080,
+        630,
         120,
         90
       ],
       "target": [
-        45.627
+        59.667
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 150",
+      "name": "Reviewed detail at frame 107",
       "frames": [
-        150
+        107
       ],
       "rect": [
-        120,
-        990,
+        1440,
+        630,
         120,
         90
       ],
       "target": [
-        45.053
+        59.477
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 242",
+      "name": "Reviewed detail at frame 228",
       "frames": [
-        242
+        228
       ],
       "rect": [
-        480,
-        450,
+        1440,
+        630,
         120,
         90
       ],
       "target": [
-        85.33
+        68.332
       ],
       "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Dial rim",
+      "frames": [
+        107
+      ],
+      "rect": [
+        1566,
+        684,
+        15,
+        15
+      ],
+      "tolerance": 2,
+      "target": [
+        52.077
+      ]
     }
   ]
 }''')
