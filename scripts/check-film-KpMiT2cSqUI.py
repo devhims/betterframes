@@ -131,35 +131,52 @@ if __name__ == '__main__':
   "checkout-recommendation-insert": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 26",
+      "name": "Reviewed detail at frame 27",
       "frames": [
-        26
+        27
       ],
       "rect": [
-        1320,
-        450,
+        1680,
+        810,
         120,
         90
       ],
       "target": [
-        171.537
+        85.833
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 32",
+      "name": "Reviewed detail at frame 62",
       "frames": [
-        32
+        62
       ],
       "rect": [
-        1560,
-        630,
+        1680,
+        900,
         120,
         90
       ],
       "target": [
-        231.113
+        250.194
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 69",
+      "frames": [
+        69
+      ],
+      "rect": [
+        1680,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        245.429
       ],
       "tolerance": 1.2
     }
@@ -225,13 +242,13 @@ if __name__ == '__main__':
         3
       ],
       "rect": [
-        960,
+        1080,
         270,
         120,
         90
       ],
       "target": [
-        176.147
+        180.017
       ],
       "tolerance": 1.2
     },
@@ -242,13 +259,13 @@ if __name__ == '__main__':
         15
       ],
       "rect": [
-        960,
+        1080,
         270,
         120,
         90
       ],
       "target": [
-        176.147
+        180.017
       ],
       "tolerance": 1.2
     },
@@ -259,13 +276,13 @@ if __name__ == '__main__':
         30
       ],
       "rect": [
-        960,
+        1080,
         270,
         120,
         90
       ],
       "target": [
-        176.147
+        180.017
       ],
       "tolerance": 1.2
     }
@@ -273,52 +290,52 @@ if __name__ == '__main__':
   "widget-sketch-to-live-meter": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 36",
+      "name": "Reviewed detail at frame 52",
       "frames": [
-        36
+        52
+      ],
+      "rect": [
+        1080,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        189.779
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 53",
+      "frames": [
+        53
+      ],
+      "rect": [
+        1080,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        189.778
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 142",
+      "frames": [
+        142
       ],
       "rect": [
         720,
-        450,
+        270,
         120,
         90
       ],
       "target": [
-        250.972
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 105",
-      "frames": [
-        105
-      ],
-      "rect": [
-        840,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        43.321
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 106",
-      "frames": [
-        106
-      ],
-      "rect": [
-        840,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        43.321
+        252.722
       ],
       "tolerance": 1.2
     }

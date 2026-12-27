@@ -12968,12 +12968,12 @@
   "/component-previews/checkout-recommendation-insert.mp4": {
     "fps": 25.0,
     "frames": 94,
-    "sha256": "fd78a67f70fa5112edb74e335803de4100b519cb1e524c0e0de95236c3e1cd44",
-    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.fd78a67f70fa5112edb7.mp4"
+    "sha256": "3cfa8dc1c44e4be90b6d1e637bcf6b657b048ceaec237ab635f66a4ffe9634c1",
+    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.3cfa8dc1c44e4be90b6d.mp4"
   },
   "/component-previews/checkout-recommendation-insert.png": {
-    "sha256": "98a55c759ee045e79aef83fcd20b8e069fe98a42e9e34cb3f2de3de752838d6d",
-    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.98a55c759ee045e79aef.png"
+    "sha256": "4ffe3eb24fd37c31c02c5aa6777f1d053ccf9e99188c5adee265b470b47eb493",
+    "url": "https://media.betterframes.dev/component-previews/checkout-recommendation-insert.4ffe3eb24fd37c31c02c.png"
   },
   "/component-previews/inverting-editor-choice.mp4": {
     "fps": 25.0,
@@ -12988,21 +12988,21 @@
   "/component-previews/publish-product-to-storefront.mp4": {
     "fps": 25.0,
     "frames": 44,
-    "sha256": "1f4644ab262db6760abced2615271c04b18691b4d4ed7f45508c41a1b711e5de",
-    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.1f4644ab262db6760abc.mp4"
+    "sha256": "cfebf36b3ebced6bbfc1ba63ce3d53291cdbc5a6b11a27efc9d5638aed73666a",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.cfebf36b3ebced6bbfc1.mp4"
   },
   "/component-previews/publish-product-to-storefront.png": {
-    "sha256": "33d8b43e8dfdfb97e3cda95576ee565922b8660b72bf419f0905931195110934",
-    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.33d8b43e8dfdfb97e3cd.png"
+    "sha256": "927542d44b21b47ce8c2468e933527eb20e2f2f0818ffc552081b5c3187e1290",
+    "url": "https://media.betterframes.dev/component-previews/publish-product-to-storefront.927542d44b21b47ce8c2.png"
   },
   "/component-previews/widget-sketch-to-live-meter.mp4": {
     "fps": 25.0,
     "frames": 158,
-    "sha256": "d8b8820098436344eeeea2760ab70cd68809d1c025cbe2b729a51a2f47be5bd3",
-    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.d8b8820098436344eeee.mp4"
+    "sha256": "f9affc8cda75644be86aafa6c7aeae198fd6af9128f0aa405a72afa800dc30c8",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.f9affc8cda75644be86a.mp4"
   },
   "/component-previews/widget-sketch-to-live-meter.png": {
-    "sha256": "f1dd26c9d81f9c41712d7ee06dc9c353af3d024c3f5a85eef6e7d031f7726eef",
-    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.f1dd26c9d81f9c41712d.png"
+    "sha256": "f6a6d38a7939b6381779db120e53b6432ae121356ad6eadcd0747e37660fa0bc",
+    "url": "https://media.betterframes.dev/component-previews/widget-sketch-to-live-meter.f6a6d38a7939b6381779.png"
   }
 }
