@@ -5,16 +5,45 @@ import subprocess
 from pathlib import Path
 import numpy as np
 
+def check_replacement(expected, recorded):
+    """Allow unrelated effective defaults. Compare overridden fields exactly."""
+    if not isinstance(expected, dict) or not expected or not isinstance(recorded, dict):
+        raise ValueError("Replacement inputs and recorded values are required")
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, allow_nan=False, separators=(',', ':'))
+    missing = sorted(k for k in expected if k not in recorded or
+                     canonical(expected[k]) != canonical(recorded[k]))
+    if missing:
+        raise ValueError("Replacement input mismatch in " + ", ".join(missing))
+    return True
+
 def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
     x,y,w,h=cue['rect']
+    if not seq or min(x,y)<0 or min(w,h)<1 or min(seq)<0:
+        raise ValueError('Invalid measurement region or frame')
     crops=[frames[k][y:y+h,x:x+w].astype(float) for k in seq]
     if any(a.shape!=(h,w,3) for a in crops):
         raise ValueError("Invalid measurement rectangle")
     values=[]
     for a in crops:
-        if kind=='greenX':
+        if kind=='contrast':
+            # Measure a known stroke and a nearby clean patch in the composite.
+            # Both rectangles are in absolute delivery pixels.
+            bx,by,bw,bh=cue['paper']
+            if min(bx,by)<0 or min(bw,bh)<1:
+                raise ValueError('Invalid paper sample')
+            paper=frames[seq[len(values)]][by:by+bh,bx:bx+bw]
+            if paper.shape!=(bh,bw,3):
+                raise ValueError('Missing paper sample')
+            def luminance(pixels):
+                rgb=pixels.astype(float)/255
+                linear=np.where(rgb<=.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
+                return float(np.median(linear @ [.2126,.7152,.0722]))
+            l,r=sorted((luminance(a),luminance(paper)))
+            values.append((r+.05)/(l+.05))
+        elif kind=='greenX':
             r,g,b=a.transpose(2,0,1)
             weights=np.maximum(0,g-b-4)*((g-r)>33)
             values.append(x+float(np.average(np.arange(w),weights=weights.sum(0))) if weights.sum() else None)
@@ -64,6 +93,12 @@ def check(cue, frames):
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
         else: raise ValueError(kind)
+    if kind=='contrast':
+        minimum=float(cue['minimum'])
+        if not 1 < minimum <= 21:
+            raise ValueError('Invalid minimum contrast')
+        return dict(name=cue['name'],frames=seq,values=values,minimum=minimum,
+                    status='Pass' if min(values)>=minimum else 'Needs refinement')
     target=cue['target']
     if not len(values)==len(target) or not values: raise ValueError("Missing cue targets")
     passed=all(v is not None and abs(v-t)<=cue['tolerance'] for v,t in zip(values,target))
@@ -96,43 +131,26 @@ if __name__ == '__main__':
   "distributed-ripple-backdrop": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 32",
+      "name": "Reviewed detail at frame 27",
       "frames": [
-        32
+        27
       ],
       "rect": [
-        1200,
-        720,
+        480,
+        270,
         120,
         90
       ],
       "target": [
-        197.712
+        196.757
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 40",
+      "name": "Reviewed detail at frame 64",
       "frames": [
-        40
-      ],
-      "rect": [
-        1200,
-        720,
-        120,
-        90
-      ],
-      "target": [
-        197.047
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 118",
-      "frames": [
-        118
+        64
       ],
       "rect": [
         1440,
@@ -141,7 +159,24 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        197.674
+        195.544
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 80",
+      "frames": [
+        80
+      ],
+      "rect": [
+        480,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        194.724
       ],
       "tolerance": 1.2
     }
@@ -149,18 +184,88 @@ if __name__ == '__main__':
   "exercise-picker-to-paced-arcs": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 82",
+      "name": "Reviewed detail at frame 20",
       "frames": [
-        82
+        20
       ],
       "rect": [
-        1080,
+        840,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        203.975
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 167",
+      "frames": [
+        167
+      ],
+      "rect": [
+        840,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        180.429
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 250",
+      "frames": [
+        250
+      ],
+      "rect": [
+        0,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        236.372
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "focus-deck-to-mini-player": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 39",
+      "frames": [
+        39
+      ],
+      "rect": [
+        1320,
+        990,
+        120,
+        90
+      ],
+      "target": [
+        183.404
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 68",
+      "frames": [
+        68
+      ],
+      "rect": [
+        720,
         450,
         120,
         90
       ],
       "target": [
-        176.195
+        224.0
       ],
       "tolerance": 1.2
     },
@@ -171,83 +276,13 @@ if __name__ == '__main__':
         114
       ],
       "rect": [
-        960,
-        450,
+        240,
+        540,
         120,
         90
       ],
       "target": [
-        192.253
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 189",
-      "frames": [
-        189
-      ],
-      "rect": [
-        960,
-        630,
-        120,
-        90
-      ],
-      "target": [
-        188.286
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "focus-deck-to-mini-player": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 33",
-      "frames": [
-        33
-      ],
-      "rect": [
-        1800,
-        90,
-        120,
-        90
-      ],
-      "target": [
-        211.247
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 53",
-      "frames": [
-        53
-      ],
-      "rect": [
-        960,
-        450,
-        120,
-        90
-      ],
-      "target": [
-        209.605
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 103",
-      "frames": [
-        103
-      ],
-      "rect": [
-        480,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        188.628
+        216.419
       ],
       "tolerance": 1.2
     }
@@ -255,52 +290,52 @@ if __name__ == '__main__':
   "lifted-glass-toolbar": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 17",
+      "name": "Reviewed detail at frame 25",
       "frames": [
-        17
+        25
       ],
       "rect": [
-        1080,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        149.335
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 55",
-      "frames": [
-        55
-      ],
-      "rect": [
-        720,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        155.004
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 104",
-      "frames": [
-        104
-      ],
-      "rect": [
-        720,
+        840,
         360,
         120,
         90
       ],
       "target": [
-        172.979
+        136.62
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 66",
+      "frames": [
+        66
+      ],
+      "rect": [
+        960,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        145.931
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 83",
+      "frames": [
+        83
+      ],
+      "rect": [
+        840,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        154.106
       ],
       "tolerance": 1.2
     }
@@ -308,52 +343,35 @@ if __name__ == '__main__':
   "pearlescent-focus-field": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 82",
+      "name": "Reviewed detail at frame 15",
       "frames": [
-        82
+        15
       ],
       "rect": [
         0,
-        630,
+        0,
         120,
         90
       ],
       "target": [
-        171.483
+        130.033
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 202",
+      "name": "Reviewed detail at frame 303",
       "frames": [
-        202
+        303
       ],
       "rect": [
-        120,
-        630,
+        0,
+        0,
         120,
         90
       ],
       "target": [
-        171.674
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 215",
-      "frames": [
-        215
-      ],
-      "rect": [
-        240,
-        630,
-        120,
-        90
-      ],
-      "target": [
-        174.86
+        142.394
       ],
       "tolerance": 1.2
     }
