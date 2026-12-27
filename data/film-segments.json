@@ -2576,7 +2576,7 @@
         "end": 9.625,
         "name": "Lifted Glass Toolbar",
         "decision": "Built",
-        "note": "Separated the blue light from the icon color and adjusted the disc lift and landings.",
+        "note": "Used blue light during the opening and staggered the icons from bottom to top through frame 110.",
         "preview": "/components/lifted-glass-toolbar/",
         "editorialUse": "Show an active tool lifting out of a desk-like glass surface before revealing its neighboring controls",
         "closestMatch": "Perspective Device Tilt",
@@ -2589,8 +2589,8 @@
           "referencePeakFrame": 3,
           "componentPeakFrame": 3,
           "baselineMotionGap": 1.737,
-          "previousMotionGap": 0.747,
-          "revisedMotionGap": 0.58,
+          "previousMotionGap": 0.58,
+          "revisedMotionGap": 0.571,
           "largestMotionGap": 11.0,
           "deliveryFrames": 116
         }

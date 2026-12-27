@@ -273,52 +273,52 @@ if __name__ == '__main__':
   "lifted-glass-toolbar": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 2",
+      "name": "Reviewed detail at frame 1",
       "frames": [
-        2
+        1
       ],
       "rect": [
-        1800,
+        1680,
         990,
         120,
         90
       ],
       "target": [
-        121.433
+        135.216
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 46",
+      "name": "Reviewed detail at frame 71",
       "frames": [
-        46
+        71
       ],
       "rect": [
-        840,
-        450,
+        960,
+        90,
         120,
         90
       ],
       "target": [
-        147.154
+        142.747
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 83",
+      "name": "Reviewed detail at frame 106",
       "frames": [
-        83
+        106
       ],
       "rect": [
-        840,
+        720,
         360,
         120,
         90
       ],
       "target": [
-        151.721
+        156.389
       ],
       "tolerance": 1.2
     }

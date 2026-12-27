@@ -48,15 +48,15 @@ test('verified previews use the reviewed encodes and film timing for lifted-glas
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 3);
     assert.equal(row.motionReview.referencePeakFrame, 3);
-    assert.equal(media['/component-previews/lifted-glass-toolbar.mp4'].sha256, 'ab5fa3edd713a253d7b4c416e391f4be1546c54d51fdf5621ffaa9563ecdd7e4');
+    assert.equal(media['/component-previews/lifted-glass-toolbar.mp4'].sha256, 'ce5a29ae0e727f25c074804c78405fb7907f57867e18ed39c3028892b610c88a');
     assert.equal(media['/component-previews/lifted-glass-toolbar.png'].sha256, 'cf7b37817c9fd501a59ab60ab6c9af74ebb92cf942dcef3632c018ca334cee67');
     assert.ok(row.motionReview.revisedMotionGap < 0.724);
-    assert.equal(row.motionReview.previousMotionGap, 0.747);
+    assert.equal(row.motionReview.previousMotionGap, 0.58);
     assert.equal(row.motionReview.comparedFrames, 116);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 116);
-    assert.equal(row.motionReview.revisedMotionGap, 0.58);
-    assert.equal(row.note, "Separated the blue light from the icon color and adjusted the disc lift and landings.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.571);
+    assert.equal(row.note, "Used blue light during the opening and staggered the icons from bottom to top through frame 110.");
   }
   {
     const row = reviews['bmGrygTAjH0'].segments.find(r => 'preview' in r && r.preview === '/components/pearlescent-focus-field/');
