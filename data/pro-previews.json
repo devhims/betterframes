@@ -14873,7 +14873,7 @@
     "name": "Commented Image Replacement",
     "type": "Design revision",
     "category": "Product UI & Devices",
-    "description": "A comment selects one photograph on a layout. A short revision request and a progress strip precede the new image, while the adjacent title and event details stay anchored.",
+    "description": "A comment selects one photograph on a layout. A short revision request and a downward wipe introduce the new image, while the adjacent title and event details stay anchored.",
     "tags": [
       "image replacement",
       "design review",

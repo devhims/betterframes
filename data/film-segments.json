@@ -2584,9 +2584,9 @@
           "referencePeakFrame": 163,
           "componentPeakFrame": 158,
           "baselineMotionGap": 3.247,
-          "previousMotionGap": 2.766,
-          "revisedMotionGap": 2.762,
-          "largestMotionGap": 31.6,
+          "previousMotionGap": 2.762,
+          "revisedMotionGap": 2.753,
+          "largestMotionGap": 32.1,
           "deliveryFrames": 426
         }
       },
@@ -2603,7 +2603,7 @@
         "end": 26.666666666666668,
         "name": "Request to Prototype Controls",
         "decision": "Built",
-        "note": "Slid in the complete panel and coupled the globe, light and marker sizes to the controls.",
+        "note": "Retained a readable sent request, slid in the full control panel and linked the sliders to the globe.",
         "preview": "/components/request-to-prototype-controls/",
         "editorialUse": "Show that adding a route-density control changes the rendered network",
         "closestMatch": "Live Hue Picker",
@@ -2616,9 +2616,9 @@
           "referencePeakFrame": 173,
           "componentPeakFrame": 173,
           "baselineMotionGap": 4.755,
-          "previousMotionGap": 3.58,
-          "revisedMotionGap": 3.52,
-          "largestMotionGap": 36.4,
+          "previousMotionGap": 3.52,
+          "revisedMotionGap": 3.518,
+          "largestMotionGap": 38.9,
           "deliveryFrames": 307
         }
       },
@@ -2635,7 +2635,7 @@
         "end": 45.916666666666664,
         "name": "Comment to Theme Toggle",
         "decision": "Built",
-        "note": "Brought the pointer to Send, separated the comment from the controls and animated the clock.",
+        "note": "Moved the pointer from Send to the night switch, with a separate press and a hard cut after the update.",
         "preview": "/components/comment-to-theme-toggle/",
         "pick": true,
         "editorialUse": "Demonstrate a designer requesting an evening setting and then applying it",
@@ -2649,8 +2649,8 @@
           "referencePeakFrame": 170,
           "componentPeakFrame": 170,
           "baselineMotionGap": 3.849,
-          "previousMotionGap": 2.762,
-          "revisedMotionGap": 2.759,
+          "previousMotionGap": 2.759,
+          "revisedMotionGap": 2.743,
           "largestMotionGap": 19.6,
           "deliveryFrames": 196
         }
@@ -2668,7 +2668,7 @@
         "end": 52.916666666666664,
         "name": "Commented Image Replacement",
         "decision": "Built",
-        "note": "Wiped the new image downwards, kept the heading in view and moved the progress strip below the comment.",
+        "note": "Wiped the new picture downwards, kept the heading visible and removed the progress strip.",
         "preview": "/components/commented-image-replacement/",
         "pick": true,
         "editorialUse": "Direct an editor to replace a single photograph on an event invitation",
@@ -2682,8 +2682,8 @@
           "referencePeakFrame": 129,
           "componentPeakFrame": 62,
           "baselineMotionGap": 6.961,
-          "previousMotionGap": 5.206,
-          "revisedMotionGap": 4.731,
+          "previousMotionGap": 4.731,
+          "revisedMotionGap": 4.717,
           "largestMotionGap": 27.6,
           "deliveryFrames": 134
         }
@@ -2701,7 +2701,7 @@
         "end": 64.375,
         "name": "Commented Bar to Line Chart",
         "decision": "Built",
-        "note": "Grew bars on entry and timed the curve and its values to the left-to-right wipe.",
+        "note": "Grew the bars, delayed the values until each bar clears and folded the empty comment vertically.",
         "preview": "/components/commented-bar-to-line-chart/",
         "pick": true,
         "editorialUse": "Change a performance chart into a trend without losing any signed data values",
@@ -2715,9 +2715,9 @@
           "referencePeakFrame": 48,
           "componentPeakFrame": 48,
           "baselineMotionGap": 5.843,
-          "previousMotionGap": 4.3,
-          "revisedMotionGap": 4.13,
-          "largestMotionGap": 40.1,
+          "previousMotionGap": 4.13,
+          "revisedMotionGap": 4.022,
+          "largestMotionGap": 36.9,
           "deliveryFrames": 129
         }
       },
@@ -2739,9 +2739,9 @@
           "referencePeakFrame": 108,
           "componentPeakFrame": 108,
           "baselineMotionGap": 7.182,
-          "previousMotionGap": 1.627,
-          "revisedMotionGap": 1.651,
-          "largestMotionGap": 12.9,
+          "previousMotionGap": 1.651,
+          "revisedMotionGap": 1.682,
+          "largestMotionGap": 13.8,
           "deliveryFrames": 141
         }
       },

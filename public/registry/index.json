@@ -33485,10 +33485,10 @@
       "fps": 24,
       "frames": 426,
       "posterFrame": 147,
-      "poster": "https://media.betterframes.dev/component-previews/city-route-globe.13e96dec50fc4e287ce5.png",
+      "poster": "https://media.betterframes.dev/component-previews/city-route-globe.841b80dc3e5c37522d91.png",
       "preview": "/components/city-route-globe/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/city-route-globe.8eda07e3ac75882693a4.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/city-route-globe.6c4a6df63c71b65e8b23.mp4",
       "useCases": [
         "Map a touring exhibition’s city pairs behind an opening title"
       ]
@@ -33551,10 +33551,10 @@
       "fps": 24,
       "frames": 196,
       "posterFrame": 178,
-      "poster": "https://media.betterframes.dev/component-previews/comment-to-theme-toggle.1a5c50eb1cf810a2f0a3.png",
+      "poster": "https://media.betterframes.dev/component-previews/comment-to-theme-toggle.da1bb84dc7b8fa31df74.png",
       "preview": "/components/comment-to-theme-toggle/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/comment-to-theme-toggle.d299ac96c1da7e8e7920.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/comment-to-theme-toggle.b9d40ad80fdfeb42a651.mp4",
       "useCases": [
         "Demonstrate a designer requesting an evening setting and then applying it"
       ]
@@ -33620,7 +33620,7 @@
       "poster": "https://media.betterframes.dev/component-previews/commented-bar-to-line-chart.ffacf075b3d2686faf49.png",
       "preview": "/components/commented-bar-to-line-chart/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/commented-bar-to-line-chart.5bde01e8bab664714a71.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/commented-bar-to-line-chart.d4936fdbeee0ebbfac11.mp4",
       "useCases": [
         "Change a performance chart into a trend without losing any signed data values"
       ]
@@ -33630,7 +33630,7 @@
       "name": "Commented Image Replacement",
       "type": "Design revision",
       "category": "Product UI & Devices",
-      "description": "A comment selects one photograph on a layout. A short revision request and a progress strip precede the new image, while the adjacent title and event details stay anchored.",
+      "description": "A comment selects one photograph on a layout. A short revision request and a downward wipe introduce the new image, while the adjacent title and event details stay anchored.",
       "tags": [
         "image replacement",
         "design review",
@@ -33687,7 +33687,7 @@
       "poster": "https://media.betterframes.dev/component-previews/commented-image-replacement.fa7a2cbfe93a4e31c1f9.png",
       "preview": "/components/commented-image-replacement/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/commented-image-replacement.6a5d1f77371adff76e7e.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/commented-image-replacement.8c8029c8396ee88b6c76.mp4",
       "useCases": [
         "Direct an editor to replace a single photograph on an event invitation"
       ]
@@ -33750,10 +33750,10 @@
       "fps": 24,
       "frames": 141,
       "posterFrame": 116,
-      "poster": "https://media.betterframes.dev/component-previews/export-format-to-handoff.5ee7b66f2f4db5c46d44.png",
+      "poster": "https://media.betterframes.dev/component-previews/export-format-to-handoff.3f4d5c39bbc2ec2ac8a5.png",
       "preview": "/components/export-format-to-handoff/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/export-format-to-handoff.dc0461f8f0cc19abe0b8.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/export-format-to-handoff.cbd06cbd4eda1fd4acc2.mp4",
       "useCases": [
         "Explain how a team hands its approved design to a developer"
       ]
@@ -33816,10 +33816,10 @@
       "fps": 24,
       "frames": 307,
       "posterFrame": 232,
-      "poster": "https://media.betterframes.dev/component-previews/request-to-prototype-controls.ed9b7bf9cc1958de145d.png",
+      "poster": "https://media.betterframes.dev/component-previews/request-to-prototype-controls.dbea97519c059afe95bf.png",
       "preview": "/components/request-to-prototype-controls/",
       "tier": "pro",
-      "clip": "https://media.betterframes.dev/component-previews/request-to-prototype-controls.5afa89dea07311af16bd.mp4",
+      "clip": "https://media.betterframes.dev/component-previews/request-to-prototype-controls.acff23735d47bbb2779f.mp4",
       "useCases": [
         "Show that adding a route-density control changes the rendered network"
       ]
