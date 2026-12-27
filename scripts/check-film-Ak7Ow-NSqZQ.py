@@ -131,52 +131,52 @@ if __name__ == '__main__':
   "defocused-color-pools": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 78",
+      "name": "Reviewed detail at frame 107",
       "frames": [
-        78
+        107
       ],
       "rect": [
-        960,
+        240,
         0,
         120,
         90
       ],
       "target": [
-        118.625
+        104.055
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 247",
+      "name": "Reviewed detail at frame 124",
       "frames": [
-        247
+        124
       ],
       "rect": [
-        600,
-        630,
+        360,
+        90,
         120,
         90
       ],
       "target": [
-        90.513
+        57.995
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 252",
+      "name": "Reviewed detail at frame 297",
       "frames": [
-        252
+        297
       ],
       "rect": [
-        600,
-        630,
+        1560,
+        990,
         120,
         90
       ],
       "target": [
-        99.991
+        84.893
       ],
       "tolerance": 1.2
     }
@@ -189,52 +189,33 @@ if __name__ == '__main__':
         0
       ],
       "rect": [
-        1320,
-        630,
+        1800,
+        990,
         120,
         90
       ],
       "target": [
-        170.062
+        240.165
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 24",
+      "name": "Reviewed detail at frame 21",
       "frames": [
-        24
+        21
       ],
       "rect": [
-        840,
-        630,
+        720,
+        270,
         120,
         90
       ],
       "target": [
-        232.465
+        194.733
       ],
       "tolerance": 1.2
     },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 47",
-      "frames": [
-        47
-      ],
-      "rect": [
-        840,
-        630,
-        120,
-        90
-      ],
-      "target": [
-        232.515
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "proof-strip-to-revision": [
     {
       "kind": "brightness",
       "name": "Reviewed detail at frame 41",
@@ -242,30 +223,49 @@ if __name__ == '__main__':
         41
       ],
       "rect": [
-        360,
-        540,
+        240,
+        450,
         120,
         90
       ],
       "target": [
-        50.942
+        222.005
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "proof-strip-to-revision": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 35",
+      "frames": [
+        35
+      ],
+      "rect": [
+        1560,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        240.48
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 112",
+      "name": "Reviewed detail at frame 60",
       "frames": [
-        112
+        60
       ],
       "rect": [
-        240,
-        630,
+        840,
+        720,
         120,
         90
       ],
       "target": [
-        241.919
+        238.65
       ],
       "tolerance": 1.2
     },
@@ -276,13 +276,13 @@ if __name__ == '__main__':
         150
       ],
       "rect": [
-        840,
-        630,
+        360,
+        90,
         120,
         90
       ],
       "target": [
-        53.33
+        245.853
       ],
       "tolerance": 1.2
     }
@@ -290,26 +290,26 @@ if __name__ == '__main__':
   "three-canvas-edit-inspector": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 10",
+      "name": "Reviewed detail at frame 1",
       "frames": [
-        10
+        1
       ],
       "rect": [
-        1320,
-        540,
+        480,
+        450,
         120,
         90
       ],
       "target": [
-        243.398
+        51.479
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 63",
+      "name": "Reviewed detail at frame 66",
       "frames": [
-        63
+        66
       ],
       "rect": [
         240,
@@ -318,24 +318,24 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        235.763
+        60.024
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 122",
+      "name": "Reviewed detail at frame 96",
       "frames": [
-        122
+        96
       ],
       "rect": [
         240,
-        270,
+        180,
         120,
         90
       ],
       "target": [
-        221.273
+        202.357
       ],
       "tolerance": 1.2
     }
