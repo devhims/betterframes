@@ -5,6 +5,18 @@ import subprocess
 from pathlib import Path
 import numpy as np
 
+def check_replacement(expected, recorded):
+    """Allow unrelated effective defaults. Compare overridden fields exactly."""
+    if not isinstance(expected, dict) or not expected or not isinstance(recorded, dict):
+        raise ValueError("Replacement inputs and recorded values are required")
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, allow_nan=False, separators=(',', ':'))
+    missing = sorted(k for k in expected if k not in recorded or
+                     canonical(expected[k]) != canonical(recorded[k]))
+    if missing:
+        raise ValueError("Replacement input mismatch in " + ", ".join(missing))
+    return True
+
 def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
@@ -119,35 +131,35 @@ if __name__ == '__main__':
   "canvas-pigment-reveal": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 23",
+      "name": "Reviewed detail at frame 29",
       "frames": [
-        23
+        29
       ],
       "rect": [
-        840,
-        450,
+        600,
+        180,
         120,
         90
       ],
       "target": [
-        142.12
+        83.591
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 71",
+      "name": "Reviewed detail at frame 67",
       "frames": [
-        71
+        67
       ],
       "rect": [
-        1200,
+        960,
         720,
         120,
         90
       ],
       "target": [
-        83.629
+        124.951
       ],
       "tolerance": 1.2
     },
@@ -159,12 +171,12 @@ if __name__ == '__main__':
       ],
       "rect": [
         1680,
-        90,
+        360,
         120,
         90
       ],
       "target": [
-        25.424
+        148.645
       ],
       "tolerance": 1.2
     }
@@ -172,52 +184,52 @@ if __name__ == '__main__':
   "design-direction-branches": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 119",
+      "name": "Reviewed detail at frame 111",
       "frames": [
-        119
+        111
       ],
       "rect": [
-        1200,
+        120,
         360,
         120,
         90
       ],
       "target": [
-        116.655
+        237.333
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 230",
+      "name": "Reviewed detail at frame 222",
       "frames": [
-        230
+        222
       ],
       "rect": [
-        1200,
+        600,
+        810,
+        120,
+        90
+      ],
+      "target": [
+        229.656
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 375",
+      "frames": [
+        375
+      ],
+      "rect": [
+        1560,
         360,
         120,
         90
       ],
       "target": [
-        122.916
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 372",
-      "frames": [
-        372
-      ],
-      "rect": [
-        120,
-        720,
-        120,
-        90
-      ],
-      "target": [
-        67.246
+        84.435
       ],
       "tolerance": 1.2
     }
@@ -225,52 +237,52 @@ if __name__ == '__main__':
   "template-shelf-extraction": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 29",
+      "name": "Reviewed detail at frame 30",
       "frames": [
-        29
+        30
       ],
       "rect": [
-        1320,
-        90,
+        840,
+        810,
         120,
         90
       ],
       "target": [
-        189.738
+        142.396
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 72",
+      "name": "Reviewed detail at frame 78",
       "frames": [
-        72
+        78
       ],
       "rect": [
         1560,
-        90,
+        720,
         120,
         90
       ],
       "target": [
-        187.766
+        145.685
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 103",
+      "name": "Reviewed detail at frame 109",
       "frames": [
-        103
+        109
       ],
       "rect": [
-        1800,
-        90,
+        360,
+        720,
         120,
         90
       ],
       "target": [
-        126.353
+        237.333
       ],
       "tolerance": 1.2
     }

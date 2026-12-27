@@ -12968,31 +12968,31 @@
   "/component-previews/canvas-pigment-reveal.mp4": {
     "fps": 24.0,
     "frames": 108,
-    "sha256": "dbe1ff4c72cdd5597e17864213db29ab31e0ef47d913da514192f96143a66cde",
-    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.dbe1ff4c72cdd5597e17.mp4"
+    "sha256": "7dd78242c1fa959dd11745e621ef44d7ef7c8c863c8540a7ccf926bdbd8425d3",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.7dd78242c1fa959dd117.mp4"
   },
   "/component-previews/canvas-pigment-reveal.png": {
-    "sha256": "b8d438658cc0283966697414c3418a88d2d090203cd8c7f8f24390cec0d36aa3",
-    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.b8d438658cc028396669.png"
+    "sha256": "3fdd5e769f49ec42773467827cdd7112f06f36c03812db851de912ec964b32e4",
+    "url": "https://media.betterframes.dev/component-previews/canvas-pigment-reveal.3fdd5e769f49ec427734.png"
   },
   "/component-previews/design-direction-branches.mp4": {
     "fps": 24.0,
     "frames": 378,
-    "sha256": "803bd6172610729d0e069a5689c7e544035922047f5c862be6b92bf7fc240a72",
-    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.803bd6172610729d0e06.mp4"
+    "sha256": "53966632dbfa107abbb2dafce18f69f247606bed8ba97149595e9a1d7ab3ac90",
+    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.53966632dbfa107abbb2.mp4"
   },
   "/component-previews/design-direction-branches.png": {
-    "sha256": "2a204b3e89e11d79dccb24584929921354f946a3ef13ddc43efeb4cf37eb3823",
-    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.2a204b3e89e11d79dccb.png"
+    "sha256": "c8615980e34abfaacbde105bf67676ec640ebe909903b605e38f751a32b62155",
+    "url": "https://media.betterframes.dev/component-previews/design-direction-branches.c8615980e34abfaacbde.png"
   },
   "/component-previews/template-shelf-extraction.mp4": {
     "fps": 24.0,
     "frames": 124,
-    "sha256": "8e34394bdfdba1ddb439740cce546865f0a8e1a38c57b8129d5f5119fd70bce3",
-    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.8e34394bdfdba1ddb439.mp4"
+    "sha256": "ce3bb4badeb910035381a68f6e3577fe2b62a17e99e0fd7ab3fd04513838eada",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.ce3bb4badeb910035381.mp4"
   },
   "/component-previews/template-shelf-extraction.png": {
-    "sha256": "3db8c72ccefe18c81116ea8cc8cd1f391fdbd24f1693b4437efc2c8deb32b056",
-    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.3db8c72ccefe18c81116.png"
+    "sha256": "e6c8af51c928c187ac166070991d2c01a09ae384ebbae56b4a79a5658dc1da67",
+    "url": "https://media.betterframes.dev/component-previews/template-shelf-extraction.e6c8af51c928c187ac16.png"
   }
 }
