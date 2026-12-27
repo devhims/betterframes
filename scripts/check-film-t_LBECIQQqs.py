@@ -131,52 +131,52 @@ if __name__ == '__main__':
   "city-route-globe": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 42",
+      "name": "Reviewed detail at frame 43",
       "frames": [
-        42
-      ],
-      "rect": [
-        120,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        72.825
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 283",
-      "frames": [
-        283
+        43
       ],
       "rect": [
         240,
-        360,
+        180,
         120,
         90
       ],
       "target": [
-        73.788
+        78.414
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 384",
+      "name": "Reviewed detail at frame 164",
       "frames": [
-        384
+        164
       ],
       "rect": [
-        120,
-        360,
+        600,
+        270,
         120,
         90
       ],
       "target": [
-        72.706
+        82.601
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 383",
+      "frames": [
+        383
+      ],
+      "rect": [
+        240,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        78.46
       ],
       "tolerance": 1.2
     }
@@ -292,54 +292,54 @@ if __name__ == '__main__':
   "export-format-to-handoff": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 0",
+      "name": "Shared renderer at frame 0",
       "frames": [
         0
       ],
       "rect": [
-        240,
-        450,
-        120,
-        90
+        0,
+        0,
+        1920,
+        1080
       ],
       "target": [
-        245.333
+        234.78
       ],
-      "tolerance": 1.2
+      "tolerance": 0.25
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 57",
+      "name": "Shared renderer at frame 70",
       "frames": [
-        57
+        70
       ],
       "rect": [
-        1080,
-        540,
-        120,
-        90
+        0,
+        0,
+        1920,
+        1080
       ],
       "target": [
-        215.912
+        138.013
       ],
-      "tolerance": 1.2
+      "tolerance": 0.25
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 94",
+      "name": "Shared renderer at frame 140",
       "frames": [
-        94
+        140
       ],
       "rect": [
-        1080,
-        540,
-        120,
-        90
+        0,
+        0,
+        1920,
+        1080
       ],
       "target": [
-        147.006
+        154.009
       ],
-      "tolerance": 1.2
+      "tolerance": 0.25
     }
   ],
   "request-to-prototype-controls": [
@@ -350,47 +350,47 @@ if __name__ == '__main__':
         75
       ],
       "rect": [
+        1320,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        13.775
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 189",
+      "frames": [
+        189
+      ],
+      "rect": [
+        360,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        63.362
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 250",
+      "frames": [
+        250
+      ],
+      "rect": [
         720,
         630,
         120,
         90
       ],
       "target": [
-        43.958
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 204",
-      "frames": [
-        204
-      ],
-      "rect": [
-        480,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        67.537
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 226",
-      "frames": [
-        226
-      ],
-      "rect": [
-        1680,
-        810,
-        120,
-        90
-      ],
-      "target": [
-        66.893
+        63.015
       ],
       "tolerance": 1.2
     }

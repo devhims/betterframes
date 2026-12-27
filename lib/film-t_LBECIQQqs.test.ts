@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 159);
     assert.equal(row.motionReview.referencePeakFrame, 163);
-    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, 'bd1b1985517f061f2511c6b4a29d2b1a9c49ec6aaad53fe75aa56a4519dc882e');
-    assert.equal(media['/component-previews/city-route-globe.png'].sha256, '43f4c5f7a9b9ef07bc12ab45cd4e37bcac3f2b7e926e0a7517ec5e107a2268c5');
-    assert.equal(row.motionReview.previousMotionGap, 2.753);
+    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, '12b0a4ff92f9abfb8118200c150475b40e522c4333b0d65133ff83bc2e335d52');
+    assert.equal(media['/component-previews/city-route-globe.png'].sha256, '968c496067a343272b995b3b329b01929919d2418272d6c57df2ffa595957313');
+    assert.equal(row.motionReview.previousMotionGap, 2.698);
     assert.equal(row.motionReview.comparedFrames, 214);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 426);
-    assert.equal(row.motionReview.revisedMotionGap, 2.698);
-    assert.equal(row.note, "Placed city names on free sides of each marker with leader lines for tight routes.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.713);
+    assert.equal(row.note, "Kept a fixed offset for each city over the full camera path and suppressed leader lines that cross a different marker.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/request-to-prototype-controls/');
@@ -63,14 +63,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 173);
     assert.equal(row.motionReview.referencePeakFrame, 173);
-    assert.equal(media['/component-previews/request-to-prototype-controls.mp4'].sha256, '3cd394b76a25ce4d9a574734c4b2fa1115913c7f3082e646f519ddb08516eecf');
-    assert.equal(media['/component-previews/request-to-prototype-controls.png'].sha256, '3c45860188987547058749cb1d4ca2289332dab750d9cefeb54fb07accb0479d');
-    assert.equal(row.motionReview.previousMotionGap, 3.473);
+    assert.equal(media['/component-previews/request-to-prototype-controls.mp4'].sha256, '658b9e2d7d58633c4e98f56a047ec7a66b991d87edb2396536d77b914db8bbfc');
+    assert.equal(media['/component-previews/request-to-prototype-controls.png'].sha256, '818ec6f62585bdf965d19c518b133764db2ac041bcc745a8904ecb40f96d0c71');
+    assert.equal(row.motionReview.previousMotionGap, 3.338);
     assert.equal(row.motionReview.comparedFrames, 307);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 307);
-    assert.equal(row.motionReview.revisedMotionGap, 3.338);
-    assert.equal(row.note, "Kept one request visible through the collapse and scrolled in another control group.");
+    assert.equal(row.motionReview.revisedMotionGap, 3.381);
+    assert.equal(row.note, "Removed a one-frame strip under the request bubble and stabilized city labels through the controls transition.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/comment-to-theme-toggle/');
@@ -129,7 +129,7 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, 'b406c657147de4f664ad181b0832af51653c7b2501a8ff8d3325defe573ecf3d');
     assert.ok(row.motionReview.revisedMotionGap < 5.815);
     assert.ok(row.motionReview.revisedMotionGap < 1.627);
-    assert.equal(row.motionReview.previousMotionGap, 1.544);
+    assert.equal(row.motionReview.previousMotionGap, 1.517);
     assert.equal(row.motionReview.comparedFrames, 141);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 141);

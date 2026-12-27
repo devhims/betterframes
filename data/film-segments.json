@@ -2570,7 +2570,7 @@
         "end": 13.875,
         "name": "City Route Globe",
         "decision": "Built",
-        "note": "Placed city names on free sides of each marker with leader lines for tight routes.",
+        "note": "Kept a fixed offset for each city over the full camera path and suppressed leader lines that cross a different marker.",
         "preview": "/components/city-route-globe/",
         "pick": true,
         "editorialUse": "Map a touring exhibition’s city pairs behind an opening title",
@@ -2584,9 +2584,9 @@
           "referencePeakFrame": 163,
           "componentPeakFrame": 159,
           "baselineMotionGap": 3.247,
-          "previousMotionGap": 2.753,
-          "revisedMotionGap": 2.698,
-          "largestMotionGap": 32.2,
+          "previousMotionGap": 2.698,
+          "revisedMotionGap": 2.713,
+          "largestMotionGap": 32.3,
           "deliveryFrames": 426
         }
       },
@@ -2603,7 +2603,7 @@
         "end": 26.666666666666668,
         "name": "Request to Prototype Controls",
         "decision": "Built",
-        "note": "Kept one request visible through the collapse and scrolled in another control group.",
+        "note": "Removed a one-frame strip under the request bubble and stabilized city labels through the controls transition.",
         "preview": "/components/request-to-prototype-controls/",
         "editorialUse": "Show that adding a route-density control changes the rendered network",
         "closestMatch": "Live Hue Picker",
@@ -2616,8 +2616,8 @@
           "referencePeakFrame": 173,
           "componentPeakFrame": 173,
           "baselineMotionGap": 4.755,
-          "previousMotionGap": 3.473,
-          "revisedMotionGap": 3.338,
+          "previousMotionGap": 3.338,
+          "revisedMotionGap": 3.381,
           "largestMotionGap": 47.6,
           "deliveryFrames": 307
         }
@@ -2739,7 +2739,7 @@
           "referencePeakFrame": 108,
           "componentPeakFrame": 108,
           "baselineMotionGap": 7.182,
-          "previousMotionGap": 1.544,
+          "previousMotionGap": 1.517,
           "revisedMotionGap": 1.517,
           "largestMotionGap": 18.2,
           "deliveryFrames": 141
