@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 45);
     assert.equal(row.motionReview.referencePeakFrame, 46);
-    assert.equal(media['/component-previews/bezier-letter-pullback.mp4'].sha256, '2e89f373d5900cde5e3ee60d0df9bd7e4d1133a6fa27f06e72b7c2c269625fd4');
+    assert.equal(media['/component-previews/bezier-letter-pullback.mp4'].sha256, '074e1f98669321bf6dbf7665ebaa255f6de80e3ce78a0ed5eb33024e0a515608');
     assert.equal(media['/component-previews/bezier-letter-pullback.png'].sha256, '43117901b98b492b07b89346ca6a5a0720254acf8db61924c4d48adbaaabbfc7');
-    assert.equal(row.motionReview.previousMotionGap, 4.108);
+    assert.equal(row.motionReview.previousMotionGap, 3.927);
     assert.equal(row.motionReview.comparedFrames, 60);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 60);
-    assert.equal(row.motionReview.revisedMotionGap, 3.927);
-    assert.equal(row.note, "Kept the lower word sharp during the directional blur and enlarged the cursor.");
+    assert.equal(row.motionReview.revisedMotionGap, 3.896);
+    assert.equal(row.note, "Smoothed the letter trail with denser directional samples during the pullback.");
   }
   {
     const row = reviews['DyDa7QpSf40'].segments.find(r => 'preview' in r && r.preview === '/components/artboard-word-chase/');
@@ -63,15 +63,15 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 111);
     assert.equal(row.motionReview.referencePeakFrame, 111);
-    assert.equal(media['/component-previews/artboard-word-chase.mp4'].sha256, 'fcd3ac88202e028f523fc972d43e7c290db7fbc9d9e81f4082b6eaf9deb77384');
+    assert.equal(media['/component-previews/artboard-word-chase.mp4'].sha256, '94289b6f9bc08cc386274137e0e2ea794ff25f65d0cc554f9eda9c42a99f7f6d');
     assert.equal(media['/component-previews/artboard-word-chase.png'].sha256, 'cf9591c765c9c2bc224d51867de1b33969c2e1ea6302629f56919b43c9a244a2');
     assert.ok(row.motionReview.revisedMotionGap < 13.247);
-    assert.equal(row.motionReview.previousMotionGap, 14.889);
+    assert.equal(row.motionReview.previousMotionGap, 11.923);
     assert.equal(row.motionReview.comparedFrames, 117);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 117);
-    assert.equal(row.motionReview.revisedMotionGap, 11.923);
-    assert.equal(row.note, "Retimed the camera landings and filled the neighbouring board when no image is provided.");
+    assert.equal(row.motionReview.revisedMotionGap, 11.833);
+    assert.equal(row.note, "Kept the short word in view longer and removed stray copy from the neighboring board.");
   }
   {
     const row = reviews['DyDa7QpSf40'].segments.find(r => 'preview' in r && r.preview === '/components/collaborator-artwork-review/');
@@ -79,14 +79,14 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 28);
     assert.equal(row.motionReview.referencePeakFrame, 28);
-    assert.equal(media['/component-previews/collaborator-artwork-review.mp4'].sha256, 'f4e8d3464787d95e256cf29e60524a369b72ad41219b9f2073f1f562a72933b0');
-    assert.equal(media['/component-previews/collaborator-artwork-review.png'].sha256, '27d03cf836c1ab90c8e11f6ad70a0e0fa2e304fe18930a9c0e2ebab0f922b427');
-    assert.equal(row.motionReview.previousMotionGap, 2.202);
+    assert.equal(media['/component-previews/collaborator-artwork-review.mp4'].sha256, '16d1437f4743c04ae5c4b802efc773452865374621e312c1c580597fbb065b22');
+    assert.equal(media['/component-previews/collaborator-artwork-review.png'].sha256, '66dbfd9704554e4474034665a8e4692d19969d97adab7c04c1897d706f21153d');
+    assert.equal(row.motionReview.previousMotionGap, 2.197);
     assert.equal(row.motionReview.comparedFrames, 95);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 95);
-    assert.equal(row.motionReview.revisedMotionGap, 2.197);
-    assert.equal(row.note, "Moved the selection clear of the headline and made both collaborators’ messages editable.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.186);
+    assert.equal(row.note, "Made room for three lines of feedback and tightened the selection around one icon.");
   }
   {
     const row = reviews['DyDa7QpSf40'].segments.find(r => 'preview' in r && r.preview === '/components/blank-artboard-to-template-wall/');
@@ -94,14 +94,14 @@ test('verified previews use the reviewed encodes and film timing for bezier-lett
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 34);
     assert.equal(row.motionReview.referencePeakFrame, 34);
-    assert.equal(media['/component-previews/blank-artboard-to-template-wall.mp4'].sha256, '69bb7b83446f487f5d768ef3a1db928a34b92633d2f70eff75b2240cbb10c9d6');
-    assert.equal(media['/component-previews/blank-artboard-to-template-wall.png'].sha256, 'ab157d5291d1b3f8b1f7ef1a43bbafb65489197d598665053e255dfad0ce2992');
+    assert.equal(media['/component-previews/blank-artboard-to-template-wall.mp4'].sha256, '1e44e15f833c36098cf98661fcba6a59c1bf8848afc8b76312a94ba3ba0ab8ba');
+    assert.equal(media['/component-previews/blank-artboard-to-template-wall.png'].sha256, 'a899985ce41279bc490769bfc6cf10cc5b9cad6f28130c0a90dc70833615fb2a');
     assert.ok(row.motionReview.revisedMotionGap < 6.244);
-    assert.equal(row.motionReview.previousMotionGap, 7.673);
+    assert.equal(row.motionReview.previousMotionGap, 5.985);
     assert.equal(row.motionReview.comparedFrames, 71);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 71);
-    assert.equal(row.motionReview.revisedMotionGap, 5.985);
-    assert.equal(row.note, "Opened with a compact board and eased the template wall through the pullback.");
+    assert.equal(row.motionReview.revisedMotionGap, 5.844);
+    assert.equal(row.note, "Split the incoming letters inside the board and faded the wipe through grey.");
   }
 });

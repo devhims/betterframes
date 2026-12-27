@@ -131,52 +131,35 @@ if __name__ == '__main__':
   "artboard-word-chase": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 30",
+      "name": "Reviewed detail at frame 61",
       "frames": [
-        30
+        61
       ],
       "rect": [
-        1440,
-        630,
+        1320,
+        270,
         120,
         90
       ],
       "target": [
-        19.333
+        112.333
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 43",
+      "name": "Reviewed detail at frame 95",
       "frames": [
-        43
+        95
       ],
       "rect": [
-        1800,
-        540,
+        0,
+        900,
         120,
         90
       ],
       "target": [
-        243.667
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 87",
-      "frames": [
-        87
-      ],
-      "rect": [
-        1560,
-        810,
-        120,
-        90
-      ],
-      "target": [
-        246.333
+        238.417
       ],
       "tolerance": 1.2
     }
@@ -189,13 +172,13 @@ if __name__ == '__main__':
         45
       ],
       "rect": [
-        1440,
-        720,
+        240,
+        810,
         120,
         90
       ],
       "target": [
-        198.867
+        252.667
       ],
       "tolerance": 1.2
     }
@@ -208,47 +191,30 @@ if __name__ == '__main__':
         16
       ],
       "rect": [
-        600,
-        0,
-        120,
-        90
-      ],
-      "target": [
-        19.333
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 27",
-      "frames": [
-        27
-      ],
-      "rect": [
-        1080,
+        1200,
         540,
         120,
         90
       ],
       "target": [
-        65.009
+        79.843
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 48",
+      "name": "Reviewed detail at frame 42",
       "frames": [
-        48
+        42
       ],
       "rect": [
-        1560,
+        1800,
         270,
         120,
         90
       ],
       "target": [
-        58.169
+        44.67
       ],
       "tolerance": 1.2
     }
@@ -256,52 +222,52 @@ if __name__ == '__main__':
   "collaborator-artwork-review": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 28",
+      "name": "Reviewed detail at frame 0",
       "frames": [
-        28
+        0
       ],
       "rect": [
-        480,
-        900,
+        0,
+        540,
         120,
         90
       ],
       "target": [
-        191.687
+        188.799
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 63",
+      "name": "Reviewed detail at frame 33",
       "frames": [
-        63
+        33
       ],
       "rect": [
-        1440,
-        900,
+        240,
+        810,
         120,
         90
       ],
       "target": [
-        59.86
+        226.302
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 67",
+      "name": "Reviewed detail at frame 66",
       "frames": [
-        67
+        66
       ],
       "rect": [
-        1440,
-        900,
+        120,
+        810,
         120,
         90
       ],
       "target": [
-        62.251
+        201.439
       ],
       "tolerance": 1.2
     }
