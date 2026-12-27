@@ -5,16 +5,45 @@ import subprocess
 from pathlib import Path
 import numpy as np
 
+def check_replacement(expected, recorded):
+    """Allow unrelated effective defaults. Compare overridden fields exactly."""
+    if not isinstance(expected, dict) or not expected or not isinstance(recorded, dict):
+        raise ValueError("Replacement inputs and recorded values are required")
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, allow_nan=False, separators=(',', ':'))
+    missing = sorted(k for k in expected if k not in recorded or
+                     canonical(expected[k]) != canonical(recorded[k]))
+    if missing:
+        raise ValueError("Replacement input mismatch in " + ", ".join(missing))
+    return True
+
 def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
     x,y,w,h=cue['rect']
+    if not seq or min(x,y)<0 or min(w,h)<1 or min(seq)<0:
+        raise ValueError('Invalid measurement region or frame')
     crops=[frames[k][y:y+h,x:x+w].astype(float) for k in seq]
     if any(a.shape!=(h,w,3) for a in crops):
         raise ValueError("Invalid measurement rectangle")
     values=[]
     for a in crops:
-        if kind=='greenX':
+        if kind=='contrast':
+            # Measure a known stroke and a nearby clean patch in the composite.
+            # Both rectangles are in absolute delivery pixels.
+            bx,by,bw,bh=cue['paper']
+            if min(bx,by)<0 or min(bw,bh)<1:
+                raise ValueError('Invalid paper sample')
+            paper=frames[seq[len(values)]][by:by+bh,bx:bx+bw]
+            if paper.shape!=(bh,bw,3):
+                raise ValueError('Missing paper sample')
+            def luminance(pixels):
+                rgb=pixels.astype(float)/255
+                linear=np.where(rgb<=.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
+                return float(np.median(linear @ [.2126,.7152,.0722]))
+            l,r=sorted((luminance(a),luminance(paper)))
+            values.append((r+.05)/(l+.05))
+        elif kind=='greenX':
             r,g,b=a.transpose(2,0,1)
             weights=np.maximum(0,g-b-4)*((g-r)>33)
             values.append(x+float(np.average(np.arange(w),weights=weights.sum(0))) if weights.sum() else None)
@@ -64,6 +93,12 @@ def check(cue, frames):
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
         else: raise ValueError(kind)
+    if kind=='contrast':
+        minimum=float(cue['minimum'])
+        if not 1 < minimum <= 21:
+            raise ValueError('Invalid minimum contrast')
+        return dict(name=cue['name'],frames=seq,values=values,minimum=minimum,
+                    status='Pass' if min(values)>=minimum else 'Needs refinement')
     target=cue['target']
     if not len(values)==len(target) or not values: raise ValueError("Missing cue targets")
     passed=all(v is not None and abs(v-t)<=cue['tolerance'] for v,t in zip(values,target))
@@ -101,30 +136,30 @@ if __name__ == '__main__':
         39
       ],
       "rect": [
-        1080,
-        630,
+        720,
+        270,
         120,
         90
       ],
       "target": [
-        129.722
+        52.944
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 56",
+      "name": "Reviewed detail at frame 72",
       "frames": [
-        56
+        72
       ],
       "rect": [
-        960,
-        90,
+        600,
+        720,
         120,
         90
       ],
       "target": [
-        124.962
+        50.068
       ],
       "tolerance": 1.2
     },
@@ -141,7 +176,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        49.069
+        96.6
       ],
       "tolerance": 1.2
     }
@@ -149,52 +184,52 @@ if __name__ == '__main__':
   "prompt-to-layered-app": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 24",
+      "name": "Reviewed detail at frame 13",
       "frames": [
-        24
+        13
       ],
       "rect": [
-        840,
-        450,
+        600,
+        990,
         120,
         90
       ],
       "target": [
-        105.515
+        105.055
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 72",
+      "name": "Reviewed detail at frame 78",
       "frames": [
-        72
+        78
       ],
       "rect": [
-        480,
-        270,
+        600,
+        540,
         120,
         90
       ],
       "target": [
-        99.434
+        61.826
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 206",
+      "name": "Reviewed detail at frame 205",
       "frames": [
-        206
+        205
       ],
       "rect": [
-        1080,
-        900,
+        360,
+        990,
         120,
         90
       ],
       "target": [
-        185.291
+        15.667
       ],
       "tolerance": 1.2
     }
@@ -202,52 +237,52 @@ if __name__ == '__main__':
   "testimonial-margin-wall": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 11",
+      "name": "Reviewed detail at frame 33",
       "frames": [
-        11
+        33
       ],
       "rect": [
-        360,
-        270,
+        480,
+        810,
         120,
         90
       ],
       "target": [
-        179.896
+        239.28
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 34",
+      "name": "Reviewed detail at frame 66",
       "frames": [
-        34
+        66
       ],
       "rect": [
-        360,
-        270,
+        480,
+        810,
         120,
         90
       ],
       "target": [
-        177.041
+        241.328
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 67",
+      "name": "Reviewed detail at frame 70",
       "frames": [
-        67
+        70
       ],
       "rect": [
-        360,
-        270,
+        480,
+        810,
         120,
         90
       ],
       "target": [
-        166.727
+        241.424
       ],
       "tolerance": 1.2
     }
@@ -266,7 +301,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        127.449
+        115.738
       ],
       "tolerance": 1.2
     },
@@ -283,7 +318,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        106.434
+        15.671
       ],
       "tolerance": 1.2
     },
@@ -295,12 +330,12 @@ if __name__ == '__main__':
       ],
       "rect": [
         1440,
-        720,
+        810,
         120,
         90
       ],
       "target": [
-        67.829
+        94.452
       ],
       "tolerance": 1.2
     }
