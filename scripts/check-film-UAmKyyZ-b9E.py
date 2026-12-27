@@ -131,35 +131,18 @@ if __name__ == '__main__':
   "amend-a-running-checklist": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 52",
+      "name": "Reviewed detail at frame 326",
       "frames": [
-        52
+        326
       ],
       "rect": [
-        600,
-        360,
+        240,
+        990,
         120,
         90
       ],
       "target": [
-        233.615
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 324",
-      "frames": [
-        324
-      ],
-      "rect": [
-        360,
-        0,
-        120,
-        90
-      ],
-      "target": [
-        236.072
+        236.806
       ],
       "tolerance": 1.2
     }
@@ -208,47 +191,30 @@ if __name__ == '__main__':
         34
       ],
       "rect": [
-        600,
-        630,
+        1200,
+        900,
         120,
         90
       ],
       "target": [
-        183.813
+        184.657
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 150",
+      "name": "Reviewed detail at frame 93",
       "frames": [
-        150
+        93
       ],
       "rect": [
-        600,
+        480,
         720,
         120,
         90
       ],
       "target": [
-        165.233
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 239",
-      "frames": [
-        239
-      ],
-      "rect": [
-        1440,
-        90,
-        120,
-        90
-      ],
-      "target": [
-        41.381
+        218.329
       ],
       "tolerance": 1.2
     }
@@ -256,35 +222,35 @@ if __name__ == '__main__':
   "task-tile-to-folder-brief": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 181",
+      "name": "Reviewed detail at frame 148",
       "frames": [
-        181
+        148
       ],
       "rect": [
-        1680,
-        810,
+        1440,
+        720,
         120,
         90
       ],
       "target": [
-        225.348
+        175.366
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 265",
+      "name": "Reviewed detail at frame 189",
       "frames": [
-        265
+        189
       ],
       "rect": [
-        720,
-        630,
+        480,
+        180,
         120,
         90
       ],
       "target": [
-        126.328
+        205.838
       ],
       "tolerance": 1.2
     }
