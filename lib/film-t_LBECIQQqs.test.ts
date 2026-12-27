@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 158);
     assert.equal(row.motionReview.referencePeakFrame, 163);
-    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, 'e12ebb92f5e92bed1f365f260d7c0e55c2ad43aad99bff3def845abd286dcadb');
-    assert.equal(media['/component-previews/city-route-globe.png'].sha256, '7895d2e5aaf39c74642da88086e5ebd401be5afa594d7238d141ceec860c9feb');
-    assert.equal(row.motionReview.previousMotionGap, 2.892);
+    assert.equal(media['/component-previews/city-route-globe.mp4'].sha256, '8eda07e3ac75882693a428dfab554a9a64ceee1f31829b5bc82860f65657481d');
+    assert.equal(media['/component-previews/city-route-globe.png'].sha256, '13e96dec50fc4e287ce500f908571d0302d9bcf48751a9d9d65136b4b232d10d');
+    assert.equal(row.motionReview.previousMotionGap, 2.766);
     assert.equal(row.motionReview.comparedFrames, 214);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 426);
-    assert.equal(row.motionReview.revisedMotionGap, 2.766);
-    assert.equal(row.note, "Reframed the globe, adjusted its turn and checked the full loop.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.762);
+    assert.equal(row.note, "Filled projected land, delayed the route glow and spaced city labels across the orbit.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/request-to-prototype-controls/');
@@ -63,14 +63,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 173);
     assert.equal(row.motionReview.referencePeakFrame, 173);
-    assert.equal(media['/component-previews/request-to-prototype-controls.mp4'].sha256, 'd7a067dff05399f7ef4497b2753de7cc65f1a1a72e27d13c3315780db7bf8157');
-    assert.equal(media['/component-previews/request-to-prototype-controls.png'].sha256, '809f842e53a8083ca51a3b5a5f99eca95e70ecda8216e736ab43d7e07fa90c88');
-    assert.equal(row.motionReview.previousMotionGap, 3.567);
+    assert.equal(media['/component-previews/request-to-prototype-controls.mp4'].sha256, '5afa89dea07311af16bd965e5805685bc5cf2c2a893f3a7e8d15de6d4bd68062');
+    assert.equal(media['/component-previews/request-to-prototype-controls.png'].sha256, 'ed9b7bf9cc1958de145dfa19071172332965cad7bdef6d8333b842b074fc93c0');
+    assert.equal(row.motionReview.previousMotionGap, 3.58);
     assert.equal(row.motionReview.comparedFrames, 307);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 307);
-    assert.equal(row.motionReview.revisedMotionGap, 3.58);
-    assert.equal(row.note, "Added completion marks, editable panel labels and a closer view of the prototype controls.");
+    assert.equal(row.motionReview.revisedMotionGap, 3.52);
+    assert.equal(row.note, "Slid in the complete panel and coupled the globe, light and marker sizes to the controls.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/comment-to-theme-toggle/');
@@ -78,14 +78,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 170);
     assert.equal(row.motionReview.referencePeakFrame, 170);
-    assert.equal(media['/component-previews/comment-to-theme-toggle.mp4'].sha256, '0d210a5f55cb7947bb98d976804cb91bd33156ae9ae89ca55caa104096cad7c6');
-    assert.equal(media['/component-previews/comment-to-theme-toggle.png'].sha256, '0ddc8b945babbb0e0c69284370d6c173a497c8092a37fd8ac5b1b88b2f14b7fd');
-    assert.equal(row.motionReview.previousMotionGap, 2.722);
+    assert.equal(media['/component-previews/comment-to-theme-toggle.mp4'].sha256, 'd299ac96c1da7e8e79209f66347fa9ea8a446eccc606c743b41cf128c5bf40bd');
+    assert.equal(media['/component-previews/comment-to-theme-toggle.png'].sha256, '1a5c50eb1cf810a2f0a385d7b4931030ef58cc32db051ec091973603779219ad');
+    assert.equal(row.motionReview.previousMotionGap, 2.762);
     assert.equal(row.motionReview.comparedFrames, 196);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 196);
-    assert.equal(row.motionReview.revisedMotionGap, 2.762);
-    assert.equal(row.note, "Matched the comment toolbar framing and added a rotating progress mark with editable status text.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.759);
+    assert.equal(row.note, "Brought the pointer to Send, separated the comment from the controls and animated the clock.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/commented-image-replacement/');
@@ -93,29 +93,29 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 62);
     assert.equal(row.motionReview.referencePeakFrame, 129);
-    assert.equal(media['/component-previews/commented-image-replacement.mp4'].sha256, '2bafe7d2122efdf66c5fd837885003eb24e9792a4f27d6c6b8fd0e9379929530');
-    assert.equal(media['/component-previews/commented-image-replacement.png'].sha256, 'd3abf47fcac9503a74411560ae03f911cee9a3ddb23fce1edb34104d86739f7d');
-    assert.equal(row.motionReview.previousMotionGap, 5.389);
+    assert.equal(media['/component-previews/commented-image-replacement.mp4'].sha256, '6a5d1f77371adff76e7e19dfb503e1085b5b2a2e75f8d2ccbb1b05e84768891b');
+    assert.equal(media['/component-previews/commented-image-replacement.png'].sha256, 'fa7a2cbfe93a4e31c1f9015c9531591ea8834f63e504df490bd44951b3cc4bca');
+    assert.equal(row.motionReview.previousMotionGap, 5.206);
     assert.equal(row.motionReview.comparedFrames, 134);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 134);
-    assert.equal(row.motionReview.revisedMotionGap, 5.206);
-    assert.equal(row.note, "Repositioned the image request and camera for the photo change.");
+    assert.equal(row.motionReview.revisedMotionGap, 4.731);
+    assert.equal(row.note, "Wiped the new image downwards, kept the heading in view and moved the progress strip below the comment.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/commented-bar-to-line-chart/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 47);
+    assert.equal(row.motionReview.componentPeakFrame, 48);
     assert.equal(row.motionReview.referencePeakFrame, 48);
-    assert.equal(media['/component-previews/commented-bar-to-line-chart.mp4'].sha256, '230e58b3e72e8dd5b08cbda2139b894b0d0a9140c39164af80d73fa63ffc37a7');
-    assert.equal(media['/component-previews/commented-bar-to-line-chart.png'].sha256, '09bf92cc9c2afc2a6bbffb5793ba4211ea2e98d2b232e33e175339e33e4e2291');
-    assert.equal(row.motionReview.previousMotionGap, 4.014);
+    assert.equal(media['/component-previews/commented-bar-to-line-chart.mp4'].sha256, '5bde01e8bab664714a7114aa7fe7fee49ef242fe6b27233d6eaf2cd05bed6b77');
+    assert.equal(media['/component-previews/commented-bar-to-line-chart.png'].sha256, 'ffacf075b3d2686faf497095b20f2962a3f267f2894e9b8d95fac6af5f080ce8');
+    assert.equal(row.motionReview.previousMotionGap, 4.3);
     assert.equal(row.motionReview.comparedFrames, 129);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 129);
-    assert.equal(row.motionReview.revisedMotionGap, 4.3);
-    assert.equal(row.note, "Kept the comment visible through the close-up and adjusted the camera after the chart changes.");
+    assert.equal(row.motionReview.revisedMotionGap, 4.13);
+    assert.equal(row.note, "Grew bars on entry and timed the curve and its values to the left-to-right wipe.");
   }
   {
     const row = reviews['t_LBECIQQqs'].segments.find(r => 'preview' in r && r.preview === '/components/export-format-to-handoff/');
@@ -123,14 +123,14 @@ test('verified previews use the reviewed encodes and film timing for city-route-
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 108);
     assert.equal(row.motionReview.referencePeakFrame, 108);
-    assert.equal(media['/component-previews/export-format-to-handoff.mp4'].sha256, 'b12c7a11bbfadb07a023d6c9db8acf5c5db1353d1fb4970493a4dfd16eaae564');
-    assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, '368deea1c29c6cdb016d259a0e87b3730fc10f8e2a8e919e6817503a833b0d67');
+    assert.equal(media['/component-previews/export-format-to-handoff.mp4'].sha256, 'dc0461f8f0cc19abe0b84004038c43c36fd05d684e4b15aa37d692b1baa12bd3');
+    assert.equal(media['/component-previews/export-format-to-handoff.png'].sha256, '5ee7b66f2f4db5c46d44801884d833c565de4e3d190609d2937f161345cb4490');
     assert.ok(row.motionReview.revisedMotionGap < 5.815);
-    assert.equal(row.motionReview.previousMotionGap, 1.599);
+    assert.equal(row.motionReview.previousMotionGap, 1.627);
     assert.equal(row.motionReview.comparedFrames, 141);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 141);
-    assert.equal(row.motionReview.revisedMotionGap, 1.627);
-    assert.equal(row.note, "Adjusted the preview pan and wrapped the share snippet inside its dialog.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.651);
+    assert.equal(row.note, "Kept the globe round, wrapped the brief by word and tied the menu highlight to the pointer.");
   }
 });
