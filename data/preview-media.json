@@ -12968,41 +12968,41 @@
   "/component-previews/floating-answer-to-itinerary.mp4": {
     "fps": 25.0,
     "frames": 286,
-    "sha256": "f10a8889769cdb37cb711289009908da25a8d831d735ae2ed4ece9130f64d570",
-    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.f10a8889769cdb37cb71.mp4"
+    "sha256": "b0a48b4087e0d7bff1388cde0e352a107b15690fb286d1a573d7f7c0c49a8905",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.b0a48b4087e0d7bff138.mp4"
   },
   "/component-previews/floating-answer-to-itinerary.png": {
-    "sha256": "7715bdae0cac94a5d2a5b144d88a22a48520ad29b0fdf5370972217827ee0fb2",
-    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.7715bdae0cac94a5d2a5.png"
+    "sha256": "d3861a09d6c5eca7a9488fedf62b79666bbf3dc7a9c6355fc3e67be54d407a33",
+    "url": "https://media.betterframes.dev/component-previews/floating-answer-to-itinerary.d3861a09d6c5eca7a948.png"
   },
   "/component-previews/tab-list-grid-and-history.mp4": {
     "fps": 25.0,
     "frames": 116,
-    "sha256": "d25bb27c78b46acf5787d8d209289fdcc64fe16a26c0f3fd12529458ac138b96",
-    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.d25bb27c78b46acf5787.mp4"
+    "sha256": "38de1ad7e1bfbf7a2fbe48f40696dc0891ad2cd224d8b6eef9811c1156411d14",
+    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.38de1ad7e1bfbf7a2fbe.mp4"
   },
   "/component-previews/tab-list-grid-and-history.png": {
-    "sha256": "abac9abd127f1b895babf5b78d9f6717203cb579e3e076da4ee0911a035566c6",
-    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.abac9abd127f1b895bab.png"
+    "sha256": "572bf4efc822e8642f51e1271ff6a7645bfdfb5d8cfef44df4109445362de8cb",
+    "url": "https://media.betterframes.dev/component-previews/tab-list-grid-and-history.572bf4efc822e8642f51.png"
   },
   "/component-previews/wallpaper-rail-through-phone.mp4": {
     "fps": 25.0,
     "frames": 127,
-    "sha256": "6c4a0bd5db1656ac4508f996984af2d7e090e326447e9e78d204f176883a15c1",
-    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.6c4a0bd5db1656ac4508.mp4"
+    "sha256": "09da0bb2cf7c790167f164434dcfe936b387e2f412152215eb4f88f638732b41",
+    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.09da0bb2cf7c790167f1.mp4"
   },
   "/component-previews/wallpaper-rail-through-phone.png": {
-    "sha256": "29e07a7df717ebc18677ef4a839635b28b48342baf73d6c79665ef5c911d42e3",
-    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.29e07a7df717ebc18677.png"
+    "sha256": "c485adad513c65678253d21c62efc1c9ee456d0a1a551a2dc162ec53fe88ce3f",
+    "url": "https://media.betterframes.dev/component-previews/wallpaper-rail-through-phone.c485adad513c65678253.png"
   },
   "/component-previews/weather-chip-to-forecast.mp4": {
     "fps": 25.0,
     "frames": 105,
-    "sha256": "1d489fa5331fd58b4f0a8d034037f3de945b03b8d74d2e5c0bec8d8d4cc53498",
-    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.1d489fa5331fd58b4f0a.mp4"
+    "sha256": "bf10ff0508e26002d0e7fce66ad265cdd4c1c2f9bebdf352f04331a3f9914002",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.bf10ff0508e26002d0e7.mp4"
   },
   "/component-previews/weather-chip-to-forecast.png": {
-    "sha256": "5d15945580fff19f9d4299a89450bbebf37180966df2baee0bb3da16b784efd4",
-    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.5d15945580fff19f9d42.png"
+    "sha256": "c5e75bd022f375bf86e0473af5b770e7529de8991b8cb8e738e555eacbcb2cc2",
+    "url": "https://media.betterframes.dev/component-previews/weather-chip-to-forecast.c5e75bd022f375bf86e0.png"
   }
 }

@@ -48,15 +48,15 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 101);
     assert.equal(row.motionReview.referencePeakFrame, 101);
-    assert.equal(media['/component-previews/wallpaper-rail-through-phone.mp4'].sha256, '6c4a0bd5db1656ac4508f996984af2d7e090e326447e9e78d204f176883a15c1');
-    assert.equal(media['/component-previews/wallpaper-rail-through-phone.png'].sha256, '29e07a7df717ebc18677ef4a839635b28b48342baf73d6c79665ef5c911d42e3');
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.mp4'].sha256, '09da0bb2cf7c790167f164434dcfe936b387e2f412152215eb4f88f638732b41');
+    assert.equal(media['/component-previews/wallpaper-rail-through-phone.png'].sha256, 'c485adad513c65678253d21c62efc1c9ee456d0a1a551a2dc162ec53fe88ce3f');
     assert.ok(row.motionReview.revisedMotionGap < 2.509);
-    assert.equal(row.motionReview.previousMotionGap, 2.62);
+    assert.equal(row.motionReview.previousMotionGap, 2.25);
     assert.equal(row.motionReview.comparedFrames, 127);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 127);
-    assert.equal(row.motionReview.revisedMotionGap, 2.25);
-    assert.equal(row.note, "Drew the moving wallpaper into the projected phone screen and brought icons in during the turn.");
+    assert.equal(row.motionReview.revisedMotionGap, 2.24);
+    assert.equal(row.note, "Narrowed the edge during rotation and kept shortcut icons visible at entry.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/weather-chip-to-forecast/');
@@ -64,15 +64,15 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 91);
     assert.equal(row.motionReview.referencePeakFrame, 91);
-    assert.equal(media['/component-previews/weather-chip-to-forecast.mp4'].sha256, '1d489fa5331fd58b4f0a8d034037f3de945b03b8d74d2e5c0bec8d8d4cc53498');
-    assert.equal(media['/component-previews/weather-chip-to-forecast.png'].sha256, '5d15945580fff19f9d4299a89450bbebf37180966df2baee0bb3da16b784efd4');
+    assert.equal(media['/component-previews/weather-chip-to-forecast.mp4'].sha256, 'bf10ff0508e26002d0e7fce66ad265cdd4c1c2f9bebdf352f04331a3f9914002');
+    assert.equal(media['/component-previews/weather-chip-to-forecast.png'].sha256, 'c5e75bd022f375bf86e0473af5b770e7529de8991b8cb8e738e555eacbcb2cc2');
     assert.ok(row.motionReview.revisedMotionGap < 0.548);
-    assert.equal(row.motionReview.previousMotionGap, 0.558);
+    assert.equal(row.motionReview.previousMotionGap, 0.496);
     assert.equal(row.motionReview.comparedFrames, 105);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 105);
-    assert.equal(row.motionReview.revisedMotionGap, 0.496);
-    assert.equal(row.note, "Retimed the forecast dissolve and handset tilt and shifted the foliage toward the right.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.523);
+    assert.equal(row.note, "Redrew the illustration, moved the ring behind the weather text and reserved more space beside the character.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/floating-answer-to-itinerary/');
@@ -80,15 +80,15 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 222);
     assert.equal(row.motionReview.referencePeakFrame, 222);
-    assert.equal(media['/component-previews/floating-answer-to-itinerary.mp4'].sha256, 'f10a8889769cdb37cb711289009908da25a8d831d735ae2ed4ece9130f64d570');
-    assert.equal(media['/component-previews/floating-answer-to-itinerary.png'].sha256, '7715bdae0cac94a5d2a5b144d88a22a48520ad29b0fdf5370972217827ee0fb2');
+    assert.equal(media['/component-previews/floating-answer-to-itinerary.mp4'].sha256, 'b0a48b4087e0d7bff1388cde0e352a107b15690fb286d1a573d7f7c0c49a8905');
+    assert.equal(media['/component-previews/floating-answer-to-itinerary.png'].sha256, 'd3861a09d6c5eca7a9488fedf62b79666bbf3dc7a9c6355fc3e67be54d407a33');
     assert.ok(row.motionReview.revisedMotionGap < 0.49);
-    assert.equal(row.motionReview.previousMotionGap, 0.462);
+    assert.equal(row.motionReview.previousMotionGap, 0.46);
     assert.equal(row.motionReview.comparedFrames, 286);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 286);
-    assert.equal(row.motionReview.revisedMotionGap, 0.46);
-    assert.equal(row.note, "Brought the keyboard in with the first darkening of the phone.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.448);
+    assert.equal(row.note, "Removed the duplicate toolbar and scaled the keyboard with the handset.");
   }
   {
     const row = reviews['XZzaZE_ameI'].segments.find(r => 'preview' in r && r.preview === '/components/tab-list-grid-and-history/');
@@ -96,14 +96,14 @@ test('verified previews use the reviewed encodes and film timing', () => {
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 114);
     assert.equal(row.motionReview.referencePeakFrame, 114);
-    assert.equal(media['/component-previews/tab-list-grid-and-history.mp4'].sha256, 'd25bb27c78b46acf5787d8d209289fdcc64fe16a26c0f3fd12529458ac138b96');
-    assert.equal(media['/component-previews/tab-list-grid-and-history.png'].sha256, 'abac9abd127f1b895babf5b78d9f6717203cb579e3e076da4ee0911a035566c6');
+    assert.equal(media['/component-previews/tab-list-grid-and-history.mp4'].sha256, '38de1ad7e1bfbf7a2fbe48f40696dc0891ad2cd224d8b6eef9811c1156411d14');
+    assert.equal(media['/component-previews/tab-list-grid-and-history.png'].sha256, '572bf4efc822e8642f51e1271ff6a7645bfdfb5d8cfef44df4109445362de8cb');
     assert.ok(row.motionReview.revisedMotionGap < 0.87);
-    assert.equal(row.motionReview.previousMotionGap, 0.928);
+    assert.equal(row.motionReview.previousMotionGap, 0.633);
     assert.equal(row.motionReview.comparedFrames, 116);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 116);
-    assert.equal(row.motionReview.revisedMotionGap, 0.633);
-    assert.equal(row.note, "Separated the list and grid labels, fitted the sheet to its rows and added perspective to the exit.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.619);
+    assert.equal(row.note, "Revised the phone surfaces and the reflected light during the turn.");
   }
 });
