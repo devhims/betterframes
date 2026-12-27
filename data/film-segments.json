@@ -2585,7 +2585,7 @@
         "end": 10.8,
         "name": "Wallpaper Rail Through Phone",
         "decision": "Built",
-        "note": "Raised backdrop resolution, softened the wallpaper wash and aligned the rail with the handset.",
+        "note": "Angled the entering handset, revealed passing wallpaper through it and eased the side cards away.",
         "preview": "/components/wallpaper-rail-through-phone/",
         "pick": true,
         "editorialUse": "Preview three trail guide themes without losing the live home-screen controls",
@@ -2599,9 +2599,9 @@
           "referencePeakFrame": 101,
           "componentPeakFrame": 75,
           "baselineMotionGap": 4.953,
-          "previousMotionGap": 2.449,
-          "revisedMotionGap": 2.821,
-          "largestMotionGap": 18.1,
+          "previousMotionGap": 2.821,
+          "revisedMotionGap": 2.46,
+          "largestMotionGap": 14.5,
           "deliveryFrames": 127
         }
       },
@@ -2617,7 +2617,7 @@
         "end": 15.08,
         "name": "Weather Chip to Forecast",
         "decision": "Built",
-        "note": "Restored navigation controls and adjusted forecast typography and opening timing.",
+        "note": "Added a sheltered cat, puddles and longer rain, delayed the expansion and turned the handset later.",
         "preview": "/components/weather-chip-to-forecast/",
         "editorialUse": "Explain how a trail forecast expands from an unobtrusive weather chip",
         "closestMatch": "Inline Calendar Popover",
@@ -2630,9 +2630,9 @@
           "referencePeakFrame": 91,
           "componentPeakFrame": 91,
           "baselineMotionGap": 1.897,
-          "previousMotionGap": 0.703,
-          "revisedMotionGap": 0.781,
-          "largestMotionGap": 8.5,
+          "previousMotionGap": 0.781,
+          "revisedMotionGap": 0.545,
+          "largestMotionGap": 6.1,
           "deliveryFrames": 105
         }
       },
@@ -2648,7 +2648,7 @@
         "end": 28.44,
         "name": "Floating Answer to Itinerary",
         "decision": "Built",
-        "note": "Restored handset controls, retimed question entry and made the send arrow adapt to the button color. The decoded contrast check covers three points during the hold.",
+        "note": "Softened the phone behind the answer, sized the card to the reply and used a gradient outline.",
         "preview": "/components/floating-answer-to-itinerary/",
         "pick": true,
         "editorialUse": "Turn a reader’s general question into an ordered visit schedule",
@@ -2663,7 +2663,7 @@
           "componentPeakFrame": 222,
           "baselineMotionGap": 1.673,
           "previousMotionGap": 0.49,
-          "revisedMotionGap": 0.49,
+          "revisedMotionGap": 0.543,
           "largestMotionGap": 8.8,
           "deliveryFrames": 286
         }
@@ -2688,7 +2688,7 @@
         "end": 41.96,
         "name": "Tab List, Grid and History",
         "decision": "Built",
-        "note": "Retimed the transitions to the grid and history, with the toolbar visible during the tap.",
+        "note": "Removed the duplicate bar, centered the plus, spaced the icons and dissolved between complete tab layouts.",
         "preview": "/components/tab-list-grid-and-history/",
         "pick": true,
         "editorialUse": "Show how a mobile reference library switches from titles to previews and recovers recent pages",
@@ -2702,8 +2702,8 @@
           "referencePeakFrame": 114,
           "componentPeakFrame": 114,
           "baselineMotionGap": 1.717,
-          "previousMotionGap": 0.95,
-          "revisedMotionGap": 0.87,
+          "previousMotionGap": 0.87,
+          "revisedMotionGap": 0.906,
           "largestMotionGap": 10.1,
           "deliveryFrames": 116
         }

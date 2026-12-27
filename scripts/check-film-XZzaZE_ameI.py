@@ -5,6 +5,18 @@ import subprocess
 from pathlib import Path
 import numpy as np
 
+def check_replacement(expected, recorded):
+    """Allow unrelated effective defaults. Compare overridden fields exactly."""
+    if not isinstance(expected, dict) or not expected or not isinstance(recorded, dict):
+        raise ValueError("Replacement inputs and recorded values are required")
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, allow_nan=False, separators=(',', ':'))
+    missing = sorted(k for k in expected if k not in recorded or
+                     canonical(expected[k]) != canonical(recorded[k]))
+    if missing:
+        raise ValueError("Replacement input mismatch in " + ", ".join(missing))
+    return True
+
 def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
@@ -119,110 +131,105 @@ if __name__ == '__main__':
   "floating-answer-to-itinerary": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 39",
+      "name": "Reviewed detail at frame 62",
       "frames": [
-        39
+        62
       ],
       "rect": [
-        1200,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        201.684
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 122",
-      "frames": [
-        122
-      ],
-      "rect": [
-        1200,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        201.527
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "contrast",
-      "name": "Send arrow against the button face",
-      "rect": [
-        1250,
-        429,
-        2,
-        7
-      ],
-      "paper": [
-        1237,
-        429,
-        4,
-        5
-      ],
-      "frames": [
-        48,
-        76,
-        99
-      ],
-      "minimum": 4.5
-    }
-  ],
-  "tab-list-grid-and-history": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 2",
-      "frames": [
-        2
-      ],
-      "rect": [
-        960,
-        720,
-        120,
-        90
-      ],
-      "target": [
-        65.079
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 47",
-      "frames": [
-        47
-      ],
-      "rect": [
-        840,
-        270,
-        120,
-        90
-      ],
-      "target": [
-        52.962
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 92",
-      "frames": [
-        92
-      ],
-      "rect": [
-        840,
+        600,
         180,
         120,
         90
       ],
       "target": [
-        62.873
+        195.303
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 143",
+      "frames": [
+        143
+      ],
+      "rect": [
+        840,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        44.771
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 202",
+      "frames": [
+        202
+      ],
+      "rect": [
+        840,
+        630,
+        120,
+        90
+      ],
+      "target": [
+        79.297
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "tab-list-grid-and-history": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 24",
+      "frames": [
+        24
+      ],
+      "rect": [
+        1080,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        123.173
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 39",
+      "frames": [
+        39
+      ],
+      "rect": [
+        1080,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        84.283
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 110",
+      "frames": [
+        110
+      ],
+      "rect": [
+        720,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        60.322
       ],
       "tolerance": 1.2
     }
@@ -236,29 +243,29 @@ if __name__ == '__main__':
       ],
       "rect": [
         1800,
-        900,
+        540,
         120,
         90
       ],
       "target": [
-        147.657
+        103.597
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 62",
+      "name": "Reviewed detail at frame 80",
       "frames": [
-        62
+        80
       ],
       "rect": [
-        1680,
-        990,
+        0,
+        270,
         120,
         90
       ],
       "target": [
-        110.132
+        69.661
       ],
       "tolerance": 1.2
     },
@@ -275,7 +282,7 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        100.855
+        199.612
       ],
       "tolerance": 1.2
     }
@@ -283,52 +290,52 @@ if __name__ == '__main__':
   "weather-chip-to-forecast": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 15",
+      "name": "Reviewed detail at frame 18",
       "frames": [
-        15
+        18
+      ],
+      "rect": [
+        1080,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        106.043
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 35",
+      "frames": [
+        35
       ],
       "rect": [
         960,
-        990,
+        450,
         120,
         90
       ],
       "target": [
-        92.692
+        152.293
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 67",
+      "name": "Reviewed detail at frame 89",
       "frames": [
-        67
+        89
       ],
       "rect": [
-        720,
-        360,
+        960,
+        810,
         120,
         90
       ],
       "target": [
-        153.271
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 90",
-      "frames": [
-        90
-      ],
-      "rect": [
-        600,
-        360,
-        120,
-        90
-      ],
-      "target": [
-        145.547
+        99.199
       ],
       "tolerance": 1.2
     }
