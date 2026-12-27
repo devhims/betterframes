@@ -131,18 +131,35 @@ if __name__ == '__main__':
   "amend-a-running-checklist": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 326",
+      "name": "Reviewed detail at frame 8",
       "frames": [
-        326
+        8
       ],
       "rect": [
-        240,
-        990,
+        600,
+        540,
         120,
         90
       ],
       "target": [
-        236.806
+        220.647
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 322",
+      "frames": [
+        322
+      ],
+      "rect": [
+        600,
+        180,
+        120,
+        90
+      ],
+      "target": [
+        224.251
       ],
       "tolerance": 1.2
     }
@@ -186,35 +203,52 @@ if __name__ == '__main__':
   "source-files-to-artifact-shelf": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 34",
+      "name": "Reviewed detail at frame 31",
       "frames": [
-        34
+        31
       ],
       "rect": [
-        1200,
-        900,
+        720,
+        360,
         120,
         90
       ],
       "target": [
-        184.657
+        205.543
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 93",
+      "name": "Reviewed detail at frame 147",
       "frames": [
-        93
+        147
       ],
       "rect": [
-        480,
+        1560,
         720,
         120,
         90
       ],
       "target": [
-        218.329
+        232.949
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 239",
+      "frames": [
+        239
+      ],
+      "rect": [
+        720,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        98.522
       ],
       "tolerance": 1.2
     }
@@ -222,35 +256,52 @@ if __name__ == '__main__':
   "task-tile-to-folder-brief": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 148",
+      "name": "Reviewed detail at frame 60",
       "frames": [
-        148
+        60
       ],
       "rect": [
-        1440,
-        720,
+        1080,
+        630,
         120,
         90
       ],
       "target": [
-        175.366
+        247.438
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 189",
+      "name": "Reviewed detail at frame 91",
       "frames": [
-        189
+        91
       ],
       "rect": [
-        480,
-        180,
+        1080,
+        270,
         120,
         90
       ],
       "target": [
-        205.838
+        248.937
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 185",
+      "frames": [
+        185
+      ],
+      "rect": [
+        1080,
+        270,
+        120,
+        90
+      ],
+      "target": [
+        248.938
       ],
       "tolerance": 1.2
     }

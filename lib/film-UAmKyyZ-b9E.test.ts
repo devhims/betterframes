@@ -67,15 +67,15 @@ test('verified previews use the reviewed encodes and film timing for task-tile-t
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 147);
     assert.equal(row.motionReview.referencePeakFrame, 149);
-    assert.equal(media['/component-previews/task-tile-to-folder-brief.mp4'].sha256, '52dfd6e790d266c735f0ff662785042e8583a88ca9f85b1f15325c496815a78d');
-    assert.equal(media['/component-previews/task-tile-to-folder-brief.png'].sha256, '17c079f613f12f55b55e865be306870fb40dce2ad75cbde3a29ec4f191dc60fa');
+    assert.equal(media['/component-previews/task-tile-to-folder-brief.mp4'].sha256, '9cdebb84ca9ebb10827f0de209969373236de654645ee7298e33bb8571a27ba4');
+    assert.equal(media['/component-previews/task-tile-to-folder-brief.png'].sha256, '8524d37a282c997d1fc11c0bb03e0a3577afb5a651e615e726de07a42b5e356f');
     assert.ok(row.motionReview.revisedMotionGap < 1.523);
-    assert.equal(row.motionReview.previousMotionGap, 1.377);
+    assert.equal(row.motionReview.previousMotionGap, 1.256);
     assert.equal(row.motionReview.comparedFrames, 272);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 272);
-    assert.equal(row.motionReview.revisedMotionGap, 1.256);
-    assert.equal(row.note, "Held the task tiles behind the folder chooser until the move into the brief.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.269);
+    assert.equal(row.note, "Refined the task tile borders and the shadow below the expanding composer.");
   }
   {
     const row = reviews['UAmKyyZ-b9E'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/amend-a-running-checklist/');
@@ -83,15 +83,15 @@ test('verified previews use the reviewed encodes and film timing for task-tile-t
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 325);
     assert.equal(row.motionReview.referencePeakFrame, 359);
-    assert.equal(media['/component-previews/amend-a-running-checklist.mp4'].sha256, '67bbb2e39c3e9dbf79cc3d840bd5804eae2c4b460457215474cbcbbbb945567d');
-    assert.equal(media['/component-previews/amend-a-running-checklist.png'].sha256, '0fb29b93168651406ed450b10669a943c7d82e8b5b151b4fb6e7d9727ccb5032');
+    assert.equal(media['/component-previews/amend-a-running-checklist.mp4'].sha256, '188cf5fe84880eac2bd7137a0c83e4dfa33e47e96802e381658e008cb0878c58');
+    assert.equal(media['/component-previews/amend-a-running-checklist.png'].sha256, '7e9ec13e734a0d7c7be0951104b41317d9fd1f9ea8f4e6529bb7040cdbe3daf7');
     assert.ok(row.motionReview.revisedMotionGap < 0.611);
     assert.equal(row.motionReview.previousMotionGap, 0.373);
     assert.equal(row.motionReview.comparedFrames, 360);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 360);
-    assert.equal(row.motionReview.revisedMotionGap, 0.373);
-    assert.equal(row.note, "Deepened the panel shadow and delayed renumbering until each insertion lands.");
+    assert.equal(row.motionReview.revisedMotionGap, 0.375);
+    assert.equal(row.note, "Changed the heading weight and limited shadow growth during the camera push.");
   }
   {
     const row = reviews['UAmKyyZ-b9E'].segments.find(r => 'motionReview' in r && 'preview' in r && r.preview === '/components/source-files-to-artifact-shelf/');
@@ -99,13 +99,13 @@ test('verified previews use the reviewed encodes and film timing for task-tile-t
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 147);
     assert.equal(row.motionReview.referencePeakFrame, 147);
-    assert.equal(media['/component-previews/source-files-to-artifact-shelf.mp4'].sha256, 'f7f8aceb7ac7cb8a282551c9d272ce02061e47fed61a5abd8b31f89757381270');
-    assert.equal(media['/component-previews/source-files-to-artifact-shelf.png'].sha256, '6e262d3b7732d1ace059a0b2cf1a036986a8048e0dc43bfed33343dd3d852f74');
-    assert.equal(row.motionReview.previousMotionGap, 1.74);
+    assert.equal(media['/component-previews/source-files-to-artifact-shelf.mp4'].sha256, '7d4e65da9a9840a74a263df4ed97bea98430417ac85ae3110481b4a761867ec9');
+    assert.equal(media['/component-previews/source-files-to-artifact-shelf.png'].sha256, '41b771914714a4a9d4c384f301252468b1fae1a2e1de0007499759b4320cb2f7');
+    assert.equal(row.motionReview.previousMotionGap, 1.668);
     assert.equal(row.motionReview.comparedFrames, 240);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 240);
-    assert.equal(row.motionReview.revisedMotionGap, 1.668);
-    assert.equal(row.note, "Moved the file list up with arriving rows before revealing the shelf.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.601);
+    assert.equal(row.note, "Scrolled the source rows upward, kept the second file visible through the handoff and added page icons to the inspector.");
   }
 });
