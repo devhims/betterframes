@@ -2553,5 +2553,137 @@
         "closestMatch": "Symbol to Wordmark"
       }
     ]
+  },
+  "aw_NlbKzVyY": {
+    "fps": 24,
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 4.5,
+        "name": "Canvas Pigment Reveal",
+        "decision": "Built",
+        "note": "Matched the title mask to the printed letters, adjusted pigment timing and added grain and easel details.",
+        "preview": "/components/canvas-pigment-reveal/",
+        "pick": true,
+        "editorialUse": "Introduce a collection on paper, then bloom through it into a full-frame field photograph",
+        "closestMatch": "Pixel Wipe Logo Reveal",
+        "motionReview": {
+          "sourceStartFrame": 0,
+          "sourceEndFrame": 107,
+          "comparedFrames": 108,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 93,
+          "referencePeakFrame": 99,
+          "componentPeakFrame": 98,
+          "baselineMotionGap": 3.44,
+          "previousMotionGap": 1.054,
+          "revisedMotionGap": 1.253,
+          "largestMotionGap": 7.1,
+          "deliveryFrames": 108
+        }
+      },
+      {
+        "start": 4.5,
+        "end": 11.791666666666666,
+        "name": "Swan, sculpture and tablet",
+        "decision": "Skip",
+        "note": "The garden and animals form a bespoke camera move into the tablet. Its lettering belongs to this campaign."
+      },
+      {
+        "start": 11.791666666666666,
+        "end": 15.0,
+        "name": "Gallery shrinks into first tile",
+        "decision": "Reuse",
+        "note": "Storefront Card Transition covers the outgoing full-bleed view scaling down into an editable card.",
+        "preview": "/components/storefront-card-transition/"
+      },
+      {
+        "start": 15.0,
+        "end": 30.75,
+        "name": "Design Direction Branches",
+        "decision": "Built",
+        "note": "Used a left-aligned cover with a shaded area behind the title.",
+        "preview": "/components/design-direction-branches/",
+        "pick": true,
+        "editorialUse": "Show a client choosing a visual direction, then picking its editorial layout",
+        "closestMatch": "Branching Context Tree",
+        "motionReview": {
+          "sourceStartFrame": 360,
+          "sourceEndFrame": 737,
+          "comparedFrames": 378,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 368,
+          "referencePeakFrame": 369,
+          "componentPeakFrame": 372,
+          "baselineMotionGap": 4.36,
+          "previousMotionGap": 1.569,
+          "revisedMotionGap": 1.581,
+          "largestMotionGap": 9.8,
+          "deliveryFrames": 378
+        }
+      },
+      {
+        "start": 30.75,
+        "end": 33.833333333333336,
+        "name": "Template-library setup",
+        "decision": "Skip",
+        "note": "The scenic headline explains the next UI operation. The backdrop stays behind the explanatory copy."
+      },
+      {
+        "start": 33.833333333333336,
+        "end": 39.0,
+        "name": "Template Shelf Extraction",
+        "decision": "Built",
+        "note": "Introduced distinct poster and split layouts with editable artwork, color and type.",
+        "preview": "/components/template-shelf-extraction/",
+        "editorialUse": "Demonstrate dragging a reusable cover out of a template library into an empty storyboard",
+        "closestMatch": "Thumbnail to Fullscreen Transition",
+        "motionReview": {
+          "sourceStartFrame": 812,
+          "sourceEndFrame": 935,
+          "comparedFrames": 124,
+          "loopFrames": 0,
+          "largestChangeDifferenceFrame": 120,
+          "referencePeakFrame": 113,
+          "componentPeakFrame": 113,
+          "baselineMotionGap": 8.636,
+          "previousMotionGap": 4.745,
+          "revisedMotionGap": 4.729,
+          "largestMotionGap": 20.6,
+          "deliveryFrames": 124
+        }
+      },
+      {
+        "start": 39.0,
+        "end": 46.25,
+        "name": "Apply the visual system",
+        "decision": "Reuse",
+        "note": "The template thumbnail reappears in the same placement interaction, followed by a product-specific apply command."
+      },
+      {
+        "start": 46.25,
+        "end": 52.791666666666664,
+        "name": "Format variations and publish",
+        "decision": "Reuse",
+        "note": "The layout choices develop around the chosen design, repeating the branching gesture with different aspect ratios."
+      },
+      {
+        "start": 52.791666666666664,
+        "end": 61.0,
+        "name": "Phone, page and laptop",
+        "decision": "Reuse",
+        "note": "Thumbnail to Fullscreen Transition covers the push into the phone page. The laptop and street sign are scene-specific framing.",
+        "preview": "/components/thumbnail-to-fullscreen-transition/"
+      },
+      {
+        "start": 61.0,
+        "end": 71.41666666666667,
+        "name": "Gallery sign and end card",
+        "decision": "Skip",
+        "note": "The posed gallery exterior, pedestrians and brand lockup conclude the film."
+      }
+    ],
+    "objective": "Show builders how to explore design directions before choosing a starting point for an app.",
+    "editorialPattern": "Use the painted reveal to introduce a range of directions and hold the chosen branch in place."
   }
 }
