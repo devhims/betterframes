@@ -48,14 +48,14 @@ test('verified previews use the reviewed encodes and film timing for orbital-bea
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 84);
     assert.equal(row.motionReview.referencePeakFrame, 84);
-    assert.equal(media['/component-previews/orbital-beacon-handoff.mp4'].sha256, '0334ebd29a3f10a893e6837a4d5a290fd3bc4701207aa0c86d802e4526ddc1a6');
-    assert.equal(media['/component-previews/orbital-beacon-handoff.png'].sha256, 'fd8f1f019fbb06dba604832d7944baa20ed71c1dba3745144e430ccce24450ed');
-    assert.equal(row.motionReview.previousMotionGap, 2.432);
+    assert.equal(media['/component-previews/orbital-beacon-handoff.mp4'].sha256, '4b05d59bb5cf96c28ecf5e9db25e6c593afe3c51c3b7751014dc99e6b65ba8f0');
+    assert.equal(media['/component-previews/orbital-beacon-handoff.png'].sha256, '3f8e91158de6ec2d84c6990b0b0dd1cab45b8153bd90ef8c4dc1780b64d68cca');
+    assert.equal(row.motionReview.previousMotionGap, 2.196);
     assert.equal(row.motionReview.comparedFrames, 118);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 118);
-    assert.equal(row.motionReview.revisedMotionGap, 2.196);
-    assert.equal(row.note, "Kept the feature tags in flight longer and matched the pulse to the chosen accent.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.931);
+    assert.equal(row.note, "Filled the orbital disc and widened its pulse and final expansion.");
   }
   {
     const row = reviews['1IQUY2QXpjg'].segments.find(r => 'preview' in r && r.preview === '/components/version-panel-comparison/');
@@ -63,29 +63,29 @@ test('verified previews use the reviewed encodes and film timing for orbital-bea
     assert.equal(row.decision, 'Built');
     assert.equal(row.motionReview.componentPeakFrame, 26);
     assert.equal(row.motionReview.referencePeakFrame, 138);
-    assert.equal(media['/component-previews/version-panel-comparison.mp4'].sha256, '07596e7d2dfc4ba5ce7b1fc3c685443636470ed744180762565d30f09a7d272b');
-    assert.equal(media['/component-previews/version-panel-comparison.png'].sha256, 'db186d7774a0c28fa854e2699eea23edf40d2dcaaa2c2f0a8329b30e63249287');
-    assert.equal(row.motionReview.previousMotionGap, 1.472);
+    assert.equal(media['/component-previews/version-panel-comparison.mp4'].sha256, '522c5c2005c1ef8343c637b4f6373a23d9fe8f2ed2ad3ba44f5e3c30e544d28c');
+    assert.equal(media['/component-previews/version-panel-comparison.png'].sha256, 'ba2a4f60bac253327cac0dcbfd3c16d0b6dbb41fe3767b850c7b96d29c2e749d');
+    assert.equal(row.motionReview.previousMotionGap, 1.405);
     assert.equal(row.motionReview.comparedFrames, 148);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 148);
-    assert.equal(row.motionReview.revisedMotionGap, 1.405);
-    assert.equal(row.note, "Started the panel drop earlier and supplied a distinct third step with clearer selection marks.");
+    assert.equal(row.motionReview.revisedMotionGap, 1.276);
+    assert.equal(row.note, "Retimed the incoming panel and gave its actions a distinct editable accent.");
   }
   {
     const row = reviews['1IQUY2QXpjg'].segments.find(r => 'preview' in r && r.preview === '/components/prompt-to-layered-app/');
     assert.ok(row && 'motionReview' in row && row.motionReview);
     assert.equal(row.decision, 'Built');
-    assert.equal(row.motionReview.componentPeakFrame, 13);
+    assert.equal(row.motionReview.componentPeakFrame, 209);
     assert.equal(row.motionReview.referencePeakFrame, 207);
-    assert.equal(media['/component-previews/prompt-to-layered-app.mp4'].sha256, 'd60db7c22c3f1c8c0267db978149bc66867ded900fd72c10f1200a1733f893e7');
-    assert.equal(media['/component-previews/prompt-to-layered-app.png'].sha256, '8ff671e7c09813f9987e0d3f2bf8114cfcd94377c068bd6469f91147ec8e4123');
-    assert.equal(row.motionReview.previousMotionGap, 1.797);
+    assert.equal(media['/component-previews/prompt-to-layered-app.mp4'].sha256, 'e66fdacf7ce87a020a5c749273d87f27fadaa9df17d47b6dc4232222dbbe0ef0');
+    assert.equal(media['/component-previews/prompt-to-layered-app.png'].sha256, 'ae59cd4850319b596c19a41c7f8a4bad9f3207f8f31a3f52ee026861052a1ba0');
+    assert.equal(row.motionReview.previousMotionGap, 1.778);
     assert.equal(row.motionReview.comparedFrames, 213);
     assert.equal(row.motionReview.loopFrames, 0);
     assert.equal(row.motionReview.deliveryFrames, 213);
     assert.equal(row.motionReview.revisedMotionGap, 1.778);
-    assert.equal(row.note, "Drew the chart sooner and moved the turn into the layer separation.");
+    assert.equal(row.note, "Replaced flat side blocks with softened dashboard copies and delayed layer separation.");
   }
   {
     const row = reviews['1IQUY2QXpjg'].segments.find(r => 'preview' in r && r.preview === '/components/testimonial-margin-wall/');

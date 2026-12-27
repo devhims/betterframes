@@ -131,52 +131,52 @@ if __name__ == '__main__':
   "orbital-beacon-handoff": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 39",
+      "name": "Reviewed detail at frame 1",
       "frames": [
-        39
+        1
       ],
       "rect": [
-        480,
-        90,
+        840,
+        360,
         120,
         90
       ],
       "target": [
-        75.939
+        72.362
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 43",
+      "name": "Reviewed detail at frame 60",
       "frames": [
-        43
+        60
       ],
       "rect": [
-        1200,
-        0,
+        840,
+        360,
         120,
         90
       ],
       "target": [
-        100.437
+        63.838
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 81",
+      "name": "Reviewed detail at frame 83",
       "frames": [
-        81
+        83
       ],
       "rect": [
-        960,
-        450,
+        1320,
+        990,
         120,
         90
       ],
       "target": [
-        55.146
+        100.176
       ],
       "tolerance": 1.2
     }
@@ -184,52 +184,52 @@ if __name__ == '__main__':
   "prompt-to-layered-app": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 48",
+      "name": "Reviewed detail at frame 13",
       "frames": [
-        48
+        13
       ],
       "rect": [
-        1440,
-        810,
+        600,
+        990,
         120,
         90
       ],
       "target": [
-        110.61
+        89.532
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 141",
+      "name": "Reviewed detail at frame 85",
       "frames": [
-        141
-      ],
-      "rect": [
-        720,
-        180,
-        120,
-        90
-      ],
-      "target": [
-        152.01
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 151",
-      "frames": [
-        151
+        85
       ],
       "rect": [
         960,
-        270,
+        630,
         120,
         90
       ],
       "target": [
-        34.704
+        34.953
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 180",
+      "frames": [
+        180
+      ],
+      "rect": [
+        120,
+        0,
+        120,
+        90
+      ],
+      "target": [
+        153.914
       ],
       "tolerance": 1.2
     }
@@ -290,52 +290,52 @@ if __name__ == '__main__':
   "version-panel-comparison": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 22",
+      "name": "Reviewed detail at frame 18",
       "frames": [
-        22
+        18
       ],
       "rect": [
-        1080,
-        450,
+        240,
+        630,
         120,
         90
       ],
       "target": [
-        119.332
+        97.023
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 80",
+      "name": "Reviewed detail at frame 70",
       "frames": [
-        80
+        70
       ],
       "rect": [
-        1560,
+        1800,
         810,
         120,
         90
       ],
       "target": [
-        76.983
+        75.39
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 137",
+      "name": "Reviewed detail at frame 138",
       "frames": [
-        137
+        138
       ],
       "rect": [
-        1440,
-        900,
+        480,
+        540,
         120,
         90
       ],
       "target": [
-        111.841
+        72.673
       ],
       "tolerance": 1.2
     }
