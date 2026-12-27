@@ -5,16 +5,45 @@ import subprocess
 from pathlib import Path
 import numpy as np
 
+def check_replacement(expected, recorded):
+    """Allow unrelated effective defaults. Compare overridden fields exactly."""
+    if not isinstance(expected, dict) or not expected or not isinstance(recorded, dict):
+        raise ValueError("Replacement inputs and recorded values are required")
+    def canonical(value):
+        return json.dumps(value, sort_keys=True, allow_nan=False, separators=(',', ':'))
+    missing = sorted(k for k in expected if k not in recorded or
+                     canonical(expected[k]) != canonical(recorded[k]))
+    if missing:
+        raise ValueError("Replacement input mismatch in " + ", ".join(missing))
+    return True
+
 def check(cue, frames):
     kind=cue['kind']
     seq=cue['frames']
     x,y,w,h=cue['rect']
+    if not seq or min(x,y)<0 or min(w,h)<1 or min(seq)<0:
+        raise ValueError('Invalid measurement region or frame')
     crops=[frames[k][y:y+h,x:x+w].astype(float) for k in seq]
     if any(a.shape!=(h,w,3) for a in crops):
         raise ValueError("Invalid measurement rectangle")
     values=[]
     for a in crops:
-        if kind=='greenX':
+        if kind=='contrast':
+            # Measure a known stroke and a nearby clean patch in the composite.
+            # Both rectangles are in absolute delivery pixels.
+            bx,by,bw,bh=cue['paper']
+            if min(bx,by)<0 or min(bw,bh)<1:
+                raise ValueError('Invalid paper sample')
+            paper=frames[seq[len(values)]][by:by+bh,bx:bx+bw]
+            if paper.shape!=(bh,bw,3):
+                raise ValueError('Missing paper sample')
+            def luminance(pixels):
+                rgb=pixels.astype(float)/255
+                linear=np.where(rgb<=.04045,rgb/12.92,((rgb+.055)/1.055)**2.4)
+                return float(np.median(linear @ [.2126,.7152,.0722]))
+            l,r=sorted((luminance(a),luminance(paper)))
+            values.append((r+.05)/(l+.05))
+        elif kind=='greenX':
             r,g,b=a.transpose(2,0,1)
             weights=np.maximum(0,g-b-4)*((g-r)>33)
             values.append(x+float(np.average(np.arange(w),weights=weights.sum(0))) if weights.sum() else None)
@@ -64,6 +93,12 @@ def check(cue, frames):
             values=[float(abs(crops[0]-crops[-1]).mean())]
             break
         else: raise ValueError(kind)
+    if kind=='contrast':
+        minimum=float(cue['minimum'])
+        if not 1 < minimum <= 21:
+            raise ValueError('Invalid minimum contrast')
+        return dict(name=cue['name'],frames=seq,values=values,minimum=minimum,
+                    status='Pass' if min(values)>=minimum else 'Needs refinement')
     target=cue['target']
     if not len(values)==len(target) or not values: raise ValueError("Missing cue targets")
     passed=all(v is not None and abs(v-t)<=cue['tolerance'] for v,t in zip(values,target))
@@ -96,52 +131,52 @@ if __name__ == '__main__':
   "artboard-word-chase": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 30",
+      "name": "Reviewed detail at frame 32",
       "frames": [
-        30
+        32
       ],
       "rect": [
+        480,
+        360,
         120,
+        90
+      ],
+      "target": [
+        21.463
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 44",
+      "frames": [
+        44
+      ],
+      "rect": [
+        960,
         720,
         120,
         90
       ],
       "target": [
-        94.067
+        153.812
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 61",
+      "name": "Reviewed detail at frame 88",
       "frames": [
-        61
+        88
       ],
       "rect": [
         0,
-        450,
+        630,
         120,
         90
       ],
       "target": [
-        171.079
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 87",
-      "frames": [
-        87
-      ],
-      "rect": [
-        1200,
-        810,
-        120,
-        90
-      ],
-      "target": [
-        72.902
+        26.196
       ],
       "tolerance": 1.2
     }
@@ -160,41 +195,41 @@ if __name__ == '__main__':
         90
       ],
       "target": [
-        35.517
+        216.593
       ],
       "tolerance": 1.2
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 30",
+      "name": "Reviewed detail at frame 23",
       "frames": [
-        30
+        23
+      ],
+      "rect": [
+        720,
+        450,
+        120,
+        90
+      ],
+      "target": [
+        244.04
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 42",
+      "frames": [
+        42
       ],
       "rect": [
         1800,
-        540,
+        990,
         120,
         90
       ],
       "target": [
-        217.743
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 44",
-      "frames": [
-        44
-      ],
-      "rect": [
-        1080,
-        900,
-        120,
-        90
-      ],
-      "target": [
-        172.818
+        91.334
       ],
       "tolerance": 1.2
     }
@@ -202,13 +237,83 @@ if __name__ == '__main__':
   "blank-artboard-to-template-wall": [
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 15",
+      "name": "Reviewed detail at frame 14",
       "frames": [
-        15
+        14
+      ],
+      "rect": [
+        480,
+        90,
+        120,
+        90
+      ],
+      "target": [
+        255.0
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 25",
+      "frames": [
+        25
+      ],
+      "rect": [
+        840,
+        720,
+        120,
+        90
+      ],
+      "target": [
+        254.941
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 56",
+      "frames": [
+        56
+      ],
+      "rect": [
+        600,
+        540,
+        120,
+        90
+      ],
+      "target": [
+        91.014
+      ],
+      "tolerance": 1.2
+    }
+  ],
+  "collaborator-artwork-review": [
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 31",
+      "frames": [
+        31
       ],
       "rect": [
         1440,
-        720,
+        360,
+        120,
+        90
+      ],
+      "target": [
+        102.267
+      ],
+      "tolerance": 1.2
+    },
+    {
+      "kind": "brightness",
+      "name": "Reviewed detail at frame 32",
+      "frames": [
+        32
+      ],
+      "rect": [
+        1200,
+        360,
         120,
         90
       ],
@@ -219,88 +324,18 @@ if __name__ == '__main__':
     },
     {
       "kind": "brightness",
-      "name": "Reviewed detail at frame 29",
-      "frames": [
-        29
-      ],
-      "rect": [
-        1080,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        143.642
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 68",
-      "frames": [
-        68
-      ],
-      "rect": [
-        1200,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        146.705
-      ],
-      "tolerance": 1.2
-    }
-  ],
-  "collaborator-artwork-review": [
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 30",
-      "frames": [
-        30
-      ],
-      "rect": [
-        480,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        71.887
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
-      "name": "Reviewed detail at frame 37",
-      "frames": [
-        37
-      ],
-      "rect": [
-        480,
-        540,
-        120,
-        90
-      ],
-      "target": [
-        75.337
-      ],
-      "tolerance": 1.2
-    },
-    {
-      "kind": "brightness",
       "name": "Reviewed detail at frame 72",
       "frames": [
         72
       ],
       "rect": [
-        1680,
-        630,
+        480,
+        360,
         120,
         90
       ],
       "target": [
-        19.334
+        19.333
       ],
       "tolerance": 1.2
     }
